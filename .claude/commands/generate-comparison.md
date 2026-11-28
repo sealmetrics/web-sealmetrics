@@ -115,11 +115,14 @@ src/app/vs/[competitor-slug]/page.tsx
 
 7. **Verify:** `npm run build` (0 violations) and `npm test`.
 
-## Never compare with
+## Who to compare with
 
-Plausible, Fathom, Simple Analytics, Umami, Cabin. Different category, and
-comparing commoditizes Sealmetrics — see CLAUDE.md. The competitive tier is
-GA360, Adobe Analytics, Piwik PRO and GA4.
+The lead competitive tier is GA360, Adobe Analytics, Piwik PRO and GA4. Lightweight
+tools (Plausible, Fathom, Simple Analytics, Umami, Cabin) may be compared by name
+under the brain ruling of 2026-10-30 (`11-quality/REGLAS-UNIFICADAS.md`, ruling 5):
+every claim about them carries a public-source link and the date checked, facts
+only, no mockery. Do not start a lightweight-tool page without Rafa's go-ahead
+(pending decision in the brain doc) — see CLAUDE.md.
 
 ## Input
 $ARGUMENTS — Required: competitor name (e.g., "matomo", "plausible", "amplitude", "piwik-pro", "adobe-analytics")

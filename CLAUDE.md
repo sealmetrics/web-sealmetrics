@@ -2,7 +2,11 @@
 
 ## Project
 
-Marketing website for Sealmetrics — cookieless web analytics platform targeting CMOs and ecommerce managers of European companies with 10M€+ revenue. The site educates before it sells.
+Marketing website for Sealmetrics — cookieless web analytics platform for marketing and performance leaders (CMOs, e-commerce managers) at European e-commerce, hotel and travel groups and agencies; see `03-customers/icp.md` in the brain for the current definition. Do not state a revenue threshold in public copy. The site educates before it sells.
+
+## Source of truth for claims and messaging
+
+The rules on claims (Schrems II, "100%", universal figures), competitors, ICP, tone and CTA live in the brain, in **`11-quality/REGLAS-UNIFICADAS.md`**, with `11-quality/compliance.md` holding the full approved and blocked wording. **If this file disagrees with them, the brain wins.** Do not restate a ruling here in different words; link to it. Design, structure and build rules below stay owned by this repo.
 
 ## Tech Stack
 
@@ -39,7 +43,7 @@ Ported from the Sites redesign. **v3 tokens still exist in `globals.css` and mus
 - **Two content rules are enforced by the build**, the only ones that judge words rather than structure. Both were added after the same false claim shipped in two generated posts two days apart:
   - `banned-capability-claim` — "full-funnel" qualifying *attribution* or a *journey* is banned in visible copy. The **concept words are not**: "multi-touch" appears ~90 times across the site, almost always in our own argument for why we do not do it, and banning the word would delete the differentiator. What is banned is the affirmative claim about us
   - `nonstandard-spelling` — `eCommerce` in camelCase. Visible copy only, so URL slugs, form values and object keys are out of scope by construction; text inside `<blockquote>` or `<q>` is exempt, because a regulator that writes "e-commerce" must be quoted as written
-- **NEVER claim ISO 27001 or SOC 2 certification** — not certified yet. If compliance is mentioned, use: designed for GDPR from the architecture up (self-assessed, not certified), ePrivacy, Schrems II clean for visitor data, EU-hosted in Dublin, DPA included, TPSR package. Never write "GDPR-compliant", "compliant by design/architecture" or "GDPR by architecture" as a fact about Sealmetrics
+- **NEVER claim ISO 27001 or SOC 2 certification** — not certified yet. If compliance is mentioned, use: designed to comply with the GDPR (self-assessed, not certified), ePrivacy, analytics data hosted and processed only in the EU (Dublin), DPA included, TPSR package. Never write "Schrems II clean" (with or without "for visitor data"), "Clean by architecture" or "Limpio" about Sealmetrics: Resend (US, service emails) is a non-EU sub-processor. Schrems II may be explained as a topic, with sources (brain `REGLAS-UNIFICADAS.md` ruling 2). Never write "GDPR-compliant", "compliant by design/architecture" or "GDPR by architecture" as a fact about Sealmetrics
 - **No universal GA4 data-loss figure** (founder decision 2026-09-21, canon in the brain's `11-quality/compliance.md`). The ~13% / 13–40% framing is retired, along with "62% invisible", "~25% ad blockers" and "50–85%". Two kinds of figure are allowed:
   - **Client experience, always attributed:** "In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview." / "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y de quienes las aceptan, el 40% no lo hace en la primera página vista." Always a range, never turned into "GA4 loses X%", never on legal, DPA or security pages
   - **Named case figures:** Incapto (29% of visits and 45% of pageviews missing from GA4 over 48 days), Palladium (35% of GA4 bookings with no channel, +165% Display Cost-per-Search), always with the case named
@@ -116,24 +120,24 @@ Sealmetrics competes in the **enterprise analytics** tier, NOT in the privacy-li
 - Piwik PRO — EU enterprise privacy analytics, €30K+/yr
 - GA4 (free) — the default everyone is migrating from
 
-**NEVER compare with (different category):**
-- Plausible, Fathom, Simple Analytics, Umami, Cabin — these are lightweight/privacy tools at €9-50/mo
-- Comparing with them commoditizes Sealmetrics and makes the price look expensive
-- If a blog post mentions them, frame them as "privacy-first lightweight alternatives" in a different category
+**Lightweight privacy tools (Plausible, Fathom, Simple Analytics, Umami, Cabin):**
+- Allowed by name in comparison and alternatives pages, in blog posts whose subject is the comparison, and in listicles ("best [category]"), under the brain ruling (decision 2026-10-30): every claim about them carries a public-source link and the date checked, facts only, no mockery. Not allowed by name in other blog posts, social or newsletter.
+- Our lead comparisons stay against the enterprise tier above. Whether to publish a dedicated `/vs/plausible` page is a positioning decision for Rafa (see "Decisiones pendientes" in the brain doc); until he decides, do not merge one.
+- Positioning rationale kept as guidance: comparing mainly with €9-50/mo tools can make the price look high, so do not make them the main frame.
 
 **Positioning frame:**
 - Sealmetrics is enterprise-grade analytics at a fraction of GA360/Adobe pricing
-- The differentiator is complete data (cookieless, 100%) + EU compliance + AI supervision
+- The differentiator is measuring the traffic lost to the cookie banner (cookieless, no consent dependency) + EU-only analytics hosting + AI supervision. Never "100%" or "complete data" as a coverage claim
 - Frame price as investment vs. cost of bad decisions on incomplete data
 
 ## Copywriting Rules
 
 - Language: English by default. When an `/es/*` counterpart exists or is requested, ship the English and Spanish pages together with native editorial copy — never a literal machine translation
-- Tone: authoritative, precise, editorial — not startup-casual, not corporate-boring
-- Never use superlatives without data ("the best" → "captures 100%")
+- Tone: the brain's brand voice (`07-marketing/brand-voice.md`) — direct, founder-led, precise and sourced; no hype, no slang, no mockery of competitors. Authoritative comes from evidence, not from register (brain ruling 7, pending Rafa's confirmation)
+- Never use superlatives without data ("the best" → a named, sourced figure such as "29% of visits at Incapto")
 - Pain before solution — state the problem before presenting the answer
 - Use specific numbers: "29% of visits at Incapto", "40–60% in our experience with clients", "60+ rules" — not "most", "many", "several"
-- CTA text should be action-specific: "Book a Demo", "Calculate Your Data Loss", "See Full Comparison" — not "Learn More" or "Click Here"
+- CTA text should be action-specific. Primary: "Abrir mi cuenta gratis" / "Open my free account" (`/es/cuenta-gratis/`, `/free-account/`); secondary, enterprise: "Book a demo"; also "Calculate Your Data Loss", "See Full Comparison" — not "Learn More" or "Click Here". Never call the 1M-events offer a "free plan" or "free trial" (brain ruling 8). Where CTAs point (the /demo and /pricing rules below) is pending Rafa's decision
 - Avoid jargon without explanation on educational pages
 - Be honest about competitors — "GA4 works well when..." not "GA4 is terrible"
 - Frame Sealmetrics vs enterprise tools (GA360, Adobe), never vs lightweight privacy tools
@@ -158,7 +162,7 @@ When asked to create a new page, ALWAYS apply these rules automatically:
 ### Copy (automatic)
 10. Pain before solution — state the problem first
 11. Use specific numbers, never vague qualifiers
-12. CTA text must be action-specific ("Book a Demo", not "Learn More")
+12. CTA text must be action-specific ("Abrir mi cuenta gratis" / "Book a demo", not "Learn More")
 13. Honest about competitors — acknowledge strengths, differentiate on data
 14. Tone: authoritative, editorial — not startup-casual
 
