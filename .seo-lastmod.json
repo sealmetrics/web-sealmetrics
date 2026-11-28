@@ -160,8 +160,8 @@
     "date": "2026-10-08"
   },
   "/vs-ga4/": {
-    "hash": "60b1345d353538ab",
-    "date": "2026-10-08"
+    "hash": "d21eadd57e6c34a8",
+    "date": "2026-11-28"
   },
   "/modern-analytics/": {
     "hash": "44d2aceb5fa50244",
@@ -228,8 +228,8 @@
     "date": "2026-10-08"
   },
   "/alternatives/google-analytics/": {
-    "hash": "a9342d318416675e",
-    "date": "2026-09-29"
+    "hash": "1d8e4027acf66f7f",
+    "date": "2026-11-28"
   },
   "/alternatives/adobe-analytics/": {
     "hash": "f9dcb1a1847414c4",
@@ -336,8 +336,8 @@
     "date": "2026-10-08"
   },
   "/es/vs-ga4/": {
-    "hash": "df8ede0101d84635",
-    "date": "2026-10-08"
+    "hash": "20d6fbbbea18d538",
+    "date": "2026-11-28"
   },
   "/es/modern-analytics/": {
     "hash": "c3d808f2322af4ca",
@@ -360,8 +360,8 @@
     "date": "2026-10-08"
   },
   "/es/alternatives/google-analytics/": {
-    "hash": "4268ba1dacb8b231",
-    "date": "2026-10-08"
+    "hash": "c84aac977c1475cd",
+    "date": "2026-11-28"
   },
   "/es/glossary/server-side-tracking/": {
     "hash": "8447dc2925b1d778",
@@ -592,12 +592,12 @@
     "date": "2026-10-08"
   },
   "/es/vs/ga360/": {
-    "hash": "acafcdd37e31c704",
-    "date": "2026-09-29"
+    "hash": "45f4593a085473f1",
+    "date": "2026-11-28"
   },
   "/es/vs/adobe-analytics/": {
-    "hash": "b3a658c0db0c59e8",
-    "date": "2026-09-29"
+    "hash": "379112db55782517",
+    "date": "2026-11-28"
   },
   "/es/vs/piwik-pro/": {
     "hash": "007c15cab42f3e1d",
@@ -608,8 +608,8 @@
     "date": "2026-08-07"
   },
   "/es/vs/matomo/": {
-    "hash": "08a08808d3bdcaa0",
-    "date": "2026-10-08"
+    "hash": "2f24acebf26bf4e6",
+    "date": "2026-11-28"
   },
   "/es/demo/thank-you/": {
     "hash": "80badfd9c1866777",
@@ -1028,12 +1028,12 @@
     "date": "2026-09-15"
   },
   "/vs/ga360/": {
-    "hash": "a2d1d695c3839824",
-    "date": "2026-10-08"
+    "hash": "2046737e20e56b48",
+    "date": "2026-11-28"
   },
   "/vs/adobe-analytics/": {
-    "hash": "81cda16a53fd730b",
-    "date": "2026-09-29"
+    "hash": "c98ba5c84801f21e",
+    "date": "2026-11-28"
   },
   "/vs/piwik-pro/": {
     "hash": "a0b9d09c74e1a761",
@@ -1044,8 +1044,8 @@
     "date": "2026-08-07"
   },
   "/vs/matomo/": {
-    "hash": "097d37a2b434eb4c",
-    "date": "2026-10-08"
+    "hash": "b430e0972868344c",
+    "date": "2026-11-28"
   },
   "/demo/thank-you/": {
     "hash": "6cbff94eb9382a9c",

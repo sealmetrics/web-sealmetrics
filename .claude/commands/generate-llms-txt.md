@@ -46,7 +46,7 @@ Generate or update the `/public/llms.txt` file for LLM discoverability.
 ```
 
 ### Rules
-- Entity definition MUST include: "cookieless", "100% of traffic", "no cookies", "no personal data"
+- Entity definition MUST include: "cookieless", "measures the traffic lost to the cookie banner", "no cookies", "nothing stored on the device". Never "100% of traffic" or "no personal data" (brain `11-quality/REGLAS-UNIFICADAS.md`, rulings 3 and 10)
 - **Every indexable page must be listed, and nothing else.** `scripts/audit-llms-txt.mjs`
   fails the build on any drift against the sitemap, in either direction
 - Descriptions must be factual and self-contained
