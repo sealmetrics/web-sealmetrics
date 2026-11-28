@@ -813,7 +813,7 @@ function ComparisonAnchor() {
   const rows: { label: string; ga4: string; ga360: string; adobe: string; seal: string }[] = [
     { label: "Recogida de tráfico UE", ga4: "Con gate", ga360: "Con gate", adobe: "Con gate de consentimiento", seal: "Sin identificador ni gate en la capa analítica" },
     { label: "Atribución", ga4: "Modelada", ga360: "Modelada + muestreada", adobe: "Solo datos consentidos", seal: "Last-click sobre eventos agregados observados" },
-    { label: "Compliance UE", ga4: "Requiere análisis Schrems II", ga360: "Requiere análisis Schrems II", adobe: "Análisis de transferencia a EE. UU.", seal: "Arquitectura orientada a privacidad · Dublín" },
+    { label: "Transferencias UE–EE. UU.", ga4: "Sí · CCT + DPF (Google, nov 2026)", ga360: "Sí · CCT + DPF (Google, nov 2026)", adobe: "Puede transferir a EE. UU. · CCT + DPF (Adobe, nov 2026)", seal: "Los datos de analítica permanecen en Dublín" },
     { label: "Tus datos e IA", ga4: "Ecosistema Google", ga360: "Ecosistema Google", adobe: "Ecosistema Adobe", seal: "IA privada o BYOK" },
     { label: "Setup", ga4: "Plan de etiquetado + CMP", ga360: "Meses", adobe: "Meses", seal: "5–30 minutos según plataforma" },
     { label: "Coste", ga4: "Gratis", ga360: "~50–175K$/año", adobe: "~50–200K$/año", seal: "Desde 499 €/mes" },

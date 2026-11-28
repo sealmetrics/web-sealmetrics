@@ -167,7 +167,7 @@ export function ComparatorGA4Es() {
     { cap: "Datos a escala", ga: "Muestreados y modelados sobre cierto umbral", seal: "Cero muestreo · cada evento observado", icoGa: "partial", icoSeal: "yes" },
     { cap: "Atribución", ga: "Sesgada hacia el ecosistema Google", seal: "Neutral · sin inventario publicitario", icoGa: "partial", icoSeal: "yes" },
     { cap: "Acceso AI / MCP", ga: "Sin integración LLM / MCP nativa", seal: "Consulta vía Claude o ChatGPT · MCP nativo", icoGa: "no", icoSeal: "yes" },
-    { cap: "Alojamiento & compliance", ga: "US · problemas con Schrems II", seal: "UE (Dublín, Irlanda) · RGPD · ePrivacy", icoGa: "no", icoSeal: "yes" },
+    { cap: "Alojamiento & compliance", ga: "US · transferencias UE–EE. UU. (CCT + DPF)", seal: "UE (Dublín, Irlanda) · RGPD · ePrivacy", icoGa: "no", icoSeal: "yes" },
   ];
 
   return (
@@ -316,7 +316,7 @@ export function CredentialsV3Es() {
         </div>
 
         <div className="flex flex-wrap gap-2.5 justify-center pt-8 border-t border-warm-100">
-          {["Diseñada para el RGPD", "ePrivacy", "Schrems II", "Alojado UE · Dublín", "DPA incluido", "Paquete TPSR"].map((b) => (
+          {["Diseñada para el RGPD", "ePrivacy", "Datos de analítica en la UE", "Alojado UE · Dublín", "DPA incluido", "Paquete TPSR"].map((b) => (
             <span key={b} className="inline-flex items-center gap-2 px-4 py-2.5 bg-white border border-warm-100 rounded-lg font-mono text-[11.5px] font-bold uppercase tracking-[0.08em] text-ink">
               <span className="w-1.5 h-1.5 rounded-full bg-brand shrink-0" />{b}
             </span>

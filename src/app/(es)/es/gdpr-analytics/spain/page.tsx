@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: "¿Sirve para webs del sector público español?",
-    a: "Sí. La contratación pública en España suele exigir tratamiento limpio frente a Schrems II (sin transferencia a EE.UU.), un DPA firmado bajo el art. 28 del RGPD, y o bien consentimiento explícito o bien una exención. Sealmetrics cubre las tres cosas: tratamiento solo en la UE desde Dublín, un DPA precumplimentado y la exención por arquitectura bajo el art. 22.2 de la LSSI-CE. Varios operadores del sector público español lo usan por ese motivo. Conviene decir también lo que no tenemos: no estamos certificados en ISO 27001 ni SOC 2 a día de hoy, y documentamos por escrito los controles que sí operamos.",
+    a: "Sí. La contratación pública en España suele exigir tratamiento de la analítica solo en la UE (sin transferencia del dato de visitante a EE. UU.), un DPA firmado bajo el art. 28 del RGPD, y o bien consentimiento explícito o bien una exención. Sealmetrics cubre las tres cosas: tratamiento solo en la UE desde Dublín, un DPA precumplimentado y la exención por arquitectura bajo el art. 22.2 de la LSSI-CE. Varios operadores del sector público español lo usan por ese motivo. Conviene decir también lo que no tenemos: no estamos certificados en ISO 27001 ni SOC 2 a día de hoy, y documentamos por escrito los controles que sí operamos.",
   },
   {
     q: "¿Qué tiene que seguir diciendo la política de privacidad?",
@@ -188,7 +188,7 @@ export default function Page() {
         bullets={[
           <><strong>Guía de cookies de la AEPD (2024)</strong> — excepción explícita para la medición agregada y anónima.</>,
           <><strong>Art. 22.2 de la LSSI-CE</strong> — la transposición española de ePrivacy, en vigor desde 2009.</>,
-          <><strong>Compatible con sector público</strong> — limpio frente a Schrems II, solo UE, DPA firmado y exención por arquitectura.</>,
+          <><strong>Compatible con sector público</strong> — datos de analítica solo en la UE, DPA firmado y exención por arquitectura.</>,
           <><strong>~50% de rechazo</strong> en banners estándar — media del eCommerce B2C español.</>,
         ]}
       />
@@ -241,7 +241,7 @@ export default function Page() {
 
           <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-ink-soft list-none pl-0">
             {[
-              "Limpio frente a Schrems II para el dato de visitante — tratado en Dublín; el único subencargado en EE. UU., Resend, envía emails de cuenta con CCT + DPF.",
+              "Los datos de analítica de visitante se alojan y procesan solo en la UE (Dublín). El único subencargado en EE. UU., Resend, envía emails de cuenta con CCT + DPF.",
               "DPA firmado bajo el art. 28 del RGPD, disponible precumplimentado para contrafirma.",
               "Paquete TPSR con flujos de datos, conservación, cifrado y control de accesos.",
               "Postura ENS / ISO documentada (no estamos certificados en ISO 27001 ni SOC 2 a día de hoy — la hoja de ruta y los controles que sí operamos están documentados por completo).",

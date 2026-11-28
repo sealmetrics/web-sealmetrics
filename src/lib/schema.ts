@@ -125,7 +125,7 @@ export function organizationSchema() {
           "eCommerce Analytics",
           "Server-Side Tracking",
           "Revenue Attribution",
-          "Schrems II Compliance",
+          "EU Data Residency",
           "MCP Protocol",
         ],
         areaServed: [

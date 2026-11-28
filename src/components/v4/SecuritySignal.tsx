@@ -58,7 +58,7 @@ const copy = {
     governance: [
       ["GDPR", "Designed for it (self-assessed)", "Data minimisation, purpose restriction and an Article 28 DPA."],
       ["ePrivacy", "Cookieless operation", "No visitor-device storage is required for measurement."],
-      ["Schrems II", "Clean visitor path", "Visitor analytics data remains in Dublin, Ireland."],
+      ["EU hosting", "Analytics data in Dublin", "Visitor analytics data is hosted and processed only in the EU (Dublin). Service emails: Resend (US, under SCCs)."],
       ["DPA", "Included", "Technical and organisational measures and audit rights are documented."],
       ["TPSR", "Available", "A structured package for technical, privacy and security review."],
       ["Certifications", "Not claimed", "Sealmetrics does not currently claim ISO 27001 or SOC 2 certification."],
@@ -116,7 +116,7 @@ const copy = {
     governanceTag: "Evidencia para procurement",
     governanceTitle: <>Las afirmaciones son útiles<br /><em>sólo cuando tienen límites.</em></>,
     governanceBody: "Sealmetrics documenta arquitectura, medidas contractuales y subencargados sin presentar una certificación que la empresa no posee.",
-    governance: [["RGPD", "Diseñada para él (autoevaluación)", "Minimización, limitación de finalidad y DPA conforme al artículo 28."], ["ePrivacy", "Operación sin cookies", "La medición no requiere storage en el dispositivo del visitante."], ["Schrems II", "Ruta de visitante limpia", "El dato analítico de visitante permanece en Dublín, Irlanda."], ["DPA", "Incluido", "Medidas técnicas, organizativas y derechos de auditoría documentados."], ["TPSR", "Disponible", "Paquete estructurado para revisión técnica, de privacidad y seguridad."], ["Certificaciones", "No declaradas", "Sealmetrics no declara actualmente certificación ISO 27001 ni SOC 2."]],
+    governance: [["RGPD", "Diseñada para él (autoevaluación)", "Minimización, limitación de finalidad y DPA conforme al artículo 28."], ["ePrivacy", "Operación sin cookies", "La medición no requiere storage en el dispositivo del visitante."], ["Alojamiento UE", "Datos de analítica en Dublín", "Los datos de analítica se alojan y procesan solo en la UE (Dublín). Correos de servicio: Resend (EE. UU., con CCT)."], ["DPA", "Incluido", "Medidas técnicas, organizativas y derechos de auditoría documentados."], ["TPSR", "Disponible", "Paquete estructurado para revisión técnica, de privacidad y seguridad."], ["Certificaciones", "No declaradas", "Sealmetrics no declara actualmente certificación ISO 27001 ni SOC 2."]],
     documentsTag: "Revisa los documentos fuente",
     documentsTitle: <>Pasa de la afirmación web<br /><em>a la evidencia revisable.</em></>,
     documentsBody: "Usa el DPA para los controles contractuales, la política de privacidad para los tratamientos y el Trust Center para el perímetro general de garantía.",
