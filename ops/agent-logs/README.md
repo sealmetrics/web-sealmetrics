@@ -23,7 +23,7 @@ SQLite en /var/lib/smlogs/logs.db
   - Se descartan imágenes, JS, CSS y fuentes.
   - No hay log de acceso ni en Caddy ni en el receptor.
   - Lo de más de 400 días se borra cada hora.
-- **Clasificación:** cada petición lleva `agent` y `agent_kind` (`ai-training`, `ai-search`, `ai-user`, `search`, `seo`, `other-bot`, `human-or-unknown`) según el user agent. El user agent original se guarda, así que se puede reclasificar. Un user agent se falsifica fácil: para afirmar que una visita es de OpenAI o Anthropic, cruza `ip_net` con los rangos que publica cada proveedor.
+- **Clasificación:** cada petición lleva `agent` y `agent_kind` (`ai-training`, `ai-search`, `ai-user`, `search`, `link-preview`, `seo`, `other-bot`, `human-or-unknown`) según el user agent. El user agent original se guarda, así que se puede reclasificar. Un user agent se falsifica fácil: para afirmar que una visita es de OpenAI o Anthropic, cruza `ip_net` con los rangos que publica cada proveedor.
 
 ## Consultar
 

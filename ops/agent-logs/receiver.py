@@ -24,7 +24,7 @@ MAX_BODY = 20 * 1024 * 1024
 
 ASSET = re.compile(r"^/(_next|_vercel)/|\.(png|jpe?g|gif|webp|avif|svg|ico|css|js|mjs|map|woff2?|ttf|otf|mp4|webm|pdf)$", re.I)
 
-# (pattern, agent, kind). kind: ai-training | ai-search | ai-user | search | seo | other-bot
+# (pattern, agent, kind). kind: ai-training | ai-search | ai-user | search | link-preview | seo | other-bot
 AGENTS = [
     (r"GPTBot", "GPTBot", "ai-training"),
     (r"OAI-SearchBot", "OAI-SearchBot", "ai-search"),
@@ -51,6 +51,8 @@ AGENTS = [
     (r"YandexBot", "YandexBot", "search"),
     (r"Baiduspider", "Baiduspider", "search"),
     (r"DuckDuckBot", "DuckDuckBot", "search"),
+    (r"LinkupBot", "LinkupBot", "ai-search"),
+    (r"facebookexternalhit|meta-externalads|Twitterbot|LinkedInBot|Slackbot|WhatsApp|TelegramBot|Discordbot|redditbot", "link-preview", "link-preview"),
     (r"AhrefsBot", "AhrefsBot", "seo"),
     (r"SemrushBot", "SemrushBot", "seo"),
     (r"MJ12bot", "MJ12bot", "seo"),
