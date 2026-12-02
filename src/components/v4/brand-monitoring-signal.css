@@ -1264,3 +1264,7 @@
   color: var(--color-v5-acid);
   -webkit-text-fill-color: currentColor;
 }
+.sig-brand-page .sig-brand-hero-body { margin-top: 26px; }
+/* v5: a dark pill on paper carries no acid glow (the glow is the primary acid button's). */
+.sig-brand-page a.sig-brand-button,
+.sig-brand-page a.sig-brand-button:hover { box-shadow: none; }

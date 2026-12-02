@@ -219,3 +219,9 @@
   color: var(--color-v5-acid);
   -webkit-text-fill-color: currentColor;
 }
+
+/* v5: grouped panels get rounded corners; their inner hairlines stay. */
+.reality-proof-grid, .reality-benefit-grid, .reality-assistants {
+  border-radius: var(--radius-v5);
+  overflow: clip;
+}
