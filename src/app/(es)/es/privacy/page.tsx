@@ -54,7 +54,7 @@ export default function PrivacyPageEs() {
               <strong className="text-text-primary">
                 Última actualización:
               </strong>{" "}
-              2 de octubre de 2026 ·{" "}
+              2 de diciembre de 2026 ·{" "}
               <a href="/privacy/" className="underline">
                 English version
               </a>
@@ -97,6 +97,35 @@ export default function PrivacyPageEs() {
               <p className="mt-3">
                 No utilizamos cookies, píxeles de seguimiento ni herramientas de
                 analítica de terceros en sealmetrics.com.
+              </p>
+              <p className="mt-3">
+                <strong className="text-text-primary">
+                  Alojamiento y registros del servidor.
+                </strong>{" "}
+                Desde el 2 de diciembre de 2026, la web sealmetrics.com (no la
+                plataforma de analítica) está alojada en Vercel, Inc. (EE.UU.).
+                Para servir cada página y proteger el sitio frente a abusos,
+                Vercel trata los datos técnicos de cada petición: tu dirección
+                IP, la página solicitada, la página de origen, el agente de
+                usuario del navegador y la hora. Esta transferencia está
+                amparada en la certificación EU-US Data Privacy Framework de
+                Vercel y en Cláusulas Contractuales Estándar. Vercel nos envía
+                una copia de ese registro de peticiones, que recibimos en un
+                servidor propio en la UE (Hetzner Online GmbH, centro de datos
+                de Helsinki, Finlandia). Allí tu dirección IP se acorta al
+                llegar, antes de guardar nada, hasta dejar solo su red (se
+                elimina el último bloque de una dirección IPv4, o todo lo que
+                sigue a los primeros 48 bits de una IPv6); la dirección completa
+                nunca se escribe en disco. La dirección de la página se guarda
+                sin los valores de sus parámetros, de modo que los
+                identificadores de campaña o de clic en anuncios que lleve un
+                enlace no se almacenan. Las peticiones de imágenes, estilos,
+                scripts y fuentes se descartan. El resto de entradas las
+                conservamos un máximo de{" "}
+                <strong className="text-text-primary">400 días</strong> para
+                entender cómo leen nuestra web los buscadores y los asistentes
+                de IA y para detectar errores, y nunca las combinamos con los
+                envíos de formularios ni con los datos de analítica.
               </p>
               <p className="mt-3">
                 Ese mismo script propio de Sealmetrics se ejecuta también en el
@@ -242,7 +271,11 @@ export default function PrivacyPageEs() {
                 (art. 6.1.f). Para nuestro propio script de analítica en
                 sealmetrics.com y en el proceso de alta de my.sealmetrics.com:
                 nuestro interés legítimo en medir la audiencia de nuestro propio
-                sitio y la eficacia de nuestro marketing (art. 6.1.f). Para los datos de analítica en los sitios de los
+                sitio y la eficacia de nuestro marketing (art. 6.1.f). Para el
+                alojamiento de sealmetrics.com y su registro de peticiones:
+                nuestro interés legítimo en servir y proteger el sitio y en
+                entender cómo acceden a él los buscadores y los asistentes de IA
+                (art. 6.1.f). Para los datos de analítica en los sitios de los
                 Clientes: interés legítimo del Cliente en comprender el uso de
                 su sitio web (art. 6.1.f). En ambos casos el único dato
                 seudonimizado es el identificador de sesión, que rota cada día
@@ -279,7 +312,9 @@ export default function PrivacyPageEs() {
                 <a href="#estudios" className="underline">
                   apartado 10
                 </a>
-                .
+                . El alojamiento de la propia web sealmetrics.com, que no forma
+                parte de la plataforma de analítica, se describe en el apartado
+                2.
               </p>
             </div>
 
@@ -298,7 +333,10 @@ export default function PrivacyPageEs() {
                 línea con la guía de medición de audiencia de la AEPD (enero de
                 2024). Los informes horarios agregados se conservan 90 días. Los
                 envíos de formularios de sealmetrics.com se conservan 24 meses,
-                salvo que solicites su eliminación antes.
+                salvo que solicites su eliminación antes. El registro de
+                peticiones de sealmetrics.com descrito en el apartado 2, con las
+                direcciones IP ya acortadas, se conserva 400 días y después se
+                elimina automáticamente.
               </p>
             </div>
 
