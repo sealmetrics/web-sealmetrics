@@ -46,7 +46,7 @@ export default function PrivacyPage() {
 
         <div className="prose-sm space-y-8 text-[0.95rem] leading-[1.75] text-text-secondary">
           <p>
-            <strong className="text-text-primary">Last updated:</strong> October
+            <strong className="text-text-primary">Last updated:</strong> December
             2, 2026 ·{" "}
             <a href="/es/privacy/" className="underline">
               Versión en español
@@ -90,6 +90,32 @@ export default function PrivacyPage() {
             <p className="mt-3">
               We do not use cookies, tracking pixels, or third-party analytics
               tools on sealmetrics.com.
+            </p>
+            <p className="mt-3">
+              <strong className="text-text-primary">
+                Hosting and server logs.
+              </strong>{" "}
+              Since 2 December 2026 the sealmetrics.com website (not the
+              analytics platform) is hosted by Vercel, Inc. (USA). To deliver
+              each page and protect the site against abuse, Vercel processes
+              the technical data of every request: your IP address, the page
+              requested, the referrer, the browser user agent and the time.
+              This transfer is covered by Vercel&rsquo;s EU-US Data Privacy
+              Framework certification and by Standard Contractual Clauses.
+              Vercel sends us a copy of that request log, which we receive on
+              our own server in the EU (Hetzner Online GmbH, data centre in
+              Helsinki, Finland). There your IP address is shortened on
+              arrival, before anything is stored, to its network (the last
+              block of an IPv4 address, or everything after the first 48 bits
+              of an IPv6 address, is removed); the full address is never
+              written to disk. The page address is kept without the values of
+              its parameters, so campaign or ad click identifiers in a link are
+              not stored. Requests for images, styles, scripts and fonts are
+              discarded. We keep the remaining entries for up to{" "}
+              <strong className="text-text-primary">400 days</strong> to
+              understand how search engines and AI assistants read our site and
+              to detect errors, and we never combine them with form submissions
+              or with analytics data.
             </p>
             <p className="mt-3">
               The same first-party Sealmetrics script also runs on the sign-up
@@ -229,7 +255,11 @@ export default function PrivacyPage() {
               6(1)(f)). For our own analytics script on sealmetrics.com and on
               the my.sealmetrics.com sign-up flow: our legitimate interest in
               measuring the audience of our own site and the effectiveness of
-              our marketing (Article 6(1)(f)). For analytics data on Client
+              our marketing (Article 6(1)(f)). For the hosting of
+              sealmetrics.com and its request log: our legitimate interest in
+              delivering and securing the site and in understanding how search
+              engines and AI assistants access it (Article 6(1)(f)). For
+              analytics data on Client
               websites: legitimate interest of the Client in understanding
               website usage (Article 6(1)(f)). In both cases the only
               pseudonymised data is the session identifier, which rotates daily
@@ -254,6 +284,8 @@ export default function PrivacyPage() {
               <a href="/dpa/" className="underline">DPA</a>. The AI brand
               monitoring report requested on sealmetrics.com has its own
               recipients, listed in <a href="#brand-report" className="underline">section 9</a>, and so do the downloadable sector studies, in <a href="#sector-studies" className="underline">section 10</a>.
+              The hosting of the sealmetrics.com website itself, which is not
+              part of the analytics platform, is described in section 2.
             </p>
           </div>
 
@@ -271,7 +303,10 @@ export default function PrivacyPage() {
               automatically via database TTL), in line with the AEPD audience
               measurement guidance (January 2024). Aggregated hourly reports are
               retained for 90 days. Form submissions on sealmetrics.com are
-              retained for 24 months unless you request earlier deletion.
+              retained for 24 months unless you request earlier deletion. The
+              sealmetrics.com request log described in section 2, with IP
+              addresses already shortened, is retained for 400 days and then
+              deleted automatically.
             </p>
           </div>
 
