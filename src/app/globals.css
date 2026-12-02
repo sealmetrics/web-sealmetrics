@@ -141,9 +141,9 @@
   --color-dark-text-tertiary: #6B6B5E;
 
   /* Fonts — Onest primary, JetBrains Mono data */
-  --font-sans: "Onest", "Helvetica Neue", Arial, sans-serif;
-  --font-serif: "Onest", "Helvetica Neue", Arial, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif; /* sans only: no serif in v5 */
+  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
 
   /* Aliases for the names the v4 Signal CSS actually references — 113 uses of
      --font-jetbrains-mono and 11 of --font-onest across src/components/v4.

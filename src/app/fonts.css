@@ -194,6 +194,9 @@
 /* Unlayered on purpose, as next/font's class was: the @theme values in globals.css
    live in a cascade layer and must lose to these. */
 html {
-  --font-sans: "Onest", "Onest Fallback";
-  --font-mono: "JetBrains Mono", "JetBrains Mono Fallback";
+  /* Redesign (v5), phase 1: the whole site switches to Geist. The Onest and
+     JetBrains Mono faces above stay declared but are no longer referenced, so
+     browsers never download them; they are removed at launch. */
+  --font-sans: "Geist", "Geist Fallback";
+  --font-mono: "Geist Mono", "Geist Mono Fallback";
 }

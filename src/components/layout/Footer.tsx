@@ -91,16 +91,16 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
   const demoAccessHref = locale === "es" ? "/es/demo-access" : "/demo-access";
 
   return (
-    <footer className="bg-signal-ink border-t border-signal-ink pt-12 pb-8">
+    <footer className="bg-v5-night border-t border-v5-line-dark pt-16 pb-10" data-shell="v5">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-        <div className="mb-12 pb-10 border-b border-warm-800 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+        <div className="mb-12 pb-10 border-b border-v5-line-dark flex flex-col md:flex-row md:items-center md:justify-between gap-5">
           <div>
-            <p className="text-[0.95rem] font-semibold text-warm-white tracking-[-0.01em]">
+            <p className="text-[1.05rem] font-semibold text-white tracking-[-0.02em]">
               {locale === "es"
                 ? "¿Listo para ver el tráfico que el consentimiento te esconde?"
                 : "Ready to see the traffic consent hides from you?"}
             </p>
-            <p className="text-[0.78rem] text-warm-300 mt-1">
+            <p className="text-[0.85rem] text-v5-muted-dark mt-1">
               {locale === "es"
                 ? "30 minutos con el founder, sobre tu propia web · sin compromiso"
                 : "30 minutes with the founder, on your own site · no commitment"}
@@ -109,13 +109,13 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 md:gap-5 self-start md:self-auto">
             <Link
               href={demoHref}
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 text-[0.9rem] font-semibold text-signal-ink bg-acid border border-acid no-underline hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[3px_3px_0_#FFFDF7] transition-all"
+              className="inline-flex items-center justify-center gap-2 h-[46px] px-5 rounded-v5-pill text-[0.95rem] font-medium text-black bg-v5-acid shadow-v5-acid no-underline hover:-translate-y-px transition-transform"
             >
               {locale === "es" ? "Reserva una demo" : "Book a demo"} <span aria-hidden>→</span>
             </Link>
             <Link
               href={demoAccessHref}
-              className="text-[0.85rem] text-warm-300 no-underline border-b border-warm-800 pb-0.5 hover:text-warm-white transition-colors"
+              className="text-[0.85rem] text-v5-muted-dark no-underline border-b border-v5-line-dark-2 pb-0.5 hover:text-white transition-colors"
             >
               {locale === "es"
                 ? "o explora la cuenta demo por tu cuenta"
@@ -134,13 +134,13 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
                 className="h-7 w-auto"
               />
             </Link>
-            <p className="text-[0.85rem] leading-relaxed text-warm-300 max-w-[280px]">
+            <p className="text-[0.85rem] leading-relaxed text-v5-muted-dark max-w-[280px]">
               {t.tagline}
             </p>
           </div>
           {footerColumns.map((col) => (
             <div key={col.title}>
-              <h3 className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-warm-300 mb-4">
+              <h3 className="font-v5-mono text-[0.75rem] font-medium uppercase tracking-[0.06em] text-white mb-4">
                 {col.title}
               </h3>
               <nav aria-label={col.title} className="flex flex-col">
@@ -148,7 +148,7 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className="text-[0.85rem] text-warm-300 no-underline py-1 hover:text-warm-white transition-colors"
+                    className="text-[0.875rem] text-v5-muted-dark no-underline py-1 hover:text-white transition-colors"
                   >
                     {link.label}
                   </Link>
@@ -157,7 +157,7 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
             </div>
           ))}
         </div>
-        <div className="pt-8 border-t border-warm-800 flex flex-col md:flex-row justify-between text-[0.8rem] text-warm-300 gap-2">
+        <div className="pt-8 border-t border-v5-line-dark flex flex-col md:flex-row justify-between text-[0.8rem] text-v5-muted-dark gap-2">
           <span>&copy; {new Date().getFullYear()} {t.copyright}</span>
           <span>{t.hosted}</span>
         </div>
