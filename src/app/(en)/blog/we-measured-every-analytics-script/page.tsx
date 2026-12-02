@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "We Measured Every Analytics Script. Here Is What We Found.",
@@ -38,11 +39,11 @@ export default function MeasuredScriptsPage() {
   const dates = postDates("we-measured-every-analytics-script");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "We Measured Every Analytics Script" }]} />
       <JsonLd data={articleSchema({ headline: "We Measured Every Analytics Script. Here Is What We Found.", description: "We downloaded major analytics scripts from production CDNs and measured their real size.", ...dates, url: "/blog/we-measured-every-analytics-script", category: "Performance", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "We Measured Every Analytics Script", url: "/blog/we-measured-every-analytics-script" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -60,7 +61,7 @@ export default function MeasuredScriptsPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -119,7 +120,7 @@ export default function MeasuredScriptsPage() {
               <tbody>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 font-medium text-text-primary">Sealmetrics</td>
-                  <td className="py-2.5 text-right font-mono text-green-muted">1.1 KB</td>
+                  <td className="py-2.5 text-right font-mono text-[#267A5E]">1.1 KB</td>
                   <td className="py-2.5 text-right font-mono text-text-tertiary">1.9 KB</td>
                 </tr>
                 <tr className="border-b border-warm-100">
@@ -175,71 +176,71 @@ export default function MeasuredScriptsPage() {
           <div className="my-8 space-y-1.5" aria-label="Script size comparison chart">
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '0.6%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '0.6%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-primary w-[65px] shrink-0 text-right">1.1 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '0.8%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '0.8%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">1.3 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '1.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '1.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">2.0 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '2.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '2.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">3.8 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '15.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '15.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">26.2 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '19.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '19.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">32.6 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Matomo</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '27.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '27.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">46.2 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '44.8%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '44.8%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">76.2 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Google Analytics 4</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '85.6%', minWidth: '4px', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '85.6%', minWidth: '4px', backgroundColor: 'var(--color-red-alert)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-red-alert w-[65px] shrink-0 text-right">145.6 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe Analytics</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '100.0%', minWidth: '4px', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '100.0%', minWidth: '4px', backgroundColor: 'var(--color-red-alert)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-red-alert w-[65px] shrink-0 text-right">~170 KB</span>
             </div>
@@ -371,6 +372,6 @@ export default function MeasuredScriptsPage() {
       </div>
         <RelatedReading currentSlug="we-measured-every-analytics-script" />
     </article>
-    </>
+    </V5Page>
   );
 }

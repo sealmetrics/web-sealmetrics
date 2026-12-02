@@ -6,6 +6,7 @@ import { definedTermSchema, breadcrumbSchema } from "@/lib/schema";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "¿Qué es la atribución de ingresos? — Glosario Sealmetrics",
@@ -35,18 +36,18 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Atribución de ingresos" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Atribución de ingresos", description: "Asignación de cada conversión a la fuente de tráfico que la generó.", url: "/es/glossary/revenue-attribution", related: [{ name: "Modelo de atribución", url: "/glossary/attribution-model" }, { name: "Atribución multi-touch", url: "/es/glossary/multi-touch-attribution" }, { name: "Tracking de eventos", url: "/glossary/event-tracking" }, { name: "Analítica sin cookies", url: "/es/glossary/cookieless-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Atribución de ingresos", url: "/es/glossary/revenue-attribution" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Atribución de ingresos</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               La asignación de cada conversión — pedido, reserva, lead — a la fuente de tráfico que la generó. Sealmetrics implementa atribución last-click sin huecos de consentimiento: la conversión se asigna a la fuente de la sesión en la que ocurre; los totales se acumulan por canal.
             </p>
@@ -88,6 +89,6 @@ export default function Page() {
         </div>
       </div>
     </article>
-    </>
+    </V5Page>
   );
 }

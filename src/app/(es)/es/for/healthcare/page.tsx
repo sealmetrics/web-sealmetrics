@@ -7,6 +7,7 @@ import { HEALTHCARE_MODIFIED, HEALTHCARE_PUBLISHED_ES, healthcareEs as content }
 import "@/components/v4/problem-landing-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const URL = "/es/for/healthcare";
 const TITLE = "Analítica para salud sin identificadores — Sealmetrics";
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
 
 export default function HealthcarePageEs() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "Por equipo", url: "/es/for" }, { name: "Salud", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
@@ -60,6 +61,6 @@ export default function HealthcarePageEs() {
       <JsonLd data={faqPageSchema(content.faq, URL)} />
       <JsonLd data={howToSchema({ name: content.method.howToName, description: content.method.howToDescription, url: URL, steps: content.method.steps })} />
       <ProblemLandingSignal content={content} />
-    </>
+    </V5Page>
   );
 }

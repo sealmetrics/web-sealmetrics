@@ -8,6 +8,7 @@ import { collectionPageSchema, breadcrumbSchema, itemListSchema } from "@/lib/sc
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Glosario de analítica — Sealmetrics",
@@ -42,7 +43,7 @@ const categories = [...new Set(glossaryTerms.map((t) => t.category))];
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glosario" }]} locale="es" />
       <JsonLd data={collectionPageSchema({ name: "Glosario de analítica", description: "Definiciones claras de términos de analítica web.", url: "/es/glossary" })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }])} />
@@ -78,7 +79,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-warm-100">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           {categories.map((category) => (
             <div key={category} className="mb-16 last:mb-0">
@@ -96,12 +97,12 @@ export default function Page() {
                     <Link
                       key={term.slug}
                       href={glossaryHref(term.slug, "es")}
-                      className="block p-5 bg-white border border-warm-100 rounded-xl no-underline group transition-all hover:border-warm-200 hover:-translate-y-0.5"
+                      className="block p-5 bg-v5-paper-white border border-warm-100 rounded-v5-lg no-underline group transition-all hover:border-warm-200 hover:-translate-y-0.5"
                     >
                       {body}
                     </Link>
                   ) : (
-                    <div key={term.slug} className="block p-5 bg-warm-white border border-warm-100 rounded-xl group">
+                    <div key={term.slug} className="block p-5 bg-warm-white border border-warm-100 rounded-v5-lg group">
                       {body}
                     </div>
                   );
@@ -119,6 +120,6 @@ export default function Page() {
         ledeEn="30 min walkthrough."
         ledeEs="30 min sobre tu web. Corremos Sealmetrics junto a GA4 y te mostramos el gap — en directo."
       />
-    </>
+    </V5Page>
   );
 }

@@ -7,6 +7,7 @@ import { GDPR_ANALYTICS_MODIFIED, GDPR_ANALYTICS_PUBLISHED, gdprAnalyticsEn as c
 import "@/components/v4/problem-landing-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const URL = "/gdpr-analytics";
 const TITLE = "GDPR Analytics Without Cookies: Evidence for Your DPO";
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
 
 export default function GdprAnalyticsHub() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "GDPR analytics", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
@@ -68,6 +69,6 @@ export default function GdprAnalyticsHub() {
       <JsonLd data={faqPageSchema(content.faq, URL)} />
       <JsonLd data={howToSchema({ name: content.method.howToName, description: content.method.howToDescription, url: URL, steps: content.method.steps })} />
       <ProblemLandingSignal content={content} />
-    </>
+    </V5Page>
   );
 }

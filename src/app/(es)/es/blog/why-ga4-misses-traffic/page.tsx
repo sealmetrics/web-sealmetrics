@@ -7,6 +7,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 const TITLE = "Por qué GA4 no ve parte de tu tráfico";
 
@@ -43,11 +44,11 @@ export default function WhyGA4MissesTrafficPageEs() {
   const dates = postDates("why-ga4-misses-traffic", "es");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: TITLE }]} locale="es" />
       <JsonLd data={articleSchema({ headline: TITLE, description: "El rechazo de cookies, los bloqueadores y las restricciones del navegador esconden a GA4 parte de tu tráfico. Cuánto depende de la tienda y del canal; un caso medido enseña la forma del hueco.", ...dates, url: "/es/blog/why-ga4-misses-traffic", category: "Calidad del dato", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: TITLE, url: "/es/blog/why-ga4-misses-traffic" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -66,7 +67,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Conclusiones clave
           </h2>
@@ -233,7 +234,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             es lo que salió.
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] my-8">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 my-8">
             <p className="text-[0.85rem] font-medium text-text-primary mb-4 uppercase tracking-[0.06em]">
               Incapto: GA4 junto a Sealmetrics
             </p>
@@ -412,6 +413,6 @@ export default function WhyGA4MissesTrafficPageEs() {
         </div>
       </div>
     </article>
-    </>
+    </V5Page>
   );
 }

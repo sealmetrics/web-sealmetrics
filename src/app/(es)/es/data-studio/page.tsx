@@ -7,6 +7,7 @@ import { DATA_STUDIO_PUBLISHED, dataStudioEs as content } from "@/lib/content/pr
 import "@/components/v4/problem-landing-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const URL = "/es/data-studio";
 const TITLE = "Informe y conector para Data Studio — Sealmetrics";
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
 
 export default function DataStudioPageEs() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "Integraciones", url: "/es/integrations" }, { name: "Data Studio", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
@@ -60,6 +61,6 @@ export default function DataStudioPageEs() {
       <JsonLd data={faqPageSchema(content.faq, URL)} />
       <JsonLd data={howToSchema({ name: content.method.howToName, description: content.method.howToDescription, url: URL, steps: content.method.steps })} />
       <ProblemLandingSignal content={content} />
-    </>
+    </V5Page>
   );
 }

@@ -7,6 +7,7 @@ import { QuickAnswer } from "@/components/ui/QuickAnswer";
 import { definedTermSchema, breadcrumbSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "What Is Last-Click Attribution? — Sealmetrics Glossary",
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
 
 export default function LastClickAttributionPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Last-Click Attribution" }]} />
       <JsonLd
         data={definedTermSchema({
@@ -50,14 +51,14 @@ export default function LastClickAttributionPage() {
         })}
       />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Last-Click Attribution", url: "/glossary/last-click-attribution" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Last-Click Attribution</h1>
           </header>
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+            <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
               <p className="text-[1rem] text-text-primary font-medium">
                 An attribution model where 100% of the conversion credit goes to the final marketing touchpoint observed before the conversion event. Simple, deterministic, and the foundation of channel-level reporting.
               </p>
@@ -94,6 +95,6 @@ export default function LastClickAttributionPage() {
           </div>
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

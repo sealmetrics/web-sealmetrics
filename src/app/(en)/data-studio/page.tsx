@@ -7,6 +7,7 @@ import { DATA_STUDIO_PUBLISHED, dataStudioEn as content } from "@/lib/content/pr
 import "@/components/v4/problem-landing-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 // Was a redirect stub to the one-click report until 15 Sep 2026. The short link
 // is still used in emails and docs, so the page's primary CTA is that same URL
@@ -46,7 +47,7 @@ export const metadata: Metadata = {
 
 export default function DataStudioPage() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "Integrations", url: "/integrations" }, { name: "Data Studio", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
@@ -63,6 +64,6 @@ export default function DataStudioPage() {
       <JsonLd data={faqPageSchema(content.faq, URL)} />
       <JsonLd data={howToSchema({ name: content.method.howToName, description: content.method.howToDescription, url: URL, steps: content.method.steps })} />
       <ProblemLandingSignal content={content} />
-    </>
+    </V5Page>
   );
 }

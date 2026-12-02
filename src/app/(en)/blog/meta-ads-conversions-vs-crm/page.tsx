@@ -10,6 +10,7 @@ import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema 
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 /**
  * Phase 4 of CONTENT-PLAN-PROBLEM-POSITIONING.md, post 3: problems B and C,
@@ -111,7 +112,7 @@ export default function MetaAdsConversionsVsCrmPage() {
   const dates = postDates(SLUG);
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Meta Ads conversions vs CRM" }]} />
       <JsonLd
         data={articleSchema({
@@ -127,7 +128,7 @@ export default function MetaAdsConversionsVsCrmPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -147,7 +148,7 @@ export default function MetaAdsConversionsVsCrmPage() {
             conversions measured on your site from Meta traffic, without consent loss.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Meta credits conversions to its own ads within each ad set&apos;s attribution setting, which can include views and engagement as well as clicks, and fills what it cannot observe with modelling.</li>
@@ -340,6 +341,6 @@ export default function MetaAdsConversionsVsCrmPage() {
           <FaqSection items={FAQ} heading="Questions about Meta Ads and CRM numbers" />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

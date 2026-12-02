@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "We Added 9 Analytics Tools to One Page. Lighthouse Scores.",
@@ -39,11 +40,11 @@ export default function LighthouseScoresPage() {
   const dates = postDates("analytics-tools-lighthouse-scores");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Analytics Tools Lighthouse Scores" }]} />
       <JsonLd data={articleSchema({ headline: "We Added 9 Analytics Tools to the Same Page. Here Are the Lighthouse Scores.", description: "We installed 9 analytics scripts on the same baseline page and ran Google Lighthouse 5 times each. The performance impact ranges from zero to devastating.", ...dates, url: "/blog/analytics-tools-lighthouse-scores", category: "Performance", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Analytics Tools Lighthouse Scores", url: "/blog/analytics-tools-lighthouse-scores" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -146,11 +147,11 @@ export default function LighthouseScoresPage() {
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 font-medium text-text-primary">Sealmetrics</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-green-muted">100</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-green-muted">0</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-green-muted">0</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-green-muted">625</td>
-                  <td className="py-2.5 pl-3 text-right font-mono text-green-muted">0</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">100</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">0</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">0</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">625</td>
+                  <td className="py-2.5 pl-3 text-right font-mono text-[#267A5E]">0</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Plausible</td>
@@ -224,71 +225,71 @@ export default function LighthouseScoresPage() {
           <div className="my-8 space-y-1.5" aria-label="Lighthouse score comparison chart">
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-tertiary italic w-[110px] shrink-0 text-right">Baseline</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '100%', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '100%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">100</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '100%', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '100%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-green-muted w-[32px] shrink-0 text-right">100</span>
+              <span className="text-[0.75rem] font-mono text-[#267A5E] w-[32px] shrink-0 text-right">100</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '99%', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '99%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">99</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '99%', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '99%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">99</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '98%', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '98%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">98</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '94%', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '94%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">94</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '93%', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '93%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">93</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '92%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '92%', backgroundColor: 'var(--color-red-alert)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-red-alert w-[32px] shrink-0 text-right">92</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '91%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '91%', backgroundColor: 'var(--color-red-alert)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-red-alert w-[32px] shrink-0 text-right">91</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '88%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '88%', backgroundColor: 'var(--color-red-alert)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-red-alert w-[32px] shrink-0 text-right">88</span>
             </div>
@@ -527,6 +528,6 @@ export default function LighthouseScoresPage() {
         </div>
       </div>
     </article>
-    </>
+    </V5Page>
   );
 }

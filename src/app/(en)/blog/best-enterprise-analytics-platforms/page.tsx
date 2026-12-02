@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema, itemListSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "8 Best Enterprise Analytics Platforms in 2026",
@@ -129,7 +130,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
   const dates = postDates("best-enterprise-analytics-platforms");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs
         items={[
           { label: "Blog", href: "/blog" },
@@ -169,7 +170,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
           })),
         })}
       />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -185,7 +186,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
             />
           </header>
 
-          <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Key Takeaways
             </h2>
@@ -803,6 +804,6 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
         </div>
           <RelatedReading currentSlug="best-enterprise-analytics-platforms" />
       </article>
-    </>
+    </V5Page>
   );
 }

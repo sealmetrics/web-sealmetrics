@@ -7,6 +7,7 @@ import { MAGENTO_PUBLISHED, magentoEs as content } from "@/lib/content/problem-l
 import "@/components/v4/problem-landing-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const URL = "/es/platforms/magento";
 const TITLE = "Analítica para Magento sin cookies — Sealmetrics";
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
 
 export default function MagentoPlatformPageEs() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "Plataformas", url: "/es/platforms" }, { name: "Magento", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
@@ -61,6 +62,6 @@ export default function MagentoPlatformPageEs() {
       <JsonLd data={howToSchema({ name: content.method.howToName, description: content.method.howToDescription, url: URL, steps: content.method.steps })} />
       {content.proof.quote && <JsonLd data={quotationSchema({ text: content.proof.quote.text, spokenBy: content.proof.quote.person, spokenByRole: content.proof.quote.role, url: URL })} />}
       <ProblemLandingSignal content={content} />
-    </>
+    </V5Page>
   );
 }

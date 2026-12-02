@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "What Is Data Loss in Analytics? Causes, Impact, Solutions",
@@ -38,11 +39,11 @@ export default function WhatIsDataLossInAnalyticsPage() {
   const dates = postDates("what-is-data-loss-in-analytics");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "What Is Data Loss in Analytics?" }]} />
       <JsonLd data={articleSchema({ headline: "What Is Data Loss in Analytics? Causes, Impact, and Solutions", description: "The 4 causes of analytics data loss and how to eliminate them.", ...dates, url: "/blog/what-is-data-loss-in-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "What Is Data Loss in Analytics?", url: "/blog/what-is-data-loss-in-analytics" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -60,7 +61,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -224,7 +225,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             Sealmetrics side by side on its Shopify store.
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] my-6">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 my-6">
             <div className="space-y-4">
               {[
                 { stage: "Visits GA4 did not record", value: "29%", color: "text-red-alert" },
@@ -412,6 +413,6 @@ export default function WhatIsDataLossInAnalyticsPage() {
       </div>
         <RelatedReading currentSlug="what-is-data-loss-in-analytics" />
     </article>
-    </>
+    </V5Page>
   );
 }

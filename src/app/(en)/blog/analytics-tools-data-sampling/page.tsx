@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Data Sampling Thresholds Compared: 10 Analytics Tools",
@@ -38,11 +39,11 @@ export default function DataSamplingComparedPage() {
   const dates = postDates("analytics-tools-data-sampling");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Data Sampling Thresholds Compared" }]} />
       <JsonLd data={articleSchema({ headline: "When Your Analytics Starts Guessing: Data Sampling Thresholds Compared", description: "We reviewed sampling thresholds for GA4, Adobe Analytics, Piwik PRO, Mixpanel, PostHog, and more. Here is when each tool starts guessing your data.", ...dates, url: "/blog/analytics-tools-data-sampling", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Data Sampling Thresholds Compared", url: "/blog/analytics-tools-data-sampling" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -60,7 +61,7 @@ export default function DataSamplingComparedPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -129,28 +130,28 @@ export default function DataSamplingComparedPage() {
               <tbody>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 font-medium text-text-primary">Sealmetrics</td>
-                  <td className="py-2.5 pr-4 font-mono text-green-muted">Never</td>
+                  <td className="py-2.5 pr-4 font-mono text-[#267A5E]">Never</td>
                   <td className="py-2.5 pr-4 text-text-tertiary">&mdash;</td>
                   <td className="py-2.5 pr-4 text-center text-text-tertiary">&mdash;</td>
                   <td className="py-2.5 text-text-body">No sampling by design</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Plausible</td>
-                  <td className="py-2.5 pr-4 font-mono text-green-muted">Never</td>
+                  <td className="py-2.5 pr-4 font-mono text-[#267A5E]">Never</td>
                   <td className="py-2.5 pr-4 text-text-tertiary">&mdash;</td>
                   <td className="py-2.5 pr-4 text-center text-text-tertiary">&mdash;</td>
                   <td className="py-2.5 text-text-body">No sampling</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Fathom</td>
-                  <td className="py-2.5 pr-4 font-mono text-green-muted">Never</td>
+                  <td className="py-2.5 pr-4 font-mono text-[#267A5E]">Never</td>
                   <td className="py-2.5 pr-4 text-text-tertiary">&mdash;</td>
                   <td className="py-2.5 pr-4 text-center text-text-tertiary">&mdash;</td>
                   <td className="py-2.5 text-text-body">No sampling</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Simple Analytics</td>
-                  <td className="py-2.5 pr-4 font-mono text-green-muted">Never</td>
+                  <td className="py-2.5 pr-4 font-mono text-[#267A5E]">Never</td>
                   <td className="py-2.5 pr-4 text-text-tertiary">&mdash;</td>
                   <td className="py-2.5 pr-4 text-center text-text-tertiary">&mdash;</td>
                   <td className="py-2.5 text-text-body">No sampling</td>
@@ -414,6 +415,6 @@ export default function DataSamplingComparedPage() {
       </div>
         <RelatedReading currentSlug="analytics-tools-data-sampling" />
     </article>
-    </>
+    </V5Page>
   );
 }

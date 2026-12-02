@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "What Is Cookieless Tracking? A Complete Guide for 2026",
@@ -38,11 +39,11 @@ export default function WhatIsCookielessTrackingPage() {
   const dates = postDates("what-is-cookieless-tracking");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "What Is Cookieless Tracking?" }]} />
       <JsonLd data={articleSchema({ headline: "What Is Cookieless Tracking? A Complete Guide for 2026", description: "How cookieless tracking works and why it does not depend on consent.", ...dates, url: "/blog/what-is-cookieless-tracking", category: "Technology", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "What Is Cookieless Tracking?", url: "/blog/what-is-cookieless-tracking" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -60,7 +61,7 @@ export default function WhatIsCookielessTrackingPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -189,7 +190,7 @@ export default function WhatIsCookielessTrackingPage() {
                   <th className="text-left py-3 px-6 text-text-secondary font-medium">
                     Cookie-based tracking
                   </th>
-                  <th className="text-left py-3 pl-6 text-green-muted font-medium">
+                  <th className="text-left py-3 pl-6 text-[#267A5E] font-medium">
                     Cookieless tracking
                   </th>
                 </tr>
@@ -411,6 +412,6 @@ export default function WhatIsCookielessTrackingPage() {
       </div>
         <RelatedReading currentSlug="what-is-cookieless-tracking" />
     </article>
-    </>
+    </V5Page>
   );
 }

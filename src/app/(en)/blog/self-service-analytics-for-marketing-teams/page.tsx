@@ -8,6 +8,7 @@ import { articleSchema, breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const URL = "/blog/self-service-analytics-for-marketing-teams";
 
@@ -150,7 +151,7 @@ export default function Page() {
   const dates = postDates("self-service-analytics-for-marketing-teams");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs
         items={[{ label: "Blog", href: "/blog" }, { label: "Self-Service Analytics for Marketing Teams" }]}
       />
@@ -173,7 +174,7 @@ export default function Page() {
       />
       <JsonLd data={faqPageSchema(FAQ, URL)} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -195,7 +196,7 @@ export default function Page() {
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
             {/* ── Answer-first summary ── */}
-            <div className="rounded-[16px] border border-warm-100 bg-warm-white p-7 not-prose">
+            <div className="rounded-v5-lg border border-warm-100 bg-warm-white p-7 not-prose">
               <p className="text-[1rem] leading-[1.75] text-text-body">
                 Self-service analytics means a marketing team gets a correct answer to a business
                 question without opening a ticket for the data team. At Sealmetrics it works in
@@ -254,7 +255,7 @@ export default function Page() {
             </p>
             <p>
               Single definition is the second condition. If three tables in a warehouse each hold a
-              column called <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">revenue</code>,
+              column called <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">revenue</code>,
               an agent will pick one. It will not tell you it guessed. Sealmetrics ships one
               canonical definition per business concept, so &ldquo;conversions&rdquo; resolves to the
               same number in the dashboard, in the API, in BigQuery and in the agent&apos;s answer.
@@ -304,11 +305,11 @@ export default function Page() {
             <p>
               Sealmetrics removes the search space instead of trying to teach the model to navigate
               it. The agent does not write SQL. It calls named functions:{" "}
-              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_top_channels</code>,{" "}
-              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_funnel</code>,{" "}
-              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_conversions</code>,{" "}
-              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_campaigns</code>,{" "}
-              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_bot_stats</code>.
+              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_top_channels</code>,{" "}
+              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_funnel</code>,{" "}
+              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_conversions</code>,{" "}
+              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_campaigns</code>,{" "}
+              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_bot_stats</code>.
               Each function maps one business concept to one canonical metric. There is no second
               revenue column to guess between. The full architecture behind that constraint — and
               why it has four layers rather than one — is covered in{" "}
@@ -425,7 +426,7 @@ export default function Page() {
             <p>
               Two more constraints hold regardless of tier. The MCP server runs locally and stores
               no analytics data on the machine, authenticating over an{" "}
-              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">X-API-Key</code>{" "}
+              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">X-API-Key</code>{" "}
               header the customer generates from their own dashboard. And the data underneath was
               never personal data to begin with — Sealmetrics is consentless by architecture,{" "}
               <Link
@@ -504,13 +505,13 @@ export default function Page() {
             <p>
               Start with one property and the free tier. Provision it through Claude or Codex, let
               the agent generate the pixel, verify the setup with{" "}
-              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">verify_setup</code>,
+              <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">verify_setup</code>,
               and ask the three questions your team asks most often. Compare the answers to what your
               current stack reports. The gap between the two numbers is the size of the problem.
             </p>
 
             {/* ── CTA: dark slab ── */}
-            <div className="relative rounded-[20px] bg-ink text-warm-50 overflow-hidden my-10 not-prose">
+            <div className="relative rounded-v5-lg bg-ink text-warm-50 overflow-hidden my-10 not-prose">
               <div
                 className="absolute inset-0 opacity-[0.30] pointer-events-none"
                 style={{
@@ -530,13 +531,13 @@ export default function Page() {
                 <div className="flex flex-wrap gap-3">
                   <Link
                     href="/pricing"
-                    className="inline-flex items-center rounded-[4px] bg-warm-50 text-ink px-5 py-2.5 text-[0.85rem] font-medium no-underline hover:bg-white transition-colors"
+                    className="inline-flex items-center rounded-v5 bg-warm-50 text-ink px-5 py-2.5 text-[0.85rem] font-medium no-underline hover:bg-v5-paper-white transition-colors"
                   >
                     See Plans and Private AI Tiers
                   </Link>
                   <Link
                     href="/data-loss-calculator"
-                    className="inline-flex items-center rounded-[4px] border border-warm-50/25 px-5 py-2.5 text-[0.85rem] font-medium text-warm-50 no-underline hover:border-warm-50/60 transition-colors"
+                    className="inline-flex items-center rounded-v5 border border-warm-50/25 px-5 py-2.5 text-[0.85rem] font-medium text-warm-50 no-underline hover:border-warm-50/60 transition-colors"
                   >
                     Calculate Your Data Loss
                   </Link>
@@ -631,6 +632,6 @@ export default function Page() {
           </section>
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

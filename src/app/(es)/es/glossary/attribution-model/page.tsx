@@ -8,6 +8,7 @@ import { glossaryHref } from "@/lib/content/glossary-es";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "¿Qué es un modelo de atribución? — Glosario",
@@ -36,18 +37,18 @@ export const metadata: Metadata = {
 
 export default function AttributionModelEsPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Modelo de atribución" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Modelo de atribución", description: "Reglas que determinan cómo se reparte el crédito de una conversión entre los puntos de contacto de un recorrido.", url: "/es/glossary/attribution-model", related: [{ name: "Atribución multi-touch", url: glossaryHref("multi-touch-attribution", "es") }, { name: "Atribución de ingresos", url: glossaryHref("revenue-attribution", "es") }, { name: "Tracking de eventos", url: glossaryHref("event-tracking", "es") }, { name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Modelo de atribución", url: "/es/glossary/attribution-model" }], "es")} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es un modelo de atribución?</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Conjunto de reglas que determina cómo se reparte el crédito de una conversión entre los puntos de contacto de un recorrido. Los modelos habituales son first-touch, last-touch, lineal, time-decay y data-driven.
             </p>
@@ -86,6 +87,6 @@ export default function AttributionModelEsPage() {
         </div>
       </div>
     </article>
-    </>
+    </V5Page>
   );
 }

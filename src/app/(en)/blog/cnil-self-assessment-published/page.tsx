@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "We Published Our CNIL Self-Assessment",
@@ -38,11 +39,11 @@ export default function CnilAssessmentPage() {
   const dates = postDates("cnil-self-assessment-published");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "CNIL Self-Assessment Published" }]} />
       <JsonLd data={articleSchema({ headline: "We Published Our CNIL Self-Assessment", description: "Sealmetrics meets all 14 CNIL technical criteria for consent-exempt analytics.", ...dates, url: "/blog/cnil-self-assessment-published", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "CNIL Self-Assessment Published", url: "/blog/cnil-self-assessment-published" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -60,7 +61,7 @@ export default function CnilAssessmentPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -108,7 +109,7 @@ export default function CnilAssessmentPage() {
             exceed the requirements:
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
             <p>
               — CNIL requires last-octet IP removal.{" "}
               <span className="font-medium text-text-primary">
@@ -200,6 +201,6 @@ export default function CnilAssessmentPage() {
       </div>
         <RelatedReading currentSlug="cnil-self-assessment-published" />
     </article>
-    </>
+    </V5Page>
   );
 }

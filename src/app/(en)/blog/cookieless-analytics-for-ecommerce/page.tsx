@@ -10,6 +10,7 @@ import { FaqSection } from "@/components/ui/FaqSection";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Cookieless Analytics for eCommerce: The 2026 Guide",
@@ -70,7 +71,7 @@ export default function Page() {
   const dates = postDates("cookieless-analytics-for-ecommerce");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Cookieless Analytics for eCommerce" }]} />
       <JsonLd
         data={articleSchema({
@@ -101,7 +102,7 @@ export default function Page() {
         }}
       />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -121,7 +122,7 @@ export default function Page() {
             />
           </header>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>Consent rejection, ad blockers and Safari restrictions compound. How much they remove depends on the store and the channel. Measured on Incapto&apos;s Shopify store over 48 days, GA4 did not record 29% of visits or 45% of pageviews.</li>
@@ -264,6 +265,6 @@ export default function Page() {
           <FaqSection items={faqs} heading="Questions eCommerce teams ask" />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

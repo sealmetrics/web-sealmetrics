@@ -14,6 +14,7 @@ import {
   speakableWebPageSchema,
 } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 const SLUG = "three-questions-to-ask-seal-ai";
 const URL = `/es/blog/${SLUG}`;
@@ -79,7 +80,7 @@ export default function ThreeQuestionsToAskSealAiPageEs() {
   const dates = postDates("three-questions-to-ask-seal-ai", "es");
 
   return (
-    <>
+    <V5Page>
       <JsonLd
         data={articleSchema({
           headline: TITLE,
@@ -126,7 +127,7 @@ export default function ThreeQuestionsToAskSealAiPageEs() {
         locale="es"
       />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -151,7 +152,7 @@ export default function ThreeQuestionsToAskSealAiPageEs() {
             si la respuesta salió de tus datos o del aire.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Conclusiones clave
             </h2>
@@ -412,6 +413,6 @@ export default function ThreeQuestionsToAskSealAiPageEs() {
           <FaqSection items={FAQ} locale="es" />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }
