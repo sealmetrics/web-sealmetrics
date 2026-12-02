@@ -145,9 +145,10 @@ export function ScoreBands({
   bands: { range: string; verdict: string; detail: string; tone: Tone }[];
 }) {
   const accent: Record<Tone, string> = {
-    req: "text-v5-acid-ink border-v5-acid-ink/40",
-    test: "text-v5-ink border-v5-warn/40",
-    risk: "text-red-alert border-red-alert/40",
+    // ScoreBands sits on v5-night: dark-ground colours only (QA r1 #2).
+    req: "text-v5-acid border-v5-acid/40",
+    test: "text-v5-warn border-v5-warn/40",
+    risk: "text-v5-negative-dark border-v5-negative-dark/40",
   };
   return (
     <section

@@ -412,7 +412,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
         <div className="lg:hidden flex items-center gap-1">
           <LanguageSwitcher locale={locale} />
           <button
-            className="p-2 inline-flex items-center justify-center min-w-[44px] min-h-[44px]"
+            className="p-2 inline-flex items-center justify-center min-w-[44px] min-h-[44px] text-v5-text-dark hover:text-white"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label={mobileOpen ? t.closeMenu : t.openMenu}
             aria-expanded={mobileOpen}

@@ -602,6 +602,13 @@ body {
   letter-spacing: -0.02em;
 }
 
+/* Blog posts set their H1 with legacy utilities (font-serif, font-medium);
+   in v5 every headline is Geist 600 with negative tracking (QA r1 #4). */
+.v5-scope :is(h1, h2).font-serif {
+  font-weight: 600;
+  letter-spacing: var(--tracking-v5-heading);
+}
+
 /* Emphasis: no outline in v5. Accent colour on its ground. */
 .v5-scope :is(.h-display, .h-section, .headline-hero, .headline-section, h1, h2) em,
 .v5-scope .italic-accent {
