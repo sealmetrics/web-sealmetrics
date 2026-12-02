@@ -105,7 +105,7 @@ export function homeCopy(l: Locale) {
         ] as [string, string][],
         ga: (
           <>
-            En los mismos 48 días, <A to={h("/vs/ga4/")}>GA4</A> no registró el <b>29 %</b> de las visitas que midió
+            En los mismos 48 días, <A to={h("/vs-ga4/")}>GA4</A> no registró el <b>29 %</b> de las visitas que midió
             Sealmetrics.
           </>
         ),
@@ -323,7 +323,7 @@ export function homeCopy(l: Locale) {
       ] as [string, string][],
       ga: (
         <>
-          In the same 48 days, <A to={h("/vs/ga4/")}>GA4</A> did not record <b>29%</b> of the visits Sealmetrics measured.
+          In the same 48 days, <A to={h("/vs-ga4/")}>GA4</A> did not record <b>29%</b> of the visits Sealmetrics measured.
         </>
       ),
       nt: "One store and one period. Not a market average and not a figure for your store: measure yours.",
@@ -516,7 +516,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
       answer: "No. Run Sealmetrics beside it and compare both against the same store total before you change anything.",
       linked: (
         <>
-          No. Run Sealmetrics beside it and <Link href="/vs/ga4/">compare both</Link> against the same store total before
+          No. Run Sealmetrics beside it and <Link href="/vs-ga4/">compare both</Link> against the same store total before
           you change anything.
         </>
       ),
@@ -566,7 +566,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
       answer: "No. Instala Sealmetrics en paralelo y compara las dos con el mismo total de tu tienda antes de cambiar nada.",
       linked: (
         <>
-          No. Instala Sealmetrics en paralelo y <Link href="/es/vs/ga4/">compara las dos</Link> con el mismo total de tu
+          No. Instala Sealmetrics en paralelo y <Link href="/es/vs-ga4/">compara las dos</Link> con el mismo total de tu
           tienda antes de cambiar nada.
         </>
       ),
