@@ -75,7 +75,7 @@ export function VsGA4GapStatsV3({ locale = "en" as Locale }) {
           { n: "40–60%", l: "No acepta cookies", p: "Del tráfico, en nuestra experiencia con clientes. Quien no acepta, GA4 no lo ve." },
           { n: "~25%", l: "Ad blockers", p: "Bloquean google-analytics.com. GA4 nunca recibe el ping." },
           { n: "Sampling", l: "Umbrales de volumen", p: "Encima de cierto volumen, GA4 muestrea y modela. Black Friday = estimaciones." },
-          { n: "US-hosted", l: "Schrems II", p: "Los datos cruzan a US. Sujeto a challenge regulatorio en UE." },
+          { n: "US-hosted", l: "Transferencias UE–EE. UU.", p: "Google se acoge a CCT y al EU-US DPF (policies.google.com/privacy/frameworks, revisado nov 2026)." },
         ],
       }
     : {
@@ -86,7 +86,7 @@ export function VsGA4GapStatsV3({ locale = "en" as Locale }) {
           { n: "40–60%", l: "Don't accept cookies", p: "Of traffic, in our experience with clients. Visitors who decline, GA4 never sees." },
           { n: "~25%", l: "Ad blockers", p: "Block google-analytics.com. GA4 never receives the ping." },
           { n: "Sampling", l: "Volume thresholds", p: "Above certain volume, GA4 samples and models. Black Friday = estimates." },
-          { n: "US-hosted", l: "Schrems II", p: "Data crosses to US. Subject to ongoing EU regulatory challenge." },
+          { n: "US-hosted", l: "EU–US transfers", p: "Google relies on SCCs and the EU-US DPF (policies.google.com/privacy/frameworks, checked Nov 2026)." },
         ],
       };
 
@@ -314,7 +314,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       block: "technical",
       rows: [
         { feature: "Data residency", ga4: "US · Google infra", seal: "EU · Dublin, Ireland" },
-        { feature: "Schrems II exposure", ga4: "Yes · ongoing challenge", seal: "EU-only (Dublin)" },
+        { feature: "EU–US transfers", ga4: "Yes · SCCs + EU-US DPF (Google, checked Nov 2026)", seal: "Analytics data stays in the EU (Dublin)" },
         { feature: "Sub-processors outside EU (visitor data)", ga4: "Yes", seal: "None" },
       ],
     },
@@ -393,7 +393,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       block: "technical",
       rows: [
         { feature: "Residencia de datos", ga4: "US · infra Google", seal: "UE · Dublín, Irlanda" },
-        { feature: "Exposición Schrems II", ga4: "Sí · challenge regulatorio", seal: "Solo UE (Dublín)" },
+        { feature: "Transferencias UE–EE. UU.", ga4: "Sí · CCT + EU-US DPF (Google, revisado nov 2026)", seal: "Los datos de analítica permanecen en la UE (Dublín)" },
         { feature: "Sub-procesadores fuera UE (dato de visitante)", ga4: "Sí", seal: "Ninguno" },
       ],
     },

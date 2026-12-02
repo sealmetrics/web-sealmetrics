@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 
 const COPY = {
@@ -30,6 +31,67 @@ const COPY = {
           </>
         ),
       },
+
+      {
+        h: "EU–US transfers (checked November 2026)",
+        b: (competitor: string) => {
+          const sources: Record<string, ReactNode> = {
+            "Google Analytics": (
+              <>
+                Google states that information may be processed on servers outside the visitor&rsquo;s country and that it relies on Standard Contractual Clauses and the EU-US Data Privacy Framework (
+                <a href="https://policies.google.com/privacy/frameworks" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                  policies.google.com/privacy/frameworks
+                </a>
+                , page dated 23 August 2025, checked November 2026).
+              </>
+            ),
+            GA360: (
+              <>
+                Same Google transfer frameworks as Google Analytics (
+                <a href="https://policies.google.com/privacy/frameworks" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                  policies.google.com/privacy/frameworks
+                </a>
+                , checked November 2026).
+              </>
+            ),
+            "Adobe Analytics": (
+              <>
+                Adobe documents transfers of business-customer personal information to Adobe Inc. in the US under SCCs and adequacy decisions, and its EU-US DPF certification (
+                <a href="https://www.adobe.com/privacy/eudatatransfers.html" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                  adobe.com/privacy/eudatatransfers.html
+                </a>
+                , updated 17 November 2025, checked November 2026).
+              </>
+            ),
+            Matomo: (
+              <>
+                Matomo states that Matomo Cloud data is stored in Frankfurt, with backups in Dublin (
+                <a href="https://matomo.org/faq/new-to-piwik/data-sovereignty-where-your-analytics-data-is-stored/" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                  matomo.org data-sovereignty FAQ
+                </a>
+                , checked November 2026).
+              </>
+            ),
+            "Piwik PRO": (
+              <>
+                Piwik PRO documents customer-chosen cloud locations including Germany, the Netherlands, Sweden and the US (
+                <a href="https://piwik.pro/privacy-security/" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                  piwik.pro/privacy-security
+                </a>
+                , checked November 2026).
+              </>
+            ),
+          };
+          return (
+            sources[competitor] ?? (
+              <>
+                Transfer and residency claims about {competitor} are taken from that vendor&rsquo;s public documentation, with the check date shown in the table cell.
+              </>
+            )
+          );
+        },
+      },
+
       {
         h: "Pricing as of",
         b: (_c: string, dateModified: string) => (
@@ -96,6 +158,67 @@ const COPY = {
           </>
         ),
       },
+
+      {
+        h: "Transferencias UE–EE. UU. (revisado en noviembre de 2026)",
+        b: (competitor: string) => {
+          const sources: Record<string, ReactNode> = {
+            "Google Analytics": (
+              <>
+                Google indica que la información puede tratarse en servidores fuera del país del visitante y que se acoge a las cláusulas contractuales tipo y al EU-US Data Privacy Framework (
+                <a href="https://policies.google.com/privacy/frameworks" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                  policies.google.com/privacy/frameworks
+                </a>
+                , página del 23 de agosto de 2025, revisada en noviembre de 2026).
+              </>
+            ),
+            GA360: (
+              <>
+                Los mismos marcos de transferencia de Google que en Google Analytics (
+                <a href="https://policies.google.com/privacy/frameworks" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                  policies.google.com/privacy/frameworks
+                </a>
+                , revisado en noviembre de 2026).
+              </>
+            ),
+            "Adobe Analytics": (
+              <>
+                Adobe documenta transferencias de datos de clientes de negocio a Adobe Inc. en EE. UU. bajo CCT y decisiones de adecuación, y su certificación EU-US DPF (
+                <a href="https://www.adobe.com/privacy/eudatatransfers.html" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                  adobe.com/privacy/eudatatransfers.html
+                </a>
+                , actualizado el 17 de noviembre de 2025, revisado en noviembre de 2026).
+              </>
+            ),
+            Matomo: (
+              <>
+                Matomo indica que los datos de Matomo Cloud se almacenan en Fráncfort, con copias en Dublín (
+                <a href="https://matomo.org/faq/new-to-piwik/data-sovereignty-where-your-analytics-data-is-stored/" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                  FAQ de soberanía de datos de Matomo
+                </a>
+                , revisado en noviembre de 2026).
+              </>
+            ),
+            "Piwik PRO": (
+              <>
+                Piwik PRO documenta ubicaciones de cloud a elección del cliente, incluidas Alemania, Países Bajos, Suecia y EE. UU. (
+                <a href="https://piwik.pro/privacy-security/" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                  piwik.pro/privacy-security
+                </a>
+                , revisado en noviembre de 2026).
+              </>
+            ),
+          };
+          return (
+            sources[competitor] ?? (
+              <>
+                Las afirmaciones de transferencia y residencia sobre {competitor} salen de su documentación pública, con la fecha de revisión en la celda de la tabla.
+              </>
+            )
+          );
+        },
+      },
+
       {
         h: "Precio a fecha",
         b: (_c: string, dateModified: string) => (

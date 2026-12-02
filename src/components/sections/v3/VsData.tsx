@@ -55,7 +55,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         gapStats: [
           { n: "$50–175K+", label: "Annual cost", detail: "Quote-based, scales with event volume. Billed annually upfront." },
           { n: "40–60%", label: "Still cookie-dependent", detail: "Of traffic doesn't accept cookies, in our experience with clients. Same consent gap as free GA4." },
-          { n: "US-hosted", label: "Schrems II exposure", detail: "EU data transfers to Google infrastructure." },
+          { n: "US-hosted", label: "EU–US transfers", detail: "Google relies on SCCs and the EU-US DPF (policies.google.com/privacy/frameworks, checked Nov 2026)." },
           { n: "12 months", label: "Minimum contract", detail: "Annual lock-in. Negotiation via Google sales." },
         ],
         comparison: [
@@ -71,7 +71,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Infrastructure", block: "technical", rows: [
             { feature: "Data residency", them: "US · Google infra", us: "EU · Dublin, Ireland" },
-            { feature: "Schrems II", them: "Exposed", us: "EU-only (Dublin)" },
+            { feature: "EU–US transfers", them: "Yes · SCCs + EU-US DPF (Google, checked Nov 2026)", us: "Analytics data stays in the EU (Dublin)" },
             { feature: "BigQuery export", them: "Included · raised daily export limit over free GA4", us: "Full resolution · no limits" },
           ]},
           { category: "AI & modern stack", block: "reporting", rows: [
@@ -157,7 +157,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         gapStats: [
           { n: "50–175K$+", label: "Coste anual", detail: "Por presupuesto, escala con el volumen de eventos. Pagado anualmente por adelantado." },
           { n: "40–60%", label: "Sigue con cookies", detail: "Del tráfico no acepta cookies, en nuestra experiencia con clientes. El mismo hueco por consentimiento que GA4." },
-          { n: "US-hosted", label: "Exposición Schrems II", detail: "Transferencias UE a infra Google." },
+          { n: "US-hosted", label: "Transferencias UE–EE. UU.", detail: "Google se acoge a CCT y al EU-US DPF (policies.google.com/privacy/frameworks, revisado nov 2026)." },
           { n: "12 meses", label: "Contrato mínimo", detail: "Lock-in anual. Negociación vía Google sales." },
         ],
         comparison: [
@@ -173,7 +173,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Infraestructura", block: "technical", rows: [
             { feature: "Residencia de datos", them: "US · infra Google", us: "UE · Dublín, Irlanda" },
-            { feature: "Schrems II", them: "Expuesto", us: "Solo UE (Dublín)" },
+            { feature: "Transferencias UE–EE. UU.", them: "Sí · CCT + EU-US DPF (Google, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE (Dublín)" },
             { feature: "Export BigQuery", them: "Incluido · límite diario de export más alto que GA4 gratis", us: "Resolución completa · sin límites" },
           ]},
           { category: "IA y stack moderno", block: "reporting", rows: [
@@ -278,7 +278,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Infrastructure", block: "technical", rows: [
             { feature: "Data residency", them: "Configurable but complex", us: "EU-only · Dublin" },
-            { feature: "Schrems II", them: "Requires separate legal review", us: "EU-only (Dublin)" },
+            { feature: "EU–US transfers", them: "May transfer to the US · SCCs + DPF (Adobe, checked Nov 2026)", us: "Analytics data stays in the EU (Dublin)" },
           ]},
           { category: "Modern stack", block: "reporting", rows: [
             { feature: "MCP / AI-native", them: "Official MCP servers for Adobe Analytics and CJA", us: "Native · managed · all plans" },
@@ -380,7 +380,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Infraestructura", block: "technical", rows: [
             { feature: "Residencia", them: "Configurable pero compleja", us: "Solo UE · Dublín" },
-            { feature: "Schrems II", them: "Requiere revisión legal aparte", us: "Solo UE (Dublín)" },
+            { feature: "Transferencias UE–EE. UU.", them: "Puede transferir a EE. UU. · CCT + DPF (Adobe, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE (Dublín)" },
           ]},
           { category: "Stack moderno", block: "reporting", rows: [
             { feature: "MCP / IA nativa", them: "Servidores MCP oficiales para Adobe Analytics y CJA", us: "Nativo · gestionado · todos los planes" },
@@ -683,7 +683,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { category: "Compliance", block: "technical", rows: [
             { feature: "GDPR posture", them: "Compliant by configuration · must be maintained and evidenced", us: "Designed for GDPR (self-assessed) · no configuration to audit" },
             { feature: "Data residency (Cloud)", them: "EU options · paid plans", us: "EU-only · Dublin · all plans" },
-            { feature: "Schrems II", them: "Clean (Cloud EU)", us: "EU-only (Dublin)" },
+            { feature: "EU–US transfers", them: "Cloud stored in Frankfurt (Matomo, checked Nov 2026)", us: "Analytics data stays in the EU (Dublin)" },
           ]},
           { category: "Pricing & operations", block: "commercial", rows: [
             { feature: "Entry cost", them: "Cloud from $23 / ~€29 per month (50K hits) · self-hosted 'free' + ops", us: "€499/mo · all-inclusive · no ops" },
@@ -805,7 +805,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { category: "Compliance", block: "technical", rows: [
             { feature: "Postura RGPD", them: "Cumplimiento por configuración · hay que mantenerlo y demostrarlo", us: "Diseñada para el RGPD (autoevaluación) · sin configuración que auditar" },
             { feature: "Residencia (Cloud)", them: "Opciones UE · planes de pago", us: "Solo UE · Dublín · todos los planes" },
-            { feature: "Schrems II", them: "Limpio (Cloud UE)", us: "Solo UE (Dublín)" },
+            { feature: "Transferencias UE–EE. UU.", them: "Cloud alojado en Fráncfort (Matomo, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE (Dublín)" },
           ]},
           { category: "Precio y operación", block: "commercial", rows: [
             { feature: "Coste de entrada", them: "Cloud desde $23 / ~29€ al mes (50K hits) · self-hosted 'gratis' + ops", us: "€499/mes · todo incluido · sin ops" },
@@ -894,7 +894,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         },
         gapStats: [
           { n: "40–60%", label: "Don't accept cookies", detail: "Share of traffic, in our experience with clients. GA never sees them." },
-          { n: "US-hosted", label: "Schrems II exposure", detail: "Ongoing CNIL/DPA challenges." },
+          { n: "US-hosted", label: "EU–US transfers", detail: "Google relies on SCCs and the EU-US DPF (policies.google.com/privacy/frameworks, checked Nov 2026)." },
           { n: "Sampling", label: "Above threshold", detail: "Black Friday = estimates, not measurements." },
           { n: "14 mo", label: "Max data retention", detail: "Free GA4 caps at 14 months. 50 months is a GA360 feature." },
         ],
@@ -906,7 +906,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Compliance", block: "technical", rows: [
             { feature: "GDPR posture", them: "Consent banner required", us: "Designed for GDPR" },
-            { feature: "Schrems II", them: "Exposed", us: "EU-only (Dublin)" },
+            { feature: "EU–US transfers", them: "Yes · SCCs + EU-US DPF (Google, checked Nov 2026)", us: "Analytics data stays in the EU (Dublin)" },
             { feature: "Data residency", them: "US", us: "EU · Dublin" },
           ]},
           { category: "Modern stack", block: "reporting", rows: [
@@ -986,7 +986,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         },
         gapStats: [
           { n: "40–60%", label: "No acepta cookies", detail: "Del tráfico, en nuestra experiencia con clientes. GA no lo ve." },
-          { n: "US-hosted", label: "Exposición Schrems II", detail: "Challenges CNIL/DPA en curso." },
+          { n: "US-hosted", label: "Transferencias UE–EE. UU.", detail: "Google se acoge a CCT y al EU-US DPF (policies.google.com/privacy/frameworks, revisado nov 2026)." },
           { n: "Muestreo", label: "Sobre umbral", detail: "Black Friday = estimaciones, no mediciones." },
           { n: "14 meses", label: "Retención máxima", detail: "GA4 gratuito topa en 14 meses. Los 50 meses son una feature de GA360." },
         ],
@@ -998,7 +998,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Compliance", block: "technical", rows: [
             { feature: "Postura RGPD", them: "Banner de consentimiento requerido", us: "Diseñada para cumplir el RGPD · ningún dato que identifique a nadie" },
-            { feature: "Schrems II", them: "Expuesto", us: "Solo UE (Dublín)" },
+            { feature: "Transferencias UE–EE. UU.", them: "Sí · CCT + EU-US DPF (Google, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE (Dublín)" },
             { feature: "Residencia de datos", them: "US", us: "UE · Dublín" },
           ]},
           { category: "Stack moderno", block: "reporting", rows: [

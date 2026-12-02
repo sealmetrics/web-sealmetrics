@@ -814,7 +814,7 @@ function ComparisonAnchor() {
   const rows: { label: string; ga4: string; ga360: string; adobe: string; seal: string }[] = [
     { label: "EU traffic collection", ga4: "Consent-gated", ga360: "Consent-gated", adobe: "Consent-gated", seal: "No persistent browser identifier or consent gate in the analytics layer" },
     { label: "Attribution", ga4: "Modelled", ga360: "Modelled + sampled", adobe: "Consented data only", seal: "Last-click on observed aggregate events" },
-    { label: "EU compliance", ga4: "Schrems II review", ga360: "Schrems II review", adobe: "US transfer review", seal: "Privacy-led architecture · Dublin" },
+    { label: "EU–US transfers", ga4: "Yes · SCCs + DPF (Google, Nov 2026)", ga360: "Yes · SCCs + DPF (Google, Nov 2026)", adobe: "May transfer to US · SCCs + DPF (Adobe, Nov 2026)", seal: "Analytics data stays in Dublin" },
     { label: "Your data & AI", ga4: "Google ecosystem", ga360: "Google ecosystem", adobe: "Adobe ecosystem", seal: "Private AI or BYOK" },
     { label: "Setup", ga4: "Tag plan + CMP", ga360: "Months", adobe: "Months", seal: "5–30 minutes by platform" },
     { label: "Cost", ga4: "Free", ga360: "~$50–175K/yr", adobe: "~$50–200K/yr", seal: "From €499/mo" },
