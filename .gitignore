@@ -22,3 +22,6 @@ audits/
 
 # Build-time font cache for OG image generator
 .og-font-cache/
+
+# Vercel
+.vercel
