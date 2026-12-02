@@ -44,21 +44,21 @@ export function CommercialModule({
   return (
     <aside
       data-md="skip"
-      className={`my-10 rounded-xl border border-warm-100 bg-warm-50 p-6 sm:p-7 ${className}`}
+      className={`my-10 rounded-xl border border-v5-line-light bg-v5-paper-white p-6 sm:p-7 ${className}`}
     >
-      <p className="text-[15.5px] leading-[1.55] font-semibold text-ink tracking-[-0.01em] max-w-[58ch]">
+      <p className="text-[15.5px] leading-[1.55] font-semibold text-v5-ink tracking-[-0.01em] max-w-[58ch]">
         {hook}
       </p>
       <div className="mt-4 flex flex-col sm:flex-row gap-3">
         <Link
           href={resolvedPrimaryHref}
-          className="inline-flex items-center justify-center gap-2 bg-ink text-white px-5 py-2.5 rounded-md text-[14px] font-semibold no-underline hover:bg-brand transition-colors"
+          className="inline-flex items-center justify-center gap-2 h-[46px] px-5 rounded-v5-pill bg-v5-acid text-black text-[15px] font-medium no-underline shadow-v5-acid hover:-translate-y-px transition-transform"
         >
           {primaryLabel ?? t.primary} <span aria-hidden>→</span>
         </Link>
         <Link
           href={resolvedSecondaryHref}
-          className="inline-flex items-center justify-center gap-2 border border-warm-200 text-ink px-5 py-2.5 rounded-md text-[14px] font-semibold no-underline hover:bg-white transition-colors"
+          className="inline-flex items-center justify-center gap-2 h-[46px] px-5 rounded-v5-pill border border-v5-line-light-2 text-v5-ink text-[15px] font-medium no-underline hover:bg-v5-paper-white transition-colors"
         >
           {secondaryLabel ?? t.secondary}
         </Link>

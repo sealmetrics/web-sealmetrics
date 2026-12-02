@@ -25,10 +25,10 @@ export function FaqSection({
     heading ?? (locale === "es" ? "Preguntas frecuentes" : "Frequently asked questions");
 
   return (
-    <section className="mt-16 pt-10 border-t border-warm-100" aria-labelledby="faq-heading">
+    <section className="mt-16 pt-10 border-t border-v5-line-light" aria-labelledby="faq-heading">
       <h2
         id="faq-heading"
-        className="font-serif text-[1.5rem] font-medium text-text-primary mb-8"
+        className="font-semibold tracking-[-0.03em] text-[1.5rem] text-v5-ink mb-8"
       >
         {title}
       </h2>
@@ -38,12 +38,12 @@ export function FaqSection({
       <div className="space-y-8">
         {items.map((item) => (
           <div key={item.question}>
-            <h3 className="text-[1.05rem] font-semibold text-text-primary leading-[1.45] mb-2">
+            <h3 className="text-[1.05rem] font-semibold text-v5-ink leading-[1.45] mb-2">
               {item.question}
             </h3>
             <p
               data-speakable
-              className="faq-answer text-[1rem] leading-[1.75] text-text-body"
+              className="faq-answer text-[1rem] leading-[1.75] text-v5-ink"
             >
               {item.answer}
             </p>

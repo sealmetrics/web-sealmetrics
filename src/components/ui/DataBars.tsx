@@ -49,7 +49,7 @@ export function DataBars({
 
   return (
     <figure className="my-8">
-      <figcaption className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+      <figcaption className="font-semibold tracking-[-0.03em] text-[1.1rem] text-v5-ink mb-4">
         {title}
       </figcaption>
       <ol className="list-none m-0 p-0 grid gap-3">
@@ -62,17 +62,17 @@ export function DataBars({
               // auto column would start each bar at a different x.
               className="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)_10ch] gap-x-3 gap-y-1.5 items-center text-[0.9rem]"
             >
-              <span className="text-text-primary">
+              <span className="text-v5-ink">
                 {item.label}
-                {item.note ? <small className="text-text-tertiary"> · {item.note}</small> : null}
+                {item.note ? <small className="text-v5-muted-light"> · {item.note}</small> : null}
               </span>
               <span
-                className="order-3 col-span-full sm:order-none sm:col-span-1 h-2.5 bg-warm-50 border border-warm-200"
+                className="order-3 col-span-full sm:order-none sm:col-span-1 h-2.5 bg-v5-paper-white border border-v5-line-light-2"
                 aria-hidden="true"
               >
-                <span className="block h-full bg-text-primary" style={{ width: `${share}%` }} />
+                <span className="block h-full bg-v5-ink" style={{ width: `${share}%` }} />
               </span>
-              <span className="font-mono text-[0.8rem] text-right min-w-[5ch] text-text-secondary">
+              <span className="font-mono text-[0.8rem] text-right min-w-[5ch] text-v5-muted-light">
                 {item.display ?? `${item.value}${unit}`}
               </span>
             </li>
@@ -80,7 +80,7 @@ export function DataBars({
         })}
       </ol>
       {source || checkedOn ? (
-        <p className="mt-3 text-[0.8rem] text-text-tertiary">
+        <p className="mt-3 text-[0.8rem] text-v5-muted-light">
           {source ? (
             <>
               {sourceLabel}:{" "}

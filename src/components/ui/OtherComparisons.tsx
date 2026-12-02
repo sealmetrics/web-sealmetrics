@@ -13,9 +13,9 @@ export function OtherComparisons({ currentHref }: { currentHref: string }) {
   const others = comparisons.filter((c) => c.href !== currentHref);
 
   return (
-    <section className="border-t border-warm-100 bg-warm-white py-16 px-6">
+    <section className="border-t border-v5-line-light bg-v5-paper-white py-16 px-6">
       <div className="max-w-5xl mx-auto">
-        <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-8">
+        <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-v5-muted-light mb-8">
           Other comparisons
         </h2>
         <ul className="grid gap-6 md:grid-cols-2">
@@ -23,10 +23,10 @@ export function OtherComparisons({ currentHref }: { currentHref: string }) {
             <li key={c.href}>
               <Link
                 href={c.href}
-                className="block text-text-primary no-underline hover:text-accent transition-colors"
+                className="block text-v5-ink no-underline hover:text-accent transition-colors"
               >
                 <span className="block text-[1.05rem] font-medium">{c.label}</span>
-                <span className="block text-[0.85rem] text-text-tertiary mt-1">{c.blurb}</span>
+                <span className="block text-[0.85rem] text-v5-muted-light mt-1">{c.blurb}</span>
               </Link>
             </li>
           ))}

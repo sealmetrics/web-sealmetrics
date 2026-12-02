@@ -24,16 +24,16 @@ export function QuickAnswer({
 }) {
   return (
     <aside
-      className="my-10 p-6 sm:p-8 bg-warm-50 border-l-[3px] border-brand rounded-r-md"
+      className="my-10 p-6 sm:p-8 bg-v5-paper-white border-l-[3px] border-v5-acid-ink rounded-r-v5"
       role="note"
       aria-label={label}
     >
-      <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold mb-3.5">
+      <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-v5-acid-ink font-semibold mb-3.5">
         {label}
       </p>
       <div
         data-speakable
-        className="faq-answer text-[16px] leading-[1.65] text-ink space-y-3 max-w-[68ch]"
+        className="faq-answer text-[16px] leading-[1.65] text-v5-ink space-y-3 max-w-[68ch]"
       >
         {children}
       </div>

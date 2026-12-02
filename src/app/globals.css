@@ -439,31 +439,35 @@ body {
    SIGNAL V4 · SITE-WIDE COMPATIBILITY LAYER
    Keeps every existing React page structured while the shared visual system
    replaces retired v3 rounding, soft shadows and italic highlights.
+   Redesign: every rule is scoped to pages WITHOUT a .v5-scope wrapper
+   (<V5Page>), so a migrated page escapes square corners, hard shadows and
+   the forced colours, while pages still waiting for their phase look exactly
+   as before. :has() is supported by every browser the site targets.
    ============================================ */
 
-#main-content {
+#main-content:not(:has(.v5-scope)) {
   background: var(--color-paper);
   color: var(--color-signal-ink);
 }
 
-#main-content *,
-#main-content *::before,
-#main-content *::after {
+#main-content:not(:has(.v5-scope)) *,
+#main-content:not(:has(.v5-scope)) *::before,
+#main-content:not(:has(.v5-scope)) *::after {
   border-radius: 0 !important;
 }
 
-#main-content :is(.headline-hero, .headline-section, .headline-sub) {
+#main-content:not(:has(.v5-scope)) :is(.headline-hero, .headline-section, .headline-sub) {
   font-family: var(--font-sans);
   font-weight: 790;
   letter-spacing: -0.06em;
 }
 
-#main-content .headline-hero {
+#main-content:not(:has(.v5-scope)) .headline-hero {
   font-size: clamp(52px, 7vw, 104px);
   line-height: 0.88;
 }
 
-#main-content .headline-section {
+#main-content:not(:has(.v5-scope)) .headline-section {
   font-size: clamp(42px, 5.5vw, 82px);
   line-height: 0.92;
 }
@@ -471,7 +475,7 @@ body {
 /* Same fix, for the pages that have not been migrated to the Signal classes.
  * `color` must NOT be forced to transparent here: currentColor is what carries
  * the stroke colour onto a dark panel. */
-#main-content > :not([class*="sig-"]) :is(h1, h2) em {
+#main-content:not(:has(.v5-scope)) > :not([class*="sig-"]) :is(h1, h2) em {
   /* !important because the v3 pages set the retired amber inline. The colour
      has to land on `inherit` rather than `transparent`: the stroke follows
      currentColor, and transparent would erase the outline entirely. */
@@ -483,26 +487,26 @@ body {
   background: transparent !important;
 }
 
-#main-content > :not([class*="sig-"]) :is(h1, h2) em::before {
+#main-content:not(:has(.v5-scope)) > :not([class*="sig-"]) :is(h1, h2) em::before {
   content: none !important;
 }
 
 /* Redundant now that the stroke is currentColor, but harmless and explicit:
  * a .section-dark ancestor that does not itself set a text colour still gets
  * a paper-white outline. */
-#main-content > :not([class*="sig-"]).section-dark :is(h1, h2) em,
-#main-content > :not([class*="sig-"]) .section-dark :is(h1, h2) em {
+#main-content:not(:has(.v5-scope)) > :not([class*="sig-"]).section-dark :is(h1, h2) em,
+#main-content:not(:has(.v5-scope)) > :not([class*="sig-"]) .section-dark :is(h1, h2) em {
   -webkit-text-stroke-color: var(--color-paper-white);
 }
 
-#main-content :is(a, button):is(.bg-acid, .bg-brand) {
+#main-content:not(:has(.v5-scope)) :is(a, button):is(.bg-acid, .bg-brand) {
   border: 1px solid var(--color-signal-ink) !important;
   color: var(--color-signal-ink) !important;
   box-shadow: none;
   transition: box-shadow 140ms ease, transform 140ms ease;
 }
 
-#main-content :is(a, button):is(.bg-acid, .bg-brand):hover {
+#main-content:not(:has(.v5-scope)) :is(a, button):is(.bg-acid, .bg-brand):hover {
   box-shadow: var(--shadow-hard);
   transform: translate(-2px, -2px);
 }
@@ -513,52 +517,52 @@ body {
  * text vanished. Same root cause as the outlined-<em> bug above: a class
  * standing in for the background it cannot see. Excluding the ink utilities
  * covers the panels that exist and the ones added later. */
-#main-content .text-brand:not(.section-dark *):not(.bg-ink *):not(.bg-signal-ink *) {
+#main-content:not(:has(.v5-scope)) .text-brand:not(.section-dark *):not(.bg-ink *):not(.bg-signal-ink *) {
   color: var(--color-signal-ink) !important;
 }
 
-#main-content .section-dark .text-brand,
-#main-content .bg-ink .text-brand,
-#main-content .bg-signal-ink .text-brand,
-#main-content .text-brand-soft {
+#main-content:not(:has(.v5-scope)) .section-dark .text-brand,
+#main-content:not(:has(.v5-scope)) .bg-ink .text-brand,
+#main-content:not(:has(.v5-scope)) .bg-signal-ink .text-brand,
+#main-content:not(:has(.v5-scope)) .text-brand-soft {
   color: var(--color-acid) !important;
 }
 
-#main-content :is(table, th, td) {
+#main-content:not(:has(.v5-scope)) :is(table, th, td) {
   border-color: var(--color-hairline);
 }
 
-#main-content blockquote {
+#main-content:not(:has(.v5-scope)) blockquote {
   border-radius: 0 !important;
 }
 
-#main-content blockquote:not([class*="border-l"]) {
+#main-content:not(:has(.v5-scope)) blockquote:not([class*="border-l"]) {
   padding-left: 1.5rem;
   border-left: 3px solid var(--color-quote);
 }
 
-#main-content :is(ul.list-disc, ul:not([class])) {
+#main-content:not(:has(.v5-scope)) :is(ul.list-disc, ul:not([class])) {
   padding-left: 0;
   list-style: none;
 }
 
-#main-content :is(ul.list-disc, ul:not([class])) > li {
+#main-content:not(:has(.v5-scope)) :is(ul.list-disc, ul:not([class])) > li {
   position: relative;
   padding-left: 1.35rem;
 }
 
-#main-content :is(ul.list-disc, ul:not([class])) > li::before {
+#main-content:not(:has(.v5-scope)) :is(ul.list-disc, ul:not([class])) > li::before {
   position: absolute;
   left: 0;
   content: "—";
   font-weight: 700;
 }
 
-#main-content [class*="shadow-"]:not(.shadow-hard):not(.shadow-slab) {
+#main-content:not(:has(.v5-scope)) [class*="shadow-"]:not(.shadow-hard):not(.shadow-slab) {
   box-shadow: 3px 3px 0 var(--color-signal-ink) !important;
 }
 
-#main-content .section-dark [class*="shadow-"]:not(.shadow-hard):not(.shadow-slab) {
+#main-content:not(:has(.v5-scope)) .section-dark [class*="shadow-"]:not(.shadow-hard):not(.shadow-slab) {
   box-shadow: 3px 3px 0 var(--color-acid) !important;
 }
 
