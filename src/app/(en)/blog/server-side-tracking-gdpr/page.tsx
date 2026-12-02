@@ -10,6 +10,7 @@ import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema 
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 /**
  * Phase 4 of CONTENT-PLAN-PROBLEM-POSITIONING.md, post 7: problem D,
@@ -124,7 +125,7 @@ export default function ServerSideTrackingGdprPage() {
   const dates = postDates(SLUG);
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Server-side tracking and GDPR" }]} />
       <JsonLd
         data={articleSchema({
@@ -140,7 +141,7 @@ export default function ServerSideTrackingGdprPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -161,7 +162,7 @@ export default function ServerSideTrackingGdprPage() {
             is processed and how much of it survives ad blockers.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>ePrivacy Article 5(3) is about storing or accessing information on the device, whether or not it is personal data. Moving processing to a server does not remove that step.</li>
@@ -348,6 +349,6 @@ export default function ServerSideTrackingGdprPage() {
           <FaqSection items={FAQ} heading="Questions about server-side tracking and GDPR" />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

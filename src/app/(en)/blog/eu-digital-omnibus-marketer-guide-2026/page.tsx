@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "EU Digital Omnibus: Marketer Guide 2026",
@@ -38,11 +39,11 @@ export default function OmnibusGuidePage() {
   const dates = postDates("eu-digital-omnibus-marketer-guide-2026");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "EU Digital Omnibus Marketer Guide" }]} />
       <JsonLd data={articleSchema({ headline: "The EU Digital Omnibus Explained: What Every Marketer Needs to Know in 2026", description: "Cookie banners could vanish for 60% of websites. First-party analytics gets explicit legal authorization.", ...dates, url: "/blog/eu-digital-omnibus-marketer-guide-2026", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "EU Digital Omnibus Marketer Guide", url: "/blog/eu-digital-omnibus-marketer-guide-2026" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -60,7 +61,7 @@ export default function OmnibusGuidePage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -75,7 +76,7 @@ export default function OmnibusGuidePage() {
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] text-[0.9rem] my-6">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6">
             <p className="font-medium text-text-primary mb-2">TL;DR</p>
             <p>
               Cookie banners could vanish for approximately 60% of websites.{" "}
@@ -156,8 +157,8 @@ export default function OmnibusGuidePage() {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
-            <div className="p-5 bg-warm-white border border-warm-100 rounded-[4px]">
-              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-green-muted mb-3">
+            <div className="p-5 bg-warm-white border border-warm-100 rounded-v5">
+              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-[#267A5E] mb-3">
                 No consent required
               </p>
               <div className="text-[0.85rem] space-y-2 text-text-body">
@@ -166,7 +167,7 @@ export default function OmnibusGuidePage() {
                 <p>— Security cookies (fraud prevention, DDoS)</p>
               </div>
             </div>
-            <div className="p-5 bg-warm-white border border-warm-100 rounded-[4px]">
+            <div className="p-5 bg-warm-white border border-warm-100 rounded-v5">
               <p className="text-[0.75rem] font-medium uppercase tracking-wider text-red-alert mb-3">
                 Still requires consent
               </p>
@@ -227,7 +228,7 @@ export default function OmnibusGuidePage() {
             2. New cookie consent rules (Articles 88a & 88b)
           </h3>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
             <p>— One-click rejection mandatory (equal prominence to &ldquo;accept&rdquo;)</p>
             <p>— Six-month cooling-off period before re-requesting consent</p>
             <p>— Browsers must respect automated privacy preferences (24-48 month window)</p>
@@ -272,7 +273,7 @@ export default function OmnibusGuidePage() {
               <tbody>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Proposal published</td>
-                  <td className="py-2.5 text-green-muted font-medium">November 19, 2025</td>
+                  <td className="py-2.5 text-[#267A5E] font-medium">November 19, 2025</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Parliament & Council review</td>
@@ -316,8 +317,8 @@ export default function OmnibusGuidePage() {
           </h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
-            <div className="p-5 bg-warm-white border border-warm-100 rounded-[4px]">
-              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-green-muted mb-3">
+            <div className="p-5 bg-warm-white border border-warm-100 rounded-v5">
+              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-[#267A5E] mb-3">
                 Winners
               </p>
               <div className="text-[0.85rem] space-y-2 text-text-body">
@@ -327,7 +328,7 @@ export default function OmnibusGuidePage() {
                 <p>— End users (fewer banners)</p>
               </div>
             </div>
-            <div className="p-5 bg-warm-white border border-warm-100 rounded-[4px]">
+            <div className="p-5 bg-warm-white border border-warm-100 rounded-v5">
               <p className="text-[0.75rem] font-medium uppercase tracking-wider text-red-alert mb-3">
                 Losers
               </p>
@@ -347,7 +348,7 @@ export default function OmnibusGuidePage() {
             Immediate actions (2026)
           </h3>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">1.</span>{" "}
               Audit your analytics stack — what tools do you use? Are they first-party or third-party?
@@ -366,7 +367,7 @@ export default function OmnibusGuidePage() {
             Pre-implementation (late 2026-2027)
           </h3>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">4.</span>{" "}
               Update privacy policies
@@ -502,6 +503,6 @@ export default function OmnibusGuidePage() {
       </div>
         <RelatedReading currentSlug="eu-digital-omnibus-marketer-guide-2026" />
     </article>
-    </>
+    </V5Page>
   );
 }

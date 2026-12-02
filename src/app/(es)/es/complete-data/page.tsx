@@ -7,6 +7,7 @@ import { COMPLETE_DATA_MODIFIED, completeDataEs as content } from "@/lib/content
 import "@/components/v4/problem-landing-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 /** The Spanish pillar was published a day after the English one. */
 const PUBLISHED_ES = "2026-05-29";
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
 
 export default function CompleteDataPillarEs() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "Datos completos", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
@@ -62,6 +63,6 @@ export default function CompleteDataPillarEs() {
       <JsonLd data={howToSchema({ name: content.method.howToName, description: content.method.howToDescription, url: URL, steps: content.method.steps })} />
       {content.proof.quote && <JsonLd data={quotationSchema({ text: content.proof.quote.text, spokenBy: content.proof.quote.person, spokenByRole: content.proof.quote.role, url: URL })} />}
       <ProblemLandingSignal content={content} />
-    </>
+    </V5Page>
   );
 }

@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Cookieless Analytics: How to Measure Without Cookies",
@@ -40,11 +41,11 @@ export default function CookielessAnalyticsExplainedPage() {
   const dates = postDates("cookieless-analytics-explained");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Cookieless Analytics Explained" }]} />
       <JsonLd data={articleSchema({ headline: "Cookieless Analytics Explained: How to Measure Without Cookies", description: "How cookieless analytics works and why it matters.", ...dates, url: "/blog/cookieless-analytics-explained", category: "Technology", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Cookieless Analytics", url: "/blog/cookieless-analytics-explained" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -62,7 +63,7 @@ export default function CookielessAnalyticsExplainedPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -168,7 +169,7 @@ export default function CookielessAnalyticsExplainedPage() {
                   <th className="text-left py-3 px-6 text-text-secondary font-medium">
                     Cookie-based (GA4)
                   </th>
-                  <th className="text-left py-3 pl-6 text-green-muted font-medium">
+                  <th className="text-left py-3 pl-6 text-[#267A5E] font-medium">
                     Cookieless (Sealmetrics)
                   </th>
                 </tr>
@@ -304,6 +305,6 @@ export default function CookielessAnalyticsExplainedPage() {
       </div>
         <RelatedReading currentSlug="cookieless-analytics-explained" />
     </article>
-    </>
+    </V5Page>
   );
 }

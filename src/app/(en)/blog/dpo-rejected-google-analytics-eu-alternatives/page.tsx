@@ -9,6 +9,7 @@ import { AUTHORS } from "@/lib/content/blog";
 import { PostByline } from "@/components/ui/PostByline";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { QuickAnswer } from "@/components/ui/QuickAnswer";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "DPO rejected Google Analytics? EU-legal alternatives",
@@ -51,7 +52,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
   });
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Our DPO rejected Google Analytics. What analytics can we use without legal risk in the EU?" }]} />
       <JsonLd data={
         {
@@ -112,7 +113,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
         }
       } />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Our DPO rejected Google Analytics. What analytics can we use without legal risk in the EU?", url: "/blog/dpo-rejected-google-analytics-eu-alternatives" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -321,6 +322,6 @@ export default function DpoRejectedGoogleAnalyticsPage() {
         <RelatedReading currentSlug="dpo-rejected-google-analytics-eu-alternatives" />
       </div>
     </article>
-    </>
+    </V5Page>
   );
 }

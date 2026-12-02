@@ -15,6 +15,7 @@ import {
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { FaqSection } from "@/components/ui/FaqSection";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 const SLUG = "we-changed-our-ai-model-twice";
 const URL = `/blog/${SLUG}`;
@@ -80,7 +81,7 @@ export default function WeChangedOurAiModelTwicePage() {
   const dates = postDates("we-changed-our-ai-model-twice");
 
   return (
-    <>
+    <V5Page>
       <JsonLd
         data={articleSchema({
           headline: TITLE,
@@ -126,7 +127,7 @@ export default function WeChangedOurAiModelTwicePage() {
         ]}
       />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -151,7 +152,7 @@ export default function WeChangedOurAiModelTwicePage() {
             product — not from a launch announcement.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Key Takeaways
             </h2>
@@ -398,6 +399,6 @@ export default function WeChangedOurAiModelTwicePage() {
           <RelatedReading currentSlug={SLUG} />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

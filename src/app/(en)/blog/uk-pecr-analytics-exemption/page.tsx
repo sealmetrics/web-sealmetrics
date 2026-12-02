@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "UK Analytics Exemption — PECR Self-Assessment",
@@ -38,11 +39,11 @@ export default function UkPecrPage() {
   const dates = postDates("uk-pecr-analytics-exemption");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "UK PECR Analytics Exemption" }]} />
       <JsonLd data={articleSchema({ headline: "UK Analytics Exemption — PECR Self-Assessment", description: "The DUAA 2025 exempts certain analytics from UK consent requirements.", ...dates, url: "/blog/uk-pecr-analytics-exemption", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "UK PECR Analytics Exemption", url: "/blog/uk-pecr-analytics-exemption" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -60,7 +61,7 @@ export default function UkPecrPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -101,7 +102,7 @@ export default function UkPecrPage() {
             conditions are met:
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">1.</span> Sole
               purpose is generating aggregate statistics
@@ -142,7 +143,7 @@ export default function UkPecrPage() {
             each requirement:
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
             <p>
               — Architecture ensuring aggregate-only output
             </p>
@@ -172,7 +173,7 @@ export default function UkPecrPage() {
             steps:
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">1.</span>{" "}
               Operate without consent for analytics (standard configuration)
@@ -233,6 +234,6 @@ export default function UkPecrPage() {
       </div>
         <RelatedReading currentSlug="uk-pecr-analytics-exemption" />
     </article>
-    </>
+    </V5Page>
   );
 }

@@ -3,7 +3,7 @@ import { SignalAnswer } from "@/components/v4/SignalAnswer";
 import type { ProblemLandingContent } from "@/lib/content/problem-landings/types";
 
 /**
- * Native Signal (v4) template for problem landings — pages a buyer reaches
+ * v5 template (the page wraps it in V5Page) for problem landings — pages a buyer reaches
  * through the problem they have rather than a feature list. One component, one
  * content file per problem, so every landing keeps the same order:
  * pain → answer → why it happens → cost → method → roles → proof → limits → FAQ.

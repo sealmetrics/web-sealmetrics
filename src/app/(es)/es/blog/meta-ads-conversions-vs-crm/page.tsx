@@ -9,6 +9,7 @@ import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 /** Spanish edition of /blog/meta-ads-conversions-vs-crm; sources listed there. */
 
@@ -91,7 +92,7 @@ export default function MetaAdsConversionsVsCrmPageEs() {
   const dates = postDates(SLUG, "es");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Meta Ads frente al CRM" }]} locale="es" />
       <JsonLd
         data={articleSchema({
@@ -107,7 +108,7 @@ export default function MetaAdsConversionsVsCrmPageEs() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -128,7 +129,7 @@ export default function MetaAdsConversionsVsCrmPageEs() {
             pérdida por consentimiento.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Meta acredita conversiones a sus propios anuncios según la configuración de atribución de cada conjunto de anuncios, que puede incluir visualizaciones e interacciones además de clics, y rellena con modelado lo que no puede observar.</li>
@@ -348,6 +349,6 @@ export default function MetaAdsConversionsVsCrmPageEs() {
           <FaqSection items={FAQ} locale="es" heading="Preguntas sobre Meta Ads y las cifras del CRM" />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

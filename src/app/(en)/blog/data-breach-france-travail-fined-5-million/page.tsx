@@ -8,6 +8,7 @@ import { articleSchema, breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const URL = "/blog/data-breach-france-travail-fined-5-million";
 
@@ -62,7 +63,7 @@ export default function Page() {
   const dates = postDates("data-breach-france-travail-fined-5-million");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs
         items={[
           { label: "Blog", href: "/blog" },
@@ -87,7 +88,7 @@ export default function Page() {
       />
       <JsonLd data={faqPageSchema(FAQ, URL)} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -110,7 +111,7 @@ export default function Page() {
             </p>
 
             {/* ── Quick answer ── */}
-            <div className="rounded-[16px] border border-warm-100 bg-warm-white p-7 not-prose">
+            <div className="rounded-v5-lg border border-warm-100 bg-warm-white p-7 not-prose">
               <p className="text-[1rem] leading-[1.75] text-text-body">
                 <strong>Quick answer:</strong> On 22 January 2026 the CNIL fined France Travail &euro;5 million under Article 32 GDPR &mdash; the security obligation, not consent. Attackers used social engineering to take over CAP EMPLOI adviser accounts and exfiltrated 25 GB covering <strong>36,820,828 people</strong>, including social security numbers, postal and email addresses and phone numbers. The CNIL also ordered corrective measures under a fixed timetable, with a &euro;5,000 penalty for each day of delay. The lesson for eCommerce is not about consent banners: it is that every field you store is a field you can be fined for losing. Data you never collected cannot be exfiltrated, and cannot be held against you in an Article 32 assessment.
               </p>
@@ -317,6 +318,6 @@ export default function Page() {
           </section>
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "¿Tu analítica cumple el RGPD? Análisis legal",
@@ -159,7 +160,7 @@ export default function Page() {
   const dates = postDates("gdpr-eprivacy-analytics-legal-assessment", "es");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "¿Tu analítica cumple el RGPD?" }]} locale="es" />
       <JsonLd
         data={articleSchema({
@@ -175,7 +176,7 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "¿Tu analítica cumple el RGPD?", url: "/es/blog/gdpr-eprivacy-analytics-legal-assessment" }])} />
       <JsonLd data={faqPageSchema(faqs, "/es/blog/gdpr-eprivacy-analytics-legal-assessment")} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -213,7 +214,7 @@ export default function Page() {
 
             {/* ── Las dos leyes ── */}
             <figure className="my-10 not-prose">
-              <div className="rounded-[16px] border border-warm-100 bg-warm-white overflow-hidden">
+              <div className="rounded-v5-lg border border-warm-100 bg-warm-white overflow-hidden">
                 {lawSplit.map((layer, i) => (
                   <div
                     key={layer.n}
@@ -245,7 +246,7 @@ export default function Page() {
 
             {/* ── Los dos candados: slab oscuro ── */}
             <figure className="my-10 not-prose">
-              <div className="relative rounded-[20px] bg-ink text-warm-50 overflow-hidden">
+              <div className="relative rounded-v5-lg bg-ink text-warm-50 overflow-hidden">
                 <div
                   className="absolute inset-0 opacity-[0.30] pointer-events-none"
                   style={{ background: "radial-gradient(120% 90% at 85% 0%, rgba(45,139,109,0.5), transparent 60%)" }}
@@ -407,6 +408,6 @@ export default function Page() {
           </div>
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

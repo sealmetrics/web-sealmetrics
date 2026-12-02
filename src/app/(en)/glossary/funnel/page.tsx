@@ -8,6 +8,7 @@ import { definedTermSchema, breadcrumbSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "What Is a Conversion Funnel? — Sealmetrics Glossary",
@@ -37,11 +38,11 @@ export const metadata: Metadata = {
 
 export default function FunnelPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Funnel" }]} />
       <JsonLd data={definedTermSchema({ name: "Funnel", description: "An ordered sequence of steps toward a conversion, measured by drop-off between the steps.", url: "/glossary/funnel", related: [{ name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }, { name: "Bounce Rate", url: "/glossary/bounce-rate" }, { name: "Cohort", url: "/glossary/cohort" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Funnel", url: "/glossary/funnel" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -50,7 +51,7 @@ export default function FunnelPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               An ordered sequence of steps toward a conversion — product page, cart, checkout, purchase — measured by the drop-off between them. The shape tells you where you lose buyers; the coverage decides whether the shape is true.
             </p>
@@ -92,6 +93,6 @@ export default function FunnelPage() {
         </div>
       </div>
     </article>
-    </>
+    </V5Page>
   );
 }

@@ -13,6 +13,7 @@ import { getAlternates } from "@/lib/i18n/navigation";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { QuickAnswer } from "@/components/ui/QuickAnswer";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "7 GA4 Alternatives for eCommerce Teams in 2026",
@@ -128,7 +129,7 @@ export default function GA4AlternativesEnterprisePage() {
   const dates = postDates("ga4-alternatives-enterprise");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs
         items={[
           { label: "Blog", href: "/blog" },
@@ -169,7 +170,7 @@ export default function GA4AlternativesEnterprisePage() {
           })),
         })}
       />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -189,7 +190,7 @@ export default function GA4AlternativesEnterprisePage() {
             />
           </header>
 
-          <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Key Takeaways
             </h2>
@@ -329,7 +330,7 @@ export default function GA4AlternativesEnterprisePage() {
               Studio, GA360 offers integration that no competitor matches.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-[4px] text-[0.85rem]">
+            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -405,7 +406,7 @@ export default function GA4AlternativesEnterprisePage() {
               unified marketing intelligence layer.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-[4px] text-[0.85rem]">
+            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -487,7 +488,7 @@ export default function GA4AlternativesEnterprisePage() {
               collected. In our self-assessment its own analytics needs no consent banner: it meets the CNIL and AEPD criteria for consent-exempt audience measurement (in Germany, our reading, not settled).
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-[4px] text-[0.85rem]">
+            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -584,7 +585,7 @@ export default function GA4AlternativesEnterprisePage() {
               genuine differentiator.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-[4px] text-[0.85rem]">
+            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -661,7 +662,7 @@ export default function GA4AlternativesEnterprisePage() {
               sacrifices visitor-level tracking and cross-session analysis.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-[4px] text-[0.85rem]">
+            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -730,7 +731,7 @@ export default function GA4AlternativesEnterprisePage() {
               the strongest available.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-[4px] text-[0.85rem]">
+            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -797,7 +798,7 @@ export default function GA4AlternativesEnterprisePage() {
               EU data residency is available.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-[4px] text-[0.85rem]">
+            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -937,6 +938,6 @@ export default function GA4AlternativesEnterprisePage() {
         </div>
           <RelatedReading currentSlug="ga4-alternatives-enterprise" />
       </article>
-    </>
+    </V5Page>
   );
 }

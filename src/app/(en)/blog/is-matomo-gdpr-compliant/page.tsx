@@ -10,6 +10,7 @@ import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Is Matomo GDPR Compliant?",
@@ -46,7 +47,7 @@ export default function Page() {
   const dates = postDates("is-matomo-gdpr-compliant");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs
         items={[
           { label: "Blog", href: "/blog" },
@@ -78,7 +79,7 @@ export default function Page() {
         ])}
       />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -349,6 +350,6 @@ export default function Page() {
           <RelatedReading currentSlug="is-matomo-gdpr-compliant" />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

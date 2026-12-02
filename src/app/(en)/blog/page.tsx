@@ -5,6 +5,7 @@ import { collectionPageSchema, breadcrumbSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { BlogIndexSignal } from "@/components/v4/BlogIndexSignal";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Blog — Sealmetrics",
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
 export default function Page() {
   const posts = blogPosts.filter((p) => !p.draft);
   return (
-    <>
+    <V5Page>
       <JsonLd data={collectionPageSchema({ name: "Blog", description: "Insights on web analytics, data quality, and privacy-first measurement.", url: "/blog" })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }])} />
       <JsonLd data={{
@@ -46,6 +47,6 @@ export default function Page() {
       }} />
 
       <BlogIndexSignal locale="en" posts={posts} />
-    </>
+    </V5Page>
   );
 }

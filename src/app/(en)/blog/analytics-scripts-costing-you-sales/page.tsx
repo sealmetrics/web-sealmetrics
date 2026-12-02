@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "How Analytics Scripts Are Costing You Sales",
@@ -38,11 +39,11 @@ export default function AnalyticsScriptsPage() {
   const dates = postDates("analytics-scripts-costing-you-sales");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Analytics Scripts Costing You Sales" }]} />
       <JsonLd data={articleSchema({ headline: "The Hidden Conversion Killer: How Analytics Scripts Are Costing You Sales", description: "Heavy analytics scripts slow your site, consent banners hide visitors, and ad blockers erase data.", ...dates, url: "/blog/analytics-scripts-costing-you-sales", category: "Performance", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Analytics Scripts Costing You Sales", url: "/blog/analytics-scripts-costing-you-sales" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -60,7 +61,7 @@ export default function AnalyticsScriptsPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -104,7 +105,7 @@ export default function AnalyticsScriptsPage() {
             measurable conversion lifts:
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] text-[0.9rem] my-6 space-y-2">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-2">
             <p>
               <span className="font-mono font-medium text-text-primary">+8.4%</span>{" "}
               conversions per 100ms improvement in eCommerce
@@ -141,7 +142,7 @@ export default function AnalyticsScriptsPage() {
               <tbody>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 font-medium text-text-primary">Sealmetrics</td>
-                  <td className="py-2.5 text-right font-mono text-green-muted">1.1 KB</td>
+                  <td className="py-2.5 text-right font-mono text-[#267A5E]">1.1 KB</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Google Analytics 4</td>
@@ -226,22 +227,22 @@ export default function AnalyticsScriptsPage() {
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Script size</td>
                   <td className="py-2.5 text-right pr-6 font-mono text-text-body">~146 KB</td>
-                  <td className="py-2.5 text-right font-mono text-green-muted">1.1 KB</td>
+                  <td className="py-2.5 text-right font-mono text-[#267A5E]">1.1 KB</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Consent required</td>
                   <td className="py-2.5 text-right pr-6 font-mono text-text-body">Yes</td>
-                  <td className="py-2.5 text-right font-mono text-green-muted">No</td>
+                  <td className="py-2.5 text-right font-mono text-[#267A5E]">No</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Tracked visitors</td>
                   <td className="py-2.5 text-right pr-6 font-mono text-red-alert">30-75%</td>
-                  <td className="py-2.5 text-right font-mono text-green-muted">No consent loss</td>
+                  <td className="py-2.5 text-right font-mono text-[#267A5E]">No consent loss</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Ad blocker resistant</td>
                   <td className="py-2.5 text-right pr-6 font-mono text-text-body">No</td>
-                  <td className="py-2.5 text-right font-mono text-green-muted">Yes</td>
+                  <td className="py-2.5 text-right font-mono text-[#267A5E]">Yes</td>
                 </tr>
               </tbody>
             </table>
@@ -287,6 +288,6 @@ export default function AnalyticsScriptsPage() {
       </div>
         <RelatedReading currentSlug="analytics-scripts-costing-you-sales" />
     </article>
-    </>
+    </V5Page>
   );
 }

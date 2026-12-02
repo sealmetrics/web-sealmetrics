@@ -8,6 +8,7 @@ import { articleSchema, breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const URL = "/blog/ftc-personalized-pricing-enforcement-compliance-guide";
 
@@ -63,7 +64,7 @@ export default function Page() {
   const dates = postDates("ftc-personalized-pricing-enforcement-compliance-guide");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs
         items={[{ label: "Blog", href: "/blog" }, { label: "FTC Seeks Comment on Enforcement Policy Statement Regarding Personalized Pricing" }]}
       />
@@ -85,7 +86,7 @@ export default function Page() {
       />
       <JsonLd data={faqPageSchema(FAQ, URL)} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -106,7 +107,7 @@ export default function Page() {
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
             {/* ── Answer-first summary ── */}
-            <div className="rounded-[16px] border border-warm-100 bg-warm-white p-7 not-prose">
+            <div className="rounded-v5-lg border border-warm-100 bg-warm-white p-7 not-prose">
               <p className="text-[1rem] leading-[1.75] text-text-body">
                 <strong>Quick answer:</strong> On <strong>19 August 2026</strong> the FTC opened a 30-day comment period on a proposed enforcement policy statement about personalized pricing &mdash; using personal data to set an individual's price based on what they might pay or whether they are likely to comparison-shop. <strong>Comments close 18 September 2026.</strong> Read what it is and is not: it would create no new rule banning the practice, and it deliberately excludes ordinary price variation from supply, demand, local conditions or taxes. What it says is that failing to tell people how their data sets their price may breach the FTC Act. The exposure therefore sits in the profiling data you hold, not in measurement itself. Sealmetrics reduces that surface by measuring site traffic without cookies or personal identifiers. This positions <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link> as a compliance hedge: businesses get accurate data without the individualized tracking infrastructure now facing direct regulatory scrutiny.
               </p>
@@ -317,6 +318,6 @@ export default function Page() {
           </section>
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

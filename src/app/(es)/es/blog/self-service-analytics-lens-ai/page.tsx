@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Analítica self-service con LENS AI",
@@ -134,7 +135,7 @@ export default function Page() {
   const dates = postDates("self-service-analytics-lens-ai", "es");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica self-service con LENS AI" }]} locale="es" />
       <JsonLd
         data={articleSchema({
@@ -149,7 +150,7 @@ export default function Page() {
       />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "Analítica self-service con LENS AI", url: "/es/blog/self-service-analytics-lens-ai" }])} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -186,7 +187,7 @@ export default function Page() {
 
             {/* ── Diagrama de arquitectura: el stack ── */}
             <figure className="my-10 not-prose">
-              <div className="rounded-[16px] border border-warm-100 bg-warm-white overflow-hidden">
+              <div className="rounded-v5-lg border border-warm-100 bg-warm-white overflow-hidden">
                 {stack.map((layer, i) => (
                   <div
                     key={layer.n}
@@ -219,7 +220,7 @@ export default function Page() {
               Capa 02 — Una superficie que el modelo no puede malinterpretar
             </h2>
             <p>
-              El segundo modo de fallo —el modelo adivinando qué significa cada campo— se resuelve no dándole un warehouse sobre el que adivinar. El servidor MCP (Model Context Protocol) de Sealmetrics no le entrega al modelo un prompt de SQL. Expone varias decenas de herramientas de solo lectura con nombre, y cada una mapea un único concepto de negocio a una única métrica canónica con un contrato fijo: <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_overview</code> para los KPIs de cabecera, <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_channels</code> y <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_campaigns</code> para adquisición, <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_funnel</code> y <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_conversions</code> para resultados, <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">get_landing_pages</code> para el rendimiento de entrada.
+              El segundo modo de fallo —el modelo adivinando qué significa cada campo— se resuelve no dándole un warehouse sobre el que adivinar. El servidor MCP (Model Context Protocol) de Sealmetrics no le entrega al modelo un prompt de SQL. Expone varias decenas de herramientas de solo lectura con nombre, y cada una mapea un único concepto de negocio a una única métrica canónica con un contrato fijo: <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_overview</code> para los KPIs de cabecera, <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_channels</code> y <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_campaigns</code> para adquisición, <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_funnel</code> y <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_conversions</code> para resultados, <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">get_landing_pages</code> para el rendimiento de entrada.
             </p>
             <p>
               Cuando el modelo quiere revenue por país, hay una herramienta para eso y una definición detrás. No puede sumar por accidente una columna de staging, porque no hay ninguna a su alcance — solo la métrica que tu equipo acordó de verdad. Esta es la misma idea que un buen equipo de dato implementa internamente como capa semántica: forzar cada pregunta a pasar por un pequeño conjunto de definiciones gobernadas antes de tocar el dato en bruto. La diferencia es que aquí viene de fábrica. El contrato de la herramienta <em>es</em> el guardarraíl — no lo construyes ni lo mantienes.
@@ -261,7 +262,7 @@ export default function Page() {
 
             {/* ── Transcripción real: slab oscuro ── */}
             <figure className="my-10 not-prose">
-              <div className="relative rounded-[20px] bg-ink text-warm-50 overflow-hidden">
+              <div className="relative rounded-v5-lg bg-ink text-warm-50 overflow-hidden">
                 <div
                   className="absolute inset-0 opacity-[0.30] pointer-events-none"
                   style={{ background: "radial-gradient(120% 90% at 85% 0%, rgba(45,139,109,0.5), transparent 60%)" }}
@@ -300,7 +301,7 @@ export default function Page() {
 
             {/* ── Transcripción real: hoteles (slab oscuro) ── */}
             <figure className="my-10 not-prose">
-              <div className="relative rounded-[20px] bg-ink text-warm-50 overflow-hidden">
+              <div className="relative rounded-v5-lg bg-ink text-warm-50 overflow-hidden">
                 <div
                   className="absolute inset-0 opacity-[0.30] pointer-events-none"
                   style={{ background: "radial-gradient(120% 90% at 85% 0%, rgba(232,184,75,0.4), transparent 60%)" }}
@@ -350,7 +351,7 @@ export default function Page() {
               <li><strong>Procedencia que puedes rastrear.</strong> Cada respuesta se resuelve a una herramienta con nombre sobre un periodo explícito en la zona horaria de tu cuenta — así que siempre puedes ver qué métrica la produjo, y la atribución es a <Link href="/es/glossary/revenue-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">último clic, a nivel de evento</Link>.</li>
             </ul>
             <p>
-              Y el modelo corre donde tu equipo de compliance quiere. Con <Link href="/es/product" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">LENS private AI</Link>, la inferencia corre sobre un modelo open-weight (gpt-oss-120b) alojado por Scaleway en París mientras tu dato analítico permanece en Dublín — ambos UE, nunca compartido, nunca usado para entrenar modelos de terceros. ¿Prefieres tu propia stack? Usa tu clave de Anthropic, OpenAI o Gemini, o conecta el MCP alojado en <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">mcp.sealmetrics.com</code> desde cualquier cliente compatible. La base de dato es idéntica en ambos casos; solo estás eligiendo el algoritmo.
+              Y el modelo corre donde tu equipo de compliance quiere. Con <Link href="/es/product" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">LENS private AI</Link>, la inferencia corre sobre un modelo open-weight (gpt-oss-120b) alojado por Scaleway en París mientras tu dato analítico permanece en Dublín — ambos UE, nunca compartido, nunca usado para entrenar modelos de terceros. ¿Prefieres tu propia stack? Usa tu clave de Anthropic, OpenAI o Gemini, o conecta el MCP alojado en <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">mcp.sealmetrics.com</code> desde cualquier cliente compatible. La base de dato es idéntica en ambos casos; solo estás eligiendo el algoritmo.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -367,7 +368,7 @@ export default function Page() {
               Cómo empezar
             </h2>
             <p>
-              El arranque más ligero posible es la demo abierta de LENS en <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">lens-lite.sealmetrics.com</code>, que ejecuta todo el bucle self-service sobre datos de ejemplo — pídele mejorar el ROAS, encontrar crecimiento o recortar desperdicio, y observa cómo recorre el método. Cuando tengas dato real, conecta el MCP en <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded">mcp.sealmetrics.com</code> desde Claude, ChatGPT, Cursor o Claude Code; el mismo servidor puede incluso dar de alta un sitio nuevo desde el chat, de modo que la herramienta que responde tus preguntas es también la que te configura. La base de medición está cubierta de principio a fin en la página de <Link href="/es/how-it-works" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cómo funciona</Link>.
+              El arranque más ligero posible es la demo abierta de LENS en <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">lens-lite.sealmetrics.com</code>, que ejecuta todo el bucle self-service sobre datos de ejemplo — pídele mejorar el ROAS, encontrar crecimiento o recortar desperdicio, y observa cómo recorre el método. Cuando tengas dato real, conecta el MCP en <code className="font-mono text-[0.85rem] bg-warm-50 px-1.5 py-0.5 rounded-v5">mcp.sealmetrics.com</code> desde Claude, ChatGPT, Cursor o Claude Code; el mismo servidor puede incluso dar de alta un sitio nuevo desde el chat, de modo que la herramienta que responde tus preguntas es también la que te configura. La base de medición está cubierta de principio a fin en la página de <Link href="/es/how-it-works" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cómo funciona</Link>.
             </p>
             <p>
               La conclusión es simple, y es el hilo conductor de las cuatro capas: la analítica self-service no empieza por el modelo. Empieza por un dato lo bastante completo para confiar en él y una superficie lo bastante acotada para que el modelo no pueda malinterpretarla. Acierta en eso — como hace Sealmetrics — y la cola del analista se responde casi sola.
@@ -416,6 +417,6 @@ export default function Page() {
           </div>
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

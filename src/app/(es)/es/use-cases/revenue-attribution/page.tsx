@@ -7,6 +7,7 @@ import { REVENUE_ATTRIBUTION_MODIFIED, revenueAttributionEs as content } from "@
 import "@/components/v4/problem-landing-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 /** The Spanish page is new; the English one was published on 2026-05-29. */
 const PUBLISHED_ES = "2026-09-14";
@@ -45,7 +46,7 @@ export const metadata: Metadata = {
 
 export default function RevenueAttributionPageEs() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "Atribución de ingresos", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
@@ -63,6 +64,6 @@ export default function RevenueAttributionPageEs() {
       <JsonLd data={howToSchema({ name: content.method.howToName, description: content.method.howToDescription, url: URL, steps: content.method.steps })} />
       {content.proof.quote && <JsonLd data={quotationSchema({ text: content.proof.quote.text, spokenBy: content.proof.quote.person, spokenByRole: content.proof.quote.role, url: URL })} />}
       <ProblemLandingSignal content={content} />
-    </>
+    </V5Page>
   );
 }

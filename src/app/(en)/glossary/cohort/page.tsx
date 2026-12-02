@@ -8,6 +8,7 @@ import { definedTermSchema, breadcrumbSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "What Is Cohort Analysis? — Sealmetrics Glossary",
@@ -37,11 +38,11 @@ export const metadata: Metadata = {
 
 export default function CohortPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Cohort" }]} />
       <JsonLd data={definedTermSchema({ name: "Cohort", description: "A group sharing a starting characteristic, tracked over time to compare behaviour between groups.", url: "/glossary/cohort", related: [{ name: "Funnel", url: "/glossary/funnel" }, { name: "Customer Lifetime Value (LTV)", url: "/glossary/customer-lifetime-value" }, { name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Cohort", url: "/glossary/cohort" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -50,7 +51,7 @@ export default function CohortPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               A group sharing a starting characteristic — usually first visit or first purchase in the same period — tracked over time to compare behaviour between groups rather than across a whole audience.
             </p>
@@ -94,6 +95,6 @@ export default function CohortPage() {
         </div>
       </div>
     </article>
-    </>
+    </V5Page>
   );
 }
