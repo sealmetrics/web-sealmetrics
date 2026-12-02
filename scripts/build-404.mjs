@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Publishes out/404.html — the page GitHub Pages serves for any URL that does
+ * Publishes out/404.html — the page the static host serves for any URL that does
  * not exist — and removes the scaffolding used to produce it.
  *
  * WHY A ROUTE + A MOVE, RATHER THAN app/not-found.tsx
@@ -57,7 +57,7 @@ rmSync(sourceDir, { recursive: true, force: true });
 // out/404/index.html, both carrying the unbranded default "404: This page
 // could not be found." Leaving them published puts a second, worse 404 on two
 // crawlable URLs — /404/ in particular is a path people and crawlers do hit.
-// out/404.html (the file we just wrote) is the one GitHub Pages serves.
+// out/404.html (the file we just wrote) is the one the static host (Vercel) serves.
 for (const dir of ["_not-found", "404"]) {
   const p = path.join(OUT, dir);
   if (existsSync(p)) rmSync(p, { recursive: true, force: true });

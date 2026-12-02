@@ -109,7 +109,7 @@ jobs:
     needs: [stamp]
     if: always() && needs.stamp.result != 'failure'
     steps:
-      # Action majors kept in lockstep with deploy.yml — this workflow is only
+      # Action majors kept in lockstep with deploy-vercel.yml — this workflow is only
       # a useful pre-merge signal if it builds the way the deploy builds.
       # En ramas de agente hay que coger la PUNTA DE LA RAMA, no el merge
       # commit que GitHub calcula para el PR: el sellado acaba de empujar un

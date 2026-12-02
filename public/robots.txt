@@ -14,9 +14,9 @@ Disallow: /es/demo/thank-you
 #                   (see /llms-md-index.txt for the full list)
 #   /llms-full.txt  hand-written reference digest of the whole product
 #
-# The site is a static export on GitHub Pages, so we cannot serve
-# `Vary: Accept` content negotiation or an X-Robots-Tag header on those files.
-# Instead: classic search crawlers are told not to index them (the HTML is
+# The site is a static export (on Vercel since Dec 2026; on GitHub Pages
+# before). There is no `Vary: Accept` content negotiation or X-Robots-Tag
+# header on those files yet. Instead: classic search crawlers are told not to index them (the HTML is
 # canonical and must stay the only indexable copy), while AI crawlers are
 # explicitly allowed to fetch them. Removing these Disallow lines would let
 # duplicate plain-text copies of every page compete in the search index.
