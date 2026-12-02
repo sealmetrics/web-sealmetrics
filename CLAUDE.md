@@ -128,6 +128,7 @@ Sealmetrics competes in the **enterprise analytics** tier, NOT in the privacy-li
 **Positioning frame:**
 - Sealmetrics is enterprise-grade analytics at a fraction of GA360/Adobe pricing
 - The differentiator is measuring the traffic lost to the cookie banner (cookieless, no consent dependency) + EU-only analytics hosting + AI supervision. Never "100%" or "complete data" as a coverage claim
+  - **One approved exception** (founder decision 2026-12-02): the new home's second H2, "Feed your agents clean, unmodeled, complete data." / "Alimenta a tus agentes con data limpia, sin modelar y completa." Rafa wants it worded so. It covers that headline only; do not reuse "complete data" elsewhere on the strength of it. Pending the same exception in the brain's `11-quality/REGLAS-UNIFICADAS.md`, which still wins until it is added
 - Frame price as investment vs. cost of bad decisions on incomplete data
 
 ## Copywriting Rules
