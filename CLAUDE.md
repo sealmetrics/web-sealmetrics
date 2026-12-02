@@ -95,7 +95,7 @@ Ported from the Sites redesign. **v3 tokens still exist in `globals.css` and mus
 - Production is **Vercel** since 2 Dec 2026: team **Sealmetrics**, project `sealmetrics-web`, deployed by `.github/workflows/deploy-vercel.yml` on every push to `main` (`vercel build` → IndexNow → `vercel deploy --prebuilt`). The project has no Git connection on Vercel on purpose: the Git integration would publish before IndexNow can compare sitemaps
 - **Only the web moved.** The DNS change touched the apex A records and the `www` CNAME, nothing else: the pixel (`t`, `pixel-pre*`), `my`, `api`, `app`, `mcp`, mail and `docs` stay on their own records and infrastructure. Never move the nameservers as part of web work
 - **`vercel.json` is now served**: HSTS (deliberately without `includeSubDomains`/`preload`, so the subdomains are not bound by it), CSP in report-only mode, X-Frame-Options, Referrer-Policy and cache rules. `scripts/audit-csp.mjs` still lints it
-- `deploy.yml` keeps publishing the same commit to GitHub Pages only as a rollback copy for a few days (rolling back is a DNS change); it no longer notifies IndexNow. Delete it when the rollback window closes
+- GitHub Pages was retired on 2 Dec 2026, after the site was verified on Vercel: `deploy.yml`, `public/CNAME` and `public/.nojekyll` are gone and Pages is disabled on the repo. Rolling back now means re-enabling Pages and restoring those files, not just a DNS change
 - Still true until changed on purpose: redirects are `<meta http-equiv="refresh">` stubs, not 301s, and there is no `X-Robots-Tag` and no `Vary: Accept` content negotiation. Vercel can now do all three; each is a separate, deliberate change
 
 ## GEO Rules (machine-readable surface)

@@ -6,10 +6,10 @@
  *   /                    →  /index.md
  *
  * WHY STATIC .md FILES AND NOT CONTENT NEGOTIATION
- * The site is `output: "export"` deployed to GitHub Pages. There is no server
- * and no edge worker we control (see INFRA-MIGRATION.md), so `Accept:
- * text/markdown` + `Vary: Accept` is not implementable here — it would need a
- * hosting migration. Static `.md` twins give agents the same payload with the
+ * The site is `output: "export"`. On GitHub Pages (until Dec 2026) there was no
+ * server or edge we controlled, so `Accept: text/markdown` + `Vary: Accept`
+ * was not implementable; on Vercel it could be added with header rules, but it
+ * is not built yet. Static `.md` twins give agents the same payload with the
  * hosting we actually have.
  *
  * GUARANTEES
