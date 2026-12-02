@@ -17,9 +17,9 @@ const PILLAR_DATE_PUBLISHED = "2026-05-28";
 const PILLAR_DATE_MODIFIED = "2026-09-21";
 
 export const metadata: Metadata = {
-  title: "Consentless analytics — measuring without cookie banners",
+  title: "Consentless Analytics: GDPR-Compliant Measurement Without Cookie Banners",
   description:
-    "Consentless analytics: when web measurement can run without cookie banners under GDPR and ePrivacy, the CNIL exemption, and the limits by country.",
+    "Yes, analytics can run without a cookie banner under the CNIL's exemption: no cookie, no persistent identifier, aggregate-only data. Here is the exemption, the evidence, and the limits by country.",
   openGraph: {
     title: "Consentless analytics — built to comply with the GDPR",
     description:
@@ -149,12 +149,12 @@ export default function ConsentlessAnalyticsPillar() {
             className="h-display mx-auto mt-5"
             style={{ maxWidth: "24ch" }}
           >
-            Analytics without consent banners.{" "}
+            Yes, you can measure without a cookie banner.{" "}
             <em
               className="italic font-medium"
               style={{ color: "#E8B84B", fontStyle: "italic" }}
             >
-              Built to comply with the GDPR, not by paperwork.
+              Here is the exemption it has to meet, and the data behind it.
             </em>
           </h1>
           <ComparisonByline dateModified={PILLAR_DATE_MODIFIED} locale="en" />
@@ -173,17 +173,22 @@ export default function ConsentlessAnalyticsPillar() {
       <TldrBlock
         answer={
           <>
-            Cookieless analytics and consent-exempt analytics describe
-            different things. Some analytics configurations may qualify for
-            a consent exemption, depending on their purpose and operation. Removing cookies alone does not establish
-            whether a deployment needs consent: the data collected, tracking
-            purposes, identifiers and applicable rules also matter. When
-            evaluating Sealmetrics, review the actual
-            implementation, data flows, hosting and reporting needs rather
-            than relying on a cookieless label. Check the relevant
-            regulator&apos;s conditions and the vendor&apos;s configuration
-            guidance. Avoid treating either the absence of cookies or a
-            product description as a blanket compliance guarantee.
+            Yes: audience measurement can run without a cookie banner when it
+            meets the conditions of the CNIL&apos;s consent exemption — no
+            cookie, no localStorage, no persistent identifier, and
+            aggregate-only reporting. Sealmetrics is built on that path:
+            first-party, server-side collection with nothing written to the
+            terminal device. The reason this matters is in our own client
+            data: cookie banners reject between 40% and 60% of EU traffic,
+            and of those who do accept, 40% don&apos;t consent on the first
+            pageview. On one Shopify store we measured over 48 days, GA4
+            failed to record 29% of visits outright. Cookieless analytics and
+            consent-exempt analytics are not the same claim — removing
+            cookies alone does not settle whether consent is required. Check
+            the data processed, the storage and access practices, and the
+            applicable national guidance for your own deployment before
+            treating a cookieless label or a vendor description as proof of
+            compliance.
           </>
         }
         bullets={[
@@ -483,7 +488,7 @@ export default function ConsentlessAnalyticsPillar() {
               </h3>
               <ul className="space-y-2 text-[15px] leading-[1.6] text-ink list-none pl-0">
                 {[
-                  "Sets no cookie, writes no localStorage, no visitor ID generated.",
+                  "No identifier stored on the device; an ephemeral session pseudonym rotates daily and cannot be reconstructed once rotated.",
                   "Review the collection and processing stages to establish whether personal data is involved.",
                   "Review terminal-device storage and access practices separately from reporting output.",
                   "Review the deployed configuration against the applicable local guidance and exemption conditions.",
@@ -530,7 +535,7 @@ export default function ConsentlessAnalyticsPillar() {
               {
                 name: "Sub-processor list",
                 detail:
-                  "Full list of sub-processors with their roles, jurisdictions and DPAs ships inside the TPSR package. All EU-only by policy.",
+                  "Full list of sub-processors with their roles, jurisdictions and DPAs ships inside the TPSR package. All sub-processors handling visitor data are EU-only; service emails are sent via a US sub-processor under SCCs (see DPA Annex 3).",
               },
               {
                 name: "Hosting & residency",
