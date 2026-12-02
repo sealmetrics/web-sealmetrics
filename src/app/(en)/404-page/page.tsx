@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { NotFoundContent } from "@/components/ui/NotFoundContent";
+import { V5Page } from "@/components/v5";
 
 /**
  * Source route for out/404.html — the page GitHub Pages serves for any URL
@@ -39,5 +40,9 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <NotFoundContent />;
+  return (
+    <V5Page>
+      <NotFoundContent />
+    </V5Page>
+  );
 }

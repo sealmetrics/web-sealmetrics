@@ -1,3 +1,4 @@
+import { V5Page } from "@/components/v5";
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/ui/JsonLd";
@@ -40,6 +41,7 @@ export function RealityLanding({ locale }: { locale: "es" | "en" }) {
       </div>
     </header>
     <main id="main-content">
+<V5Page>
       <section className="reality-hero">
         <div className="reality-wrap">
           <nav className="reality-breadcrumb reality-mono" aria-label="Breadcrumb"><Link href={`${prefix}/`}>{t.home}</Link><span>/</span><span>{t.breadcrumb}</span></nav>
@@ -127,7 +129,8 @@ export function RealityLanding({ locale }: { locale: "es" | "en" }) {
       <div className="reality-faq reality-wrap"><FaqSection items={faqs} locale={locale} heading={t.faqTitle} /></div>
 
       <section className="reality-final"><div className="reality-wrap"><p className="reality-kicker">{t.finalTag}</p><Title start={t.finalStart} end={t.finalEnd} /><p>{t.finalBody}</p><div data-md="skip" className="reality-actions"><Cta>{t.cta}</Cta></div><p className="reality-free"><strong>{t.free}</strong><span>{t.noCard}</span></p><p className="reality-final-line">{t.finalLine}</p><Link className="reality-text-link" href={`${prefix}/demo/`}>{t.demo}<Arrow /></Link></div></section>
-    </main>
+    </V5Page>
+</main>
     <footer className="reality-footer"><div className="reality-wrap"><Link href={`${prefix}/`} aria-label="Sealmetrics"><Image src="/logos/logo-sealmetrics.svg" width={168} height={30} alt="Sealmetrics" unoptimized /></Link><p>{t.footer}</p><nav aria-label={locale === "es" ? "Legal" : "Legal information"}><Link href="/privacy/">{t.privacy}</Link><Link href="/terms/">{t.terms}</Link></nav><span className="reality-mono">© 2026 SEALMETRICS</span></div></footer>
   </div>;
 }

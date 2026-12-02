@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { FreeAuditForm } from "./FreeAuditForm";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Free Pixel & GDPR Audit — Sealmetrics",
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
 
 export default function FreeAuditPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Free Audit" }]} />
       <JsonLd
         data={breadcrumbSchema([
@@ -64,7 +65,7 @@ export default function FreeAuditPage() {
 
           {/* Right column: what's inside the report */}
           <aside>
-            <div className="bg-white border border-warm-100 rounded-[4px] p-7 sm:p-8">
+            <div className="bg-white border border-warm-100 rounded-v5 p-7 sm:p-8">
               <h3 className="font-serif text-[1.1rem] text-text-primary mb-5">
                 What is in your report
               </h3>
@@ -124,7 +125,7 @@ export default function FreeAuditPage() {
               </ul>
             </div>
 
-            <div className="mt-5 p-5 border border-warm-100 rounded-[4px] bg-warm-50">
+            <div className="mt-5 p-5 border border-warm-100 rounded-v5 bg-warm-50">
               <p className="text-[0.75rem] text-text-tertiary uppercase tracking-wider mb-2">
                 How it works
               </p>
@@ -212,6 +213,6 @@ export default function FreeAuditPage() {
           </div>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

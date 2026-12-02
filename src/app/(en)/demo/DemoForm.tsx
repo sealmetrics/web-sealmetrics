@@ -402,7 +402,7 @@ export function DemoForm() {
           <button
             type="submit"
             disabled={submitting || !turnstileToken}
-            className="w-full py-3.5 text-[15px] font-semibold text-white bg-ink rounded-md hover:bg-brand transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+            className="w-full py-3.5 text-[15px] font-semibold text-black bg-v5-acid rounded-v5-pill shadow-v5-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
           >
             {submitting ? "Sending…" : "Talk with a Privacy-Analytics Specialist →"}
           </button>

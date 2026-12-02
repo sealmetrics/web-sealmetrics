@@ -4,6 +4,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { publishedChapters } from "@/lib/content/open";
 import { OpenIndexSignal } from "@/components/v4/OpenIndexSignal";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Open — How we measure at Sealmetrics",
@@ -49,10 +50,10 @@ export default function OpenIndexPage() {
   };
 
   return (
-    <>
+    <V5Page>
       <JsonLd data={bookSchema} />
       <JsonLd data={breadcrumbSchema([{ name: "Open", url: "/open" }])} />
       <OpenIndexSignal />
-    </>
+    </V5Page>
   );
 }

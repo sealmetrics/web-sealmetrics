@@ -4,6 +4,7 @@ import { CheckoutStatus } from "@/components/ui/CheckoutStatus";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const title = "Payment received — Sealmetrics";
 const description =
@@ -37,7 +38,7 @@ export const metadata: Metadata = {
 
 export default function CheckoutSuccessPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Pricing", href: "/pricing" }, { label: "Payment received" }]} />
       <JsonLd
         data={breadcrumbSchema([
@@ -56,6 +57,6 @@ export default function CheckoutSuccessPage() {
         primary={{ label: "Go to my dashboard", href: "https://my.sealmetrics.com" }}
         secondary={{ label: "Contact us", href: "/contact" }}
       />
-    </>
+    </V5Page>
   );
 }

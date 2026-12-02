@@ -168,7 +168,7 @@ export function ThankYouVariantsEs() {
                   className="text-white font-semibold leading-[1.15] tracking-[-0.02em]"
                   style={{ fontSize: "clamp(24px, 3vw, 36px)" }}
                 >
-                  No esperes a la llamada. <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>Instala el píxel ya.</em>
+                  No esperes a la llamada. <em className="not-italic font-medium text-v5-acid">Instala el píxel ya.</em>
                 </h2>
                 <p className="text-white/75 text-[15.5px] leading-[1.6] mt-5 max-w-[52ch]">
                   Crea una cuenta gratis y pega el script de 846 bytes hoy. Cuando hablemos, tu data ya estará fluyendo — así la conversación va sobre <em>tus</em> números, no sobre un deck genérico. Cada día sin medición completa es paid media gastado sobre realidad incompleta.

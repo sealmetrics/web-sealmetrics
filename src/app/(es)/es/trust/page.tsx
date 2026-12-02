@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Centro de confianza — Sealmetrics",
@@ -86,7 +87,7 @@ function DocCard({
 
 export default function TrustEsPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Centro de confianza" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Centro de confianza", url: "/es/trust" }], "es")} />
     <section className="pt-12 pb-28 bg-white">
@@ -191,6 +192,6 @@ export default function TrustEsPage() {
         </div>
       </div>
     </section>
-    </>
+    </V5Page>
   );
 }
