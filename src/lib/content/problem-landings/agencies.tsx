@@ -52,9 +52,9 @@ export const agenciesEn: ProblemLandingContent = {
     { label: "Agencies" },
   ],
   eyebrow: "Audience · Marketing agencies",
-  h1: <>You run the campaigns.<br />You write the report.<br /><em>Who checks it?</em></>,
+  h1: <>Analytics for marketing agencies:<br />one measured layer<br /><em>agency and client both trust.</em></>,
   heroBody:
-    "Your results come from the platforms you run and the client's GA4, and the client knows both have a stake in the answer. Sealmetrics gives agency and client one measured layer, without consent loss and checked against the client's orders. The client owns the organization; your team works inside it with one login across every client.",
+    "Sealmetrics is the neutral layer agencies and their clients share: cookie-less visit counts, revenue attributed to the last click of each session, and a total reconciled against the client's own orders. Your results currently come from the platforms you run and the client's consent-based analytics tool, and the client knows both have a stake in the answer. The client owns the organization; your team works inside it with one login across every client.",
   heroPrimary: { label: "See the client setup", href: "#method" },
   heroSecondary: { label: "Read the Palladium case", href: "/case-studies/palladium-hotel-group/" },
   heroMicro: "One organization per client · one login across clients · last click per session · EU-hosted in Dublin",
@@ -85,7 +85,7 @@ export const agenciesEn: ProblemLandingContent = {
       client both accept, because neither of them produced it and no ad platform
       grades its own work in it. Agency reporting usually rests on Meta and
       Google Ads, which credit conversions to their own ads, and on the
-      client&apos;s GA4, which does not record visitors who reject the banner.
+      client&apos;s consent-based analytics tool, which does not record visitors who reject the banner.
       Sealmetrics counts visits without cookies and credits revenue to the last
       click of each session, read from the UTMs of the landing page. Each client
       is its own organization, with its own sites, members and billing. One
@@ -105,7 +105,7 @@ export const agenciesEn: ProblemLandingContent = {
     rows: [
       ["Meta Ads Manager", "Conversions Meta credits to its own ads", "Its own attribution window; view-through and modelled conversions, depending on settings", "Revenue measured on the client's site, by campaign"],
       ["Google Ads", "Conversions Google credits to its own ads", "Can claim the same sale Meta claims; modelled conversions where consent is missing", "The same measured revenue, same UTMs, same days"],
-      ["Client GA4", "Sessions from visitors who accepted the banner", "Consent loss is uneven: paid traffic loses more than direct, so the agency's channels look smaller", "A count that does not wait for the banner"],
+      ["Client's consent-based analytics tool", "Sessions from visitors who accepted the banner", "Consent loss is uneven: paid traffic loses more than direct, so the agency's channels look smaller", "A count that does not wait for the banner"],
       ["Agency dashboard", "Whatever the platform connectors return", "Built by the party being evaluated", "A dataset the client owns and can query"],
       ["Client order system or CRM", "Orders that were placed", "Accurate total, no dependable channel", "The reconciliation point for everything above"],
     ],
@@ -113,7 +113,7 @@ export const agenciesEn: ProblemLandingContent = {
       <>
         The gap is measurable. At{" "}
         <Link className={link} href="/case-studies/incapto/">Incapto</Link>,
-        Sealmetrics recorded 11% more direct traffic than GA4 but between 37% and
+        Sealmetrics recorded 11% more direct traffic than the client's consent-based analytics tool but between 37% and
         52% more from paid campaigns: the traffic an agency is judged on was
         understated several times more than direct. At{" "}
         <Link className={link} href="/case-studies/palladium-hotel-group/">Palladium Hotel Group</Link>,
@@ -130,7 +130,7 @@ export const agenciesEn: ProblemLandingContent = {
     body: "When the client does not trust the source, three things happen to the agency, and none of them is about performance.",
     items: [
       ["01", "Quarterly reviews spent defending numbers", "The meeting that should decide next quarter's plan opens with a reconciliation. Brand, finance and the agency arrive with different figures, and the one with the least stake wins by default."],
-      ["02", "Paid work credited below what it delivered", "At Incapto, GA4 showed paid campaigns as 50% of traffic; measured without consent loss they were 62%. An agency judged on the consent-based figure is judged on twelve points less than it drove."],
+      ["02", "Paid work credited below what it delivered", "At Incapto, the client's consent-based analytics tool showed paid campaigns as 50% of traffic; measured without consent loss they were 62%. An agency judged on the consent-based figure is judged on twelve points less than it drove."],
       ["03", "No fair comparison between partners", "Clients that run several agencies or partners cannot compare them when each reports its own platform. Palladium Hotel Group rebuilt its Display model on a neutral base before rebalancing partners, placements and audiences."],
     ],
   },
@@ -184,7 +184,7 @@ export const agenciesEn: ProblemLandingContent = {
     figures: [
       { value: "+165%", label: "Display Cost-per-Search after rebalancing partners on the neutral model", client: "Palladium Hotel Group", href: "/case-studies/palladium-hotel-group/" },
       { value: "15–20%", label: "more sales attributed, checked against the CRM total", client: "Dreamplace Hotels", href: "/case-studies/dreamplace-hotels/" },
-      { value: "+37–52%", label: "more paid-campaign traffic recorded than GA4 in a 48-day parallel run", client: "Incapto", href: "/case-studies/incapto/" },
+      { value: "+37–52%", label: "more paid-campaign traffic recorded than the client's consent-based analytics tool in a 48-day parallel run", client: "Incapto", href: "/case-studies/incapto/" },
     ],
     readCase: "Read the case",
   },
@@ -241,7 +241,7 @@ export const agenciesEs: ProblemLandingContent = {
   eyebrow: "Perfil · Agencias de marketing",
   h1: <>Tú llevas las campañas.<br />Tú haces el informe.<br /><em>¿Quién lo verifica?</em></>,
   heroBody:
-    "Tus resultados salen de las plataformas que gestionas y del GA4 del cliente, y el cliente sabe que ambos tienen interés en la respuesta. Sealmetrics da a agencia y cliente una misma capa medida, sin pérdida por consentimiento y contrastada con los pedidos del cliente. El cliente es dueño de la organización; tu equipo trabaja dentro con un solo acceso para todos los clientes.",
+    "Tus resultados salen de las plataformas que gestionas y de la analítica basada en consentimiento del cliente, y el cliente sabe que ambos tienen interés en la respuesta. Sealmetrics da a agencia y cliente una misma capa medida, sin pérdida por consentimiento y contrastada con los pedidos del cliente. El cliente es dueño de la organización; tu equipo trabaja dentro con un solo acceso para todos los clientes.",
   heroPrimary: { label: "Ver cómo se configura un cliente", href: "#method" },
   heroSecondary: { label: "Leer el caso Palladium", href: "/es/case-studies/palladium-hotel-group/" },
   heroMicro: "Una organización por cliente · un acceso para todos · último clic por sesión · alojado en Dublín",
@@ -272,7 +272,7 @@ export const agenciesEs: ProblemLandingContent = {
       aceptan tanto la agencia como su cliente, porque no la ha producido
       ninguno de los dos y ninguna plataforma publicitaria se pone nota a sí
       misma en ella. Los informes de agencia suelen apoyarse en Meta y Google
-      Ads, que atribuyen las conversiones a sus propios anuncios, y en el GA4 del
+      Ads, que atribuyen las conversiones a sus propios anuncios, y en la analítica basada en consentimiento del
       cliente, que no registra a quien rechaza el banner. Sealmetrics cuenta
       visitas sin cookies y atribuye los ingresos al último clic de cada sesión.
       Cada cliente es una
@@ -293,7 +293,7 @@ export const agenciesEs: ProblemLandingContent = {
     rows: [
       ["Meta Ads Manager", "Las conversiones que Meta atribuye a sus anuncios", "Su propia ventana de atribución; conversiones view-through y modeladas según la configuración", "Ingresos medidos en la web del cliente, por campaña"],
       ["Google Ads", "Las conversiones que Google atribuye a sus anuncios", "Puede reclamar la misma venta que Meta; conversiones modeladas donde falta el consentimiento", "Los mismos ingresos medidos, mismas UTM, mismos días"],
-      ["GA4 del cliente", "Sesiones de quien aceptó el banner", "La pérdida por consentimiento es desigual: el tráfico de pago pierde más que el directo y los canales de la agencia parecen más pequeños", "Un recuento que no espera al banner"],
+      ["Analítica basada en consentimiento del cliente", "Sesiones de quien aceptó el banner", "La pérdida por consentimiento es desigual: el tráfico de pago pierde más que el directo y los canales de la agencia parecen más pequeños", "Un recuento que no espera al banner"],
       ["Panel de la agencia", "Lo que devuelven los conectores de las plataformas", "Lo ha construido la parte evaluada", "Un conjunto de datos que el cliente posee y puede consultar"],
       ["Sistema de pedidos o CRM del cliente", "Los pedidos que se hicieron", "Total exacto, sin un canal fiable detrás", "El punto de conciliación de todo lo anterior"],
     ],
@@ -301,7 +301,7 @@ export const agenciesEs: ProblemLandingContent = {
       <>
         La diferencia se puede medir. En{" "}
         <Link className={link} href="/es/case-studies/incapto/">Incapto</Link>,
-        Sealmetrics registró un 11% más de tráfico directo que GA4, pero entre un
+        Sealmetrics registró un 11% más de tráfico directo que la analítica basada en consentimiento del cliente, pero entre un
         37% y un 52% más desde campañas de pago: el tráfico por el que se evalúa a
         una agencia quedaba varias veces más infravalorado que el directo. En{" "}
         <Link className={link} href="/es/case-studies/palladium-hotel-group/">Palladium Hotel Group</Link>,
@@ -319,7 +319,7 @@ export const agenciesEs: ProblemLandingContent = {
     body: "Cuando el cliente no se fía de la fuente, a la agencia le pasan tres cosas, y ninguna tiene que ver con sus resultados.",
     items: [
       ["01", "Revisiones trimestrales defendiendo cifras", "La reunión que debía decidir el plan del trimestre empieza con una conciliación. Marca, finanzas y agencia llegan con cifras distintas, y gana por defecto la de quien menos interés tiene."],
-      ["02", "Trabajo de pago infravalorado", "En Incapto, GA4 mostraba las campañas de pago como el 50% del tráfico; medidas sin pérdida por consentimiento eran el 62%. Una agencia evaluada con la cifra de GA4 se evalúa con doce puntos menos de los que generó."],
+      ["02", "Trabajo de pago infravalorado", "En Incapto, la analítica basada en consentimiento del cliente mostraba las campañas de pago como el 50% del tráfico; medidas sin pérdida por consentimiento eran el 62%. Una agencia evaluada con la cifra basada en consentimiento se evalúa con doce puntos menos de los que generó."],
       ["03", "Sin comparación justa entre partners", "Un cliente que trabaja con varias agencias o partners no puede compararlos si cada uno reporta desde su plataforma. Palladium Hotel Group rehízo su modelo de Display sobre una base neutral antes de reequilibrar partners, soportes y audiencias."],
     ],
   },
@@ -373,7 +373,7 @@ export const agenciesEs: ProblemLandingContent = {
     figures: [
       { value: "+165%", label: "de mejora del Coste por Búsqueda de Display tras reequilibrar partners con el modelo neutral", client: "Palladium Hotel Group", href: "/es/case-studies/palladium-hotel-group/" },
       { value: "15–20%", label: "más ventas atribuidas, contrastadas con el total del CRM", client: "Dreamplace Hotels", href: "/es/case-studies/dreamplace-hotels/" },
-      { value: "+37–52%", label: "más tráfico de campañas de pago registrado que GA4 en 48 días de medición en paralelo", client: "Incapto", href: "/es/case-studies/incapto/" },
+      { value: "+37–52%", label: "más tráfico de campañas de pago registrado que la analítica basada en consentimiento del cliente en 48 días de medición en paralelo", client: "Incapto", href: "/es/case-studies/incapto/" },
     ],
     readCase: "Leer el caso",
   },
