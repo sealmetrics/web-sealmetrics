@@ -95,6 +95,7 @@
 .sig-case-page h1 em,
 .sig-case-page h2 em { color: var(--acid-ink); font-style: normal; -webkit-text-stroke: 0; }
 .sig-case-page .sig-case-hero h1 em,
+.sig-case-page .sig-case-index-hero h1 em,
 .sig-case-page .sig-case-method h2 em,
 .sig-case-page .sig-case-final h2 em { color: var(--color-v5-acid); }
 .sig-case-hero-body {
