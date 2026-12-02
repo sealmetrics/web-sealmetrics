@@ -5,6 +5,33 @@
   "outputDirectory": "out",
   "cleanUrls": true,
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/free-analytics/",
+      "destination": "/pricing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/single-source-truth-webanalytics/",
+      "destination": "/complete-data/",
+      "statusCode": 301
+    },
+    {
+      "source": "/avoid-cookie-consent/",
+      "destination": "/consentless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookieless-future/",
+      "destination": "/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/support/",
+      "destination": "/demo/",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
