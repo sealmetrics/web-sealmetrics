@@ -1,0 +1,13 @@
+logs.sealmetrics.net {
+	request_body {
+		max_size 20MB
+	}
+	@ingest path /ingest/vercel /health
+	handle @ingest {
+		reverse_proxy 127.0.0.1:8787
+	}
+	handle {
+		respond 404
+	}
+	header -Server
+}
