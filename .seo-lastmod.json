@@ -1498,5 +1498,9 @@
   "/checkout/success/": {
     "hash": "329f575a14522696",
     "date": "2026-10-20"
+  },
+  "/design-system/": {
+    "hash": "6b6d6941da1d181e",
+    "date": "2026-12-02"
   }
 }

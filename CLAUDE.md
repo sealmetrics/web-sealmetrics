@@ -16,6 +16,20 @@ The rules on claims (Schrems II, "100%", universal figures), competitors, ICP, t
 - Fonts: **Onest** (headlines + body), JetBrains Mono (data)
 - No additional JS libraries (no Framer Motion, no animation libs)
 
+## Design System Rules (v5 — redesign, in progress on branch `redesign`)
+
+> The site is being migrated to a new design, built from the home mockup (v42–v44) and staged phase by phase in `MIGRATION-INVENTORY.md`. Until launch, **v5 applies only to pages inside the `src/app/(v5)` route group; every other page is still Signal v4** and follows the section below. Do not port a page to v5 outside its phase.
+
+- **Tokens live in `globals.css` with a `v5-` prefix** (`--color-v5-*`, `--font-v5-*`, `--text-v5-*`, `--radius-v5*`, `--shadow-v5-*`, `--container-v5`). Use them; do not hard-code new values. They were measured from the mockup's CSS, not invented
+- **Two grounds that alternate:** dark slabs (`v5-night` #050606, `night-2`, `night-3`, text `#EDEDED`, muted `#9A9C9E`) for the hero, product windows and the closing CTA; paper (`v5-paper` #F4F1E8, `paper-white`, ink #111412, muted `#55594F`) for reading sections
+- **Acid `#CBFF3D` is the accent:** primary CTA fill, live badges, glows, and text only on dark. On paper, accent text is `v5-acid-ink` #4F6900 (5.55:1). Green, red and amber are data semantics only, never emphasis or CTA
+- **Type is sans only (Rafa, 2 Dec 2026: no serif):** Geist for headlines and body, Geist Mono for labels, data and code. Both are self-hosted in `public/fonts` (`fonts.css`); never load Google Fonts. Headlines weight 600 with negative tracking (`--tracking-v5-display` −0.055em, `--tracking-v5-heading` −0.045em); labels Geist Mono 12px uppercase with +0.06em
+- **Geometry is rounded with soft depth:** radius 8/12/16px, and pill (999px) for buttons and badges. Shadows are soft (`--shadow-v5-acid` on the acid CTA, `--shadow-v5-float` on paper cards, `--shadow-v5-window` on product windows). This is the opposite of Signal's square corners and hard offset shadow, which is why v5 pages cannot live inside the Signal shell (its compatibility layer forces `border-radius: 0 !important` under `#main-content`)
+- **Contrast:** every text token passes WCAG AA on its ground except `v5-dim-dark` (3.95:1) and `v5-dim-light` (3.72:1), which are for large text, borders and icons only. Run `npm run audit:contrast` before a PR, because a dark ground changes every pair
+- **Buttons:** 46px pill. Primary acid fill with black text; secondary white; ghost with a `line-dark-2` border. CTA wording follows the Copywriting Rules (no "Learn more")
+- **Unchanged from Signal:** dashes (—) for bullets, no emojis, SVG line icons, named case studies only, and every SEO/GEO rule in this file
+- **Build gate:** `scripts/audit-signal-design.mjs` applies v5 rules to any route whose HTML carries `data-design-system="v5"` (one H1, self-hosted Geist preloaded, no serif, brand asset) and Signal rules to the rest. `/design-system/` is the internal, noindex reference page for the tokens
+
 ## Design System Rules (v4 — Signal)
 
 > Canonical source is this file. `AGENTS.md` is a symlink to it, so the two cannot drift — an earlier untracked copy went stale and reintroduced retired rules.

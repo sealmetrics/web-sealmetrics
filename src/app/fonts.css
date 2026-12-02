@@ -149,6 +149,48 @@
   size-adjust:134.59%;
 }
 
+/*
+ * Redesign (v5): Geist and Geist Mono, self-hosted. Variable fonts, one file each
+ * covering weights 100–900 and the latin + latin-ext ranges (Spanish included),
+ * from the `geist` npm package 1.9.2. Licence: SIL OFL 1.1 — public/fonts/OFL-Geist.txt.
+ * Fallback metrics computed against Arial with a mixed ES/EN sample (same method
+ * gives 105.05% for Onest, vs the 105.2% next/font produced above).
+ * Not used by any page until the v5 shell lands; the Signal tokens stay as they are.
+ */
+@font-face {
+  font-family: "Geist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/geist-variable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/geist-mono-variable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Geist Fallback";
+  src: local(Arial);
+  ascent-override:95.91%;
+  descent-override:28.15%;
+  line-gap-override:0.0%;
+  size-adjust:104.78%;
+}
+
+@font-face {
+  font-family: "Geist Mono Fallback";
+  src: local(Arial);
+  ascent-override:72.95%;
+  descent-override:21.41%;
+  line-gap-override:0.0%;
+  size-adjust:137.77%;
+}
+
 /* Unlayered on purpose, as next/font's class was: the @theme values in globals.css
    live in a cascade layer and must lose to these. */
 html {

@@ -33,11 +33,24 @@ for (const route of sitemapRoutes) {
   }
 }
 
+const v5Routes = [];
 for (const route of routes) {
   const relative = route === "/" ? "index.html" : `${route.replace(/^\//, "")}index.html`;
   const file = path.join(out, relative);
   const html = readFileSync(file, "utf8");
   const h1 = (html.match(/<h1\b/g) || []).length;
+  // v5 (redesign) routes carry their own marker and their own rules: rounded
+  // geometry is correct there, so the Signal checks would be wrong. Every other
+  // route must still be Signal until the redesign launches.
+  if (html.includes('data-design-system="v5"')) {
+    v5Routes.push(route);
+    if (h1 !== 1) failures.push(`${route}: expected one H1, found ${h1}`);
+    if (html.includes("fonts.googleapis.com") || html.includes("fonts.gstatic.com")) failures.push(`${route}: v5 must self-host its fonts (Google Fonts found)`);
+    if (/Instrument[ +]Serif/i.test(html)) failures.push(`${route}: v5 is sans only (serif font found)`);
+    if (!html.includes("/fonts/geist-variable.woff2")) failures.push(`${route}: Geist is not preloaded`);
+    if (!/\/logos\/logo-sealmetrics(-white)?\.svg/.test(html)) failures.push(`${route}: repository brand asset missing`);
+    continue;
+  }
   if (!html.includes('data-design-system="signal-v4"')) failures.push(`${route}: Signal v4 marker missing`);
   if (h1 !== 1) failures.push(`${route}: expected one H1, found ${h1}`);
   if (html.includes("sm-brand-lockup")) failures.push(`${route}: retired generated wordmark is present`);
@@ -69,5 +82,6 @@ if (failures.length) {
 }
 
 console.log(
-  `[audit-signal-design] ${routes.length} exported routes (${sitemapRoutes.length} indexable + ${routes.length - sitemapRoutes.length} noindex) · Signal marker, one H1, repository brand and square geometry verified.`,
+  `[audit-signal-design] ${routes.length} exported routes (${sitemapRoutes.length} indexable + ${routes.length - sitemapRoutes.length} noindex) · Signal marker, one H1, repository brand and square geometry verified` +
+    (v5Routes.length ? `; ${v5Routes.length} v5 route(s) checked against the v5 rules (one H1, self-hosted Geist, no serif, brand asset).` : "."),
 );

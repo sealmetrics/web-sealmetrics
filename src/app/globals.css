@@ -6,6 +6,73 @@
    ============================================ */
 
 @theme {
+  /* ------------------------------------------------------------------
+     v5 — redesign (mockup v42–v44). Additive: no page uses these until
+     its phase lands. Prefixed `v5-` so nothing collides with Signal v4
+     or v3 while the three coexist; the prefix goes away at launch.
+     Values are the mockup's, measured from its CSS, not reinvented.
+     ------------------------------------------------------------------ */
+
+  /* Dark slabs (hero, product window, closing CTA) */
+  --color-v5-night: #050606;
+  --color-v5-night-2: #08090A;
+  --color-v5-night-3: #0D0F10;
+  --color-v5-surface: rgba(255, 255, 255, 0.025);
+  --color-v5-surface-2: rgba(255, 255, 255, 0.045);
+  --color-v5-line-dark: rgba(255, 255, 255, 0.08);
+  --color-v5-line-dark-2: rgba(255, 255, 255, 0.14);
+  --color-v5-text-dark: #EDEDED;
+  --color-v5-muted-dark: #9A9C9E;
+  --color-v5-dim-dark: #6B6E70;      /* 3.95:1 on night: large text, borders and icons only */
+
+  /* Light sections (paper) — same paper and ink as Signal */
+  --color-v5-paper: #F4F1E8;
+  --color-v5-paper-white: #FFFDF7;
+  --color-v5-ink: #111412;
+  --color-v5-muted-light: #55594F;
+  --color-v5-dim-light: #7A7D72;     /* 3.72:1 on paper: large text, borders and icons only */
+  --color-v5-line-light: rgba(17, 20, 18, 0.12);
+  --color-v5-line-light-2: rgba(17, 20, 18, 0.2);
+
+  /* Accent. Bright acid only on dark or as a fill; on paper use acid-ink */
+  --color-v5-acid: #CBFF3D;
+  --color-v5-acid-dim: rgba(203, 255, 61, 0.12);
+  --color-v5-acid-ink: #4F6900;
+  --color-v5-acid-ink-strong: #3D5200;
+
+  /* Data semantics only — never emphasis or CTA */
+  --color-v5-positive-dark: #7FD18B;
+  --color-v5-negative-dark: #FF8F86;
+  --color-v5-negative-light: #B5423B;
+  --color-v5-warn: #E8B84B;
+  --color-v5-quote: #2E5C8A;
+
+  /* Type: sans only (Rafa, 2 Dec 2026: no serif) */
+  --font-v5-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-v5-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+  --text-v5-h1: clamp(40px, 4.6vw, 70px);
+  --text-v5-h2: clamp(34px, 4vw, 60px);
+  --text-v5-close: clamp(48px, 7vw, 96px);
+  --text-v5-lede: clamp(17px, 1.5vw, 20px);
+  --text-v5-body: 16px;
+  --text-v5-label: 12px;
+  --tracking-v5-display: -0.055em;
+  --tracking-v5-heading: -0.045em;
+  --tracking-v5-label: 0.06em;
+  --leading-v5-display: 0.98;
+  --leading-v5-heading: 1.02;
+  --leading-v5-body: 1.55;
+
+  /* Geometry: rounded, soft depth (the opposite of Signal's square + hard shadow) */
+  --radius-v5-sm: 8px;
+  --radius-v5: 12px;
+  --radius-v5-lg: 16px;
+  --radius-v5-pill: 999px;
+  --shadow-v5-acid: 0 0 0 1px rgba(203, 255, 61, 0.4), 0 8px 30px -8px rgba(203, 255, 61, 0.55);
+  --shadow-v5-float: 0 40px 80px -30px rgba(17, 20, 18, 0.35);
+  --shadow-v5-window: 0 40px 120px -20px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(0, 0, 0, 0.6);
+  --container-v5: 1200px;
+
   /* Signal v4 — additive until every v3 page has migrated */
   --color-paper: #F4F1E8;
   --color-paper-white: #FFFDF7;
