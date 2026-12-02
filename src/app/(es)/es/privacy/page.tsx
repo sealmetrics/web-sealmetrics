@@ -4,6 +4,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Política de Privacidad — Sealmetrics",
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPageEs() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Política de Privacidad" }]} />
       <JsonLd
         data={breadcrumbSchema([
@@ -686,6 +687,6 @@ export default function PrivacyPageEs() {
           </div>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

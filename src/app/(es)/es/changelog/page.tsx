@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Changelog de Sealmetrics — Novedades de producto",
@@ -185,7 +186,7 @@ const typeLabels: Record<string, string> = {
 function typeBadgeColor(type: string): string {
   switch (type) {
     case "New":
-      return "text-green-muted";
+      return "text-v5-acid-ink";
     case "Improved":
       return "text-blue-accent";
     case "Launch":
@@ -199,7 +200,7 @@ function typeBadgeColor(type: string): string {
 
 export default function ChangelogPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Changelog" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Changelog", url: "/es/changelog" }])} />
       {/* Hero */}
@@ -255,7 +256,7 @@ export default function ChangelogPage() {
           </p>
           <a
             href="https://my.sealmetrics.com/register"
-            className="inline-flex items-center px-7 py-3 text-[0.9rem] font-medium text-white bg-text-primary rounded-[4px] no-underline hover:bg-[#333] transition-colors"
+            className="inline-flex items-center px-7 py-3 text-[0.9rem] font-medium text-black bg-v5-acid shadow-v5-acid rounded-v5-pill no-underline hover:-translate-y-px transition"
           >
             Empieza gratis
           </a>
@@ -267,6 +268,6 @@ export default function ChangelogPage() {
           </p>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

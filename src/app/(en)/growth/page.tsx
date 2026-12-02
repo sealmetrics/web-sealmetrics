@@ -3,6 +3,7 @@ import { GrowthIndexSignal } from "@/components/v4/GrowthIndexSignal";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema, collectionPageSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Growth — Practical systems for digital teams",
@@ -28,10 +29,10 @@ export const metadata: Metadata = {
 
 export default function GrowthPage() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={collectionPageSchema({ name: "Growth", description: "Practical thinking on measurement, attribution, privacy, and revenue for digital teams.", url: "/growth" })} />
       <JsonLd data={breadcrumbSchema([{ name: "Growth", url: "/growth" }])} />
       <GrowthIndexSignal />
-    </>
+    </V5Page>
   );
 }

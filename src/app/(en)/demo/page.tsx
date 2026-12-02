@@ -7,6 +7,7 @@ import { getAlternates } from "@/lib/i18n/navigation";
 import { DemoForm } from "./DemoForm";
 import { ogImage } from "@/lib/seo/og";
 import { getCaseStudy } from "@/lib/content/case-studies";
+import { V5Page } from "@/components/v5";
 
 /**
  * Named proof, in place of the anonymous "European fashion retailer" quote
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
 
 export default function DemoPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Book a demo" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Book a demo", url: "/demo" }])} />
 
@@ -167,7 +168,7 @@ export default function DemoPage() {
                 offers must be a calendar, not a 6-question form and a 24h wait. */}
             <div className="lg:sticky lg:top-24">
               <div className="p-6 bg-ink text-white rounded-xl">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-amber">
+                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-v5-acid">
                   Book directly
                 </span>
                 <h2
@@ -220,6 +221,6 @@ export default function DemoPage() {
           </div>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

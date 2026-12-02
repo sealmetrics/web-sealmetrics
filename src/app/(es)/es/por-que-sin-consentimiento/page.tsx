@@ -7,6 +7,7 @@ import { WHY_NO_CONSENT_MODIFIED, WHY_NO_CONSENT_PUBLISHED, whyNoConsentEs as co
 import "@/components/v4/why-no-consent-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const URL = "/es/por-que-sin-consentimiento";
 const TITLE = "Por qué Sealmetrics mide sin consentimiento";
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
 
 export default function PorQueSinConsentimientoPage() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "Por qué sin consentimiento", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
@@ -59,6 +60,6 @@ export default function PorQueSinConsentimientoPage() {
       />
       <JsonLd data={faqPageSchema(content.faq, URL)} />
       <WhyNoConsentSignal content={content} />
-    </>
+    </V5Page>
   );
 }

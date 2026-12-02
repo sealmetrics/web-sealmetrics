@@ -171,7 +171,7 @@ export function ThankYouVariants() {
                   className="text-white font-semibold leading-[1.15] tracking-[-0.02em]"
                   style={{ fontSize: "clamp(24px, 3vw, 36px)" }}
                 >
-                  Don&apos;t wait for the call. <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>Install the pixel now.</em>
+                  Don&apos;t wait for the call. <em className="not-italic font-medium text-v5-acid">Install the pixel now.</em>
                 </h2>
                 <p className="text-white/75 text-[15.5px] leading-[1.6] mt-5 max-w-[52ch]">
                   Create a free account and paste the 846-byte script today. By the time we talk, your data will already be flowing — so the conversation is about <em>your</em> numbers, not a generic deck. Every day without complete measurement is paid media spent on incomplete reality.

@@ -11,6 +11,7 @@ import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
 import { HowToSteps } from "@/components/ui/HowToSteps";
 import { mcpSetupStepsEs } from "@/lib/content/mcp-setup";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Analítica con IA — IA privada sobre datos completos UE",
@@ -158,7 +159,7 @@ const useCases = [
 
 export default function AiAnalyticsEsPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Analítica con IA" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Analítica con IA", url: "/es/ai-analytics" }])} />
       <JsonLd data={faqPageSchema(faqs.map((f) => ({ question: f.q, answer: f.a })), "/es/ai-analytics")} />
@@ -184,7 +185,7 @@ export default function AiAnalyticsEsPage() {
               style={{ fontSize: "clamp(44px, 6.4vw, 88px)" }}
             >
               Pregúntale lo que sea a tu analítica.{" "}
-              <em className="italic font-medium" style={{ color: "#2D8B6D", fontStyle: "italic" }}>
+              <em className="not-italic font-medium text-v5-acid-ink">
                 Fíate de la respuesta.
               </em>
             </h1>
@@ -197,7 +198,7 @@ export default function AiAnalyticsEsPage() {
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
                 href="/es/demo"
-                className="inline-flex items-center justify-center bg-ink text-white px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:brightness-110"
+                className="inline-flex items-center justify-center bg-v5-acid text-black px-8 py-4 rounded-v5-pill shadow-v5-acid text-[15px] font-semibold no-underline hover:brightness-110"
               >
                 Reserva una demo →
               </Link>
@@ -244,7 +245,7 @@ export default function AiAnalyticsEsPage() {
               style={{ fontSize: "clamp(36px, 4.4vw, 60px)" }}
             >
               El LLM es la parte fácil.{" "}
-              <em className="italic font-medium" style={{ color: "#2D8B6D", fontStyle: "italic" }}>
+              <em className="not-italic font-medium text-v5-acid-ink">
                 Las respuestas fiables son lo difícil.
               </em>
             </h2>
@@ -361,7 +362,7 @@ export default function AiAnalyticsEsPage() {
             <div className="mt-9 flex flex-col sm:flex-row gap-3">
               <Link
                 href="/es/product"
-                className="inline-flex items-center justify-center bg-ink text-white px-7 py-3.5 rounded-md text-[14px] font-semibold no-underline hover:brightness-110"
+                className="inline-flex items-center justify-center bg-v5-acid text-black px-7 py-3.5 rounded-v5-pill shadow-v5-acid text-[14px] font-semibold no-underline hover:brightness-110"
               >
                 Ver LENS AI en la plataforma →
               </Link>
@@ -384,7 +385,7 @@ export default function AiAnalyticsEsPage() {
             <div className="my-6 h-px bg-white/10" />
             <p className="text-[13px] leading-[1.7] text-white/80">
               El tráfico aguantó — esto es un problema de conversión, no de adquisición. Está aislado en tu
-              página de <code className="text-amber">/checkout</code>, donde la tasa cayó a mitad de semana
+              página de <code className="text-v5-acid">/checkout</code>, donde la tasa cayó a mitad de semana
               y arrastró las conversiones de directo, mientras la búsqueda de pago no se vio afectada. La
               pérdida de revenue se concentra en una sola categoría. Empieza por la página de checkout, no
               por el presupuesto de medios.
@@ -494,7 +495,7 @@ export default function AiAnalyticsEsPage() {
         titleEn={
           <>
             Give your AI complete data.{" "}
-            <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>
+            <em className="not-italic font-medium text-v5-acid">
               Then trust what it tells you.
             </em>
           </>
@@ -502,7 +503,7 @@ export default function AiAnalyticsEsPage() {
         titleEs={
           <>
             Dale a tu IA datos completos.{" "}
-            <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>
+            <em className="not-italic font-medium text-v5-acid">
               Y fíate de lo que te diga.
             </em>
           </>
@@ -512,6 +513,6 @@ export default function AiAnalyticsEsPage() {
         primaryTextEn="Book a Demo →"
         primaryTextEs="Reserva una demo →"
       />
-    </>
+    </V5Page>
   );
 }

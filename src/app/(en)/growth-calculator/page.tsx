@@ -6,6 +6,7 @@ import { breadcrumbSchema, webApplicationSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Growth Calculator — Sealmetrics",
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Growth Calculator" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Growth Calculator", url: "/growth-calculator" }])} />
       <JsonLd data={webApplicationSchema({ name: "Growth Calculator", description: "Estimate the revenue growth potential of switching to complete analytics.", url: "/growth-calculator" })} />
@@ -58,11 +59,11 @@ export default function Page() {
 
       <FinalCtaSharedV3
         locale="en"
-        titleEn={<>See where <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>to scale next.</em></>}
-        titleEs={<>Ve dónde <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>escalar ahora.</em></>}
+        titleEn={<>See where <em className="not-italic font-medium text-v5-acid">to scale next.</em></>}
+        titleEs={<>Ve dónde <em className="not-italic font-medium text-v5-acid">escalar ahora.</em></>}
         ledeEn="30 minutes. We run your traffic through the growth projection — live, against your current analytics."
         ledeEs="30 min. Pasamos tu tráfico por la proyección de crecimiento — en directo, contra tu analítica actual."
       />
-    </>
+    </V5Page>
   );
 }

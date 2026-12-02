@@ -17,6 +17,7 @@ import {
   Close,
 } from "@/components/landing/RoasRealSectionsEn";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 /* Cold paid-traffic landing for eCommerce (EN). Twin of /es/roas-real/.
    noindex/follow by decision: it targets no keyword, has no inbound internal
@@ -56,6 +57,7 @@ export default function RealRoasPage() {
     <>
       <LandingHeader ctaHref="/audit/" ctaLabel="Free audit" />
       <main id="main-content">
+        <V5Page>
         <Hero />
         <Symptoms />
         {/* Social proof sits right behind the symptom: whoever recognises
@@ -72,6 +74,7 @@ export default function RealRoasPage() {
         <UseCases />
         <PriceDoors />
         <Close />
+        </V5Page>
       </main>
       <LandingFooter locale="en" />
     </>

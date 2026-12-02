@@ -6,6 +6,7 @@ import { getAlternates } from "@/lib/i18n/navigation";
 import { ogImage } from "@/lib/seo/og";
 import "@/components/v4/brand-monitoring-signal.css";
 import "@/components/v4/brand-check.css";
+import { V5Page } from "@/components/v5";
 
 const title = "Puntuación de visibilidad en IA de tu marca, gratis";
 const description =
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
 
 export default function PaginaQueDicenLasIa() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "Qué dicen las IA", url: "/es/que-dicen-las-ia" }])} />
       <JsonLd
         data={webApplicationSchema({
@@ -49,6 +50,6 @@ export default function PaginaQueDicenLasIa() {
         })}
       />
       <WhatAiSaysPage locale="es" />
-    </>
+    </V5Page>
   );
 }

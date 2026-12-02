@@ -6,6 +6,7 @@ import { breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { CareersForm } from "@/components/forms/CareersForm";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Trabaja con nosotros — Sealmetrics",
@@ -104,7 +105,7 @@ const FAQ = [
 
 export default function CareersPageEs() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Trabaja con nosotros" }]} locale="es" />
       <JsonLd
         data={breadcrumbSchema([
@@ -134,7 +135,7 @@ export default function CareersPageEs() {
           <div className="mt-9">
             <a
               href="#apply"
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-md text-[15px] font-semibold text-white bg-ink no-underline hover:bg-brand transition-colors"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-v5-pill shadow-v5-acid text-[15px] font-semibold text-black bg-v5-acid no-underline hover:-translate-y-px transition"
             >
               Presentar candidatura con enlaces →
             </a>
@@ -336,6 +337,6 @@ export default function CareersPageEs() {
           </p>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

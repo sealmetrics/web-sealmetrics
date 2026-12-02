@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema, faqPageSchema, servicePageSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
 import "@/components/v4/brand-monitoring-signal.css";
+import { V5Page } from "@/components/v5";
 
 const title = "Monitorización de marca en IA — Qué dicen los modelos de ti";
 const description =
@@ -41,7 +42,7 @@ export const metadata: Metadata = {
 
 export default function PaginaMonitorizacionMarcaIa() {
   return (
-    <>
+    <V5Page>
       <JsonLd
         data={breadcrumbSchema([
           { name: "Monitorización de marca en IA", url: "/es/ai-brand-monitoring" },
@@ -63,6 +64,6 @@ export default function PaginaMonitorizacionMarcaIa() {
         )}
       />
       <BrandMonitoringSignal locale="es" />
-    </>
+    </V5Page>
   );
 }

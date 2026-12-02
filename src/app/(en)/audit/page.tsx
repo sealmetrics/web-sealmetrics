@@ -6,6 +6,7 @@ import { breadcrumbSchema, servicePageSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { AuditForm } from "@/components/audit/AuditForm";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Free measurement audit — Sealmetrics",
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Free audit" }]} />
       <JsonLd
         data={breadcrumbSchema([{ name: "Free audit", url: "/audit" }])}
@@ -77,7 +78,7 @@ export default function Page() {
           what it is not, is the part a reader and an AI engine both need. */}
       <section className="bg-paper border-t border-hairline py-16 md:py-20">
         <div className="max-w-[760px] mx-auto px-5 sm:px-8">
-          <h2 className="text-[32px] md:text-[40px] font-[790] tracking-[-0.045em] leading-[0.95] text-ink">
+          <h2 className="text-[32px] md:text-[40px] font-semibold tracking-[-0.045em] leading-[0.95] text-ink">
             What you get back
           </h2>
           <p className="text-ink-soft mt-6 leading-[1.6] text-[17px] max-w-[62ch]">
@@ -126,7 +127,7 @@ export default function Page() {
             </li>
           </ul>
 
-          <h2 className="text-[32px] md:text-[40px] font-[790] tracking-[-0.045em] leading-[0.95] text-ink mt-16">
+          <h2 className="text-[32px] md:text-[40px] font-semibold tracking-[-0.045em] leading-[0.95] text-ink mt-16">
             What this is not
           </h2>
           <p className="text-ink-soft mt-6 leading-[1.6] text-[17px] max-w-[62ch]">
@@ -157,6 +158,6 @@ export default function Page() {
           </p>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

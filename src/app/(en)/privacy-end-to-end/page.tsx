@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema, speakableWebPageSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Privacy end to end — Sealmetrics",
@@ -56,7 +57,7 @@ const STEPS = [
 
 export default function PrivacyEndToEndPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Privacy end to end" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Privacy end to end", url: "/privacy-end-to-end" }])} />
       <JsonLd
@@ -140,7 +141,7 @@ export default function PrivacyEndToEndPage() {
           <div data-md="skip" className="mt-8 flex flex-wrap justify-center gap-3">
             <Link
               href="/demo"
-              className="inline-flex items-center gap-2 bg-ink text-white px-7 py-3.5 rounded-md text-[15px] font-semibold no-underline hover:bg-brand transition-colors"
+              className="inline-flex items-center gap-2 bg-v5-acid text-black px-7 py-3.5 rounded-v5-pill shadow-v5-acid text-[15px] font-semibold no-underline hover:-translate-y-px transition"
             >
               Book a Demo →
             </Link>
@@ -153,6 +154,6 @@ export default function PrivacyEndToEndPage() {
           </div>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }
