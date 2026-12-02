@@ -1,23 +1,24 @@
 name: Deploy to Vercel
 
-# Staged, not active. Production is still GitHub Pages (deploy.yml). This
-# workflow only runs by hand until the DNS cutover; on that day:
-#   1. add `push: branches: [main]` under `on:` here,
-#   2. remove the push trigger from deploy.yml (keep the file a few days as the
-#      rollback path, then delete it).
+# Production since the DNS cutover of 2 Dec 2026: every push to main publishes
+# here. deploy.yml still publishes the same commit to GitHub Pages for a few
+# days, so rolling back is only a DNS change; it no longer notifies IndexNow,
+# this workflow does. Delete deploy.yml once the rollback window is closed.
 #
 # Why GitHub Actions and not Vercel's Git integration: the IndexNow step must run
 # BEFORE the new build is published, because it compares the freshly built
 # sitemap against the one still live. The Git integration builds and publishes
 # in one step on Vercel's side and leaves no place for it. Building here with
 # `vercel build` and publishing with `vercel deploy --prebuilt` keeps the same
-# order deploy.yml has today. The project has no Git connection on Vercel, so
+# order the GitHub Pages deploy had. The project has no Git connection on Vercel, so
 # pushes do not trigger a second, parallel deploy.
 #
 # Secret required in the repo: VERCEL_TOKEN (a token scoped to the Sealmetrics
 # team). The org and project IDs are identifiers, not secrets.
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       target:
@@ -35,6 +36,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  # A push carries no inputs; it always means production.
+  TARGET: ${{ inputs.target || 'production' }}
   VERCEL_ORG_ID: team_Rm3GZYEUxpRGqQL9Yi7qQCSf
   VERCEL_PROJECT_ID: prj_x7VZ9wiD0hLuoMhG3v5lzbUJiFTC
   VERCEL_CLI: vercel@68.0.0
@@ -53,20 +56,20 @@ jobs:
       - run: npm ci
 
       - name: Pull Vercel project settings
-        run: npx --yes ${{ env.VERCEL_CLI }} pull --yes --environment=${{ inputs.target }} --token=${{ secrets.VERCEL_TOKEN }}
+        run: npx --yes ${{ env.VERCEL_CLI }} pull --yes --environment=${{ env.TARGET }} --token=${{ secrets.VERCEL_TOKEN }}
 
       # Runs `npm run build` (vercel.json buildCommand), so every post-build
       # SEO/GEO audit gates the deploy exactly as it does on GitHub Pages.
       - name: Build
-        run: npx --yes ${{ env.VERCEL_CLI }} build ${{ inputs.target == 'production' && '--prod' || '' }} --token=${{ secrets.VERCEL_TOKEN }}
+        run: npx --yes ${{ env.VERCEL_CLI }} build ${{ env.TARGET == 'production' && '--prod' || '' }} --token=${{ secrets.VERCEL_TOKEN }}
 
-      # Must run BEFORE the build is published; see deploy.yml. Production only:
+      # Must run BEFORE the build is published: it compares the new sitemap with the live one. Production only:
       # a preview is not the live site and must never be announced to Bing.
       - name: Notify IndexNow of changed URLs
-        if: inputs.target == 'production'
+        if: env.TARGET == 'production'
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: node scripts/indexnow.mjs
 
       - name: Deploy
-        run: npx --yes ${{ env.VERCEL_CLI }} deploy --prebuilt ${{ inputs.target == 'production' && '--prod' || '' }} --token=${{ secrets.VERCEL_TOKEN }}
+        run: npx --yes ${{ env.VERCEL_CLI }} deploy --prebuilt ${{ env.TARGET == 'production' && '--prod' || '' }} --token=${{ secrets.VERCEL_TOKEN }}
