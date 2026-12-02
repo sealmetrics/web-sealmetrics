@@ -720,7 +720,7 @@ export function Implementation() {
   return (
     <section className="py-24 bg-white border-t border-warm-100">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10 grid md:grid-cols-[0.9fr_1.1fr] gap-10 md:gap-16 items-start">
-        <div>
+        <div className="min-w-0">
           <Eyebrow>09 · The implementation</Eyebrow>
           <h2 className="h-section mt-5">
             One line to measure. One to sell. <em>Or none at all.</em>
@@ -740,7 +740,7 @@ export function Implementation() {
           </p>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft mb-2.5">
             1 · Measurement pixel
           </p>

@@ -44,7 +44,7 @@ export function CheckoutStatus({
             </Link>
             <Link
               href={secondary.href}
-              className="inline-block bg-v5-paper-white text-v5-ink border border-v5-ink px-7 py-4 font-semibold transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5"
+              className="inline-flex items-center h-[46px] px-5 rounded-v5-pill border border-v5-line-light-2 text-v5-ink font-medium transition-colors hover:bg-v5-paper"
             >
               {secondary.label}
             </Link>
