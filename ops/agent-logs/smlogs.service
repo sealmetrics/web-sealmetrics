@@ -1,0 +1,28 @@
+[Unit]
+Description=Vercel log drain receiver for sealmetrics.com
+After=network-online.target
+
+[Service]
+User=smlogs-recv
+Group=smlogs-recv
+EnvironmentFile=/etc/smlogs/env
+ExecStart=/usr/bin/python3 -I /opt/smlogs/receiver.py
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ReadWritePaths=/var/lib/smlogs
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+LockPersonality=true
+MemoryDenyWriteExecute=true
+CapabilityBoundingSet=
+SystemCallFilter=@system-service
+
+[Install]
+WantedBy=multi-user.target

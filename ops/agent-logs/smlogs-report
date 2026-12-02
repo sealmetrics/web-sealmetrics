@@ -1,0 +1,21 @@
+#!/bin/sh
+# Usage: smlogs-report [days]   (default 7) — AI and search agents on sealmetrics.com
+D=${1:-7}
+DB=/var/lib/smlogs/logs.db
+W="ts > (strftime('%s','now') - $D*86400) * 1000"
+q() { sudo sqlite3 -header -column "$DB" "$1"; echo; }
+
+echo "== Peticiones por tipo de agente, últimos $D días"
+q "select agent_kind, count(*) peticiones, count(distinct path) urls from requests where $W group by 1 order by 2 desc"
+
+echo "== Agentes de IA y buscadores"
+q "select agent, agent_kind, count(*) peticiones, count(distinct path) urls, sum(status >= 400) errores from requests where agent_kind in ('ai-training','ai-search','ai-user','search') and $W group by 1, 2 order by 3 desc"
+
+echo "== URLs más leídas por agentes de IA"
+q "select path, count(*) peticiones, group_concat(distinct agent) agentes from requests where agent_kind like 'ai-%' and $W group by 1 order by 2 desc limit 25"
+
+echo "== Archivos para máquinas (llms.txt, .md, robots, sitemap)"
+q "select case when path like '%.md' then '(versiones .md)' else path end recurso, coalesce(agent, agent_kind) agente, count(*) peticiones from requests where (path like '%.md' or path in ('/llms.txt','/llms-full.txt','/robots.txt','/sitemap.xml')) and $W group by 1, 2 order by 3 desc limit 25"
+
+echo "== Errores servidos a bots y agentes"
+q "select status, path, coalesce(agent, agent_kind) agente, count(*) n from requests where status >= 400 and agent is not null and $W group by 1, 2, 3 order by 4 desc limit 20"
