@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { V5Page } from "@/components/v5";
 import { SignalAnswer } from "@/components/v4/SignalAnswer";
 import { howItWorksAnswer, pillarAnswerLabel } from "@/lib/content/pillar-answers";
 
@@ -188,7 +189,7 @@ export function HowItWorksSignal({ locale }: { locale: Locale }) {
   const serverHref = locale === "es" ? "/es/glossary/server-side-tracking/" : "/glossary/server-side-tracking/";
 
   return (
-    <div className="sig-how-page">
+    <V5Page className="sig-how-page">
       <section className="sig-how-hero">
         <div className="sig-how-hero-copy">
           <nav className="sig-how-breadcrumbs" aria-label="Breadcrumb"><Link href={`${prefix}/`}>{t.home}</Link><span>/</span><span>{t.breadcrumb}</span></nav>
@@ -240,6 +241,6 @@ export function HowItWorksSignal({ locale }: { locale: Locale }) {
       </section>
 
       <section className="sig-how-final"><p className="sig-how-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p><div data-md="skip" className="sig-how-actions"><Link className="sig-how-button sig-how-button-dark" href={`${prefix}/demo/`}>{t.finalPrimary} <Arrow /></Link><Link className="sig-how-text-link" href={`${prefix}/product/`}>{t.finalSecondary} →</Link></div></section>
-    </div>
+    </V5Page>
   );
 }

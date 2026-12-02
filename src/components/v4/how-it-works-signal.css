@@ -1,16 +1,20 @@
+/* /how-it-works — v5. Tokens come from globals.css (--color-v5-*, --radius-v5*, --shadow-v5-*).
+   Grounds: night hero → paper answer + loss → night-2 architecture → paper-white contract →
+   paper implementation → night-2 proof → paper-white FAQ → night closing CTA. */
 .sig-how-page {
-  --ink: #111412;
-  --acid: #cbff3d;
-  --acid-ink: #4f6900;
-  --paper: #f4f1e8;
-  --white: #fffdf7;
-  --muted: #5d625a;
-  --rule: rgba(17, 20, 18, 0.24);
+  --ink: var(--color-v5-ink);
+  --acid: var(--color-v5-acid);
+  --acid-ink: var(--color-v5-acid-ink);
+  --paper: var(--color-v5-paper);
+  --white: var(--color-v5-paper-white);
+  --muted: var(--color-v5-muted-light);
+  --rule: var(--color-v5-line-light-2);
+  --px: max(16px, calc((100vw - var(--container-v5)) / 2));
   overflow-x: clip;
   padding-top: 76px;
-  background: var(--paper);
+  background: var(--color-v5-night);
   color: var(--ink);
-  font-family: var(--font-onest), Onest, sans-serif;
+  font-family: var(--font-v5-sans);
 }
 
 .sig-how-page *, .sig-how-page *::before, .sig-how-page *::after { box-sizing: border-box; }
@@ -18,151 +22,157 @@
 .sig-how-page a { color: inherit; text-decoration: none; }
 
 .sig-how-hero, .sig-how-loss, .sig-how-architecture, .sig-how-contract,
-.sig-how-implementation, .sig-how-proof, .sig-how-faq, .sig-how-final {
-  padding-inline: max(24px, calc((100vw - 1320px) / 2));
-}
+.sig-how-implementation, .sig-how-proof, .sig-how-faq, .sig-how-final { padding-inline: var(--px); }
 
+/* Answer-first block (shared v4 component, restyled here for v5 pages). */
+.sig-how-page .sig-answer { --answer-rule: var(--color-v5-line-light); border-top: 0; background: var(--paper); padding: 56px var(--px) 8px; font-family: var(--font-v5-sans); }
+.sig-how-page .sig-answer-inner { max-width: none; border: 1px solid var(--color-v5-line-light); border-radius: var(--radius-v5-lg); background: var(--white); box-shadow: var(--shadow-v5-float); }
+.sig-how-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--acid-ink); font-family: var(--font-v5-mono); font-size: 12px; font-weight: 500; letter-spacing: var(--tracking-v5-label); }
+.sig-how-page .sig-answer-body { max-width: 72ch; }
+
+/* Hero — night */
 .sig-how-hero {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(400px, .9fr);
-  gap: clamp(50px, 7vw, 110px);
+  grid-template-columns: minmax(0, 1.1fr) minmax(360px, .9fr);
+  gap: clamp(40px, 6vw, 96px);
   align-items: center;
-  min-height: 790px;
-  padding-block: 42px 92px;
-  border-bottom: 1px solid var(--rule);
+  padding-block: 56px 96px;
+  background: radial-gradient(60% 55% at 85% 0%, rgba(203, 255, 61, .09), transparent 70%), var(--color-v5-night);
+  color: var(--color-v5-text-dark);
   isolation: isolate;
 }
 
-.sig-how-hero::before {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  background-image: linear-gradient(rgba(17,20,18,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(17,20,18,.16) 1px,transparent 1px);
-  background-size: 64px 64px;
-  mask-image: linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);
-  content: "";
-  opacity: .35;
-}
-
-.sig-how-breadcrumbs { display:flex; gap:10px; align-items:center; margin-bottom:46px; color:var(--muted); font:650 10px/1.5 var(--font-jetbrains-mono),monospace; letter-spacing:.1em; text-transform:uppercase; }
+.sig-how-breadcrumbs { display:flex; gap:10px; align-items:center; margin-bottom:40px; color:var(--color-v5-muted-dark); font:500 12px/1.5 var(--font-v5-mono); letter-spacing:var(--tracking-v5-label); text-transform:uppercase; }
 .sig-how-breadcrumbs a { border-bottom:1px solid currentColor; }
-.sig-how-eyebrow, .sig-how-tag { margin-bottom:24px!important; font:650 10px/1.5 var(--font-jetbrains-mono),monospace; letter-spacing:.12em; text-transform:uppercase; }
-.sig-how-eyebrow span, .sig-how-tag { display:inline-block; padding:8px 10px; background:var(--ink); color:var(--acid); }
-.sig-how-tag-light { background:var(--acid); color:var(--ink); }
+.sig-how-eyebrow, .sig-how-tag { margin-bottom:14px!important; font:500 12px/1.5 var(--font-v5-mono); letter-spacing:var(--tracking-v5-label); text-transform:uppercase; }
+.sig-how-eyebrow span, .sig-how-tag { display:inline-block; padding:0; background:none; color:var(--acid-ink); }
+.sig-how-hero .sig-how-eyebrow span, .sig-how-tag-light, .sig-how-final .sig-how-tag { color:var(--color-v5-acid); }
 
-.sig-how-hero h1 { max-width:900px; font-size:clamp(60px,6.4vw,104px); font-weight:790; letter-spacing:-.075em; line-height:.84; }
-.sig-how-page h2 { font-size:clamp(48px,6vw,94px); font-weight:790; letter-spacing:-.07em; line-height:.88; }
-.sig-how-hero h1 em, .sig-how-page h2 em { color:transparent; font-style:normal; -webkit-text-stroke:1.5px var(--ink); }
-.sig-how-architecture h2 em, .sig-how-proof h2 em { -webkit-text-stroke-color:var(--white); }
-.sig-how-hero-body { max-width:700px; margin-top:40px!important; font-size:clamp(18px,1.5vw,22px); line-height:1.48; }
-.sig-how-actions { display:flex; flex-wrap:wrap; gap:24px; align-items:center; margin-top:34px; }
-.sig-how-button { display:inline-flex; gap:30px; align-items:center; justify-content:space-between; min-height:52px; padding:14px 18px; border:1px solid var(--ink); font-size:14px; font-weight:720; transition:box-shadow 140ms ease,transform 140ms ease; }
-.sig-how-button:hover { box-shadow:3px 3px 0 var(--ink); transform:translate(-2px,-2px); }
-/* `.sig-how-page a { color: inherit }` above is two classes, so it outranked
- * the one-class button rule and the acid button inherited white from the
- * dark sections it sits in: white on acid, 1.15:1. Matched specificity so
- * the button keeps its ink label wherever it is placed. */
-.sig-how-page .sig-how-button-acid { background:var(--acid); color:var(--ink); }
-.sig-how-button-dark { background:var(--ink); color:var(--white)!important; }
-.sig-how-text-link, .sig-how-dark-link { border-bottom:1px solid currentColor; font-size:14px; font-weight:720; }
-.sig-how-micro, .sig-how-note { margin-top:28px!important; color:var(--muted); font:650 9px/1.7 var(--font-jetbrains-mono),monospace; letter-spacing:.08em; text-transform:uppercase; }
+.sig-how-hero h1 { max-width:900px; color:var(--color-v5-text-dark); font-size:var(--text-v5-h1); font-weight:600; letter-spacing:var(--tracking-v5-display); line-height:var(--leading-v5-display); }
+.sig-how-page h2 { font-size:var(--text-v5-h2); font-weight:600; letter-spacing:var(--tracking-v5-heading); line-height:var(--leading-v5-heading); }
+.sig-how-page h1 em, .sig-how-page h2 em { color:var(--acid-ink); font-style:normal; -webkit-text-stroke:0; }
+.sig-how-page .sig-how-hero h1 em,
+.sig-how-page .sig-how-architecture h2 em,
+.sig-how-page .sig-how-proof h2 em,
+.sig-how-page .sig-how-final h2 em { color: var(--color-v5-acid); }
+.sig-how-hero-body { max-width:640px; margin-top:28px!important; color:var(--color-v5-muted-dark); font-size:var(--text-v5-lede); line-height:1.55; }
+.sig-how-actions { display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; margin-top:32px; }
+.sig-how-button { display:inline-flex; gap:10px; align-items:center; justify-content:center; height:46px; padding:0 20px; border-radius:var(--radius-v5-pill); font-size:15px; font-weight:500; white-space:nowrap; transition:transform 140ms ease; }
+.sig-how-button:hover { transform:translateY(-1px); }
+/* `.sig-how-page a { color: inherit }` is two classes, so it outranked the one-class
+ * button rule and the acid button inherited white from the dark sections it sits in
+ * (white on acid, 1.15:1). Matched specificity so the label keeps its ink colour. */
+.sig-how-page .sig-how-button-acid, .sig-how-page .sig-how-button-dark { background:var(--color-v5-acid); box-shadow:var(--shadow-v5-acid); color:#000; }
+.sig-how-text-link, .sig-how-dark-link { border-bottom:1px solid currentColor; font-size:15px; font-weight:500; }
+.sig-how-micro { margin-top:24px!important; color:var(--color-v5-muted-dark); font:500 12px/1.7 var(--font-v5-mono); letter-spacing:.04em; text-transform:uppercase; }
+.sig-how-note { margin-top:24px!important; color:var(--muted); font:500 12px/1.7 var(--font-v5-mono); letter-spacing:.04em; text-transform:uppercase; }
 
-.sig-how-diagram { border:1px solid var(--ink); background:var(--ink); box-shadow:20px 20px 0 var(--acid); color:var(--white); }
-.sig-how-module-top, .sig-how-module-foot { display:flex; justify-content:space-between; padding:15px 18px; border-bottom:1px solid rgba(255,253,247,.25); font:650 9px/1.4 var(--font-jetbrains-mono),monospace; letter-spacing:.1em; text-transform:uppercase; }
-.sig-how-live { display:inline-flex; gap:8px; align-items:center; color:var(--acid); }
-.sig-how-live i { width:7px; height:7px; border-radius:50%; background:var(--acid); }
-.sig-how-diagram-row { position:relative; display:grid; grid-template-columns:48px 1fr; gap:16px; min-height:110px; padding:25px 18px; border-bottom:1px solid rgba(255,253,247,.2); }
-.sig-how-diagram-row span, .sig-how-diagram-row b { font:650 9px/1.4 var(--font-jetbrains-mono),monospace; letter-spacing:.08em; text-transform:uppercase; }
-.sig-how-diagram-row strong { font-size:17px; font-weight:690; }
-.sig-how-diagram-row b { grid-column:2; color:var(--acid); }
-.sig-how-diagram-row > i { position:absolute; right:18px; bottom:-12px; z-index:2; display:grid; place-items:center; width:24px; height:24px; border:1px solid rgba(255,253,247,.35); background:var(--ink); color:var(--acid); font-style:normal; }
-.sig-how-module-foot { border:0; color:rgba(255,253,247,.62); }
+/* Pipeline diagram — product window */
+.sig-how-diagram { overflow:hidden; border:1px solid var(--color-v5-line-dark-2); border-radius:var(--radius-v5-lg); background:var(--color-v5-night-2); box-shadow:var(--shadow-v5-window); color:var(--color-v5-text-dark); }
+.sig-how-module-top, .sig-how-module-foot { display:flex; justify-content:space-between; gap:12px; padding:15px 20px; border-bottom:1px solid var(--color-v5-line-dark); font:500 11px/1.4 var(--font-v5-mono); letter-spacing:.05em; text-transform:uppercase; }
+.sig-how-module-top { background:var(--color-v5-night-3); }
+.sig-how-live { display:inline-flex; gap:8px; align-items:center; color:var(--color-v5-acid); }
+.sig-how-live i { width:7px; height:7px; border-radius:50%; background:var(--color-v5-acid); box-shadow:0 0 10px var(--color-v5-acid); }
+.sig-how-diagram-row { position:relative; display:grid; grid-template-columns:48px 1fr; gap:6px 16px; min-height:104px; padding:24px 20px; border-bottom:1px solid var(--color-v5-line-dark); }
+.sig-how-diagram-row span, .sig-how-diagram-row b { font:500 11px/1.4 var(--font-v5-mono); letter-spacing:.05em; text-transform:uppercase; }
+.sig-how-diagram-row span { color:var(--color-v5-muted-dark); }
+.sig-how-diagram-row strong { font-size:17px; font-weight:600; }
+.sig-how-diagram-row b { grid-column:2; color:var(--color-v5-acid); }
+.sig-how-diagram-row > i { position:absolute; right:20px; bottom:-12px; z-index:2; display:grid; place-items:center; width:24px; height:24px; border:1px solid var(--color-v5-line-dark-2); border-radius:50%; background:var(--color-v5-night-2); color:var(--color-v5-acid); font-style:normal; }
+.sig-how-module-foot { border:0; color:var(--color-v5-muted-dark); }
 
-.sig-how-loss, .sig-how-contract, .sig-how-implementation, .sig-how-faq { padding-block:clamp(92px,10vw,156px); border-bottom:1px solid var(--rule); }
-.sig-how-contract, .sig-how-faq { background:var(--white); }
-.sig-how-section-head { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(280px,.55fr); gap:clamp(40px,7vw,120px); align-items:end; margin-bottom:clamp(58px,7vw,100px); }
-.sig-how-section-head > p { color:var(--muted); font-size:17px; line-height:1.62; }
+/* Sections */
+.sig-how-loss, .sig-how-implementation { padding-block:clamp(64px, 8vw, 104px); background:var(--paper); }
+.sig-how-contract, .sig-how-faq { padding-block:clamp(64px, 8vw, 104px); background:var(--white); }
+.sig-how-section-head { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(280px,.55fr); gap:clamp(32px, 6vw, 96px); align-items:end; margin-bottom:clamp(40px, 5vw, 64px); }
+.sig-how-section-head > p { color:var(--muted); font-size:17px; line-height:1.6; }
 
-.sig-how-loss-board { padding:34px; border:1px solid var(--ink); background:var(--ink); color:var(--white); box-shadow:12px 12px 0 var(--acid); }
-.sig-how-loss-board > div { display:grid; grid-template-columns:110px minmax(220px,1fr) 120px; gap:24px; align-items:center; width:var(--sig-how-width); min-width:45%; padding:20px; border-bottom:1px solid rgba(255,253,247,.25); background:linear-gradient(90deg,rgba(203,255,61,.16),transparent); }
-.sig-how-loss-board > div:last-child { border-bottom:0; }
-.sig-how-loss-board strong { color:var(--acid); font:650 clamp(28px,4vw,52px)/1 var(--font-jetbrains-mono),monospace; }
+/* Loss board — product window on paper */
+.sig-how-loss-board { padding:28px; border:1px solid var(--color-v5-line-dark-2); border-radius:var(--radius-v5-lg); background:var(--color-v5-night-2); color:var(--color-v5-text-dark); box-shadow:var(--shadow-v5-window); }
+.sig-how-loss-board > div { display:grid; grid-template-columns:110px minmax(220px,1fr) 120px; gap:24px; align-items:center; width:var(--sig-how-width); min-width:45%; padding:20px; border-radius:var(--radius-v5); margin-bottom:10px; background:linear-gradient(90deg,rgba(203,255,61,.16),transparent); }
+.sig-how-loss-board > div:last-child { margin-bottom:0; }
+.sig-how-loss-board strong { color:var(--color-v5-acid); font:500 clamp(28px,4vw,52px)/1 var(--font-v5-mono); }
 .sig-how-loss-board span { font-size:14px; line-height:1.5; }
-.sig-how-loss-board b { color:var(--acid); font:650 9px/1.4 var(--font-jetbrains-mono),monospace; letter-spacing:.08em; text-align:right; text-transform:uppercase; }
+.sig-how-loss-board b { color:var(--color-v5-acid); font:500 12px/1.4 var(--font-v5-mono); letter-spacing:.04em; text-align:right; text-transform:uppercase; }
 
-.sig-how-architecture { padding-block:clamp(92px,10vw,156px); border-bottom:1px solid rgba(255,253,247,.25); background:var(--ink); color:var(--white); }
-.sig-how-architecture .sig-how-section-head > p { color:rgba(255,253,247,.67); }
-.sig-how-stage-grid { display:grid; grid-template-columns:repeat(2,1fr); border-top:1px solid rgba(255,253,247,.34); border-left:1px solid rgba(255,253,247,.34); }
-.sig-how-stage-grid article { min-height:420px; padding:32px; border-right:1px solid rgba(255,253,247,.34); border-bottom:1px solid rgba(255,253,247,.34); }
-.sig-how-stage-grid article > span { color:var(--acid); font:650 10px/1.4 var(--font-jetbrains-mono),monospace; letter-spacing:.1em; text-transform:uppercase; }
-.sig-how-stage-grid h3 { max-width:540px; margin-top:62px!important; font-size:clamp(28px,3.2vw,48px); font-weight:770; letter-spacing:-.055em; line-height:1; }
+/* Architecture — night-2 */
+.sig-how-architecture { padding-block:clamp(64px, 8vw, 104px); background:var(--color-v5-night-2); color:var(--color-v5-text-dark); }
+.sig-how-architecture .sig-how-section-head > p { color:var(--color-v5-muted-dark); }
+.sig-how-stage-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+.sig-how-stage-grid article { min-height:380px; padding:32px; border:1px solid var(--color-v5-line-dark); border-radius:var(--radius-v5-lg); background:var(--color-v5-surface-2); }
+.sig-how-stage-grid article > span { color:var(--color-v5-acid); font:500 12px/1.4 var(--font-v5-mono); letter-spacing:var(--tracking-v5-label); text-transform:uppercase; }
+.sig-how-stage-grid h3 { max-width:540px; margin-top:52px!important; font-size:clamp(26px,3vw,40px); font-weight:600; letter-spacing:-.04em; line-height:1.04; }
 .sig-how-stage-grid h3 a { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:5px; }
-.sig-how-stage-grid p { max-width:620px; margin-top:22px!important; color:rgba(255,253,247,.68); font-size:15px; line-height:1.62; }
-.sig-how-stage-grid ul { margin:32px 0 0; padding:0; list-style:none; }
-.sig-how-stage-grid li { padding-block:9px; border-bottom:1px solid rgba(255,253,247,.16); color:var(--acid); font:650 10px/1.5 var(--font-jetbrains-mono),monospace; letter-spacing:.04em; text-transform:uppercase; }
+.sig-how-stage-grid p { max-width:620px; margin-top:20px!important; color:var(--color-v5-muted-dark); font-size:15px; line-height:1.62; }
+.sig-how-stage-grid ul { margin:28px 0 0; padding:0; list-style:none; }
+.sig-how-stage-grid li { padding-block:9px; border-bottom:1px solid var(--color-v5-line-dark); color:var(--color-v5-acid); font:500 12px/1.5 var(--font-v5-mono); letter-spacing:.03em; text-transform:uppercase; }
 
-.sig-how-table-wrap { overflow-x:auto; border:1px solid var(--ink); }
+/* Contract table */
+.sig-how-table-wrap { overflow-x:auto; border:1px solid var(--color-v5-line-light-2); border-radius:var(--radius-v5); background:var(--white); box-shadow:var(--shadow-v5-float); }
 .sig-how-table-wrap table { width:100%; min-width:760px; border-collapse:collapse; }
-.sig-how-table-wrap th, .sig-how-table-wrap td { padding:22px; border-right:1px solid var(--ink); border-bottom:1px solid var(--ink); text-align:left; }
+.sig-how-table-wrap th, .sig-how-table-wrap td { padding:20px 22px; border-right:1px solid var(--color-v5-line-light); border-bottom:1px solid var(--color-v5-line-light); text-align:left; }
 .sig-how-table-wrap tr > *:last-child { border-right:0; }
 .sig-how-table-wrap tbody tr:last-child > * { border-bottom:0; }
-.sig-how-table-wrap thead th { background:var(--ink); color:var(--acid); font:650 10px/1.5 var(--font-jetbrains-mono),monospace; letter-spacing:.1em; text-transform:uppercase; }
-.sig-how-table-wrap tbody th { width:23%; font-size:15px; font-weight:720; }
+.sig-how-table-wrap thead th { background:var(--color-v5-night-2); border-color:var(--color-v5-line-dark); color:var(--color-v5-text-dark); font:500 12px/1.5 var(--font-v5-mono); letter-spacing:var(--tracking-v5-label); text-transform:uppercase; }
+.sig-how-table-wrap tbody th { width:23%; font-size:15px; font-weight:600; }
 .sig-how-table-wrap td { color:var(--muted); font-size:14px; line-height:1.5; }
 
-.sig-how-steps { display:grid; grid-template-columns:repeat(5,1fr); margin:0; padding:0; border-top:1px solid var(--ink); border-left:1px solid var(--ink); list-style:none; }
-.sig-how-steps li { min-height:340px; padding:24px; border-right:1px solid var(--ink); border-bottom:1px solid var(--ink); }
-.sig-how-steps li > span { font:650 10px/1.4 var(--font-jetbrains-mono),monospace; letter-spacing:.1em; }
-.sig-how-steps li > b { display:block; width:max-content; margin-top:16px; padding:7px 9px; background:var(--ink); color:var(--acid); font:650 9px/1.4 var(--font-jetbrains-mono),monospace; letter-spacing:.08em; text-transform:uppercase; }
-.sig-how-steps h3 { margin-top:74px!important; font-size:22px; font-weight:760; letter-spacing:-.035em; line-height:1.08; }
+/* Implementation steps */
+.sig-how-steps { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin:0; padding:0; list-style:none; }
+.sig-how-steps li { min-height:320px; padding:24px; border:1px solid var(--color-v5-line-light); border-radius:var(--radius-v5); background:var(--white); box-shadow:var(--shadow-v5-float); }
+.sig-how-steps li > span { color:var(--acid-ink); font:500 12px/1.4 var(--font-v5-mono); letter-spacing:var(--tracking-v5-label); }
+.sig-how-steps li > b { display:block; width:max-content; max-width:100%; margin-top:16px; padding:6px 12px; border-radius:var(--radius-v5-pill); background:var(--color-v5-night-2); color:var(--color-v5-acid); font:500 11px/1.4 var(--font-v5-mono); letter-spacing:.05em; text-transform:uppercase; }
+.sig-how-steps h3 { margin-top:64px!important; font-size:22px; font-weight:600; letter-spacing:-.02em; line-height:1.12; }
 .sig-how-steps p { margin-top:16px!important; color:var(--muted); font-size:14px; line-height:1.55; }
 
-.sig-how-proof { display:grid; grid-template-columns:minmax(300px,.8fr) minmax(0,1.2fr); gap:clamp(50px,9vw,150px); padding-block:clamp(92px,10vw,156px); border-bottom:1px solid rgba(255,253,247,.25); background:var(--ink); color:var(--white); }
-.sig-how-proof > div:last-child > p { max-width:700px; color:rgba(255,253,247,.7); font-size:clamp(21px,2.4vw,34px); line-height:1.36; }
-.sig-how-dark-link { color:var(--white)!important; }
+/* Proof — night-2 */
+.sig-how-proof { display:grid; grid-template-columns:minmax(300px,.8fr) minmax(0,1.2fr); gap:clamp(40px, 8vw, 128px); padding-block:clamp(64px, 8vw, 104px); background:var(--color-v5-night-2); color:var(--color-v5-text-dark); }
+.sig-how-proof > div:last-child > p { max-width:700px; color:var(--color-v5-muted-dark); font-size:clamp(20px,2.2vw,30px); line-height:1.36; }
+.sig-how-dark-link { color:var(--color-v5-text-dark)!important; }
 
-.sig-how-faq-list { border-top:1px solid var(--ink); }
-.sig-how-faq-list details { border-bottom:1px solid var(--ink); }
-.sig-how-faq-list summary { display:grid; grid-template-columns:60px 1fr 30px; gap:24px; align-items:center; padding:28px 18px; cursor:pointer; font-size:clamp(18px,2vw,27px); font-weight:700; letter-spacing:-.025em; list-style:none; }
+/* FAQ */
+.sig-how-faq-list { border-top:1px solid var(--color-v5-line-light-2); }
+.sig-how-faq-list details { border-bottom:1px solid var(--color-v5-line-light-2); }
+.sig-how-faq-list summary { display:grid; grid-template-columns:60px 1fr 30px; gap:24px; align-items:center; padding:26px 8px; cursor:pointer; font-size:clamp(18px,2vw,24px); font-weight:600; letter-spacing:-.02em; list-style:none; }
 .sig-how-faq-list summary::-webkit-details-marker { display:none; }
-.sig-how-faq-list summary span { font:650 10px/1.4 var(--font-jetbrains-mono),monospace; letter-spacing:.1em; }
-.sig-how-faq-list summary b { font:400 28px/1 var(--font-jetbrains-mono),monospace; text-align:right; }
+.sig-how-faq-list summary:focus-visible { outline:2px solid var(--acid-ink); outline-offset:2px; border-radius:var(--radius-v5-sm); }
+.sig-how-faq-list summary span { color:var(--acid-ink); font:500 12px/1.4 var(--font-v5-mono); letter-spacing:var(--tracking-v5-label); }
+.sig-how-faq-list summary b { font:400 28px/1 var(--font-v5-mono); text-align:right; }
 .sig-how-faq-list details[open] summary b { transform:rotate(45deg); }
-.sig-how-faq-list details > p { max-width:800px; padding:0 70px 30px 102px; color:var(--muted); font-size:16px; line-height:1.65; }
+.sig-how-faq-list details > p { max-width:800px; padding:0 70px 28px 92px; color:var(--muted); font-size:16px; line-height:1.65; }
 
-.sig-how-final { padding-block:clamp(100px,12vw,180px); background:var(--acid); }
-.sig-how-final h2 { max-width:1100px; }
-.sig-how-final > p:not(.sig-how-tag) { max-width:720px; margin-top:34px!important; font-size:17px; line-height:1.62; }
+/* Closing CTA — night */
+.sig-how-final { padding-block:clamp(72px, 9vw, 120px); background:var(--color-v5-night); color:var(--color-v5-text-dark); }
+.sig-how-final h2 { max-width:1100px; font-size:var(--text-v5-close); }
+.sig-how-final > p:not(.sig-how-tag) { max-width:720px; margin-top:28px!important; color:var(--color-v5-muted-dark); font-size:var(--text-v5-lede); line-height:1.55; }
 
+@media (max-width:1100px) {
+  .sig-how-steps { grid-template-columns:repeat(2,1fr); }
+}
 @media (max-width:1020px) {
   .sig-how-hero, .sig-how-proof { grid-template-columns:1fr; }
-  .sig-how-hero { min-height:0; }
   .sig-how-diagram { max-width:700px; }
   .sig-how-section-head { grid-template-columns:1fr; }
   .sig-how-section-head > p { max-width:690px; }
-  .sig-how-steps { grid-template-columns:repeat(2,1fr); }
 }
 
 @media (max-width:720px) {
   .sig-how-page { padding-top:66px; }
-  .sig-how-hero, .sig-how-loss, .sig-how-architecture, .sig-how-contract, .sig-how-implementation, .sig-how-proof, .sig-how-faq, .sig-how-final { padding-inline:20px; }
-  .sig-how-hero { gap:56px; padding-block:24px 72px; }
-  .sig-how-breadcrumbs { margin-bottom:34px; }
-  .sig-how-hero h1 { font-size:clamp(48px,15vw,70px); }
-  .sig-how-page h2 { font-size:clamp(44px,13vw,66px); }
-  .sig-how-diagram { margin-right:10px; box-shadow:10px 10px 0 var(--acid); }
+  .sig-how-hero { gap:48px; padding-block:32px 64px; }
+  .sig-how-breadcrumbs { margin-bottom:32px; }
   .sig-how-diagram-row { grid-template-columns:36px 1fr; }
-  .sig-how-loss-board { margin-right:8px; padding:18px; box-shadow:8px 8px 0 var(--acid); }
-  .sig-how-loss-board > div { grid-template-columns:72px 1fr; width:100%; min-width:0; padding:16px 8px; }
+  .sig-how-loss-board { padding:14px; }
+  .sig-how-loss-board > div { grid-template-columns:72px 1fr; width:100%; min-width:0; padding:16px 12px; }
   .sig-how-loss-board > div b { grid-column:2; text-align:left; }
   .sig-how-stage-grid, .sig-how-steps { grid-template-columns:1fr; }
-  .sig-how-stage-grid article { min-height:0; }
-  .sig-how-stage-grid h3 { margin-top:50px!important; }
-  .sig-how-steps li { min-height:270px; }
-  .sig-how-steps h3 { margin-top:50px!important; }
+  .sig-how-stage-grid article { min-height:0; padding:24px; }
+  .sig-how-stage-grid h3 { margin-top:40px!important; }
+  .sig-how-steps li { min-height:260px; }
+  .sig-how-steps h3 { margin-top:44px!important; }
   .sig-how-faq-list summary { grid-template-columns:36px 1fr 24px; gap:10px; padding-inline:4px; }
   .sig-how-faq-list details > p { padding:0 34px 26px 50px; }
+  .sig-how-page .sig-answer { padding-top:40px; }
 }
 
 @media (prefers-reduced-motion:reduce) { .sig-how-button { transition:none; } }

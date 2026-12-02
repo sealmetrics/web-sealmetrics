@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { V5Page } from "@/components/v5";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { caseStudyOrder, getCaseStudy, nextCaseStudy, type CaseStudyLocale, type CaseStudySlug, type EvidenceBlock } from "@/lib/content/case-studies";
 import { articleSchema, breadcrumbSchema, casePersonSchema, collectionPageSchema, itemListSchema, quotationSchema, reviewSchema, statisticClaimSchema } from "@/lib/schema";
@@ -118,7 +119,7 @@ export function CaseStudySignal({ slug, locale }: { slug: CaseStudySlug; locale:
   const casesLabel = locale === "es" ? "Casos de éxito" : "Case studies";
   const route = `${prefix}/case-studies/${slug}`;
   const otherSlug = nextCaseStudy(slug);
-  return <>
+  return <V5Page>
     <JsonLd data={breadcrumbSchema([{ name: casesLabel, url: `${prefix}/case-studies` }, { name: c.client, url: route }], locale)} />
     <JsonLd data={casePersonSchema({ name:c.person, jobTitle:c.role, worksForName:c.client, worksForUrl:c.companyUrl, caseUrl:route, caseName:c.title })} />
     <JsonLd data={articleSchema({ headline:c.title, description:c.description, datePublished:c.datePublished, dateModified:c.datePublished, url:route, category:casesLabel, author:{ name:"Sealmetrics", url:`${prefix}/about` }, image:"https://sealmetrics.com/og-image.png" })} />
@@ -154,7 +155,7 @@ export function CaseStudySignal({ slug, locale }: { slug: CaseStudySlug; locale:
 
       <section className="sig-case-final"><p className="sig-case-tag">{locale === "es" ? "Compara con tu dato" : "Compare with your data"}</p><h2>{c.ctaTitle}</h2><p>{c.ctaBody}</p><div data-md="skip" className="sig-case-actions"><Link className="sig-case-button" href={`${prefix}/demo/`}>{c.ctaPrimary}<Arrow /></Link><Link className="sig-case-link" href={`${prefix}/case-studies/${otherSlug}/`}>{c.ctaSecondary} <Arrow /></Link></div></section>
     </main>
-  </>;
+  </V5Page>;
 }
 
 export function CaseStudyIndexSignal({ locale }: { locale: CaseStudyLocale }) {
@@ -163,7 +164,7 @@ export function CaseStudyIndexSignal({ locale }: { locale: CaseStudyLocale }) {
   const label = locale === "es" ? "Casos de éxito" : "Case studies";
   const title = locale === "es" ? <>Equipos reales.<br/>Números <em>que se pueden defender.</em></> : <>Real teams.<br/>Numbers <em>worth defending.</em></>;
   const intro = locale === "es" ? "Dos grupos hoteleros y un eCommerce han publicado las brechas que encontraron, el método que aplicaron y las decisiones que cambiaron. Clientes con nombre, cifras contrastables y contexto operativo." : "Two hotel groups and one eCommerce brand have published the gaps they found, the method they applied and the decisions that changed. Named clients, inspectable figures and operating context.";
-  return <>
+  return <V5Page>
     <JsonLd data={breadcrumbSchema([{ name:label, url:`${prefix}/case-studies` }], locale)} />
     <JsonLd data={collectionPageSchema({ name:label, description:intro, url:`${prefix}/case-studies` })} />
     <JsonLd data={itemListSchema({ name:`Sealmetrics ${label}`, description:intro, url:`${prefix}/case-studies`, items:cases.map(({slug,data})=>({ name:data.client, url:`https://sealmetrics.com${prefix}/case-studies/${slug}/` })) })} />
@@ -173,5 +174,5 @@ export function CaseStudyIndexSignal({ locale }: { locale: CaseStudyLocale }) {
       <section className="sig-case-index-list">{cases.map(({slug,data},index)=><Link key={slug} href={`${prefix}/case-studies/${slug}/`} className="sig-case-index-card"><div className="sig-case-index-card-top"><span>0{index+1} · {data.eyebrow}</span><Arrow /></div><img src={data.logo} alt={data.client} width={logoBox(data.logo).width} height={logoBox(data.logo).height}/><h2>{data.hero}</h2><div className="sig-case-index-stats">{data.metrics.slice(0,2).map(metric=><p key={metric.label}><strong>{metric.value}</strong><span>{metric.label}</span></p>)}</div><blockquote>“{data.quote}”<cite>{data.person} · {data.role}</cite></blockquote></Link>)}</section>
       <section className="sig-case-final"><p className="sig-case-tag">{locale === "es" ? "Tu comparación" : "Your comparison"}</p><h2>{locale === "es" ? <>Contrasta tu stack<br/><em>contra el total real.</em></> : <>Test your stack<br/><em>against the real total.</em></>}</h2><p>{locale === "es" ? "Mide en paralelo sin retirar la analítica actual y localiza la diferencia sobre tu propio tráfico e ingresos." : "Measure in parallel without removing the current analytics and locate the difference on your own traffic and revenue."}</p><div data-md="skip" className="sig-case-actions"><Link className="sig-case-button" href={`${prefix}/demo/`}>{locale === "es" ? "Reserva una revisión" : "Book a measurement review"}<Arrow /></Link></div></section>
     </main>
-  </>;
+  </V5Page>;
 }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { V5Page } from "@/components/v5";
 import { SignalAnswer } from "@/components/v4/SignalAnswer";
 import { securityAnswer, pillarAnswerLabel } from "@/lib/content/pillar-answers";
 
@@ -135,7 +136,7 @@ export function SecuritySignal({ locale }: { locale: Locale }) {
   const t = copy[locale];
   const prefix = locale === "es" ? "/es" : "";
   return (
-    <main className="sig-security-page">
+    <V5Page className="sig-security-page">
       <section className="sig-security-hero">
         <div>
           <nav className="sig-security-breadcrumbs" aria-label="Breadcrumb"><Link href={`${prefix}/`}>{t.home}</Link><span>/</span><span>{t.breadcrumb}</span></nav>
@@ -188,6 +189,6 @@ export function SecuritySignal({ locale }: { locale: Locale }) {
         <p className="sig-security-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p>
         <div data-md="skip" className="sig-security-actions"><Link className="sig-security-button sig-security-button-dark" href={`${prefix}/demo/`}>{t.finalPrimary}<Arrow /></Link><Link className="sig-security-text-link" href={`${prefix}/for/dpo/`}>{t.finalSecondary} <Arrow /></Link></div>
       </section>
-    </main>
+    </V5Page>
   );
 }
