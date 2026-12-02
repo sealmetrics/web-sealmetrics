@@ -1,12 +1,9 @@
 #!/usr/bin/env node
 /**
- * STATUS: the headers in `vercel.json` are STAGED, NOT SERVED.
- *
- * Production is GitHub Pages (.github/workflows/deploy.yml), which serves no
- * custom headers at all. So HSTS, X-Frame-Options, X-Content-Type-Options,
- * Referrer-Policy, Permissions-Policy and this CSP exist in the repo and reach
- * nobody. They are a reviewed, drift-checked draft for the Vercel migration in
- * INFRA-MIGRATION.md — not a live security posture.
+ * STATUS: the headers in `vercel.json` are SERVED since 2 Dec 2026, when
+ * production moved from GitHub Pages to Vercel. HSTS, X-Frame-Options,
+ * X-Content-Type-Options, Referrer-Policy and Permissions-Policy are live; the
+ * CSP is live in report-only mode, so it logs violations and blocks nothing.
  *
  * This matters because a repo audit that finds these headers and ticks the box
  * would be wrong, and the site is sold on privacy engineering. This script
@@ -279,7 +276,6 @@ if (missing.size > 0) {
 
 console.log("\n[audit-csp] 0 drift — every loaded origin is allowlisted under the right directive.");
 console.log(
-  "[audit-csp] NOTE: vercel.json headers are STAGED, NOT SERVED — production is\n" +
-    "            GitHub Pages, which sends no custom headers. HSTS, CSP, X-Frame-Options\n" +
-    "            and Referrer-Policy are not live. See INFRA-MIGRATION.md."
+  "[audit-csp] NOTE: vercel.json headers are SERVED — production is Vercel since 2026-12-02.\n" +
+    "            The CSP is still report-only: it logs violations and blocks nothing."
 );
