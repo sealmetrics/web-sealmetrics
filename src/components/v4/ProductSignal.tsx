@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { V5Page } from "@/components/v5";
 import { SignalAnswer } from "@/components/v4/SignalAnswer";
 import { productAnswer, pillarAnswerLabel } from "@/lib/content/pillar-answers";
 
@@ -252,7 +253,7 @@ export function ProductSignal({ locale }: { locale: Locale }) {
   const glossaryAttribution = locale === "es" ? "/es/glossary/revenue-attribution/" : "/glossary/last-click-attribution/";
 
   return (
-    <div className="sig-product-page">
+    <V5Page className="sig-product-page">
       <section className="sig-product-hero">
         <div className="sig-product-hero-copy">
           <nav className="sig-product-breadcrumbs" aria-label="Breadcrumb">
@@ -404,6 +405,6 @@ export function ProductSignal({ locale }: { locale: Locale }) {
         <div data-md="skip"><Link className="sig-product-button sig-product-button-dark" href={`${prefix}/demo/`}>{t.finalPrimary} <Arrow /></Link><a className="sig-product-text-link" href="https://my.sealmetrics.com/register">{t.finalSecondary} <span aria-hidden="true">→</span></a></div>
         <small>{t.finalProof}</small>
       </section>
-    </div>
+    </V5Page>
   );
 }
