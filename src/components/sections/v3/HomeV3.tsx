@@ -10,20 +10,20 @@ import { AgenticPlanBand } from "@/components/sections/v3/AgenticPlanV3";
 
 export function LogosStrip() {
   return (
-    <section className="py-14 bg-warm-white border-t border-warm-100">
+    <section className="py-14 bg-v5-paper-white border-t border-v5-line-light">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="mb-9">
           {/* h2: this is a top-level <section> heading reused across /about,
               /how-it-works, /pricing and others, where it lands directly under
               the page h1. As an h3 it skipped a level on every one of them. */}
           <h2
-            className="font-semibold text-ink tracking-[-0.02em] leading-[1.2]"
+            className="font-semibold text-v5-ink tracking-[-0.02em] leading-[1.2]"
             style={{ fontSize: "clamp(20px, 2.2vw, 28px)" }}
           >
             The <em className="italic-accent">single source of truth</em> eCommerce signs against
           </h2>
-          <p className="mt-3 text-[15.5px] leading-[1.55] text-ink-soft max-w-[68ch]">
-            <b className="text-ink font-semibold">Dreamplace Hotels</b> measures <b className="text-ink font-semibold">+30% more traffic</b> than GA and attributes <b className="text-ink font-semibold">15–20% more sales</b>, reconciled against their CRM. <b className="text-ink font-semibold">Palladium Hotel Group</b> found <b className="text-ink font-semibold">35% of GA4 bookings without a channel</b> and improved Display CPS by <b className="text-ink font-semibold">+165%</b>.
+          <p className="mt-3 text-[15.5px] leading-[1.55] text-v5-muted-light max-w-[68ch]">
+            <b className="text-v5-ink font-semibold">Dreamplace Hotels</b> measures <b className="text-v5-ink font-semibold">+30% more traffic</b> than GA and attributes <b className="text-v5-ink font-semibold">15–20% more sales</b>, reconciled against their CRM. <b className="text-v5-ink font-semibold">Palladium Hotel Group</b> found <b className="text-v5-ink font-semibold">35% of GA4 bookings without a channel</b> and improved Display CPS by <b className="text-v5-ink font-semibold">+165%</b>.
           </p>
         </div>
         <ClientLogosGrid />
@@ -34,9 +34,9 @@ export function LogosStrip() {
 
 export function LogosSecondary() {
   return (
-    <section className="py-14 bg-warm-white border-t border-warm-100">
+    <section className="py-14 bg-v5-paper-white border-t border-v5-line-light">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
-        <p className="text-center mx-auto max-w-[44rem] mb-8 leading-[1.4] text-ink font-medium"
+        <p className="text-center mx-auto max-w-[44rem] mb-8 leading-[1.4] text-v5-ink font-medium"
           style={{ fontSize: "clamp(18px, 2vw, 22px)", letterSpacing: "-0.015em" }}
         >
           Joining <em className="italic-accent">hotel groups, DTC brands and media companies</em> — hundreds of European teams measuring what actually happened.
@@ -53,10 +53,10 @@ export function LogosSecondary() {
    ============================================ */
 export function ValueProp4Min() {
   return (
-    <section className="bg-ink text-white py-14 border-t border-warm-100">
+    <section className="bg-v5-night text-white py-14 border-t border-v5-line-light">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10 grid md:grid-cols-[1fr_auto] gap-7 md:gap-12 items-center">
         <div>
-          <span className="inline-block bg-brand text-ink font-mono text-[11px] font-semibold uppercase tracking-[0.14em] px-3 py-1 rounded-md mb-3.5">
+          <span className="inline-block bg-brand text-v5-ink font-mono text-[11px] font-semibold uppercase tracking-[0.14em] px-3 py-1 rounded-v5 mb-3.5">
             3-minute audit
           </span>
           <p
@@ -78,7 +78,7 @@ export function ValueProp4Min() {
         </div>
         <Link
           href="/audit"
-          className="inline-flex items-center gap-2 bg-amber text-ink px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:brightness-105 transition"
+          className="inline-flex items-center gap-2 bg-amber text-v5-ink px-8 py-4 rounded-v5-pill text-[15px] font-semibold no-underline hover:brightness-105 transition"
           style={{ backgroundColor: "#E8B84B" }}
         >
           Start the 3-minute audit →
@@ -93,7 +93,7 @@ export function ValueProp4Min() {
    ============================================ */
 export function CompareSection() {
   return (
-    <section className="py-28 bg-white border-t border-warm-100">
+    <section className="py-28 bg-white border-t border-v5-line-light">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-14">
           <div>
@@ -103,18 +103,18 @@ export function CompareSection() {
               <em>It isn&apos;t there at all.</em>
             </h2>
           </div>
-          <p className="text-[18px] leading-[1.55] text-ink-soft max-w-[54ch]">
+          <p className="text-[18px] leading-[1.55] text-v5-muted-light max-w-[54ch]">
             When Palladium Hotel Group compared Sealmetrics against their full stack — Meta Pixel, Google Ads, Analytics, their CRM — they discovered 40% of their inbound traffic had no attribution. Not mis-tagged. Not in &ldquo;direct&rdquo;. Source and medium simply lost in transit.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-4">
-          <article className="bg-white border border-warm-100 rounded-xl p-10 md:p-12 flex flex-col justify-between min-h-[460px]">
+          <article className="bg-white border border-v5-line-light rounded-v5 p-10 md:p-12 flex flex-col justify-between min-h-[460px]">
             <div>
               <div className="flex items-center gap-3">
                 <span className="w-2.5 h-2.5 rounded-sm bg-red-alert shrink-0" />
                 <h3
-                  className="font-semibold text-ink leading-[1.15] tracking-[-0.015em]"
+                  className="font-semibold text-v5-ink leading-[1.15] tracking-[-0.015em]"
                   style={{ fontSize: "clamp(20px, 2vw, 26px)" }}
                 >
                   Conventional stack
@@ -124,22 +124,22 @@ export function CompareSection() {
                 className="font-semibold leading-[0.88] tracking-[-0.045em] mt-6 text-warm-300 tabular-nums"
                 style={{ fontSize: "clamp(100px, 13vw, 180px)" }}
               >
-                40<span className="text-[0.5em] text-ink-soft ml-1 align-top relative top-[0.3em] font-normal">%</span>
+                40<span className="text-[0.5em] text-v5-muted-light ml-1 align-top relative top-[0.3em] font-normal">%</span>
               </div>
-              <div className="font-mono text-[12px] uppercase tracking-[0.1em] text-ink-soft font-semibold mb-7 mt-1.5">
+              <div className="font-mono text-[12px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold mb-7 mt-1.5">
                 of traffic with no attribution · source/medium lost
               </div>
             </div>
             <p className="text-[17px] text-ink-2 leading-[1.5] max-w-[40ch]">
               Every report — brand, agency, dashboard — is built on the share that survived cookie walls, sampling and platform bias. Every budget decision, defended on a fraction of what actually happened.
             </p>
-            <div className="mt-6 pt-5 border-t border-warm-100 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft font-semibold">
+            <div className="mt-6 pt-5 border-t border-v5-line-light font-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light font-semibold">
               Source · Palladium Hotel Group internal audit · April 2026
             </div>
           </article>
 
           <article
-            className="bg-ink text-white border border-ink rounded-xl p-10 md:p-12 flex flex-col justify-between min-h-[460px] relative overflow-hidden"
+            className="bg-v5-night text-white border border-ink rounded-v5 p-10 md:p-12 flex flex-col justify-between min-h-[460px] relative overflow-hidden"
           >
             <div
               aria-hidden
@@ -184,16 +184,16 @@ export function CompareSection() {
         </div>
 
         <p
-          className="text-center mx-auto mt-10 text-ink font-medium leading-[1.3] max-w-[32ch]"
+          className="text-center mx-auto mt-10 text-v5-ink font-medium leading-[1.3] max-w-[32ch]"
           style={{ fontSize: "clamp(22px, 2.4vw, 30px)", letterSpacing: "-0.02em" }}
         >
           The difference isn&apos;t a margin of error. <em>It&apos;s half of your decisions.</em>
         </p>
 
         {/* Patterns strip */}
-        <div className="mt-14 pt-10 border-t border-warm-100">
+        <div className="mt-14 pt-10 border-t border-v5-line-light">
           <h3
-            className="font-semibold text-ink tracking-[-0.02em] leading-[1.2] mb-8"
+            className="font-semibold text-v5-ink tracking-[-0.02em] leading-[1.2] mb-8"
             style={{ fontSize: "clamp(24px, 2.6vw, 34px)" }}
           >
             Patterns we see <em className="italic-accent">across European brands</em> we audit
@@ -205,14 +205,14 @@ export function CompareSection() {
               { n: "35%", em: "35", l: "Of bookings unattributed in GA4", src: "Palladium Hotel Group · 2026 audit" },
               { n: "30–70%", em: "70", l: "More traffic observed vs GA", src: "Cross-industry average" },
             ].map((p) => (
-              <div key={p.l} className="p-5 bg-white border border-warm-100 rounded-xl">
-                <div className="text-[26px] font-semibold tracking-[-0.025em] text-ink tabular-nums">
+              <div key={p.l} className="p-5 bg-white border border-v5-line-light rounded-v5">
+                <div className="text-[26px] font-semibold tracking-[-0.025em] text-v5-ink tabular-nums">
                   {p.n}
                 </div>
                 <div className="text-[13px] text-ink-2 font-medium leading-[1.4] mt-1.5">
                   {p.l}
                 </div>
-                <div className="font-mono text-[10px] text-ink-soft uppercase tracking-[0.1em] font-semibold mt-1.5">
+                <div className="font-mono text-[10px] text-v5-muted-light uppercase tracking-[0.1em] font-semibold mt-1.5">
                   {p.src}
                 </div>
               </div>
@@ -221,14 +221,14 @@ export function CompareSection() {
         </div>
 
         {/* Four tools, four truths */}
-        <div className="mt-16 pt-10 border-t border-warm-100">
+        <div className="mt-16 pt-10 border-t border-v5-line-light">
           <h3
-            className="font-semibold text-ink tracking-[-0.02em] leading-[1.2] mb-4"
+            className="font-semibold text-v5-ink tracking-[-0.02em] leading-[1.2] mb-4"
             style={{ fontSize: "clamp(24px, 2.6vw, 34px)" }}
           >
             Four tools. Four different numbers. <em className="italic-accent">One reason why.</em>
           </h3>
-          <p className="text-[16px] leading-[1.6] text-ink-soft max-w-[62ch] mb-8">
+          <p className="text-[16px] leading-[1.6] text-v5-muted-light max-w-[62ch] mb-8">
             Every number in your weekly reporting comes from a tool that has a financial stake in what it reports. Three of the four below either sell ad inventory or live inside a company that does. The fourth doesn&apos;t — which is exactly why brand, finance and agencies can sign against it.
           </p>
         </div>
@@ -241,10 +241,10 @@ export function CompareSection() {
           ].map((t) => (
             <div
               key={t.name}
-              className={`p-7 rounded-xl border flex flex-col gap-2.5 ${
+              className={`p-7 rounded-v5 border flex flex-col gap-2.5 ${
                 t.dark
-                  ? "bg-ink text-white border-ink relative overflow-hidden"
-                  : "bg-warm-50 border-warm-100"
+                  ? "bg-v5-night text-white border-ink relative overflow-hidden"
+                  : "bg-v5-paper border-v5-line-light"
               }`}
             >
               {t.dark && (
@@ -261,11 +261,11 @@ export function CompareSection() {
                   }}
                 />
               )}
-              <div className={`font-mono text-[10px] uppercase tracking-[0.12em] font-semibold relative ${t.dark ? "text-brand-soft" : "text-ink-soft"}`}>
+              <div className={`font-mono text-[10px] uppercase tracking-[0.12em] font-semibold relative ${t.dark ? "text-brand-soft" : "text-v5-muted-light"}`}>
                 {t.label}
               </div>
               <div className="text-[20px] font-semibold tracking-[-0.02em] relative">{t.name}</div>
-              <div className={`text-[13px] leading-[1.5] mt-1 relative ${t.dark ? "text-white/75" : "text-ink-soft"}`}>
+              <div className={`text-[13px] leading-[1.5] mt-1 relative ${t.dark ? "text-white/75" : "text-v5-muted-light"}`}>
                 {t.bias}
               </div>
             </div>
@@ -319,7 +319,7 @@ export function FeaturedCase({ locale = "en" }: { locale?: "en" | "es" }) {
   return (
     <section
       id="featured-case"
-      className="py-24 md:py-32 bg-ink text-white border-t border-warm-100 relative overflow-hidden"
+      className="py-24 md:py-32 bg-v5-night text-white border-t border-v5-line-light relative overflow-hidden"
     >
       <div
         aria-hidden
@@ -349,7 +349,7 @@ export function FeaturedCase({ locale = "en" }: { locale?: "en" | "es" }) {
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10 relative">
         <div className="flex flex-col items-center text-center mb-12">
           <span className="inline-flex items-center gap-3 bg-white/8 border border-white/15 rounded-full px-4 py-1.5 text-[12px] text-white/80 mb-7 backdrop-blur-sm">
-            <span className="bg-amber text-ink px-2 py-0.5 rounded text-[10px] font-semibold font-mono tracking-[0.08em] uppercase">
+            <span className="bg-amber text-v5-ink px-2 py-0.5 rounded text-[10px] font-semibold font-mono tracking-[0.08em] uppercase">
               {c.badge}
             </span>
             <span className="font-mono uppercase tracking-[0.08em]">
@@ -381,7 +381,7 @@ export function FeaturedCase({ locale = "en" }: { locale?: "en" | "es" }) {
           {c.metrics.map((s) => (
             <div
               key={s.l}
-              className="bg-white/5 border border-white/15 rounded-2xl p-8 md:p-10 backdrop-blur-sm"
+              className="bg-white/5 border border-white/15 rounded-v5-lg p-8 md:p-10 backdrop-blur-sm"
             >
               <p
                 className="font-semibold tracking-[-0.035em] tabular-nums leading-none text-white"
@@ -435,26 +435,26 @@ function CaseCard({
   stats: { n: string; l: string }[];
 }) {
   return (
-    <article className="bg-white border border-warm-100 rounded-xl p-8 flex flex-col gap-4">
-      <header className="flex items-center justify-between flex-wrap gap-3 pb-4 border-b border-warm-100">
-        <span className="text-[17px] font-semibold text-ink tracking-[-0.015em]">{client}</span>
-        <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-soft font-semibold">
+    <article className="bg-white border border-v5-line-light rounded-v5 p-8 flex flex-col gap-4">
+      <header className="flex items-center justify-between flex-wrap gap-3 pb-4 border-b border-v5-line-light">
+        <span className="text-[17px] font-semibold text-v5-ink tracking-[-0.015em]">{client}</span>
+        <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold">
           {sector}
         </span>
       </header>
-      <blockquote className="text-[18px] leading-[1.4] tracking-[-0.01em] text-ink font-medium">
+      <blockquote className="text-[18px] leading-[1.4] tracking-[-0.01em] text-v5-ink font-medium">
         {quote}
-        <cite className="block mt-2.5 not-italic font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft font-semibold">
+        <cite className="block mt-2.5 not-italic font-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light font-semibold">
           {cite}
         </cite>
       </blockquote>
-      <div className="grid grid-cols-2 gap-3.5 pt-4 border-t border-warm-100">
+      <div className="grid grid-cols-2 gap-3.5 pt-4 border-t border-v5-line-light">
         {stats.map((s) => (
           <div key={s.n}>
             <div className="text-[28px] font-semibold tracking-[-0.03em] text-brand leading-none tabular-nums">
               {s.n}
             </div>
-            <div className="text-[12.5px] leading-[1.45] text-ink-soft mt-1.5">{s.l}</div>
+            <div className="text-[12.5px] leading-[1.45] text-v5-muted-light mt-1.5">{s.l}</div>
           </div>
         ))}
       </div>
@@ -467,38 +467,38 @@ function CaseCard({
    ============================================ */
 export function SocialProofBand() {
   return (
-    <section className="bg-warm-white border-t border-warm-100 py-14">
+    <section className="bg-v5-paper-white border-t border-v5-line-light py-14">
       <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
-        <div className="bg-white border border-warm-100 rounded-2xl p-8 md:p-12 grid md:grid-cols-[auto_1fr] gap-8 md:gap-12 items-start">
+        <div className="bg-white border border-v5-line-light rounded-v5-lg p-8 md:p-12 grid md:grid-cols-[auto_1fr] gap-8 md:gap-12 items-start">
           <div className="flex flex-col gap-2">
-            <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-ink-soft font-semibold">
+            <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-v5-muted-light font-semibold">
               Featured proof
             </span>
-            <span className="text-[17px] font-semibold text-ink tracking-[-0.015em]">
+            <span className="text-[17px] font-semibold text-v5-ink tracking-[-0.015em]">
               Palladium Hotel Group
             </span>
-            <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
+            <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light">
               Hotels · eCommerce · Spain
             </span>
           </div>
           <div>
             <p
-              className="text-ink font-medium leading-[1.35] tracking-[-0.015em]"
+              className="text-v5-ink font-medium leading-[1.35] tracking-[-0.015em]"
               style={{ fontSize: "clamp(20px, 2vw, 26px)" }}
             >
               Found <em className="italic-accent">35% of GA4 bookings</em> with no channel and improved Display Cost-per-Search by <em className="italic-accent">+165%</em>. Same budget. Zero extra euros. Just the right data.
             </p>
-            <div className="grid grid-cols-3 gap-4 mt-7 pt-6 border-t border-warm-100">
+            <div className="grid grid-cols-3 gap-4 mt-7 pt-6 border-t border-v5-line-light">
               {[
                 { n: "35%", l: "GA4 bookings without a channel" },
                 { n: "+165%", l: "Display CPC improvement" },
                 { n: "€0", l: "Extra spend" },
               ].map((s) => (
                 <div key={s.l}>
-                  <div className="text-[26px] font-semibold tracking-[-0.025em] text-ink tabular-nums leading-none">
+                  <div className="text-[26px] font-semibold tracking-[-0.025em] text-v5-ink tabular-nums leading-none">
                     {s.n}
                   </div>
-                  <div className="text-[12.5px] text-ink-soft mt-2 leading-[1.4]">
+                  <div className="text-[12.5px] text-v5-muted-light mt-2 leading-[1.4]">
                     {s.l}
                   </div>
                 </div>
@@ -506,7 +506,7 @@ export function SocialProofBand() {
             </div>
             <Link
               href="/case-studies/palladium-hotel-group"
-              className="inline-flex items-center gap-1.5 mt-6 text-[14px] font-semibold text-ink no-underline border-b border-warm-200 hover:border-ink"
+              className="inline-flex items-center gap-1.5 mt-6 text-[14px] font-semibold text-v5-ink no-underline border-b border-v5-line-light-2 hover:border-ink"
             >
               Read the full case study <span>→</span>
             </Link>
@@ -534,15 +534,15 @@ const PROBLEM_COPY = {
 export function ProblemSection({ locale = "en" }: { locale?: "en" | "es" }) {
   const c = PROBLEM_COPY[locale];
   return (
-    <section className="bg-white border-t border-warm-100 py-20 md:py-24">
+    <section className="bg-white border-t border-v5-line-light py-20 md:py-24">
       <div className="max-w-[900px] mx-auto px-5 sm:px-10 text-center">
         <p
-          className="font-semibold text-ink leading-[1.05] tracking-[-0.025em]"
+          className="font-semibold text-v5-ink leading-[1.05] tracking-[-0.025em]"
           style={{ fontSize: "clamp(34px, 5vw, 60px)" }}
         >
           <span className="text-red-alert">62%</span> {c.headline}
         </p>
-        <p className="mt-6 text-[17px] md:text-[18.5px] leading-[1.6] text-ink-soft max-w-[58ch] mx-auto">
+        <p className="mt-6 text-[17px] md:text-[18.5px] leading-[1.6] text-v5-muted-light max-w-[58ch] mx-auto">
           {c.body}
         </p>
       </div>
@@ -591,21 +591,21 @@ const STEPS_COPY = {
 export function SolutionStepsPLG({ locale = "en" }: { locale?: "en" | "es" }) {
   const c = STEPS_COPY[locale];
   return (
-    <section id="how" className="bg-warm-50 border-t border-warm-100 py-24">
+    <section id="how" className="bg-v5-paper border-t border-v5-line-light py-24">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-14">
           <div>
             <span className="eyebrow mb-5">{c.eyebrow}</span>
             <h2 className="h-section mt-5">{c.headline}</h2>
           </div>
-          <p className="text-[18px] leading-[1.55] text-ink-soft max-w-[54ch]">{c.lede}</p>
+          <p className="text-[18px] leading-[1.55] text-v5-muted-light max-w-[54ch]">{c.lede}</p>
         </div>
 
         <ol className="grid md:grid-cols-3 gap-4">
           {[0, 1, 2].map((i) => (
             <li
               key={i}
-              className="bg-white border border-warm-100 rounded-xl p-8 flex flex-col gap-3 min-h-[260px]"
+              className="bg-white border border-v5-line-light rounded-v5 p-8 flex flex-col gap-3 min-h-[260px]"
             >
               <span className="font-mono text-[12px] font-semibold uppercase tracking-[0.14em] text-brand">
                 {c.stepLabel} {String(i + 1).padStart(2, "0")}
@@ -616,7 +616,7 @@ export function SolutionStepsPLG({ locale = "en" }: { locale?: "en" | "es" }) {
               <h3 className="text-[22px] font-semibold tracking-[-0.025em] leading-[1.2] mt-2">
                 {c.titles[i]}
               </h3>
-              <p className="text-[14.5px] leading-[1.55] text-ink-soft mt-auto">{c.bodies[i]}</p>
+              <p className="text-[14.5px] leading-[1.55] text-v5-muted-light mt-auto">{c.bodies[i]}</p>
             </li>
           ))}
         </ol>
@@ -624,19 +624,19 @@ export function SolutionStepsPLG({ locale = "en" }: { locale?: "en" | "es" }) {
         <div data-md="skip" className="mt-10 flex flex-wrap justify-center gap-3">
           <a
             href="https://my.sealmetrics.com/register"
-            className="inline-flex items-center gap-2 px-7 py-4 bg-ink text-white rounded-md text-[15px] font-semibold no-underline hover:bg-brand transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-4 bg-v5-night text-white rounded-v5-pill text-[15px] font-semibold no-underline hover:-translate-y-px transition-colors"
           >
             {c.primaryCta} <span>→</span>
           </a>
           <a
             href="#ga4-gap"
-            className="inline-flex items-center gap-2 px-7 py-4 border border-warm-200 text-ink rounded-md text-[15px] font-semibold no-underline hover:bg-warm-50 transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-4 border border-v5-line-light-2 text-v5-ink rounded-v5-pill text-[15px] font-semibold no-underline hover:bg-v5-paper transition-colors"
           >
             {c.secondaryCta} <span>→</span>
           </a>
         </div>
 
-        <p className="mt-5 text-center font-mono text-[12px] text-ink-soft uppercase tracking-[0.08em]">
+        <p className="mt-5 text-center font-mono text-[12px] text-v5-muted-light uppercase tracking-[0.08em]">
           {c.foot}
         </p>
       </div>
@@ -656,12 +656,12 @@ export function FourPillars({ locale = "en" }: { locale?: "en" | "es" }) {
   const pillars = PILLARS_COPY[locale];
 
   return (
-    <section className="py-10 border-y border-warm-100 bg-warm-white">
+    <section className="py-10 border-y border-v5-line-light bg-v5-paper-white">
       <div className="max-w-[1100px] mx-auto px-5 sm:px-8 flex flex-wrap justify-center gap-x-10 gap-y-4 items-center">
         {pillars.map((p) => (
           <span
             key={p}
-            className="inline-flex items-center gap-2.5 text-[14px] font-semibold text-ink"
+            className="inline-flex items-center gap-2.5 text-[14px] font-semibold text-v5-ink"
           >
             <span className="w-2 h-2 rounded-sm bg-brand shrink-0" />
             {p}
@@ -677,16 +677,16 @@ export function FourPillars({ locale = "en" }: { locale?: "en" | "es" }) {
    ============================================ */
 export function GapCalculatorCTA() {
   return (
-    <section className="bg-warm-50 border-t border-warm-100 py-24">
+    <section className="bg-v5-paper border-t border-v5-line-light py-24">
       <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
-        <div className="bg-white border border-warm-100 rounded-2xl p-10 md:p-14 text-center">
+        <div className="bg-white border border-v5-line-light rounded-v5-lg p-10 md:p-14 text-center">
           <span className="eyebrow mb-5 justify-center" style={{ display: "inline-flex" }}>
             60-second gap report
           </span>
           <h2 className="h-section mt-5 mx-auto" style={{ maxWidth: "22ch" }}>
             How much traffic are you losing? <em>Find out in 60 seconds.</em>
           </h2>
-          <p className="text-[17px] leading-[1.6] text-ink-soft mt-5 mx-auto max-w-[58ch]">
+          <p className="text-[17px] leading-[1.6] text-v5-muted-light mt-5 mx-auto max-w-[58ch]">
             Enter your domain. We estimate your real data gap based on country, industry and average consent rate. Instant report. No signup. No call.
           </p>
 
@@ -700,18 +700,18 @@ export function GapCalculatorCTA() {
               type="text"
               placeholder="yourdomain.com"
               aria-label="Your domain"
-              className="flex-1 px-5 py-4 border border-warm-200 rounded-md bg-white text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink"
+              className="flex-1 px-5 py-4 border border-v5-line-light-2 rounded-v5 bg-white text-[15px] text-v5-ink placeholder:text-v5-muted-light focus:outline-none focus:border-ink"
               required
             />
             <button
               type="submit"
-              className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-ink text-white rounded-md text-[15px] font-semibold hover:bg-brand transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-v5-night text-white rounded-v5-pill text-[15px] font-semibold hover:-translate-y-px transition-colors"
             >
               Get my gap report <span>→</span>
             </button>
           </form>
 
-          <p className="mt-5 font-mono text-[11px] text-ink-soft uppercase tracking-[0.08em]">
+          <p className="mt-5 font-mono text-[11px] text-v5-muted-light uppercase tracking-[0.08em]">
             Country · Industry · Consent rate · Estimated traffic loss
           </p>
         </div>
@@ -747,7 +747,7 @@ export function FinalUrgencyV3({ locale = "en" }: { locale?: "en" | "es" }) {
   return (
     <section className="bg-white py-20">
       <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
-        <div className="bg-ink text-white rounded-[20px] px-10 md:px-16 py-16 md:py-20 text-center relative overflow-hidden">
+        <div className="bg-v5-night text-white rounded-v5-lg px-10 md:px-16 py-16 md:py-20 text-center relative overflow-hidden">
           <div
             aria-hidden
             className="absolute pointer-events-none"
@@ -820,8 +820,8 @@ const PRICING_COPY = {
     enterpriseFeatures: ["Unlimited events", "BI & data warehouse integration", "Private AI — exclusive, not shared", "99.9% SLA", "Dedicated account manager"],
     cta: "Start free",
     enterpriseCta: "Talk to us",
-    quote: <>&ldquo;The data Sealmetrics delivers is agnostic, unbiased and neutral. There&apos;s no black box.&rdquo; <span className="not-italic font-semibold text-ink">— Toni Andújar, Palladium Hotel Group</span></>,
-    foot: <>For reference: <b className="text-ink font-semibold">GA360 is quote-based from around $50,000/year</b>. <b className="text-ink font-semibold">Adobe Analytics from around $50,000</b>. Sealmetrics gives you enterprise-grade data without the enterprise contract.</>,
+    quote: <>&ldquo;The data Sealmetrics delivers is agnostic, unbiased and neutral. There&apos;s no black box.&rdquo; <span className="not-italic font-semibold text-v5-ink">— Toni Andújar, Palladium Hotel Group</span></>,
+    foot: <>For reference: <b className="text-v5-ink font-semibold">GA360 is quote-based from around $50,000/year</b>. <b className="text-v5-ink font-semibold">Adobe Analytics from around $50,000</b>. Sealmetrics gives you enterprise-grade data without the enterprise contract.</>,
     demoHref: "/demo",
   },
   es: {
@@ -845,8 +845,8 @@ const PRICING_COPY = {
     enterpriseFeatures: ["Eventos ilimitados", "Integración BI y data warehouse", "Private AI — exclusiva, no compartida", "SLA 99,9%", "Account manager dedicado"],
     cta: "Empieza gratis",
     enterpriseCta: "Habla con nosotros",
-    quote: <>&ldquo;Los datos que da Sealmetrics son agnósticos, no están sesgados y son neutrales. No hay caja negra.&rdquo; <span className="not-italic font-semibold text-ink">— Toni Andújar, Palladium Hotel Group</span></>,
-    foot: <>De referencia: <b className="text-ink font-semibold">GA360 va por presupuesto desde unos 50.000$/año</b>. <b className="text-ink font-semibold">Adobe Analytics desde unos 50.000$</b>. Sealmetrics te da dato enterprise sin contrato enterprise.</>,
+    quote: <>&ldquo;Los datos que da Sealmetrics son agnósticos, no están sesgados y son neutrales. No hay caja negra.&rdquo; <span className="not-italic font-semibold text-v5-ink">— Toni Andújar, Palladium Hotel Group</span></>,
+    foot: <>De referencia: <b className="text-v5-ink font-semibold">GA360 va por presupuesto desde unos 50.000$/año</b>. <b className="text-v5-ink font-semibold">Adobe Analytics desde unos 50.000$</b>. Sealmetrics te da dato enterprise sin contrato enterprise.</>,
     demoHref: "/es/demo",
   },
 } as const;
@@ -896,7 +896,7 @@ export function PricingPLG({ locale = "en" }: { locale?: "en" | "es" }) {
   ];
 
   return (
-    <section id="pricing" className="bg-warm-50 border-t border-warm-100 py-24">
+    <section id="pricing" className="bg-v5-paper border-t border-v5-line-light py-24">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="max-w-[44rem] mx-auto text-center mb-14">
           <span className="eyebrow mb-5 justify-center" style={{ display: "inline-flex" }}>
@@ -905,7 +905,7 @@ export function PricingPLG({ locale = "en" }: { locale?: "en" | "es" }) {
           <h2 className="h-section mt-5 mx-auto text-center">
             {c.headline}
           </h2>
-          <p className="text-[18px] leading-[1.6] text-ink-soft mt-5">
+          <p className="text-[18px] leading-[1.6] text-v5-muted-light mt-5">
             {c.lede}
           </p>
         </div>
@@ -921,40 +921,40 @@ export function PricingPLG({ locale = "en" }: { locale?: "en" | "es" }) {
           {plans.map((p) => (
             <article
               key={p.name}
-              className={`rounded-xl p-8 flex flex-col bg-white relative ${
-                p.featured ? "border-2 border-brand shadow-[0_8px_32px_-12px_rgba(45,139,109,0.25)]" : "border border-warm-100"
+              className={`rounded-v5 p-8 flex flex-col bg-white relative ${
+                p.featured ? "border-2 border-brand shadow-[0_8px_32px_-12px_rgba(45,139,109,0.25)]" : "border border-v5-line-light"
               }`}
             >
               {p.featured && (
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand text-ink font-mono text-[10.5px] font-bold uppercase tracking-[0.08em] px-3 py-1 rounded-md">
+                <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand text-v5-ink font-mono text-[10.5px] font-bold uppercase tracking-[0.08em] px-3 py-1 rounded-v5">
                   {c.mostPopular}
                 </span>
               )}
-              <header className="pb-5 border-b border-warm-100 mb-5">
+              <header className="pb-5 border-b border-v5-line-light mb-5">
                 <h3 className="text-[24px] font-semibold tracking-[-0.01em] mb-2">{p.name}</h3>
-                <p className="text-[14px] text-ink-soft leading-[1.5] mb-5">{p.blurb}</p>
+                <p className="text-[14px] text-v5-muted-light leading-[1.5] mb-5">{p.blurb}</p>
 
                 {p.annualPerMonth !== null ? (
                   <>
                     <div className="flex items-baseline gap-1.5">
                       <span
-                        className="font-semibold tracking-[-0.025em] leading-none tabular-nums text-ink"
+                        className="font-semibold tracking-[-0.025em] leading-none tabular-nums text-v5-ink"
                         style={{ fontSize: "clamp(36px, 4vw, 44px)" }}
                       >
                         €{p.annualPerMonth.toLocaleString(locale === "es" ? "es-ES" : "en-US")}
                       </span>
-                      <span className="text-[15px] text-ink-soft">{c.perMo}</span>
+                      <span className="text-[15px] text-v5-muted-light">{c.perMo}</span>
                       <span className="ml-2 inline-flex items-center bg-brand-soft text-brand-hover font-mono text-[10px] font-bold uppercase tracking-[0.08em] px-2 py-1 rounded">
                         {c.twoMonthsFree}
                       </span>
                     </div>
-                    <div className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft mt-2">
+                    <div className="font-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light mt-2">
                       {c.billedAnnually(`€${p.annualTotal!.toLocaleString(locale === "es" ? "es-ES" : "en-US")}`)}
                     </div>
-                    <div className="font-mono text-[10.5px] text-ink-soft mt-1.5 opacity-70">
+                    <div className="font-mono text-[10.5px] text-v5-muted-light mt-1.5 opacity-70">
                       {c.monthlyAlt(`€${p.monthly!.toLocaleString(locale === "es" ? "es-ES" : "en-US")}`)}
                     </div>
-                    <p className="text-[12px] text-ink-soft mt-3 leading-[1.4]">
+                    <p className="text-[12px] text-v5-muted-light mt-3 leading-[1.4]">
                       {c.lessThanLost}
                     </p>
                     <p className="text-[12px] font-semibold text-brand mt-2">
@@ -964,12 +964,12 @@ export function PricingPLG({ locale = "en" }: { locale?: "en" | "es" }) {
                 ) : (
                   <>
                     <div
-                      className="font-semibold tracking-[-0.025em] leading-none tabular-nums text-ink"
+                      className="font-semibold tracking-[-0.025em] leading-none tabular-nums text-v5-ink"
                       style={{ fontSize: "clamp(36px, 4vw, 44px)" }}
                     >
                       {c.customLabel}
                     </div>
-                    <div className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft mt-2">
+                    <div className="font-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light mt-2">
                       {c.customSub}
                     </div>
                   </>
@@ -978,8 +978,8 @@ export function PricingPLG({ locale = "en" }: { locale?: "en" | "es" }) {
 
               <ul className="flex flex-col gap-2 mb-7 flex-1">
                 {p.features.map((f) => (
-                  <li key={f} className="relative pl-4 text-[14.5px] leading-[1.55] text-ink">
-                    <span className="absolute left-0 text-ink-soft">—</span>
+                  <li key={f} className="relative pl-4 text-[14.5px] leading-[1.55] text-v5-ink">
+                    <span className="absolute left-0 text-v5-muted-light">—</span>
                     {f}
                   </li>
                 ))}
@@ -989,10 +989,10 @@ export function PricingPLG({ locale = "en" }: { locale?: "en" | "es" }) {
                 <a
                   data-md="skip"
                   href={p.href}
-                  className={`inline-flex items-center justify-center px-6 py-3 rounded-md text-[14.5px] font-semibold no-underline w-full transition-colors ${
+                  className={`inline-flex items-center justify-center px-6 py-3 rounded-v5 text-[14.5px] font-semibold no-underline w-full transition-colors ${
                     p.featured
-                      ? "bg-ink text-white hover:bg-brand"
-                      : "border border-warm-200 text-ink hover:bg-warm-50"
+                      ? "bg-v5-night text-white hover:-translate-y-px"
+                      : "border border-v5-line-light-2 text-v5-ink hover:bg-v5-paper"
                   }`}
                 >
                   {p.cta} →
@@ -1001,14 +1001,14 @@ export function PricingPLG({ locale = "en" }: { locale?: "en" | "es" }) {
                 <Link
                   data-md="skip"
                   href={p.href}
-                  className="inline-flex items-center justify-center px-6 py-3 rounded-md text-[14.5px] font-semibold no-underline w-full transition-colors border border-warm-200 text-ink hover:bg-warm-50"
+                  className="inline-flex items-center justify-center px-6 py-3 rounded-v5-pill text-[14.5px] font-semibold no-underline w-full transition-colors border border-v5-line-light-2 text-v5-ink hover:bg-v5-paper"
                 >
                   {p.cta} →
                 </Link>
               )}
 
               {p.featured && (
-                <p className="text-[12px] text-ink-soft italic mt-5 leading-[1.5] px-1">
+                <p className="text-[12px] text-v5-muted-light italic mt-5 leading-[1.5] px-1">
                   {c.quote}
                 </p>
               )}
@@ -1016,7 +1016,7 @@ export function PricingPLG({ locale = "en" }: { locale?: "en" | "es" }) {
           ))}
         </div>
 
-        <p className="mt-10 p-6 bg-white border border-warm-100 rounded-xl text-center max-w-[48rem] mx-auto text-[14.5px] leading-[1.65] text-ink-soft">
+        <p className="mt-10 p-6 bg-white border border-v5-line-light rounded-v5 text-center max-w-[48rem] mx-auto text-[14.5px] leading-[1.65] text-v5-muted-light">
           {c.foot}
         </p>
       </div>
@@ -1065,21 +1065,21 @@ export function Connectors({ locale = "en" }: { locale?: "en" | "es" }) {
   const c = CONNECTORS_COPY[locale];
   const integrationsHref = locale === "es" ? "/es/integrations" : "/integrations";
   return (
-    <section className="bg-white border-t border-warm-100 py-20">
+    <section className="bg-white border-t border-v5-line-light py-20">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-10 md:gap-16 items-end mb-10">
           <div>
             <span className="eyebrow mb-5">{c.eyebrow}</span>
             <h2 className="h-section mt-5">{c.headline}</h2>
           </div>
-          <p className="text-[18px] leading-[1.55] text-ink-soft max-w-[54ch]">{c.lede}</p>
+          <p className="text-[18px] leading-[1.55] text-v5-muted-light max-w-[54ch]">{c.lede}</p>
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           {CONNECTORS.map((conn) => (
             <div
               key={conn.name}
-              className="bg-warm-50 border border-warm-100 rounded-xl p-6 flex flex-col items-center justify-center gap-3 min-h-[120px] transition-all hover:-translate-y-0.5 hover:border-rule-2"
+              className="bg-v5-paper border border-v5-line-light rounded-v5 p-6 flex flex-col items-center justify-center gap-3 min-h-[120px] transition-all hover:-translate-y-0.5 hover:border-rule-2"
             >
               {conn.src ? (
                 <Picture
@@ -1092,21 +1092,21 @@ export function Connectors({ locale = "en" }: { locale?: "en" | "es" }) {
                 />
               ) : (
                 <span
-                  className="font-semibold text-ink tracking-[-0.015em] text-center"
+                  className="font-semibold text-v5-ink tracking-[-0.015em] text-center"
                   style={{ fontSize: "clamp(15px, 1.4vw, 18px)" }}
                 >
                   {conn.name}
                 </span>
               )}
-              <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-ink-soft font-semibold">
+              <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-v5-muted-light font-semibold">
                 {conn.tag === "ecommerce" ? c.tagEcom : c.tagData}
               </span>
             </div>
           ))}
         </div>
 
-        <p className="mt-8 text-center font-mono text-[12px] text-ink-soft uppercase tracking-[0.08em]">
-          {c.needMore} <Link href={integrationsHref} className="text-ink border-b border-warm-200 hover:border-ink no-underline">{c.seeAll}</Link>
+        <p className="mt-8 text-center font-mono text-[12px] text-v5-muted-light uppercase tracking-[0.08em]">
+          {c.needMore} <Link href={integrationsHref} className="text-v5-ink border-b border-v5-line-light-2 hover:border-ink no-underline">{c.seeAll}</Link>
         </p>
       </div>
     </section>
