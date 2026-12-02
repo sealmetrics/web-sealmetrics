@@ -81,6 +81,7 @@
 .sig-case-eyebrow span,
 .sig-case-tag { display: inline-block; padding: 0; background: none; color: var(--acid-ink); }
 .sig-case-hero .sig-case-eyebrow span,
+.sig-case-index-hero .sig-case-eyebrow span,
 .sig-case-method .sig-case-tag,
 .sig-case-final .sig-case-tag { color: var(--color-v5-acid); }
 .sig-case-hero h1 {
