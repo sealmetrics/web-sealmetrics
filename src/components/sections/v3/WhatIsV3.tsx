@@ -1,3 +1,5 @@
+import { Card, Container, Eyebrow, Section } from "@/components/v5";
+
 type Locale = "en" | "es";
 
 interface Props {
@@ -53,46 +55,47 @@ export function WhatIsV3({ locale = "en", muted = false }: Props) {
       };
 
   return (
-    <section
-      className={`py-20 md:py-24 ${muted ? "bg-warm-50" : "bg-white"} border-t border-warm-100`}
-      aria-labelledby="what-is"
+    <Section
+      ground={muted ? "paper" : "paper-white"}
+      className="border-t border-v5-line-light"
+      labelledBy="what-is"
     >
-      <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
+      <Container className="max-w-[1100px]">
         <div className="grid md:grid-cols-[1fr_1fr] gap-12 md:gap-16 items-start">
           <div>
-            <span className="eyebrow mb-4">{t.eyebrow}</span>
+            <Eyebrow>{t.eyebrow}</Eyebrow>
             <h2
               id="what-is"
-              className="font-semibold text-ink tracking-[-0.02em] leading-[1.2] mt-4"
+              className="font-semibold text-v5-ink tracking-[-0.03em] leading-[1.2]"
               style={{ fontSize: "clamp(28px, 3vw, 40px)" }}
             >
               {t.title}
             </h2>
             <p
-              className="speakable-summary mt-5 text-ink-2 leading-[1.65]"
+              className="speakable-summary mt-5 text-v5-ink leading-[1.65]"
               style={{ fontSize: "clamp(16px, 1.3vw, 18px)" }}
             >
               {t.definition}
             </p>
           </div>
 
-          <div className="bg-white border border-warm-100 rounded-xl p-6 md:p-7">
-            <div className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-soft mb-4">
+          <Card className="md:p-7">
+            <div className="font-v5-mono text-[12px] font-medium uppercase tracking-[0.06em] text-v5-muted-light mb-4">
               {t.factsTitle}
             </div>
-            <dl className="flex flex-col divide-y divide-warm-100">
+            <dl className="flex flex-col divide-y divide-v5-line-light">
               {t.facts.map((f) => (
                 <div key={f.k} className="grid grid-cols-[110px_1fr] gap-3 py-2.5">
-                  <dt className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.06em] font-semibold pt-0.5">
+                  <dt className="font-v5-mono text-[11px] text-v5-muted-light uppercase tracking-[0.06em] font-medium pt-0.5">
                     {f.k}
                   </dt>
-                  <dd className="text-[14px] text-ink leading-[1.5] font-medium">{f.v}</dd>
+                  <dd className="text-[14px] text-v5-ink leading-[1.5] font-medium">{f.v}</dd>
                 </div>
               ))}
             </dl>
-          </div>
+          </Card>
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

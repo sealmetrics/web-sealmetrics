@@ -25,29 +25,32 @@ export function DualCTA({
   const c = COPY[locale];
   const demoHref = locale === "es" ? "/es/demo" : "/demo";
 
+  // v5: 46px pills (sm keeps the compact height used in sticky bars).
+  // Primary is the acid fill everywhere except the "dark" variant, which keeps
+  // a white primary on a dark slab next to the page's own acid CTA.
   const sizeClasses =
-    size === "sm" ? "px-5 py-2.5 text-[13.5px]" : "px-7 py-4 text-[15px]";
+    size === "sm" ? "h-[38px] px-4 text-[13.5px]" : "h-[46px] px-5 text-[15px]";
 
   const primary =
     variant === "dark"
-      ? "bg-white text-ink hover:brightness-95"
-      : "bg-ink text-white hover:bg-brand";
+      ? "bg-white text-black hover:bg-[#e6e6e6]"
+      : "bg-v5-acid text-black shadow-v5-acid hover:-translate-y-px";
   const secondary =
     variant === "dark"
-      ? "border border-white/25 text-white hover:bg-white/5"
-      : "border border-warm-200 text-ink hover:bg-warm-50";
+      ? "border border-v5-line-dark-2 text-v5-text-dark hover:border-white/40"
+      : "border border-v5-line-light-2 text-v5-ink hover:bg-v5-paper-white";
 
   return (
     <div data-md="skip" className={`flex flex-col sm:flex-row gap-3 ${className}`}>
       <Link
         href={demoHref}
-        className={`inline-flex items-center justify-center gap-2 rounded-md font-semibold no-underline transition-colors ${sizeClasses} ${primary}`}
+        className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill font-medium no-underline transition ${sizeClasses} ${primary}`}
       >
         {c.primary} <span>→</span>
       </Link>
       <a
         href="https://my.sealmetrics.com/register"
-        className={`inline-flex items-center justify-center gap-2 rounded-md font-semibold no-underline transition-colors ${sizeClasses} ${secondary}`}
+        className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill font-medium no-underline transition ${sizeClasses} ${secondary}`}
       >
         {c.secondary}
       </a>

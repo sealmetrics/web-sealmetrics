@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { Container, Eyebrow, Section } from "@/components/v5";
 
 const COPY = {
   en: {
@@ -16,14 +17,14 @@ const COPY = {
             architecture and from named customer audits (
             <Link
               href="/case-studies/palladium-hotel-group"
-              className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink"
+              className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink"
             >
               Palladium Hotel Group
             </Link>
             ,{" "}
             <Link
               href="/case-studies/dreamplace-hotels"
-              className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink"
+              className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink"
             >
               Dreamplace Hotels
             </Link>
@@ -39,7 +40,7 @@ const COPY = {
             "Google Analytics": (
               <>
                 Google states that information may be processed on servers outside the visitor&rsquo;s country and that it relies on Standard Contractual Clauses and the EU-US Data Privacy Framework (
-                <a href="https://policies.google.com/privacy/frameworks" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                <a href="https://policies.google.com/privacy/frameworks" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink" target="_blank" rel="noopener noreferrer">
                   policies.google.com/privacy/frameworks
                 </a>
                 , page dated 23 August 2025, checked November 2026).
@@ -48,7 +49,7 @@ const COPY = {
             GA360: (
               <>
                 Same Google transfer frameworks as Google Analytics (
-                <a href="https://policies.google.com/privacy/frameworks" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                <a href="https://policies.google.com/privacy/frameworks" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink" target="_blank" rel="noopener noreferrer">
                   policies.google.com/privacy/frameworks
                 </a>
                 , checked November 2026).
@@ -57,7 +58,7 @@ const COPY = {
             "Adobe Analytics": (
               <>
                 Adobe documents transfers of business-customer personal information to Adobe Inc. in the US under SCCs and adequacy decisions, and its EU-US DPF certification (
-                <a href="https://www.adobe.com/privacy/eudatatransfers.html" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.adobe.com/privacy/eudatatransfers.html" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink" target="_blank" rel="noopener noreferrer">
                   adobe.com/privacy/eudatatransfers.html
                 </a>
                 , updated 17 November 2025, checked November 2026).
@@ -66,7 +67,7 @@ const COPY = {
             Matomo: (
               <>
                 Matomo states that Matomo Cloud data is stored in Frankfurt, with backups in Dublin (
-                <a href="https://matomo.org/faq/new-to-piwik/data-sovereignty-where-your-analytics-data-is-stored/" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                <a href="https://matomo.org/faq/new-to-piwik/data-sovereignty-where-your-analytics-data-is-stored/" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink" target="_blank" rel="noopener noreferrer">
                   matomo.org data-sovereignty FAQ
                 </a>
                 , checked November 2026).
@@ -75,7 +76,7 @@ const COPY = {
             "Piwik PRO": (
               <>
                 Piwik PRO documents customer-chosen cloud locations including Germany, the Netherlands, Sweden and the US (
-                <a href="https://piwik.pro/privacy-security/" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                <a href="https://piwik.pro/privacy-security/" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink" target="_blank" rel="noopener noreferrer">
                   piwik.pro/privacy-security
                 </a>
                 , checked November 2026).
@@ -99,7 +100,7 @@ const COPY = {
             Pricing data is current as of <time dateTime={dateModified}>{dateModified}</time>.
             Vendor pricing changes; we review quarterly and re-anchor on every major
             competitor release. Sealmetrics pricing comes from{" "}
-            <Link href="/pricing" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink">
+            <Link href="/pricing" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink">
               /pricing
             </Link>{" "}
             (single source of truth).
@@ -143,14 +144,14 @@ const COPY = {
             arquitectura y de auditorías con clientes nombrados (
             <Link
               href="/es/case-studies/palladium-hotel-group"
-              className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink"
+              className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink"
             >
               Palladium Hotel Group
             </Link>
             ,{" "}
             <Link
               href="/es/case-studies/dreamplace-hotels"
-              className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink"
+              className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink"
             >
               Dreamplace Hotels
             </Link>
@@ -166,7 +167,7 @@ const COPY = {
             "Google Analytics": (
               <>
                 Google indica que la información puede tratarse en servidores fuera del país del visitante y que se acoge a las cláusulas contractuales tipo y al EU-US Data Privacy Framework (
-                <a href="https://policies.google.com/privacy/frameworks" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                <a href="https://policies.google.com/privacy/frameworks" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink" target="_blank" rel="noopener noreferrer">
                   policies.google.com/privacy/frameworks
                 </a>
                 , página del 23 de agosto de 2025, revisada en noviembre de 2026).
@@ -175,7 +176,7 @@ const COPY = {
             GA360: (
               <>
                 Los mismos marcos de transferencia de Google que en Google Analytics (
-                <a href="https://policies.google.com/privacy/frameworks" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                <a href="https://policies.google.com/privacy/frameworks" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink" target="_blank" rel="noopener noreferrer">
                   policies.google.com/privacy/frameworks
                 </a>
                 , revisado en noviembre de 2026).
@@ -184,7 +185,7 @@ const COPY = {
             "Adobe Analytics": (
               <>
                 Adobe documenta transferencias de datos de clientes de negocio a Adobe Inc. en EE. UU. bajo CCT y decisiones de adecuación, y su certificación EU-US DPF (
-                <a href="https://www.adobe.com/privacy/eudatatransfers.html" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.adobe.com/privacy/eudatatransfers.html" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink" target="_blank" rel="noopener noreferrer">
                   adobe.com/privacy/eudatatransfers.html
                 </a>
                 , actualizado el 17 de noviembre de 2025, revisado en noviembre de 2026).
@@ -193,7 +194,7 @@ const COPY = {
             Matomo: (
               <>
                 Matomo indica que los datos de Matomo Cloud se almacenan en Fráncfort, con copias en Dublín (
-                <a href="https://matomo.org/faq/new-to-piwik/data-sovereignty-where-your-analytics-data-is-stored/" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                <a href="https://matomo.org/faq/new-to-piwik/data-sovereignty-where-your-analytics-data-is-stored/" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink" target="_blank" rel="noopener noreferrer">
                   FAQ de soberanía de datos de Matomo
                 </a>
                 , revisado en noviembre de 2026).
@@ -202,7 +203,7 @@ const COPY = {
             "Piwik PRO": (
               <>
                 Piwik PRO documenta ubicaciones de cloud a elección del cliente, incluidas Alemania, Países Bajos, Suecia y EE. UU. (
-                <a href="https://piwik.pro/privacy-security/" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink" target="_blank" rel="noopener noreferrer">
+                <a href="https://piwik.pro/privacy-security/" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink" target="_blank" rel="noopener noreferrer">
                   piwik.pro/privacy-security
                 </a>
                 , revisado en noviembre de 2026).
@@ -226,7 +227,7 @@ const COPY = {
             Datos de precio actualizados a <time dateTime={dateModified}>{dateModified}</time>.
             El precio de los vendors cambia; revisamos trimestralmente y reanclamos
             ante cada release competitiva mayor. El precio de Sealmetrics viene de{" "}
-            <Link href="/es/pricing" className="text-ink no-underline border-b border-warm-200 pb-px hover:border-ink">
+            <Link href="/es/pricing" className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink">
               /es/pricing
             </Link>{" "}
             (fuente única de verdad).
@@ -275,27 +276,25 @@ export function ComparisonMethodology({
 }) {
   const t = COPY[locale];
   return (
-    <section className="py-20 bg-warm-50 border-t border-warm-100">
-      <div className="max-w-[860px] mx-auto px-5 sm:px-8">
-        <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-ink-soft font-semibold">
-          {t.eyebrow}
-        </span>
-        <h2 className="text-[26px] sm:text-[30px] font-semibold tracking-[-0.02em] text-ink mt-3 mb-8 leading-[1.15]">
+    <Section ground="paper" className="border-t border-v5-line-light">
+      <Container narrow>
+        <Eyebrow>{t.eyebrow}</Eyebrow>
+        <h2 className="text-[26px] sm:text-[30px] font-semibold tracking-[-0.02em] text-v5-ink mb-8 leading-[1.15]">
           {t.title}
         </h2>
         <dl className="space-y-6">
           {t.items.map((item) => (
             <div key={item.h} className="grid sm:grid-cols-[180px_1fr] gap-3 sm:gap-8">
-              <dt className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink font-semibold pt-1">
+              <dt className="font-v5-mono text-[11px] uppercase tracking-[0.1em] text-v5-ink font-semibold pt-1">
                 {item.h}
               </dt>
-              <dd className="text-[15px] leading-[1.6] text-ink-2 m-0">
+              <dd className="text-[15px] leading-[1.6] text-v5-ink m-0">
                 {item.b(competitor, dateModified)}
               </dd>
             </div>
           ))}
         </dl>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

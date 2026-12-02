@@ -9,6 +9,7 @@ import { LogosStripEs } from "@/components/sections/v3/HomeV3Es";
 import { FaqAccordionV3 } from "@/components/sections/v3/FaqAccordionV3";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Analítica Web Moderna — Datos limpios para IA",
@@ -163,7 +164,7 @@ const useCases = [
 
 export default function ModernAnalyticsPageEs() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Analítica Web Moderna" }]} />
       <JsonLd
         data={breadcrumbSchema([
@@ -172,23 +173,20 @@ export default function ModernAnalyticsPageEs() {
       />
 
       {/* HERO */}
-      <section className="bg-warm-white border-b border-warm-100">
+      <section className="bg-v5-paper border-b border-v5-line-light">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-20 pb-24 md:pt-28 md:pb-32">
           <div className="max-w-[920px]">
             <span className="eyebrow mb-6 block">Analítica web moderna</span>
             <h1
-              className="font-semibold leading-[1.05] tracking-[-0.035em] text-ink"
+              className="font-semibold leading-[1.05] tracking-[-0.035em] text-v5-ink"
               style={{ fontSize: "clamp(44px, 6.4vw, 88px)" }}
             >
               El fin de la analítica con cookies.{" "}
-              <em
-                className="italic font-medium"
-                style={{ color: "#2D8B6D", fontStyle: "italic" }}
-              >
+              <em className="italic-accent">
                 Los datos limpios son el nuevo estándar.
               </em>
             </h1>
-            <p className="mt-8 text-[19px] leading-[1.6] text-ink-soft max-w-[68ch]">
+            <p className="mt-8 text-[19px] leading-[1.6] text-v5-muted-light max-w-[68ch]">
               La analítica legacy depende de cookies, consentimiento, sampling y modelado. La analítica
               moderna mide cada evento real en servidor, atribuye revenue last-click sobre datos crudos
               y los expone a humanos y agentes IA mediante MCP. Sin estimaciones, sin pérdida por consentimiento, sin puntos ciegos.
@@ -196,18 +194,18 @@ export default function ModernAnalyticsPageEs() {
             <div className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
                 href="/es/demo"
-                className="inline-flex items-center justify-center bg-ink text-white px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:brightness-110"
+                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px"
               >
                 Pruébalo gratis →
               </Link>
               <Link
                 href="/es/audit"
-                className="inline-flex items-center justify-center border border-warm-200 text-ink px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:bg-warm-50"
+                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill border border-v5-line-light-2 px-6 text-[15px] font-medium text-v5-ink no-underline transition hover:bg-v5-paper-white"
               >
                 Auditoría gratuita de medición
               </Link>
             </div>
-            <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.12em] mt-8">
+            <p className="font-v5-mono text-[11px] text-v5-muted-light uppercase tracking-[0.12em] mt-8">
               30 días en paralelo · Hosted en UE
             </p>
           </div>
@@ -234,23 +232,20 @@ export default function ModernAnalyticsPageEs() {
       <LogosStripEs />
 
       {/* SIX PILLARS */}
-      <section className="py-24 border-t border-warm-100 bg-white">
+      <section className="py-24 border-t border-v5-line-light bg-v5-paper-white">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px] mb-16">
             <span className="eyebrow mb-5 block">Qué significa moderna</span>
             <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
+              className="font-semibold leading-[1.1] tracking-[-0.03em] text-v5-ink"
               style={{ fontSize: "clamp(36px, 4.4vw, 60px)" }}
             >
               Seis propiedades que separan{" "}
-              <em
-                className="italic font-medium"
-                style={{ color: "#2D8B6D", fontStyle: "italic" }}
-              >
+              <em className="italic-accent">
                 lo moderno de lo legacy.
               </em>
             </h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-ink-soft">
+            <p className="mt-6 text-[17px] leading-[1.6] text-v5-muted-light">
               Cualquier plataforma de analítica moderna debería pasar las seis. La mayoría de las legacy no pasan ninguna.
             </p>
           </div>
@@ -258,20 +253,20 @@ export default function ModernAnalyticsPageEs() {
             {pillars.map((p) => (
               <div
                 key={p.title}
-                className="rounded-2xl border border-warm-100 bg-warm-50 p-7 hover:border-warm-200 transition-colors"
+                className="rounded-v5-lg border border-v5-line-light bg-v5-paper p-7 hover:border-v5-line-light-2 transition-colors"
               >
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
+                <span className="font-v5-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
                   {p.eyebrow}
                 </span>
-                <h3 className="mt-3 text-[22px] font-semibold text-ink leading-[1.2]">
+                <h3 className="mt-3 text-[22px] font-semibold text-v5-ink leading-[1.2]">
                   {p.title}
                 </h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-ink-soft">{p.body}</p>
-                <div className="mt-6 pt-5 border-t border-warm-100">
-                  <span className="block text-[28px] font-semibold text-ink leading-none">
+                <p className="mt-3 text-[15px] leading-[1.6] text-v5-muted-light">{p.body}</p>
+                <div className="mt-6 pt-5 border-t border-v5-line-light">
+                  <span className="block text-[28px] font-semibold text-v5-ink leading-none">
                     {p.metric}
                   </span>
-                  <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-soft mt-2 block">
+                  <span className="font-v5-mono text-[11px] uppercase tracking-[0.1em] text-v5-muted-light mt-2 block">
                     {p.metricLabel}
                   </span>
                 </div>
@@ -282,28 +277,28 @@ export default function ModernAnalyticsPageEs() {
       </section>
 
       {/* COMPARISON TABLE */}
-      <section className="py-24 border-t border-warm-100 bg-warm-50">
+      <section className="py-24 border-t border-v5-line-light bg-v5-paper">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px] mb-14">
             <span className="eyebrow mb-5 block">Comparativa directa</span>
             <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
+              className="font-semibold leading-[1.1] tracking-[-0.03em] text-v5-ink"
               style={{ fontSize: "clamp(34px, 4vw, 52px)" }}
             >
               Legacy basada en cookies vs analítica moderna.
             </h2>
           </div>
-          <div className="overflow-hidden rounded-2xl border border-warm-100 bg-white">
+          <div className="overflow-hidden rounded-v5-lg border border-v5-line-light bg-v5-paper-white">
             <table className="w-full text-left">
-              <thead className="bg-warm-50 border-b border-warm-100">
+              <thead className="bg-v5-paper border-b border-v5-line-light">
                 <tr>
-                  <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
+                  <th className="px-6 py-4 font-v5-mono text-[11px] uppercase tracking-[0.12em] text-v5-muted-light">
                     Propiedad
                   </th>
-                  <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
+                  <th className="px-6 py-4 font-v5-mono text-[11px] uppercase tracking-[0.12em] text-v5-muted-light">
                     Legacy con cookies
                   </th>
-                  <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-brand">
+                  <th className="px-6 py-4 font-v5-mono text-[11px] uppercase tracking-[0.12em] text-brand">
                     Moderna (Sealmetrics)
                   </th>
                 </tr>
@@ -312,11 +307,11 @@ export default function ModernAnalyticsPageEs() {
                 {comparisonRows.map((row, i) => (
                   <tr
                     key={row.feature}
-                    className={`${i !== comparisonRows.length - 1 ? "border-b border-warm-100" : ""}`}
+                    className={`${i !== comparisonRows.length - 1 ? "border-b border-v5-line-light" : ""}`}
                   >
-                    <td className="px-6 py-4 text-[15px] text-ink font-medium">{row.feature}</td>
-                    <td className="px-6 py-4 text-[15px] text-ink-soft">{row.legacy}</td>
-                    <td className="px-6 py-4 text-[15px] text-ink font-semibold">{row.modern}</td>
+                    <td className="px-6 py-4 text-[15px] text-v5-ink font-medium">{row.feature}</td>
+                    <td className="px-6 py-4 text-[15px] text-v5-muted-light">{row.legacy}</td>
+                    <td className="px-6 py-4 text-[15px] text-v5-ink font-semibold">{row.modern}</td>
                   </tr>
                 ))}
               </tbody>
@@ -326,17 +321,17 @@ export default function ModernAnalyticsPageEs() {
       </section>
 
       {/* AI AGENTS / MCP */}
-      <section className="py-24 border-t border-warm-100 bg-white">
+      <section className="py-24 border-t border-v5-line-light bg-v5-paper-white">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10 grid md:grid-cols-2 gap-16 items-center">
           <div>
             <span className="eyebrow mb-5 block">Lista para agentes IA</span>
             <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
+              className="font-semibold leading-[1.1] tracking-[-0.03em] text-v5-ink"
               style={{ fontSize: "clamp(32px, 3.8vw, 48px)" }}
             >
               Tus datos, consultables en lenguaje natural.
             </h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-ink-soft">
+            <p className="mt-6 text-[17px] leading-[1.6] text-v5-muted-light">
               Sealmetrics incluye un servidor MCP (Model Context Protocol) nativo con 40+ tools.
               Conecta Claude, ChatGPT o tu copilot interno y deja que tire de revenue, conversiones,
               performance de landings y propiedades de producto bajo demanda.
@@ -350,7 +345,7 @@ export default function ModernAnalyticsPageEs() {
               ].map((line) => (
                 <li
                   key={line}
-                  className="flex gap-3 text-[15px] leading-[1.55] text-ink-soft"
+                  className="flex gap-3 text-[15px] leading-[1.55] text-v5-muted-light"
                 >
                   <span className="text-brand font-bold mt-0.5" aria-hidden>
                     →
@@ -362,33 +357,33 @@ export default function ModernAnalyticsPageEs() {
             <div className="mt-9 flex flex-col sm:flex-row gap-3">
               <Link
                 href="/es/demo"
-                className="inline-flex items-center justify-center bg-ink text-white px-7 py-3.5 rounded-md text-[14px] font-semibold no-underline hover:brightness-110"
+                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px"
               >
                 Pruébalo gratis →
               </Link>
               <Link
                 href="https://docs.sealmetrics.com/web-analytics-prompts"
-                className="inline-flex items-center justify-center border border-warm-200 text-ink px-7 py-3.5 rounded-md text-[14px] font-semibold no-underline hover:bg-warm-50"
+                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill border border-v5-line-light-2 px-6 text-[15px] font-medium text-v5-ink no-underline transition hover:bg-v5-paper-white"
               >
                 Ver 130+ prompts →
               </Link>
             </div>
           </div>
-          <div className="rounded-2xl border border-warm-100 bg-dark-bg p-8 text-white shadow-[0_24px_60px_-24px_rgba(14,14,12,0.5)]">
-            <div className="font-mono text-[11px] text-white/50 uppercase tracking-[0.12em] mb-4">
+          <div className="rounded-v5-lg border border-v5-line-light bg-v5-night p-8 text-white shadow-[0_24px_60px_-24px_rgba(14,14,12,0.5)]">
+            <div className="font-v5-mono text-[11px] text-white/50 uppercase tracking-[0.12em] mb-4">
               Claude · MCP · Sealmetrics
             </div>
-            <p className="font-mono text-[13px] leading-[1.7] text-white/90">
-              <span className="text-brand-soft">{">"}</span> Dame las 10 landings con bounce rate
+            <p className="font-v5-mono text-[13px] leading-[1.7] text-white/90">
+              <span className="text-v5-acid">{">"}</span> Dame las 10 landings con bounce rate
               {" >"} 70% y más de 500 visitas la semana pasada.
             </p>
             <div className="my-6 h-px bg-white/10" />
             <p className="text-[13px] leading-[1.7] text-white/80">
-              Consultando Sealmetrics para el sitio <code className="text-amber">acme.com</code>… 14
+              Consultando Sealmetrics para el sitio <code className="text-v5-warn">acme.com</code>… 14
               landings coinciden. Top 3 por entradas perdidas:{" "}
-              <code className="text-amber">/black-friday-2026</code>,{" "}
-              <code className="text-amber">/promo-cyber</code>,{" "}
-              <code className="text-amber">/sale-electronics</code>. Causa probable: mismatch de tráfico
+              <code className="text-v5-warn">/black-friday-2026</code>,{" "}
+              <code className="text-v5-warn">/promo-cyber</code>,{" "}
+              <code className="text-v5-warn">/sale-electronics</code>. Causa probable: mismatch de tráfico
               paid — 78% mobile, LCP lento. ¿Quieres que prepare propuestas de fix?
             </p>
           </div>
@@ -396,12 +391,12 @@ export default function ModernAnalyticsPageEs() {
       </section>
 
       {/* USE CASES */}
-      <section className="py-24 border-t border-warm-100 bg-warm-50">
+      <section className="py-24 border-t border-v5-line-light bg-v5-paper">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px] mb-14">
             <span className="eyebrow mb-5 block">Pensada para el equipo moderno</span>
             <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
+              className="font-semibold leading-[1.1] tracking-[-0.03em] text-v5-ink"
               style={{ fontSize: "clamp(34px, 4vw, 52px)" }}
             >
               Una plataforma, varios roles.
@@ -411,15 +406,15 @@ export default function ModernAnalyticsPageEs() {
             {useCases.map((u) => (
               <div
                 key={u.role}
-                className="rounded-2xl border border-warm-100 bg-white p-8"
+                className="rounded-v5-lg border border-v5-line-light bg-v5-paper-white p-8"
               >
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
+                <span className="font-v5-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
                   {u.role}
                 </span>
-                <h3 className="mt-3 text-[22px] font-semibold text-ink leading-[1.25]">
+                <h3 className="mt-3 text-[22px] font-semibold text-v5-ink leading-[1.25]">
                   {u.headline}
                 </h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-ink-soft">{u.body}</p>
+                <p className="mt-3 text-[15px] leading-[1.6] text-v5-muted-light">{u.body}</p>
               </div>
             ))}
           </div>
@@ -442,10 +437,7 @@ export default function ModernAnalyticsPageEs() {
         titleEn={
           <>
             Stop deciding on estimates.{" "}
-            <em
-              className="italic font-medium"
-              style={{ color: "#E8B84B", fontStyle: "italic" }}
-            >
+            <em className="italic-accent">
               Start deciding on truth.
             </em>
           </>
@@ -453,10 +445,7 @@ export default function ModernAnalyticsPageEs() {
         titleEs={
           <>
             Deja de decidir con estimaciones.{" "}
-            <em
-              className="italic font-medium"
-              style={{ color: "#E8B84B", fontStyle: "italic" }}
-            >
+            <em className="italic-accent">
               Empieza a decidir con la verdad.
             </em>
           </>
@@ -466,6 +455,6 @@ export default function ModernAnalyticsPageEs() {
         primaryTextEn="Try free →"
         primaryTextEs="Pruébalo gratis →"
       />
-    </>
+    </V5Page>
   );
 }

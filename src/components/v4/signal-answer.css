@@ -79,3 +79,57 @@
     font-size: 16px;
   }
 }
+
+/*
+ * v5 (redesign): inside <V5Page> the block takes the v5 clothes — rounded
+ * paper-white card on a soft shadow, Geist Mono label in acid-ink (acid is
+ * never text on paper). Scoped to .v5-scope so the Signal pages that still
+ * import this file render exactly as above until their own phase lands.
+ * Only v5 tokens (globals.css): --color-v5-*, --radius-v5*, --shadow-v5-*,
+ * --font-v5-*.
+ */
+.v5-scope .sig-answer {
+  border-top: 0;
+  padding: 56px 16px 8px;
+  font-family: var(--font-v5-sans);
+}
+
+.v5-scope .sig-answer-inner {
+  max-width: var(--container-v5);
+  background: var(--color-v5-paper-white);
+  border: 1px solid var(--color-v5-line-light);
+  border-radius: var(--radius-v5-lg);
+  box-shadow: var(--shadow-v5-float);
+}
+
+.v5-scope .sig-answer-eyebrow span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  background: none;
+  color: var(--color-v5-acid-ink);
+  font-family: var(--font-v5-mono);
+  font-weight: 500;
+  font-size: var(--text-v5-label);
+  letter-spacing: var(--tracking-v5-label);
+}
+
+.v5-scope .sig-answer-eyebrow span::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-v5-pill);
+  background: var(--color-v5-acid-ink);
+}
+
+.v5-scope .sig-answer-body {
+  line-height: var(--leading-v5-body);
+  color: var(--color-v5-ink);
+}
+
+@media (max-width: 700px) {
+  .v5-scope .sig-answer {
+    padding: 40px 16px 4px;
+  }
+}
