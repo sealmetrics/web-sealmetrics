@@ -6,6 +6,7 @@ import { QuickAnswer } from "@/components/ui/QuickAnswer";
 import { breadcrumbSchema, itemListSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Adobe Analytics Alternatives — 5 Compared (2026)",
@@ -35,11 +36,11 @@ export const metadata: Metadata = {
 };
 
 const linkCls =
-  "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
+  "text-v5-ink no-underline border-b border-v5-line-light-2 pb-0.5 hover:border-v5-ink transition-colors";
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Adobe Analytics alternatives" }]} />
       <JsonLd
         data={breadcrumbSchema([
@@ -62,16 +63,16 @@ export default function Page() {
         })}
       />
 
-      <article className="pt-12 pb-24 bg-white">
+      <article className="pt-12 pb-24 bg-v5-paper">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block font-v5-mono text-[12px] font-medium tracking-[0.06em] uppercase text-v5-acid-ink mb-4">
               Comparison
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="text-[length:var(--text-v5-h1)] font-semibold tracking-[-0.055em] text-v5-ink leading-[0.98] mb-6">
               Adobe Analytics alternatives
             </h1>
-            <p className="text-[1.15rem] leading-[1.7] text-text-secondary">
+            <p className="text-[1.15rem] leading-[1.7] text-v5-muted-light">
               Five options European enterprises actually evaluate when they leave
               Adobe — what each one solves, and what it does not.
             </p>
@@ -100,8 +101,8 @@ export default function Page() {
             checkable either way.
           </QuickAnswer>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body mt-12">
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-v5-ink mt-12">
+            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-v5-ink mt-10 mb-4">
               Why teams leave Adobe Analytics
             </h2>
             <p>
@@ -124,11 +125,11 @@ export default function Page() {
               analysis inherits that gap.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-v5-ink mt-10 mb-4">
               The five alternatives
             </h2>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+            <h3 className="text-[1.2rem] font-semibold tracking-[-0.03em] text-v5-ink mt-8 mb-3">
               1. Google Analytics 360
             </h3>
             <p>
@@ -138,7 +139,7 @@ export default function Page() {
               scale with event volume, with mid-market properties commonly
               landing between $100,000 and $175,000.
               <br />
-              <span className="text-text-tertiary">The catch —</span> it is the
+              <span className="text-v5-muted-light">The catch —</span> it is the
               same cookie and consent architecture as free GA4, and data sits on
               Google infrastructure, so Schrems II exposure is a separate legal
               review. You solve support and scale, not EU coverage. Detail in the{" "}
@@ -148,7 +149,7 @@ export default function Page() {
               .
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+            <h3 className="text-[1.2rem] font-semibold tracking-[-0.03em] text-v5-ink mt-8 mb-3">
               2. Piwik PRO
             </h3>
             <p>
@@ -156,7 +157,7 @@ export default function Page() {
               suite than the others: analytics, consent management and Tag
               Manager under one contract, with EU hosting options.
               <br />
-              <span className="text-text-tertiary">The catch —</span> privacy is
+              <span className="text-v5-muted-light">The catch —</span> privacy is
               a configuration you choose and maintain. With visitor cookies on,
               it needs consent and the consent gap is unchanged. Piwik
               PRO also documents a mode with no cookies and no session hash, but
@@ -169,14 +170,14 @@ export default function Page() {
               .
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+            <h3 className="text-[1.2rem] font-semibold tracking-[-0.03em] text-v5-ink mt-8 mb-3">
               3. Matomo
             </h3>
             <p>
               Open-source, EU-friendly, and the cheapest credible option — Cloud is
               mid-priced and self-hosted is free on paper.
               <br />
-              <span className="text-text-tertiary">The catch —</span> self-hosted
+              <span className="text-v5-muted-light">The catch —</span> self-hosted
               is free the way a server is free: you own the upgrades, the scaling
               and the incident at 2am. Cookies are on by default. The cookieless
               mode loses returning visitors and multi-session attribution, and
@@ -189,7 +190,7 @@ export default function Page() {
               .
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+            <h3 className="text-[1.2rem] font-semibold tracking-[-0.03em] text-v5-ink mt-8 mb-3">
               4. Google Analytics 4
             </h3>
             <p>
@@ -197,7 +198,7 @@ export default function Page() {
               gravity rather than decision. For a team leaving a six-figure
               contract, the budget relief is real.
               <br />
-              <span className="text-text-tertiary">The catch —</span> it is the
+              <span className="text-v5-muted-light">The catch —</span> it is the
               largest step down in coverage. GA4 depends on consent and applies{" "}
               <Link href="/glossary/data-sampling" className={linkCls}>
                 sampling
@@ -210,7 +211,7 @@ export default function Page() {
               .
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+            <h3 className="text-[1.2rem] font-semibold tracking-[-0.03em] text-v5-ink mt-8 mb-3">
               5. Sealmetrics
             </h3>
             <p>
@@ -224,7 +225,7 @@ export default function Page() {
               decline the banner. From €499/mo, hosted only in Dublin, first
               decision-ready report inside a week.
               <br />
-              <span className="text-text-tertiary">The catch —</span> it is not
+              <span className="text-v5-muted-light">The catch —</span> it is not
               Adobe&rsquo;s analyst surface. There is no Analysis Workspace
               equivalent, no audience activation, and attribution is{" "}
               <Link href="/glossary/last-click-attribution" className={linkCls}>
@@ -235,54 +236,54 @@ export default function Page() {
               collection layer underneath.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-v5-ink mt-12 mb-4">
               Side by side
             </h2>
 
             <div className="overflow-x-auto my-8">
               <table className="w-full border-collapse text-[0.9rem]">
                 <thead>
-                  <tr className="border-b border-warm-200">
-                    <th className="text-left py-3 pr-4 font-medium text-text-primary">
+                  <tr className="border-b border-v5-line-light-2">
+                    <th className="text-left py-3 pr-4 font-medium text-v5-ink">
                       Tool
                     </th>
-                    <th className="text-left py-3 pr-4 font-medium text-text-primary">
+                    <th className="text-left py-3 pr-4 font-medium text-v5-ink">
                       Entry cost
                     </th>
-                    <th className="text-left py-3 pr-4 font-medium text-text-primary">
+                    <th className="text-left py-3 pr-4 font-medium text-v5-ink">
                       Needs consent
                     </th>
-                    <th className="text-left py-3 font-medium text-text-primary">
+                    <th className="text-left py-3 font-medium text-v5-ink">
                       EU-only hosting
                     </th>
                   </tr>
                 </thead>
-                <tbody className="text-text-body">
-                  <tr className="border-b border-warm-100">
+                <tbody className="text-v5-ink">
+                  <tr className="border-b border-v5-line-light">
                     <td className="py-3 pr-4">Adobe Analytics</td>
                     <td className="py-3 pr-4">Quote-based, ~$50K&ndash;200K+/yr plus consulting</td>
                     <td className="py-3 pr-4">Yes</td>
                     <td className="py-3">Configurable, complex</td>
                   </tr>
-                  <tr className="border-b border-warm-100">
+                  <tr className="border-b border-v5-line-light">
                     <td className="py-3 pr-4">Google Analytics 360</td>
                     <td className="py-3 pr-4">Quote-based, ~$50K–175K+/yr, 12-month minimum</td>
                     <td className="py-3 pr-4">Yes</td>
                     <td className="py-3">No — US infrastructure</td>
                   </tr>
-                  <tr className="border-b border-warm-100">
+                  <tr className="border-b border-v5-line-light">
                     <td className="py-3 pr-4">Piwik PRO</td>
                     <td className="py-3 pr-4">Business from €36/mo, Enterprise from €366/mo billed annually</td>
                     <td className="py-3 pr-4">Yes by default · anonymous mode drops channel attribution</td>
                     <td className="py-3">Yes</td>
                   </tr>
-                  <tr className="border-b border-warm-100">
+                  <tr className="border-b border-v5-line-light">
                     <td className="py-3 pr-4">Matomo</td>
                     <td className="py-3 pr-4">Cloud mid-priced, self-hosted free</td>
                     <td className="py-3 pr-4">Yes by default · exempt mode strips campaign data</td>
                     <td className="py-3">Yes if you host it</td>
                   </tr>
-                  <tr className="border-b border-warm-100">
+                  <tr className="border-b border-v5-line-light">
                     <td className="py-3 pr-4">Google Analytics 4</td>
                     <td className="py-3 pr-4">Free</td>
                     <td className="py-3 pr-4">Yes</td>
@@ -298,7 +299,7 @@ export default function Page() {
               </table>
             </div>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-v5-ink mt-12 mb-4">
               How to choose
             </h2>
             <p>
@@ -338,12 +339,12 @@ export default function Page() {
         </div>
       </article>
 
-      <section className="py-20 bg-warm-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
-          <h2 className="font-serif text-[1.75rem] font-medium text-text-primary leading-[1.25] mb-4">
+          <h2 className="text-[1.75rem] font-semibold tracking-[-0.03em] text-v5-ink leading-[1.25] mb-4">
             See the gap on your own traffic
           </h2>
-          <p className="text-[1.05rem] leading-[1.8] text-text-body mb-8">
+          <p className="text-[1.05rem] leading-[1.8] text-v5-ink mb-8">
             Run Sealmetrics beside whatever you use today. Thirty days, both
             numbers side by side, no migration. If the datasets agree, you have
             your answer and you have lost nothing.
@@ -351,12 +352,12 @@ export default function Page() {
           <Link
             data-md="skip"
             href="/demo"
-            className="inline-block px-7 py-3.5 bg-ink text-white text-[0.95rem] font-medium rounded-[4px] hover:opacity-90 transition-opacity"
+            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px"
           >
             Book a Demo
           </Link>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

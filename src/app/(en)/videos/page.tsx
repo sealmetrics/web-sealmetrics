@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema, videoObjectSchema, itemListSchema } from "@/lib/schema";
 import { VideoGrid } from "./VideoGrid";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const videosForSchema = [
   {
@@ -59,7 +60,7 @@ export const metadata: Metadata = {
 
 export default function VideosPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Videos" }]} />
       <JsonLd
         data={breadcrumbSchema([{ name: "Videos", url: "/videos" }])}
@@ -81,16 +82,16 @@ export default function VideosPage() {
       ))}
 
       {/* Hero */}
-      <section className="pt-12 pb-16 bg-white">
+      <section className="pt-12 pb-16 bg-v5-paper">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
           <div className="max-w-[640px] mx-auto">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
+            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-v5-muted-light mb-6">
               Video Library
             </span>
             <h1 className="headline-hero mb-6">
               See it. Understand it. Start tracking.
             </h1>
-            <p className="text-[1.15rem] leading-[1.75] text-text-secondary">
+            <p className="text-[1.15rem] leading-[1.75] text-v5-muted-light">
               Product demos and step-by-step tutorials to help you get the
               most out of Sealmetrics.
             </p>
@@ -104,10 +105,10 @@ export default function VideosPage() {
       {/* The page was 100 words wrapped around a thumbnail grid. What the
           videos are for — and what to read instead if you would rather read —
           is the part that makes it a destination rather than a directory. */}
-      <section className="py-16 md:py-20 bg-paper border-t border-hairline">
+      <section className="py-16 md:py-20 bg-v5-paper border-t border-v5-line-light">
         <div className="max-w-[760px] mx-auto px-5 sm:px-8">
           <h2 className="headline-section mb-6">Where to start</h2>
-          <p className="text-[1.05rem] leading-[1.8] text-text-body">
+          <p className="text-[1.05rem] leading-[1.8] text-v5-ink">
             If you are evaluating, watch the platform overview first: it shows
             what the reports look like when the traffic consent-based tools lose
             is counted too — on one Shopify store we measured, GA4 missed 29%
@@ -117,7 +118,7 @@ export default function VideosPage() {
             covers installation end to end — one script, no cookie banner
             dependency, no tag manager gymnastics.
           </p>
-          <p className="text-[1.05rem] leading-[1.8] text-text-body mt-6">
+          <p className="text-[1.05rem] leading-[1.8] text-v5-ink mt-6">
             Video is the fastest way to see the interface, but it is the slowest
             way to check a claim. If you are here to verify rather than to watch,
             the written material is denser: <Link href="/how-it-works" className="underline">how it works</Link>{" "}
@@ -127,7 +128,7 @@ export default function VideosPage() {
             <Link href="/vs-ga4" className="underline">Sealmetrics vs GA4</Link>{" "}
             puts the two side by side without softening the trade-offs.
           </p>
-          <p className="text-[1.05rem] leading-[1.8] text-text-body mt-6">
+          <p className="text-[1.05rem] leading-[1.8] text-v5-ink mt-6">
             Product changes ship faster than we re-record, so the{" "}
             <Link href="/changelog" className="underline">changelog</Link> is the
             authority when a screen in a video no longer matches what you see in
@@ -137,19 +138,19 @@ export default function VideosPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-warm-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
           <h2 className="headline-section mb-4">
             Start tracking without cookies today
           </h2>
-          <p className="text-[1.05rem] text-text-secondary mb-8 max-w-[480px] mx-auto leading-relaxed">
+          <p className="text-[1.05rem] text-v5-muted-light mb-8 max-w-[480px] mx-auto leading-relaxed">
             No cookies. Nothing stored on the device. Just clear, accurate analytics
             that respects your visitors.
           </p>
           <div data-md="skip" className="flex flex-wrap justify-center gap-4">
             <Link
               href="/demo"
-              className="inline-flex items-center px-9 py-4 text-[1rem] font-medium text-white bg-text-primary rounded-[4px] no-underline hover:bg-[#333] transition-colors"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px"
             >
               Book a Demo →
             </Link>
@@ -157,13 +158,13 @@ export default function VideosPage() {
               href="https://my.sealmetrics.com/register"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center px-9 py-4 text-[1rem] font-medium text-text-primary border border-warm-200 rounded-[4px] no-underline hover:bg-warm-50 transition-colors"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill border border-v5-line-light-2 px-6 text-[15px] font-medium text-v5-ink no-underline transition hover:bg-v5-paper-white"
             >
               Start free
             </a>
           </div>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

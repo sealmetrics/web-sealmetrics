@@ -9,6 +9,7 @@ import { LogosStrip } from "@/components/sections/v3/HomeV3";
 import { FaqAccordionV3 } from "@/components/sections/v3/FaqAccordionV3";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Regulatory Gap Analysis for Web Analytics | GDPR",
@@ -140,26 +141,26 @@ const faqs = [
 
 export default function RegGapAnalysisPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Regulatory Gap Analysis" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Regulatory Gap Analysis", url: "/reg-gap-analysis" }])} />
       <JsonLd data={faqPageSchema(faqs.map((f) => ({ question: f.q, answer: f.a })), "/reg-gap-analysis")} />
 
       {/* HERO */}
-      <section className="bg-warm-white border-b border-warm-100">
+      <section className="bg-v5-paper border-b border-v5-line-light">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-20 pb-24 md:pt-28 md:pb-32">
           <div className="max-w-[920px]">
             <span className="eyebrow mb-6 block">Regulatory gap analysis</span>
             <h1
-              className="font-semibold leading-[1.05] tracking-[-0.035em] text-ink"
+              className="font-semibold leading-[1.05] tracking-[-0.035em] text-v5-ink"
               style={{ fontSize: "clamp(44px, 6.4vw, 88px)" }}
             >
               Find where your analytics{" "}
-              <em className="italic font-medium" style={{ color: "#2D8B6D", fontStyle: "italic" }}>
+              <em className="italic-accent">
                 falls out of compliance.
               </em>
             </h1>
-            <p className="mt-8 text-[19px] leading-[1.6] text-ink-soft max-w-[68ch]">
+            <p className="mt-8 text-[19px] leading-[1.6] text-v5-muted-light max-w-[68ch]">
               &ldquo;GDPR-compliant&rdquo; is a claim, not an audit. A gap analysis maps your analytics stack
               against every requirement it actually has to meet — ePrivacy, GDPR, the Spanish AEPD, UK PECR —
               and shows exactly where it falls short. Below is the framework, requirement by requirement, and
@@ -168,18 +169,18 @@ export default function RegGapAnalysisPage() {
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
                 href="/audit"
-                className="inline-flex items-center justify-center bg-ink text-white px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:brightness-110"
+                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px"
               >
                 Get a free measurement audit →
               </Link>
               <Link
                 href="/demo"
-                className="inline-flex items-center justify-center border border-warm-200 text-ink px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:bg-warm-50"
+                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill border border-v5-line-light-2 px-6 text-[15px] font-medium text-v5-ink no-underline transition hover:bg-v5-paper-white"
               >
                 Book a Demo
               </Link>
             </div>
-            <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.12em] mt-8">
+            <p className="font-v5-mono text-[11px] text-v5-muted-light uppercase tracking-[0.12em] mt-8">
               GDPR · ePrivacy · AEPD · UK PECR
             </p>
           </div>
@@ -199,30 +200,30 @@ export default function RegGapAnalysisPage() {
         bullets={[
           <>The recurring gaps: cookies (ePrivacy), personal data (GDPR), US transfers (Schrems II), banner UX (AEPD).</>,
           <>Cookieless + nothing that identifies anyone + EU hosting in Dublin clears most requirements structurally.</>,
-          <>Read the legal reasoning in our <Link href="/blog/gdpr-eprivacy-analytics-legal-assessment" className="text-brand no-underline border-b border-warm-200 hover:border-brand">GDPR &amp; ePrivacy legal assessment</Link>.</>,
+          <>Read the legal reasoning in our <Link href="/blog/gdpr-eprivacy-analytics-legal-assessment" className="text-brand no-underline border-b border-v5-line-light-2 hover:border-v5-acid-ink">GDPR &amp; ePrivacy legal assessment</Link>.</>,
         ]}
       />
 
       <LogosStrip />
 
       {/* REQUIREMENTS MATRIX */}
-      <section className="py-24 border-t border-warm-100 bg-white">
+      <section className="py-24 border-t border-v5-line-light bg-v5-paper-white">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px] mb-16">
             <span className="eyebrow mb-5 block">The framework</span>
             <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
+              className="font-semibold leading-[1.1] tracking-[-0.03em] text-v5-ink"
               style={{ fontSize: "clamp(36px, 4.4vw, 60px)" }}
             >
               Eight requirements,{" "}
-              <em className="italic font-medium" style={{ color: "#2D8B6D", fontStyle: "italic" }}>
+              <em className="italic-accent">
                 one honest audit.
               </em>
             </h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-ink-soft">
+            <p className="mt-6 text-[17px] leading-[1.6] text-v5-muted-light">
               For each requirement: what the law demands, where a typical GA4 or Adobe stack opens a gap,
               and the architectural change that closes it. This is the compliance layer behind{" "}
-              <Link href="/glossary/gdpr-analytics-compliance" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
+              <Link href="/glossary/gdpr-analytics-compliance" className="text-brand no-underline border-b border-v5-line-light-2 hover:border-v5-acid-ink">
                 GDPR-compliant analytics
               </Link>
               .
@@ -230,24 +231,24 @@ export default function RegGapAnalysisPage() {
           </div>
           <div className="grid md:grid-cols-2 gap-6">
             {requirements.map((r) => (
-              <div key={r.title} className="rounded-2xl border border-warm-100 bg-warm-50 p-7">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
+              <div key={r.title} className="rounded-v5-lg border border-v5-line-light bg-v5-paper p-7">
+                <span className="font-v5-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
                   {r.reg}
                 </span>
-                <h3 className="mt-3 text-[21px] font-semibold text-ink leading-[1.2]">{r.title}</h3>
-                <p className="mt-3 text-[14px] leading-[1.6] text-ink-soft">{r.demand}</p>
-                <div className="mt-5 pt-5 border-t border-warm-100 space-y-3">
+                <h3 className="mt-3 text-[21px] font-semibold text-v5-ink leading-[1.2]">{r.title}</h3>
+                <p className="mt-3 text-[14px] leading-[1.6] text-v5-muted-light">{r.demand}</p>
+                <div className="mt-5 pt-5 border-t border-v5-line-light space-y-3">
                   <div className="flex gap-3 text-[14px] leading-[1.5]">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.1em] font-semibold text-red-alert pt-0.5 w-[52px] shrink-0">
+                    <span className="font-v5-mono text-[10px] uppercase tracking-[0.1em] font-semibold text-v5-negative-light pt-0.5 w-[52px] shrink-0">
                       Gap
                     </span>
-                    <span className="text-ink-soft">{r.gap}</span>
+                    <span className="text-v5-muted-light">{r.gap}</span>
                   </div>
                   <div className="flex gap-3 text-[14px] leading-[1.5]">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.1em] font-semibold text-brand pt-0.5 w-[52px] shrink-0">
+                    <span className="font-v5-mono text-[10px] uppercase tracking-[0.1em] font-semibold text-brand pt-0.5 w-[52px] shrink-0">
                       Closed
                     </span>
-                    <span className="text-ink font-medium">{r.close}</span>
+                    <span className="text-v5-ink font-medium">{r.close}</span>
                   </div>
                 </div>
               </div>
@@ -257,34 +258,34 @@ export default function RegGapAnalysisPage() {
       </section>
 
       {/* SELF-ASSESSMENT */}
-      <section className="py-24 border-t border-warm-100 bg-warm-50">
+      <section className="py-24 border-t border-v5-line-light bg-v5-paper">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10 grid md:grid-cols-[1fr_1.1fr] gap-16 items-start">
           <div>
             <span className="eyebrow mb-5 block">Score your stack</span>
             <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
+              className="font-semibold leading-[1.1] tracking-[-0.03em] text-v5-ink"
               style={{ fontSize: "clamp(32px, 3.8vw, 48px)" }}
             >
               A two-minute self-assessment.
             </h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-ink-soft">
+            <p className="mt-6 text-[17px] leading-[1.6] text-v5-muted-light">
               Answer these six questions about your current analytics. Every <strong>&ldquo;yes&rdquo;</strong>{" "}
               is an open gap against one of the requirements above.
             </p>
-            <div className="mt-8 rounded-xl border border-warm-200 bg-white p-6">
-              <p className="text-[14px] leading-[1.6] text-ink-soft">
-                <strong className="text-ink">0 gaps</strong> — none of these six common gaps is open in your measurement.{" "}
+            <div className="mt-8 rounded-v5-lg border border-v5-line-light-2 bg-v5-paper-white p-6">
+              <p className="text-[14px] leading-[1.6] text-v5-muted-light">
+                <strong className="text-v5-ink">0 gaps</strong> — none of these six common gaps is open in your measurement.{" "}
                 <br />
-                <strong className="text-ink">1–2 gaps</strong> — configuration risk; worth a formal review.{" "}
+                <strong className="text-v5-ink">1–2 gaps</strong> — configuration risk; worth a formal review.{" "}
                 <br />
-                <strong className="text-ink">3+ gaps</strong> — you are relying on consent and losing EU data
+                <strong className="text-v5-ink">3+ gaps</strong> — you are relying on consent and losing EU data
                 to it. A cookieless architecture closes the set at once.
               </p>
             </div>
             <div className="mt-8">
               <Link
                 href="/audit"
-                className="inline-flex items-center justify-center bg-ink text-white px-7 py-3.5 rounded-md text-[14px] font-semibold no-underline hover:brightness-110"
+                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px"
               >
                 Get a free measurement audit →
               </Link>
@@ -292,11 +293,11 @@ export default function RegGapAnalysisPage() {
           </div>
           <ol className="space-y-4">
             {scoreQuestions.map((q, i) => (
-              <li key={q} className="flex gap-4 rounded-xl border border-warm-100 bg-white p-5">
-                <span className="font-mono text-[13px] font-semibold text-brand pt-0.5 tabular-nums">
+              <li key={q} className="flex gap-4 rounded-v5-lg border border-v5-line-light bg-v5-paper-white p-5">
+                <span className="font-v5-mono text-[13px] font-semibold text-brand pt-0.5 tabular-nums">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="text-[15px] leading-[1.5] text-ink">{q}</span>
+                <span className="text-[15px] leading-[1.5] text-v5-ink">{q}</span>
               </li>
             ))}
           </ol>
@@ -304,29 +305,29 @@ export default function RegGapAnalysisPage() {
       </section>
 
       {/* CONTEXT / LINKS */}
-      <section className="py-24 border-t border-warm-100 bg-white">
+      <section className="py-24 border-t border-v5-line-light bg-v5-paper-white">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px]">
             <span className="eyebrow mb-5 block">From analysis to evidence</span>
             <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
+              className="font-semibold leading-[1.1] tracking-[-0.03em] text-v5-ink"
               style={{ fontSize: "clamp(32px, 3.8vw, 48px)" }}
             >
               A gap analysis is only useful if you can prove the close.
             </h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-ink-soft">
+            <p className="mt-6 text-[17px] leading-[1.6] text-v5-muted-light">
               Closing a gap on paper is one thing; producing the documentation a DPO or regulator will accept
               is another. We publish the evidence: the{" "}
-              <Link href="/blog/cnil-self-assessment-published" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
+              <Link href="/blog/cnil-self-assessment-published" className="text-brand no-underline border-b border-v5-line-light-2 hover:border-v5-acid-ink">
                 CNIL self-assessment
               </Link>{" "}
               showing how the architecture meets France&apos;s technical criteria, the{" "}
-              <Link href="/security" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
+              <Link href="/security" className="text-brand no-underline border-b border-v5-line-light-2 hover:border-v5-acid-ink">
                 security &amp; compliance
               </Link>{" "}
               posture (EU hosting in Dublin, Schrems II, the TPSR package), the DPA included as standard, and
               the underlying{" "}
-              <Link href="/cookieless-analytics" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
+              <Link href="/cookieless-analytics" className="text-brand no-underline border-b border-v5-line-light-2 hover:border-v5-acid-ink">
                 cookieless architecture
               </Link>{" "}
               that makes the gaps close by design rather than by configuration.
@@ -351,7 +352,7 @@ export default function RegGapAnalysisPage() {
         titleEn={
           <>
             Stop assuming compliance.{" "}
-            <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>
+            <em className="italic-accent">
               Analyse the gaps.
             </em>
           </>
@@ -359,7 +360,7 @@ export default function RegGapAnalysisPage() {
         titleEs={
           <>
             Deja de asumir que cumples.{" "}
-            <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>
+            <em className="italic-accent">
               Analiza las brechas.
             </em>
           </>
@@ -369,6 +370,6 @@ export default function RegGapAnalysisPage() {
         primaryTextEn="Get a free audit →"
         primaryTextEs="Consigue una auditoría gratis →"
       />
-    </>
+    </V5Page>
   );
 }

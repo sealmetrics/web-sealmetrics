@@ -6,6 +6,7 @@ import { breadcrumbSchema, itemListSchema } from "@/lib/schema";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Sealmetrics vs alternativas — Comparativas completas",
@@ -40,7 +41,7 @@ const comparisons = [
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Comparativas" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Comparativas", url: "/es/vs" }])} />
       <JsonLd data={itemListSchema({
@@ -50,31 +51,31 @@ export default function Page() {
         items: comparisons.map((c) => ({ name: c.name, url: `/${c.slug}` })),
       })} />
 
-      <section className="relative overflow-hidden bg-warm-white pt-28 md:pt-32 pb-16">
+      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-16">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Comparativas</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Sealmetrics vs <em>las alternativas.</em>
           </h1>
-          <p className="text-ink-soft mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-v5-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             Comparativas honestas lado a lado. Reconoce fortalezas. Directa sobre trade-offs. Con números reales sobre tu propio tráfico — corre ambos 30 días y decide.
           </p>
         </div>
       </section>
 
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {comparisons.map((c) => (
-              <Link key={c.slug} href={`/${c.slug}`} className="group block bg-white border border-warm-100 rounded-xl p-8 no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5">
+              <Link key={c.slug} href={`/${c.slug}`} className="group block bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-8 no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
                 <div className="flex items-center justify-between mb-3 flex-wrap gap-2">
-                  <h2 className="text-[22px] font-semibold tracking-[-0.015em] text-ink leading-[1.2] group-hover:text-brand transition-colors">
+                  <h2 className="text-[22px] font-semibold tracking-[-0.015em] text-v5-ink leading-[1.2] group-hover:text-v5-acid-ink transition-colors">
                     Sealmetrics vs {c.name}
                   </h2>
-                  <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.1em]" style={{ color: "#B5423B" }}>{c.stat}</span>
+                  <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.1em]" style={{ color: "var(--color-v5-negative-light)" }}>{c.stat}</span>
                 </div>
-                <p className="text-[15px] leading-[1.55] text-ink-soft">{c.tagline}</p>
-                <span className="inline-flex items-center gap-1.5 mt-4 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">
+                <p className="text-[15px] leading-[1.55] text-v5-muted-light">{c.tagline}</p>
+                <span className="inline-flex items-center gap-1.5 mt-4 font-v5-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">
                   Lee la comparativa →
                 </span>
               </Link>
@@ -86,10 +87,10 @@ export default function Page() {
       <FinalCtaSharedV3
         locale="es"
         titleEn={<>Run both for 30 days. Then decide.</>}
-        titleEs={<>Corre los dos 30 días. <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>Y entonces decide.</em></>}
+        titleEs={<>Corre los dos 30 días. <em className="italic-accent">Y entonces decide.</em></>}
         ledeEn="Install Sealmetrics alongside your current stack."
         ledeEs="Instala Sealmetrics junto a tu stack actual. Compara con tu CRM. Si el gap no es real, no nos debes nada."
       />
-    </>
+    </V5Page>
   );
 }

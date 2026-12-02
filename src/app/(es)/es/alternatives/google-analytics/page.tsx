@@ -8,6 +8,7 @@ import { LogosStripEs } from "@/components/sections/v3/HomeV3Es";
 import { VsComparisonV3 } from "@/components/sections/v3/VsComparisonV3";
 import { getVsData } from "@/components/sections/v3/VsData";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Alternativas a Google Analytics — Sealmetrics",
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Alternativas a Google Analytics" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Alternativas a Google Analytics", url: "/es/alternatives/google-analytics" }])} />
       <JsonLd data={comparisonPageSchema({
@@ -57,6 +58,6 @@ export default function Page() {
       <VsComparisonV3 data={getVsData("google-analytics", "es")} dateModified="2026-09-21" />
       <LogosStripEs />
       
-    </>
+    </V5Page>
   );
 }
