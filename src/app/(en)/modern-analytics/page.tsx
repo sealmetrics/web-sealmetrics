@@ -287,7 +287,7 @@ export default function ModernAnalyticsPage() {
               Legacy cookie-based vs modern analytics.
             </h2>
           </div>
-          <div className="overflow-hidden rounded-v5-lg border border-v5-line-light bg-v5-paper-white">
+          <div className="overflow-x-auto rounded-v5-lg border border-v5-line-light bg-v5-paper-white">
             <table className="w-full text-left">
               <thead className="bg-v5-paper border-b border-v5-line-light">
                 <tr>
