@@ -859,6 +859,140 @@ export const blogPosts: BlogPost[] = [
     author: AUTHORS.rafa,
     related: ["meet-seal-ai", "seal-ai-vs-bring-your-own-key", "grounding-analytics-ai"],
   },
+  // Migrated from the docs blog (docs.sealmetrics.com/blog) in December 2026.
+  // dateModified is the claims revision of 3 Dec 2026 (docs-kit/content-changes/docs-blog.md).
+  {
+    slug: "seal-ai-private-launch",
+    title: "Introducing Seal AI Private: AI for Your Analytics, Processed in the EU",
+    description:
+      "Seal AI Private is Sealmetrics' EU-hosted, platform-managed AI for LENS: chat processed in Paris, no prompt retention, no API key required.",
+    date: "2026-07-23",
+    dateModified: "2026-12-03",
+    category: "Product",
+    readTime: "6 min",
+    author: AUTHORS.rafa,
+    related: ["meet-seal-ai", "seal-ai-vs-bring-your-own-key", "residency-is-not-sovereignty"],
+  },
+  {
+    slug: "google-analytics-vs-sealmetrics",
+    title: "Sealmetrics vs Google Analytics: A 2026 Comparison",
+    description:
+      "Sealmetrics vs Google Analytics 4: consent-driven data loss, IP handling, transfers, features, AI, pricing and migration, with GA4 facts sourced.",
+    date: "2026-07-05",
+    dateModified: "2026-12-03",
+    category: "Comparisons",
+    readTime: "21 min",
+    author: AUTHORS.rafa,
+    related: ["ga4-alternatives-enterprise", "why-ga4-misses-traffic", "sealmetrics-vs-plausible"],
+  },
+  {
+    slug: "sealmetrics-vs-plausible",
+    title: "Sealmetrics vs Plausible: Which One Fits? [2026 Comparison]",
+    description:
+      "Sealmetrics vs Plausible compared: IP handling, retention, features, AI and pricing, with every Plausible fact sourced and checked on 3 Dec 2026.",
+    date: "2026-07-05",
+    dateModified: "2026-12-03",
+    category: "Comparisons",
+    readTime: "19 min",
+    author: AUTHORS.rafa,
+    related: ["google-analytics-vs-sealmetrics", "best-web-analytics-tool", "cookieless-analytics-guide"],
+  },
+  {
+    slug: "long-term-analytics-data-retention",
+    title: "Long-Term Analytics: 24-Month Data Retention Without Consent",
+    description:
+      "How cookieless analytics keeps 24 months of aggregated reports without depending on consent, and why that stays inside the CNIL's 25-month ceiling.",
+    date: "2026-03-10",
+    dateModified: "2026-12-03",
+    category: "Product",
+    readTime: "11 min",
+    author: AUTHORS.rafa,
+    related: ["gdpr-compliant-analytics-framework", "cookieless-analytics-guide", "consent-banner-impact-on-analytics"],
+  },
+  {
+    slug: "eu-digital-omnibus-regulation-cookie-consent-changes",
+    title: "EU Digital Omnibus: The End of Cookie Banner Fatigue?",
+    description:
+      "The proposed EU Digital Omnibus would change when cookie consent is needed for audience measurement. What the December 2025 proposal could mean for analytics.",
+    date: "2025-12-06",
+    dateModified: "2026-12-03",
+    category: "Regulation",
+    readTime: "7 min",
+    author: AUTHORS.rafa,
+    related: ["eu-digital-omnibus-marketer-guide-2026", "eu-digital-omnibus-cookie-banners-analytics", "gdpr-compliant-analytics-framework"],
+  },
+  {
+    slug: "cookieless-tracking-technical-deep-dive",
+    title: "How Session-Based Tracking Works: Cookieless Architecture Explained",
+    description:
+      "How session-based tracking replaces cookies: the daily-rotating session identifier, no IP storage, retention and data flow in Sealmetrics' architecture.",
+    date: "2025-12-01",
+    dateModified: "2026-12-03",
+    category: "Technical",
+    readTime: "12 min",
+    author: AUTHORS.rafa,
+    related: ["cookieless-analytics-guide", "what-is-cookieless-tracking", "cookieless-analytics-vs-cookie-based"],
+  },
+  {
+    slug: "privacy-first-analytics-2025",
+    title: "Privacy-First Analytics: Why It Matters",
+    description:
+      "Why privacy-first, cookieless analytics matters for EU marketing teams: what consent banners cost your data, the two rules that apply, and how to migrate.",
+    date: "2025-11-24",
+    dateModified: "2026-12-03",
+    category: "Guides",
+    readTime: "16 min",
+    author: AUTHORS.rafa,
+    related: ["cookieless-analytics-guide", "cookie-banner-ghosting-data-loss", "gdpr-analytics-without-consent"],
+  },
+  {
+    slug: "cookie-banner-ghosting-data-loss",
+    title: "Cookie Banner Ghosting: Why Analytics Loses Part of Your Data",
+    description:
+      "Many visitors never answer the cookie banner, they ignore it. Why ghosting, not rejection, is the quiet reason cookie-based analytics loses data.",
+    date: "2025-11-20",
+    dateModified: "2026-12-03",
+    category: "Data quality",
+    readTime: "17 min",
+    author: AUTHORS.rafa,
+    related: ["consent-banner-impact-on-analytics", "what-is-data-loss-in-analytics", "cookieless-analytics-vs-cookie-based"],
+  },
+  {
+    slug: "gdpr-compliant-analytics-framework",
+    title: "GDPR and Web Analytics: A Framework for 2026",
+    description:
+      "What the GDPR and ePrivacy ask of web analytics: legal bases, a checklist, country notes and how to measure without losing visitors to the banner.",
+    date: "2025-11-18",
+    dateModified: "2026-12-03",
+    category: "Regulation",
+    readTime: "18 min",
+    author: AUTHORS.rafa,
+    related: ["gdpr-eprivacy-analytics-legal-assessment", "gdpr-analytics-without-consent", "server-side-tracking-gdpr"],
+  },
+  {
+    slug: "cookieless-analytics-vs-cookie-based",
+    title: "Cookie-Based vs Cookieless Analytics: Technical Comparison",
+    description:
+      "Cookie-based analytics loses the visitors who reject or ignore the banner. A technical comparison of the two approaches: accuracy, law and setup.",
+    date: "2025-11-17",
+    dateModified: "2026-12-03",
+    category: "Guides",
+    readTime: "15 min",
+    author: AUTHORS.rafa,
+    related: ["cookieless-analytics-guide", "google-analytics-vs-sealmetrics", "cookie-banner-ghosting-data-loss"],
+  },
+  {
+    slug: "cookieless-analytics-guide",
+    title: "Cookieless Analytics: A Guide for 2026",
+    description:
+      "How cookieless analytics works, why it can run without a consent banner for its own analytics, and what to check before choosing a platform.",
+    date: "2025-11-13",
+    dateModified: "2026-12-03",
+    category: "Guides",
+    readTime: "16 min",
+    author: AUTHORS.rafa,
+    related: ["cookieless-analytics-explained", "cookieless-tracking-technical-deep-dive", "gdpr-compliant-analytics-framework"],
+  },
 ];
 
 const bySlug = new Map(blogPosts.map((p) => [p.slug, p]));
