@@ -61,8 +61,8 @@ export const EDUCATION_PUBLISHED_ES = "2026-04-18";
 export const EDUCATION_MODIFIED = "2026-09-21";
 
 const link = "sig-problem-inline";
-const WHAT_WE_TRACK = "https://docs.sealmetrics.com/security-privacy/what-we-track";
-const PASSTHROUGH = "https://docs.sealmetrics.com/platform/tracking-and-attribution-settings/external-auth-sso-attribution";
+const WHAT_WE_TRACK = "/docs/security-privacy/what-we-track/";
+const PASSTHROUGH = "/docs/platform/tracking-and-attribution-settings/external-auth-sso-attribution/";
 
 export const educationEn: ProblemLandingContent = {
   route: "/for/education",
@@ -131,7 +131,7 @@ export const educationEn: ProblemLandingContent = {
     note: (
       <>
         The field list is public in{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>.
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>.
         How national authorities treat audience measurement is set out country by
         country under <Link className={link} href="/gdpr-analytics/">GDPR analytics</Link>;
         none of those analyses addresses rules specific to children&apos;s data,
@@ -162,7 +162,7 @@ export const educationEn: ProblemLandingContent = {
           Applications often continue on a separate admissions, identity or payment
           portal. Without configuration, the visit that returns from it is credited
           to that domain as a referral, not to the campaign that started it, as the{" "}
-          <a className={link} href={PASSTHROUGH} target="_blank" rel="noopener noreferrer">external-domain guide</a>{" "}
+          <a className={link} href={PASSTHROUGH}>external-domain guide</a>{" "}
           explains.
         </>
       )],
@@ -325,7 +325,7 @@ export const educationEs: ProblemLandingContent = {
     note: (
       <>
         La lista de campos es pública en{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>{" "}
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>{" "}
         (en inglés). Cómo tratan las autoridades la medición de audiencia se explica
         en <Link className={link} href="/es/gdpr-analytics/">analítica y RGPD</Link>;
         ninguno de esos análisis aborda las normas específicas sobre datos de
@@ -356,7 +356,7 @@ export const educationEs: ProblemLandingContent = {
           Las solicitudes suelen continuar en un portal aparte de admisiones,
           identidad o pago. Sin configurarlo, la visita que vuelve de ese portal se le
           atribuye como referral, y no a la campaña que la inició, como explica la{" "}
-          <a className={link} href={PASSTHROUGH} target="_blank" rel="noopener noreferrer">guía de dominios externos</a>{" "}
+          <a className={link} href={PASSTHROUGH}>guía de dominios externos</a>{" "}
           (en inglés).
         </>
       )],

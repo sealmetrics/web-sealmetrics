@@ -1,0 +1,22 @@
+{
+  "pages": [
+    "consentless-analytics",
+    "country-detection",
+    "how-we-protect-privacy",
+    "adblocker-bypass",
+    "attribution-without-userid",
+    "account-security",
+    "why-no-consent",
+    "bot-detection",
+    "data-location",
+    "consentless-benefits",
+    "how-consentless-works",
+    "privacy-by-design",
+    "what-we-track",
+    "third-party-analytics-domains",
+    "demdex-net-cookies",
+    "omtrdc-net-requests",
+    "content-security-policy"
+  ],
+  "title": "Security & Privacy"
+}

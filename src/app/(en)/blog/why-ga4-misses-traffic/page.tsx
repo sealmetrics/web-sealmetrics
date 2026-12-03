@@ -333,7 +333,7 @@ export default function WhyGA4MissesTrafficPage() {
             <Link href="/glossary/cookieless-analytics" className={link}>
               cookieless
             </Link>
-            , server-side approach. A lightweight script (under 1 KB), which
+            , server-side approach. A lightweight script (about 2.2 KB uncompressed), which
             can be served from a subdomain of your own domain, collects
             events. No cookies are set and nothing is stored on the visitor&apos;s
             device; the session identifier rotates daily and serves only the

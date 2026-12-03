@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 
 const roles = [
   { slug: "cmo", name: "CMOs", tagline: "Primero el total con finanzas, después el reparto por canal." },
-  { slug: "cto", name: "CTOs e ingeniería", tagline: "Un script de 1,1 KB, nada en el dispositivo y los datos tras una API." },
+  { slug: "cto", name: "CTOs e ingeniería", tagline: "Un script de 2,2 KB, nada en el dispositivo y los datos tras una API." },
   { slug: "dpo", name: "DPOs y legal", tagline: "La revisión del proveedor con el DPA: datos, conservación, subencargados." },
 ];
 

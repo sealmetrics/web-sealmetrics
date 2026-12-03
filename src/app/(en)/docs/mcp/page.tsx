@@ -17,7 +17,7 @@ import { V5Page } from "@/components/v5";
  * what an MCP client links to and what a directory reviewer at Anthropic or
  * OpenAI opens first. It answers their questions in their order — endpoint,
  * authorisation, scope, what the tools do, what they refuse to do — and hands
- * off to docs.sealmetrics.com for the per-client implementation detail.
+ * off to sealmetrics.com/docs/integrations/mcp-server/ for the per-client implementation detail.
  *
  * It deliberately does not repeat the setup HowTo from /ai-analytics: that
  * block has one source (`src/lib/content/mcp-setup.ts`) and one home. Here the
@@ -275,7 +275,7 @@ export default function McpDocsPage() {
             Every client takes the same URL. The exact place you paste it differs, and the full
             walkthrough for each one, with the progressive-discovery option for tight context windows,
             lives in the{" "}
-            <Link href="https://docs.sealmetrics.com/integrations/mcp-server">
+            <Link href="/docs/integrations/mcp-server/">
               MCP server documentation
             </Link>
             .
@@ -346,7 +346,7 @@ export default function McpDocsPage() {
           <FaqSection items={faqs} locale="en" />
           <div data-md="skip" className="mt-16 flex flex-col sm:flex-row gap-3 flex-wrap">
             <Link
-              href="https://docs.sealmetrics.com/integrations/mcp-server"
+              href="/docs/integrations/mcp-server/"
               className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px"
             >
               Read the full documentation

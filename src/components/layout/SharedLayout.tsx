@@ -21,7 +21,7 @@ export function SharedLayout({
         <FontPreloads />
         {/* Discovery for AI agents. An agent that lands on a page from a
             search result never reads robots.txt, so the entry points are
-            advertised here — the same pattern docs.sealmetrics.com uses.
+            advertised here — the same pattern sealmetrics.com/docs uses.
             `rel="llms-txt"` is the older non-standard spelling, kept because
             some clients look for it; the `rel="alternate"` pair is the one
             crawlers actually understand.

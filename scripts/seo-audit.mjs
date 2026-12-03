@@ -488,8 +488,18 @@ const BANNED_CLAIM = /full[- ]funnel\s+(?:\w+\s+){0,2}(?:attribution|journey|jou
 // (b) Project vocabulary. Visible copy only, so URL slugs, form values and
 //     object keys — all of which legitimately read "ecommerce" — are out of
 //     scope by construction. Quoted material is exempt: a regulator that
-//     writes "e-commerce" must be quoted as written.
+//     writes "e-commerce" must be quoted as written. Code is exempt for the
+//     same reason as object keys: a GA4 dataLayer key is `ecommerce` and a
+//     sample JSON value is what the API returns, so <pre> and <code> are
+//     removed before the check (added 3 Dec 2026 for the docs code samples).
 const NONSTANDARD_SPELLING = /\b(?:[Ee]-commerce|[Ee]commerce|E-Commerce)\b/;
+const withoutCode = (html) =>
+  decode(
+    html
+      .replace(/<head\b[\s\S]*?<\/head>/gi, " ")
+      .replace(/<(script|style|pre|code)\b[\s\S]*?<\/\1>/gi, " ")
+      .replace(/<[^>]+>/g, " ")
+  ).replace(/\s+/g, " ");
 
 for (const p of pages) {
   const quoted = [...p.html.matchAll(/<(blockquote|q)\b[\s\S]*?<\/\1>/gi)]
@@ -505,12 +515,13 @@ for (const p of pages) {
     );
   }
 
-  const spelling = p.visibleText.match(NONSTANDARD_SPELLING);
+  const spelling = p.visibleText.match(NONSTANDARD_SPELLING) ? withoutCode(p.html).match(NONSTANDARD_SPELLING) : null;
   if (spelling && !inQuote(spelling[0])) {
-    const at = p.visibleText.indexOf(spelling[0]);
+    const prose = withoutCode(p.html);
+    const at = prose.indexOf(spelling[0]);
     fail(
       "nonstandard-spelling",
-      `${p.route}: "${spelling[0]}" should be "eCommerce" — …${p.visibleText
+      `${p.route}: "${spelling[0]}" should be "eCommerce" — …${prose
         .slice(Math.max(0, at - 40), at + 40)
         .trim()}…`
     );
@@ -546,9 +557,15 @@ for (const p of pages) {
 
 // 13. No broken internal links.
 const ASSET = /\.(png|jpe?g|svg|webp|avif|ico|txt|xml|pdf|webmanifest|mp4|md)$/;
+// Any other file link (e.g. /docs/openapi.json) must exist in the export.
+const FILE = /\/[^/]+\.[a-z0-9]{2,5}$/i;
 for (const p of pages) {
   for (const l of p.links) {
     if (ASSET.test(l) || l.startsWith("/_next/")) continue;
+    if (FILE.test(l)) {
+      if (!existsSync(path.join(OUT, decodeURIComponent(l)))) fail("broken-internal-link", `${p.route} → ${l}`);
+      continue;
+    }
     const norm = l.endsWith("/") ? l : l + "/";
     if (!builtRoutes.has(norm)) fail("broken-internal-link", `${p.route} → ${l}`);
   }
@@ -597,10 +614,12 @@ for (const p of pages) {
     }
     // Strip fenced and inline code first: pages that document the tracking
     // snippet legitimately contain a `<script src="…">` sample, and that is
-    // content, not leaked markup.
+    // content, not leaked markup. Inline code leaves a placeholder rather than
+    // nothing: the docs bold their endpoints (**`GET /conversions/raw`**), and
+    // deleting the code left `****`, which read as two glued bold chips.
     const prose = body
       .replace(/```[\s\S]*?```/g, "")
-      .replace(/`[^`\n]*`/g, "");
+      .replace(/`[^`\n]*`/g, "CODE");
     if (/<\/?(div|span|script|nav|footer|header|section)\b/i.test(prose)) {
       fail("markdown-twin-has-markup", `${p.route} still contains HTML tags outside code blocks`);
     }

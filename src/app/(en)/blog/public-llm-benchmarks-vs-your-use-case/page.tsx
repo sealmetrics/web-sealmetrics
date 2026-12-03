@@ -508,7 +508,7 @@ export default function PublicLlmBenchmarksVsYourUseCasePage() {
               . The market audit behind it, including the EU-sovereign hosting
               constraint that shaped the shortlist, is documented in our{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/model-selection"
+                href="/docs/lens/seal-ai/model-selection/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 model selection write-up

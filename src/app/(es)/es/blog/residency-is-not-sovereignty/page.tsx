@@ -263,7 +263,7 @@ export default function ResidencyIsNotSovereigntyPageEs() {
             <p>
               Esta es la decisión que hay detrás de{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 Seal AI

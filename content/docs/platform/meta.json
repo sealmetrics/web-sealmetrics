@@ -1,0 +1,10 @@
+{
+  "pages": [
+    "account-setup",
+    "organizations",
+    "settings",
+    "user-management",
+    "tracking-and-attribution-settings"
+  ],
+  "title": "Platform Settings"
+}

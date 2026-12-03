@@ -317,7 +317,7 @@ export default function GroundingAnalyticsAiPageEs() {
             <p>
               Así ejecutamos nuestro{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/internal-benchmark"
+                href="/docs/lens/seal-ai/internal-benchmark/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 benchmark interno
@@ -423,7 +423,7 @@ export default function GroundingAnalyticsAiPageEs() {
               </Link>
               , y sobre la arquitectura que hay detrás en la{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 documentación de arquitectura de Seal AI

@@ -397,14 +397,14 @@ export default function OpenWeightsExitStrategyPageEs() {
               El razonamiento detrás de nuestra elección de modelo está documentado en
               la{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/model-selection"
+                href="/docs/lens/seal-ai/model-selection/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 auditoría de selección de modelo de Seal AI
               </Link>
               , y la arquitectura que lo rodea, en la{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 documentación de arquitectura de IA privada

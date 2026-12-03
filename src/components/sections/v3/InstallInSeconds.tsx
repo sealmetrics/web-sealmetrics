@@ -11,7 +11,8 @@ import { useState } from "react";
    ============================================================ */
 
 const HOSTED_MCP = "https://mcp.sealmetrics.com/mcp";
-const DOCS = "https://docs.sealmetrics.com";
+// Absolute: it is also pasted into an assistant inside the connect prompt below.
+const DOCS = "https://sealmetrics.com/docs/";
 
 type Tool = { name: string; logo: string | null };
 
@@ -168,8 +169,6 @@ export function InstallInSeconds() {
               <span className="text-white/25">·</span>
               <a
                 href={DOCS}
-                target="_blank"
-                rel="noopener noreferrer"
                 className="text-white/70 border-b border-white/25 hover:border-white/60 no-underline transition-colors"
               >
                 Setup guide

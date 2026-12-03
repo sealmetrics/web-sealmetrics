@@ -314,14 +314,14 @@ export default function BestLlmForAnalyticsPageEs() {
               de mercado, benchmarks públicos verificados y el test bilingüe
               íntegro— está publicada en nuestro{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/model-selection"
+                href="/docs/lens/seal-ai/model-selection/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 informe de selección de modelo
               </Link>{" "}
               y en el{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/internal-benchmark"
+                href="/docs/lens/seal-ai/internal-benchmark/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 benchmark interno

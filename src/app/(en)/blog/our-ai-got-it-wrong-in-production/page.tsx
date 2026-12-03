@@ -354,7 +354,7 @@ export default function OurAiGotItWrongInProductionPage() {
               The benchmark that caught it, including its methodology and the
               runs we discarded, is published in our{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/internal-benchmark"
+                href="/docs/lens/seal-ai/internal-benchmark/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 internal benchmark report

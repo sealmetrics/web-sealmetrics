@@ -7,7 +7,7 @@ import type { ProblemLandingContent } from "./types";
  * import conversions into Google Ads and does not feed bidding.
  *
  * Sources (checked 15 Sep 2026):
- * - docs.sealmetrics.com reports/insights/how-to-track-google-ads-campaigns: UTMs
+ * - sealmetrics.com/docs/reports/insights/how-to-track-google-ads-campaigns: UTMs
  *   and ad click IDs are read server-side from the landing URL; the Search/Display
  *   and Shopping templates (reproduced verbatim); ValueTrack placeholders and
  *   where each lands (Campaign = numeric campaign ID, Term = keyword and match

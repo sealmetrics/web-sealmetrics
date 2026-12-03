@@ -143,7 +143,7 @@ export const completeDataEn: ProblemLandingContent = {
     items: [
       { role: "CMO", need: "Allocate budget on the real channel mix.", how: "Channel revenue on every recorded session, not only the visitors who consented, so paid and organic are judged on the same base.", link: { label: "Analytics for CMOs", href: "/for/cmo/" } },
       { role: "eCommerce manager", need: "Attribution that matches what the store recorded.", how: "Revenue per channel checked against the order total, with the purchase confirmed server-side on Shopify.", link: { label: "Analytics for eCommerce", href: "/for/ecommerce/" } },
-      { role: "CTO / Analytics", need: "Data you can audit, without sampling or modelling.", how: "A 1.1 KB tracker, full-resolution BigQuery export, REST API and MCP server over the same dataset.", link: { label: "Analytics for CTOs", href: "/for/cto/" } },
+      { role: "CTO / Analytics", need: "Data you can audit, without sampling or modelling.", how: "A 2.2 KB tracker, full-resolution BigQuery export, REST API and MCP server over the same dataset.", link: { label: "Analytics for CTOs", href: "/for/cto/" } },
       { role: "DPO", need: "Measurement that does not start with a consent problem.", how: "No cookies, no data that identifies anyone in the dataset and processing in Dublin. Whether consent is needed still depends on your configuration.", link: { label: "Consentless analytics", href: "/consentless-analytics/" } },
     ],
   },
@@ -332,7 +332,7 @@ export const completeDataEs: ProblemLandingContent = {
     items: [
       { role: "CMO", need: "Repartir el presupuesto sobre el mix real de canales.", how: "Ingresos por canal sobre cada sesión registrada, no solo sobre quien dio su consentimiento, para juzgar pago y orgánico sobre la misma base.", link: { label: "Analítica para CMOs", href: "/es/for/cmo/" } },
       { role: "Responsable de eCommerce", need: "Una atribución que cuadre con lo que registró la tienda.", how: "Ingresos por canal contrastados con el total de pedidos, con la compra confirmada en servidor en Shopify.", link: { label: "Analítica para eCommerce", href: "/es/for/ecommerce/" } },
-      { role: "CTO / Analítica", need: "Dato auditable, sin muestreo ni modelado.", how: "Un tracker de 1,1 KB, export a BigQuery a resolución completa, API REST y servidor MCP sobre el mismo dataset.", link: { label: "Analítica para CTOs", href: "/es/for/cto/" } },
+      { role: "CTO / Analítica", need: "Dato auditable, sin muestreo ni modelado.", how: "Un tracker de 2,2 KB, export a BigQuery a resolución completa, API REST y servidor MCP sobre el mismo dataset.", link: { label: "Analítica para CTOs", href: "/es/for/cto/" } },
       { role: "DPO", need: "Una medición que no empiece con un problema de consentimiento.", how: "Sin cookies, sin datos que identifiquen a nadie en el dataset y con procesamiento en Dublín. Si hace falta consentimiento sigue dependiendo de tu configuración.", link: { label: "Analítica sin consentimiento", href: "/es/consentless-analytics/" } },
     ],
   },

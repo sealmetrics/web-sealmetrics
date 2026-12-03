@@ -9,7 +9,7 @@ import type { ProblemLandingContent } from "./types";
  * this page links to it rather than repeating it.
  *
  * Sources (checked 15 Sep 2026):
- * - docs.sealmetrics.com reports/insights/how-to-track-social-ads-campaigns:
+ * - sealmetrics.com/docs/reports/insights/how-to-track-social-ads-campaigns:
  *   UTMs must be added to ad URLs; without them paid and organic Meta traffic
  *   blend and campaign, ad set and creative reporting disappears; add
  *   utm_source, utm_medium and utm_campaign, plus utm_term or utm_content for ad

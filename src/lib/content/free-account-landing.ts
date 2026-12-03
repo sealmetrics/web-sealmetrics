@@ -11,8 +11,8 @@ import { AGENTIC_EXTENSION, AGENTIC_GUIDE } from "@/lib/content/reality-landing"
  * the Christmas campaign.
  *
  * Every figure here is a published client figure (src/lib/content/case-studies.tsx)
- * or a measured tracker figure (docs.sealmetrics.com/guides/tracker-performance-report).
- * The free allowance is cumulative, never monthly (docs.sealmetrics.com/api/provision).
+ * or a measured tracker figure (sealmetrics.com/docs/guides/tracker-performance-report).
+ * The free allowance is cumulative, never monthly (sealmetrics.com/docs/api/provision).
  */
 
 export { MCP_ENDPOINT, AGENTIC_EXTENSION, AGENTIC_GUIDE };
@@ -20,11 +20,11 @@ export { MCP_ENDPOINT, AGENTIC_EXTENSION, AGENTIC_GUIDE };
  *  remote connector: verified 15 Sep 2026, mcp.sealmetrics.com answers 401 without a
  *  Sealmetrics login and the plugin README says the OAuth connector cannot reach the
  *  provisioning tools. Claude Desktop installs it as sealmetrics.mcpb; Codex runs it
- *  with npx (docs.sealmetrics.com/integrations/agentic-package). */
+ *  with npx (sealmetrics.com/docs/integrations/agentic-package). */
 export const AGENTIC_CODEX_CONFIG = `[mcp_servers.sealmetrics]
 command = "npx"
 args = ["-y", "@sealmetrics/mcp"]`;
-export const MCP_GUIDE = "https://docs.sealmetrics.com/integrations/mcp-server";
+export const MCP_GUIDE = "/docs/integrations/mcp-server/";
 /** Assistant onboarding, verified 15 Sep 2026. Claude Code and Codex install the
  *  seal-copilot plugin (tools + the 15 analysis skills); Claude web/desktop adds the
  *  MCP endpoint as a custom connector from Settings. Cursor is not supported yet. */
@@ -263,7 +263,7 @@ const en: FreeAccountCopy = {
     tag: "A NOTE FROM THE FOUNDER",
     paragraphs: [
       "If you have read this far and still have not opened the account, I know you are not going to buy Sealmetrics today. Fine. But I have to tell you: Sealmetrics is a cannon.",
-      "Our pixel is 132 times lighter than GA4's and 155 times lighter than Adobe's. That is why it records visits the heavy scripts drop before they fire (on a European media site, 25% more pageviews than Adobe, with Adobe firing without a consent gate), why it records the sales that happen with no banner in the way, and why it assigns each one to the channel that closed it.",
+      "Our pixel is about 202 times smaller than GA4's and about 330 times smaller than Adobe's (uncompressed script size). That is why it records visits the heavy scripts drop before they fire (on a European media site, 25% more pageviews than Adobe, with Adobe firing without a consent gate), why it records the sales that happen with no banner in the way, and why it assigns each one to the channel that closed it.",
       "There is a free package. Try it. You lose nothing. Compare. One: tell Claude to install the MCP. Two: tell it to create your account. Three: tell it to generate your pixels. From there it is up to you: have it push them to your site through GitHub, have it add them to GTM if you run a GTM MCP, or copy and paste them into GTM yourself and decide with your privacy lead whether the tag waits for the banner.",
     ],
     sign: "Rafa Jiménez", role: "Founder, Sealmetrics",
@@ -459,7 +459,7 @@ const es: FreeAccountCopy = {
     tag: "UNA NOTA DEL FUNDADOR",
     paragraphs: [
       "Mira, sé que si has llegado hasta aquí leyendo y aún no has abierto la cuenta, no me vas a contratar Sealmetrics hoy. Vale. Pero he de decirte que Sealmetrics es un cañón.",
-      "Nuestro píxel pesa 132 veces menos que el de GA4 y 155 veces menos que el de Adobe. Por eso recoge visitas que los scripts pesados pierden antes de dispararse (en un medio europeo registró un 25% más de páginas vistas que Adobe, con Adobe disparando sin puerta de consentimiento), registra las ventas que ocurren sin un banner por medio y asigna cada una al canal que la cerró.",
+      "Nuestro píxel pesa unas 202 veces menos que el de GA4 y unas 330 veces menos que el de Adobe (tamaño del script sin comprimir). Por eso recoge visitas que los scripts pesados pierden antes de dispararse (en un medio europeo registró un 25% más de páginas vistas que Adobe, con Adobe disparando sin puerta de consentimiento), registra las ventas que ocurren sin un banner por medio y asigna cada una al canal que la cerró.",
       "Tienes un paquete gratis. Pruébalo, no pierdes nada, compara. Uno: dile a Claude que te instale el MCP. Dos: dile que te cree la cuenta. Tres: que te genere los píxeles. Desde aquí depende de ti: que te los suba a tu web por GitHub, que te los añada en GTM si tienes un MCP de GTM, o copia y pega en tu GTM y decide con quien lleve la privacidad si la etiqueta espera al banner.",
     ],
     sign: "Rafa Jiménez", role: "Fundador de Sealmetrics",

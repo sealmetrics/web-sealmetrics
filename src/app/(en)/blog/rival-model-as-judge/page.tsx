@@ -392,7 +392,7 @@ export default function RivalModelAsJudgePage() {
             <p>
               The full design, graders and archived runs are documented in our{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/internal-benchmark"
+                href="/docs/lens/seal-ai/internal-benchmark/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 internal benchmark write-up

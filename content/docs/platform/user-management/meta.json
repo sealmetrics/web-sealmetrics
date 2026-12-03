@@ -1,0 +1,10 @@
+{
+  "pages": [
+    "roles-management",
+    "create-admin-user",
+    "change-password",
+    "how-to-add-new-user",
+    "authorized-ips"
+  ],
+  "title": "User Management"
+}

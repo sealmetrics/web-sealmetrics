@@ -356,7 +356,7 @@ export default function ThreeQuestionsToAskSealAiPage() {
             <p>
               If you want the detail underneath it first, the{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 Seal AI architecture documentation

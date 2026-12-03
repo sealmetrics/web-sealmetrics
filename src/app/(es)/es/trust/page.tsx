@@ -45,7 +45,6 @@ function DocCard({
   altHref,
   altLabel,
   version,
-  external,
 }: {
   title: string;
   desc: string;
@@ -53,7 +52,6 @@ function DocCard({
   altHref?: string;
   altLabel?: string;
   version?: string;
-  external?: boolean;
 }) {
   return (
     <div className="border border-warm-100 rounded-md p-5 flex flex-col gap-1.5">
@@ -61,7 +59,6 @@ function DocCard({
         <a
           href={href}
           className="text-[0.98rem] font-semibold text-text-primary underline"
-          {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
         >
           {title}
         </a>
@@ -146,11 +143,10 @@ export default function TrustEsPage() {
             />
             <DocCard
               title="Documentación de cumplimiento"
-              desc="Self-assessments por país, exención de cookies analíticas y derechos de los interesados — mantenida en docs.sealmetrics.com."
-              href="https://docs.sealmetrics.com/compliance"
-              altHref="https://docs.sealmetrics.com/security-privacy"
-              altLabel="Sección de seguridad y privacidad en docs.sealmetrics.com"
-              external
+              desc="Self-assessments por país, exención de cookies analíticas y derechos de los interesados — mantenida en sealmetrics.com/docs."
+              href="/docs/compliance/"
+              altHref="/docs/security-privacy/"
+              altLabel="Sección de seguridad y privacidad en sealmetrics.com/docs"
             />
           </div>
 

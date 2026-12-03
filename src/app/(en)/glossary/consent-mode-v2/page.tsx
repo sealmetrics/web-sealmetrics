@@ -32,7 +32,7 @@ import { V5Page } from "@/components/v5";
  *   in accordance with the EU end user consent policy.
  * - Analytics Help 11161109, 10976610 and Google Ads Help 10548233: as cited
  *   in the blog post (modelling thresholds, Blended vs Observed, 700 ad clicks).
- * - docs.sealmetrics.com/faq/glossary ("Sealmetrics does not use Consent Mode")
+ * - sealmetrics.com/docs/faq/glossary ("Sealmetrics does not use Consent Mode")
  *   and /troubleshooting/gtm-consent-mode-blocking.
  * Figures and quote: Incapto as published in case-studies.tsx.
  */
@@ -224,7 +224,7 @@ export default function ConsentModeV2Page() {
             </p>
             <p>
               The limits run the other way. Sealmetrics identifies no one, so there are no user-level retention reports, cohorts or cross-session journeys. It does not send conversions to Google Ads, so it does not replace Consent Mode for bidding. Ad blockers can still stop the tracker unless it is served from a subdomain of your own domain. And whether a cookieless deployment is exempt from consent depends on its configuration and on your national authority&rsquo;s criteria. If that assessment concludes it is, the common mistake is in Google Tag Manager: a Sealmetrics tag left behind a consent gate reports only the visitors who accept, which the{" "}
-              <a href="https://docs.sealmetrics.com/troubleshooting/gtm-consent-mode-blocking" className={link}>Sealmetrics documentation</a>{" "}
+              <a href="/docs/troubleshooting/gtm-consent-mode-blocking/" className={link}>Sealmetrics documentation</a>{" "}
               lists as the most common cause of missing data.
             </p>
           </div>

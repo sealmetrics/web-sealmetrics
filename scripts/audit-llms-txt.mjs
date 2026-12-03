@@ -29,6 +29,19 @@ if (!existsSync(sitemapPath)) {
 const sitemap = readFileSync(sitemapPath, "utf8");
 const llms = readFileSync(llmsPath, "utf8");
 
+// The docs (/docs/…, some 300 pages) have their own generated index,
+// out/docs/llms.txt (scripts/docs-llms.mjs), one entry per page with its
+// frontmatter description. A /docs/ URL listed there counts as covered, so
+// public/llms.txt keeps a short hand-written "Documentation" section instead of
+// 300 lines nobody would curate. scripts/docs-audit-surface.mjs checks that
+// index against the docs pages one by one; here it only has to exist.
+const docsLlmsPath = path.join(repoRoot, "out/docs/llms.txt");
+if (!existsSync(docsLlmsPath)) {
+  console.error("[audit-llms-txt] out/docs/llms.txt missing — scripts/docs-llms.mjs must run first.");
+  process.exit(1);
+}
+const docsLlms = readFileSync(docsLlmsPath, "utf8");
+
 // La home llega como "/" y, al quitarle la barra final, quedaba en cadena
 // vacía y la descartaba el filtro: el auditor nunca miró la portada, que es
 // justo como se quedó fuera de llms.txt sin que nadie lo notara.
@@ -47,11 +60,19 @@ const llmsUrls = new Set(
   })
 );
 
-const missing = [...sitemapUrls].filter((u) => !llmsUrls.has(u)).sort();
-const stale = [...llmsUrls].filter((u) => !sitemapUrls.has(u) && u.startsWith("/")).sort();
+// Only /docs/ URLs can be covered by the docs index, and every URL it lists
+// must be in the sitemap like any other.
+const docsLlmsUrls = new Set(
+  Array.from(docsLlms.matchAll(/^- \[[^\]]*\]\(https:\/\/sealmetrics\.com(\/docs\/[^\s)]*)\)/gm)).map((m) =>
+    normalizeRoute(m[1])
+  )
+);
+
+const missing = [...sitemapUrls].filter((u) => !llmsUrls.has(u) && !docsLlmsUrls.has(u)).sort();
+const stale = [...llmsUrls, ...docsLlmsUrls].filter((u) => !sitemapUrls.has(u) && u.startsWith("/")).sort();
 
 console.log(`sitemap URLs: ${sitemapUrls.size}`);
-console.log(`llms.txt URLs: ${llmsUrls.size}`);
+console.log(`llms.txt URLs: ${llmsUrls.size} (+ ${docsLlmsUrls.size} in docs/llms.txt)`);
 console.log(`Missing from llms.txt (${missing.length}):`);
 for (const u of missing) console.log(`  - ${u}`);
 console.log(`Stale in llms.txt (${stale.length}):`);

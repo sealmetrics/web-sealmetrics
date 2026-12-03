@@ -1,0 +1,80 @@
+---
+title: Use Cases
+sidebar_label: Overview
+description: "Sealmetrics implementation guides by business type, with ready-to-use code for tracking conversions, microconversions and revenue — eCommerce, SaaS, and more."
+---
+
+Complete implementation guides tailored to your business type. Each guide includes ready-to-use code examples for tracking conversions, microconversions and revenue.
+
+## Choose Your Business Type
+
+<DocCards>
+  <DocCard href="/docs/use-cases/ecommerce/" title="eCommerce Store">Online stores, marketplaces, product sales. You'll track: add to cart, checkout funnel, purchases with revenue.</DocCard>
+  <DocCard href="/docs/use-cases/saas/" title="SaaS Application">Software products, subscription services. You'll track: trial signups, onboarding completion, subscriptions &amp; upgrades.</DocCard>
+  <DocCard href="/docs/use-cases/lead-generation/" title="Lead Generation">Service businesses, agencies, B2B. You'll track: form submissions, demo/call bookings, content downloads.</DocCard>
+  <DocCard href="/docs/use-cases/content-media/" title="Content & Media">Blogs, news sites, publishers. You'll track: reading engagement, newsletter signups, paid subscriptions.</DocCard>
+</DocCards>
+
+---
+
+## Quick Comparison
+
+| Use Case | Key Conversion | Typical Funnel |
+|----------|----------------|----------------|
+| **eCommerce** | `purchase` with revenue | Product → Cart → Checkout → Purchase |
+| **SaaS** | `signup`, `subscription` | Pricing → Trial → Onboarding → Paid |
+| **Lead Gen** | `lead`, `demo_request` | Content → CTA → Form → Submit |
+| **Content** | `newsletter_signup` | Article → Engage → Subscribe |
+
+---
+
+## What's Included in Each Guide
+
+Every use case guide includes:
+
+- **Step-by-step installation** with content grouping
+- **Ready-to-use code** for your tracking events
+- **Platform-specific examples** (WordPress, Shopify, React, etc.)
+- **Complete funnel diagram** showing all events
+- **Key metrics** to analyze in your dashboard
+
+---
+
+## Not Sure Which to Choose?
+
+Most businesses combine elements from multiple use cases:
+
+| Your Business | Primary | Secondary |
+|---------------|---------|-----------|
+| Online store with blog | eCommerce | Content |
+| Software with free trial | SaaS | Lead Gen |
+| Agency with case studies | Lead Gen | Content |
+| News site with subscriptions | Content | SaaS |
+
+Start with your primary business model, then add tracking from secondary guides as needed.
+
+---
+
+## Need Something Different?
+
+These guides cover the most common scenarios. For custom implementations:
+
+- **[Tracker API Reference](/docs/implementation/tracker/api-reference/)** - Complete technical documentation
+- **[Step-by-Step Guide](/docs/implementation/tracker/step-by-step-guide/)** - General implementation walkthrough
+- **Support**: support@sealmetrics.com
+
+:::note[In short]
+
+- Four implementation guides by business type: eCommerce (`purchase` with revenue), SaaS (`signup`, `subscription`), Lead Gen (`lead`, `demo_request`) and Content (`newsletter_signup`).
+- Every guide includes installation with content grouping, ready-to-use event code, platform-specific examples, a funnel diagram and the key metrics to analyze.
+- Most businesses combine a primary guide with a secondary one — for example an online store with a blog uses eCommerce plus Content.
+
+:::
+
+## Related documentation
+
+- [Installation](/docs/implementation/tracker/installation/) — add the tracking script before following any use-case guide
+- [Understanding Event Properties in Sealmetrics](/docs/implementation/custom-properties/event-properties/) — the event and property model shared by every guide
+- [eCommerce Conversion Tracking](/docs/implementation/ecommerce-conversion-tracking/) — reference for the purchase and revenue events
+- [Conversions Report](/docs/reports/conversions/) — where your tracked conversions appear
+- [Funnel Report](/docs/reports/funnel/) — build the funnels described in each guide

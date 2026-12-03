@@ -1,0 +1,9 @@
+{
+  "pages": [
+    "general",
+    "users",
+    "security",
+    "connected-apps"
+  ],
+  "title": "Account"
+}

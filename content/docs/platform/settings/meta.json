@@ -1,0 +1,11 @@
+{
+  "pages": [
+    "account",
+    "tracking",
+    "integrations",
+    "advanced",
+    "llm",
+    "seal-ai-usage"
+  ],
+  "title": "Settings"
+}

@@ -401,7 +401,7 @@ export default function PromptInjectionIsLanguageDependentPageEs() {
               en los que operas. La metodología completa y los resultados están
               en la{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/internal-benchmark"
+                href="/docs/lens/seal-ai/internal-benchmark/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 documentación de nuestro benchmark interno

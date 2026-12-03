@@ -12,7 +12,7 @@ import { ScopeToggle, RevealBar } from "./RoasRealInteractive";
 
 const AUDIT = "/es/audit";
 const PRICING = "/es/pricing";
-const DOCS_PERF = "https://docs.sealmetrics.com/guides/tracker-performance-three-way";
+const DOCS_PERF = "/docs/guides/tracker-performance-three-way/";
 
 function Eyebrow({ children }: { children: React.ReactNode }) {
   return <span className="eyebrow mb-5">{children}</span>;
@@ -361,10 +361,10 @@ const PBD = [
 ];
 
 const COMPLIANCE_LINKS = [
-  { label: "Autoevaluación CNIL", href: "https://docs.sealmetrics.com/compliance/cnil-self-assessment" },
-  { label: "UK PECR", href: "https://docs.sealmetrics.com/compliance/uk-pecr-self-assessment" },
-  { label: "Subencargados", href: "https://docs.sealmetrics.com/compliance/subprocessors" },
-  { label: "Derechos del interesado", href: "https://docs.sealmetrics.com/compliance/data-subject-rights" },
+  { label: "Autoevaluación CNIL", href: "/docs/compliance/cnil-self-assessment/" },
+  { label: "UK PECR", href: "/docs/compliance/uk-pecr-self-assessment/" },
+  { label: "Subencargados", href: "/dpa/" },
+  { label: "Derechos del interesado", href: "/docs/compliance/data-subject-rights/" },
 ];
 
 export function PrivacyByDesign() {
@@ -503,30 +503,15 @@ type GaugeRow = { label: string; pct: number; value: string; us?: boolean };
 
 const GAUGES: { title: string; rows: GaugeRow[]; note: React.ReactNode }[] = [
   {
-    title: "Peso transferido por la red · gzip",
+    title: "Tamaño del script · sin comprimir · Sealmetrics y GA4 medidos el 3 dic 2026, Adobe medición de campo jul 2026",
     rows: [
-      { label: "Sealmetrics", pct: 0.65, value: "1,1 KB", us: true },
-      { label: "GA4", pct: 85.6, value: "~146 KB" },
-      { label: "Adobe", pct: 100, value: "~170 KB" },
-    ],
-    note: (
-      <>
-        <b className="text-white font-mono font-semibold">132×</b> más ligero que GA4 y <b className="text-white font-mono font-semibold">155×</b> que Adobe. El tracker cabe en{" "}
-        <b className="text-white font-mono font-semibold">un solo paquete TCP</b> y llega en el primer
-        round-trip. Las otras dos cargas necesitan 4 o 5 round-trips solo para descargarse.
-      </>
-    ),
-  },
-  {
-    title: "JavaScript que el dispositivo tiene que parsear · sin comprimir",
-    rows: [
-      { label: "Sealmetrics", pct: 0.27, value: "2,0 KB", us: true },
-      { label: "GA4", pct: 56.1, value: "~409 KB" },
+      { label: "Sealmetrics", pct: 0.3, value: "2,2 KB", us: true },
+      { label: "GA4", pct: 59.9, value: "~437 KB" },
       { label: "Adobe", pct: 100, value: "~730 KB" },
     ],
     note: (
       <>
-        <b className="text-white font-mono font-semibold">El parseo no tiene CDN.</b> Google y Adobe sirven
+        <b className="text-white font-mono font-semibold">~202×</b> más pequeño que GA4 y <b className="text-white font-mono font-semibold">~330×</b> que Adobe. El tracker cabe de sobra en la primera ventana TCP y llega en el primer round-trip. <b className="text-white font-mono font-semibold">El parseo no tiene CDN.</b> Google y Adobe sirven
         desde edges excelentes, pero medio mega de JavaScript se parsea en el móvil del visitante. En un
         terminal de gama baja eso es entre 0,8 y 1,5 s de CPU antes de que pueda dispararse ningún hit.
       </>
@@ -559,7 +544,7 @@ const SPECS = [
   {
     h: "Velocidad",
     items: [
-      { v: "1,1 KB", l: "Un solo paquete TCP. Sin dependencias, sin tag manager necesario." },
+      { v: "2,2 KB", l: "Sin comprimir, dentro de la primera ventana TCP. Sin dependencias, sin tag manager necesario." },
       { v: "Dato fresco", l: "No en un informe: en toda la plataforma. Los hits suelen llegar a los informes en menos de dos minutos." },
       { v: "También en Black Friday", l: "Sin muestreo, y el SLA garantiza el día completo antes de las 6 AM. Ajustas durante la campaña, no a la semana siguiente." },
     ],
@@ -665,8 +650,6 @@ export function Machine() {
           estructural, no de un incidente.{" "}
           <a
             href={DOCS_PERF}
-            target="_blank"
-            rel="noopener"
             className="text-white underline underline-offset-[3px] decoration-brand hover:decoration-white"
           >
             Metodología completa y limitaciones →
@@ -810,7 +793,7 @@ export function Implementation() {
           </p>
 
           <p className="mt-6 font-mono text-[11.5px] uppercase tracking-[0.06em] text-ink-soft">
-            1,1 KB · DEFER · SENDBEACON · SIN COOKIES · SIN IDS PERSISTENTES
+            2,2 KB · DEFER · SENDBEACON · SIN COOKIES · SIN IDS PERSISTENTES
           </p>
         </div>
       </div>

@@ -25,3 +25,6 @@ audits/
 
 # Vercel
 .vercel
+
+# Fumadocs MDX output (generated on build)
+.source/

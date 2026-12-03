@@ -1,0 +1,18 @@
+{
+  "pages": [
+    "analytics-cookies-exemption",
+    "cnil-self-assessment",
+    "gdpr-cookieless-analytics",
+    "uk-pecr-self-assessment",
+    "germany-ttdsg-self-assessment",
+    "italy-garante-self-assessment",
+    "switzerland-fadp-self-assessment",
+    "subprocessors",
+    "data-subject-rights",
+    "gpc-dnt-signals",
+    "compliance-overview",
+    "gdpr-and-eprivacy",
+    "omnibus"
+  ],
+  "title": "Compliance"
+}

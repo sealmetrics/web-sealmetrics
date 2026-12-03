@@ -662,8 +662,8 @@ function ChapterFiveBody() {
       </h2>
       <p className="text-[1.05rem] leading-[1.75] text-ink-2 mb-5">
         The pixel weighs{" "}
-        <strong className="font-semibold text-ink">under 4 KB</strong>{" "}
-        gzipped and loads asynchronously — it doesn't block document render,
+        <strong className="font-semibold text-ink">about 2.2 KB</strong>{" "}
+        uncompressed and loads asynchronously — it doesn't block document render,
         doesn't compete for main thread with critical scripts, and doesn't
         consume cookies or browser storage.
       </p>
@@ -683,7 +683,7 @@ function ChapterFiveBody() {
       <div className="my-12 rounded-[14px] border border-warm-100 bg-white overflow-hidden">
         <div className="grid grid-cols-2 sm:grid-cols-4 divide-x divide-warm-100">
           {[
-            { label: "Pixel size", value: "< 4 KB", sub: "gzipped" },
+            { label: "Pixel size", value: "~2.2 KB", sub: "uncompressed" },
             { label: "Latency P50", value: "38 ms", sub: "EU users" },
             { label: "Latency P95", value: "94 ms", sub: "EU users" },
             { label: "Blocks render", value: "No", sub: "async + defer" },
@@ -2422,11 +2422,11 @@ function ChapterElevenBody() {
       id: "pixel",
       term: "Pixel",
       plain:
-        "The small client-side script that captures and dispatches events to ingestion. Sealmetrics's pixel is under 4 KB gzipped, loads asynchronously, and sets no terminal storage.",
+        "The small client-side script that captures and dispatches events to ingestion. Sealmetrics's pixel is about 2.2 KB uncompressed, loads asynchronously, and sets no terminal storage.",
       body: (
         <>
           The small client-side script that captures and dispatches events
-          to ingestion. Ours is under 4 KB gzipped, loads asynchronously,
+          to ingestion. Ours is about 2.2 KB uncompressed, loads asynchronously,
           and sets no terminal storage.
         </>
       ),

@@ -9,7 +9,7 @@ import type { ProblemLandingContent } from "./types";
  * authority's own publication; nothing here says a deployment "is exempt".
  *
  * Every product fact is taken from the signed DPA (2026-v2.0, /dpa) or from
- * docs.sealmetrics.com/security-privacy/what-we-track, including the parts that
+ * sealmetrics.com/docs/security-privacy/what-we-track, including the parts that
  * are less convenient to say: an ephemeral session identifier is pseudonymised
  * server-side, the IP is handled transiently, marketing attribution is an
  * optional purpose separate from audience measurement, and the one non-EU
@@ -24,7 +24,7 @@ export const GDPR_ANALYTICS_PUBLISHED_ES = "2026-08-27";
 export const GDPR_ANALYTICS_MODIFIED = "2026-09-14";
 
 const link = "sig-problem-inline";
-const WHAT_WE_TRACK = "https://docs.sealmetrics.com/security-privacy/what-we-track";
+const WHAT_WE_TRACK = "/docs/security-privacy/what-we-track/";
 const CNIL_GUIDANCE = "https://www.cnil.fr/fr/cookies-solutions-pour-les-outils-de-mesure-daudience";
 const AEPD_GUIDE = "https://www.aepd.es/guias/guia-cookies.pdf";
 const DSK_SITE = "https://www.datenschutzkonferenz-online.de/";
@@ -101,7 +101,7 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
         and the{" "}
         <a className={link} href={DSK_SITE} target="_blank" rel="noopener noreferrer">DSK</a>{" "}
         set their own conditions. The field list is public in{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>,
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>,
         and the legal reasoning across the EU is set out under{" "}
         <Link className={link} href="/consentless-analytics/">consentless analytics</Link>, the{" "}
         <Link className={link} href="/glossary/eprivacy-directive/">ePrivacy Directive</Link> and{" "}
@@ -298,7 +298,7 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
         y la{" "}
         <a className={link} href={DSK_SITE} target="_blank" rel="noopener noreferrer">DSK</a>{" "}
         las suyas. La lista de campos es pública en{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>{" "}
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>{" "}
         (en inglés), y el razonamiento jurídico para toda la UE está en{" "}
         <Link className={link} href="/es/consentless-analytics/">analítica sin consentimiento</Link> y en la entrada del glosario sobre{" "}
         <Link className={link} href="/es/glossary/gdpr-analytics-compliance/">cumplimiento del RGPD en analítica</Link>.

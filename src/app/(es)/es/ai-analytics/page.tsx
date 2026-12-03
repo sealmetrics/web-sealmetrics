@@ -464,7 +464,7 @@ export default function AiAnalyticsEsPage() {
             ¿Prefieres ejecutar el servidor en tu máquina, o fijar una versión? El servidor local{" "}
             <code className="font-mono text-[13.5px]">npx</code> usa una API key en su lugar — la{" "}
             <a
-              href="https://docs.sealmetrics.com/integrations/mcp-server"
+              href="/docs/integrations/mcp-server/"
               className="text-brand no-underline border-b border-warm-200 hover:border-brand"
             >
               referencia del servidor MCP

@@ -1,0 +1,10 @@
+{
+  "pages": [
+    "referrer-mappings",
+    "passthrough-referrers",
+    "avoid-conversions-attributed-to-payment",
+    "bypass-pos-or-referrer",
+    "external-auth-sso-attribution"
+  ],
+  "title": "Tracking & Attribution Settings"
+}

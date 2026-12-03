@@ -416,7 +416,7 @@ export default function AuditYourAnalyticsAiPrivacyPageEs() {
               Un checklist que nunca te aplicas a ti mismo es un documento
               comercial. Así que aquí van nuestras cinco respuestas, las de{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 Seal AI
@@ -500,7 +500,7 @@ export default function AuditYourAnalyticsAiPrivacyPageEs() {
               Si quieres el desarrollo técnico completo detrás de nuestras
               propias respuestas, está en la{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 documentación de arquitectura de Seal AI
@@ -508,7 +508,7 @@ export default function AuditYourAnalyticsAiPrivacyPageEs() {
               , y la auditoría de mercado que llevó a la elección del modelo está
               en el{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/model-selection"
+                href="/docs/lens/seal-ai/model-selection/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 informe de selección de modelo

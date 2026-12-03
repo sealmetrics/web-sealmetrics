@@ -68,8 +68,8 @@ export const FINANCE_PUBLISHED_ES = "2026-04-18";
 export const FINANCE_MODIFIED = "2026-09-21";
 
 const link = "sig-problem-inline";
-const WHAT_WE_TRACK = "https://docs.sealmetrics.com/security-privacy/what-we-track";
-const PASSTHROUGH = "https://docs.sealmetrics.com/platform/tracking-and-attribution-settings/external-auth-sso-attribution";
+const WHAT_WE_TRACK = "/docs/security-privacy/what-we-track/";
+const PASSTHROUGH = "/docs/platform/tracking-and-attribution-settings/external-auth-sso-attribution/";
 
 export const financeEn: ProblemLandingContent = {
   route: "/for/finance",
@@ -141,7 +141,7 @@ export const financeEn: ProblemLandingContent = {
       <>
         None of these answers approves a vendor on its own: your procurement, DPO
         and security teams still run their assessment. The field list is public in{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>,
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>,
         the contractual terms are in the{" "}
         <Link className={link} href="/dpa/">DPA</Link>, and why a minimal dataset
         matters is explained under{" "}
@@ -173,7 +173,7 @@ export const financeEn: ProblemLandingContent = {
           or payment domain. Without configuration, the visit that returns from it
           is credited to that domain as a referral instead of the campaign that
           started it, as the{" "}
-          <a className={link} href={PASSTHROUGH} target="_blank" rel="noopener noreferrer">external-domain guide</a>{" "}
+          <a className={link} href={PASSTHROUGH}>external-domain guide</a>{" "}
           explains.
         </>
       )],
@@ -341,7 +341,7 @@ export const financeEs: ProblemLandingContent = {
         Ninguna de estas respuestas aprueba a un proveedor por sí sola: tus equipos
         de compras, protección de datos y seguridad siguen haciendo su evaluación.
         La lista de campos es pública en{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>{" "}
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>{" "}
         (en inglés), las condiciones contractuales están en el{" "}
         <Link className={link} href="/es/dpa/">DPA</Link>, y qué exige el RGPD a
         una herramienta de medición se explica en{" "}
@@ -372,7 +372,7 @@ export const financeEs: ProblemLandingContent = {
           de identidad o pago. Sin configurarlo, la visita que vuelve de ese dominio
           se le atribuye como referral, y no a la campaña que la inició, como explica
           la{" "}
-          <a className={link} href={PASSTHROUGH} target="_blank" rel="noopener noreferrer">guía de dominios externos</a>{" "}
+          <a className={link} href={PASSTHROUGH}>guía de dominios externos</a>{" "}
           (en inglés).
         </>
       )],

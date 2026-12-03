@@ -7,7 +7,7 @@ const root = process.cwd();
 const manifest = JSON.parse(readFileSync(path.join(root, "out/knowledge-manifest.json"), "utf8"));
 const failures = [];
 const seenRoutes = new Set();
-const allowedOwners = new Set(["web", "content", "engineering", "legal"]);
+const allowedOwners = new Set(["web", "content", "engineering", "legal", "docs"]); // "docs": /docs/ pages (generate-markdown ownerFor)
 const allowedPriorities = new Set(["critical", "useful"]);
 
 for (const entry of manifest.routes) {

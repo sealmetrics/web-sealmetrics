@@ -1,0 +1,9 @@
+{
+  "pages": [
+    "two-factor-auth",
+    "backup-codes",
+    "ip-allowlist",
+    "session-management"
+  ],
+  "title": "Account Security"
+}

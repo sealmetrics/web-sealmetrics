@@ -12,7 +12,7 @@ import type { ProblemLandingContent } from "./types";
  * data processed and never stored, pseudonymised session identifier with a
  * daily salt destroyed on rotation, country from the browser time zone, no
  * persisted IP, purposes A and B, clause 4.6 DPIA assistance, clause 4.7
- * audits, Annex 3 sub-processors), from docs.sealmetrics.com
+ * audits, Annex 3 sub-processors), from sealmetrics.com/docs
  * (security-privacy/what-we-track and data-location: retention TTLs and
  * Dublin; compliance/cnil-self-assessment: recommended privacy notice text and
  * opt-out through browser controls or the site's implementation) and from
@@ -34,8 +34,8 @@ export const DPO_PUBLISHED_ES = "2026-04-18";
 export const DPO_MODIFIED = "2026-09-15";
 
 const link = "sig-problem-inline";
-const WHAT_WE_TRACK = "https://docs.sealmetrics.com/security-privacy/what-we-track";
-const CNIL_SELF_ASSESSMENT_DOCS = "https://docs.sealmetrics.com/compliance/cnil-self-assessment";
+const WHAT_WE_TRACK = "/docs/security-privacy/what-we-track/";
+const CNIL_SELF_ASSESSMENT_DOCS = "/docs/compliance/cnil-self-assessment/";
 
 export const dpoEn: ProblemLandingContent = {
   route: "/for/dpo",
@@ -106,7 +106,7 @@ export const dpoEn: ProblemLandingContent = {
     note: (
       <>
         The field list is public in{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>.
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>.
         How the architecture reads against the CNIL, DSK and AEPD criteria is set
         out regulator by regulator in{" "}
         <Link className={link} href="/gdpr-analytics/">GDPR analytics</Link>, and the
@@ -194,7 +194,7 @@ export const dpoEn: ProblemLandingContent = {
       <>
         These limits belong in the record as much as the answers. The CNIL
         self-assessment in the{" "}
-        <a className={link} href={CNIL_SELF_ASSESSMENT_DOCS} target="_blank" rel="noopener noreferrer">documentation</a>{" "}
+        <a className={link} href={CNIL_SELF_ASSESSMENT_DOCS}>documentation</a>{" "}
         shows the criteria it maps.
       </>
     ),
@@ -298,7 +298,7 @@ export const dpoEs: ProblemLandingContent = {
     note: (
       <>
         La lista de campos es pública en{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">qué registramos</a>.
+        <a className={link} href={WHAT_WE_TRACK}>qué registramos</a>.
         Cómo se lee la arquitectura frente a los criterios de la CNIL, la DSK y la
         AEPD se explica regulador a regulador en{" "}
         <Link className={link} href="/es/gdpr-analytics/">analítica y RGPD</Link>, y
@@ -387,7 +387,7 @@ export const dpoEs: ProblemLandingContent = {
       <>
         Estos límites deben constar en el registro tanto como las respuestas. La
         autoevaluación frente a la CNIL de la{" "}
-        <a className={link} href={CNIL_SELF_ASSESSMENT_DOCS} target="_blank" rel="noopener noreferrer">documentación</a>{" "}
+        <a className={link} href={CNIL_SELF_ASSESSMENT_DOCS}>documentación</a>{" "}
         muestra los criterios que recoge.
       </>
     ),

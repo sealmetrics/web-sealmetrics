@@ -294,7 +294,7 @@ export default function AnalyticsIfDataPrivacyFrameworkFallsPage() {
               Do both and the litigation becomes a spectator sport. That is the
               design behind{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 Seal AI

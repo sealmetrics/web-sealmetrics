@@ -24,7 +24,7 @@ import { V5Page } from "@/components/v5";
  * - Meta attribution settings: stated only in general terms (click-through,
  *   engage-through and view-through at ad set level) because Meta changed its
  *   defaults in 2026 and its Help Center could not be fetched to confirm them.
- * - docs.sealmetrics.com web-analytics-prompts/meta-ads (spend from Meta, revenue
+ * - sealmetrics.com/docs/web-analytics-prompts/meta-ads (spend from Meta, revenue
  *   from Sealmetrics matched on UTMs; iOS gap by device) and
  *   how-to-track-social-ads-campaigns (UTMs required for Meta).
  * - Sealmetrics does not push conversions to ad platforms, does not store order
