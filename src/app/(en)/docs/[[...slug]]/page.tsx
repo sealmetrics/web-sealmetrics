@@ -168,7 +168,9 @@ export default async function DocsPage({ params }: Props) {
 
           <div data-pagefind-body>
           <header className="docs-header">
-            <Eyebrow>{section}</Eyebrow>
+            <div data-md="skip">
+              <Eyebrow>{section}</Eyebrow>
+            </div>
             <H1 className="docs-h1">{page.data.heading ?? page.data.title}</H1>
             {page.data.description ? <Lede className="docs-lede">{page.data.description}</Lede> : null}
           </header>
