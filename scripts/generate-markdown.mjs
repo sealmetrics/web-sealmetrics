@@ -127,6 +127,19 @@ function stripSkipped(html) {
 
 /* -------------------------------------------------- html → markdown (inline) */
 
+/**
+ * Angle brackets that are text — inside inline code, or escaped in prose
+ * (`&lt;head&gt;`) — travel as private-use characters until the twin is
+ * finished. `<code>&lt;script&gt;</code>` decodes to `<script>`, and
+ * every later pass that strips tags (this function's own, the caller's, and
+ * the final `inline()` over the whole document) would take it for markup: the
+ * tracker installation twin read "a single `` tag … placed in your page's ``".
+ * `restoreCode()` puts them back once, at the root of `toMarkdown()`.
+ */
+const LT = "\uE000";
+const GT = "\uE001";
+const restoreCode = (s) => s.replace(/\uE000/g, "<").replace(/\uE001/g, ">");
+
 function inline(html) {
   let s = html;
   s = s.replace(/<br\s*\/?>/gi, "  \n");
@@ -139,7 +152,7 @@ function inline(html) {
     return inner ? `*${inner}*` : "";
   });
   s = s.replace(/<code\b[^>]*>([\s\S]*?)<\/code>/gi, (_, t) => {
-    const inner = textOf(t);
+    const inner = textOf(t).replace(/</g, LT).replace(/>/g, GT);
     return inner ? `\`${inner}\`` : "";
   });
   s = s.replace(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi, (_, a, t) => {
@@ -151,6 +164,9 @@ function inline(html) {
     return `[${label}](${href})`;
   });
   s = s.replace(/<[^>]+>/g, "");
+  // An escaped bracket in the HTML is text ("paste it before &lt;/head&gt;"),
+  // never markup: keep it out of the later tag-stripping passes too.
+  s = s.replace(/&lt;|&#0*60;|&#x0*3c;/gi, LT).replace(/&gt;|&#0*62;|&#x0*3e;/gi, GT);
   return decodeEntities(s).replace(/[ \t]+/g, " ");
 }
 
@@ -388,7 +404,7 @@ function toMarkdown(html, outerBlocks = null) {
   }
   // Anything still unresolved was not alone on its line; substitute plainly.
   restored = restored.replace(/@@BLOCK(\d+)@@/g, (_, n) => blocks[Number(n)] ?? "");
-  return restored.replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n");
+  return restoreCode(restored).replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n");
 }
 
 /* --------------------------------------------------------------- extraction */
