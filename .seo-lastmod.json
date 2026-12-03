@@ -108,8 +108,8 @@
     "date": "2026-10-08"
   },
   "/blog/": {
-    "hash": "375f92f3c695b9e3",
-    "date": "2026-09-21"
+    "hash": "521fd08b1766702f",
+    "date": "2026-12-03"
   },
   "/growth/": {
     "hash": "2a911d7691a739d1",
@@ -296,8 +296,8 @@
     "date": "2026-10-08"
   },
   "/es/blog/": {
-    "hash": "212ac7a0e37ab789",
-    "date": "2026-09-21"
+    "hash": "cd7c5198a4897765",
+    "date": "2026-12-03"
   },
   "/es/case-studies/": {
     "hash": "88ddedafd810a690",
@@ -2697,6 +2697,50 @@
   },
   "/docs/web-analytics-prompts/traffic-quality/": {
     "hash": "e4c298adc533b04d",
+    "date": "2026-12-03"
+  },
+  "/blog/cookie-banner-ghosting-data-loss/": {
+    "hash": "598f9d78c8b52a63",
+    "date": "2026-12-03"
+  },
+  "/blog/cookieless-analytics-guide/": {
+    "hash": "bc6394a11ed5ef8d",
+    "date": "2026-12-03"
+  },
+  "/blog/cookieless-analytics-vs-cookie-based/": {
+    "hash": "c885e83b4f0cfd44",
+    "date": "2026-12-03"
+  },
+  "/blog/cookieless-tracking-technical-deep-dive/": {
+    "hash": "6d09d4940dd9bc17",
+    "date": "2026-12-03"
+  },
+  "/blog/eu-digital-omnibus-regulation-cookie-consent-changes/": {
+    "hash": "649395d5e09fbb50",
+    "date": "2026-12-03"
+  },
+  "/blog/gdpr-compliant-analytics-framework/": {
+    "hash": "80537e3e0b5787d8",
+    "date": "2026-12-03"
+  },
+  "/blog/google-analytics-vs-sealmetrics/": {
+    "hash": "082b97203b0f5a53",
+    "date": "2026-12-03"
+  },
+  "/blog/long-term-analytics-data-retention/": {
+    "hash": "4e0837aa1c0623b2",
+    "date": "2026-12-03"
+  },
+  "/blog/privacy-first-analytics-2025/": {
+    "hash": "75651d83765aef29",
+    "date": "2026-12-03"
+  },
+  "/blog/seal-ai-private-launch/": {
+    "hash": "95e94c9062a6c2aa",
+    "date": "2026-12-03"
+  },
+  "/blog/sealmetrics-vs-plausible/": {
+    "hash": "4432be0c661cc4fd",
     "date": "2026-12-03"
   }
 }
