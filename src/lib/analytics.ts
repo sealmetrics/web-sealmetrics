@@ -1,8 +1,9 @@
 // Sealmetrics — cookieless, consentless analytics. Replaces Google Tag Manager.
 //
-// The site is TRIPLE-TAGGED: every pageview and event is sent to the preprod
-// account (`pixel-pre`, kept as-is), the second preprod host (`pixel-pre2`) and
-// the production one (`t.sealmetrics.com`). All trackers are loaded ONCE per document in fully manual mode
+// The site is DUAL-TAGGED: every pageview and event is sent to the preprod host
+// (`pixel-pre2`) and the production one (`t.sealmetrics.com`). The first preprod
+// host (`pixel-pre`) was dropped on 3 Dec 2026 (Rafa). All trackers are loaded
+// ONCE per document in fully manual mode
 // (`auto=0&spa=0`) and every hit is fired by us — see `dispatch()` below.
 //
 // Do NOT go back to re-injecting a script per route change. Removing the
@@ -23,15 +24,10 @@
 // Hosts are module-level string consts on purpose: `scripts/audit-csp.mjs`
 // resolves them from source to lint the drafted CSP. Inlining them into the
 // array below would make the origins invisible to that gate.
-const PIXEL_HOST_PRE = "https://pixel-pre.sealmetrics.com";
 const PIXEL_HOST_PRE2 = "https://pixel-pre2.sealmetrics.com";
 const PIXEL_HOST_PROD = "https://t.sealmetrics.com";
 
-// Preprod — the original tag for the marketing site (by design, not a bug).
-export const SEALMETRICS_ID =
-  process.env.NEXT_PUBLIC_SEALMETRICS_ID ?? "sealmetrics2";
-
-// Second preprod host. Same account id as `pixel-pre` unless overridden.
+// Preprod host (by design, not a bug).
 export const SEALMETRICS_ID_PRE2 =
   process.env.NEXT_PUBLIC_SEALMETRICS_ID_PRE2 ?? "sealmetrics2";
 
@@ -47,7 +43,6 @@ export interface PixelTarget {
 }
 
 export const SEALMETRICS_PIXELS: readonly PixelTarget[] = [
-  { label: "pre", host: PIXEL_HOST_PRE, id: SEALMETRICS_ID },
   { label: "pre2", host: PIXEL_HOST_PRE2, id: SEALMETRICS_ID_PRE2 },
   { label: "prod", host: PIXEL_HOST_PROD, id: SEALMETRICS_ID_PROD },
 ];
@@ -131,15 +126,11 @@ function loadPixels(): void {
   if (pixelsRequested) return;
   pixelsRequested = true;
 
-  const pre = newScript(0);
-  pre.src = `${PIXEL_HOST_PRE}/t.js?${query(SEALMETRICS_ID)}`;
-  document.head.appendChild(pre);
-
-  const pre2 = newScript(1);
+  const pre2 = newScript(0);
   pre2.src = `${PIXEL_HOST_PRE2}/t.js?${query(SEALMETRICS_ID_PRE2)}`;
   document.head.appendChild(pre2);
 
-  const prod = newScript(2);
+  const prod = newScript(1);
   prod.src = `${PIXEL_HOST_PROD}/t.js?${query(SEALMETRICS_ID_PROD)}`;
   document.head.appendChild(prod);
 }
