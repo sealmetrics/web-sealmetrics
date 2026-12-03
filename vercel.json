@@ -7,17 +7,6 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/api-reference/",
-      "has": [
-        {
-          "type": "host",
-          "value": "docs.sealmetrics.com"
-        }
-      ],
-      "destination": "https://sealmetrics.com/docs/api/",
-      "statusCode": 301
-    },
-    {
       "source": "/api/accounts/",
       "has": [
         {
@@ -425,17 +414,6 @@
       "statusCode": 301
     },
     {
-      "source": "/compliance/subprocessors/",
-      "has": [
-        {
-          "type": "host",
-          "value": "docs.sealmetrics.com"
-        }
-      ],
-      "destination": "https://sealmetrics.com/dpa/",
-      "statusCode": 301
-    },
-    {
       "source": "/docs-raw/blog/2025-12-06-eu-omnibus-regulation.txt",
       "has": [
         {
@@ -675,17 +653,6 @@
         }
       ],
       "destination": "https://sealmetrics.com/docs/",
-      "statusCode": 301
-    },
-    {
-      "source": "/docs/compliance/subprocessors/",
-      "has": [
-        {
-          "type": "host",
-          "value": "docs.sealmetrics.com"
-        }
-      ],
-      "destination": "https://sealmetrics.com/dpa/",
       "statusCode": 301
     },
     {
@@ -1038,6 +1005,17 @@
         }
       ],
       "destination": "https://sealmetrics.com/docs/reports/insights/gtm-msr-appspot-and-tag-blocking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/knowledge-manifest.json",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/knowledge-manifest.json",
       "statusCode": 301
     },
     {
@@ -1500,6 +1478,28 @@
         }
       ],
       "destination": "https://sealmetrics.com/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api-reference/:path*/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api-reference/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/",
       "statusCode": 301
     },
     {
