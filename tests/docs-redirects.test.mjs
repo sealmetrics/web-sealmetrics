@@ -183,18 +183,31 @@ const BLOG_POSTS = [
 const isMachine = (url) => /\.(md|txt|json)$/.test(new URL(url).pathname) && !new URL(url).pathname.startsWith("/blog/");
 const isBlogPost = (url) => BLOG_POSTS.some((s) => new URL(url).pathname.startsWith(`/blog/${s}`));
 
-test("every destination exists in the build", { skip: haveBuild ? false : "no build in out/" }, (t) => {
+const NOINDEX = /<meta name="robots" content="[^"]*noindex/;
+// A redirect stub (the site's redirects are meta-refresh pages) would be a second hop.
+const REFRESH = /<meta http-equiv="refresh"/i;
+
+test("every destination exists in the build, is indexable and is not a redirect", { skip: haveBuild ? false : "no build in out/" }, (t) => {
   const blogLanded = BLOG_POSTS.some((s) => existsSync(path.join(OUT, "blog", s, "index.html")));
   const machineLanded = existsSync(path.join(OUT, "docs", "llms.txt"));
-  const missing = [];
+  // While the docs are still the noindex pilot, their indexability cannot be judged yet.
+  const docsIndexable = !NOINDEX.test(readFileSync(path.join(OUT, "docs", "index.html"), "utf8"));
+  const problems = [];
   let skipped = 0;
   for (const url of new Set(rows.map((r) => r.newUrl))) {
     if (isBlogPost(url) && !blogLanded) { skipped += 1; continue; }
     if (isMachine(url) && !machineLanded) { skipped += 1; continue; }
-    if (!existsSync(outFile(url))) missing.push(url);
+    const file = outFile(url);
+    if (!existsSync(file)) { problems.push(`missing: ${url}`); continue; }
+    if (!file.endsWith(".html")) continue;
+    const html = readFileSync(file, "utf8");
+    if (REFRESH.test(html)) problems.push(`redirect stub: ${url}`);
+    const isDocs = new URL(url).pathname.startsWith("/docs/");
+    if (NOINDEX.test(html) && (docsIndexable || !isDocs)) problems.push(`noindex: ${url}`);
   }
   if (!blogLanded) t.diagnostic("docs blog posts not in this build yet: their destinations are not checked");
   if (!machineLanded) t.diagnostic("out/docs/llms.txt not in this build yet: .md, docs-raw and llms destinations are not checked");
+  if (!docsIndexable) t.diagnostic("docs pages are still noindex in this build: their indexability is not checked");
   if (skipped) t.diagnostic(`${skipped} destination(s) not checked`);
-  assert.deepEqual(missing, [], `${missing.length} destination(s) missing from out/`);
+  assert.deepEqual(problems, [], `${problems.length} destination problem(s)`);
 });

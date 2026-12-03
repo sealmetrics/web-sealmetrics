@@ -436,6 +436,17 @@
       "statusCode": 301
     },
     {
+      "source": "/compliance/subprocessors/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/dpa/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/blog/2025-12-06-eu-omnibus-regulation.txt",
       "has": [
         {
@@ -675,6 +686,17 @@
         }
       ],
       "destination": "https://sealmetrics.com/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/compliance/subprocessors/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/dpa/",
       "statusCode": 301
     },
     {
@@ -1147,7 +1169,7 @@
           "value": "docs.sealmetrics.com"
         }
       ],
-      "destination": "https://sealmetrics.com/partners/",
+      "destination": "https://sealmetrics.com/for/agencies/",
       "statusCode": 301
     },
     {
@@ -1224,7 +1246,7 @@
           "value": "docs.sealmetrics.com"
         }
       ],
-      "destination": "https://sealmetrics.com/docs/integrations/ecommerce/bigcommerce/",
+      "destination": "https://sealmetrics.com/docs/integrations/",
       "statusCode": 301
     },
     {

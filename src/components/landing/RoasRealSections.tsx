@@ -363,7 +363,7 @@ const PBD = [
 const COMPLIANCE_LINKS = [
   { label: "Autoevaluación CNIL", href: "/docs/compliance/cnil-self-assessment/" },
   { label: "UK PECR", href: "/docs/compliance/uk-pecr-self-assessment/" },
-  { label: "Subencargados", href: "/docs/compliance/subprocessors/" },
+  { label: "Subencargados", href: "/dpa/" },
   { label: "Derechos del interesado", href: "/docs/compliance/data-subject-rights/" },
 ];
 

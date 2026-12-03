@@ -192,7 +192,7 @@ https://docs.sealmetrics.com/implementation/tracker/migration-from-v1,https://se
 https://docs.sealmetrics.com/tags/users,https://sealmetrics.com/docs/,taxonomy
 https://docs.sealmetrics.com/web-analytics-prompts/executive-reporting,https://sealmetrics.com/docs/web-analytics-prompts/executive-reporting/,page
 https://docs.sealmetrics.com/legal/omnibus/data-intermediation/,https://sealmetrics.com/docs/compliance/omnibus/data-intermediation/,alias
-https://docs.sealmetrics.com/plugins-and-modules/bigcommerce/,https://sealmetrics.com/docs/integrations/ecommerce/bigcommerce/,unknown
+https://docs.sealmetrics.com/plugins-and-modules/bigcommerce/,https://sealmetrics.com/docs/integrations/,unknown
 https://docs.sealmetrics.com/api/exports/,https://sealmetrics.com/docs/api/exports/,page
 https://docs.sealmetrics.com/plugins-and-modules/docusaurus/,https://sealmetrics.com/docs/integrations/,unknown
 https://docs.sealmetrics.com/tags/bounce-rate,https://sealmetrics.com/docs/,taxonomy
@@ -237,7 +237,7 @@ https://docs.sealmetrics.com/implementation/content-site-structure/content-group
 https://docs.sealmetrics.com/implementation/tracking-methods/how-to-track-react/,https://sealmetrics.com/docs/implementation/tracking-methods/how-to-track-react/,page
 https://docs.sealmetrics.com/lens/anomaly-detection,https://sealmetrics.com/docs/lens/anomaly-detection/,page
 https://docs.sealmetrics.com/platform/settings/advanced/audit-log,https://sealmetrics.com/docs/platform/settings/advanced/audit-log/,page
-https://docs.sealmetrics.com/plugins-and-modules/bigcommerce,https://sealmetrics.com/docs/integrations/ecommerce/bigcommerce/,unknown
+https://docs.sealmetrics.com/plugins-and-modules/bigcommerce,https://sealmetrics.com/docs/integrations/,unknown
 https://docs.sealmetrics.com/product/features/,https://sealmetrics.com/docs/getting-started/features/,alias
 https://docs.sealmetrics.com/reports/date-range,https://sealmetrics.com/docs/reports/date-range/,page
 https://docs.sealmetrics.com/tags/shopify,https://sealmetrics.com/docs/,taxonomy
@@ -263,7 +263,7 @@ https://docs.sealmetrics.com/tags/plans,https://sealmetrics.com/docs/,taxonomy
 https://docs.sealmetrics.com/web-analytics-prompts/ecommerce,https://sealmetrics.com/docs/web-analytics-prompts/ecommerce/,page
 https://docs.sealmetrics.com/api/2fa,https://sealmetrics.com/docs/api/2fa/,page
 https://docs.sealmetrics.com/api/authentication/,https://sealmetrics.com/docs/api/authentication/,page
-https://docs.sealmetrics.com/compliance/subprocessors,https://sealmetrics.com/docs/compliance/subprocessors/,page
+https://docs.sealmetrics.com/compliance/subprocessors,https://sealmetrics.com/dpa/,page
 https://docs.sealmetrics.com/guides/tracker-performance-adobe-analytics,https://sealmetrics.com/docs/guides/tracker-performance-adobe-analytics/,page
 https://docs.sealmetrics.com/security-privacy/data-location,https://sealmetrics.com/docs/security-privacy/data-location/,page
 https://docs.sealmetrics.com/security-privacy/privacy-by-design/,https://sealmetrics.com/docs/security-privacy/privacy-by-design/,page
@@ -695,7 +695,7 @@ https://docs.sealmetrics.com/lens/anomaly-detection/rule-types,https://sealmetri
 https://docs.sealmetrics.com/metrics-insights/direct-traffic/,https://sealmetrics.com/docs/reports/insights/direct-traffic/,alias
 https://docs.sealmetrics.com/platform/account-setup/how-to-add-new-account,https://sealmetrics.com/docs/platform/account-setup/how-to-add-new-account/,page
 https://docs.sealmetrics.com/platform/account-setup/how-to-add-new-account/,https://sealmetrics.com/docs/platform/account-setup/how-to-add-new-account/,page
-https://docs.sealmetrics.com/platform/affiliates-and-partners/how-to-share-your-affiliate-link/,https://sealmetrics.com/partners/,unknown
+https://docs.sealmetrics.com/platform/affiliates-and-partners/how-to-share-your-affiliate-link/,https://sealmetrics.com/for/agencies/,unknown
 https://docs.sealmetrics.com/platform/settings/account/general/,https://sealmetrics.com/docs/platform/settings/account/general/,page
 https://docs.sealmetrics.com/platform/user-management/roles-management/,https://sealmetrics.com/docs/platform/user-management/roles-management/,page
 https://docs.sealmetrics.com/privacy-and-consentless/country-determination-timezone,https://sealmetrics.com/docs/security-privacy/country-detection/,unknown
@@ -1654,7 +1654,7 @@ https://docs.sealmetrics.com/docs/compliance/gpc-dnt-signals/,https://sealmetric
 https://docs.sealmetrics.com/docs-raw/docs/compliance/analytics-cookies-exemption.txt,https://sealmetrics.com/docs-raw/compliance/analytics-cookies-exemption.txt,mcp-compat
 https://docs.sealmetrics.com/docs/compliance/analytics-cookies-exemption/,https://sealmetrics.com/docs/compliance/analytics-cookies-exemption/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/compliance/subprocessors.txt,https://sealmetrics.com/docs-raw/compliance/subprocessors.txt,mcp-compat
-https://docs.sealmetrics.com/docs/compliance/subprocessors/,https://sealmetrics.com/docs/compliance/subprocessors/,mcp-compat
+https://docs.sealmetrics.com/docs/compliance/subprocessors/,https://sealmetrics.com/dpa/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/compliance/omnibus/impact-analytics.txt,https://sealmetrics.com/docs-raw/compliance/omnibus/impact-analytics.txt,mcp-compat
 https://docs.sealmetrics.com/docs/compliance/omnibus/impact-analytics/,https://sealmetrics.com/docs/compliance/omnibus/impact-analytics/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/compliance/omnibus/index.txt,https://sealmetrics.com/docs-raw/compliance/omnibus/index.txt,mcp-compat
@@ -1717,8 +1717,6 @@ https://docs.sealmetrics.com/docs-raw/docs/integrations/ecommerce/magento.txt,ht
 https://docs.sealmetrics.com/docs/integrations/ecommerce/magento/,https://sealmetrics.com/docs/integrations/ecommerce/magento/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/integrations/ecommerce/opencart.txt,https://sealmetrics.com/docs-raw/integrations/ecommerce/opencart.txt,mcp-compat
 https://docs.sealmetrics.com/docs/integrations/ecommerce/opencart/,https://sealmetrics.com/docs/integrations/ecommerce/opencart/,mcp-compat
-https://docs.sealmetrics.com/docs-raw/docs/integrations/ecommerce/bigcommerce.txt,https://sealmetrics.com/docs-raw/integrations/ecommerce/bigcommerce.txt,mcp-compat
-https://docs.sealmetrics.com/docs/integrations/ecommerce/bigcommerce/,https://sealmetrics.com/docs/integrations/ecommerce/bigcommerce/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/integrations/website-builders/squarespace.txt,https://sealmetrics.com/docs-raw/integrations/website-builders/squarespace.txt,mcp-compat
 https://docs.sealmetrics.com/docs/integrations/website-builders/squarespace/,https://sealmetrics.com/docs/integrations/website-builders/squarespace/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/integrations/website-builders/wix.txt,https://sealmetrics.com/docs-raw/integrations/website-builders/wix.txt,mcp-compat
