@@ -7,6 +7,1667 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/api-reference/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/accounts/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/sites/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/appendix/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/appendix/understanding-rate-limits/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/rate-limits/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/authentication/api-authentication/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/authentication/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/authentication/how-to-obtain-api-token/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/authentication/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/authentication/login-endpoint/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/authentication/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/core-api-endpoints/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/core-api-endpoints/account-endpoints/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/core-api-endpoints/api-endpoints/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/core-api-endpoints/funnel-endpoint/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/core-api-endpoints/pages-endpoint/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/core-api-endpoints/roas-evolution-endpoint/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/core-api-endpoints/set-click-endpoint/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/endpoints/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/event-tracking/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/api-reference/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/event-tracking/conversions-endpoint/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/conversions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/event-tracking/microconversions-endpoint/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/microconversions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/implementation-guide/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/implementation-guide/implementation-guides/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/introduction/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/introduction/introduction-sealmetrics-api/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/openapi-reference/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/overview/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/billing/plans/pro/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/billing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/billing/plans/starter/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/billing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookie-banner-ghosting-data-loss/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/cookie-banner-ghosting-data-loss/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookieless-analytics-guide/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/cookieless-analytics-guide/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookieless-analytics-vs-cookie-based/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/cookieless-analytics-vs-cookie-based/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookieless-tracking-technical-deep-dive/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/cookieless-tracking-technical-deep-dive/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/eu-digital-omnibus-regulation-cookie-consent-changes/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/eu-digital-omnibus-regulation-cookie-consent-changes/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/gdpr-compliant-analytics-framework/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/gdpr-compliant-analytics-framework/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/google-analytics-vs-sealmetrics/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/google-analytics-vs-sealmetrics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/long-term-analytics-data-retention/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/long-term-analytics-data-retention/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/privacy-first-analytics-2025/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/privacy-first-analytics-2025/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/real-time-tracking-consent/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/real-time-tracking-consent/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/seal-ai-private-launch/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/seal-ai-private-launch/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sealmetrics-vs-plausible/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/sealmetrics-vs-plausible/",
+      "statusCode": 301
+    },
+    {
+      "source": "/compliance/compliance-overview/cnil-compliance/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/compliance/cnil-self-assessment/",
+      "statusCode": 301
+    },
+    {
+      "source": "/compliance/subprocessors/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/dpa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/blog/2025-12-06-eu-omnibus-regulation.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/eu-digital-omnibus-regulation-cookie-consent-changes.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/blog/long-term-analytics.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/long-term-analytics-data-retention.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/compliance/GDPR-and-ePrivacy/do-session-ids-require-consent.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/compliance/gdpr-and-eprivacy/do-session-ids-require-consent.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/compliance/GDPR-and-ePrivacy/index.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/compliance/gdpr-and-eprivacy/index.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/implementation/ecommerce-conversion-tracking/event-properties-guide.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/implementation/ecommerce-conversion-tracking/event-properties.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/01-revenue-leak.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/revenue-leak.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/02-conversion-optimization.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/conversion-optimization.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/03-traffic-quality.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/traffic-quality.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/04-attribution-channels.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/attribution-channels.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/05-geography.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/geography.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/06-spend-efficiency.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/spend-efficiency.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/07-alerts-monitoring.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/alerts-monitoring.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/08-executive-reporting.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/executive-reporting.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/09-hotels.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/hotels.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/10-ecommerce.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/ecommerce.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/11-product-properties.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/product-properties.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/12-forecasting.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/forecasting.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/13-google-ads.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/google-ads.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/14-meta-ads.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/meta-ads.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/15-search-console.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/search-console.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/16-cross-platform.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/web-analytics-prompts/cross-platform.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/compliance/subprocessors/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/dpa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/legal-compliance/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/compliance/compliance-overview/legal-faq/",
+      "statusCode": 301
+    },
+    {
+      "source": "/favicon.ico",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/favicon.ico",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/consentless-analytics/benefits-consentless-analytics/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/consentless-benefits/",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/consentless-analytics/how-consentless-tracking-works/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-consentless-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/event-tracking-and-custom-data/understanding-event-properties/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/custom-properties/event-properties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/privacy-first-tracking/1st-party-tracker/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/first-party/",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/privacy-first-tracking/if-no-userid-how-attribution-works/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/attribution-without-userid/",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/privacy-first-tracking/privacy-by-design-principles/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/privacy-by-design/",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/privacy-first-tracking/super-privacy-mode-and-isolated-hits/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-consentless-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/privacy-first-tracking/what-we-track-vs-what-we-dont/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/what-we-track/",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/privacy-first-tracking/why-sealmetrics-not-blocked-by-adblockers/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/adblocker-bypass/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/first-party-tracker/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/first-party/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/first-steps-with-sealmetrics/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/getting-started/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/how-sealmetrics-works/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/getting-started/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/how-superprivacy-tracking-works/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-consentless-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/how-to-measure-conversions/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/getting-started/measure-conversions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/reports/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/reports/definitions/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/reports/sales-funnel/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/funnel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/setting-up-trackers/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/installation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/why-sealmetrics-measures-without-consent/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/why-no-consent/",
+      "statusCode": 301
+    },
+    {
+      "source": "/getting-started/quick-journey/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/getting-started/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/getting-started/reports/definitions/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/implementation/content-grouping/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/content-site-structure/content-grouping/",
+      "statusCode": 301
+    },
+    {
+      "source": "/implementation/ecommerce-conversion-tracking/conversion-funnel-tracking/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/funnel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/implementation/event-tracking/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/custom-properties/event-properties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/implementation/tracker/setup/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/installation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/implementation/tracking-methods/how-to-track-spa-sites/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/spa-support/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.md",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/api-validator/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/integrations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/google-search-console/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/web-analytics-prompts/search-console/",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/google-tag-manager/gtm-msr-appspot-and-tag-blocking/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/insights/gtm-msr-appspot-and-tag-blocking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legacy/v1/api/introduction/introduction-sealmetrics-api/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legacy/v1/platform-internals/event-vs-pageview-processing/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legacy/v1/platform-internals/how-sealmetrics-stores-data/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/data-location/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legacy/v1/reports/dashboard/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/overview/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legacy/v1/reports/roas-evolution/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/evolution/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/gdpr-and-eprivacy.md",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/compliance/gdpr-and-eprivacy.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/gdpr-and-eprivacy/do-session-ids-require-consent.md",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/compliance/gdpr-and-eprivacy/do-session-ids-require-consent.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/GDPR-and-ePrivacy/do-session-ids-require-consent/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/compliance/gdpr-and-eprivacy/do-session-ids-require-consent/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/ai-assistant/question-limits/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/billing/seal-ai-private/",
+      "statusCode": 301
+    },
+    {
+      "source": "/openapi.yaml",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/openapi.json",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/affiliates-and-partners/how-to-share-your-affiliate-link/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/for/agencies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/internals/bot-traffic-filtering/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/bot-detection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/internals/data-accuracy-and-reconciliation/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/troubleshooting/erp-crm-database-discrepancy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/internals/event-vs-pageview-processing/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/internals/using-subdomain-differentiation/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/platform/account-setup/how-to-add-domains/",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/tracking-and-attribution-settings/global-vs-superprivacy-tracker/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-consentless-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/plugins-and-modules/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/integrations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/plugins-and-modules/bigcommerce/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/integrations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/plugins-and-modules/docusaurus/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/integrations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/plugins-and-modules/magento2/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/integrations/ecommerce/magento/",
+      "statusCode": 301
+    },
+    {
+      "source": "/plugins-and-modules/prestashop/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/integrations/ecommerce/prestashop/",
+      "statusCode": 301
+    },
+    {
+      "source": "/plugins-and-modules/webflow/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/integrations/website-builders/webflow/",
+      "statusCode": 301
+    },
+    {
+      "source": "/plugins-and-modules/woocommerce/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/integrations/ecommerce/woocommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/plugins-and-modules/wordpress/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/integrations/cms/wordpress/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-and-consentless/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-and-consentless/country-determination-timezone/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/country-detection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-and-consentless/faq/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/faq/privacy-security/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-and-consentless/key-benefits/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/consentless-benefits/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-and-consentless/what-is-consentless-analytics/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/consentless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/features/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/getting-started/features/",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/how-it-works/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/getting-started/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/integrations/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/integrations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/security-privacy/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reports/roas-evolution/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/evolution/",
+      "statusCode": 301
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/robots.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/search/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/first-party-tracking/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/first-party/",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/key-benefits/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/consentless-benefits/",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/overview/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/security-privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/tracker/setup/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/installation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/:path+",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/blog/:slug.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/:slug.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs-raw/:path+",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/:slug.md",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/:slug.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path+.md",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/:path+.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/:path+/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/:path*/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tags/:path*/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/:path*/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/:path+/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/compliance/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/metrics-insights/:path+/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/reports/insights/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tracker/:path+/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path+/",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "docs.sealmetrics.com"
+        }
+      ],
+      "destination": "https://sealmetrics.com/docs/:path+",
+      "statusCode": 301
+    },
+    {
       "source": "/free-analytics/",
       "destination": "/pricing/",
       "statusCode": 301

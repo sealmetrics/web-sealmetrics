@@ -34,7 +34,7 @@ import { V5Page } from "@/components/v5";
  *   referrer, reprocessing of user agents, no cross-site collection, hosting
  *   without transfer outside adequate protection; changing IP settings alone
  *   is not enough.
- * - docs.sealmetrics.com security-privacy/what-we-track: no cookies or device
+ * - sealmetrics.com/docs/security-privacy/what-we-track: no cookies or device
  *   storage; IP used in memory only, not persisted; session marker in memory
  *   ~2 hours; country from browser timezone; event rows purged after 1 day.
  * - The HttpOnly, server-set FPID cookie is described as a Set-Cookie response

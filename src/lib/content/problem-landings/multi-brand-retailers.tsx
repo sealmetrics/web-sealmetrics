@@ -9,7 +9,7 @@ import type { ProblemLandingContent } from "./types";
  * its own agency and its own channel taxonomy, so brand-against-brand numbers
  * measure consent rates and configuration as much as performance.
  *
- * Product facts from docs.sealmetrics.com (checked 15 Sep 2026):
+ * Product facts from sealmetrics.com/docs (checked 15 Sep 2026):
  * - one domain and its subdomains per site; separate domains are separate
  *   sites, with no cross-site tracking (faq, platform/account-setup)
  * - each site has its own timezone and currency (platform/organizations,

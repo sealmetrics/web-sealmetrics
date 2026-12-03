@@ -5,7 +5,7 @@ type Locale = "en" | "es";
 
 // Where the Agentic CTA points. The account is provisioned from the LLM, so
 // there is no register flow — we anchor to the on-page setup steps for now.
-// Swap to the docs URL (e.g. https://docs.sealmetrics.com/agentic) once it exists.
+// Swap to the docs URL (e.g. /docs/integrations/agentic-package/) once it exists.
 export const AGENTIC_SETUP_HREF = "#agentic-setup";
 
 const BAND_COPY = {

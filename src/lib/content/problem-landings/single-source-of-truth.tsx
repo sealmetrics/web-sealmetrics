@@ -5,7 +5,7 @@ import type { ProblemLandingContent } from "./types";
  * Problem C — "Marketing and finance have different numbers".
  *
  * Every figure on this page is already published on a named case study
- * (src/lib/content/case-studies.tsx) or in docs.sealmetrics.com. Nothing may be
+ * (src/lib/content/case-studies.tsx) or in sealmetrics.com/docs. Nothing may be
  * new here: this is the page a CFO forwards, and the first unsourced number is
  * the one that ends the conversation.
  *

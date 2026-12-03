@@ -9,7 +9,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
     ga360: {
       en: {
         competitor: "GA360",
-        techReportHref: "https://docs.sealmetrics.com/guides/tracker-performance-report",
+        techReportHref: "/docs/guides/tracker-performance-report/",
         hook: "GA360 is quote-based and scales with event volume — entry contracts around $50K/yr, mid-market typically $100–175K. Whatever you pay, the cookie and consent architecture is the same as free GA4.",
         eyebrow: "vs Google Analytics 360",
         h1: <>Enterprise data <em>without the six-figure invoice.</em></>,
@@ -110,7 +110,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
       },
       es: {
         competitor: "GA360",
-        techReportHref: "https://docs.sealmetrics.com/guides/tracker-performance-report",
+        techReportHref: "/docs/guides/tracker-performance-report/",
         hook: "GA360 va por presupuesto y escala con el volumen de eventos — contratos de entrada sobre 50.000$/año, mid-market normalmente 100–175K$. Pagues lo que pagues, la arquitectura de cookies y consentimiento es la de GA4 gratis.",
         eyebrow: "vs Google Analytics 360",
         h1: <>Datos enterprise <em>sin la factura de seis cifras.</em></>,
@@ -214,7 +214,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
     "adobe-analytics": {
       en: {
         competitor: "Adobe Analytics",
-        techReportHref: "https://docs.sealmetrics.com/guides/tracker-performance-adobe-analytics",
+        techReportHref: "/docs/guides/tracker-performance-adobe-analytics/",
         hook: "Adobe Analytics is powerful for enterprise reporting but requires specialists, enterprise contracts and the same consent-dependent data capture. In 2026, power tools working on incomplete data are a liability.",
         eyebrow: "vs Adobe Analytics",
         h1: <>Enterprise power. <em>Zero enterprise overhead.</em></>,
@@ -315,7 +315,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
       },
       es: {
         competitor: "Adobe Analytics",
-        techReportHref: "https://docs.sealmetrics.com/guides/tracker-performance-adobe-analytics",
+        techReportHref: "/docs/guides/tracker-performance-adobe-analytics/",
         hook: "Adobe Analytics es potente para reporting enterprise pero requiere especialistas, contratos enterprise y la misma captura de datos dependiente del consentimiento. En 2026, herramientas potentes sobre datos incompletos son una liability.",
         eyebrow: "vs Adobe Analytics",
         h1: <>Potencia enterprise. <em>Cero overhead enterprise.</em></>,
@@ -419,7 +419,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
     "piwik-pro": {
       en: {
         competitor: "Piwik PRO",
-        techReportHref: "https://docs.sealmetrics.com/guides/tracker-performance-report#matomo-and-piwik-pro",
+        techReportHref: "/docs/guides/tracker-performance-report/#matomo-and-piwik-pro",
         techReportLabel: "Read the full technical report (script weight, measured) →",
         hook: "Piwik PRO offers a configurable privacy spectrum: visitor cookies, a 30-minute session hash, or neither. Sealmetrics uses a fixed aggregate model with no persistent identifier, only a session hash re-keyed daily. The useful comparison is what each configuration can report.",
         eyebrow: "vs Piwik PRO",
@@ -511,7 +511,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
       },
       es: {
         competitor: "Piwik PRO",
-        techReportHref: "https://docs.sealmetrics.com/guides/tracker-performance-report#matomo-and-piwik-pro",
+        techReportHref: "/docs/guides/tracker-performance-report/#matomo-and-piwik-pro",
         techReportLabel: "Lee el informe técnico completo (peso del script, medido) →",
         hook: "Piwik PRO ofrece varias configuraciones de privacidad: cookies de visitante, un hash de sesión de 30 minutos o ninguno. Sealmetrics utiliza un modelo agregado fijo sin identificadores persistentes, solo un hash de sesión con clave que rota cada día. La comparación útil es qué puede reportar cada configuración.",
         eyebrow: "vs Piwik PRO",
@@ -605,7 +605,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
     matomo: {
       en: {
         competitor: "Matomo",
-        techReportHref: "https://docs.sealmetrics.com/guides/tracker-performance-report#matomo-and-piwik-pro",
+        techReportHref: "/docs/guides/tracker-performance-report/#matomo-and-piwik-pro",
         techReportLabel: "Read the full technical report (script weight, measured) →",
         hook: "Matomo is open-source, EU-friendly, and it can run banner-free in France under the CNIL criteria. Read what that configuration costs: UTM and campaign parameters stripped, eCommerce tracking recommended off, visit-level reports disabled — and it does not travel to Germany.",
         eyebrow: "vs Matomo",
@@ -731,7 +731,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
       },
       es: {
         competitor: "Matomo",
-        techReportHref: "https://docs.sealmetrics.com/guides/tracker-performance-report#matomo-and-piwik-pro",
+        techReportHref: "/docs/guides/tracker-performance-report/#matomo-and-piwik-pro",
         techReportLabel: "Lee el informe técnico completo (peso del script, medido) →",
         hook: "Matomo es open-source, amigable con UE, y puede funcionar sin banner en Francia bajo los criterios de la CNIL. Lee lo que cuesta esa configuración: parámetros UTM y de campaña eliminados, eCommerce recomendado off, informes a nivel de visita deshabilitados. Y no viaja a Alemania.",
         eyebrow: "vs Matomo",
@@ -855,7 +855,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
     "google-analytics": {
       en: {
         competitor: "Google Analytics",
-        techReportHref: "https://docs.sealmetrics.com/guides/tracker-performance-report",
+        techReportHref: "/docs/guides/tracker-performance-report/",
         hook: "Google Analytics remains the default, but the default does not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn't accept cookies. The honest alternative isn't 'another free tool' — it's complete data at enterprise reliability.",
         eyebrow: "Google Analytics alternatives",
         h1: <>Looking for a <em>GA alternative</em> that doesn't commoditize your data?</>,
@@ -945,7 +945,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
       },
       es: {
         competitor: "Google Analytics",
-        techReportHref: "https://docs.sealmetrics.com/guides/tracker-performance-report",
+        techReportHref: "/docs/guides/tracker-performance-report/",
         hook: "Google Analytics sigue siendo el default, pero el default no ve a quien rechaza el consentimiento: en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies. La alternativa honesta no es 'otra herramienta gratis' — es dato completo con fiabilidad enterprise.",
         eyebrow: "Alternativas a Google Analytics",
         h1: <>¿Buscando una <em>alternativa a GA</em> que no commoditice tus datos?</>,

@@ -461,7 +461,7 @@ export default function AiAnalyticsPage() {
             Prefer to run the server on your own machine, or need to pin a version? The local{" "}
             <code className="font-mono text-[13.5px]">npx</code> server takes an API key instead — the{" "}
             <a
-              href="https://docs.sealmetrics.com/integrations/mcp-server"
+              href="/docs/integrations/mcp-server/"
               className="text-brand no-underline border-b border-warm-200 hover:border-brand"
             >
               MCP server reference

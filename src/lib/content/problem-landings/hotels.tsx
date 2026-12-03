@@ -8,7 +8,7 @@ import type { ProblemLandingContent } from "./types";
  * problem, stated in its own words: direct bookings it cannot credit to a
  * channel. The page answers it along the booking path.
  *
- * Product facts from docs.sealmetrics.com (checked 14 Sep 2026):
+ * Product facts from sealmetrics.com/docs (checked 14 Sep 2026):
  * - passthrough referrers: API-managed, no dashboard screen; built-in list for
  *   major payment gateways; account-specific for booking engines; not inherited
  *   when a new brand, market or property gets its own account

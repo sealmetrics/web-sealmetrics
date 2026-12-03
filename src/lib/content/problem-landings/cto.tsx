@@ -4,7 +4,7 @@ import type { ProblemLandingContent } from "./types";
 /**
  * /for/cto — the role page for engineering and technical leadership.
  *
- * Facts from docs.sealmetrics.com (checked 15 Sep 2026):
+ * Facts from sealmetrics.com/docs (checked 15 Sep 2026):
  * - implementation/tracker/installation: one script tag with `defer`
  * - implementation/tracker/spa-support: History API routers tracked with no
  *   configuration; hash routers are not auto-detected; `?auto=0` suppresses only
@@ -188,7 +188,7 @@ export const ctoEn: ProblemLandingContent = {
     title: <>Four snippets<br /><em>cover most stacks.</em></>,
     body: (
       <>
-        Copied from docs.sealmetrics.com. Replace YOUR_ACCOUNT_ID with the site ID
+        Copied from sealmetrics.com/docs. Replace YOUR_ACCOUNT_ID with the site ID
         from the dashboard; the full reference is in the{" "}
         <Link className={link} href="/docs/mcp/">MCP reference</Link> and the tracker documentation.
       </>
@@ -392,7 +392,7 @@ export const ctoEs: ProblemLandingContent = {
     title: <>Cuatro fragmentos<br /><em>cubren casi cualquier stack.</em></>,
     body: (
       <>
-        Copiados de docs.sealmetrics.com. Sustituye YOUR_ACCOUNT_ID por el ID del
+        Copiados de sealmetrics.com/docs. Sustituye YOUR_ACCOUNT_ID por el ID del
         sitio que muestra el panel; la referencia completa está en la{" "}
         <Link className={link} href="/docs/mcp/">referencia del MCP</Link> y en la documentación del tracker.
       </>

@@ -12,7 +12,7 @@ import { ScopeToggle, RevealBar } from "./RoasRealInteractive";
 
 const AUDIT = "/es/audit";
 const PRICING = "/es/pricing";
-const DOCS_PERF = "https://docs.sealmetrics.com/guides/tracker-performance-three-way";
+const DOCS_PERF = "/docs/guides/tracker-performance-three-way/";
 
 function Eyebrow({ children }: { children: React.ReactNode }) {
   return <span className="eyebrow mb-5">{children}</span>;
@@ -361,10 +361,10 @@ const PBD = [
 ];
 
 const COMPLIANCE_LINKS = [
-  { label: "Autoevaluación CNIL", href: "https://docs.sealmetrics.com/compliance/cnil-self-assessment" },
-  { label: "UK PECR", href: "https://docs.sealmetrics.com/compliance/uk-pecr-self-assessment" },
-  { label: "Subencargados", href: "https://docs.sealmetrics.com/compliance/subprocessors" },
-  { label: "Derechos del interesado", href: "https://docs.sealmetrics.com/compliance/data-subject-rights" },
+  { label: "Autoevaluación CNIL", href: "/docs/compliance/cnil-self-assessment/" },
+  { label: "UK PECR", href: "/docs/compliance/uk-pecr-self-assessment/" },
+  { label: "Subencargados", href: "/dpa/" },
+  { label: "Derechos del interesado", href: "/docs/compliance/data-subject-rights/" },
 ];
 
 export function PrivacyByDesign() {

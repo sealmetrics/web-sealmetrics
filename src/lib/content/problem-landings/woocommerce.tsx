@@ -4,7 +4,7 @@ import type { ProblemLandingContent } from "./types";
 /**
  * /platforms/woocommerce — Phase 3 of CONTENT-PLAN-PROBLEM-POSITIONING.md.
  *
- * Integration facts come from docs.sealmetrics.com/integrations/ecommerce/woocommerce
+ * Integration facts come from sealmetrics.com/docs/integrations/ecommerce/woocommerce
  * (checked 14 Sep 2026). Several statements on the old page had no support there
  * and are gone:
  * - the plugin is downloaded from the Sealmetrics dashboard, not "GitHub releases"

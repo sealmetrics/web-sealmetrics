@@ -552,12 +552,12 @@ export default function Page() {
               Figures in this article come from Sealmetrics published material: the product and
               customer figures from sealmetrics.com, the tool inventory and authentication model from{" "}
               <a
-                href="https://docs.sealmetrics.com"
+                href="/docs/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
-                docs.sealmetrics.com
+                sealmetrics.com/docs
               </a>
               , and the architectural rationale from{" "}
               <Link

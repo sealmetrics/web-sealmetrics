@@ -537,7 +537,7 @@ export default function PublicLlmBenchmarksVsYourUseCasePageEs() {
               de alojamiento soberano en la UE que dio forma a la lista corta,
               está documentada en nuestro{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/model-selection"
+                href="/docs/lens/seal-ai/model-selection/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 informe de selección de modelo

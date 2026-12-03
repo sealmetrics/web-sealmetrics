@@ -12,7 +12,7 @@ import type { ProblemLandingContent } from "./types";
  * first-party reduces blocker loss rather than removing it, and that nothing
  * here is a reader profile.
  *
- * Product facts from docs.sealmetrics.com (checked 15 Sep 2026):
+ * Product facts from sealmetrics.com/docs (checked 15 Sep 2026):
  * - tracker/first-party: tracker served from a subdomain of the customer's own
  *   domain; Settings → Pixels shows the subdomain; A record in DNS; the team
  *   completes the server side after an email; replace the t.sealmetrics.com

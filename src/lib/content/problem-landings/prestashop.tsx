@@ -4,7 +4,7 @@ import type { ProblemLandingContent } from "./types";
 /**
  * /platforms/prestashop — Phase 5 of CONTENT-PLAN-PROBLEM-POSITIONING.md (new page).
  *
- * Integration facts come from docs.sealmetrics.com/integrations/ecommerce/prestashop
+ * Integration facts come from sealmetrics.com/docs/integrations/ecommerce/prestashop
  * (checked 15 Sep 2026):
  * - Requirements: PrestaShop 1.7.0+ or 8.x, PHP 7.2+
  * - Installation: sealmetrics-prestashop.zip downloaded from the dashboard under

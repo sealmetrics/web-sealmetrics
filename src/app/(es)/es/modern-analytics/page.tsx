@@ -362,7 +362,7 @@ export default function ModernAnalyticsPageEs() {
                 Pruébalo gratis →
               </Link>
               <Link
-                href="https://docs.sealmetrics.com/web-analytics-prompts"
+                href="/docs/web-analytics-prompts/"
                 className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill border border-v5-line-light-2 px-6 text-[15px] font-medium text-v5-ink no-underline transition hover:bg-v5-paper-white"
               >
                 Ver 130+ prompts →
