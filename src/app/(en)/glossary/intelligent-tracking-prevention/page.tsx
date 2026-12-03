@@ -8,6 +8,7 @@ import { definedTermSchema, breadcrumbSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "ITP Tracker: Safari Intelligent Tracking Prevention",
@@ -39,18 +40,18 @@ export const metadata: Metadata = {
 
 export default function ITPPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Intelligent Tracking Prevention" }]} />
       <JsonLd data={definedTermSchema({ name: "Intelligent Tracking Prevention", description: "Apple Safari's privacy feature that limits cookie lifespan and cross-site tracking.", url: "/glossary/intelligent-tracking-prevention", related: [{ name: "Cookieless Analytics", url: "/glossary/cookieless-analytics" }, { name: "First-Party Data Collection", url: "/glossary/first-party-data-collection" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }, { name: "Ad Blocker Impact on Analytics", url: "/glossary/ad-blocker-analytics-impact" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Intelligent Tracking Prevention", url: "/glossary/intelligent-tracking-prevention" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Intelligent Tracking Prevention (ITP)</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Apple Safari&rsquo;s privacy feature that limits cookie lifespan and blocks cross-site tracking. ITP reduces first-party cookie life to 7 days (or 24 hours when set via JavaScript with tracking query parameters) and blocks all third-party cookies.
             </p>
@@ -82,6 +83,6 @@ export default function ITPPage() {
         </div >
       </div >
     </article>
-    </>
+    </V5Page>
   );
 }

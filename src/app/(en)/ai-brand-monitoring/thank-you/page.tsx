@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
 import "@/components/v4/brand-monitoring-signal.css";
+import { V5Page } from "@/components/v5";
 
 const title = "Your brand report is on its way — Sealmetrics";
 const description =
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
 
 export default function BrandReportThankYouPage() {
   return (
-    <>
+    <V5Page>
       <JsonLd
         data={breadcrumbSchema([
           { name: "AI brand monitoring", url: "/ai-brand-monitoring" },
@@ -46,6 +47,6 @@ export default function BrandReportThankYouPage() {
         ])}
       />
       <BrandReportThankYou locale="en" />
-    </>
+    </V5Page>
   );
 }

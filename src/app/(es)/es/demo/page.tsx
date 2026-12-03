@@ -7,6 +7,7 @@ import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { DemoFormEs } from "./DemoFormEs";
 import { ogImage } from "@/lib/seo/og";
 import { getCaseStudy } from "@/lib/content/case-studies";
+import { V5Page } from "@/components/v5";
 
 /**
  * Prueba social con nombre, en lugar de la cita anónima del "retailer europeo
@@ -46,7 +47,7 @@ export const metadata: Metadata = {
 
 export default function DemoPageEs() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Pide una demo" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Pide una demo", url: "/es/demo" }])} />
 
@@ -126,7 +127,7 @@ export default function DemoPageEs() {
                 lo primero que ofrece debe ser un calendario, no una espera. */}
             <div className="lg:sticky lg:top-24">
               <div className="p-6 bg-ink text-white rounded-xl">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-amber">
+                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-v5-acid">
                   Reserva directa
                 </span>
                 <h2
@@ -179,6 +180,6 @@ export default function DemoPageEs() {
           </div>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

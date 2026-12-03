@@ -209,10 +209,10 @@ function Dropdown({
   return (
     <div ref={ref} className="relative">
       {labelHref ? (
-        <span className="flex items-center gap-1 whitespace-nowrap text-[0.9rem] text-text-secondary">
+        <span className="flex items-center gap-1 whitespace-nowrap text-[0.9rem] text-v5-muted-dark">
           <Link
             href={labelHref}
-            className="no-underline text-text-secondary hover:text-text-primary transition-colors"
+            className="no-underline text-v5-muted-dark hover:text-white transition-colors"
           >
             {dropdown.label}
           </Link>
@@ -222,7 +222,7 @@ function Dropdown({
             aria-expanded={isOpen}
             aria-haspopup="true"
             aria-label={`${dropdown.label} menu`}
-            className="flex items-center cursor-pointer bg-transparent border-none p-0 text-text-secondary hover:text-text-primary transition-colors"
+            className="flex items-center cursor-pointer bg-transparent border-none p-0 text-v5-muted-dark hover:text-white transition-colors"
           >
             {chevron}
           </button>
@@ -233,7 +233,7 @@ function Dropdown({
           onClick={onToggle}
           aria-expanded={isOpen}
           aria-haspopup="true"
-          className="flex items-center gap-1 whitespace-nowrap text-[0.9rem] text-text-secondary hover:text-text-primary transition-colors cursor-pointer bg-transparent border-none p-0"
+          className="flex items-center gap-1 whitespace-nowrap text-[0.9rem] text-v5-muted-dark hover:text-white transition-colors cursor-pointer bg-transparent border-none p-0"
         >
           {dropdown.label}
           {chevron}
@@ -264,8 +264,8 @@ function Dropdown({
             role="menu"
             className={
               columns.length > 1
-                ? "bg-paper-white border border-signal-ink shadow-hard py-2 grid grid-flow-col auto-cols-[minmax(240px,1fr)] w-max max-w-[calc(100vw-32px)] divide-x divide-warm-100"
-                : "bg-paper-white border border-signal-ink shadow-hard py-2 min-w-[260px]"
+                ? "bg-v5-night-3 border border-v5-line-dark-2 rounded-v5-lg shadow-v5-window py-2 grid grid-flow-col auto-cols-[minmax(240px,1fr)] w-max max-w-[calc(100vw-32px)] divide-x divide-v5-line-dark"
+                : "bg-v5-night-3 border border-v5-line-dark-2 rounded-v5-lg shadow-v5-window py-2 min-w-[260px]"
             }
           >
             {columns.map((groups, ci) => (
@@ -273,10 +273,10 @@ function Dropdown({
                 {groups.map((group, gi) => (
                   <div key={gi}>
                     {gi > 0 && (
-                      <div className="my-1.5 mx-5 border-t border-warm-100" />
+                      <div className="my-1.5 mx-5 border-t border-v5-line-dark" />
                     )}
                     {group.title && (
-                      <span className="block px-5 pt-2 pb-1 text-[0.65rem] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+                      <span className="block px-5 pt-2 pb-1 text-[0.65rem] font-medium uppercase tracking-[0.08em] text-v5-muted-dark">
                         {group.title}
                       </span>
                     )}
@@ -286,12 +286,12 @@ function Dropdown({
                         href={item.href}
                         role="menuitem"
                         onClick={onClose}
-                        className="block px-5 py-2 no-underline hover:bg-warm-50 transition-colors"
+                        className="block px-5 py-2 no-underline hover:bg-v5-surface-2 transition-colors"
                       >
-                        <span className="block text-[0.85rem] font-medium text-text-primary leading-snug">
+                        <span className="block text-[0.85rem] font-medium text-v5-text-dark leading-snug">
                           {item.label}
                         </span>
-                        <span className="block text-[0.75rem] text-text-tertiary mt-0.5">
+                        <span className="block text-[0.75rem] text-v5-muted-dark mt-0.5">
                           {item.desc}
                         </span>
                       </Link>
@@ -332,11 +332,12 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
   }, []);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-paper/95 backdrop-blur-xl border-b border-hairline">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-[rgba(8,9,10,0.94)] backdrop-blur-xl backdrop-saturate-150 border-b border-v5-line-dark"
+      data-shell="v5">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 flex items-center justify-between h-[76px]">
         <Link href={localizedHref("/", locale)} className="flex items-center no-underline">
           <Picture
-            src="/logos/logo-sealmetrics.svg"
+            src="/logos/logo-sealmetrics-white.svg"
             alt="Sealmetrics"
             width={157}
             height={28}
@@ -377,7 +378,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
 
           <Link
             href={localizedHref("/pricing", locale)}
-            className="whitespace-nowrap text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+            className="whitespace-nowrap text-[0.9rem] text-v5-muted-dark no-underline hover:text-white transition-colors"
           >
             {t.pricing}
           </Link>
@@ -394,13 +395,13 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
               page hero and from the mobile menu. */}
           <a
             href="https://my.sealmetrics.com/register"
-            className="hidden xl:inline-flex items-center whitespace-nowrap min-h-[44px] px-4 py-2.5 text-[0.875rem] font-semibold text-signal-ink border border-signal-ink no-underline hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-hard transition-all"
+            className="hidden xl:inline-flex items-center whitespace-nowrap min-h-[40px] px-4 rounded-v5-pill text-[0.875rem] font-medium text-v5-text-dark border border-v5-line-dark-2 no-underline hover:border-white/40 transition-colors"
           >
             {t.startTrial}
           </a>
           <Link
             href={localizedHref("/demo", locale)}
-            className="inline-flex items-center whitespace-nowrap min-h-[44px] px-5 py-2.5 text-[0.875rem] font-semibold text-signal-ink bg-acid border border-signal-ink no-underline hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-hard transition-all"
+            className="inline-flex items-center whitespace-nowrap min-h-[40px] px-5 rounded-v5-pill text-[0.875rem] font-medium text-black bg-v5-acid shadow-v5-acid no-underline hover:-translate-y-px transition-transform"
           >
             {t.bookDemo}
           </Link>
@@ -411,7 +412,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
         <div className="lg:hidden flex items-center gap-1">
           <LanguageSwitcher locale={locale} />
           <button
-            className="p-2 inline-flex items-center justify-center min-w-[44px] min-h-[44px]"
+            className="p-2 inline-flex items-center justify-center min-w-[44px] min-h-[44px] text-v5-text-dark hover:text-white"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label={mobileOpen ? t.closeMenu : t.openMenu}
             aria-expanded={mobileOpen}
@@ -436,24 +437,24 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="lg:hidden bg-paper border-t border-hairline px-4 sm:px-6 py-6 max-h-[calc(100vh-76px)] overflow-y-auto">
+        <div className="lg:hidden bg-v5-night-2 border-t border-v5-line-dark px-4 sm:px-6 py-6 max-h-[calc(100vh-76px)] overflow-y-auto">
           <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
             {/* Product group — label links to the page itself, items are its pages */}
             <div className="py-2.5">
               <Link
                 href={localizedHref("/product", locale)}
-                className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-text-tertiary no-underline hover:text-text-primary"
+                className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-v5-muted-dark no-underline hover:text-white"
                 onClick={() => setMobileOpen(false)}
               >
                 {t.product} →
               </Link>
-              <div className="mt-2 flex flex-col gap-1 pl-3 border-l border-warm-100">
+              <div className="mt-2 flex flex-col gap-1 pl-3 border-l border-v5-line-dark">
                 {productDropdown.groups.map((group) =>
                   group.items.map((item) => (
                     <Link
                       key={item.href}
                       href={item.href}
-                      className="py-1.5 text-[0.9rem] text-text-secondary no-underline hover:text-text-primary"
+                      className="py-1.5 text-[0.9rem] text-v5-muted-dark no-underline hover:text-white"
                       onClick={() => setMobileOpen(false)}
                     >
                       {item.label}
@@ -467,18 +468,18 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
             <div className="py-2.5">
               <Link
                 href={localizedHref("/why-sealmetrics", locale)}
-                className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-text-tertiary no-underline hover:text-text-primary"
+                className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-v5-muted-dark no-underline hover:text-white"
                 onClick={() => setMobileOpen(false)}
               >
                 {t.why} →
               </Link>
-              <div className="mt-2 flex flex-col gap-1 pl-3 border-l border-warm-100">
+              <div className="mt-2 flex flex-col gap-1 pl-3 border-l border-v5-line-dark">
                 {whyDropdown.groups.map((group) =>
                   group.items.map((item) => (
                     <Link
                       key={item.href}
                       href={item.href}
-                      className="py-1.5 text-[0.9rem] text-text-secondary no-underline hover:text-text-primary"
+                      className="py-1.5 text-[0.9rem] text-v5-muted-dark no-underline hover:text-white"
                       onClick={() => setMobileOpen(false)}
                     >
                       {item.label}
@@ -490,15 +491,15 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
 
             {/* Solutions group */}
             <div className="py-2.5">
-              <span className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-text-tertiary">
+              <span className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-v5-muted-dark">
                 {t.solutions}
               </span>
-              <div className="mt-2 flex flex-col gap-1 pl-3 border-l border-warm-100">
+              <div className="mt-2 flex flex-col gap-1 pl-3 border-l border-v5-line-dark">
                 {/* Sixteen links read as one list without their group titles. */}
                 {solutionsDropdown.groups.map((group, gi) => (
                   <div key={gi} className="flex flex-col gap-1">
                     {group.title && (
-                      <span className="pt-2 text-[0.65rem] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+                      <span className="pt-2 text-[0.65rem] font-medium uppercase tracking-[0.08em] text-v5-muted-dark">
                         {group.title}
                       </span>
                     )}
@@ -506,7 +507,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
                       <Link
                         key={item.href}
                         href={item.href}
-                        className="py-1.5 text-[0.9rem] text-text-secondary no-underline hover:text-text-primary"
+                        className="py-1.5 text-[0.9rem] text-v5-muted-dark no-underline hover:text-white"
                         onClick={() => setMobileOpen(false)}
                       >
                         {item.label}
@@ -519,7 +520,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
 
             <Link
               href={localizedHref("/pricing", locale)}
-              className="py-2.5 text-text-secondary no-underline hover:text-text-primary"
+              className="py-2.5 text-v5-muted-dark no-underline hover:text-white"
               onClick={() => setMobileOpen(false)}
             >
               {t.pricing}
@@ -527,16 +528,16 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
 
             {/* Resources group */}
             <div className="py-2.5">
-              <span className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-text-tertiary">
+              <span className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-v5-muted-dark">
                 {t.resources}
               </span>
-              <div className="mt-2 flex flex-col gap-1 pl-3 border-l border-warm-100">
+              <div className="mt-2 flex flex-col gap-1 pl-3 border-l border-v5-line-dark">
                 {resourcesDropdown.groups.map((group) =>
                   group.items.map((item) => (
                     <Link
                       key={item.href}
                       href={item.href}
-                      className="py-1.5 text-[0.9rem] text-text-secondary no-underline hover:text-text-primary"
+                      className="py-1.5 text-[0.9rem] text-v5-muted-dark no-underline hover:text-white"
                       onClick={() => setMobileOpen(false)}
                     >
                       {item.label}
@@ -548,14 +549,14 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
 
             <Link
               href={localizedHref("/demo", locale)}
-              className="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 text-[0.875rem] font-semibold text-signal-ink bg-acid border border-signal-ink no-underline mt-3"
+              className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-v5-pill text-[0.875rem] font-medium text-black bg-v5-acid shadow-v5-acid no-underline mt-3"
               onClick={() => setMobileOpen(false)}
             >
               {t.bookDemo}
             </Link>
             <a
               href="https://my.sealmetrics.com/register"
-              className="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 text-[0.875rem] font-semibold text-signal-ink border border-signal-ink no-underline mt-2"
+              className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-v5-pill text-[0.875rem] font-medium text-v5-text-dark border border-v5-line-dark-2 no-underline mt-2"
               onClick={() => setMobileOpen(false)}
             >
               {t.startTrial}

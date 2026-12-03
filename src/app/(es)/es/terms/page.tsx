@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Términos del Servicio — Sealmetrics",
@@ -72,7 +73,7 @@ function Tbl({ rows }: { rows: string[][] }) {
 
 export default function TermsEsPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Términos del Servicio" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Términos del Servicio", url: "/es/terms" }], "es")} />
     <section className="pt-12 pb-28 bg-white">
@@ -800,6 +801,6 @@ export default function TermsEsPage() {
         </div>
       </div>
     </section>
-    </>
+    </V5Page>
   );
 }

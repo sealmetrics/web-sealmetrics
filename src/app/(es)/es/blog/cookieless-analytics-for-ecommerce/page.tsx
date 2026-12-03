@@ -9,6 +9,7 @@ import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const SLUG = "cookieless-analytics-for-ecommerce";
 const URL = `/es/blog/${SLUG}`;
@@ -87,7 +88,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
   const dates = postDates(SLUG, "es");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica sin cookies para eCommerce" }]} locale="es" />
       <JsonLd
         data={articleSchema({
@@ -103,7 +104,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -131,7 +132,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             Sealmetrics registró el 96% de los pedidos reales.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>El rechazo del consentimiento, los ad-blockers y las restricciones de Safari se suman. Cuánto se llevan depende de la tienda y del canal. Medido en la tienda Shopify de Incapto durante 48 días, GA4 no registró el 29% de las visitas ni el 45% de las páginas vistas.</li>
@@ -336,6 +337,6 @@ export default function CookielessAnalyticsForEcommercePageEs() {
           <FaqSection items={FAQ} locale="es" heading="Preguntas de los equipos de eCommerce" />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

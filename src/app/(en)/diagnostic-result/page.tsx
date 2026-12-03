@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { DiagnosticResultClient } from "./DiagnosticResultClient";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Diagnostic Results — Sealmetrics",
@@ -32,10 +33,10 @@ export const metadata: Metadata = {
 
 export default function DiagnosticResultPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Diagnostic Results" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Diagnostic Results", url: "/diagnostic-result" }])} />
       <DiagnosticResultClient />
-    </>
+    </V5Page>
   );
 }

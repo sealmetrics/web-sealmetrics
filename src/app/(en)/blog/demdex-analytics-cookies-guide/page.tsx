@@ -9,6 +9,7 @@ import { PostByline } from "@/components/ui/PostByline";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { QuickAnswer } from "@/components/ui/QuickAnswer";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Demdex Cookies: Why They Are Blocked and What You Lose",
@@ -50,7 +51,7 @@ export default function DemdexAnalyticsCookiesPage() {
   });
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Demdex Analytics Cookies: Why They Are Being Blocked and How to Fix Data Loss" }]} />
       <JsonLd data={
         {
@@ -106,7 +107,7 @@ export default function DemdexAnalyticsCookiesPage() {
         }
       } />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Demdex Analytics Cookies: Why They Are Being Blocked and How to Fix Data Loss", url: "/blog/demdex-analytics-cookies-guide" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -304,6 +305,6 @@ export default function DemdexAnalyticsCookiesPage() {
         <RelatedReading currentSlug="demdex-analytics-cookies-guide" />
       </div>
     </article>
-    </>
+    </V5Page>
   );
 }

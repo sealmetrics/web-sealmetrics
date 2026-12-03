@@ -6,6 +6,7 @@ import { QuickAnswer } from "@/components/ui/QuickAnswer";
 import { breadcrumbSchema, collectionPageSchema, itemListSchema } from "@/lib/schema";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const TITLE = "Analytics use cases — cookieless measurement tasks";
 const DESCRIPTION =
@@ -68,7 +69,7 @@ const useCases = [
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Use cases" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Use cases", url: "/use-cases" }])} />
       <JsonLd
@@ -91,7 +92,7 @@ export default function Page() {
         })}
       />
 
-      <section className="relative overflow-hidden bg-warm-white pt-10 md:pt-12 pb-16">
+      <section className="relative overflow-hidden bg-v5-paper pt-10 md:pt-12 pb-16">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5">Use cases</span>
           <h1 className="h-display mt-5" style={{ maxWidth: "24ch" }}>
@@ -116,30 +117,30 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {useCases.map((u) => (
               <Link
                 key={u.href}
                 href={u.href}
-                className="group block bg-white border border-warm-100 rounded-xl p-8 no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5"
+                className="group block bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-8 no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
               >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.1em] text-brand">
+                <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.1em] text-brand">
                   {u.job}
                 </span>
-                <h2 className="text-[21px] font-semibold tracking-[-0.015em] text-ink leading-[1.25] mt-3 mb-3 group-hover:text-brand transition-colors">
+                <h2 className="text-[21px] font-semibold tracking-[-0.015em] text-v5-ink leading-[1.25] mt-3 mb-3 group-hover:text-v5-acid-ink transition-colors">
                   {u.name}
                 </h2>
-                <p className="text-[15px] leading-[1.55] text-ink-soft">{u.tagline}</p>
-                <span className="inline-flex items-center gap-1.5 mt-4 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">
+                <p className="text-[15px] leading-[1.55] text-v5-muted-light">{u.tagline}</p>
+                <span className="inline-flex items-center gap-1.5 mt-4 font-v5-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">
                   Read the guide →
                 </span>
               </Link>
             ))}
           </div>
 
-          <p className="mt-12 text-[15px] leading-[1.65] text-ink-soft max-w-[70ch]">
+          <p className="mt-12 text-[15px] leading-[1.65] text-v5-muted-light max-w-[70ch]">
             All four rest on the same foundation — first-party server-side
             collection described in{" "}
             <Link href="/how-it-works" className="text-brand">
@@ -173,10 +174,7 @@ export default function Page() {
         titleEn={
           <>
             Pick the job.{" "}
-            <em
-              className="italic font-medium"
-              style={{ color: "#E8B84B", fontStyle: "italic" }}
-            >
+            <em className="italic-accent">
               We'll show it on your data.
             </em>
           </>
@@ -184,10 +182,7 @@ export default function Page() {
         titleEs={
           <>
             Elige el trabajo.{" "}
-            <em
-              className="italic font-medium"
-              style={{ color: "#E8B84B", fontStyle: "italic" }}
-            >
+            <em className="italic-accent">
               Te lo enseñamos con tus datos.
             </em>
           </>
@@ -195,6 +190,6 @@ export default function Page() {
         ledeEn="Book a demo and we'll run the use case that matters to you against your own traffic, alongside your current stack."
         ledeEs="Pide una demo y ejecutamos el caso de uso que te importa sobre tu propio tráfico, junto a tu stack actual."
       />
-    </>
+    </V5Page>
   );
 }

@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "How Consent Banners Destroy Your Analytics Data",
@@ -40,11 +41,11 @@ export default function ConsentBannerImpactPage() {
   const dates = postDates("consent-banner-impact-on-analytics");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Consent Banner Impact" }]} />
       <JsonLd data={articleSchema({ headline: "How Consent Banners Destroy Your Analytics Data", description: "Consent banners hide part of your traffic from analytics — and even accepted cookies often arrive too late for attribution.", ...dates, url: "/blog/consent-banner-impact-on-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Consent Banner Impact", url: "/blog/consent-banner-impact-on-analytics" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -62,7 +63,7 @@ export default function ConsentBannerImpactPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -96,7 +97,7 @@ export default function ConsentBannerImpactPage() {
             range depends on its market, its audience and its banner.
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px] my-6">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 my-6">
             <div className="space-y-4">
               {[
                 { label: "Traffic that doesn't accept cookies", rate: "40–60%" },
@@ -278,6 +279,6 @@ export default function ConsentBannerImpactPage() {
       </div>
         <RelatedReading currentSlug="consent-banner-impact-on-analytics" />
     </article>
-    </>
+    </V5Page>
   );
 }

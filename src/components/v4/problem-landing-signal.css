@@ -1,25 +1,32 @@
 /*
- * Problem landing — Native Signal (v4).
+ * Problem landing — v5.
  *
- * Tokens are scoped to the page wrapper like every other Signal page. Radius 0
- * everywhere, depth only as hard offset shadow, acid as a fill (never as text
- * on paper), outlined text for H1/H2 emphasis. Fonts use the --font-sans /
- * --font-mono names; the --font-onest / --font-jetbrains-mono aliases exist but
- * are not the ones to reach for.
+ * Tokens come from globals.css (--color-v5-*). Two grounds that alternate:
+ * night for the hero, costs, proof and closing CTA; paper for the reading
+ * sections. Rounded geometry with soft depth, Geist sans, labels in Geist Mono
+ * 12px uppercase, acid only as a fill or as text on dark. The page is wrapped
+ * in <V5Page>, which turns the Signal compatibility layer off. The block at
+ * the end of the file ("v5 layer") restyles the structure below; the rules
+ * above it are the layout, kept as they were.
  */
 .sig-problem-page {
-  --ink: #111412;
-  --acid: #cbff3d;
-  --acid-ink: #4f6900;
-  --paper: #f4f1e8;
-  --white: #fffdf7;
-  --muted: #5d625a;
-  --rule: rgba(17, 20, 18, 0.24);
+  --ink: var(--color-v5-ink);
+  --acid: var(--color-v5-acid);
+  --acid-ink: var(--color-v5-acid-ink);
+  --paper: var(--color-v5-paper);
+  --white: var(--color-v5-paper-white);
+  --muted: var(--color-v5-muted-light);
+  --rule: var(--color-v5-line-light-2);
+  --night: var(--color-v5-night);
+  --night-3: var(--color-v5-night-3);
+  --text-dark: var(--color-v5-text-dark);
+  --muted-dark: var(--color-v5-muted-dark);
+  --line-dark: var(--color-v5-line-dark-2);
   overflow-x: clip;
   padding-top: 76px;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--font-sans), Onest, sans-serif;
+  font-family: var(--font-v5-sans);
 }
 .sig-problem-page *,
 .sig-problem-page *:before,
@@ -162,8 +169,7 @@
     transform 140ms ease;
 }
 .sig-problem-button:hover {
-  box-shadow: 3px 3px 0 var(--ink);
-  transform: translate(-2px, -2px);
+  transform: translateY(-1px);
 }
 /* Two classes, to outrank `.sig-problem-page a { color: inherit }`. */
 .sig-problem-page .sig-problem-button-acid {
@@ -200,7 +206,6 @@
 .sig-problem-module {
   border: 1px solid var(--ink);
   background: var(--ink);
-  box-shadow: 20px 20px 0 var(--acid);
   color: var(--white);
 }
 .sig-problem-module-top {
@@ -690,7 +695,6 @@
   }
   .sig-problem-module {
     margin-right: 10px;
-    box-shadow: 10px 10px 0 var(--acid);
   }
   .sig-problem-module-row {
     grid-template-columns: 28px 1fr;
@@ -723,4 +727,96 @@
   .sig-problem-button {
     transition: none;
   }
+}
+
+/* ================= v5 layer ================= */
+.sig-problem-page { padding-top: 0; }
+.sig-problem-hero, .sig-problem-costs, .sig-problem-proof, .sig-problem-final {
+  background: var(--night);
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--color-v5-line-dark);
+}
+.sig-problem-hero { padding-top: 124px; min-height: 0; }
+.sig-problem-hero:before {
+  background: radial-gradient(60% 70% at 78% 30%, rgba(203, 255, 61, 0.09), transparent 70%);
+  mask-image: none;
+  opacity: 1;
+}
+.sig-problem-divergence, .sig-problem-method, .sig-problem-limits { border-bottom: 1px solid var(--color-v5-line-light); }
+.sig-problem-roles, .sig-problem-faq { border-bottom: 1px solid var(--color-v5-line-light); }
+
+/* labels: Geist Mono 12px uppercase, no chip */
+.sig-problem-breadcrumbs, .sig-problem-eyebrow, .sig-problem-tag, .sig-problem-micro, .sig-problem-byline,
+.sig-problem-module-top, .sig-problem-module > p, .sig-problem-module-row > span, .sig-problem-module-row b,
+.sig-problem-table-wrap thead th, .sig-problem-cost-grid span, .sig-problem-steps li > span,
+.sig-problem-proof cite, .sig-problem-figures div, .sig-problem-faq-list > div > span {
+  font-family: var(--font-v5-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+.sig-problem-eyebrow span, .sig-problem-tag { padding: 0; background: none; color: var(--acid-ink); }
+.sig-problem-tag-light { background: none; color: var(--acid); }
+.sig-problem-hero .sig-problem-eyebrow span, .sig-problem-costs .sig-problem-tag, .sig-problem-proof .sig-problem-tag,
+.sig-problem-final .sig-problem-tag { color: var(--acid); }
+.sig-problem-breadcrumbs, .sig-problem-micro, .sig-problem-byline { color: var(--muted-dark); }
+.sig-problem-byline a { color: var(--text-dark); }
+
+/* headings */
+.sig-problem-hero h1 { font-size: var(--text-v5-h1); font-weight: 600; letter-spacing: var(--tracking-v5-display); line-height: var(--leading-v5-display); }
+.sig-problem-page h2 { font-size: var(--text-v5-h2); font-weight: 600; letter-spacing: var(--tracking-v5-heading); line-height: var(--leading-v5-heading); }
+.sig-problem-hero h1 em, .sig-problem-page h2 em { color: var(--acid-ink); -webkit-text-stroke: 0; -webkit-text-fill-color: currentColor; }
+.sig-problem-hero h1, .sig-problem-costs h2, .sig-problem-proof h2, .sig-problem-final h2 { color: var(--text-dark); }
+.sig-problem-page .sig-problem-hero h1 em, .sig-problem-page .sig-problem-costs h2 em, .sig-problem-page .sig-problem-proof h2 em, .sig-problem-page .sig-problem-final h2 em { color: var(--acid); }
+.sig-problem-page h2 em { color: var(--acid-ink); }
+.sig-problem-page h3 { font-weight: 600; }
+.sig-problem-hero-body, .sig-problem-costs .sig-problem-section-head > p, .sig-problem-proof-body,
+.sig-problem-final > p:not(.sig-problem-tag) { color: var(--muted-dark); }
+.sig-problem-cost-grid p, .sig-problem-figures div, .sig-problem-proof cite { color: var(--muted-dark); }
+.sig-problem-figures div a { color: var(--text-dark); }
+
+/* buttons: 46px pill, acid fill with black text */
+.sig-problem-button { min-height: 46px; padding: 0 20px; gap: 10px; border: 0; border-radius: var(--radius-v5-pill); font-size: 15px; font-weight: 500; }
+.sig-problem-button:hover { box-shadow: none; transform: translateY(-1px); }
+.sig-problem-page .sig-problem-button-acid, .sig-problem-page .sig-problem-button-dark { background: var(--acid); color: #000; box-shadow: var(--shadow-v5-acid); }
+.sig-problem-actions { gap: 20px; }
+.sig-problem-hero .sig-problem-text-link, .sig-problem-final .sig-problem-text-link { color: var(--text-dark); }
+
+/* hero module = product window */
+.sig-problem-module { border: 0; border-radius: var(--radius-v5-lg); background: var(--night-3); box-shadow: var(--shadow-v5-window); color: var(--text-dark); overflow: hidden; }
+.sig-problem-module-top, .sig-problem-module-row { border-bottom-color: var(--color-v5-line-dark); }
+.sig-problem-module > p, .sig-problem-module-row b { color: var(--muted-dark); }
+
+/* divergence table */
+.sig-problem-table-wrap { border: 1px solid var(--color-v5-line-light-2); border-radius: var(--radius-v5); box-shadow: var(--shadow-v5-float); }
+.sig-problem-table-wrap th, .sig-problem-table-wrap td { border-color: var(--color-v5-line-light); }
+.sig-problem-table-wrap thead th { background: var(--night); color: var(--acid); }
+
+/* grids become gapped rounded cards */
+.sig-problem-cost-grid, .sig-problem-steps, .sig-problem-example-grid, .sig-problem-role-grid, .sig-problem-limit-grid {
+  gap: 16px; border: 0;
+}
+.sig-problem-cost-grid article, .sig-problem-steps li, .sig-problem-example-grid article, .sig-problem-role-grid article, .sig-problem-limit-grid article {
+  border: 1px solid var(--color-v5-line-light); border-radius: var(--radius-v5-lg); background: var(--white); box-shadow: var(--shadow-v5-float);
+}
+.sig-problem-role-grid article { background: var(--paper); }
+.sig-problem-cost-grid article { border-color: var(--color-v5-line-dark); background: var(--color-v5-surface-2); box-shadow: none; }
+.sig-problem-steps li > span { padding: 6px 10px; border-radius: var(--radius-v5-pill); }
+.sig-problem-example-grid pre { border-radius: var(--radius-v5-sm); background: var(--night); }
+
+/* proof */
+.sig-problem-proof blockquote { border-left-color: var(--color-v5-quote); }
+.sig-problem-figures { border-top-color: var(--color-v5-line-dark-2); }
+.sig-problem-figures article { border-bottom-color: var(--color-v5-line-dark-2); }
+
+/* faq */
+.sig-problem-faq-list { border-top-color: var(--color-v5-line-light-2); }
+.sig-problem-faq-list > div { border-bottom-color: var(--color-v5-line-light-2); }
+.sig-problem-faq-list > div > span { color: var(--acid-ink); }
+
+@media (max-width: 720px) {
+  .sig-problem-hero { padding-top: 96px; }
+  .sig-problem-hero h1 { font-size: var(--text-v5-h1); }
+  .sig-problem-page h2 { font-size: var(--text-v5-h2); }
+  .sig-problem-module { margin-right: 0; box-shadow: var(--shadow-v5-window); }
 }

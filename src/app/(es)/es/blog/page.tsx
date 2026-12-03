@@ -5,6 +5,7 @@ import { collectionPageSchema, breadcrumbSchema } from "@/lib/schema";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { BlogIndexSignal } from "@/components/v4/BlogIndexSignal";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Blog de analítica sin cookies — Sealmetrics",
@@ -274,7 +275,7 @@ export default function Page() {
       return { ...p, title: t.title, description: t.description, category: t.category, readTime: t.readTime };
     });
   return (
-    <>
+    <V5Page>
       <JsonLd data={collectionPageSchema({ name: "Blog", description: "Insights sobre analítica web, calidad de datos y medición privacy-first.", url: "/es/blog" })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }])} />
       <JsonLd data={{
@@ -290,6 +291,6 @@ export default function Page() {
       }} />
 
       <BlogIndexSignal locale="es" posts={posts} translatedSlugs={Array.from(ES_TRANSLATED_SLUGS)} />
-    </>
+    </V5Page>
   );
 }

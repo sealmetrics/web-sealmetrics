@@ -60,10 +60,10 @@ export function PostByline({
 }) {
   const revised = Boolean(dateModified && dateModified !== datePublished);
   const linkCls =
-    "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
+    "text-v5-ink no-underline border-b border-v5-line-light-2 pb-0.5 hover:border-v5-ink transition-colors";
 
   return (
-    <div className="flex flex-wrap items-center gap-4 text-[0.8rem] text-text-tertiary">
+    <div className="flex flex-wrap items-center gap-4 text-[0.8rem] text-v5-muted-light">
       <time className="font-mono" dateTime={datePublished}>
         {formatPostDate(datePublished, locale)}
       </time>

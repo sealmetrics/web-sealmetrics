@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { ThankYouVariantsEs } from "./ThankYouVariantsEs";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Gracias — Sealmetrics",
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
 
 export default function ThankYouPageEs() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs
         locale="es"
         items={[
@@ -47,6 +48,6 @@ export default function ThankYouPageEs() {
           <ThankYouVariantsEs />
         </Suspense>
       </section>
-    </>
+    </V5Page>
   );
 }

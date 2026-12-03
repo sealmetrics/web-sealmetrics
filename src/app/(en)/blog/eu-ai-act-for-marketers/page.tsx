@@ -15,6 +15,7 @@ import {
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { FaqSection } from "@/components/ui/FaqSection";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 const SLUG = "eu-ai-act-for-marketers";
 const URL = `/blog/${SLUG}`;
@@ -80,7 +81,7 @@ export default function EuAiActForMarketersPage() {
   const dates = postDates("eu-ai-act-for-marketers");
 
   return (
-    <>
+    <V5Page>
       <JsonLd
         data={articleSchema({
           headline: TITLE,
@@ -123,7 +124,7 @@ export default function EuAiActForMarketersPage() {
         items={[{ label: "Blog", href: "/blog" }, { label: "The EU AI Act for Marketers" }]}
       />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -148,7 +149,7 @@ export default function EuAiActForMarketersPage() {
             hosts the model.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Key Takeaways
             </h2>
@@ -420,6 +421,6 @@ export default function EuAiActForMarketersPage() {
           <RelatedReading currentSlug={SLUG} />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

@@ -4,6 +4,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Terms of Service — Sealmetrics",
@@ -74,7 +75,7 @@ function Tbl({ rows }: { rows: string[][] }) {
 
 export default function TermsPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Terms of Service" }]} />
       <JsonLd
         data={breadcrumbSchema([{ name: "Terms of Service", url: "/terms" }])}
@@ -795,6 +796,6 @@ export default function TermsPage() {
           </div>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

@@ -8,6 +8,7 @@ import { definedTermSchema, breadcrumbSchema, faqPageSchema } from "@/lib/schema
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 /** Spanish edition of /glossary/consent-mode-v2; sources listed there. */
 
@@ -85,7 +86,7 @@ const td = "py-2 pr-4 border-b border-warm-100 align-top";
 
 export default function ConsentModeV2PageEs() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Google Consent Mode v2" }]} locale="es" />
       <JsonLd
         data={definedTermSchema({
@@ -104,7 +105,7 @@ export default function ConsentModeV2PageEs() {
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Google Consent Mode v2", url: URL }])} />
       <JsonLd data={faqPageSchema(FAQ, URL)} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
@@ -213,6 +214,6 @@ export default function ConsentModeV2PageEs() {
           <RelatedGlossaryTerms slug="consent-mode-v2" locale="es" />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

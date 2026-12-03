@@ -21,6 +21,7 @@ import { ComparisonMethodology } from "@/components/sections/v3/ComparisonMethod
 import { quotationSchema } from "@/lib/schema";
 import Link from "next/link";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const VS_GA4_DATE_MODIFIED = "2026-09-21";
 
@@ -62,7 +63,7 @@ const faqs = [
 
 export default function VsGA4PageEs() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "vs Google Analytics 4" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "vs Google Analytics 4", url: "/es/vs-ga4" }])} />
       <JsonLd data={comparisonPageSchema({ name: "Sealmetrics vs Google Analytics 4 (GA4)", description: "Comparativa honesta: Sealmetrics vs GA4 en completitud de dato UE, dependencia de consentimiento, atribucion y disposicion IA.", url: "/es/vs-ga4", competitor: competitor("google-analytics-4"), datePublished: "2026-04-15", dateModified: VS_GA4_DATE_MODIFIED, author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez" }, criteria: ["Tráfico UE capturado (con banner vs sin banner)", "Dependencia del banner de consentimiento", "Arquitectura basada en cookies vs cookieless", "Umbrales de muestreo de datos en informes estándar", "Atribución last-click sobre eventos observados", "Residencia del dato y postura Schrems II", "Precio para eCommerce enterprise", "Qué puede leer un agente IA (dataset completo vs subconjunto post-consentimiento)", "Tiempo hasta el primer informe de decisión"] })} />
@@ -100,26 +101,26 @@ export default function VsGA4PageEs() {
         ledeEs="Lo que CMOs y CTOs realmente preguntan antes de reemplazar (o complementar) GA4."
       />
       {/* Migración — Palladium Hotel Group cambió desde un stack GA */}
-      <section className="py-20 bg-warm-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[860px] mx-auto px-5 sm:px-8">
-          <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
+          <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
             Cambiaron desde un stack Google Analytics
           </span>
-          <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-ink mt-3 mb-6 leading-[1.15]">
+          <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-v5-ink mt-3 mb-6 leading-[1.15]">
             Cómo Palladium Hotel Group recuperó <em className="italic-accent">el 40% de tráfico sin atribuir</em>.
           </h2>
           <blockquote
             className="border-l-[3px] pl-6 py-1 italic"
-            style={{ borderColor: "#2E5C8A", color: "#0E0E0C" }}
+            style={{ borderColor: "var(--color-v5-quote)", color: "var(--color-v5-ink)" }}
           >
             <p className="text-[20px] leading-[1.45] tracking-[-0.01em] font-medium">
               &ldquo;Los datos que da Sealmetrics son agnósticos, no están sesgados y son neutrales. No hay caja negra.&rdquo;
             </p>
-            <cite className="block mt-4 not-italic font-mono text-[11px] uppercase tracking-[0.1em] text-ink-soft font-semibold">
+            <cite className="block mt-4 not-italic font-v5-mono text-[11px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold">
               Toni Andújar · Director Digital y Venta Directa · Palladium Hotel Group
             </cite>
           </blockquote>
-          <p className="mt-6 text-[15.5px] leading-[1.65] text-ink-2">
+          <p className="mt-6 text-[15.5px] leading-[1.65] text-v5-ink">
             Palladium corrió Sealmetrics junto a su stack GA. La auditoría reveló un
             40% del tráfico entrante sin atribución de source/medium, un 35% de las
             reservas sin asignar a canal en GA4, y una mejora del +165% en
@@ -129,7 +130,7 @@ export default function VsGA4PageEs() {
           </p>
           <Link
             href="/es/case-studies/palladium-hotel-group"
-            className="inline-flex items-center gap-2 mt-6 text-ink font-semibold no-underline border-b border-warm-200 pb-px hover:border-ink"
+            className="inline-flex items-center gap-2 mt-6 text-v5-ink font-semibold no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink"
           >
             Lee el caso completo de Palladium →
           </Link>
@@ -138,8 +139,8 @@ export default function VsGA4PageEs() {
 
       <FinalCtaSharedV3
         locale="es"
-        titleEn={<>Run both for 30 days. <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>Then decide.</em></>}
-        titleEs={<>Corre los dos 30 días. <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>Y entonces decide.</em></>}
+        titleEn={<>Run both for 30 days. <em className="italic-accent">Then decide.</em></>}
+        titleEs={<>Corre los dos 30 días. <em className="italic-accent">Y entonces decide.</em></>}
         ledeEn="Install Sealmetrics alongside GA4. Compare with your own CRM."
         ledeEs="Instala Sealmetrics junto a GA4. Compara con tu propio CRM. Si el gap no es real, no nos debes nada."
       />
@@ -149,7 +150,7 @@ export default function VsGA4PageEs() {
         competitor="Google Analytics 4"
         dateModified={VS_GA4_DATE_MODIFIED}
       />
-      <section className="bg-warm-white border-t border-warm-100 py-12">
+      <section className="bg-v5-paper-white border-t border-v5-line-light py-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <QuickAnswer label="Respuesta rápida">
             <p>
@@ -161,6 +162,6 @@ export default function VsGA4PageEs() {
           </QuickAnswer>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

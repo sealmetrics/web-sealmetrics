@@ -16,6 +16,7 @@ import {
   type OpenChapter,
 } from "@/lib/content/open";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -85,7 +86,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
   };
 
   return (
-    <>
+    <V5Page>
       <JsonLd data={articleSchema} />
       {/* Mirrors the visible breadcrumbs below. They were rendered for readers
           but never emitted as structured data, so the chapters were the only
@@ -292,19 +293,19 @@ export default async function OpenChapterPage({ params }: PageProps) {
             className="absolute inset-0 opacity-30 pointer-events-none"
             style={{
               background:
-                "radial-gradient(80% 60% at 20% 20%, rgba(45,139,109,0.35) 0%, transparent 60%)",
+                "radial-gradient(80% 60% at 20% 20%, rgba(203,255,61,0.16) 0%, transparent 60%)",
             }}
           />
           <div data-md="skip" className="relative max-w-[1200px] mx-auto px-5 sm:px-8 py-20 sm:py-24">
             <div className="max-w-[640px]">
-              <span className="eyebrow" style={{ color: "#E8B84B" }}>
+              <span className="eyebrow" style={{ color: "#CBFF3D" }}>
                 Next step
               </span>
               <p className="mt-6 text-[1.4rem] sm:text-[1.75rem] font-medium leading-[1.3] text-dark-text">
                 Want to see how this chapter translates to{" "}
                 <span
-                  className="italic font-normal"
-                  style={{ color: "#E8B84B" }}
+                  className="font-normal"
+                  style={{ color: "#CBFF3D" }}
                 >
                   your data
                 </span>
@@ -313,7 +314,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
               <div className="mt-8">
                 <Link
                   href="/demo"
-                  className="inline-flex items-center min-h-[44px] px-6 py-3 text-[0.9rem] font-medium text-ink bg-white rounded-[4px] no-underline hover:bg-warm-50 transition-colors"
+                  className="inline-flex items-center min-h-[44px] px-6 py-3 text-[0.9rem] font-medium text-black bg-v5-acid rounded-v5-pill shadow-v5-acid no-underline hover:-translate-y-px transition-colors"
                 >
                   Book a demo →
                 </Link>
@@ -322,7 +323,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
           </div>
         </section>
       )}
-    </>
+    </V5Page>
   );
 }
 
@@ -987,7 +988,7 @@ function ChapterNineBody() {
           <div className="relative p-8 sm:p-12">
             <span
               className="font-mono text-[0.7rem] font-semibold uppercase tracking-[0.14em]"
-              style={{ color: "#E8B84B" }}
+              style={{ color: "#CBFF3D" }}
             >
               × 05 · Why this is a position
             </span>
@@ -1009,8 +1010,8 @@ function ChapterNineBody() {
               Each refusal makes the product narrower. Each refusal also makes
               it{" "}
               <span
-                className="italic font-normal"
-                style={{ color: "#E8B84B" }}
+                className="font-normal"
+                style={{ color: "#CBFF3D" }}
               >
                 defensible
               </span>{" "}

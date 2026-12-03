@@ -7,6 +7,7 @@ import { PRESTASHOP_PUBLISHED, prestashopEn as content } from "@/lib/content/pro
 import "@/components/v4/problem-landing-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const URL = "/platforms/prestashop";
 const TITLE = "PrestaShop Analytics Without Cookies — Sealmetrics";
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
 
 export default function PrestaShopPlatformPage() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "Platforms", url: "/platforms" }, { name: "PrestaShop", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
@@ -61,6 +62,6 @@ export default function PrestaShopPlatformPage() {
       <JsonLd data={howToSchema({ name: content.method.howToName, description: content.method.howToDescription, url: URL, steps: content.method.steps })} />
       {content.proof.quote && <JsonLd data={quotationSchema({ text: content.proof.quote.text, spokenBy: content.proof.quote.person, spokenByRole: content.proof.quote.role, url: URL })} />}
       <ProblemLandingSignal content={content} />
-    </>
+    </V5Page>
   );
 }

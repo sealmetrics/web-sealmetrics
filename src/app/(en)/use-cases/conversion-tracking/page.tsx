@@ -12,6 +12,7 @@ import { getAlternates } from "@/lib/i18n/navigation";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const DATE_PUBLISHED = "2026-05-29";
 const DATE_MODIFIED = "2026-05-29";
@@ -72,7 +73,7 @@ const faqs = [
 
 export default function ConversionTrackingPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Use cases", href: "/use-cases" }, { label: "Conversion tracking" }]} />
       <JsonLd
         data={breadcrumbSchema([
@@ -100,18 +101,18 @@ export default function ConversionTrackingPage() {
         })}
       />
 
-      <section className="relative overflow-hidden bg-warm-white pt-28 md:pt-32 pb-12">
+      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Use case — Conversion tracking
           </span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Conversion tracking.{" "}
-            <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>
+            <em className="italic-accent">
               No cookie, no banner.
             </em>
           </h1>
-          <p className="text-ink-soft mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-v5-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             How to track every conversion that matters — purchase,
             form submit, lead, signup — on an EU site without a
             cookie banner, without per-user identifiers, and without
@@ -145,10 +146,10 @@ export default function ConversionTrackingPage() {
         ]}
       />
 
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">The two-layer model</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
             The clearest way to think about conversion tracking
             after the cookie collapse is to separate the two jobs
             cookies used to do badly together. Measurement (counting
@@ -160,16 +161,16 @@ export default function ConversionTrackingPage() {
           </p>
 
           <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="border border-warm-100 rounded-2xl p-7 bg-warm-white">
-              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">Measurement layer</h3>
-              <p className="text-[15px] leading-[1.7] text-ink">
+            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
+              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">Measurement layer</h3>
+              <p className="text-[15px] leading-[1.7] text-v5-ink">
                 The number the CFO sees. Aggregate, no
                 cookie, no persistent identifier, no consent loss. Captures
                 observed conversions from visitors who accept and reject the
                 banner alike, without consent gaps.
                 Reconciles with the eCommerce backend&rsquo;s order total.
               </p>
-              <ul className="mt-4 space-y-2 text-[14.5px] leading-[1.7] text-ink-soft list-none pl-0">
+              <ul className="mt-4 space-y-2 text-[14.5px] leading-[1.7] text-v5-muted-light list-none pl-0">
                 {[
                   "Sealmetrics (this is the layer the page describes)",
                   "First-party server-side from pixel.yourdomain.com",
@@ -180,27 +181,27 @@ export default function ConversionTrackingPage() {
               </ul>
             </div>
 
-            <div className="border border-warm-100 rounded-2xl p-7 bg-warm-white">
-              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] mb-4" style={{ color: "#B5423B" }}>Optimisation layer</h3>
-              <p className="text-[15px] leading-[1.7] text-ink">
+            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
+              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] mb-4" style={{ color: "var(--color-v5-negative-light)" }}>Optimisation layer</h3>
+              <p className="text-[15px] leading-[1.7] text-v5-ink">
                 The signal the bidder needs. User-level data sent to
                 Meta and Google for ad optimisation. Requires hashed
                 email or phone, sets first-party cookies, lives
                 inside the consent banner because of the identifier.
               </p>
-              <ul className="mt-4 space-y-2 text-[14.5px] leading-[1.7] text-ink-soft list-none pl-0">
+              <ul className="mt-4 space-y-2 text-[14.5px] leading-[1.7] text-v5-muted-light list-none pl-0">
                 {[
                   "Meta Conversion API + Meta pixel",
                   "Google Ads pixel + Enhanced Conversions",
                   "Still requires consent for its cookies",
                 ].map((s) => (
-                  <li key={s} className="flex gap-3"><span style={{ color: "#B5423B" }} aria-hidden>—</span><span>{s}</span></li>
+                  <li key={s} className="flex gap-3"><span style={{ color: "var(--color-v5-negative-light)" }} aria-hidden>—</span><span>{s}</span></li>
                 ))}
               </ul>
             </div>
           </div>
 
-          <p className="mt-10 text-[15.5px] leading-[1.7] text-ink-soft">
+          <p className="mt-10 text-[15.5px] leading-[1.7] text-v5-muted-light">
             Both layers run from the same dataLayer push — one
             event fires the Sealmetrics pixel and the platform
             pixels in parallel. The CMP gates only the platform
@@ -210,10 +211,10 @@ export default function ConversionTrackingPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-warm-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Conversion types covered</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
             What can be tracked without cookies? In short: any event
             the browser fires or the server receives. The taxonomy
             below covers the common cases — none of them require a
@@ -222,11 +223,11 @@ export default function ConversionTrackingPage() {
 
           <div className="mt-10 space-y-6">
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">eCommerce purchase events</h3>
-              <p className="text-[15px] leading-[1.7] text-ink-soft">
+              <h3 className="text-[17px] font-semibold text-v5-ink mb-2">eCommerce purchase events</h3>
+              <p className="text-[15px] leading-[1.7] text-v5-muted-light">
                 Native coverage on Shopify, WooCommerce, Magento,
                 PrestaShop, OpenCart.
-                <code className="font-mono text-[13px]">order_placed</code>{" "}
+                <code className="font-v5-mono text-[13px]">order_placed</code>{" "}
                 fires on the order-confirmation hook with revenue,
                 currency and line items.
                 See the per-platform setup on{" "}
@@ -238,10 +239,10 @@ export default function ConversionTrackingPage() {
             </div>
 
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">Lead and form-submission events</h3>
-              <p className="text-[15px] leading-[1.7] text-ink-soft">
+              <h3 className="text-[17px] font-semibold text-v5-ink mb-2">Lead and form-submission events</h3>
+              <p className="text-[15px] leading-[1.7] text-v5-muted-light">
                 Any DOM form submit fires a{" "}
-                <code className="font-mono text-[13px]">form_submitted</code>{" "}
+                <code className="font-v5-mono text-[13px]">form_submitted</code>{" "}
                 event with the form ID and the channel metadata of
                 the page. For a typical lead-gen site this covers
                 contact, demo, newsletter, callback. No PII captured
@@ -251,10 +252,10 @@ export default function ConversionTrackingPage() {
             </div>
 
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">SaaS signup and trial events</h3>
-              <p className="text-[15px] leading-[1.7] text-ink-soft">
+              <h3 className="text-[17px] font-semibold text-v5-ink mb-2">SaaS signup and trial events</h3>
+              <p className="text-[15px] leading-[1.7] text-v5-muted-light">
                 For PLG SaaS sites,{" "}
-                <code className="font-mono text-[13px]">signup_completed</code>{" "}
+                <code className="font-v5-mono text-[13px]">signup_completed</code>{" "}
                 fires on the post-signup confirmation page. The
                 trial-to-paid conversion fires on the first paid
                 charge via your billing webhook. Channel attribution
@@ -265,8 +266,8 @@ export default function ConversionTrackingPage() {
             </div>
 
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">Custom and micro-conversions</h3>
-              <p className="text-[15px] leading-[1.7] text-ink-soft">
+              <h3 className="text-[17px] font-semibold text-v5-ink mb-2">Custom and micro-conversions</h3>
+              <p className="text-[15px] leading-[1.7] text-v5-muted-light">
                 Scroll depth, time-on-page thresholds, video plays,
                 PDF downloads, custom button clicks — any browser
                 event the team flags as a conversion can be
@@ -276,8 +277,8 @@ export default function ConversionTrackingPage() {
             </div>
 
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">Offline conversions</h3>
-              <p className="text-[15px] leading-[1.7] text-ink-soft">
+              <h3 className="text-[17px] font-semibold text-v5-ink mb-2">Offline conversions</h3>
+              <p className="text-[15px] leading-[1.7] text-v5-muted-light">
                 Phone-call bookings, in-store purchases and
                 consultation outcomes get joined via a business key —
                 typically a unique discount code shown on-site and
@@ -292,17 +293,17 @@ export default function ConversionTrackingPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">What stays alongside</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
             Conversion tracking without cookies is not a complete
             replacement for everything cookie-based pixels used to
             do. Three layers stay in place — each for a different
             reason:
           </p>
 
-          <ul className="mt-8 space-y-4 text-[16px] leading-[1.7] text-ink-soft list-none pl-0">
+          <ul className="mt-8 space-y-4 text-[16px] leading-[1.7] text-v5-muted-light list-none pl-0">
             {[
               <><strong>Meta Conversion API + Meta pixel.</strong> Feeds the Meta bidder for ad optimisation. User-level data, hashed identifiers, requires consent. Runs inside the banner.</>,
               <><strong>Google Ads pixel + Enhanced Conversions.</strong> Feeds the Google Ads bidder. Same shape as Meta. Runs inside the banner. Often pairs with GA4 conversion goals for legacy consistency.</>,
@@ -315,7 +316,7 @@ export default function ConversionTrackingPage() {
             ))}
           </ul>
 
-          <p className="mt-8 text-[15.5px] leading-[1.7] text-ink-soft">
+          <p className="mt-8 text-[15.5px] leading-[1.7] text-v5-muted-light">
             The right setup is parallel: Sealmetrics on the
             measurement layer (always firing, always counting), the
             platform pixels on the optimisation layer (firing only
@@ -326,7 +327,7 @@ export default function ConversionTrackingPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-warm-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[960px] mx-auto px-5 sm:px-8">
           <CommercialModule
             hook="Counting conversions your current setup drops? See the two-layer model running on your own events — microconversions included."
@@ -335,24 +336,24 @@ export default function ConversionTrackingPage() {
 
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
-            <Link href="/use-cases/revenue-attribution" className="group block border border-warm-100 rounded-xl p-7 bg-white no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5">
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Use case</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-brand transition-colors">Revenue attribution</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-ink-soft">
+            <Link href="/use-cases/revenue-attribution" className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
+              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Use case</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Revenue attribution</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
                 Last-click without consent gaps — what attribution looks like with complete data.
               </p>
             </Link>
-            <Link href="/use-cases/ga4-migration" className="group block border border-warm-100 rounded-xl p-7 bg-white no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5">
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Use case</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-brand transition-colors">GA4 migration plan</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-ink-soft">
+            <Link href="/use-cases/ga4-migration" className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
+              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Use case</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">GA4 migration plan</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
                 The 30-day parallel-run for moving conversion measurement off GA4.
               </p>
             </Link>
-            <Link href="/cookieless-analytics" className="group block border border-warm-100 rounded-xl p-7 bg-white no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5">
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-brand transition-colors">Cookieless analytics</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-ink-soft">
+            <Link href="/cookieless-analytics" className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
+              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Cookieless analytics</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
                 The architecture that makes the measurement layer possible — first-party server-side without persistent identifiers.
               </p>
             </Link>
@@ -360,14 +361,14 @@ export default function ConversionTrackingPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Common questions</h2>
-          <dl className="mt-12 divide-y divide-warm-100 border-y border-warm-100">
+          <dl className="mt-12 divide-y divide-v5-line-light border-y border-v5-line-light">
             {faqs.map((f) => (
               <div key={f.q} className="py-7">
-                <dt className="text-[17px] font-semibold text-ink mb-3">{f.q}</dt>
-                <dd data-speakable className="faq-answer text-[15.5px] leading-[1.7] text-ink-soft max-w-[68ch]">
+                <dt className="text-[17px] font-semibold text-v5-ink mb-3">{f.q}</dt>
+                <dd data-speakable className="faq-answer text-[15.5px] leading-[1.7] text-v5-muted-light max-w-[68ch]">
                   {f.a}
                 </dd>
               </div>
@@ -378,11 +379,11 @@ export default function ConversionTrackingPage() {
 
       <FinalCtaSharedV3
         locale="en"
-        titleEn={<>Set up <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>complete conversion tracking</em>. Without the consent loss.</>}
-        titleEs={<>Configura <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>conversion tracking completo</em>. Sin pérdida por consentimiento.</>}
+        titleEn={<>Set up <em className="italic-accent">complete conversion tracking</em>. Without the consent loss.</>}
+        titleEs={<>Configura <em className="italic-accent">conversion tracking completo</em>. Sin pérdida por consentimiento.</>}
         ledeEn="Book 30 minutes with the founder. We map your existing conversion goals to Sealmetrics live, configure custom events, and confirm the platform pixels stay intact."
         ledeEs="Reserva 30 min con el founder. Mapeamos tus goals existentes a Sealmetrics en directo, configuramos eventos custom y confirmamos que los pixels de plataforma siguen vivos."
       />
-    </>
+    </V5Page>
   );
 }

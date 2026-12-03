@@ -10,6 +10,7 @@ import { VsComparisonV3 } from "@/components/sections/v3/VsComparisonV3";
 import { RelatedPagesV3 } from "@/components/sections/v3/RelatedPagesV3";
 import { getVsData } from "@/components/sections/v3/VsData";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Sealmetrics vs GA360 — Enterprise data for less",
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "vs GA360" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "vs GA360", url: "/vs/ga360" }])} />
       <JsonLd data={comparisonPageSchema({
@@ -76,7 +77,7 @@ export default function Page() {
       ]}
       />
       <LogosStrip />
-      <section className="bg-warm-white border-t border-warm-100 py-12">
+      <section className="bg-v5-paper-white border-t border-v5-line-light py-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <QuickAnswer>
             <p>
@@ -88,6 +89,6 @@ export default function Page() {
           </QuickAnswer>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

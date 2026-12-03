@@ -9,6 +9,7 @@ import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const SLUG = "consentless-analytics-for-dtc";
 const URL = `/es/blog/${SLUG}`;
@@ -86,7 +87,7 @@ export default function ConsentlessAnalyticsForDtcPageEs() {
   const dates = postDates(SLUG, "es");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica sin consentimiento para DTC" }]} locale="es" />
       <JsonLd
         data={articleSchema({
@@ -102,7 +103,7 @@ export default function ConsentlessAnalyticsForDtcPageEs() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -129,7 +130,7 @@ export default function ConsentlessAnalyticsForDtcPageEs() {
             de lo que cada visitante pulsó en el banner.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Analítica sin consentimiento significa sin cookies, sin localStorage, sin identificador persistente, sin seguimiento individual y sin seguimiento entre webs. Ese diseño es el que permite medir sin consentimiento allí donde se cumplen los criterios de exención de tu autoridad.</li>
@@ -287,6 +288,6 @@ export default function ConsentlessAnalyticsForDtcPageEs() {
           <FaqSection items={FAQ} locale="es" heading="Preguntas de los equipos DTC" />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

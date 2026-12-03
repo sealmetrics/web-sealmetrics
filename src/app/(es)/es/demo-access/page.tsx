@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { AccessFormEs } from "./AccessFormEs";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Acceso a la cuenta demo — Sealmetrics",
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
 
 export default function DemoAccessPageEs() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Acceso cuenta demo" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Acceso cuenta demo", url: "/es/demo-access" }])} />
 
@@ -148,6 +149,6 @@ export default function DemoAccessPageEs() {
           </div>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

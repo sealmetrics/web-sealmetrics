@@ -6,6 +6,7 @@ import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
 import "@/components/v4/brand-monitoring-signal.css";
 import "@/components/v4/sector-report.css";
+import { V5Page } from "@/components/v5";
 
 const path = "/es/ai-brand-monitoring/hoteles-mallorca/";
 const url = `https://sealmetrics.com${path}`;
@@ -159,7 +160,7 @@ const t: SectorCopy = {
 
 export default function PaginaHotelesMallorca() {
   return (
-    <>
+    <V5Page>
       <JsonLd
         data={breadcrumbSchema([
           { name: "Monitorización de marca en IA", url: "/es/ai-brand-monitoring" },
@@ -176,6 +177,6 @@ export default function PaginaHotelesMallorca() {
         })}
       />
       <SectorReportSignal report={hotelesMallorca} t={t} />
-    </>
+    </V5Page>
   );
 }

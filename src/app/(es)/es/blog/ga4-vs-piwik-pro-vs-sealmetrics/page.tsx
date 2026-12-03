@@ -9,6 +9,7 @@ import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 /** Spanish edition of /blog/ga4-vs-piwik-pro-vs-sealmetrics; sources and dates listed there. */
 
@@ -103,7 +104,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
   const dates = postDates(SLUG, "es");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "GA4 vs Piwik PRO vs Sealmetrics" }]} locale="es" />
       <JsonLd
         data={articleSchema({
@@ -119,7 +120,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -141,7 +142,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
             visita. Elige por la decisión que necesitas tomar.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 es la opción por defecto de los equipos construidos alrededor de Google Ads. Sin consentimiento no mide nada en modo básico y modela usuarios y sesiones en modo avanzado, por encima de los umbrales de Google.</li>
@@ -312,6 +313,6 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
           <FaqSection items={FAQ} locale="es" heading="Preguntas sobre GA4, Piwik PRO y Sealmetrics" />
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

@@ -7,7 +7,9 @@ import type { ReactNode } from "react";
  * `src/components/ui/QuickAnswer.tsx` is v3: rounded corners, brand green. On a
  * Signal page that is the tell that a section was not migrated (CLAUDE.md —
  * radius 0 everywhere). Same job, v4 clothes: hairline rule, ink-on-acid
- * eyebrow, hard offset shadow, square.
+ * eyebrow, hard offset shadow, square. Inside <V5Page> (redesign) the same
+ * markup takes the v5 look from `.v5-scope` rules in signal-answer.css, so
+ * migrated and unmigrated pages can share it while the migration runs.
  *
  * WHAT IT IS FOR
  * The passage an answer engine lifts, and the `summary` in the page's Markdown

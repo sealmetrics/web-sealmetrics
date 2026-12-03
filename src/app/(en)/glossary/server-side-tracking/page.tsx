@@ -8,6 +8,7 @@ import { definedTermSchema, breadcrumbSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "What Is Server-Side Tracking? — Sealmetrics Glossary",
@@ -39,18 +40,18 @@ export const metadata: Metadata = {
 
 export default function ServerSideTrackingPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Server-Side Tracking" }]} />
       <JsonLd data={definedTermSchema({ name: "Server-Side Tracking", description: "Data collection method where events are processed on the server rather than the browser.", url: "/glossary/server-side-tracking", related: [{ name: "First-Party Data Collection", url: "/glossary/first-party-data-collection" }, { name: "Cookieless Analytics", url: "/glossary/cookieless-analytics" }, { name: "Ad Blocker Impact on Analytics", url: "/glossary/ad-blocker-analytics-impact" }, { name: "Event Tracking", url: "/glossary/event-tracking" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Server-Side Tracking", url: "/glossary/server-side-tracking" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Server-Side Tracking</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Data collection method where analytics events are processed on the server rather than in the browser. Avoids client-side blocking by ad blockers and browser privacy features.
             </p>
@@ -82,6 +83,6 @@ export default function ServerSideTrackingPage() {
         </div>
       </div>
     </article>
-    </>
+    </V5Page>
   );
 }

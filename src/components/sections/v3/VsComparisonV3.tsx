@@ -4,6 +4,7 @@ import { ComparisonMethodology } from "./ComparisonMethodology";
 import { FaqAccordionV3 } from "./FaqAccordionV3";
 import { FinalCtaSharedV3 } from "./FinalCtaSharedV3";
 import { TldrBlock } from "@/components/ui/TldrBlock";
+import { Actions, Button, Container, Eyebrow, H1, H2, H3, Lede, Section } from "@/components/v5";
 
 type Locale = "en" | "es";
 
@@ -56,7 +57,7 @@ const VS_BLOCKS = [
 
 function VsTableCard({ cats, competitor, locale }: { cats: VsCategory[]; competitor: string; locale: Locale }) {
   return (
-    <div className="bg-white border border-warm-100 rounded-xl overflow-hidden">
+    <div className="overflow-x-auto rounded-v5-lg border border-v5-line-light bg-v5-paper-white shadow-v5-float">
       <table className="w-full border-collapse table-fixed">
         <caption className="sr-only">
           {locale === "es"
@@ -69,7 +70,7 @@ function VsTableCard({ cats, competitor, locale }: { cats: VsCategory[]; competi
           <col style={{ width: "28%" }} />
         </colgroup>
         <thead>
-          <tr className="border-b border-warm-100 bg-warm-50 font-mono text-[10.5px] uppercase tracking-[0.12em] text-ink-soft font-bold">
+          <tr className="border-b border-v5-line-light bg-v5-paper font-v5-mono text-[12px] uppercase tracking-[0.06em] text-v5-muted-light font-medium">
             <th scope="col" className="p-5 text-left align-middle">
               {locale === "es" ? "Capacidad" : "Capability"}
             </th>
@@ -78,8 +79,8 @@ function VsTableCard({ cats, competitor, locale }: { cats: VsCategory[]; competi
             </th>
             <th
               scope="col"
-              className="p-5 text-left align-middle text-ink"
-              style={{ background: "rgba(45,139,109,0.05)", borderLeft: "2px solid #2D8B6D" }}
+              className="p-5 text-left align-middle text-v5-ink"
+              style={{ background: "rgba(203,255,61,0.14)", borderLeft: "2px solid var(--color-v5-acid-ink)" }}
             >
               Sealmetrics
             </th>
@@ -91,7 +92,7 @@ function VsTableCard({ cats, competitor, locale }: { cats: VsCategory[]; competi
               <th
                 scope="rowgroup"
                 colSpan={3}
-                className="px-5 py-3 bg-warm-white border-b border-warm-100 font-mono text-[10.5px] uppercase tracking-[0.12em] text-ink font-bold text-left"
+                className="px-5 py-3 bg-v5-paper-white border-b border-v5-line-light font-v5-mono text-[12px] uppercase tracking-[0.06em] text-v5-ink font-medium text-left"
               >
                 {section.category}
               </th>
@@ -102,19 +103,19 @@ function VsTableCard({ cats, competitor, locale }: { cats: VsCategory[]; competi
               return (
                 <tr
                   key={row.feature}
-                  className={isLastOverall ? "" : "border-b border-warm-100"}
+                  className={isLastOverall ? "" : "border-b border-v5-line-light"}
                 >
-                  <th scope="row" className="p-4 md:p-5 text-[14px] text-ink font-semibold leading-[1.4] text-left align-top">
+                  <th scope="row" className="p-4 md:p-5 text-[14px] text-v5-ink font-semibold leading-[1.4] text-left align-top">
                     {row.feature}
                   </th>
-                  <td className="p-4 md:p-5 text-[13.5px] text-ink-soft leading-[1.5] align-top">
+                  <td className="p-4 md:p-5 text-[13.5px] text-v5-muted-light leading-[1.5] align-top">
                     {row.them}
                   </td>
                   <td
-                    className="p-4 md:p-5 text-[13.5px] text-ink leading-[1.5] font-medium align-top"
+                    className="p-4 md:p-5 text-[13.5px] text-v5-ink leading-[1.5] font-medium align-top"
                     style={{
-                      background: "rgba(45,139,109,0.04)",
-                      borderLeft: "2px solid #2D8B6D",
+                      background: "rgba(203,255,61,0.08)",
+                      borderLeft: "2px solid var(--color-v5-acid-ink)",
                     }}
                   >
                     {row.us}
@@ -135,46 +136,26 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
 
   return (
     <>
-      {/* HERO */}
-      <section className="relative overflow-hidden bg-warm-white pt-28 md:pt-32 pb-16">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
-          <span
-            className="eyebrow mb-5"
-            style={{ display: "inline-flex", justifyContent: "center" }}
-          >
-            {data.eyebrow}
-          </span>
-          <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
-            {data.h1}
-          </h1>
+      {/* HERO — paper, so it continues the paper breadcrumbs above it */}
+      <Section ground="paper" className="pt-10 sm:pt-12">
+        <Container className="text-center">
+          <Eyebrow>{data.eyebrow}</Eyebrow>
+          <H1 className="mx-auto max-w-[22ch]">{data.h1}</H1>
           <ComparisonByline dateModified={dateModified} locale={locale} />
-          <p
-            className="text-ink-soft mt-8 mx-auto max-w-[62ch] leading-[1.55]"
-            style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
-          >
-            {data.lede}
-          </p>
-          <div data-md="skip" className="flex flex-wrap justify-center gap-3 mt-9">
-            <Link
-              href={demoHref}
-              className="inline-flex items-center gap-2 px-7 py-4 bg-ink text-white rounded-md text-[15px] font-semibold no-underline hover:bg-brand transition-colors"
-            >
-              {locale === "es" ? "Reserva una demo" : "Book a demo"} →
-            </Link>
-            <a
-              href="https://my.sealmetrics.com/register"
-              className="inline-flex items-center gap-2 px-7 py-4 border border-warm-200 text-ink rounded-md text-[15px] font-semibold no-underline hover:bg-warm-50 transition-colors"
-            >
+          <Lede className="mx-auto mt-8 max-w-[62ch]">{data.lede}</Lede>
+          <Actions className="justify-center">
+            <Button href={demoHref}>{locale === "es" ? "Reserva una demo" : "Book a demo"} →</Button>
+            <Button href="https://my.sealmetrics.com/register" variant="ghost-light">
               {locale === "es" ? "Empieza gratis" : "Start free"}
-            </a>
-          </div>
-          <p className="mt-4 font-mono text-[12px] text-ink-soft uppercase tracking-[0.06em]">
+            </Button>
+          </Actions>
+          <p className="mt-4 font-v5-mono text-[12px] text-v5-muted-light uppercase tracking-[0.06em]">
             {locale === "es"
               ? "Sin migración · Corre en paralelo · Decides tú"
               : "No migration · Run in parallel · You decide"}
           </p>
-        </div>
-      </section>
+        </Container>
+      </Section>
 
       {/* TL;DR (optional) */}
       {data.tldr ? (
@@ -182,22 +163,20 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
       ) : null}
 
       {/* GAP STATS */}
-      <section className="py-28 bg-warm-50 border-t border-warm-100">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+      <Section ground="paper-white" className="border-t border-v5-line-light">
+        <Container>
           <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
             <div>
-              <span className="eyebrow mb-5">
-                {locale === "es" ? "El hueco" : "The gap"}
-              </span>
-              <h2 className="h-section mt-5">
+              <Eyebrow>{locale === "es" ? "El hueco" : "The gap"}</Eyebrow>
+              <H2>
                 {locale === "es" ? (
                   <>Lo que <em>{competitor}</em> no cubre.</>
                 ) : (
                   <>Where <em>{competitor}</em> falls short.</>
                 )}
-              </h2>
+              </H2>
             </div>
-            <p className="text-[18px] leading-[1.55] text-ink-soft max-w-[54ch]">
+            <p className="text-[18px] leading-[1.55] text-v5-muted-light max-w-[54ch]">
               {data.hook}
             </p>
           </div>
@@ -205,39 +184,37 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
             {data.gapStats.map((s) => (
               <article
                 key={s.label}
-                className="bg-white border border-warm-100 rounded-xl p-6"
+                className="rounded-v5-lg border border-v5-line-light bg-v5-paper p-6"
               >
                 <div
-                  className="font-semibold tracking-[-0.025em] leading-none tabular-nums mb-2"
-                  style={{ fontSize: "clamp(26px, 3vw, 36px)", color: "#B5423B" }}
+                  className="font-semibold tracking-[-0.025em] leading-none tabular-nums mb-2 text-v5-negative-light"
+                  style={{ fontSize: "clamp(26px, 3vw, 36px)" }}
                 >
                   {s.n}
                 </div>
-                <div className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.1em] text-ink-soft mb-2">
+                <div className="font-v5-mono text-[11px] font-medium uppercase tracking-[0.06em] text-v5-muted-light mb-2">
                   {s.label}
                 </div>
-                <p className="text-[13.5px] leading-[1.55] text-ink-2">{s.detail}</p>
+                <p className="text-[13.5px] leading-[1.55] text-v5-ink">{s.detail}</p>
               </article>
             ))}
           </div>
-        </div>
-      </section>
+        </Container>
+      </Section>
 
       {/* COMPARISON TABLE */}
-      <section className="py-28 bg-white border-t border-warm-100">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+      <Section ground="paper" className="border-t border-v5-line-light">
+        <Container>
           <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
             <div>
-              <span className="eyebrow mb-5">
-                {locale === "es" ? "Comparativa" : "Comparison"}
-              </span>
-              <h2 className="h-section mt-5">
+              <Eyebrow>{locale === "es" ? "Comparativa" : "Comparison"}</Eyebrow>
+              <H2>
                 {locale === "es"
                   ? <>Feature a feature. <em>Sin rodeos.</em></>
                   : <>Feature by feature. <em>No spin.</em></>}
-              </h2>
+              </H2>
             </div>
-            <p className="text-[18px] leading-[1.55] text-ink-soft max-w-[54ch]">
+            <p className="text-[18px] leading-[1.55] text-v5-muted-light max-w-[54ch]">
               {locale === "es"
                 ? `La comparación honesta contra ${competitor}. Acepta sus fortalezas; destaca dónde queda corto para el eCommerce europeo moderno.`
                 : `The honest comparison against ${competitor}. Acknowledges its strengths; clear about where it falls short for modern European eCommerce.`}
@@ -254,7 +231,7 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
                   <a
                     key={b.id}
                     href={`#${b.id}`}
-                    className="px-4 py-2 rounded-full border border-warm-200 bg-warm-50 font-mono text-[11px] uppercase tracking-[0.1em] font-semibold text-ink no-underline hover:border-ink transition-colors"
+                    className="px-4 py-2 rounded-v5-pill border border-v5-line-light-2 bg-v5-paper-white font-v5-mono text-[12px] uppercase tracking-[0.06em] font-medium text-v5-ink no-underline hover:border-v5-ink transition-colors"
                   >
                     {locale === "es" ? b.es : b.en}
                   </a>
@@ -265,15 +242,13 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
                 if (cats.length === 0) return null;
                 return (
                   <div key={b.id} id={b.id} className="scroll-mt-28 mb-14 last:mb-0">
-                    <h3 className="text-[20px] font-semibold tracking-[-0.02em] text-ink mb-5">
-                      {locale === "es" ? b.es : b.en}
-                    </h3>
+                    <H3 className="mb-5">{locale === "es" ? b.es : b.en}</H3>
                     <VsTableCard cats={cats} competitor={competitor} locale={locale} />
                     {b.id === "technical" && data.techReportHref ? (
-                      <p className="mt-4 text-[14px] text-ink-2">
+                      <p className="mt-4 text-[14px] text-v5-ink">
                         <a
                           href={data.techReportHref}
-                          className="text-ink font-semibold no-underline border-b border-warm-200 pb-px hover:border-ink"
+                          className="text-v5-ink font-semibold no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink"
                         >
                           {data.techReportLabel ??
                             (locale === "es"
@@ -290,8 +265,8 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
             <VsTableCard cats={data.comparison} competitor={competitor} locale={locale} />
           )}
 
-          <div className="mt-6 p-6 bg-warm-50 border border-warm-100 rounded-xl text-center text-[15px] text-ink-2 leading-[1.55]">
-            <b className="text-ink font-semibold">
+          <div className="mt-6 p-6 bg-v5-paper-white border border-v5-line-light rounded-v5-lg text-center text-[15px] text-v5-ink leading-[1.55]">
+            <b className="text-v5-ink font-semibold">
               {locale === "es"
                 ? `No es "${competitor} está roto".`
                 : `Not "${competitor} is broken".`}
@@ -303,8 +278,8 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
               {locale === "es" ? "Corre ambos 30 días y decide." : "Run both 30 days and decide."}
             </em>
           </div>
-        </div>
-      </section>
+        </Container>
+      </Section>
 
       {/* FAQ */}
       <FaqAccordionV3
@@ -319,36 +294,31 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
 
       {/* CASE STUDY (optional) */}
       {data.caseStudy ? (
-        <section className="py-20 bg-warm-white border-t border-warm-100">
-          <div className="max-w-[860px] mx-auto px-5 sm:px-8">
-            <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
-              {data.caseStudy.eyebrow}
-            </span>
-            <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-ink mt-3 mb-6 leading-[1.15]">
+        <Section ground="paper-white" className="border-t border-v5-line-light">
+          <Container narrow>
+            <Eyebrow>{data.caseStudy.eyebrow}</Eyebrow>
+            <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.03em] text-v5-ink mb-6 leading-[1.15]">
               {data.caseStudy.title}
             </h2>
-            <blockquote
-              className="border-l-[3px] pl-6 py-1 italic"
-              style={{ borderColor: "#2E5C8A", color: "#0E0E0C" }}
-            >
+            <blockquote className="border-l-[3px] border-v5-quote pl-6 py-1 text-v5-ink">
               <p className="text-[20px] leading-[1.45] tracking-[-0.01em] font-medium">
                 &ldquo;{data.caseStudy.quote}&rdquo;
               </p>
-              <cite className="block mt-4 not-italic font-mono text-[11px] uppercase tracking-[0.1em] text-ink-soft font-semibold">
+              <cite className="block mt-4 not-italic font-v5-mono text-[12px] uppercase tracking-[0.06em] text-v5-muted-light font-medium">
                 {data.caseStudy.quoteAuthor}
               </cite>
             </blockquote>
-            <p className="mt-6 text-[15.5px] leading-[1.65] text-ink-2">
+            <p className="mt-6 text-[15.5px] leading-[1.65] text-v5-ink">
               {data.caseStudy.body}
             </p>
             <Link
               href={data.caseStudy.href}
-              className="inline-flex items-center gap-2 mt-6 text-ink font-semibold no-underline border-b border-warm-200 pb-px hover:border-ink"
+              className="inline-flex items-center gap-2 mt-6 text-v5-ink font-semibold no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink"
             >
               {data.caseStudy.linkLabel} →
             </Link>
-          </div>
-        </section>
+          </Container>
+        </Section>
       ) : null}
 
       {/* FINAL CTA */}

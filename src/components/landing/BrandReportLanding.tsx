@@ -1,3 +1,4 @@
+import { V5Page } from "@/components/v5";
 import Link from "next/link";
 import { BrandReportForm } from "@/components/forms/BrandReportForm";
 import { Picture } from "@/components/ui/Picture";
@@ -40,6 +41,7 @@ export function BrandReportLanding() {
     <>
       <LandingEvents landing="analiza-tu-marca-en-ia" />
       <main id="main-content" className="sig-brand-page lp-brand">
+<V5Page>
         <header className="lp-brand-header">
           {/* El logo no enlaza: en una landing de pago, volver a la home es una fuga. */}
           <Picture
@@ -102,7 +104,8 @@ export function BrandReportLanding() {
             Ver un informe de ejemplo
           </Link>
         </section>
-      </main>
+      </V5Page>
+</main>
       <LandingFooter locale="es" />
     </>
   );

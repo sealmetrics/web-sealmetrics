@@ -17,6 +17,7 @@ import {
   Close,
 } from "@/components/landing/RoasRealSections";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 /* Landing de conversión para tráfico frío de pago (eCommerce ES).
    noindex/follow por decisión: no targetea keyword, no tiene enlaces
@@ -56,6 +57,7 @@ export default function RoasRealPage() {
     <>
       <LandingHeader ctaHref="/es/audit/" ctaLabel="Auditoría gratuita" />
       <main id="main-content">
+        <V5Page>
         <Hero />
         <Symptoms />
         {/* La prueba social va justo detrás del síntoma: quien se reconoce en
@@ -72,6 +74,7 @@ export default function RoasRealPage() {
         <UseCases />
         <PriceDoors />
         <Close />
+        </V5Page>
       </main>
       <LandingFooter locale="es" />
     </>

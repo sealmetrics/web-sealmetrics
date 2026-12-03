@@ -1,3 +1,4 @@
+import { V5Page } from "@/components/v5";
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/ui/JsonLd";
@@ -60,6 +61,7 @@ export function FreeAccountLanding({ locale }: { locale: FreeAccountLocale }) {
     </header>
 
     <main id="main-content">
+<V5Page>
       <section className="reality-hero">
         <div className="reality-wrap">
           <div className="reality-hero-grid">
@@ -217,7 +219,8 @@ export function FreeAccountLanding({ locale }: { locale: FreeAccountLocale }) {
       <div className="reality-faq reality-wrap"><FaqSection items={faqs} locale={locale} heading={t.faqTitle} /></div>
 
       <section className="reality-final"><div className="reality-wrap"><p className="reality-kicker">{t.final.tag}</p><Title start={t.final.start} end={t.final.end} /><p>{t.final.body}</p><div data-md="skip" className="reality-actions"><Cta>{t.cta}</Cta></div><p className="reality-free"><strong>{t.free}</strong><span>{t.noCard}</span></p><p className="reality-final-line">{t.final.line}</p><Link className="reality-text-link" href={`${prefix}/demo/`} data-lp-event="lp_demo_click">{t.final.demo}<Arrow /></Link></div></section>
-    </main>
+    </V5Page>
+</main>
 
     <footer className="reality-footer"><div className="reality-wrap"><Image src="/logos/logo-sealmetrics.svg" width={168} height={30} alt="Sealmetrics" unoptimized /><p>{t.footer}</p><nav aria-label="Legal"><Link href="/privacy/">{t.privacy}</Link><Link href={locale === "es" ? "/es/terms/" : "/terms/"}>{t.terms}</Link></nav><span className="reality-mono">{t.company} · © 2026</span></div></footer>
   </div>;

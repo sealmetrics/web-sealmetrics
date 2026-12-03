@@ -44,7 +44,7 @@ export function Hero() {
         <div className="flex flex-wrap gap-3 items-center mt-9">
           <Link
             href={AUDIT}
-            className="inline-flex items-center gap-2 px-7 py-4 bg-ink text-white rounded-md text-[15px] font-semibold no-underline hover:bg-brand transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-4 bg-v5-acid text-black rounded-v5-pill shadow-v5-acid text-[15px] font-semibold no-underline hover:-translate-y-px transition"
           >
             Request your free audit <span aria-hidden="true">→</span>
           </Link>
@@ -143,7 +143,7 @@ export function RoasMath() {
             </span>
           </div>
 
-          <div className="px-8 py-7 bg-ink section-dark">
+          <div className="px-8 py-7 bg-v5-night section-dark">
             <p
               className="font-semibold text-white leading-[1.25] tracking-[-0.015em] max-w-[44ch]"
               style={{ fontSize: "clamp(18px,2.2vw,24px)" }}
@@ -593,9 +593,9 @@ const SPECS = [
 
 export function Machine() {
   return (
-    <section id="machine" className="py-24 bg-ink section-dark scroll-mt-24">
+    <section id="machine" className="py-24 bg-v5-night section-dark scroll-mt-24">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
-        <span className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-amber">08 · The machine</span>
+        <span className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-v5-acid">08 · The machine</span>
         <h2 className="h-section mt-5 max-w-[22ch]">
           It is not another analytics tool. It is <em>different engineering.</em>
         </h2>
@@ -606,7 +606,7 @@ export function Machine() {
 
         {GAUGES.map((g) => (
           <div key={g.title} className="mt-9 border border-dark-border rounded-xl p-7 sm:p-8">
-            <p className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-dark-text-tertiary mb-6">
+            <p className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-v5-muted-dark mb-6">
               {g.title}
             </p>
             {g.rows.map((r, i) => (
@@ -635,14 +635,14 @@ export function Machine() {
           <table className="w-full border-collapse text-[14.5px] min-w-[680px]">
             <thead>
               <tr>
-                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-dark-text-tertiary font-medium" />
+                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-v5-muted-dark font-medium" />
                 <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-brand font-medium">
                   Sealmetrics
                 </th>
-                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-dark-text-tertiary font-medium">
+                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-v5-muted-dark font-medium">
                   GA4
                 </th>
-                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-dark-text-tertiary font-medium">
+                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-v5-muted-dark font-medium">
                   Adobe Analytics
                 </th>
               </tr>
@@ -650,7 +650,7 @@ export function Machine() {
             <tbody>
               {TABLE_ROWS.map((row) => (
                 <tr key={row[0]}>
-                  <td className="p-4 border-b border-dark-border align-top text-dark-text-tertiary">{row[0]}</td>
+                  <td className="p-4 border-b border-dark-border align-top text-v5-muted-dark">{row[0]}</td>
                   <td className="p-4 border-b border-dark-border align-top text-white font-medium">{row[1]}</td>
                   <td className="p-4 border-b border-dark-border align-top text-dark-text-secondary">{row[2]}</td>
                   <td className="p-4 border-b border-dark-border align-top text-dark-text-secondary">{row[3]}</td>
@@ -696,7 +696,7 @@ export function Machine() {
             className="font-semibold tracking-[-0.02em] leading-[1.12] text-white max-w-[24ch] mx-auto"
             style={{ fontSize: "clamp(28px,3.6vw,44px)" }}
           >
-            From data to <span className="text-amber">why</span>.
+            From data to <span className="text-v5-acid">why</span>.
           </p>
         </div>
       </div>
@@ -713,14 +713,14 @@ function CodeBlock({ children }: { children: React.ReactNode }) {
   );
 }
 
-const CM = "text-dark-text-tertiary";
-const VAL = "text-amber";
+const CM = "text-v5-muted-dark";
+const VAL = "text-v5-acid";
 
 export function Implementation() {
   return (
     <section className="py-24 bg-white border-t border-warm-100">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10 grid md:grid-cols-[0.9fr_1.1fr] gap-10 md:gap-16 items-start">
-        <div>
+        <div className="min-w-0">
           <Eyebrow>09 · The implementation</Eyebrow>
           <h2 className="h-section mt-5">
             One line to measure. One to sell. <em>Or none at all.</em>
@@ -740,7 +740,7 @@ export function Implementation() {
           </p>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft mb-2.5">
             1 · Measurement pixel
           </p>
@@ -910,7 +910,7 @@ export function PriceDoors() {
             </p>
             <Link
               href={AUDIT}
-              className="inline-flex items-center gap-2 px-6 py-3.5 bg-ink text-white rounded-md text-[15px] font-semibold no-underline hover:bg-brand transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3.5 bg-v5-acid text-black rounded-v5-pill shadow-v5-acid text-[15px] font-semibold no-underline hover:-translate-y-px transition"
             >
               Request your free audit <span aria-hidden="true">→</span>
             </Link>
@@ -949,9 +949,9 @@ const CHECKS = [
 
 export function Close() {
   return (
-    <section className="py-28 md:py-32 bg-ink section-dark text-center">
+    <section className="py-28 md:py-32 bg-v5-night section-dark text-center">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
-        <span className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-amber">12</span>
+        <span className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-v5-acid">12</span>
 
         <ul className="list-none max-w-[34ch] mx-auto mt-10 mb-10 text-left">
           {CHECKS.map((c, i) => (
@@ -962,7 +962,7 @@ export function Close() {
               }`}
               style={{ fontSize: "clamp(19px,2.6vw,28px)" }}
             >
-              <span className="absolute left-0 top-[1.15em] font-mono text-[15px] text-amber" aria-hidden="true">
+              <span className="absolute left-0 top-[1.15em] font-mono text-[15px] text-v5-acid" aria-hidden="true">
                 →
               </span>
               {c}
@@ -976,7 +976,7 @@ export function Close() {
         >
           Do you trust that data?
           <br />
-          <span className="text-amber">For how much longer?</span>
+          <span className="text-v5-acid">For how much longer?</span>
         </p>
 
         <div className="flex flex-wrap gap-3 justify-center">

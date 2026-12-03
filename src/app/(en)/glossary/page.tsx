@@ -7,6 +7,7 @@ import { collectionPageSchema, breadcrumbSchema, itemListSchema, definedTermSetS
 import { getAlternates } from "@/lib/i18n/navigation";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Analytics Glossary — Web, GDPR & Attribution Terms",
@@ -45,7 +46,7 @@ const letters = Object.keys(byLetter).sort();
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glossary" }]} />
       <JsonLd data={collectionPageSchema({ name: "Analytics Glossary", description: "Clear definitions of web analytics terms.", url: "/glossary" })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }])} />
@@ -82,14 +83,14 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-10 bg-white border-t border-warm-100 sticky top-0 z-10">
+      <section className="py-10 bg-v5-paper-white border-t border-warm-100 sticky top-0 z-10">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <nav aria-label="Jump to letter" className="flex flex-wrap gap-1.5">
             {letters.map((letter) => (
               <a
                 key={letter}
                 href={`#${letter}`}
-                className="inline-flex items-center justify-center min-w-[32px] h-8 px-2 font-mono text-[12px] font-bold text-ink-soft no-underline border border-warm-100 rounded-[4px] hover:border-warm-200 hover:text-ink transition-colors"
+                className="inline-flex items-center justify-center min-w-[32px] h-8 px-2 font-mono text-[12px] font-bold text-ink-soft no-underline border border-warm-100 rounded-v5 hover:border-warm-200 hover:text-ink transition-colors"
               >
                 {letter}
               </a>
@@ -101,7 +102,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-v5-paper-white">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           {letters.map((letter) => (
             <div key={letter} id={letter} className="mb-14 last:mb-0 scroll-mt-24">
@@ -128,14 +129,14 @@ export default function Page() {
                     <Link
                       key={term.slug}
                       href={`/glossary/${term.slug}`}
-                      className="block p-5 bg-white border border-warm-100 rounded-xl no-underline group transition-all hover:border-warm-200 hover:-translate-y-0.5"
+                      className="block p-5 bg-v5-paper-white border border-warm-100 rounded-v5-lg no-underline group transition-all hover:border-warm-200 hover:-translate-y-0.5"
                     >
                       {body}
                     </Link>
                   ) : (
                     <div
                       key={term.slug}
-                      className="block p-5 bg-warm-white border border-warm-100 rounded-xl group"
+                      className="block p-5 bg-warm-white border border-warm-100 rounded-v5-lg group"
                     >
                       {body}
                     </div>
@@ -154,6 +155,6 @@ export default function Page() {
         ledeEn="30 minutes on your own site. We run Sealmetrics alongside GA4 and show the gap — live."
         ledeEs="30 min sobre tu web. Corremos Sealmetrics junto a GA4 y te mostramos el gap — en directo."
       />
-    </>
+    </V5Page>
   );
 }

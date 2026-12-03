@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { RelatedReading } from "@/components/ui/RelatedReading";
 import { CommercialModule } from "@/components/ui/CommercialModule";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Every Cookie Set by Every Major Analytics Tool, Cataloged",
@@ -38,11 +39,11 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
   const dates = postDates("analytics-tools-cookies-cataloged");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Every Cookie Set by Every Major Analytics Tool" }]} />
       <JsonLd data={articleSchema({ headline: "Every Cookie Set by Every Major Analytics Tool, Cataloged", description: "We cataloged every cookie set by GA4, Adobe Analytics, Mixpanel, PostHog, Piwik PRO, and cookieless tools.", ...dates, url: "/blog/analytics-tools-cookies-cataloged", category: "Privacy", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Every Cookie Set by Every Major Analytics Tool", url: "/blog/analytics-tools-cookies-cataloged" }])} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -60,7 +61,7 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -111,11 +112,11 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
               <tbody>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 font-medium text-text-primary">Sealmetrics</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-green-muted">0</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-green-muted">0</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-green-muted">0</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-green-muted">0</td>
-                  <td className="py-2.5 pl-3 text-right font-mono text-green-muted">&mdash;</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">0</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">0</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">0</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">0</td>
+                  <td className="py-2.5 pl-3 text-right font-mono text-[#267A5E]">&mdash;</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Plausible</td>
@@ -189,64 +190,64 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
           <div className="my-8 space-y-1.5" aria-label="Cookie count comparison chart">
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '0%', minWidth: '0px' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '0%', minWidth: '0px' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-green-muted w-[55px] shrink-0 text-right">0</span>
+              <span className="text-[0.75rem] font-mono text-[#267A5E] w-[55px] shrink-0 text-right">0</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '0%', minWidth: '0px' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '0%', minWidth: '0px' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[55px] shrink-0 text-right">0</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '0%', minWidth: '0px' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '0%', minWidth: '0px' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[55px] shrink-0 text-right">0</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '0%', minWidth: '0px' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '0%', minWidth: '0px' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[55px] shrink-0 text-right">0</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '16.7%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '16.7%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[55px] shrink-0 text-right">1</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '33.3%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '33.3%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[55px] shrink-0 text-right">2</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '33.3%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '33.3%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[55px] shrink-0 text-right">2</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '33.3%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '33.3%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[55px] shrink-0 text-right">2</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
-              <div className="flex-1 bg-warm-50 rounded-[2px] h-6">
-                <div className="h-full rounded-[2px]" style={{ width: '100%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '100%', backgroundColor: 'var(--color-red-alert)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-red-alert w-[55px] shrink-0 text-right">6</span>
             </div>
@@ -647,6 +648,6 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
       </div>
         <RelatedReading currentSlug="analytics-tools-cookies-cataloged" />
     </article>
-    </>
+    </V5Page>
   );
 }

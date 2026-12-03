@@ -11,6 +11,7 @@ import {
 import { getAlternates } from "@/lib/i18n/navigation";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const DATE_PUBLISHED = "2026-05-29";
 const DATE_MODIFIED = "2026-05-29";
@@ -98,7 +99,7 @@ const faqs = [
 
 export default function GdprAnalyticsGermanyPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "GDPR analytics", href: "/gdpr-analytics" }, { label: "Germany" }]} />
       <JsonLd
         data={breadcrumbSchema([
@@ -126,18 +127,18 @@ export default function GdprAnalyticsGermanyPage() {
         })}
       />
 
-      <section className="relative overflow-hidden bg-warm-white pt-28 md:pt-32 pb-12">
+      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Country — Germany · DSK · BfDI
           </span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Analytics in Germany.{" "}
-            <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>
+            <em className="italic-accent">
               Our reading of §25 TDDDG.
             </em>
           </h1>
-          <p className="text-ink-soft mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-v5-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             §25 TDDDG governs cookie consent in Germany, and the DSK
             does not extend its §25(2) exemption to audience
             measurement. Our reading is that no banner is needed for
@@ -174,10 +175,10 @@ export default function GdprAnalyticsGermanyPage() {
         ]}
       />
 
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">The 4 conditions we assess Sealmetrics against</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
             §25 TDDDG sets the rule. Because the DSK does not extend
             the exemption to audience measurement, these four
             conditions are how we read the boundary, not an exemption
@@ -188,19 +189,19 @@ export default function GdprAnalyticsGermanyPage() {
 
           <div className="mt-10 space-y-7">
             {criteria.map((c) => (
-              <div key={c.n} className="border border-warm-100 rounded-2xl p-6 bg-warm-white">
+              <div key={c.n} className="border border-v5-line-light rounded-v5-lg p-6 bg-v5-paper-white">
                 <div className="flex items-baseline gap-4 mb-3">
-                  <span className="font-mono text-[13px] font-semibold text-brand">{c.n}</span>
-                  <h3 className="text-[18px] font-semibold text-ink">{c.title}</h3>
+                  <span className="font-v5-mono text-[13px] font-semibold text-brand">{c.n}</span>
+                  <h3 className="text-[18px] font-semibold text-v5-ink">{c.title}</h3>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-4">
                   <div>
-                    <span className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-ink-soft font-semibold">German requirement</span>
-                    <p className="mt-2 text-[14.5px] leading-[1.65] text-ink-soft">{c.requirement}</p>
+                    <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.12em] text-v5-muted-light font-semibold">German requirement</span>
+                    <p className="mt-2 text-[14.5px] leading-[1.65] text-v5-muted-light">{c.requirement}</p>
                   </div>
                   <div>
-                    <span className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-semibold">Sealmetrics</span>
-                    <p className="mt-2 text-[14.5px] leading-[1.65] text-ink">{c.us}</p>
+                    <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-semibold">Sealmetrics</span>
+                    <p className="mt-2 text-[14.5px] leading-[1.65] text-v5-ink">{c.us}</p>
                   </div>
                 </div>
               </div>
@@ -209,10 +210,10 @@ export default function GdprAnalyticsGermanyPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-warm-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Why this matters more in Germany</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
             Germany consistently posts the highest cookie-rejection
             rates in Europe. The cultural baseline of privacy
             consciousness, the early hardening of §25 TDDDG (December
@@ -223,19 +224,19 @@ export default function GdprAnalyticsGermanyPage() {
           </p>
 
           <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5">
-            <div className="border border-warm-100 rounded-2xl p-6 bg-white">
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Rejection rate</span>
-              <p className="mt-3 text-[28px] font-semibold tracking-[-0.02em] text-ink leading-none">60–70%</p>
-              <p className="mt-3 text-[14px] leading-[1.6] text-ink-soft">
+            <div className="border border-v5-line-light rounded-v5-lg p-6 bg-v5-paper-white">
+              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Rejection rate</span>
+              <p className="mt-3 text-[28px] font-semibold tracking-[-0.02em] text-v5-ink leading-none">60–70%</p>
+              <p className="mt-3 text-[14px] leading-[1.6] text-v5-muted-light">
                 Consumer B2C average for standard banners. B2B and
                 privacy-aware audiences push higher. Cookie-based
                 analytics measure the consenting minority only.
               </p>
             </div>
-            <div className="border border-warm-100 rounded-2xl p-6 bg-white">
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Enforcement intensity</span>
-              <p className="mt-3 text-[28px] font-semibold tracking-[-0.02em] text-ink leading-none">16 DPAs</p>
-              <p className="mt-3 text-[14px] leading-[1.6] text-ink-soft">
+            <div className="border border-v5-line-light rounded-v5-lg p-6 bg-v5-paper-white">
+              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Enforcement intensity</span>
+              <p className="mt-3 text-[28px] font-semibold tracking-[-0.02em] text-v5-ink leading-none">16 DPAs</p>
+              <p className="mt-3 text-[14px] leading-[1.6] text-v5-muted-light">
                 Federal BfDI plus 16 state DPAs. Each has Art. 5(3) /
                 §25 TDDDG jurisdiction. LfD Bayern and LDI NRW are
                 historically the most active enforcers.
@@ -245,10 +246,10 @@ export default function GdprAnalyticsGermanyPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">German primary sources</h2>
-          <ul className="mt-8 space-y-3 text-[15.5px] leading-[1.7] text-ink-soft list-none pl-0">
+          <ul className="mt-8 space-y-3 text-[15.5px] leading-[1.7] text-v5-muted-light list-none pl-0">
             <li className="flex gap-3">
               <span className="text-brand" aria-hidden>—</span>
               <a href="https://www.gesetze-im-internet.de/ttdsg/__25.html" target="_blank" rel="noopener noreferrer" className="text-brand underline decoration-1 underline-offset-2">
@@ -271,14 +272,14 @@ export default function GdprAnalyticsGermanyPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-warm-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Common DPO questions</h2>
-          <dl className="mt-12 divide-y divide-warm-100 border-y border-warm-100">
+          <dl className="mt-12 divide-y divide-v5-line-light border-y border-v5-line-light">
             {faqs.map((f) => (
               <div key={f.q} className="py-7">
-                <dt className="text-[17px] font-semibold text-ink mb-3">{f.q}</dt>
-                <dd data-speakable className="faq-answer text-[15.5px] leading-[1.7] text-ink-soft max-w-[68ch]">
+                <dt className="text-[17px] font-semibold text-v5-ink mb-3">{f.q}</dt>
+                <dd data-speakable className="faq-answer text-[15.5px] leading-[1.7] text-v5-muted-light max-w-[68ch]">
                   {f.a}
                 </dd>
               </div>
@@ -287,57 +288,57 @@ export default function GdprAnalyticsGermanyPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[960px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-12">
             <Link
               href="/consentless-analytics"
-              className="group block border border-warm-100 rounded-xl p-7 bg-warm-white no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5"
+              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-brand transition-colors">Consentless analytics</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-ink-soft">
+              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Consentless analytics</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
                 The full legal framework — GDPR + ePrivacy + 6 EU authorities aligned.
               </p>
             </Link>
             <Link
               href="/gdpr-analytics/france"
-              className="group block border border-warm-100 rounded-xl p-7 bg-warm-white no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5"
+              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Country</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-brand transition-colors">France — CNIL exemption</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-ink-soft">
+              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Country</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">France — CNIL exemption</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
                 The 5 CNIL criteria and the 14-point self-assessment.
               </p>
             </Link>
             <Link
               href="/blog/gdpr-analytics-without-consent"
-              className="group block border border-warm-100 rounded-xl p-7 bg-warm-white no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5"
+              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Blog</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-brand transition-colors">GDPR analytics without consent</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-ink-soft">
+              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Blog</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">GDPR analytics without consent</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
                 The Art. 6 / Art. 5(3) reasoning — equally relevant for §25 TDDDG.
               </p>
             </Link>
             <Link
               href="/blog/consent-banner-impact-on-analytics"
-              className="group block border border-warm-100 rounded-xl p-7 bg-warm-white no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5"
+              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Blog</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-brand transition-colors">Banner impact on analytics data</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-ink-soft">
+              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Blog</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Banner impact on analytics data</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
                 Rejection rates by country — Germany at the top of the table.
               </p>
             </Link>
             <Link
               href="/reg-gap-analysis"
-              className="group block border border-warm-100 rounded-xl p-7 bg-warm-white no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5"
+              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Tool</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-brand transition-colors">Regulatory gap analysis</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-ink-soft">
+              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Tool</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Regulatory gap analysis</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
                 Audit your stack requirement by requirement — and see where it falls out of compliance.
               </p>
             </Link>
@@ -347,11 +348,11 @@ export default function GdprAnalyticsGermanyPage() {
 
       <FinalCtaSharedV3
         locale="en"
-        titleEn={<>One <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>DSK review</em>. With your DPO.</>}
-        titleEs={<>Una <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>revisión DSK</em>. Con tu DPO.</>}
+        titleEn={<>One <em className="italic-accent">DSK review</em>. With your DPO.</>}
+        titleEs={<>Una <em className="italic-accent">revisión DSK</em>. Con tu DPO.</>}
         ledeEn="Book with the founder. Bring your DPO. We walk through the §25 TDDDG criteria live and ship the DPA + TPSR on the call."
         ledeEs="Reserva con el founder. Trae a tu DPO. Repasamos §25 TDDDG en directo y enviamos DPA + TPSR en la llamada."
       />
-    </>
+    </V5Page>
   );
 }

@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "GA4 y Google Ads: la separacion que nadie vio venir",
@@ -43,7 +44,7 @@ export default function GA4GoogleAdsSeparationPage() {
   const dates = postDates("ga4-google-ads-separation", "es");
 
   return (
-    <>
+    <V5Page>
       <Breadcrumbs
         items={[
           { label: "Blog", href: "/es/blog" },
@@ -73,7 +74,7 @@ export default function GA4GoogleAdsSeparationPage() {
           { name: "GA4 y Google Ads", url: "/es/blog/ga4-google-ads-separation" },
         ], "es")}
       />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -91,7 +92,7 @@ export default function GA4GoogleAdsSeparationPage() {
           </header>
 
           {/* Key Takeaways */}
-          <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Puntos clave
             </h2>
@@ -201,8 +202,8 @@ export default function GA4GoogleAdsSeparationPage() {
                 </thead>
                 <tbody className="text-text-secondary">
                   <tr className="border-b border-warm-100">
-                    <td className="py-3 pr-4 font-mono text-green-muted">ON</td>
-                    <td className="py-3 pr-4 font-mono text-green-muted">
+                    <td className="py-3 pr-4 font-mono text-[#267A5E]">ON</td>
+                    <td className="py-3 pr-4 font-mono text-[#267A5E]">
                       granted
                     </td>
                     <td className="py-3">
@@ -210,7 +211,7 @@ export default function GA4GoogleAdsSeparationPage() {
                     </td>
                   </tr>
                   <tr className="border-b border-warm-100">
-                    <td className="py-3 pr-4 font-mono text-green-muted">ON</td>
+                    <td className="py-3 pr-4 font-mono text-[#267A5E]">ON</td>
                     <td className="py-3 pr-4 font-mono text-red-alert">
                       denied
                     </td>
@@ -220,7 +221,7 @@ export default function GA4GoogleAdsSeparationPage() {
                   </tr>
                   <tr className="border-b border-warm-100">
                     <td className="py-3 pr-4 font-mono text-red-alert">OFF</td>
-                    <td className="py-3 pr-4 font-mono text-green-muted">
+                    <td className="py-3 pr-4 font-mono text-[#267A5E]">
                       granted
                     </td>
                     <td className="py-3">
@@ -262,7 +263,7 @@ export default function GA4GoogleAdsSeparationPage() {
                 </thead>
                 <tbody className="text-text-secondary">
                   <tr className="border-b border-warm-100">
-                    <td className="py-3 pr-4 font-mono text-green-muted">
+                    <td className="py-3 pr-4 font-mono text-[#267A5E]">
                       granted
                     </td>
                     <td className="py-3">
@@ -553,6 +554,6 @@ export default function GA4GoogleAdsSeparationPage() {
           </div>
         </div>
       </article>
-    </>
+    </V5Page>
   );
 }

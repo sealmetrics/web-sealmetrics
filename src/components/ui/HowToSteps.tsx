@@ -39,23 +39,23 @@ export function HowToSteps({
           className="grid grid-cols-[2.25rem_minmax(0,1fr)] gap-x-4 gap-y-3 items-baseline scroll-mt-24"
         >
           <span
-            className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand tabular-nums"
+            className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-v5-acid-ink tabular-nums"
             aria-hidden
           >
             {String(i + 1).padStart(2, "0")}
           </span>
-          <h3 className="text-[19px] font-semibold text-ink leading-[1.3] m-0">{step.name}</h3>
+          <h3 className="text-[19px] font-semibold text-v5-ink leading-[1.3] m-0">{step.name}</h3>
           <div className="col-start-2 space-y-4">
-            <p className="text-[15.5px] leading-[1.65] text-ink-soft m-0 max-w-[62ch]">{step.text}</p>
+            <p className="text-[15.5px] leading-[1.65] text-v5-muted-light m-0 max-w-[62ch]">{step.text}</p>
             {step.code?.length ? (
               <div className="space-y-3">
                 {step.code.map((block) => (
                   <div key={block.label}>
-                    <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-ink-soft/80 mb-1.5 m-0">
+                    <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-v5-muted-light mb-1.5 m-0">
                       {block.label}
                     </p>
-                    <div className="overflow-x-auto border border-warm-100 bg-warm-50">
-                      <pre className="m-0 p-4 text-[13px] leading-[1.6] text-ink">
+                    <div className="overflow-x-auto border border-v5-line-light bg-v5-paper-white">
+                      <pre className="m-0 p-4 text-[13px] leading-[1.6] text-v5-ink">
                         <code className={block.language ? `language-${block.language}` : undefined}>
                           {block.body}
                         </code>
@@ -66,7 +66,7 @@ export function HowToSteps({
               </div>
             ) : null}
             {step.note ? (
-              <p className="text-[14.5px] leading-[1.6] text-ink-soft m-0 max-w-[62ch]">{step.note}</p>
+              <p className="text-[14.5px] leading-[1.6] text-v5-muted-light m-0 max-w-[62ch]">{step.note}</p>
             ) : null}
           </div>
         </li>

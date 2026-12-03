@@ -12,6 +12,7 @@ import {
 import { getAlternates } from "@/lib/i18n/navigation";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const PILLAR_DATE_PUBLISHED = "2026-05-28";
 const PILLAR_DATE_MODIFIED = "2026-09-21";
@@ -72,7 +73,7 @@ const faqs = [
 
 export default function CookielessAnalyticsPillar() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Cookieless analytics" }]} />
       <JsonLd
         data={breadcrumbSchema([
@@ -104,7 +105,7 @@ export default function CookielessAnalyticsPillar() {
       />
 
       {/* HERO */}
-      <section className="relative overflow-hidden bg-warm-white pt-28 md:pt-32 pb-12">
+      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span
             className="eyebrow mb-5"
@@ -117,16 +118,13 @@ export default function CookielessAnalyticsPillar() {
             style={{ maxWidth: "22ch" }}
           >
             Analytics without cookies.{" "}
-            <em
-              className="italic font-medium"
-              style={{ color: "#E8B84B", fontStyle: "italic" }}
-            >
+            <em className="italic-accent">
               Complete data, by architecture.
             </em>
           </h1>
           <ComparisonByline dateModified={PILLAR_DATE_MODIFIED} locale="en" />
           <p
-            className="text-ink-soft mt-8 mx-auto max-w-[64ch] leading-[1.55]"
+            className="text-v5-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]"
             style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
           >
             In 2026, cookie-based analytics misses a large and uneven share of
@@ -178,12 +176,12 @@ export default function CookielessAnalyticsPillar() {
       />
 
       {/* WHY COOKIES FAIL */}
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">
             Why cookie-based analytics fails in 2026
           </h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
             The cookie was designed in 1994 for session continuity — keeping
             you logged in, holding a shopping cart. Its use for analytics was
             a later adaptation that depended on conditions that no longer
@@ -193,10 +191,10 @@ export default function CookielessAnalyticsPillar() {
 
           <div className="mt-10 space-y-8">
             <div>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
                 1. Consent rejection — 40 to 60% of traffic, in our experience
               </h3>
-              <p className="text-[16px] leading-[1.7] text-ink-soft">
+              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
                 Since the 2019 CNIL and ICO guidance hardened, a consent
                 banner is required before any non-essential cookie is set.
                 In our experience with clients, between 40% and 60% of
@@ -208,10 +206,10 @@ export default function CookielessAnalyticsPillar() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
                 2. Ad blockers — a share that varies by audience
               </h3>
-              <p className="text-[16px] leading-[1.7] text-ink-soft">
+              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
                 uBlock, AdBlock Plus and the Brave browser ship rule lists
                 that strip third-party analytics scripts before they
                 execute. The visitor never registers in your GA4 property at
@@ -222,11 +220,11 @@ export default function CookielessAnalyticsPillar() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
                 3. Safari ITP and Firefox ETP — 7-day cap on first-party
                 cookies
               </h3>
-              <p className="text-[16px] leading-[1.7] text-ink-soft">
+              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
                 Even when the visitor consents, Safari&apos;s Intelligent
                 Tracking Prevention caps first-party analytics cookies at 7
                 days. Firefox does the same. A user who browses on Tuesday
@@ -237,7 +235,7 @@ export default function CookielessAnalyticsPillar() {
             </div>
           </div>
 
-          <p className="mt-10 text-[17px] leading-[1.75] text-ink-soft">
+          <p className="mt-10 text-[17px] leading-[1.75] text-v5-muted-light">
             Stack those losses and{" "}
             <Link
               href="/blog/why-ga4-misses-traffic"
@@ -255,10 +253,10 @@ export default function CookielessAnalyticsPillar() {
       </section>
 
       {/* HOW IT WORKS */}
-      <section className="py-20 bg-warm-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">How analytics works without cookies</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
             The architecture removes the cookie as a tracking primitive and
             replaces it with aggregate, first-party event counting. Three
             layers, one pipeline:
@@ -266,16 +264,16 @@ export default function CookielessAnalyticsPillar() {
 
           <ol className="mt-10 space-y-6 list-none pl-0 counter-reset:step">
             <li className="pl-12 relative">
-              <span className="absolute left-0 top-0 font-mono text-[13px] font-semibold text-brand">
+              <span className="absolute left-0 top-0 font-v5-mono text-[13px] font-semibold text-brand">
                 01
               </span>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
                 First-party pixel on your own subdomain
               </h3>
-              <p className="text-[16px] leading-[1.7] text-ink-soft">
+              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
                 A small JavaScript tag (846 bytes in our case) sends each
                 pageview to{" "}
-                <code className="font-mono text-[14px] bg-warm-100 px-1.5 py-0.5 rounded">
+                <code className="font-v5-mono text-[14px] bg-v5-line-light px-1.5 py-0.5 rounded-v5-sm">
                   pixel.yourdomain.com
                 </code>
                 — a subdomain of your own domain, not a third-party host,
@@ -289,13 +287,13 @@ export default function CookielessAnalyticsPillar() {
             </li>
 
             <li className="pl-12 relative">
-              <span className="absolute left-0 top-0 font-mono text-[13px] font-semibold text-brand">
+              <span className="absolute left-0 top-0 font-v5-mono text-[13px] font-semibold text-brand">
                 02
               </span>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
                 Aggregate server-side event counting
               </h3>
-              <p className="text-[16px] leading-[1.7] text-ink-soft">
+              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
                 The pixel endpoint runs in Dublin and counts events at
                 channel, campaign and landing-page level. No persistent user identifier
                 is created. No fingerprint of IP plus User-Agent is stored.
@@ -306,13 +304,13 @@ export default function CookielessAnalyticsPillar() {
             </li>
 
             <li className="pl-12 relative">
-              <span className="absolute left-0 top-0 font-mono text-[13px] font-semibold text-brand">
+              <span className="absolute left-0 top-0 font-v5-mono text-[13px] font-semibold text-brand">
                 03
               </span>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
                 Last-click attribution and aggregate reporting
               </h3>
-              <p className="text-[16px] leading-[1.7] text-ink-soft">
+              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
                 Each conversion event is attributed to the source of the
                 session in which it happened — last-click, scoped to the
                 session, with no lookback window across sessions. Aggregates flow into
@@ -323,7 +321,7 @@ export default function CookielessAnalyticsPillar() {
             </li>
           </ol>
 
-          <p className="mt-10 text-[17px] leading-[1.75] text-ink-soft">
+          <p className="mt-10 text-[17px] leading-[1.75] text-v5-muted-light">
             The full architecture — pixel, pipeline, reporting layer — is
             documented on{" "}
             <Link
@@ -345,22 +343,22 @@ export default function CookielessAnalyticsPillar() {
       </section>
 
       {/* WHAT IT CAPTURES / DOESN'T */}
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[1000px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">
             What you measure — and what you don&apos;t
           </h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft text-center max-w-[64ch] mx-auto">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light text-center max-w-[64ch] mx-auto">
             The honesty matters. Anyone who tells you cookieless analytics
             does everything cookie-based did is selling, not informing.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
-            <div className="border border-warm-100 rounded-2xl p-7 bg-warm-white">
-              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">
+            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
+              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">
                 What it captures
               </h3>
-              <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
+              <ul className="space-y-3 text-[15px] leading-[1.7] text-v5-ink list-none pl-0">
                 {[
                   "Pageviews, sessions and conversion events — without consent gaps.",
                   "Channel, campaign, source and medium for every event.",
@@ -377,14 +375,14 @@ export default function CookielessAnalyticsPillar() {
               </ul>
             </div>
 
-            <div className="border border-warm-100 rounded-2xl p-7 bg-warm-white">
+            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
               <h3
-                className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] mb-4"
-                style={{ color: "#B5423B" }}
+                className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] mb-4"
+                style={{ color: "var(--color-v5-negative-light)" }}
               >
                 What it does not
               </h3>
-              <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
+              <ul className="space-y-3 text-[15px] leading-[1.7] text-v5-ink list-none pl-0">
                 {[
                   "Identify a returning visitor across sessions.",
                   "Build per-user behavioural profiles.",
@@ -394,7 +392,7 @@ export default function CookielessAnalyticsPillar() {
                   "Provide individual-level retargeting audiences (use Google/Meta pixels for that, run in parallel).",
                 ].map((s) => (
                   <li key={s} className="flex gap-3">
-                    <span style={{ color: "#B5423B" }} aria-hidden>—</span>
+                    <span style={{ color: "var(--color-v5-negative-light)" }} aria-hidden>—</span>
                     <span>{s}</span>
                   </li>
                 ))}
@@ -402,7 +400,7 @@ export default function CookielessAnalyticsPillar() {
             </div>
           </div>
 
-          <p className="mt-12 text-[17px] leading-[1.75] text-ink-soft max-w-[64ch] mx-auto text-center">
+          <p className="mt-12 text-[17px] leading-[1.75] text-v5-muted-light max-w-[64ch] mx-auto text-center">
             For a CMO defending media spend, a CFO reconciling channel
             revenue against the P&amp;L, or an eCommerce manager whose
             decisions live or die by traffic mix, the left column is the
@@ -413,12 +411,12 @@ export default function CookielessAnalyticsPillar() {
       </section>
 
       {/* COMPARISON TABLE */}
-      <section className="py-20 bg-warm-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[960px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">
             Cookie-based vs first-party server-side
           </h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft text-center max-w-[60ch] mx-auto">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light text-center max-w-[60ch] mx-auto">
             The architectural difference shows up in six places that matter
             for measurement decisions.
           </p>
@@ -426,19 +424,19 @@ export default function CookielessAnalyticsPillar() {
           <div className="mt-12 overflow-x-auto">
             <table className="w-full text-[15px] border-collapse">
               <thead>
-                <tr className="border-b border-warm-200">
-                  <th className="text-left py-3 pr-4 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft font-semibold">
+                <tr className="border-b border-v5-line-light-2">
+                  <th className="text-left py-3 pr-4 font-v5-mono text-[11px] uppercase tracking-[0.14em] text-v5-muted-light font-semibold">
                     Dimension
                   </th>
-                  <th className="text-left py-3 px-4 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft font-semibold">
+                  <th className="text-left py-3 px-4 font-v5-mono text-[11px] uppercase tracking-[0.14em] text-v5-muted-light font-semibold">
                     Cookie-based (GA4, GA360, Adobe)
                   </th>
-                  <th className="text-left py-3 pl-4 font-mono text-[11px] uppercase tracking-[0.14em] text-brand font-semibold">
+                  <th className="text-left py-3 pl-4 font-v5-mono text-[11px] uppercase tracking-[0.14em] text-brand font-semibold">
                     First-party server-side
                   </th>
                 </tr>
               </thead>
-              <tbody className="text-ink">
+              <tbody className="text-v5-ink">
                 {[
                   ["Traffic captured (EU)", "Consent-dependent — lost to consent, ad-block and ITP (GA4 missed 29% of visits on a measured store)", "Not reduced by consent — no script, no expiry"],
                   ["Consent banner", "Required before any tracking", "Not required for Sealmetrics' own analytics, in our self-assessment"],
@@ -448,9 +446,9 @@ export default function CookielessAnalyticsPillar() {
                   ["Attribution model", "Data-driven or last-click on consented traffic", "Last-click on data without consent gaps"],
                   ["Data residency", "US default (GA), EU optional (Adobe, Piwik)", "EU-only (Dublin)"],
                 ].map(([dim, cookie, server]) => (
-                  <tr key={dim} className="border-b border-warm-100">
+                  <tr key={dim} className="border-b border-v5-line-light">
                     <td className="py-3 pr-4 font-medium">{dim}</td>
-                    <td className="py-3 px-4 text-ink-soft">{cookie}</td>
+                    <td className="py-3 px-4 text-v5-muted-light">{cookie}</td>
                     <td className="py-3 pl-4">{server}</td>
                   </tr>
                 ))}
@@ -458,7 +456,7 @@ export default function CookielessAnalyticsPillar() {
             </table>
           </div>
 
-          <p className="mt-10 text-[15px] leading-[1.7] text-ink-soft text-center">
+          <p className="mt-10 text-[15px] leading-[1.7] text-v5-muted-light text-center">
             For the full feature-by-feature comparison against GA4, see{" "}
             <Link
               href="/vs-ga4"
@@ -480,10 +478,10 @@ export default function CookielessAnalyticsPillar() {
       </section>
 
       {/* BY SECTOR */}
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[960px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">By your sector</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft text-center max-w-[60ch] mx-auto">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light text-center max-w-[60ch] mx-auto">
             The architecture is the same. The reconciliation patterns, KPIs
             and integration shape change with the model.
           </p>
@@ -518,18 +516,18 @@ export default function CookielessAnalyticsPillar() {
               <Link
                 key={s.href}
                 href={s.href}
-                className="group block border border-warm-100 rounded-xl p-7 bg-warm-white no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5"
+                className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
               >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">
+                <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">
                   {s.tag}
                 </span>
-                <h3 className="mt-3 text-[20px] font-semibold tracking-[-0.01em] text-ink leading-[1.25] group-hover:text-brand transition-colors">
+                <h3 className="mt-3 text-[20px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.25] group-hover:text-v5-acid-ink transition-colors">
                   {s.title}
                 </h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-ink-soft">
+                <p className="mt-3 text-[15px] leading-[1.6] text-v5-muted-light">
                   {s.lede}
                 </p>
-                <span className="inline-flex items-center gap-1.5 mt-5 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">
+                <span className="inline-flex items-center gap-1.5 mt-5 font-v5-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">
                   Read →
                 </span>
               </Link>
@@ -539,10 +537,10 @@ export default function CookielessAnalyticsPillar() {
       </section>
 
       {/* WHERE IT FITS */}
-      <section className="py-20 bg-warm-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Where it fits in your analytics stack</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-ink-soft">
+          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
             Cookieless analytics is not a replacement for every tool. It is
             the measurement layer — the source of truth for &ldquo;how much
             traffic came in, where from, and what did it do.&rdquo; The rest
@@ -551,10 +549,10 @@ export default function CookielessAnalyticsPillar() {
 
           <div className="mt-10 space-y-6">
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">
+              <h3 className="text-[17px] font-semibold text-v5-ink mb-2">
                 Alongside GA4 (for Google Ads conversion import)
               </h3>
-              <p className="text-[15px] leading-[1.7] text-ink-soft">
+              <p className="text-[15px] leading-[1.7] text-v5-muted-light">
                 Keep GA4 running for the integrations Google reserves for
                 its own product: Ads conversion import, the Search Console
                 join. Use Sealmetrics as the number you make decisions on.
@@ -563,10 +561,10 @@ export default function CookielessAnalyticsPillar() {
             </div>
 
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">
+              <h3 className="text-[17px] font-semibold text-v5-ink mb-2">
                 Alongside Mixpanel / Amplitude (for product analytics)
               </h3>
-              <p className="text-[15px] leading-[1.7] text-ink-soft">
+              <p className="text-[15px] leading-[1.7] text-v5-muted-light">
                 Product analytics needs user-level identification — logged-in
                 event streams, cohort retention, feature usage by account.
                 That is a different tool category. Run it after authentication;
@@ -575,10 +573,10 @@ export default function CookielessAnalyticsPillar() {
             </div>
 
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">
+              <h3 className="text-[17px] font-semibold text-v5-ink mb-2">
                 Alongside BigQuery (for warehouse modelling)
               </h3>
-              <p className="text-[15px] leading-[1.7] text-ink-soft">
+              <p className="text-[15px] leading-[1.7] text-v5-muted-light">
                 Full-resolution event and conversion counts export to
                 BigQuery on every plan, the free Agentic tier included — no ETL, no sampling.
                 Marketing-mix modelling, finance reconciliation and custom
@@ -587,10 +585,10 @@ export default function CookielessAnalyticsPillar() {
             </div>
 
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">
+              <h3 className="text-[17px] font-semibold text-v5-ink mb-2">
                 Not a replacement for Meta or Google ad pixels
               </h3>
-              <p className="text-[15px] leading-[1.7] text-ink-soft">
+              <p className="text-[15px] leading-[1.7] text-v5-muted-light">
                 Retargeting audiences and on-platform optimisation still
                 need their respective pixels. They serve the bidder, not the
                 measurement. Keep them; measure their actual contribution
@@ -602,18 +600,18 @@ export default function CookielessAnalyticsPillar() {
       </section>
 
       {/* FAQ */}
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Common questions</h2>
-          <dl className="mt-12 divide-y divide-warm-100 border-y border-warm-100">
+          <dl className="mt-12 divide-y divide-v5-line-light border-y border-v5-line-light">
             {faqs.map((f) => (
               <div key={f.q} className="py-7">
-                <dt className="text-[17px] font-semibold text-ink mb-3">
+                <dt className="text-[17px] font-semibold text-v5-ink mb-3">
                   {f.q}
                 </dt>
                 <dd
                   data-speakable
-                  className="faq-answer text-[15.5px] leading-[1.7] text-ink-soft max-w-[68ch]"
+                  className="faq-answer text-[15.5px] leading-[1.7] text-v5-muted-light max-w-[68ch]"
                 >
                   {f.a}
                 </dd>
@@ -627,20 +625,14 @@ export default function CookielessAnalyticsPillar() {
         locale="en"
         titleEn={
           <>
-            See your <em
-              className="italic font-medium"
-              style={{ color: "#E8B84B", fontStyle: "italic" }}
-            >
+            See your <em className="italic-accent">
               complete data
             </em> in 30 minutes.
           </>
         }
         titleEs={
           <>
-            Ve tus <em
-              className="italic font-medium"
-              style={{ color: "#E8B84B", fontStyle: "italic" }}
-            >
+            Ve tus <em className="italic-accent">
               datos completos
             </em> en 30 minutos.
           </>
@@ -648,6 +640,6 @@ export default function CookielessAnalyticsPillar() {
         ledeEn="Book a walkthrough with the founder. We run the gap calculator on your real traffic and show you what GA4 is missing this month."
         ledeEs="Reserva 30 min con el founder. Pasamos tu tráfico real por la calculadora y te enseñamos lo que GA4 no ve este mes."
       />
-    </>
+    </V5Page>
   );
 }

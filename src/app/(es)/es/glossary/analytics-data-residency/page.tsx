@@ -8,6 +8,7 @@ import { glossaryHref } from "@/lib/content/glossary-es";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "¿Qué es la residencia del dato? — Glosario",
@@ -36,18 +37,18 @@ export const metadata: Metadata = {
 
 export default function AnalyticsDataResidencyEsPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Residencia del dato en analítica" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Residencia del dato en analítica", description: "La ubicación geográfica donde se procesa y almacena el dato de analítica, que determina el marco legal aplicable.", url: "/es/glossary/analytics-data-residency", related: [{ name: "Cumplimiento RGPD en analítica", url: glossaryHref("gdpr-analytics-compliance", "es") }, { name: "Recolección de datos first-party", url: glossaryHref("first-party-data-collection", "es") }, { name: "Plataforma de gestión de consentimiento", url: glossaryHref("consent-management-platform", "es") }, { name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Residencia del dato en analítica", url: "/es/glossary/analytics-data-residency" }], "es")} />
-      <article className="pt-12 pb-28 bg-white">
+      <article className="pt-12 pb-28 bg-v5-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es la residencia del dato en analítica?</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-[4px]">
+          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               La ubicación geográfica donde se procesa y almacena el dato de analítica. La residencia determina qué marco legal gobierna el dato, qué mecanismos de transferencia hacen falta y si el tratamiento cumple los estándares regionales, como el RGPD.
             </p>
@@ -89,6 +90,6 @@ export default function AnalyticsDataResidencyEsPage() {
         </div>
       </div>
     </article>
-    </>
+    </V5Page>
   );
 }

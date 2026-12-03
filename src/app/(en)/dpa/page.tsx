@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Data Processing Agreement — Sealmetrics",
@@ -73,7 +74,7 @@ function Tbl({ rows }: { rows: string[][] }) {
 
 export default function DpaPage() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "DPA" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "DPA", url: "/dpa" }])} />
       <section className="pt-12 pb-28 bg-white">
@@ -447,6 +448,6 @@ export default function DpaPage() {
           </div>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

@@ -692,7 +692,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
           type="button"
           onClick={handleNext}
           disabled={!canAdvance || submitting}
-          className="inline-flex items-center gap-2 px-6 py-3 bg-ink text-white rounded-md text-[14px] font-semibold no-underline hover:bg-brand transition-colors disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-ink"
+          className="inline-flex items-center gap-2 px-6 py-3 bg-v5-acid text-black rounded-v5-pill shadow-v5-acid text-[14px] font-semibold no-underline hover:-translate-y-px transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-v5-acid"
         >
           {isContactStep ? t.submit : t.next}
         </button>

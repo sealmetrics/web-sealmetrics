@@ -8,6 +8,7 @@ import "@/components/v4/problem-landing-signal.css";
 import "@/components/v4/prompt-library-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 const URL = "/es/ai-analytics/prompts";
 const TITLE = "Prompts MCP para analítica web — Sealmetrics";
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
 
 export default function McpPromptsPageEs() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "Analítica con IA", url: "/es/ai-analytics" }, { name: "Biblioteca de prompts", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
@@ -60,6 +61,6 @@ export default function McpPromptsPageEs() {
       />
       <JsonLd data={faqPageSchema(content.faq, URL)} />
       <PromptLibrarySignal content={content} />
-    </>
+    </V5Page>
   );
 }

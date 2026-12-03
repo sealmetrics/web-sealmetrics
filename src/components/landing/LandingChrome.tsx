@@ -26,7 +26,7 @@ export function LandingHeader({ ctaHref, ctaLabel }: { ctaHref: string; ctaLabel
         />
         <Link
           href={ctaHref}
-          className="inline-flex items-center gap-2 px-5 py-2.5 bg-ink text-white rounded-md text-[14px] font-semibold no-underline hover:bg-brand transition-colors"
+          className="inline-flex items-center gap-2 px-5 py-2.5 bg-v5-acid text-black rounded-v5-pill shadow-v5-acid text-[14px] font-semibold no-underline hover:-translate-y-px transition"
         >
           {ctaLabel}
         </Link>

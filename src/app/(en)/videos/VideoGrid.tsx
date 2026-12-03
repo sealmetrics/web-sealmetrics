@@ -60,12 +60,12 @@ function VideoCard({
     <button
       type="button"
       onClick={onClick}
-      className="group text-left bg-warm-white border border-warm-100 rounded-[4px] overflow-hidden cursor-pointer transition-all hover:border-warm-200 hover:shadow-[0_8px_30px_rgba(0,0,0,0.06)]"
+      className="group text-left bg-v5-paper-white border border-v5-line-light rounded-v5-lg overflow-hidden cursor-pointer transition-all hover:border-v5-line-light-2 hover:shadow-[0_8px_30px_rgba(0,0,0,0.06)]"
     >
       {/* Corporate thumbnail */}
-      <div className="relative aspect-video bg-warm-900 flex items-center justify-center overflow-hidden">
+      <div className="relative aspect-video bg-v5-night flex items-center justify-center overflow-hidden">
         {/* Category label */}
-        <span className="absolute top-3 left-3 text-[0.6rem] font-medium tracking-[0.08em] uppercase text-warm-400">
+        <span className="absolute top-3 left-3 text-[0.6rem] font-medium tracking-[0.08em] uppercase text-v5-muted-dark">
           {category}
         </span>
         {/* Play button */}
@@ -90,19 +90,19 @@ function VideoCard({
           className="absolute bottom-3 left-3 h-4 w-auto opacity-25"
         />
         {/* Duration */}
-        <span className="absolute bottom-3 right-3 text-[0.65rem] font-mono font-medium text-warm-300 bg-white/10 rounded-[2px] px-1.5 py-0.5">
+        <span className="absolute bottom-3 right-3 text-[0.65rem] font-v5-mono font-medium text-v5-muted-dark bg-white/10 rounded-v5-sm px-1.5 py-0.5">
           {video.duration}
         </span>
       </div>
       {/* Info */}
       <div className="p-5">
-        <h3 className="text-[0.9rem] font-medium text-text-primary mb-1.5 leading-snug">
+        <h3 className="text-[0.9rem] font-medium text-v5-ink mb-1.5 leading-snug">
           {video.title}
         </h3>
-        <p className="text-[0.8rem] text-text-secondary leading-relaxed mb-2">
+        <p className="text-[0.8rem] text-v5-muted-light leading-relaxed mb-2">
           {video.description}
         </p>
-        <span className="text-[0.7rem] text-text-tertiary">
+        <span className="text-[0.7rem] text-v5-muted-light">
           In Spanish — English version coming soon
         </span>
       </div>
@@ -141,7 +141,7 @@ function VideoModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="w-full max-w-[900px] max-h-[90vh] bg-white border border-warm-100 rounded-[4px] overflow-hidden shadow-2xl grid grid-rows-[auto_1fr] sm:grid-rows-[1fr_auto]">
+      <div className="w-full max-w-[900px] max-h-[90vh] bg-v5-paper-white border border-v5-line-light rounded-v5-lg overflow-hidden shadow-v5-float grid grid-rows-[auto_1fr] sm:grid-rows-[1fr_auto]">
         {/* Close button */}
         <button
           type="button"
@@ -162,7 +162,7 @@ function VideoModal({
         </button>
 
         {/* Video player */}
-        <div className="relative bg-warm-900 aspect-video">
+        <div className="relative bg-v5-night aspect-video">
           {video.embedUrl ? (
             <iframe
               src={`${video.embedUrl}?autoplay=true&preload=true&responsive=true`}
@@ -172,7 +172,7 @@ function VideoModal({
               className="absolute inset-0 w-full h-full border-none"
             />
           ) : (
-            <div className="absolute inset-0 flex flex-col items-center justify-center text-warm-400 gap-3">
+            <div className="absolute inset-0 flex flex-col items-center justify-center text-v5-muted-light gap-3">
               <svg
                 width="48"
                 height="48"
@@ -185,7 +185,7 @@ function VideoModal({
                 <polygon points="8,5 20,12 8,19" />
               </svg>
               <span className="text-[0.85rem]">{video.title}</span>
-              <span className="text-[0.7rem] text-warm-300">
+              <span className="text-[0.7rem] text-v5-dim-light">
                 Video embed URL not configured yet
               </span>
             </div>
@@ -193,17 +193,17 @@ function VideoModal({
         </div>
 
         {/* CTA section */}
-        <div className="p-8 sm:p-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.3rem] sm:text-[1.5rem] text-text-primary mb-3 leading-tight">
+        <div className="p-8 sm:p-10 border-t border-v5-line-light">
+          <h3 className="font-semibold tracking-[-0.03em] text-[1.3rem] sm:text-[1.5rem] text-v5-ink mb-3 leading-tight">
             {video.ctaHeadline}
           </h3>
-          <p className="text-[0.9rem] text-text-secondary leading-relaxed mb-6 max-w-[480px]">
+          <p className="text-[0.9rem] text-v5-muted-light leading-relaxed mb-6 max-w-[480px]">
             {video.ctaText}
           </p>
           <div data-md="skip" className="flex flex-wrap gap-3">
             <Link
               href="/demo"
-              className="inline-flex items-center px-7 py-3 text-[0.9rem] font-medium text-white bg-text-primary rounded-[4px] no-underline hover:bg-[#333] transition-colors"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px"
             >
               Book a Demo →
             </Link>
@@ -211,7 +211,7 @@ function VideoModal({
               href="https://my.sealmetrics.com/register"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center px-7 py-3 text-[0.9rem] font-medium text-text-primary border border-warm-200 rounded-[4px] no-underline hover:bg-warm-50 transition-colors"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill border border-v5-line-light-2 px-6 text-[15px] font-medium text-v5-ink no-underline transition hover:bg-v5-paper-white"
             >
               Start free
             </a>
@@ -239,7 +239,7 @@ export function VideoGrid() {
 
   return (
     <>
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           {/* The grid had no heading at all, so the card titles below sat as
               h3 directly under the page h1. This names the section and

@@ -6,6 +6,7 @@ import { breadcrumbSchema, itemListSchema } from "@/lib/schema";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Sealmetrics por equipo — Roles e industrias",
@@ -50,7 +51,7 @@ const industries = [
 export default function Page() {
   const allItems = [...roles, ...industries].map((i) => ({ name: i.name, url: `/es/for/${i.slug}` }));
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Para" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Para", url: "/es/for" }])} />
       <JsonLd data={itemListSchema({
@@ -60,44 +61,44 @@ export default function Page() {
         items: allItems,
       })} />
 
-      <section className="relative overflow-hidden bg-warm-white pt-28 md:pt-32 pb-16">
+      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-16">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Para cada equipo</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Sealmetrics para <em>tu equipo.</em>
           </h1>
-          <p className="text-ink-soft mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-v5-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             Páginas específicas para cada rol e industria. Dolores concretos, resultados medibles, honestos sobre cuándo no somos el encaje.
           </p>
         </div>
       </section>
 
-      <section className="py-20 bg-warm-50 border-t border-warm-100">
+      <section className="py-20 bg-v5-paper border-t border-v5-line-light">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-          <h2 className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-ink-soft mb-6">Por rol</h2>
+          <h2 className="font-v5-mono text-[11px] font-bold uppercase tracking-[0.12em] text-v5-muted-light mb-6">Por rol</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
             {roles.map((r) => (
-              <Link key={r.slug} href={`/es/for/${r.slug}`} className="group block bg-white border border-warm-100 rounded-xl p-6 no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5">
-                <h3 className="text-[19px] font-semibold tracking-[-0.015em] text-ink mb-2 group-hover:text-brand transition-colors">
+              <Link key={r.slug} href={`/es/for/${r.slug}`} className="group block bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-6 no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
+                <h3 className="text-[19px] font-semibold tracking-[-0.015em] text-v5-ink mb-2 group-hover:text-v5-acid-ink transition-colors">
                   Para {r.name}
                 </h3>
-                <p className="text-[14px] leading-[1.55] text-ink-soft">{r.tagline}</p>
+                <p className="text-[14px] leading-[1.55] text-v5-muted-light">{r.tagline}</p>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-20 bg-white border-t border-warm-100">
+      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-          <h2 className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-ink-soft mb-6">Por industria</h2>
+          <h2 className="font-v5-mono text-[11px] font-bold uppercase tracking-[0.12em] text-v5-muted-light mb-6">Por industria</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
             {industries.map((i) => (
-              <Link key={i.slug} href={`/es/for/${i.slug}`} className="group block bg-white border border-warm-100 rounded-xl p-6 no-underline transition-all hover:border-warm-200 hover:-translate-y-0.5">
-                <h3 className="text-[17px] font-semibold tracking-[-0.015em] text-ink mb-2 group-hover:text-brand transition-colors">
+              <Link key={i.slug} href={`/es/for/${i.slug}`} className="group block bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-6 no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
+                <h3 className="text-[17px] font-semibold tracking-[-0.015em] text-v5-ink mb-2 group-hover:text-v5-acid-ink transition-colors">
                   Para {i.name}
                 </h3>
-                <p className="text-[13.5px] leading-[1.55] text-ink-soft">{i.tagline}</p>
+                <p className="text-[13.5px] leading-[1.55] text-v5-muted-light">{i.tagline}</p>
               </Link>
             ))}
           </div>
@@ -107,10 +108,10 @@ export default function Page() {
       <FinalCtaSharedV3
         locale="es"
         titleEn={<>Not sure which fits?</>}
-        titleEs={<>¿No sabes cuál encaja? <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>Hablemos.</em></>}
+        titleEs={<>¿No sabes cuál encaja? <em className="italic-accent">Hablemos.</em></>}
         ledeEn="30 min walkthrough."
         ledeEs="30 min con el founder. Pasamos tu web por Sealmetrics y te enseñamos el gap — ajustado a tu rol e industria."
       />
-    </>
+    </V5Page>
   );
 }

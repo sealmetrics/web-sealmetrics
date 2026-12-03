@@ -6,6 +6,7 @@ import { breadcrumbSchema, servicePageSchema } from "@/lib/schema";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { AuditForm } from "@/components/audit/AuditForm";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Auditoría gratuita de medición — Sealmetrics",
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs
         items={[{ label: "Auditoría gratuita" }]}
         locale="es"
@@ -81,7 +82,7 @@ export default function Page() {
           palabras visibles alrededor de un formulario. */}
       <section className="bg-paper border-t border-hairline py-16 md:py-20">
         <div className="max-w-[760px] mx-auto px-5 sm:px-8">
-          <h2 className="text-[32px] md:text-[40px] font-[790] tracking-[-0.045em] leading-[0.95] text-ink">
+          <h2 className="text-[32px] md:text-[40px] font-semibold tracking-[-0.045em] leading-[0.95] text-ink">
             Qué recibes
           </h2>
           <p className="text-ink-soft mt-6 leading-[1.6] text-[17px] max-w-[62ch]">
@@ -130,7 +131,7 @@ export default function Page() {
             </li>
           </ul>
 
-          <h2 className="text-[32px] md:text-[40px] font-[790] tracking-[-0.045em] leading-[0.95] text-ink mt-16">
+          <h2 className="text-[32px] md:text-[40px] font-semibold tracking-[-0.045em] leading-[0.95] text-ink mt-16">
             Qué no es
           </h2>
           <p className="text-ink-soft mt-6 leading-[1.6] text-[17px] max-w-[62ch]">
@@ -161,6 +162,6 @@ export default function Page() {
           </p>
         </div>
       </section>
-    </>
+    </V5Page>
   );
 }

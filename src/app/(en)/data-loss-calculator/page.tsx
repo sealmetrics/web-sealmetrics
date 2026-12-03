@@ -8,6 +8,7 @@ import { breadcrumbSchema, webApplicationSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
+import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Data Loss Calculator — Sealmetrics",
@@ -37,7 +38,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <>
+    <V5Page>
       <Breadcrumbs items={[{ label: "Data Loss Calculator" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Data Loss Calculator", url: "/data-loss-calculator" }])} />
       <JsonLd data={webApplicationSchema({ name: "Data Loss Calculator", description: "Estimate how much traffic and revenue GA4 would miss, based on the consent rejection we see across our clients.", url: "/data-loss-calculator" })} />
@@ -101,11 +102,11 @@ export default function Page() {
 
       <FinalCtaSharedV3
         locale="en"
-        titleEn={<>See the gap on <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>your actual traffic.</em></>}
-        titleEs={<>Ve el gap sobre <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>tu tráfico real.</em></>}
+        titleEn={<>See the gap on <em className="not-italic font-medium text-v5-acid">your actual traffic.</em></>}
+        titleEs={<>Ve el gap sobre <em className="not-italic font-medium text-v5-acid">tu tráfico real.</em></>}
         ledeEn="30 minutes. We run your own site through Sealmetrics and compare with your current analytics — live."
         ledeEs="30 min. Pasamos tu web por Sealmetrics y comparamos con tu analítica actual — en directo."
       />
-    </>
+    </V5Page>
   );
 }

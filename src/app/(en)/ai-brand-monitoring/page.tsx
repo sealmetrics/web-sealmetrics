@@ -5,6 +5,7 @@ import { breadcrumbSchema, faqPageSchema, servicePageSchema } from "@/lib/schema
 import { getAlternates } from "@/lib/i18n/navigation";
 import { ogImage } from "@/lib/seo/og";
 import "@/components/v4/brand-monitoring-signal.css";
+import { V5Page } from "@/components/v5";
 
 const description =
   "Free report: nineteen AI models, among them ChatGPT's GPT-6, Claude, Gemini and Perplexity, answer six questions about your company. Read every answer.";
@@ -37,7 +38,7 @@ export const metadata: Metadata = {
 
 export default function AiBrandMonitoringPage() {
   return (
-    <>
+    <V5Page>
       <JsonLd data={breadcrumbSchema([{ name: "AI brand monitoring", url: "/ai-brand-monitoring" }])} />
       <JsonLd
         data={servicePageSchema({
@@ -50,6 +51,6 @@ export default function AiBrandMonitoringPage() {
       />
       <JsonLd data={faqPageSchema(brandMonitoringFaq.en.map((item) => ({ ...item })), "/ai-brand-monitoring")} />
       <BrandMonitoringSignal locale="en" />
-    </>
+    </V5Page>
   );
 }
