@@ -40,6 +40,9 @@ export default defineConfig({
         },
       ],
     ],
+    // Images stay plain <img src> paths under public/ (no static imports, which
+    // the docs layout would print as [object Object]); sizes are read from disk.
+    remarkImageOptions: { useImport: false, publicDir: "public" },
     // Code is always on a dark slab (v5: product windows are dark), so one theme.
     rehypeCodeOptions: {
       themes: { light: "github-dark-default", dark: "github-dark-default" },

@@ -36,16 +36,17 @@ What you do not get is anything that needs a persistent identifier: unique visit
 
 The same path, from the browser to your reports:
 
-```mermaid
-flowchart LR
-    A["Browser loads the tracker script"] --> B["Non-identifying fields per hit: timestamp, user agent, URL, referrer, timezone, session identifier"]
-    B --> C["Hit sent to Sealmetrics in Dublin, Ireland"]
-    C --> D["Each hit processed on its own"]
-    D --> E["Bots and crawlers filtered out"]
-    E --> F["Aggregate reports"]
-    D -.-> G["Per-hit log purged after 1 day"]
-    A -.-> H["No cookies, nothing stored on the device"]
-```
+<Flow
+  steps={[
+    "Browser loads the tracker script",
+    "Non-identifying fields per hit: timestamp, user agent, URL, referrer, timezone, session identifier",
+    "Hit sent to Sealmetrics in Dublin, Ireland",
+    "Each hit processed on its own",
+    "Bots and crawlers filtered out",
+    "Aggregate reports"
+  ]}
+  notes={["Per-hit log purged after 1 day", "No cookies, nothing stored on the device"]}
+/>
 
 ## Getting started
 

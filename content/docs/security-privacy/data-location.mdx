@@ -51,18 +51,15 @@ Retention is **fixed and identical for every plan**, enforced by database TTLs:
 
 From a single hit to the reports you keep, every stage lives in Dublin and expires on its own TTL:
 
-```mermaid
-flowchart LR
-    subgraph EU["Dublin, Ireland (EU)"]
-        A["Hit received"] --> B["Event-level detail: purged after 1 day"]
-        B --> C["Hourly aggregates: 90 days"]
-        B --> D["Daily aggregates: 24 months"]
-        B --> E["Conversion data: 24 months"]
-        C --> F["Automatic purge when the retention period ends"]
-        D --> F
-        E --> F
-    end
-```
+<Flow
+  title="Dublin, Ireland (EU)"
+  steps={[
+    "Hit received",
+    "Event-level detail: purged after 1 day",
+    ["Hourly aggregates: 90 days", "Daily aggregates: 24 months", "Conversion data: 24 months"],
+    "Automatic purge when the retention period ends"
+  ]}
+/>
 
 ### Operational Data
 

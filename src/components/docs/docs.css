@@ -166,4 +166,18 @@
 [data-series="piwik"]{background:var(--color-v5-line-light-2)}
 @media(max-width:640px){.docs-chart-row,.docs-chart-tlrow{grid-template-columns:1fr}.docs-chart-lbl{text-align:left}.docs-chart-axis{margin-left:0}}
 
+/* Flow (process diagrams) */
+.docs-flow{margin:8px 0 28px;padding:20px;border:1px solid var(--color-v5-line-light);border-radius:var(--radius-v5-lg);background:var(--color-v5-paper-white)}
+.docs-flow-title{margin:0 0 14px;font:500 12px/1.4 var(--font-v5-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--color-v5-muted-light)}
+.docs-prose .docs-flow ol.docs-flow-steps{display:flex;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:0;list-style:none}
+.docs-prose .docs-flow li.docs-flow-step{margin:0;padding:0}
+.docs-prose .docs-flow li.docs-flow-step::before{content:none}
+.docs-prose .docs-flow li.docs-flow-step+li.docs-flow-step::before{content:"↓";position:static;display:block;padding:4px 0;text-align:center;font-family:var(--font-v5-mono);color:var(--color-v5-acid-ink)}
+.docs-flow-box{display:block;padding:10px 14px;border:1px solid var(--color-v5-line-light-2);border-radius:var(--radius-v5);background:var(--color-v5-paper);font-size:14.5px;line-height:1.45}
+.docs-prose .docs-flow ul.docs-flow-branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.docs-prose .docs-flow ul.docs-flow-branches>li{margin:0;padding:10px 14px}
+.docs-prose .docs-flow ul.docs-flow-branches>li::before{content:none}
+.docs-prose .docs-flow ul.docs-flow-notes{margin:14px 0 0;padding:12px 0 0;border-top:1px dashed var(--color-v5-line-light-2);list-style:none}
+.docs-prose .docs-flow ul.docs-flow-notes>li{margin:4px 0;padding-left:22px;font-size:13.5px;color:var(--color-v5-muted-light)}
+
 @media(prefers-reduced-motion:reduce){.docs-prose .docs-card,.docs-nav a{transition:none}}

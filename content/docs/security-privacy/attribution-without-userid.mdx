@@ -47,14 +47,16 @@ Sealmetrics attributes at the level of the **session**, not the person. Attribut
 
 The full priority rules (UTMs, click IDs, payment gateways, referrers, direct) are in [How Sealmetrics Attributes Conversions](/docs/reports/insights/attribution-model/).
 
-```mermaid
-flowchart LR
-    A["Visitor lands from a marketing source"] --> B["UTM parameters, click ID or referring domain read"]
-    B --> C["Session starts with that source"]
-    C --> D["Later pages of the visit inherit the source"]
-    D --> E["Conversion credited to the session's source"]
-    G["Session identifier: ephemeral, re-keyed daily, nothing stored on the device"] -.-> C
-```
+<Flow
+  steps={[
+    "Visitor lands from a marketing source",
+    "UTM parameters, click ID or referring domain read",
+    "Session starts with that source",
+    "Later pages of the visit inherit the source",
+    "Conversion credited to the session's source"
+  ]}
+  notes={["Session identifier: ephemeral, re-keyed daily, nothing stored on the device"]}
+/>
 
 There is no lookback window across sessions. A visitor who returns the next day through a newsletter starts a new session with the newsletter as its source, because nothing links the two visits.
 

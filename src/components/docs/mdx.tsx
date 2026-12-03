@@ -6,6 +6,7 @@ import { Callout } from "./Callout";
 import { CodeBlock } from "./CodeBlock";
 import { DocCard, DocCards } from "./DocCards";
 import { BarChart, Timeline } from "./PerfChart";
+import { Flow } from "./Flow";
 import { QuickAnswer } from "./QuickAnswer";
 
 /** Internal links go through next/link; everything else is a plain anchor. */
@@ -56,4 +57,5 @@ export const docsMdxComponents: MDXComponents = {
   QuickAnswer,
   BarChart,
   Timeline,
+  Flow,
 };

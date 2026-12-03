@@ -44,16 +44,18 @@ Document the following from your current GA4 property:
 
 The steps in order, from the pre-migration inventory to switching GA4 off:
 
-```mermaid
-flowchart TD
-    A["Document your GA4 setup: metrics, custom events, eCommerce, integrations"] --> B["Install the Sealmetrics tracker alongside GA4"]
-    B --> C["Map GA4 custom events to Sealmetrics events and conversions"]
-    C --> D["Configure attribution: channel rules and passthrough referrers"]
-    D --> E["Validate in parallel for 2–4 weeks"]
-    E --> F["Export the GA4 history you want to keep"]
-    F --> G["Rebuild dashboards on Sealmetrics exports"]
-    G --> H["Cut GA4 off once validation passes QA"]
-```
+<Flow
+  steps={[
+    "Document your GA4 setup: metrics, custom events, eCommerce, integrations",
+    "Install the Sealmetrics tracker alongside GA4",
+    "Map GA4 custom events to Sealmetrics events and conversions",
+    "Configure attribution: channel rules and passthrough referrers",
+    "Validate in parallel for 2–4 weeks",
+    "Export the GA4 history you want to keep",
+    "Rebuild dashboards on Sealmetrics exports",
+    "Cut GA4 off once validation passes QA"
+  ]}
+/>
 
 ## What's different
 
