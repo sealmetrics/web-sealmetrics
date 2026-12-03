@@ -385,7 +385,7 @@ After months of development and feedback from hundreds of customers, we've rebui
 
 - **Faster, cleaner dashboard** — redesigned for clarity and speed
 - **Smarter attribution** — understand exactly where your conversions come from
-- **Enhanced privacy compliance** — ready for GDPR, CNIL, UK PECR, and the upcoming EU Digital Omnibus
+- **Privacy by design** — designed to comply with the GDPR (self-assessed, not certified), with CNIL, UK PECR and the upcoming EU Digital Omnibus in mind
 - **New API** — more powerful, better documented, easier to integrate
 - **Improved tracking** — lighter script, better SPA support, more accurate data
 
@@ -416,26 +416,26 @@ This enhancement provides:
 
 Check the rest of the documentation to learn how to take advantage of these improvements in your setup.
 
-##Legal Approval for IP-Based Bot Filtering (Nov 18, 20:00 UTC)
+## IP-Based Bot Filtering After Legal Review (Nov 18, 20:00 UTC)
 
-After a thorough legal review, we now have official approval to implement **IP-based filtering** to improve traffic accuracy—without compromising user privacy.
+After a legal review, we implemented **IP-based filtering** to improve traffic accuracy.
 
 ### How It Works
 
-- When a hit arrives, we check whether the IP is in our **bot IP database**  
+- When a hit arrives, we check the IP in flight against a public list of **automated-traffic IPs**  
 - If it matches → the hit is **excluded from your analytics**  
-- If it doesn’t match → we do **not** store the IP, we simply register it as **human traffic**
+- If it doesn’t match → the hit is counted as **human traffic**. We don't keep the IP either way
 
 ### Privacy First
 
-- We do not retain or track IPs that aren't bots  
-- No identification or storage of human IPs  
-- Full compliance with privacy regulations
+- We don't store IPs  
+- IPs are checked in flight and not kept  
+- Designed to comply with the GDPR (self-assessed, not certified)
 
 This ensures:
 - Better protection of your analytics data  
 - No compromise on user privacy  
-- No personal data is ever stored or exposed
+- We store nothing on the device and no data that identifies anyone
 
 It’s a technical improvement — but also a principle:
 You can have precision without violating privacy.
