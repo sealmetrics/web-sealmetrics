@@ -182,14 +182,18 @@ const FAQ_PAGES = new Set([
 
 /** Markdown/MDX → plain text, for the JSON-LD `text` field. */
 function plain(md) {
+  // Inline code is visible text (`<head>`, `sealmetrics.conv()`): park it
+  // before the tag and markup passes below, or `<head>` reads as a tag and
+  // the answer becomes "in the of your website".
+  const code = [];
   return md
     .replace(/```[\s\S]*?```/g, " ")
+    .replace(/`([^`\n]+)`/g, (_, c) => `\u0000${code.push(c) - 1}\u0000`)
     .replace(/\{\/\*[\s\S]*?\*\/\}/g, " ")
     .replace(/^\s*:::.*$/gm, " ")
     .replace(/<[^>]+>/g, " ")
     .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
-    .replace(/`([^`]+)`/g, "$1")
     .replace(/^\s*\|?[\s:|-]+\|\s*$/gm, " ")
     .replace(/\|/g, " ")
     .replace(/^\s*(?:[-*]|\d+\.)\s+/gm, "")
@@ -198,6 +202,7 @@ function plain(md) {
     .replace(/(^|[\s(])[*_]([^*_\n]+)[*_](?=[\s).,;:!?]|$)/g, "$1$2")
     .replace(/\\([\\`*_{}[\]()#+.!<>-])/g, "$1")
     .replace(/\s+/g, " ")
+    .replace(/\u0000(\d+)\u0000/g, (_, i) => code[Number(i)])
     .trim();
 }
 

@@ -150,7 +150,9 @@ test("Markdown twins of docs pages", { skip }, async (t) => {
     for (const p of pages) {
       const md = readFileSync(path.join(OUT, `${p.route.slice(1)}.md`), "utf8");
       assert.ok(md.includes(`canonical_url: "${p.url}"`), `${p.route}.md has the wrong canonical`);
-      assert.equal((md.match(/^# /gm) ?? []).length, 1, `${p.route}.md must have one H1`);
+      // Outside code fences: `# comment` lines in shell samples are code.
+      const outsideFences = md.replace(/```[\s\S]*?```/g, "");
+      assert.equal((outsideFences.match(/^# /gm) ?? []).length, 1, `${p.route}.md must have one H1`);
       // Search dialog, rail labels, pager and mobile menu are navigation only.
       for (const chrome of ["Enter to open", "Search docs", "Docs menu", "On this page"]) {
         assert.ok(!md.includes(chrome), `${p.route}.md carries "${chrome}"`);
@@ -178,7 +180,13 @@ test("docs JSON-LD", { skip }, async (t) => {
       const items = faqItems(rel);
       assert.equal(faq.mainEntity.length, items.length);
       for (const q of faq.mainEntity) assert.match(q.name, /\?$/, `"${q.name}" is not a question`);
+      // Every answer is what the reader sees, inline code included.
+      for (const [i, q] of faq.mainEntity.entries()) assert.equal(q.acceptedAnswer.text, items[i].answer);
     }
+  });
+  await t.test("answers keep their inline code", () => {
+    const answer = faqItems("faq/implementation").find((i) => /tracking pixel in the/.test(i.answer))?.answer ?? "";
+    assert.match(answer, /in the <head> of your website/, `answer lost its inline code: "${answer}"`);
   });
   await t.test("other pages carry none", () => {
     for (const route of ["/docs/api/oauth", "/docs/faq", "/docs/faq/glossary"]) {
