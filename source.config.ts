@@ -46,6 +46,12 @@ export default defineConfig({
     // Code is always on a dark slab (v5: product windows are dark), so one theme.
     rehypeCodeOptions: {
       themes: { light: "github-dark-default", dark: "github-dark-default" },
+      // Preload every language the docs use ("text" and "plaintext" are built in). With
+      // on-demand loading, parallel compiles on CI could render a block before
+      // its grammar arrived, changing its label and so the page's text hash
+      // (.seo-lastmod.json drift on /docs/api/comparison/, 3 Dec 2026).
+      langs: ["json", "javascript", "js", "http", "bash", "html", "python", "tsx", "php", "jsx", "sql", "typescript", "ts", "vue", "csv", "toml", "markdown", "liquid"],
+      lazy: false,
       // The frame shows the language; no icon is wanted on the <pre>.
       addLanguageClass: true,
       icon: false,
