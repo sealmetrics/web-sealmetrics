@@ -49,13 +49,6 @@ The rules on claims (Schrems II, "100%", universal figures), competitors, ICP, t
 - English only. No closing CTA block on docs pages (Rafa, 3 Dec 2026): the site footer carries it
 - Every content rule in this file and in the brain applies to docs as to any other page; the build checks docs like the rest
 
-### Docs migration team rules (temporary, removed when the migration merges)
-
-- Integration branch `docs-migration`. Each agent owns the folders in its brief and nothing else; `source.config.ts`, `src/components/docs`, the docs page, every `meta.json`, `package.json`, `CLAUDE.md` and `.seo-lastmod.json` are the orchestrator's. If you need a change there, ask for it
-- Never commit `.seo-lastmod.json`, the `public/og` images or the image manifests that a local build rewrites: restore them with `git checkout --` before committing
-- Content fixes are minimal and logged: change only what a rule requires, and record it (file, before, after, rule) in the change log your brief names. URLs never change
-- Until the content agents finish, `npm run build` fails on docs content (`seo-audit`). Judge your work by the violations on your own routes: `node scripts/seo-audit.mjs --json`
-
 ## Content rules — DO NOT include
 
 - **Two content rules are enforced by the build**, the only ones that judge words rather than structure. Both were added after the same false claim shipped in two generated posts two days apart:

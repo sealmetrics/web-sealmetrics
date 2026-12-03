@@ -51,6 +51,10 @@ function contentHash(html) {
   const text = main
     .replace(/<script[\s\S]*?<\/script>/g, " ")
     .replace(/<style[\s\S]*?<\/style>/g, " ")
+    // The label bar above a docs code block ("json", "Copy") is interface, not
+    // content, and the highlighter does not always report the same language
+    // (a block read "code" on one build and "json" on the next).
+    .replace(/<figcaption class="docs-code-bar"[\s\S]*?<\/figcaption>/g, " ")
     // Code blocks: drop the highlighting markup WITHOUT inserting spaces. The
     // highlighter does not always split a line into the same tokens (on Vercel
     // one build cut 'https://…' in two spans, the next did not), and turning
