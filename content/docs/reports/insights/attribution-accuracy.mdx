@@ -16,19 +16,19 @@ This is not a limitation to work around. It is the result of a deliberate design
 
 ---
 
-## Level 1: Total Conversions Are Exact
+## Level 1: Total Conversions Are Counted Without a Consent Gate [#level-1-total-conversions-are-exact]
 
 Every conversion that reaches Sealmetrics is recorded: nothing is sampled and no consent gate filters visitors out. Conversions are missed only when the hit never arrives (for example, a browser extension blocks the tracker and first-party tracking is not set up) or when it is filtered out as bot traffic.
 
-Sealmetrics does not sample, model, or estimate conversions. There is no consent gate that filters out a portion of your visitors before measurement begins. The conversion count you see in your dashboard reflects the full reality of what happened on your site — and it should match your payment processor or CRM to within the margin of duplicate pixel fires.
+Sealmetrics does not sample, model, or estimate conversions. There is no consent gate that filters out a portion of your visitors before measurement begins. The conversion count you see in your dashboard is what the tracker received from your site — and it should match your payment processor or CRM to within the margin of duplicate pixel fires.
 
 **What this means in practice:**
 
 - A purchase that happens at 2 AM from a visitor who never accepted any consent prompt: counted.
 - A lead form submitted from a visitor using a strict ad blocker: counted (assuming first-party tracking is configured).
-- A conversion from a visitor on an obscure browser with privacy extensions: counted.
+- A conversion from a visitor on an obscure browser with privacy extensions: counted, as long as the hit arrives.
 
-No other approach — cookie-based, consent-gated, or modeled — captures all of these. They either require consent to fire (and miss everyone who declines), or they model what they cannot see (introducing estimation error at the total level). Sealmetrics measures them all.
+Consent-gated approaches require consent to fire (and miss everyone who declines), and modeled ones estimate what they cannot see (introducing estimation error at the total level). Sealmetrics measures these visitors directly, without consent or modeling; coverage still depends on a correct implementation.
 
 ---
 
