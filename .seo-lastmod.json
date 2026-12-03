@@ -48,7 +48,7 @@
     "date": "2026-12-02"
   },
   "/real-roas/": {
-    "hash": "7906381b08c64d7c",
+    "hash": "0d5d967726d8585b",
     "date": "2026-12-03"
   },
   "/changelog/": {
@@ -316,7 +316,7 @@
     "date": "2026-09-21"
   },
   "/es/roas-real/": {
-    "hash": "b7ce29c3aefeae40",
+    "hash": "18fda04cbc676fdb",
     "date": "2026-12-03"
   },
   "/es/for/": {
@@ -1488,11 +1488,11 @@
     "date": "2026-12-03"
   },
   "/docs/api/quick-start/": {
-    "hash": "8e6f6aabb04fa854",
+    "hash": "7fcac66babf45861",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/installation/": {
-    "hash": "da17cb87d5927052",
+    "hash": "7a5789619b745f8e",
     "date": "2026-12-03"
   },
   "/docs/": {
@@ -1504,175 +1504,175 @@
     "date": "2026-12-03"
   },
   "/docs/api/2fa/": {
-    "hash": "9d274d4414a2bc3e",
+    "hash": "7e5a767a34ebafee",
     "date": "2026-12-03"
   },
   "/docs/api/alerts/": {
-    "hash": "19fd26cba84e4b31",
+    "hash": "78b7eaacc5cb7e61",
     "date": "2026-12-03"
   },
   "/docs/api/api-tokens/": {
-    "hash": "8401a930176bf668",
+    "hash": "03e3b725ef37c24b",
     "date": "2026-12-03"
   },
   "/docs/api/audit/": {
-    "hash": "d82c152bd91237de",
+    "hash": "c5e1d6650c72d5c1",
     "date": "2026-12-03"
   },
   "/docs/api/auth-advanced/": {
-    "hash": "ab7c1fd2b70fc29e",
+    "hash": "749358b0fd8df483",
     "date": "2026-12-03"
   },
   "/docs/api/authentication/": {
-    "hash": "7f1740a94e020d7e",
+    "hash": "321f3f5accde43a1",
     "date": "2026-12-03"
   },
   "/docs/api/batch/": {
-    "hash": "919839a462f146f9",
+    "hash": "18760dc58bead35f",
     "date": "2026-12-03"
   },
   "/docs/api/bigquery/": {
-    "hash": "35a503761acf8a74",
+    "hash": "dc113613a07c5f5e",
     "date": "2026-12-03"
   },
   "/docs/api/billing/": {
-    "hash": "230ba92111706770",
+    "hash": "99343bf92d04c764",
     "date": "2026-12-03"
   },
   "/docs/api/blocklist-ips/": {
-    "hash": "fde2dfb2799602dc",
+    "hash": "5ce6fee54b469c88",
     "date": "2026-12-03"
   },
   "/docs/api/bot-stats/": {
-    "hash": "3c7c2ea52c23f817",
+    "hash": "388057fe2ef954ea",
     "date": "2026-12-03"
   },
   "/docs/api/channel-groups/": {
-    "hash": "9d5f6d76bd5f4c1b",
+    "hash": "0ae4bf9930a263a1",
     "date": "2026-12-03"
   },
   "/docs/api/comparison/": {
-    "hash": "02897b2a1aeeae45",
+    "hash": "be08ff12f77ea3c7",
     "date": "2026-12-03"
   },
   "/docs/api/email-reports/": {
-    "hash": "61e72d1c0cd5005c",
+    "hash": "84354d23fdb3558a",
     "date": "2026-12-03"
   },
   "/docs/api/email-verification/": {
-    "hash": "2bafd66ef076d326",
+    "hash": "14c3734517141b63",
     "date": "2026-12-03"
   },
   "/docs/api/errors/": {
-    "hash": "d3bac04719f8da9e",
+    "hash": "f594ab7b6d1b0220",
     "date": "2026-12-03"
   },
   "/docs/api/exports/": {
-    "hash": "9724a9b3081f7bf6",
+    "hash": "6ae795cd0b971115",
     "date": "2026-12-03"
   },
   "/docs/api/faq/": {
-    "hash": "1b2de055c500201b",
+    "hash": "1cefa14e022ad295",
     "date": "2026-12-03"
   },
   "/docs/api/for-agents/": {
-    "hash": "61160afe3915d287",
+    "hash": "bbf8321c3898b100",
     "date": "2026-12-03"
   },
   "/docs/api/": {
-    "hash": "6f3e52e593faabd2",
+    "hash": "c768d3d522607a40",
     "date": "2026-12-03"
   },
   "/docs/api/invitations/": {
-    "hash": "7286a4a6da8bbabc",
+    "hash": "fe9b6b34c42802d6",
     "date": "2026-12-03"
   },
   "/docs/api/ip-allowlist/": {
-    "hash": "2f97dcc3bc6bac6e",
+    "hash": "684f34b8755d5881",
     "date": "2026-12-03"
   },
   "/docs/api/llm-settings/": {
-    "hash": "87fad78b1e2bd49a",
+    "hash": "6c4900101e228e49",
     "date": "2026-12-03"
   },
   "/docs/api/migration-from-v1/": {
-    "hash": "61f5f2d5e1cf1a66",
+    "hash": "c61248875c7e8203",
     "date": "2026-12-03"
   },
   "/docs/api/oauth/": {
-    "hash": "56ff0aec9daefb82",
+    "hash": "cba2b2a848daa95c",
     "date": "2026-12-03"
   },
   "/docs/api/organizations/": {
-    "hash": "8ea2393d920987ad",
+    "hash": "8f764cb78812c41d",
     "date": "2026-12-03"
   },
   "/docs/api/pagination-sorting/": {
-    "hash": "9b10d46aae5754f5",
+    "hash": "9ce4678b8d78ec90",
     "date": "2026-12-03"
   },
   "/docs/api/passthrough-referrers/": {
-    "hash": "f964e493c96a0cfa",
+    "hash": "4fa8b60ac1181196",
     "date": "2026-12-03"
   },
   "/docs/api/provision/": {
-    "hash": "a094fc25a6500d0c",
+    "hash": "e513a79777762e09",
     "date": "2026-12-03"
   },
   "/docs/api/rate-limits/": {
-    "hash": "6e252cff6451df19",
+    "hash": "49f935fecde1d2ae",
     "date": "2026-12-03"
   },
   "/docs/api/referrer-mappings/": {
-    "hash": "501cb7f0a26f2d2d",
+    "hash": "b1bd3b6d6701e238",
     "date": "2026-12-03"
   },
   "/docs/api/saved-pixels/": {
-    "hash": "ac406cf5880b658c",
+    "hash": "88665b98d6d4dc49",
     "date": "2026-12-03"
   },
   "/docs/api/sdk-python/": {
-    "hash": "8d123ca938d188b2",
+    "hash": "18c2d527b4f7cf0b",
     "date": "2026-12-03"
   },
   "/docs/api/segments/": {
-    "hash": "40e84b8fe86c1372",
+    "hash": "640368b7eec84810",
     "date": "2026-12-03"
   },
   "/docs/api/shared-dashboards/": {
-    "hash": "69e07443be1965ae",
+    "hash": "c7f1d02ce493608c",
     "date": "2026-12-03"
   },
   "/docs/api/sites/": {
-    "hash": "cc7e324e0aee198c",
+    "hash": "bde6097460abe39d",
     "date": "2026-12-03"
   },
   "/docs/api/stats/": {
-    "hash": "e6e8f4f0ba6d9523",
+    "hash": "5fc16a129f70d179",
     "date": "2026-12-03"
   },
   "/docs/api/stats-advanced/": {
-    "hash": "ad984235f23170f1",
+    "hash": "652dbe8420521481",
     "date": "2026-12-03"
   },
   "/docs/api/stats-aggregate/": {
-    "hash": "cc9802640161f3e3",
+    "hash": "1df6362f6038e21a",
     "date": "2026-12-03"
   },
   "/docs/api/stats-query/": {
-    "hash": "187420bc098a8497",
+    "hash": "e7c79244ba2040e7",
     "date": "2026-12-03"
   },
   "/docs/api/subscription/": {
-    "hash": "27fd53d8a8b4a23e",
+    "hash": "e1ec03a657cecde4",
     "date": "2026-12-03"
   },
   "/docs/api/users/": {
-    "hash": "c48d1b0e880eef75",
+    "hash": "dc38502b740afa4d",
     "date": "2026-12-03"
   },
   "/docs/api/webhooks/": {
-    "hash": "449e02f626507747",
+    "hash": "44af00dc2ea48eb7",
     "date": "2026-12-03"
   },
   "/docs/billing/add-ons/": {
@@ -1716,7 +1716,7 @@
     "date": "2026-12-03"
   },
   "/docs/changelog/": {
-    "hash": "53c44524827a2d0f",
+    "hash": "ed34afcdf82b64f5",
     "date": "2026-12-03"
   },
   "/docs/compare/fathom/": {
@@ -1748,11 +1748,11 @@
     "date": "2026-12-03"
   },
   "/docs/compliance/analytics-cookies-exemption/": {
-    "hash": "4937ffae8fe3271c",
+    "hash": "93d247434f3af5ad",
     "date": "2026-12-03"
   },
   "/docs/compliance/cnil-self-assessment/": {
-    "hash": "de4b889caa21244c",
+    "hash": "a1b2bb9ffb989ee2",
     "date": "2026-12-03"
   },
   "/docs/compliance/compliance-overview/how-sealmetrics-blocks-bot-traffic/": {
@@ -1784,7 +1784,7 @@
     "date": "2026-12-03"
   },
   "/docs/compliance/gdpr-cookieless-analytics/": {
-    "hash": "025d3fc86d976398",
+    "hash": "0eec73b2489ce35a",
     "date": "2026-12-03"
   },
   "/docs/compliance/germany-ttdsg-self-assessment/": {
@@ -1856,7 +1856,7 @@
     "date": "2026-12-03"
   },
   "/docs/compliance/uk-pecr-self-assessment/": {
-    "hash": "f26a71005ac86621",
+    "hash": "ff58f12306e91aa5",
     "date": "2026-12-03"
   },
   "/docs/faq/attribution/": {
@@ -1916,7 +1916,7 @@
     "date": "2026-12-03"
   },
   "/docs/getting-started/measure-conversions/": {
-    "hash": "e13686512ad205a5",
+    "hash": "012e09e5e522e49d",
     "date": "2026-12-03"
   },
   "/docs/getting-started/migration-from-v1/": {
@@ -1924,7 +1924,7 @@
     "date": "2026-12-03"
   },
   "/docs/getting-started/quick-start/": {
-    "hash": "b2f66c8e022794cd",
+    "hash": "dcbcce45832fe3cd",
     "date": "2026-12-03"
   },
   "/docs/getting-started/see-your-data-flow/": {
@@ -1932,7 +1932,7 @@
     "date": "2026-12-03"
   },
   "/docs/getting-started/setup-wizard/": {
-    "hash": "1e0e6cfbab2bc501",
+    "hash": "7cf8fa68158cfdbb",
     "date": "2026-12-03"
   },
   "/docs/guides/complete-guide-cookieless-analytics/": {
@@ -1964,7 +1964,7 @@
     "date": "2026-12-03"
   },
   "/docs/implementation/content-site-structure/content-grouping/": {
-    "hash": "e70a8fd20a004864",
+    "hash": "e53d54209435e5c9",
     "date": "2026-12-03"
   },
   "/docs/implementation/content-site-structure/": {
@@ -1972,31 +1972,31 @@
     "date": "2026-12-03"
   },
   "/docs/implementation/custom-properties/content-groups/": {
-    "hash": "e96da0de4f369013",
+    "hash": "bafafe98c9e060d2",
     "date": "2026-12-03"
   },
   "/docs/implementation/custom-properties/event-properties/": {
-    "hash": "d7c8fc395d81896a",
+    "hash": "db094bfe60c85f22",
     "date": "2026-12-03"
   },
   "/docs/implementation/custom-properties/": {
-    "hash": "eede8b21c97aa9d9",
+    "hash": "f2a80f56541e4739",
     "date": "2026-12-03"
   },
   "/docs/implementation/custom-properties/user-properties/": {
-    "hash": "b3b32d0aba30610e",
+    "hash": "fd51dc0beeb59c74",
     "date": "2026-12-03"
   },
   "/docs/implementation/defer-attribute-pixel-script/": {
-    "hash": "71ddf0d859abf264",
+    "hash": "f75310460405b089",
     "date": "2026-12-03"
   },
   "/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/": {
-    "hash": "790693d95e04ffa8",
+    "hash": "f77c8895dddf7ad2",
     "date": "2026-12-03"
   },
   "/docs/implementation/ecommerce-conversion-tracking/event-properties/": {
-    "hash": "57d62fa7cb4eaf59",
+    "hash": "e42025d209eb34d7",
     "date": "2026-12-03"
   },
   "/docs/implementation/ecommerce-conversion-tracking/": {
@@ -2008,11 +2008,11 @@
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/api-reference/": {
-    "hash": "a9240ed57953c2ed",
+    "hash": "06e38b5d31dd4110",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/conversions/": {
-    "hash": "de3980c025c2789d",
+    "hash": "ae6b10a50c1c4157",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/first-party/": {
@@ -2020,35 +2020,35 @@
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/": {
-    "hash": "9e6b2592152b1896",
+    "hash": "fcb4db657514801b",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/microconversions/": {
-    "hash": "f01e9faac0f12a5c",
+    "hash": "38663ec560336684",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/migration-from-v1/": {
-    "hash": "916ca18071811b0a",
+    "hash": "7f42061a768fb9c8",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/spa-support/": {
-    "hash": "3f1bef0fa60cb25d",
+    "hash": "f56a2349ce83c432",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/step-by-step-guide/": {
-    "hash": "c972404383e70a55",
+    "hash": "7c1960d16b6f0e94",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracking-methods/how-to-track-ajax-forms/": {
-    "hash": "b226aa66279585a9",
+    "hash": "8e0fbc4d9a878f06",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracking-methods/how-to-track-react/": {
-    "hash": "f1c9e03d4b373200",
+    "hash": "c8a5ba56252bbb98",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracking-methods/ignore-page-view/": {
-    "hash": "6dedc2882af8b447",
+    "hash": "25a890c96e55301b",
     "date": "2026-12-03"
   },
   "/docs/implementation/tracking-methods/": {
@@ -2056,23 +2056,23 @@
     "date": "2026-12-03"
   },
   "/docs/integrations/agentic-package/": {
-    "hash": "f8073dfa47df92d1",
+    "hash": "2d78e3917d4b669c",
     "date": "2026-12-03"
   },
   "/docs/integrations/bigquery/": {
-    "hash": "080246d55568de33",
+    "hash": "bc41b87b75fc84b2",
     "date": "2026-12-03"
   },
   "/docs/integrations/cms/drupal/": {
-    "hash": "21976aadd4f67873",
+    "hash": "d7f6ebb441f7fc6f",
     "date": "2026-12-03"
   },
   "/docs/integrations/cms/joomla/": {
-    "hash": "66b239440e9816dd",
+    "hash": "00fb242138adc162",
     "date": "2026-12-03"
   },
   "/docs/integrations/cms/wordpress/": {
-    "hash": "dadc2d8852ab4c63",
+    "hash": "06490b5f10c1e074",
     "date": "2026-12-03"
   },
   "/docs/integrations/ecommerce/bigcommerce/": {
@@ -2080,23 +2080,23 @@
     "date": "2026-12-03"
   },
   "/docs/integrations/ecommerce/magento/": {
-    "hash": "bf0d4123f4990ada",
+    "hash": "0b3648bc725d7b1f",
     "date": "2026-12-03"
   },
   "/docs/integrations/ecommerce/opencart/": {
-    "hash": "ec5edac89758f30b",
+    "hash": "80955d6fdbf51508",
     "date": "2026-12-03"
   },
   "/docs/integrations/ecommerce/prestashop/": {
-    "hash": "8f0e5f4aafdc419e",
+    "hash": "3d28e681a8812031",
     "date": "2026-12-03"
   },
   "/docs/integrations/ecommerce/shopify/": {
-    "hash": "bcc7e1f37dccd0e0",
+    "hash": "d462258eef01f898",
     "date": "2026-12-03"
   },
   "/docs/integrations/ecommerce/woocommerce/": {
-    "hash": "539f87630ed49455",
+    "hash": "47f124fbeffd869e",
     "date": "2026-12-03"
   },
   "/docs/integrations/extensions/": {
@@ -2104,23 +2104,23 @@
     "date": "2026-12-03"
   },
   "/docs/integrations/frameworks/nextjs/": {
-    "hash": "97f18b2fc5b7f15f",
+    "hash": "9e009bb2e4165b27",
     "date": "2026-12-03"
   },
   "/docs/integrations/frameworks/nuxt/": {
-    "hash": "27227980d22f9928",
+    "hash": "98f59cb063aa099d",
     "date": "2026-12-03"
   },
   "/docs/integrations/frameworks/react/": {
-    "hash": "6290f6136b1eccd7",
+    "hash": "7592cb42a97ac73f",
     "date": "2026-12-03"
   },
   "/docs/integrations/google-tag-manager/": {
-    "hash": "d7e39da895b15033",
+    "hash": "1667cfcecc8e56a4",
     "date": "2026-12-03"
   },
   "/docs/integrations/google-tag-manager-advanced/": {
-    "hash": "b3b57e94b78e17f1",
+    "hash": "c4f8f8bb75038086",
     "date": "2026-12-03"
   },
   "/docs/integrations/": {
@@ -2128,27 +2128,27 @@
     "date": "2026-12-03"
   },
   "/docs/integrations/mcp-server/": {
-    "hash": "2d7338727ccde732",
+    "hash": "4bc131adf8b1cbf5",
     "date": "2026-12-03"
   },
   "/docs/integrations/microsoft-copilot/": {
-    "hash": "72155ad6145da090",
+    "hash": "24fb8ecef3aeded7",
     "date": "2026-12-03"
   },
   "/docs/integrations/tag-management/gtm-template/": {
-    "hash": "400fc0d848399067",
+    "hash": "b022ab6ee049c6fb",
     "date": "2026-12-03"
   },
   "/docs/integrations/website-builders/squarespace/": {
-    "hash": "95fcf10f7eb6d3a3",
+    "hash": "f27d56f8aea76c69",
     "date": "2026-12-03"
   },
   "/docs/integrations/website-builders/webflow/": {
-    "hash": "6e1a5b613dfd437a",
+    "hash": "5653ffb9be89c615",
     "date": "2026-12-03"
   },
   "/docs/integrations/website-builders/wix/": {
-    "hash": "8fe3f79fb653b155",
+    "hash": "de138a7f8b9b71d1",
     "date": "2026-12-03"
   },
   "/docs/intro/": {
@@ -2176,7 +2176,7 @@
     "date": "2026-12-03"
   },
   "/docs/lens/api/lens-endpoints/": {
-    "hash": "e70ee3dcd6782196",
+    "hash": "6014d395fbeac0f6",
     "date": "2026-12-03"
   },
   "/docs/lens/getting-started/": {
@@ -2264,7 +2264,7 @@
     "date": "2026-12-03"
   },
   "/docs/platform/settings/integrations/bigquery/": {
-    "hash": "fde64cbfddfd2232",
+    "hash": "4e5411b3480e7ed1",
     "date": "2026-12-03"
   },
   "/docs/platform/settings/integrations/looker-studio/": {
@@ -2284,7 +2284,7 @@
     "date": "2026-12-03"
   },
   "/docs/platform/settings/tracking/channel-grouping/": {
-    "hash": "8d33d97013a694e4",
+    "hash": "7e16d258f5262dc3",
     "date": "2026-12-03"
   },
   "/docs/platform/settings/tracking/content-grouping/": {
@@ -2292,7 +2292,7 @@
     "date": "2026-12-03"
   },
   "/docs/platform/settings/tracking/custom-dimensions/": {
-    "hash": "deeb28feb8f88c01",
+    "hash": "f6f5af1b7c6c629e",
     "date": "2026-12-03"
   },
   "/docs/platform/settings/tracking/ip-exclusions/": {
@@ -2300,7 +2300,7 @@
     "date": "2026-12-03"
   },
   "/docs/platform/settings/tracking/pixel-builder/": {
-    "hash": "bdf70f547dde14b9",
+    "hash": "113eb30494934096",
     "date": "2026-12-03"
   },
   "/docs/platform/settings/tracking/utm-mapping/": {
@@ -2348,7 +2348,7 @@
     "date": "2026-12-03"
   },
   "/docs/reports/conversions/": {
-    "hash": "59d08ad9add29257",
+    "hash": "1121e539a95c75f0",
     "date": "2026-12-03"
   },
   "/docs/reports/date-range/": {
@@ -2356,7 +2356,7 @@
     "date": "2026-12-03"
   },
   "/docs/reports/definitions/": {
-    "hash": "f9a0dcc183f43ff6",
+    "hash": "7f95b590f11b4ea0",
     "date": "2026-12-03"
   },
   "/docs/reports/devices/": {
@@ -2396,7 +2396,7 @@
     "date": "2026-12-03"
   },
   "/docs/reports/insights/gtm-msr-appspot-and-tag-blocking/": {
-    "hash": "e7b95fba3365f06d",
+    "hash": "cf04f8aca475629c",
     "date": "2026-12-03"
   },
   "/docs/reports/insights/how-sealmetrics-calculates-entrances/": {
@@ -2424,7 +2424,7 @@
     "date": "2026-12-03"
   },
   "/docs/reports/insights/rejoined-traffic/": {
-    "hash": "67f90c7a39d26978",
+    "hash": "0cc36fcbab976643",
     "date": "2026-12-03"
   },
   "/docs/reports/insights/understanding-not-set/": {
@@ -2432,7 +2432,7 @@
     "date": "2026-12-03"
   },
   "/docs/reports/insights/understanding-referrer-loss-and-direct-traffic/": {
-    "hash": "b865f2b1ca1bbd71",
+    "hash": "dfabc723c6790d2f",
     "date": "2026-12-03"
   },
   "/docs/reports/insights/what-is-a-term/": {
@@ -2452,7 +2452,7 @@
     "date": "2026-12-03"
   },
   "/docs/reports/properties/": {
-    "hash": "4904e73c6a4578b8",
+    "hash": "53db7f81565806be",
     "date": "2026-12-03"
   },
   "/docs/reports/sources/": {
@@ -2488,7 +2488,7 @@
     "date": "2026-12-03"
   },
   "/docs/security-privacy/consentless-analytics/": {
-    "hash": "822a8e2bcfec9975",
+    "hash": "84de795f133c3205",
     "date": "2026-12-03"
   },
   "/docs/security-privacy/consentless-benefits/": {
@@ -2496,11 +2496,11 @@
     "date": "2026-12-03"
   },
   "/docs/security-privacy/content-security-policy/": {
-    "hash": "e7d35eafcc26353d",
+    "hash": "c1019b3305e06572",
     "date": "2026-12-03"
   },
   "/docs/security-privacy/country-detection/": {
-    "hash": "52fe160375ffae10",
+    "hash": "98cba410c1550eaf",
     "date": "2026-12-03"
   },
   "/docs/security-privacy/data-location/": {
@@ -2544,7 +2544,7 @@
     "date": "2026-12-03"
   },
   "/docs/troubleshooting/conversions-not-appearing/": {
-    "hash": "45fd1d0d9cd2e4a1",
+    "hash": "d419aa6183ec0e3d",
     "date": "2026-12-03"
   },
   "/docs/troubleshooting/csp-errors-domains-to-allow/": {
@@ -2560,19 +2560,19 @@
     "date": "2026-12-03"
   },
   "/docs/troubleshooting/duplicate-pageviews/": {
-    "hash": "2760c5ec82d640e8",
+    "hash": "1a71fc7366606bed",
     "date": "2026-12-03"
   },
   "/docs/troubleshooting/erp-crm-database-discrepancy/": {
-    "hash": "da3a9a848a44ca15",
+    "hash": "41dc58a06829cfe7",
     "date": "2026-12-03"
   },
   "/docs/troubleshooting/gtm-consent-mode-blocking/": {
-    "hash": "c6205f94e4cc248b",
+    "hash": "f03945733c6762a7",
     "date": "2026-12-03"
   },
   "/docs/troubleshooting/": {
-    "hash": "9facb87e36a244a0",
+    "hash": "ffac50a9599830c9",
     "date": "2026-12-03"
   },
   "/docs/troubleshooting/lower-numbers-than-other-tools/": {
@@ -2580,7 +2580,7 @@
     "date": "2026-12-03"
   },
   "/docs/troubleshooting/sealmetrics-is-not-defined/": {
-    "hash": "b9047330c94c40db",
+    "hash": "7c7ec047cc757c7a",
     "date": "2026-12-03"
   },
   "/docs/troubleshooting/test-traffic-blocked-as-bot/": {
@@ -2596,11 +2596,11 @@
     "date": "2026-12-03"
   },
   "/docs/use-cases/content-media/": {
-    "hash": "77ca3e0e69373c5d",
+    "hash": "59fb7fa94081f9cb",
     "date": "2026-12-03"
   },
   "/docs/use-cases/ecommerce/": {
-    "hash": "373f941aa88a6219",
+    "hash": "7a033d1206ae46bc",
     "date": "2026-12-03"
   },
   "/docs/use-cases/": {
@@ -2608,11 +2608,11 @@
     "date": "2026-12-03"
   },
   "/docs/use-cases/lead-generation/": {
-    "hash": "307b1ff305c749b4",
+    "hash": "e34ad2b75c3bac5b",
     "date": "2026-12-03"
   },
   "/docs/use-cases/saas/": {
-    "hash": "d0496e2853531eba",
+    "hash": "6c9b3e17b303a4ae",
     "date": "2026-12-03"
   },
   "/docs/web-analytics-prompts/alerts-monitoring/": {

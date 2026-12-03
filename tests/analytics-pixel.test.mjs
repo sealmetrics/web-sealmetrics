@@ -66,13 +66,12 @@ async function loadAnalytics() {
   return { analytics, scripts, received, loadAll, loadTag };
 }
 
-const PRE = "https://pixel-pre.sealmetrics.com";
 const PRE2 = "https://pixel-pre2.sealmetrics.com";
 const PROD = "https://t.sealmetrics.com";
-const accounts = [PRE, PRE2, PROD];
-const expectedId = { [PRE]: "sealmetrics2", [PRE2]: "sealmetrics2", [PROD]: "sealmetricsv2" };
+const accounts = [PRE2, PROD];
+const expectedId = { [PRE2]: "sealmetrics2", [PROD]: "sealmetricsv2" };
 
-test("all three tags are requested once, in manual mode, however many route changes", async () => {
+test("both tags are requested once, in manual mode, however many route changes", async () => {
   const { analytics, scripts, loadAll } = await loadAnalytics();
 
   analytics.pageview("home");
@@ -81,7 +80,7 @@ test("all three tags are requested once, in manual mode, however many route chan
   analytics.pageview("pricing");
   analytics.pageview("blog");
 
-  assert.equal(scripts.length, 3, "exactly one <script> per target, never re-injected");
+  assert.equal(scripts.length, 2, "exactly one <script> per target, never re-injected");
 
   const byId = Object.fromEntries(
     scripts.map((s) => {
@@ -120,7 +119,7 @@ test("every route change sends exactly one pageview to EACH target", async () =>
   }
 });
 
-test("micro and conv events fan out to all three targets", async () => {
+test("micro and conv events fan out to both targets", async () => {
   const { analytics, received, loadAll } = await loadAnalytics();
 
   analytics.pageview("home");
@@ -168,7 +167,7 @@ test("the brand report request is a mapped microconversion, and carries no email
 });
 
 test("the score-to-report funnel on the brand check is mapped, one microconversion per step", async () => {
-  // An unmapped name is dropped in silence by the `!mapping` guard: these three
+  // An unmapped name is dropped in silence by the `!mapping` guard: these
   // are the funnel Rafa reads (score pressed, report link clicked, report asked).
   const { analytics, received, loadAll } = await loadAnalytics();
 
@@ -208,25 +207,17 @@ test("hits fired before a tag finishes loading are queued per account, not dropp
   // Tags rarely finish together — drain them one at a time.
   loadTag(scripts[0]);
   assert.deepEqual(
-    received.get(PRE).map((h) => h.kind),
+    received.get(PRE2).map((h) => h.kind),
     ["pageview", "micro"],
     "the first tag replays its queue in order"
   );
-  assert.equal(received.has(PRE2), false, "the slower tags have not replayed yet");
-  assert.equal(received.has(PROD), false, "the slower tags have not replayed yet");
+  assert.equal(received.has(PROD), false, "the slower tag has not replayed yet");
 
   loadTag(scripts[1]);
   assert.deepEqual(
-    received.get(PRE2).map((h) => h.kind),
-    ["pageview", "micro"],
-    "the second tag replays the same queue, independently"
-  );
-
-  loadTag(scripts[2]);
-  assert.deepEqual(
     received.get(PROD).map((h) => h.kind),
     ["pageview", "micro"],
-    "the third tag replays the same queue, independently"
+    "the second tag replays the same queue, independently"
   );
 });
 
@@ -238,7 +229,7 @@ test("a tag that fails mid-execution never gets another account's instance adopt
   scripts[1].onload?.();          // second 404s: onload fires, global still tag 1
 
   assert.deepEqual(
-    received.get(PRE).map((h) => h.group),
+    received.get(PRE2).map((h) => h.group),
     ["home"],
     "the healthy account must be hit once, not twice"
   );

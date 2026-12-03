@@ -51,6 +51,12 @@ function contentHash(html) {
   const text = main
     .replace(/<script[\s\S]*?<\/script>/g, " ")
     .replace(/<style[\s\S]*?<\/style>/g, " ")
+    // Code blocks: drop the highlighting markup WITHOUT inserting spaces. The
+    // highlighter does not always split a line into the same tokens (on Vercel
+    // one build cut 'https://…' in two spans, the next did not), and turning
+    // each span boundary into a space made the same text hash differently and
+    // fail the deploy (3 Dec 2026). The text of the code is what counts.
+    .replace(/<pre\b[^>]*>([\s\S]*?)<\/pre>/g, (_, inner) => " " + inner.replace(/<[^>]+>/g, "") + " ")
     .replace(/<[^>]+>/g, " ")
     .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
     .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
