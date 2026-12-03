@@ -1,9 +1,9 @@
 ---
 title: "How Seal AI Works: Private AI on European Infrastructure"
-description: "The architecture behind Seal AI: EU-only inference on Scaleway Paris, zero retention, no training on your data, and why no data is ever transferred to the United States."
+description: "The architecture behind Seal AI: EU-only inference on Scaleway Paris, zero retention, no training on your data, and why Seal AI prompt data is not transferred to the United States."
 ---
 
-How Sealmetrics' AI layer is built, why it qualifies as private AI, how it complies with EU regulation, and why no data is ever transferred to the United States.
+How Sealmetrics' AI layer is built, why it qualifies as private AI, how it is designed to comply with EU regulation, and why Seal AI prompt data is not transferred to the United States.
 
 ## What Seal AI is
 
@@ -50,7 +50,7 @@ Sealmetrics is designed to measure without consent (self-assessed; Germany: open
 | Your questions in the AI assistant | Persistent visitor identifiers |
 | | Emails or names of your visitors |
 
-The privacy layer therefore starts *before* the AI: the prompt is born clean. This is a structural property of the product, not a policy promise.
+The privacy layer therefore starts *before* the AI: the prompt starts out without those. This is a structural property of the product, not a policy promise.
 
 ## Retention: what is stored, where
 
@@ -60,7 +60,7 @@ The privacy layer therefore starts *before* the AI: the prompt is born clean. Th
 | **Sealmetrics (platform)** | Token **counters** only — a usage ledger row per call with organization, model and input/output token counts, used for quota enforcement and billing. Prompt and response content is never persisted by the metering layer. Your chat history is yours: it lives in your account like any other account data and you can delete conversations at any time. |
 | **Model training** | Never — not by Scaleway, not by Sealmetrics, not by the model's creator. |
 
-## Why no data goes to the USA — the legal analysis
+## Why Seal AI prompt data does not go to the USA — the legal analysis
 
 **Residency is where data sits; sovereignty is who can legally reach it.** Any US-parent provider can offer an EU region, but the US CLOUD Act and FISA §702 attach to the corporate parent, not to the datacenter. They apply to OpenAI's EU-resident API, to Claude served from AWS Frankfurt, and to Gemini pinned to Vertex's Belgian region, because the entities operating those services are subject to US jurisdiction.
 

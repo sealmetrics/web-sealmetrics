@@ -1,16 +1,15 @@
 ---
 title: GA4 vs Sealmetrics — Complete Comparison
 description: Detailed comparison of Google Analytics 4 and Sealmetrics covering data accuracy, privacy compliance, features, and pricing.
+heading: "GA4 vs Sealmetrics"
 ---
 
 {/* AUTO-FAQ-SCHEMA:START */}
 {/* AUTO-FAQ-SCHEMA:END */}
 
-# GA4 vs Sealmetrics
-
 Google Analytics 4 and Sealmetrics take fundamentally different approaches to web analytics. GA4 relies on cookies and user consent. Sealmetrics uses consentless, privacy-preserving tracking that measures traffic without cookies or consent banners.
 
-This comparison covers the core differences across data accuracy, privacy compliance, features, implementation, and pricing.
+This comparison covers the core differences across data accuracy, privacy, features, implementation, and pricing. Google facts are taken from Google's own help pages and were checked on 2026-09-04; the sourced side-by-side is in [Sealmetrics vs Google Analytics 4](/docs/compare/google-analytics-4/).
 
 ---
 
@@ -30,13 +29,12 @@ How many visitors reject or ignore the banner varies by country, industry, banne
 
 | Feature | GA4 | Sealmetrics |
 |---------|-----|-------------|
-| Tracking method | Cookies + client ID | Cookieless session (ephemeral identifier) |
-| Consent required | Yes (GDPR) | No |
-| Data capture rate (EU) | Only visitors who consent | No consent-driven loss |
-| Cookie banners needed | Yes | No |
-| IP address storage | Yes (processed) | No (never stored) |
-| Cross-site tracking | Yes | No |
-| Ad blocker resistance | Low (blocked by most) | High (first-party setup) |
+| Tracking method | First-party `_ga` cookie, 2-year default ([source](https://support.google.com/analytics/answer/11397207)) | Cookieless session (ephemeral identifier) |
+| Consent required | Yes, for cookies where legally required ([source](https://www.google.com/about/company/user-consent-policy/)) | Not for its own analytics (self-assessed; Germany: open question) |
+| Data capture rate (EU) | Only visitors who consent, plus modelling ([source](https://support.google.com/analytics/answer/9976101)) | No consent-driven loss |
+| Cookie banners needed | Yes, where consent is legally required | Not for its own analytics (self-assessed; Germany: open question) |
+| IP address storage | Not logged or stored for EU/UK/CH users; used for geolocation and then discarded ([source](https://support.google.com/analytics/answer/12017362)) | No (never stored) |
+| Ad blocker resistance | Not published | Depends on the setup: a first-party setup helps, but an ad blocker can still hide some visits |
 
 ### Reporting & Analytics
 
@@ -46,7 +44,7 @@ How many visitors reject or ignore the banner varies by country, industry, banne
 | Traffic sources & UTM | Yes | Yes |
 | Conversion tracking | Yes | Yes |
 | Funnel analysis | Yes (Explorations) | Yes (built-in) |
-| E-commerce tracking | Yes | Yes |
+| eCommerce tracking | Yes | Yes |
 | Geographic reports | Yes | Yes (country-level) |
 | Device & browser reports | Yes | Yes |
 | Custom events | Yes | Yes |
@@ -62,25 +60,18 @@ How many visitors reject or ignore the banner varies by country, industry, banne
 
 | Feature | GA4 | Sealmetrics |
 |---------|-----|-------------|
-| Designed to comply with the GDPR without consent | No | Yes (self-assessed, not certified) |
-| ePrivacy Directive without consent | Requires consent | Yes for its own analytics (self-assessed; Germany: open question) |
-| Meets CNIL criteria for *analytics sans consentement* | No | Yes ([self-assessment](/docs/compliance/cnil-self-assessment/)) |
-| Meets AEPD audience-measurement criteria | No | Yes (self-assessed) |
-| UK PECR analytics exemption | Requires consent | Yes ([self-assessed](/docs/compliance/uk-pecr-self-assessment/)) |
-| Data hosting | US (Google Cloud) | Analytics data hosted and processed only in the EU (Dublin) |
-| Sub-processors | Multiple (Google) | Short list — visitor analytics data processed only in the EU ([see list](/docs/compliance/subprocessors/)) |
-| Data sharing with third parties | Yes (Google Ads, etc.) | No |
-| International transfers of analytics data | Yes (US) | No |
-| Transfer safeguards for analytics data (Schrems II) | Requires SCCs/DPF | Not needed — analytics data is not transferred outside the EU |
+| Vendor's position on consent | Consent required for cookies "where legally required" under Google's EU User Consent Policy ([source](https://www.google.com/about/company/user-consent-policy/)) | No banner needed for its own analytics (self-assessed; Germany: open question) |
+| Designed to comply with the GDPR without consent | Not stated by the vendor | Yes (self-assessed, not certified) |
+| Self-assessments against CNIL, AEPD and UK PECR criteria | None published | Yes ([CNIL](/docs/compliance/cnil-self-assessment/), [UK PECR](/docs/compliance/uk-pecr-self-assessment/); no authority certifies them) |
+| Data hosting | EU device data collected on EU servers "before forwarding traffic to Analytics servers for processing"; final location not stated ([source](https://support.google.com/analytics/answer/12017362)) | Analytics data hosted and processed only in the EU (Dublin) |
+| Sub-processors | See Google's own documentation | Short list — visitor analytics data processed only in the EU; Resend (US, account emails) is the non-EU sub-processor ([see list](/docs/compliance/subprocessors/)) |
 
 ### Technical Specifications
 
 | Spec | GA4 (gtag.js) | Sealmetrics |
 |------|---------------|-------------|
-| Script size (gzipped) | ~146 KB | **1.1 KB** |
-| Cookies set | 6+ (_ga, _gid, etc.) | 0 |
-| localStorage usage | Yes | No |
-| Page load impact | High (render-blocking) | Minimal (defer, async) |
+| Script size (gzipped) | Not published; Sealmetrics measured ~145 KB on 27 Aug 2026 ([method](/docs/guides/tracker-performance-report/)) | **1.1 KB** ([measured](/docs/guides/tracker-performance-report/)) |
+| Cookies set | First-party `_ga` cookie ([source](https://support.google.com/analytics/answer/11397207)) | 0 |
 | SPA support | Yes (manual config) | Yes (automatic detection) |
 | Server-side event collection | Yes (GA4 Measurement Protocol) | Shopify order webhooks only; otherwise the JS tracker |
 
@@ -135,7 +126,7 @@ Many teams use GA4 and Sealmetrics together — GA4 for Google Ads optimization 
 
 Sealmetrics is the better choice if you:
 
-- Need **accurate data** across all EU markets
+- Need data that does not depend on consent across EU markets
 - Want to **remove cookie banners** or reduce consent friction
 - Want to **measure with minimal, pseudonymised data** — nothing stored on the device, no IP, an identifier that rotates daily — so GDPR, CNIL and AEPD questions about analytics have a short answer
 - Want **conversion attribution that includes visitors who reject consent** for budget decisions
@@ -149,13 +140,13 @@ Sealmetrics is the better choice if you:
 
 | | GA4 (Free) | GA4 360 | Sealmetrics Growth | Sealmetrics Scale |
 |--|-----------|---------|--------------------|--------------------|
-| Monthly cost | Free | ~€12,500/mo | €599/mo (€499 annual) | €1,079/mo (€899 annual) |
-| Events included | 10M/mo | 25B/mo | 5M/mo | 15M/mo |
-| Data retention | 14 months | 50 months | 24 months | 24 months |
-| Consent required | Yes | Yes | No | No |
+| Monthly cost | Free | Paid contract ([source](https://support.google.com/analytics/answer/1070983)) | €599/mo (€499 annual) | €1,079/mo (€899 annual) |
+| Events included | See Google's limits | See Google's contract | 5M/mo | 15M/mo |
+| Data retention | 2 or 14 months ([source](https://support.google.com/analytics/answer/7667196)) | Up to 50 months ([source](https://support.google.com/analytics/answer/7667196)) | 24 months | 24 months |
+| Consent required | Yes | Yes | No (self-assessed) | No (self-assessed) |
 | Overage charges | N/A | Custom | None | None |
-| Support | Community | Dedicated | Email + Chat | Priority |
-| Data hosting | US | US | EU | EU |
+| Support | Not stated | Not stated | Email | Priority |
+| Analytics data hosting | See above | See above | EU (Dublin) | EU (Dublin) |
 
 GA4 Free is technically free but carries hidden costs: CMP platforms (€100-500/mo), legal reviews, lost revenue from missing data, and engineering time for Consent Mode implementation.
 
@@ -191,7 +182,7 @@ Sealmetrics tracks Google Ads campaigns via UTM parameters and provides ROAS rep
 
 ### Is Sealmetrics data less detailed than GA4?
 
-Sealmetrics intentionally does not track unique visitors, session duration, or individual user journeys because doing so requires personal data and consent. **Bounce rate is calculated** — in aggregate, using entrances vs engaged entrances, without any individual tracking. For aggregate traffic analysis, conversion tracking, attribution, and campaign performance, Sealmetrics provides equal or better accuracy since consent rejection does not remove visits from its data.
+Sealmetrics intentionally does not track unique visitors, session duration, or individual user journeys because doing so requires personal data and consent. **Bounce rate is calculated** — in aggregate, using entrances vs engaged entrances, without any individual tracking. For aggregate traffic analysis, conversion tracking, attribution, and campaign performance, Sealmetrics does not lose visits to consent rejection, so aggregate figures are not reduced by the banner (coverage still depends on a correct implementation).
 
 ### What about Google Consent Mode v2?
 
@@ -199,7 +190,7 @@ Google Consent Mode v2 uses statistical modeling to estimate conversions from us
 
 ### How does Sealmetrics handle bot traffic?
 
-Sealmetrics includes built-in [bot detection](/docs/compliance/compliance-overview/how-sealmetrics-blocks-bot-traffic/) that filters automated traffic, crawlers, and known bot signatures. This ensures your data reflects real human visitors.
+Sealmetrics includes built-in [bot filtering](/docs/compliance/compliance-overview/how-sealmetrics-blocks-bot-traffic/) that filters automated traffic, crawlers, and known bot signatures before they reach reports.
 
 ---
 
@@ -209,7 +200,7 @@ Sealmetrics includes built-in [bot detection](/docs/compliance/compliance-overvi
 |--|-----|-------------|
 | **Best for** | Google Ads optimization, user-level analysis | Accurate total traffic, privacy compliance |
 | **Data accuracy (EU)** | Only visitors who consent | Not reduced by consent rejection |
-| **Consent required** | Yes | No |
+| **Consent required** | Yes, where legally required | Not for its own analytics (self-assessed; Germany: open question) |
 | **Privacy exposure** | Personal data processed, transferred to the US | Minimal pseudonymised data (no IP, daily-rotating identifier), EU-only storage |
 | **Script size** | ~146 KB | 1.1 KB |
 | **Pricing** | Free (with hidden costs) | From €499/mo (annual billing) |
@@ -226,4 +217,4 @@ The question is not whether GA4 or Sealmetrics has more features. The question i
 
 ---
 
-*Need help deciding? Contact us at support@sealmetrics.com or [open your free account](https://my.sealmetrics.com/register) — your first 1M events are free.*
+*Need help deciding? Contact us at support@sealmetrics.com or [open your free account](https://my.sealmetrics.com/register) — your first 1M events are free, in total, with no card.*

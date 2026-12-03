@@ -110,7 +110,7 @@ The only report-specific controls are the **View Mode**, **Data Source** and **P
 
 ## Example Use Cases
 
-For online stores, see [E-commerce use cases](#e-commerce-use-cases) below.
+For online stores, see [eCommerce use cases](#e-commerce-use-cases) below.
 
 ### SaaS: Plan Type Analysis
 
@@ -136,9 +136,9 @@ sealmetrics.conv('lead', 0, {
 });
 ```
 
-## E-commerce use cases
+## eCommerce use cases [#e-commerce-use-cases]
 
-These cases assume your purchase conversion carries transaction-level properties and an `items` array, as described in the [E-commerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/):
+These cases assume your purchase conversion carries transaction-level properties and an `items` array, as described in the [eCommerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/):
 
 ```javascript
 sealmetrics.conv('purchase', 267.97, {
@@ -191,7 +191,7 @@ Attribution in every case is the source / medium / campaign of the session in wh
 
 **How to read it:** a category that takes a large share of a source's add-to-carts but a small share of its purchased units is losing buyers between cart and order — check price, shipping costs or stock for that category, and look at the cart-to-checkout step in the [Funnel report](/docs/reports/funnel/). Compare shares rather than raw numbers: one add-to-cart event can hold several units, and purchased units are counted by `quantity`.
 
-**Needs:** an `add_to_cart` microconversion with a `category` property. The Microconversions data source adds together every microconversion type that carries `category`, so if you also send `category` on `view_item` or `begin_checkout`, those are counted too. Either send `category` only on `add_to_cart`, or use a distinct key such as `cart_category`. See [Microconversions](/docs/implementation/tracker/microconversions/) and the funnel events in the [E-commerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/).
+**Needs:** an `add_to_cart` microconversion with a `category` property. The Microconversions data source adds together every microconversion type that carries `category`, so if you also send `category` on `view_item` or `begin_checkout`, those are counted too. Either send `category` only on `add_to_cart`, or use a distinct key such as `cart_category`. See [Microconversions](/docs/implementation/tracker/microconversions/) and the funnel events in the [eCommerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/).
 
 ## Best Practices
 
@@ -255,7 +255,7 @@ If no properties are found, the report will display: "No properties found. Prope
 ## Related Documentation
 
 - [Event Properties Guide](/docs/implementation/ecommerce-conversion-tracking/event-properties/) - How to implement properties
-- [E-commerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/) - Purchase, `items` and funnel events
+- [eCommerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/) - Purchase, `items` and funnel events
 - [Conversions](/docs/implementation/tracker/conversions/) - Tracking conversions
 - [Microconversions](/docs/implementation/tracker/microconversions/) - Tracking microconversions
 - [Sources Report](/docs/reports/sources/) - Traffic source analysis

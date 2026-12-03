@@ -1,10 +1,10 @@
 ---
 title: "Sealmetrics vs Simple Analytics: the closest architecture, different depth"
-description: Both skip cookies and IPs, say no consent banner is needed and derive country from the timezone. Simple Analytics keeps it minimal; Sealmetrics adds attribution, e-commerce and AI.
+description: Both skip cookies and IPs, say no consent banner is needed and derive country from the timezone. Simple Analytics keeps it minimal; Sealmetrics adds attribution, eCommerce and AI.
 heading: "Sealmetrics vs Simple Analytics"
 ---
 
-Sealmetrics and Simple Analytics are the two tools in this section with the most similar privacy architecture: neither sets cookies, neither stores IP addresses, and both derive the visitor's country from the browser timezone rather than from the IP. The main difference is scope — Simple Analytics is a deliberately minimal dashboard hosted in the Netherlands, while Sealmetrics is built around conversion attribution, e-commerce data and an AI layer, hosted in Dublin.
+Sealmetrics and Simple Analytics are the two tools in this section with the most similar privacy architecture: neither sets cookies, neither stores IP addresses, and both derive the visitor's country from the browser timezone rather than from the IP. The main difference is scope — Simple Analytics is a deliberately minimal dashboard hosted in the Netherlands, while Sealmetrics is built around conversion attribution, eCommerce data and an AI layer, hosted in Dublin.
 
 ## Side-by-side
 
@@ -21,7 +21,7 @@ Simple Analytics facts checked 2026-09-04 on simpleanalytics.com and docs.simple
 | Vendor's position on consent | No banner needed for its own measurement (self-assessed; Germany: open question) | No consent needed, citing ICO guidance on techniques that do not store or access information on the device ([source](https://docs.simpleanalytics.com/compliance)) |
 | Cookies | None | "We do NOT set any cookies (or use similar technologies)" ([source](https://docs.simpleanalytics.com/what-we-collect)) |
 | Script size (gzipped) | 1.1 KB ([measured](/docs/guides/tracker-performance-report/)) | 3.7 KB standard, 1.9 KB light version ([source](https://docs.simpleanalytics.com/light)) |
-| Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card; 14-day free trial of paid plans ([billing](/docs/billing/)) | Free plan with 30-day history plus a 14-day trial of paid plans — see [pricing](https://www.simpleanalytics.com/pricing) |
+| Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | Free plan with 30-day history plus a 14-day trial of paid plans — see [pricing](https://www.simpleanalytics.com/pricing) |
 
 ## How each one measures visitors
 
@@ -37,9 +37,9 @@ Sealmetrics collects URL, referrer, timestamp and browser timezone per hit (the 
 
 ## When Sealmetrics is the better choice
 
-- You need revenue attribution by channel, campaign and landing page, with item-level e-commerce data and micro-conversions.
+- You need revenue attribution by channel, campaign and landing page, with item-level eCommerce data and micro-conversions.
 - You want an API and BigQuery export on every plan, and an AI assistant ([LENS](/docs/lens/)) that is included and free to run on your own LLM key.
-- You are replacing GA4 on an e-commerce site and need funnel and ROAS reporting rather than a traffic overview.
+- You are replacing GA4 on an eCommerce site and need funnel and ROAS reporting rather than a traffic overview.
 
 ## Frequently asked questions
 
@@ -63,7 +63,7 @@ Time on page, and a per-page unique-visit count. Sealmetrics reports bounce rate
 
 - Both set no cookies, store no IP, derive country from the timezone and say no banner is needed.
 - Simple Analytics infers unique visits from the Referer; Sealmetrics groups a visit with a device-characteristics hash re-keyed daily and reports entrances.
-- Simple Analytics is minimal with a free plan; Sealmetrics adds attribution, e-commerce depth, API on every plan and AI.
+- Simple Analytics is minimal with a free plan; Sealmetrics adds attribution, eCommerce depth, API on every plan and AI.
 
 :::
 

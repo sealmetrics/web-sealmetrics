@@ -1,16 +1,16 @@
 ---
 title: Funnel Report
-description: "Visualize e-commerce conversion progression — from entrances through product views, cart, checkout and purchase — with drop-off at each step, broken down by country and by UTM source, medium and campaign."
+description: "Visualize eCommerce conversion progression — from entrances through product views, cart, checkout and purchase — with drop-off at each step, broken down by country and by UTM source, medium and campaign."
 heading: "Funnel"
 ---
 
-The Funnel report shows where you lose potential customers along the e-commerce purchase journey — Entrances → View Product → Add to Cart → Begin Checkout → Purchase — with the conversion and drop-off rate at each step. It is built automatically from your traffic and the e-commerce events you track, so there is nothing to configure.
+The Funnel report shows where you lose potential customers along the eCommerce purchase journey — Entrances → View Product → Add to Cart → Begin Checkout → Purchase — with the conversion and drop-off rate at each step. It is built automatically from your traffic and the eCommerce events you track, so there is nothing to configure.
 
 ![Funnel report showing the five-step conversion funnel from Entrances to Purchase, with drop-off percentages at each step](/docs/img/screenshots/funnel.png)
 
 :::note[Fixed five-step funnel]
 
-This is a **built-in, fixed** e-commerce funnel; the dashboard does not let you define your own step sequence. If you need a different sequence (e.g., a lead-form flow), you can track each step as a microconversion and inspect them in the [Conversions report](/docs/reports/conversions/), or request an arbitrary ordered list of steps (page paths, microconversions, conversions) from the [Stats API funnel endpoint](/docs/api/stats/#funnel-report).
+This is a **built-in, fixed** eCommerce funnel; the dashboard does not let you define your own step sequence. If you need a different sequence (e.g., a lead-form flow), you can track each step as a microconversion and inspect them in the [Conversions report](/docs/reports/conversions/), or request an arbitrary ordered list of steps (page paths, microconversions, conversions) from the [Stats API funnel endpoint](/docs/api/stats/#funnel-report).
 
 :::
 
@@ -23,7 +23,7 @@ This is a **built-in, fixed** e-commerce funnel; the dashboard does not let you 
 
 ## How the funnel is built
 
-The funnel is a **fixed e-commerce sequence**. Sealmetrics assembles it from the totals for the selected period:
+The funnel is a **fixed eCommerce sequence**. Sealmetrics assembles it from the totals for the selected period:
 
 | Step | Built from |
 |------|------------|
@@ -33,7 +33,7 @@ The funnel is a **fixed e-commerce sequence**. Sealmetrics assembles it from the
 | **Begin Checkout** | Number of `begin_checkout` microconversions (legacy `start_checkout` also accepted; both are summed) |
 | **Purchase** | Number of `purchase` conversions |
 
-A step only appears if the corresponding event exists in your data for the selected period. If you don't track `add_to_cart`, for example, that step is omitted and the funnel goes straight from the previous step to the next one present. Event names must match exactly: a conversion named `order` or `sale` does not produce the Purchase step, and other e-commerce events you may send (such as `view_cart` or `add_payment_info`) appear only as columns in the [Funnel by UTM table](#funnel-by-utm-table), not as funnel steps.
+A step only appears if the corresponding event exists in your data for the selected period. If you don't track `add_to_cart`, for example, that step is omitted and the funnel goes straight from the previous step to the next one present. Event names must match exactly: a conversion named `order` or `sale` does not produce the Purchase step, and other eCommerce events you may send (such as `view_cart` or `add_payment_info`) appear only as columns in the [Funnel by UTM table](#funnel-by-utm-table), not as funnel steps.
 
 :::info[Steps are aggregate counts, not user paths]
 
@@ -47,7 +47,7 @@ Each step is an **independent total for the period**, not the number of people w
 
 :::tip[Make the funnel work]
 
-The funnel relies on the standard e-commerce event names above. Send them from your store or tag setup to populate every step, and send the order amount with `purchase` so the table can show revenue. See the [E-commerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/) for the event calls and platform-specific examples.
+The funnel relies on the standard eCommerce event names above. Send them from your store or tag setup to populate every step, and send the order amount with `purchase` so the table can show revenue. See the [eCommerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/) for the event calls and platform-specific examples.
 
 :::
 
@@ -153,9 +153,9 @@ Click **Export** on the Funnel by UTM table to download its rows:
 | Add to Cart → Begin Checkout | Shipping costs, unexpected fees, account-required friction |
 | Begin Checkout → Purchase | Payment options, trust signals, checkout length |
 
-## E-commerce use cases
+## eCommerce use cases [#e-commerce-use-cases]
 
-All of these cases need the standard e-commerce events: `view_item`, `add_to_cart` and `begin_checkout` as microconversions, and `purchase` as a conversion **with the order amount**. See the [E-commerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/). Because steps are aggregate counts, compare **rates between steps** rather than reading any single number as "the same shoppers".
+All of these cases need the standard eCommerce events: `view_item`, `add_to_cart` and `begin_checkout` as microconversions, and `purchase` as a conversion **with the order amount**. See the [eCommerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/). Because steps are aggregate counts, compare **rates between steps** rather than reading any single number as "the same shoppers".
 
 ### Where do shoppers abandon the checkout?
 
@@ -200,7 +200,7 @@ The Funnel report has no side-by-side comparison, so compare two periods manuall
 
 ## Related documentation
 
-- [E-commerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/) — The event calls that populate each funnel step
+- [eCommerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/) — The event calls that populate each funnel step
 - [Conversions Report](/docs/reports/conversions/) — Every conversion and microconversion type, including ones that are not funnel steps
 - [Sources Report](/docs/reports/sources/) — Channel, source, medium and campaign performance
 - [Filters](/docs/reports/filters/) — Segment and table filters

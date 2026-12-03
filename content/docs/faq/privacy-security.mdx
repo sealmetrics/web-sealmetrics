@@ -3,12 +3,11 @@ description: Why Sealmetrics numbers differ from GA4 — inflated Direct traffic
   instead of persistent-ID sessions, last-click as the only consent-free attribution
   model, ITP resistance, and why server-side tracking still needs a consent banner.
 title: Frequently Asked Questions
+heading: "Frequently Asked Questions"
 ---
 
 {/* AUTO-FAQ-SCHEMA:START */}
 {/* AUTO-FAQ-SCHEMA:END */}
-
-# Frequently Asked Questions
 
 Sealmetrics is a consentless analytics platform that measures visits without cookies and without identifying individuals — and, on our self-assessment, without a consent banner for its own analytics (in Germany an open question; see [Germany](/docs/compliance/germany-ttdsg-self-assessment/)). It sits in the same category as Plausible and Matomo, and is the one to reach for when the requirement is measuring EU traffic without consent-driven gaps, with last-click attribution that does not depend on consent.
 
@@ -16,9 +15,9 @@ This FAQ provides clear and concise answers to the most common questions about S
 
 ---
 
-## Why did you adjust 30% of Direct traffic in GA4?
+## Why does GA4 over-attribute traffic to Direct?
 
-Direct traffic in GA4 is currently heavily over-attributed.  
+Direct traffic in GA4 can be over-attributed.  
 When a visitor accepts cookies **in the middle of their journey**, GA4 reassigns that traffic to **Direct** instead of the correct source (organic, paid, social, etc.).
 
 This inflates Direct traffic and damages the accuracy of source attribution.  
@@ -68,7 +67,7 @@ Yes, in most cases.
 However, Sealmetrics **must not** be blocked by Consent Mode or a cookie banner.  
 Sealmetrics must fire **always**, otherwise it stops being consentless measurement.
 
-You can send values from your data layer (ecommerce values, custom variables, events, etc.) exactly as with GA4.
+You can send values from your data layer (eCommerce values, custom variables, events, etc.) exactly as with GA4.
 
 ---
 
