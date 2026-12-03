@@ -4,7 +4,7 @@ import type { ProblemLandingContent } from "./types";
 /**
  * /integrations/bigquery — Phase 5 of CONTENT-PLAN-PROBLEM-POSITIONING.md (new page).
  *
- * Connector facts come from docs.sealmetrics.com/platform/settings/integrations/bigquery
+ * Connector facts come from sealmetrics.com/docs/platform/settings/integrations/bigquery
  * (checked 14 Sep 2026); plan availability confirmed by the founder on 15 Sep 2026:
  * included on every plan, the free Agentic tier included (the docs still say
  * Growth, Scale or Enterprise and are out of date); GCP service

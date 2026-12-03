@@ -11,7 +11,8 @@ import { useState } from "react";
    ============================================================ */
 
 const HOSTED_MCP = "https://mcp.sealmetrics.com/mcp";
-const DOCS = "https://docs.sealmetrics.com";
+// Absolute: it is also pasted into an assistant inside the connect prompt below.
+const DOCS = "https://sealmetrics.com/docs/";
 
 type Tool = { name: string; logo: string | null };
 

@@ -485,7 +485,7 @@ export default function HowWeBenchmarkOurOwnAiPageEs() {
               son incómodos. La metodología completa y los resultados íntegros
               están publicados en nuestro{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/internal-benchmark"
+                href="/docs/lens/seal-ai/internal-benchmark/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 informe del benchmark interno

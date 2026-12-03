@@ -147,10 +147,10 @@ export default function TrustPage() {
               />
               <DocCard
                 title="Compliance documentation"
-                desc="Country-by-country self-assessments, the analytics cookie exemption, and data subject rights — maintained on docs.sealmetrics.com."
-                href="https://docs.sealmetrics.com/compliance"
-                altHref="https://docs.sealmetrics.com/security-privacy"
-                altLabel="Security &amp; privacy section on docs.sealmetrics.com"
+                desc="Country-by-country self-assessments, the analytics cookie exemption, and data subject rights — maintained on sealmetrics.com/docs."
+                href="/docs/compliance/"
+                altHref="/docs/security-privacy/"
+                altLabel="Security &amp; privacy section on sealmetrics.com/docs"
                 external
               />
             </div>

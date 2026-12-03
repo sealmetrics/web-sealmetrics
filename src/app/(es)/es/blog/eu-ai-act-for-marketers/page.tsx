@@ -331,7 +331,7 @@ export default function EuAiActForMarketersPageEs() {
             <p>
               Esa es una de las razones por las que{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/model-selection"
+                href="/docs/lens/seal-ai/model-selection/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 Seal AI funciona con un modelo de pesos abiertos
@@ -346,7 +346,7 @@ export default function EuAiActForMarketersPageEs() {
               algo distinto de un modelo leyendo tus informes. El desarrollo
               completo de la arquitectura está en la{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 documentación de Seal AI
@@ -358,7 +358,7 @@ export default function EuAiActForMarketersPageEs() {
               nos permitió ejecutar una comparación controlada de modelos
               candidatos contra nuestro propio asistente y publicar{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/internal-benchmark"
+                href="/docs/lens/seal-ai/internal-benchmark/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 el benchmark

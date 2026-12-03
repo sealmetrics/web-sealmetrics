@@ -9,7 +9,7 @@ import type { ProblemLandingContent } from "./types";
  * client doubts the number. The page answers with a neutral layer the client
  * owns and the agency operates.
  *
- * Product facts from docs.sealmetrics.com (checked 15 Sep 2026):
+ * Product facts from sealmetrics.com/docs (checked 15 Sep 2026):
  * - organizations: sites belong to exactly one organization; members can belong
  *   to several ("an agency working with several clients"); organization
  *   switcher in the sidebar; roles Owner (all sites, members, billing), Admin

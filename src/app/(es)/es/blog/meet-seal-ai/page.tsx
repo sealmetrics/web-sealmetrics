@@ -299,7 +299,7 @@ export default function MeetSealAiPageEs() {
               AI de principio a fin, incluido el análisis de tratamiento de datos y
               de cumplimiento, en nuestra{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 documentación técnica

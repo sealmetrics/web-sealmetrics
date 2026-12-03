@@ -10,10 +10,10 @@
  *   reading or writing ad cookies; modelled conversions appear in the
  *   Conversions column; threshold 700 ad clicks over 7 days per country and
  *   domain grouping.
- * - docs.sealmetrics.com reports/insights/how-to-track-google-ads-campaigns:
+ * - sealmetrics.com/docs/reports/insights/how-to-track-google-ads-campaigns:
  *   UTMs and click IDs are read server-side from the landing URL; account-level
  *   ValueTrack template; redirects that strip parameters lose them for good.
- * - docs.sealmetrics.com reports/insights/how-to-track-social-ads-campaigns and
+ * - sealmetrics.com/docs/reports/insights/how-to-track-social-ads-campaigns and
  *   web-analytics-prompts/google-ads, meta-ads: spend comes from the ad
  *   platforms (their MCP connectors), revenue and conversions from Sealmetrics,
  *   matched on UTM values. Sealmetrics does not import spend.

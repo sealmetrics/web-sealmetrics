@@ -383,7 +383,7 @@ export default function PromptInjectionIsLanguageDependentPage() {
               can write, test the injection in every language you serve. The
               full methodology and results are in our{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/internal-benchmark"
+                href="/docs/lens/seal-ai/internal-benchmark/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 internal benchmark documentation

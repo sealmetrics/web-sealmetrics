@@ -61,7 +61,7 @@ export const HEALTHCARE_PUBLISHED_ES = "2026-04-18";
 export const HEALTHCARE_MODIFIED = "2026-09-21";
 
 const link = "sig-problem-inline";
-const WHAT_WE_TRACK = "https://docs.sealmetrics.com/security-privacy/what-we-track";
+const WHAT_WE_TRACK = "/docs/security-privacy/what-we-track/";
 
 export const healthcareEn: ProblemLandingContent = {
   route: "/for/healthcare",

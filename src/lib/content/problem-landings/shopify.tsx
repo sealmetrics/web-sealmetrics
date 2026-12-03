@@ -8,7 +8,7 @@ import type { ProblemLandingContent } from "./types";
  * sequence: what goes wrong on this platform, what the integration captures,
  * how to install it, and what it does not do.
  *
- * Integration facts come from docs.sealmetrics.com/integrations/ecommerce/shopify
+ * Integration facts come from sealmetrics.com/docs/integrations/ecommerce/shopify
  * (checked 14 Sep 2026): Pixel app + "Sealmetrics Analytics" app embed, the five
  * events and their sources (the checkout event is `begin_checkout`, not
  * `initiate_checkout` as the old page said), purchase from the orders/create

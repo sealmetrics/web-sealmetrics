@@ -4,7 +4,7 @@ import type { ProblemLandingContent } from "./types";
 /**
  * /platforms/magento — Phase 5 of CONTENT-PLAN-PROBLEM-POSITIONING.md (new page).
  *
- * Integration facts come from docs.sealmetrics.com/integrations/ecommerce/magento
+ * Integration facts come from sealmetrics.com/docs/integrations/ecommerce/magento
  * (checked 14 Sep 2026): Magento 2.4.0+ (Adobe Commerce), PHP 7.4+/8.0+; module
  * downloaded from the dashboard and copied into app/code/SealMetrics/Analytics;
  * enabled with bin/magento module:enable, setup:upgrade, cache:clean; configured

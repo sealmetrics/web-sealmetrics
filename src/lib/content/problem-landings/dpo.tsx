@@ -12,7 +12,7 @@ import type { ProblemLandingContent } from "./types";
  * data processed and never stored, pseudonymised session identifier with a
  * daily salt destroyed on rotation, country from the browser time zone, no
  * persisted IP, purposes A and B, clause 4.6 DPIA assistance, clause 4.7
- * audits, Annex 3 sub-processors), from docs.sealmetrics.com
+ * audits, Annex 3 sub-processors), from sealmetrics.com/docs
  * (security-privacy/what-we-track and data-location: retention TTLs and
  * Dublin; compliance/cnil-self-assessment: recommended privacy notice text and
  * opt-out through browser controls or the site's implementation) and from
@@ -34,8 +34,8 @@ export const DPO_PUBLISHED_ES = "2026-04-18";
 export const DPO_MODIFIED = "2026-09-15";
 
 const link = "sig-problem-inline";
-const WHAT_WE_TRACK = "https://docs.sealmetrics.com/security-privacy/what-we-track";
-const CNIL_SELF_ASSESSMENT_DOCS = "https://docs.sealmetrics.com/compliance/cnil-self-assessment";
+const WHAT_WE_TRACK = "/docs/security-privacy/what-we-track/";
+const CNIL_SELF_ASSESSMENT_DOCS = "/docs/compliance/cnil-self-assessment/";
 
 export const dpoEn: ProblemLandingContent = {
   route: "/for/dpo",

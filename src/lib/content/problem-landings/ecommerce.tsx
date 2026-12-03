@@ -12,7 +12,7 @@ import type { ProblemLandingContent } from "./types";
  * where the funnel leaks, which products — and anchors them to the store's
  * own orders.
  *
- * Product facts from docs.sealmetrics.com (checked 15 Sep 2026):
+ * Product facts from sealmetrics.com/docs (checked 15 Sep 2026):
  * - reports/funnel: fixed eCommerce funnel Entrances → View Product → Add to
  *   Cart → Begin Checkout → Purchase, built from standard event names (legacy
  *   view_product accepted); Funnel by UTM table with microconversion and

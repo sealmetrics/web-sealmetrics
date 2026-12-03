@@ -5,7 +5,7 @@ import type { ProblemLandingContent } from "./types";
  * Problem B — "I don't know which campaigns work". Lives on
  * /use-cases/revenue-attribution (decision D1) and gains a Spanish twin.
  *
- * Product facts, all from docs.sealmetrics.com:
+ * Product facts, all from sealmetrics.com/docs:
  * - session-scoped last click: a conversion inherits the most recent entrance
  *   of its session (~2h inactivity), no lookback across sessions
  * - UTMs and ad click IDs (gclid, msclkid, ttclid, yclid…) are read from the

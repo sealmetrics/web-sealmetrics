@@ -275,7 +275,7 @@ const GA4_BLOCKS = [
   { id: "reporting", en: "Reporting", es: "Reporting" },
 ] as const;
 
-const GA4_TECH_REPORT_HREF = "https://docs.sealmetrics.com/guides/tracker-performance-report";
+const GA4_TECH_REPORT_HREF = "/docs/guides/tracker-performance-report/";
 
 export function VsGA4TableV3({ locale = "en" as Locale }) {
   const rowsEn: { category: string; block: RowBlock; rows: Row[] }[] = [

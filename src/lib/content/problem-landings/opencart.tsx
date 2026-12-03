@@ -4,7 +4,7 @@ import type { ProblemLandingContent } from "./types";
 /**
  * /platforms/opencart — Phase 5 of CONTENT-PLAN-PROBLEM-POSITIONING.md (new page).
  *
- * Integration facts come from docs.sealmetrics.com/integrations/ecommerce/opencart
+ * Integration facts come from sealmetrics.com/docs/integrations/ecommerce/opencart
  * (checked 15 Sep 2026):
  * - Compatibility: OpenCart 4.x (primary support), OpenCart 3.x (with
  *   modifications), PHP 7.4+

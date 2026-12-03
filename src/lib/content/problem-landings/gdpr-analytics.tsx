@@ -9,7 +9,7 @@ import type { ProblemLandingContent } from "./types";
  * authority's own publication; nothing here says a deployment "is exempt".
  *
  * Every product fact is taken from the signed DPA (2026-v2.0, /dpa) or from
- * docs.sealmetrics.com/security-privacy/what-we-track, including the parts that
+ * sealmetrics.com/docs/security-privacy/what-we-track, including the parts that
  * are less convenient to say: an ephemeral session identifier is pseudonymised
  * server-side, the IP is handled transiently, marketing attribution is an
  * optional purpose separate from audience measurement, and the one non-EU
@@ -24,7 +24,7 @@ export const GDPR_ANALYTICS_PUBLISHED_ES = "2026-08-27";
 export const GDPR_ANALYTICS_MODIFIED = "2026-09-14";
 
 const link = "sig-problem-inline";
-const WHAT_WE_TRACK = "https://docs.sealmetrics.com/security-privacy/what-we-track";
+const WHAT_WE_TRACK = "/docs/security-privacy/what-we-track/";
 const CNIL_GUIDANCE = "https://www.cnil.fr/fr/cookies-solutions-pour-les-outils-de-mesure-daudience";
 const AEPD_GUIDE = "https://www.aepd.es/guias/guia-cookies.pdf";
 const DSK_SITE = "https://www.datenschutzkonferenz-online.de/";

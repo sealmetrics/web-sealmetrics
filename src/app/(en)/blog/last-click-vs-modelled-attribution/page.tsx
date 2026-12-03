@@ -27,7 +27,7 @@ import { V5Page } from "@/components/v5";
  *   data.
  * - Google, Meridian (developers.google.com/meridian; blog.google): open-source
  *   marketing mix model, generally available since early 2025.
- * - docs.sealmetrics.com reports/insights/attribution-model: session-scoped
+ * - sealmetrics.com/docs/reports/insights/attribution-model: session-scoped
  *   last click, most recent entrance, no cross-session lookback, ~2-hour
  *   inactivity window; multi-touch needs a persistent identifier.
  * Figures: Incapto, Palladium, Dreamplace as published in case-studies.tsx.

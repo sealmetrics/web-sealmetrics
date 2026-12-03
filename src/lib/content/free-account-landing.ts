@@ -11,8 +11,8 @@ import { AGENTIC_EXTENSION, AGENTIC_GUIDE } from "@/lib/content/reality-landing"
  * the Christmas campaign.
  *
  * Every figure here is a published client figure (src/lib/content/case-studies.tsx)
- * or a measured tracker figure (docs.sealmetrics.com/guides/tracker-performance-report).
- * The free allowance is cumulative, never monthly (docs.sealmetrics.com/api/provision).
+ * or a measured tracker figure (sealmetrics.com/docs/guides/tracker-performance-report).
+ * The free allowance is cumulative, never monthly (sealmetrics.com/docs/api/provision).
  */
 
 export { MCP_ENDPOINT, AGENTIC_EXTENSION, AGENTIC_GUIDE };
@@ -20,11 +20,11 @@ export { MCP_ENDPOINT, AGENTIC_EXTENSION, AGENTIC_GUIDE };
  *  remote connector: verified 15 Sep 2026, mcp.sealmetrics.com answers 401 without a
  *  Sealmetrics login and the plugin README says the OAuth connector cannot reach the
  *  provisioning tools. Claude Desktop installs it as sealmetrics.mcpb; Codex runs it
- *  with npx (docs.sealmetrics.com/integrations/agentic-package). */
+ *  with npx (sealmetrics.com/docs/integrations/agentic-package). */
 export const AGENTIC_CODEX_CONFIG = `[mcp_servers.sealmetrics]
 command = "npx"
 args = ["-y", "@sealmetrics/mcp"]`;
-export const MCP_GUIDE = "https://docs.sealmetrics.com/integrations/mcp-server";
+export const MCP_GUIDE = "/docs/integrations/mcp-server/";
 /** Assistant onboarding, verified 15 Sep 2026. Claude Code and Codex install the
  *  seal-copilot plugin (tools + the 15 analysis skills); Claude web/desktop adds the
  *  MCP endpoint as a custom connector from Settings. Cursor is not supported yet. */

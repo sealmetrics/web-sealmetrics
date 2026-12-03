@@ -68,8 +68,8 @@ export const FINANCE_PUBLISHED_ES = "2026-04-18";
 export const FINANCE_MODIFIED = "2026-09-21";
 
 const link = "sig-problem-inline";
-const WHAT_WE_TRACK = "https://docs.sealmetrics.com/security-privacy/what-we-track";
-const PASSTHROUGH = "https://docs.sealmetrics.com/platform/tracking-and-attribution-settings/external-auth-sso-attribution";
+const WHAT_WE_TRACK = "/docs/security-privacy/what-we-track/";
+const PASSTHROUGH = "/docs/platform/tracking-and-attribution-settings/external-auth-sso-attribution/";
 
 export const financeEn: ProblemLandingContent = {
   route: "/for/finance",

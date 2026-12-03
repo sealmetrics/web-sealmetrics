@@ -10,7 +10,7 @@ import type { ProblemLandingContent } from "./types";
  * block keep a primary CTA to that same URL (`DATA_STUDIO_REPORT_URL`, which
  * stays the only place the link is built).
  *
- * Connector facts come from docs.sealmetrics.com/platform/settings/integrations/looker-studio
+ * Connector facts come from sealmetrics.com/docs/platform/settings/integrations/looker-studio
  * (page titled "Data Studio Integration", checked 15 Sep 2026): seven report
  * types and their fields; API key from My Account > API Keys; authorise, key,
  * site, report type, Connect; one data source per report type, added through
@@ -19,7 +19,7 @@ import type { ProblemLandingContent } from "./types";
  * site; pending listing in the Partner Connector Gallery, with Viewer access
  * granted on request meanwhile; the connector does not write to the account;
  * Data Studio + BigQuery comparison. API keys are read-only
- * (docs.sealmetrics.com/api/authentication: stats:read, sites:read,
+ * (sealmetrics.com/docs/api/authentication: stats:read, sites:read,
  * accounts:read).
  *
  * From the connector's own notes (sealmetrics2 integrations/looker-studio):
@@ -44,7 +44,7 @@ import type { ProblemLandingContent } from "./types";
 
 export const DATA_STUDIO_PUBLISHED = "2026-09-15";
 
-const DOCS_URL = "https://docs.sealmetrics.com/platform/settings/integrations/looker-studio";
+const DOCS_URL = "/docs/platform/settings/integrations/looker-studio/";
 
 const link = "sig-problem-inline";
 

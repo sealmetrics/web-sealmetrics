@@ -312,7 +312,7 @@ export default function EuAiActForMarketersPage() {
             <p>
               That is one of the reasons{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/model-selection"
+                href="/docs/lens/seal-ai/model-selection/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 Seal AI runs on an open-weight model
@@ -326,7 +326,7 @@ export default function EuAiActForMarketersPage() {
               rather than implying the assistant is anything other than a model
               reading your reports. The full architecture write-up is in the{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 Seal AI documentation
@@ -338,7 +338,7 @@ export default function EuAiActForMarketersPage() {
               a controlled comparison of candidate models against our own
               assistant and publish{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/internal-benchmark"
+                href="/docs/lens/seal-ai/internal-benchmark/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 the benchmark

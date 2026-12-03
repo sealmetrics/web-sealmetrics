@@ -5,12 +5,12 @@ import type { ReactNode } from "react";
  * /ai-analytics/prompts — Phase 7 of CONTENT-PLAN-PROBLEM-POSITIONING.md.
  *
  * A prompt library organised by the four buyer problems (A–D), not by feature.
- * It is the web-side companion of docs.sealmetrics.com/web-analytics-prompts:
+ * It is the web-side companion of sealmetrics.com/docs/web-analytics-prompts:
  * docs keeps the full catalogue with stable SEAL-xxx IDs; this page keeps a
  * short, checked set per problem and says what each prompt cannot answer.
  *
  * Every prompt was written against the tool list in
- * docs.sealmetrics.com/integrations/mcp-server (checked 15 Sep 2026): tool
+ * sealmetrics.com/docs/integrations/mcp-server (checked 15 Sep 2026): tool
  * names, the `period` and `compare` parameters, raw events capped at 31 days,
  * channel-rule write tools that only create drafts. Nothing here relies on a
  * capability that is not live or not documented: no bot or AI-agent share, no
@@ -372,7 +372,7 @@ For each flag, show the parameter, a masked example, the entrances affected and 
     { question: "Can the assistant change my data or settings?", answer: "No. The analytics tools only read. Where channel-rule tools are available, they work on drafts only: the MCP can never change or publish a live rule, which stays a human action in the dashboard." },
     { question: "Do these prompts work on the free Agentic plan?", answer: "Yes. The REST API and the MCP server are included on every plan, the free Agentic tier among them. Prompts that also use Google Analytics, Google Ads or Meta Ads need a connection to those platforms as well." },
     { question: "Where does the data go when the assistant answers?", answer: "The tool results go to the assistant you connected and are processed under that provider's terms. Sealmetrics returns aggregate data with no visitor identifiers. Teams that need the model inside the EU can use LENS with Private AI, which runs on EU-hosted inference." },
-    { question: "Is there a longer prompt library?", answer: "Yes. docs.sealmetrics.com keeps a catalogue of prompts in sixteen categories, each with a stable ID, including hotels, product properties, forecasting and combinations with Google Ads, Meta Ads and Search Console. This page keeps a short, checked set organised by problem." },
+    { question: "Is there a longer prompt library?", answer: "Yes. sealmetrics.com/docs keeps a catalogue of prompts in sixteen categories, each with a stable ID, including hotels, product properties, forecasting and combinations with Google Ads, Meta Ads and Search Console. This page keeps a short, checked set organised by problem." },
     { question: "How accurate are the answers?", answer: "The tools return the same data as the dashboard: visits counted without cookies and revenue credited to the last click of each session. The assistant can still misread a question or join two sources badly, which is why the prompts ask it to state periods, timezone and matching rules." },
   ],
 
@@ -693,7 +693,7 @@ Para cada caso, muestra el parámetro, un ejemplo enmascarado, las entradas afec
     { question: "¿Puede el asistente cambiar mis datos o mi configuración?", answer: "No. Las herramientas de analítica solo leen. Donde hay herramientas de reglas de canal, trabajan solo con borradores: el MCP nunca puede cambiar ni publicar una regla activa, que sigue siendo una acción humana en el panel." },
     { question: "¿Funcionan estos prompts en el plan gratuito Agentic?", answer: "Sí. La API REST y el servidor MCP están incluidos en todos los planes, también en el Agentic gratuito. Los prompts que usan además Google Analytics, Google Ads o Meta Ads necesitan también una conexión con esas plataformas." },
     { question: "¿A dónde van los datos cuando responde el asistente?", answer: "Los resultados de las herramientas van al asistente que hayas conectado y se tratan según las condiciones de ese proveedor. Sealmetrics devuelve datos agregados sin identificadores de visitante. Los equipos que necesitan el modelo dentro de la UE pueden usar LENS con Private AI, que funciona con inferencia alojada en la UE." },
-    { question: "¿Hay una biblioteca de prompts más amplia?", answer: "Sí. docs.sealmetrics.com mantiene un catálogo de prompts en dieciséis categorías, cada uno con un ID estable, que incluye hoteles, propiedades de producto, previsiones y combinaciones con Google Ads, Meta Ads y Search Console. Esta página reúne una selección breve y revisada, organizada por problema." },
+    { question: "¿Hay una biblioteca de prompts más amplia?", answer: "Sí. sealmetrics.com/docs mantiene un catálogo de prompts en dieciséis categorías, cada uno con un ID estable, que incluye hoteles, propiedades de producto, previsiones y combinaciones con Google Ads, Meta Ads y Search Console. Esta página reúne una selección breve y revisada, organizada por problema." },
     { question: "¿Qué precisión tienen las respuestas?", answer: "Las herramientas devuelven los mismos datos que el panel: visitas contadas sin cookies e ingresos atribuidos al último clic de cada sesión. El asistente puede aun así malinterpretar una pregunta o cruzar mal dos fuentes, y por eso los prompts le piden indicar periodos, zona horaria y reglas de emparejamiento." },
   ],
 

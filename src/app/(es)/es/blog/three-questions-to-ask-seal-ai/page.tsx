@@ -355,7 +355,7 @@ export default function ThreeQuestionsToAskSealAiPageEs() {
             <p>
               Si prefieres ver antes el detalle de lo que hay debajo, la{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 documentación de arquitectura de Seal AI

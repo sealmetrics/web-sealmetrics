@@ -315,7 +315,7 @@ export default function ThePromptIsBornCleanPage() {
               So the second layer is built as if the first did not exist.
               Inference for{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/private-ai-architecture"
+                href="/docs/lens/seal-ai/private-ai-architecture/"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 Seal AI

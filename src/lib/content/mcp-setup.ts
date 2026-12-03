@@ -7,7 +7,7 @@ import type { HowToStep } from "@/components/ui/HowToSteps";
  * array feeds the rendered steps and the `howToSchema()` call, so the structured
  * data can never claim a step the page does not show.
  *
- * Verified against docs.sealmetrics.com/integrations/mcp-server (4 Sep 2026).
+ * Verified against sealmetrics.com/docs/integrations/mcp-server (4 Sep 2026).
  * Keep it in step with that page: docs owns the implementation reference, this
  * page owns the commercial and compliance argument around it. If the endpoint or
  * a client's setup flow changes there, change it here too.

@@ -11,7 +11,7 @@ import type { ProblemLandingContent } from "./types";
  * SaaS buyer who expects cohorts or trial-to-paid per account would otherwise
  * buy the wrong tool.
  *
- * Product facts from docs.sealmetrics.com (checked 15 Sep 2026):
+ * Product facts from sealmetrics.com/docs (checked 15 Sep 2026):
  * - use-cases/saas: same tracker on marketing site and app; pageviews,
  *   microconversions via sealmetrics.micro() (plan selection, sign-up steps,
  *   onboarding) and conversions via sealmetrics.conv() (signup with amount 0,

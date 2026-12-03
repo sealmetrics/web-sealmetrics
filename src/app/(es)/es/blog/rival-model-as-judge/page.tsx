@@ -407,7 +407,7 @@ export default function RivalModelAsJudgePageEs() {
               El diseño completo, los evaluadores y las tandas archivadas están
               documentados en el{" "}
               <Link
-                href="https://docs.sealmetrics.com/lens/seal-ai/internal-benchmark"
+                href="/docs/lens/seal-ai/internal-benchmark/"
                 className="text-text-primary border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors no-underline"
               >
                 informe de nuestro benchmark interno

@@ -1,10 +1,10 @@
 /** Campaign landing. The cumulative allowance follows the commercial brief
  * of 13 Sep 2026; do not replace it with the legacy monthly pricing copy. */
-export const AGENTIC_GUIDE = "https://docs.sealmetrics.com/integrations/agentic-package";
+export const AGENTIC_GUIDE = "/docs/integrations/agentic-package/";
 export const AGENTIC_EXTENSION = "https://cdn.jsdelivr.net/npm/@sealmetrics/mcp/dist/sealmetrics.mcpb";
 export const REALITY_ASSISTANTS = [
   { name: "Claude", logo: "/logos/tools/claude.svg", href: "#pasos-claude", label: "guided" },
-  { name: "ChatGPT", logo: "/logos/tools/openai.svg", href: "https://docs.sealmetrics.com/integrations/mcp-server#chatgpt", label: "connect" },
+  { name: "ChatGPT", logo: "/logos/tools/openai.svg", href: "/docs/integrations/mcp-server/#chatgpt", label: "connect" },
   { name: "Cursor", logo: "/logos/tools/cursor.svg", href: AGENTIC_GUIDE, label: "guide" },
   { name: "Codex", logo: "/logos/tools/openai.svg", href: `${AGENTIC_GUIDE}#option-b--codex-cli`, label: "guide" },
 ] as const;

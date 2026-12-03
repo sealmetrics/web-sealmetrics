@@ -71,7 +71,7 @@ export function AnnouncementBar({ locale = "en" }: { locale?: "en" | "es" }) {
         {/* Utility links — right */}
         <div className="flex items-center gap-3 sm:gap-4 shrink-0 text-[12.5px] font-medium">
           <a
-            href="https://docs.sealmetrics.com"
+            href="/docs/"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:inline text-white/85 hover:text-white no-underline transition-colors"
