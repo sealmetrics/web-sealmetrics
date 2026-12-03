@@ -80,8 +80,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Report latency", them: "Realtime report is core · standard reports lag 24–48 h", us: "< 2 minutes · all plans" },
           ]},
           { category: "Tracker performance (measured)", block: "technical", rows: [
-            { feature: "Script weight on the wire (gzip)", them: "~146 KB · same gtag.js as free GA4", us: "1.1 KB · ~132× lighter" },
-            { feature: "JavaScript parsed on the device", them: "~409 KB", us: "2.0 KB" },
+            { feature: "Script size (uncompressed, measured 3 Dec 2026)", them: "~437 KB · same gtag.js as free GA4", us: "2.2 KB · ~202× lighter" },
             { feature: "Pageview hit secured", them: "~0.5–0.7 s best case · only after consent", us: "~0.1–0.3 s · sendBeacon from the head" },
           ]},
           { category: "Where GA360 is the better choice", block: "commercial", rows: [
@@ -182,8 +181,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Latencia de informes", them: "El informe Realtime es core · los estándar tardan 24–48 h", us: "< 2 minutos · todos los planes" },
           ]},
           { category: "Rendimiento del tracker (medido)", block: "technical", rows: [
-            { feature: "Peso del script en red (gzip)", them: "~146 KB · el mismo gtag.js que GA4 gratis", us: "1,1 KB · ~132× más ligero" },
-            { feature: "JavaScript parseado en el dispositivo", them: "~409 KB", us: "2,0 KB" },
+            { feature: "Tamaño del script (sin comprimir, medido el 3 dic 2026)", them: "~437 KB · el mismo gtag.js que GA4 gratis", us: "2,2 KB · ~202× más ligero" },
             { feature: "Pageview asegurado", them: "~0,5–0,7 s mejor caso · solo tras consentimiento", us: "~0,1–0,3 s · sendBeacon desde el head" },
           ]},
           { category: "Dónde GA360 es la mejor opción", block: "commercial", rows: [
@@ -271,8 +269,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Sampling", them: "No sampling on standard reporting · large Workspace queries can be estimated", us: "Zero sampling" },
           ]},
           { category: "Tracker performance (measured)", block: "technical", rows: [
-            { feature: "Script weight on the wire (gzip)", them: "~170 KB · Launch + AppMeasurement", us: "1.1 KB · ~155× lighter" },
-            { feature: "JavaScript parsed on the device", them: "~730 KB", us: "2.0 KB" },
+            { feature: "Script size (parsed; Adobe: field measurement, Jul 2026)", them: "~730 KB parsed · Launch + AppMeasurement", us: "2.2 KB · ~330× lighter" },
             { feature: "Pageview hit secured", them: "~3.0 s · field-measured on a dual-vendor site", us: "~0.1–0.3 s · sendBeacon from the head" },
             { feature: "Hit transport", them: "Image GET · canceled if the visitor leaves early", us: "sendBeacon · survives page close" },
           ]},
@@ -373,8 +370,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Muestreo", them: "Sin muestreo en reporting estándar · consultas grandes en Workspace pueden estimarse", us: "Cero muestreo" },
           ]},
           { category: "Rendimiento del tracker (medido)", block: "technical", rows: [
-            { feature: "Peso del script en red (gzip)", them: "~170 KB · Launch + AppMeasurement", us: "1,1 KB · ~155× más ligero" },
-            { feature: "JavaScript parseado en el dispositivo", them: "~730 KB", us: "2,0 KB" },
+            { feature: "Tamaño del script (parseado; Adobe: medición de campo, jul 2026)", them: "~730 KB parseados · Launch + AppMeasurement", us: "2,2 KB · ~330× más ligero" },
             { feature: "Pageview asegurado", them: "~3,0 s · medido en campo en un sitio dual-vendor", us: "~0,1–0,3 s · sendBeacon desde el head" },
             { feature: "Transporte del hit", them: "Image GET · se cancela si el visitante se va", us: "sendBeacon · sobrevive al cierre" },
           ]},
@@ -482,8 +478,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "With neither identifier", them: "Each event is a new session; no traffic-source or channel-attribution report", us: "Campaign and revenue reporting remains part of the aggregate model" },
           ]},
           { category: "Tracker performance (measured)", block: "technical", rows: [
-            { feature: "Script weight on the wire (gzip)", them: "~26 KB · ppms.js", us: "1.1 KB · ~24× lighter" },
-            { feature: "JavaScript parsed on the device", them: "~67 KB", us: "2.0 KB" },
+            { feature: "Script size (uncompressed, measured 3 Dec 2026)", them: "~69 KB · ppms.js", us: "2.2 KB · ~32× lighter" },
           ]},
           { category: "Where Piwik PRO is the better choice", block: "commercial", rows: [
             { feature: "Product scope", them: "Analytics + CDP + Tag Manager in one contract", us: "Analytics only — pair with Segment or Rudderstack for CDP" },
@@ -574,8 +569,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Sin identificadores", them: "Cada evento es una sesión; sin informes de fuente ni atribución de canal", us: "El reporting agregado de campañas e ingresos forma parte del modelo" },
           ]},
           { category: "Rendimiento del tracker (medido)", block: "technical", rows: [
-            { feature: "Peso del script en red (gzip)", them: "~26 KB · ppms.js", us: "1,1 KB · ~24× más ligero" },
-            { feature: "JavaScript parseado en el dispositivo", them: "~67 KB", us: "2,0 KB" },
+            { feature: "Tamaño del script (sin comprimir, medido el 3 dic 2026)", them: "~69 KB · ppms.js", us: "2,2 KB · ~32× más ligero" },
           ]},
           { category: "Dónde Piwik PRO es la mejor opción", block: "commercial", rows: [
             { feature: "Alcance de producto", them: "Analytics + CDP + Tag Manager en un contrato", us: "Solo analítica — combina con Segment o Rudderstack para CDP" },
@@ -699,8 +693,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Ask-your-data AI assistant", them: "MCP plugin or premium add-on", us: "LENS AI on all plans (BYOK) · managed Private AI from Scale" },
           ]},
           { category: "Tracker performance (measured)", block: "technical", rows: [
-            { feature: "Script weight on the wire (gzip)", them: "~46 KB · matomo.js", us: "1.1 KB · ~42× lighter" },
-            { feature: "JavaScript parsed on the device", them: "~153 KB", us: "2.0 KB" },
+            { feature: "Script size (uncompressed, measured 3 Dec 2026)", them: "~222 KB · matomo.js", us: "2.2 KB · ~103× lighter" },
           ]},
           { category: "Where Matomo is the better choice", block: "commercial", rows: [
             { feature: "Source code", them: "Open source · fully auditable · self-hostable", us: "Closed source · EU-hosted · DPA and TPSR included" },
@@ -821,8 +814,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Asistente IA sobre tus datos", them: "Plugin MCP o add-on premium", us: "LENS AI en todos los planes (BYOK) · Private AI gestionada desde Scale" },
           ]},
           { category: "Rendimiento del tracker (medido)", block: "technical", rows: [
-            { feature: "Peso del script en red (gzip)", them: "~46 KB · matomo.js", us: "1,1 KB · ~42× más ligero" },
-            { feature: "JavaScript parseado en el dispositivo", them: "~153 KB", us: "2,0 KB" },
+            { feature: "Tamaño del script (sin comprimir, medido el 3 dic 2026)", them: "~222 KB · matomo.js", us: "2,2 KB · ~103× más ligero" },
           ]},
           { category: "Dónde Matomo es la mejor opción", block: "commercial", rows: [
             { feature: "Código fuente", them: "Open source · auditable · self-hostable", us: "Código cerrado · alojado en UE · DPA y TPSR incluidos" },
@@ -920,8 +912,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Your data ownership", them: "Google data-sharing settings are on by default and have to be turned off", us: "Yours only · no training for anyone" },
           ]},
           { category: "Tracker performance (measured)", block: "technical", rows: [
-            { feature: "Script weight on the wire (gzip)", them: "~146 KB · gtag.js", us: "1.1 KB · ~132× lighter" },
-            { feature: "JavaScript parsed on the device", them: "~409 KB", us: "2.0 KB" },
+            { feature: "Script size (uncompressed, measured 3 Dec 2026)", them: "~437 KB · gtag.js", us: "2.2 KB · ~202× lighter" },
             { feature: "Pageview hit secured", them: "~0.5–0.7 s best case · only after consent", us: "~0.1–0.3 s · sendBeacon from the head" },
           ]},
           { category: "Customer success", block: "commercial", rows: [
@@ -1012,8 +1003,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Propiedad de datos", them: "Los ajustes de compartición con Google vienen activados y hay que desactivarlos", us: "Solo tuyos · sin training para nadie" },
           ]},
           { category: "Rendimiento del tracker (medido)", block: "technical", rows: [
-            { feature: "Peso del script en red (gzip)", them: "~146 KB · gtag.js", us: "1,1 KB · ~132× más ligero" },
-            { feature: "JavaScript parseado en el dispositivo", them: "~409 KB", us: "2,0 KB" },
+            { feature: "Tamaño del script (sin comprimir, medido el 3 dic 2026)", them: "~437 KB · gtag.js", us: "2,2 KB · ~202× más ligero" },
             { feature: "Pageview asegurado", them: "~0,5–0,7 s mejor caso · solo tras consentimiento", us: "~0,1–0,3 s · sendBeacon desde el head" },
           ]},
           { category: "Customer success", block: "commercial", rows: [

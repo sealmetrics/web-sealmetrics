@@ -20,7 +20,7 @@ Plausible facts checked 2026-09-04 on plausible.io; each row links to the page i
 | Data residency | Dublin, Ireland only ([details](/docs/security-privacy/data-location/)) | Hetzner servers in Falkenstein, Germany ([source](https://plausible.io/privacy-focused-web-analytics)) |
 | Vendor's position on consent | No banner needed for its own measurement (self-assessed; Germany: open question) | "No need for cookie banners or GDPR consent" ([source](https://plausible.io/)) |
 | Cookies / local storage | None | "We do not use cookies, browser cache or local storage" ([source](https://plausible.io/data-policy)) |
-| Script size (gzipped) | 1.1 KB ([measured](/docs/guides/tracker-performance-report/)) | 2.5 KB, stated by the vendor ([source](https://plausible.io/lightweight-web-analytics)) |
+| Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | 2.8 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) |
 | Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | 30-day free trial, no credit card; no free plan — see [pricing](https://plausible.io/) |
 
 ## How each one measures visitors
@@ -53,7 +53,7 @@ Neither, according to each vendor's own documentation. Both set no cookies and u
 
 ### Which script is lighter?
 
-Plausible publishes 2.5 KB gzipped for its script; the Sealmetrics tracker measured 1.1 KB gzipped in August 2026. Both are small enough that the difference rarely matters — the contrast with GA4 at roughly 145 KB is the one that does.
+Measured uncompressed on 3 December 2026, Plausible's script is 2.8 KB and the Sealmetrics tracker 2.2 KB. Both are small enough that the difference rarely matters — the contrast with GA4 at roughly 437 KB is the one that does.
 
 ### Can I run both together?
 

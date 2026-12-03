@@ -24,8 +24,8 @@ import type { ProblemLandingContent } from "./types";
  *   audit logs from Scale; isolated processing on Enterprise; data typically
  *   in reports in under 2 minutes
  * - MCP endpoint and Claude Code command from src/lib/content/mcp-setup.ts
- * Tracker weight: measurement of 27 Aug 2026 (t.js 1,126 B gzip / 1,991 B
- * uncompressed; gtag.js 148,679 B gzip → 132×), published in
+ * Tracker weight: measurement of 3 Dec 2026, uncompressed (t.js 2,213 B;
+ * gtag.js 447,537 B → ~202×; t.js is served without gzip), published in
  * /blog/we-measured-every-analytics-script.
  *
  * Removed from the old version: "no measurable CLS or LCP impact" and
@@ -70,9 +70,9 @@ export const ctoEn: ProblemLandingContent = {
     { label: "CTOs" },
   ],
   eyebrow: "Role · CTO and engineering",
-  h1: <>Analytics your stack<br />barely notices.<br /><em>~1.1 KB on the wire.</em></>,
+  h1: <>Analytics your stack<br />barely notices.<br /><em>~2.2 KB, uncompressed.</em></>,
   heroBody:
-    "GA4's script weighs around 149 KB, needs consent wiring through a banner and a tag manager, and marketing still asks engineering why the numbers do not match. Sealmetrics is one deferred script of about 1.1 KB that sets no cookies and writes nothing to the device, tracks single-page app routes out of the box, and exposes the same data through a REST API, an MCP server and a BigQuery connector on every plan.",
+    "GA4's script is around 437 KB uncompressed, needs consent wiring through a banner and a tag manager, and marketing still asks engineering why the numbers do not match. Sealmetrics is one deferred script of about 2.2 KB that sets no cookies and writes nothing to the device, tracks single-page app routes out of the box, and exposes the same data through a REST API, an MCP server and a BigQuery connector on every plan.",
   heroPrimary: { label: "See the implementation", href: "#method" },
   heroSecondary: { label: "Read the tracker measurement", href: "/blog/we-measured-every-analytics-script/" },
   heroMicro: "One script tag · no device storage · SPA routes automatic · API, MCP and BigQuery on every plan · Dublin",
@@ -85,15 +85,15 @@ export const ctoEn: ProblemLandingContent = {
     dateDisplay: "15 September 2026",
   },
   module: {
-    title: "Tracker weight · measured 27 Aug 2026",
-    status: "gzip on the wire",
+    title: "Tracker weight · measured 3 Dec 2026",
+    status: "uncompressed",
     rows: [
-      ["Sealmetrics t.js", "1.1 KB · 1,991 B uncompressed"],
-      ["GA4 gtag.js", "~149 KB · 132× heavier"],
+      ["Sealmetrics t.js", "2.2 KB (2,213 B)"],
+      ["GA4 gtag.js", "~437 KB · ~202× heavier"],
       ["Device storage", "None"],
       ["Install", "5–30 min by platform"],
     ],
-    foot: "One GET per script with Accept-Encoding: gzip · method in the published measurement",
+    foot: "One GET per script, size after decompression · method in the published measurement",
   },
 
   answerLabel: "Quick answer",
@@ -101,10 +101,10 @@ export const ctoEn: ProblemLandingContent = {
     <p>
       Web analytics from an engineering point of view is a script on every page,
       a data flow to govern and an API the rest of the company will ask for. GA4
-      ships around 149 KB of JavaScript on the wire, sets cookies that a consent
+      ships around 437 KB of JavaScript (uncompressed), sets cookies that a consent
       banner and tag manager must gate, and exports to BigQuery with daily limits
-      on standard properties. Sealmetrics loads one deferred script of about 1.1
-      KB, 132 times lighter in the measurement of 27 August 2026. It writes no
+      on standard properties. Sealmetrics loads one deferred script of about 2.2
+      KB, about 202 times lighter in the uncompressed measurement of 3 December 2026. It writes no
       cookie or other device storage and keeps no IP address; a session marker
       lives in memory for about two hours. History API routers in React, Vue,
       Angular or Next.js are tracked without configuration. The data is available
@@ -120,7 +120,7 @@ export const ctoEn: ProblemLandingContent = {
     body: "The questions below are the ones an engineering lead answers for any analytics vendor. The difference is how much of the answer lands on your team.",
     headers: ["What you own", "With GA4, a tag manager and Consent Mode", "With Sealmetrics", "Where to verify"],
     rows: [
-      ["Script weight", "About 149 KB of gtag.js on the wire, before the tag manager container", "About 1.1 KB, deferred", "Tracker measurement, 27 Aug 2026"],
+      ["Script weight", "About 437 KB of gtag.js uncompressed, before the tag manager container", "About 2.2 KB uncompressed, deferred", "Tracker measurement, 3 Dec 2026"],
       ["Consent plumbing", "Tags gated by the banner; Consent Mode states to configure and keep in step", "No cookie or device storage to gate for the analytics tag itself", "Docs: what we track"],
       ["Single-page apps", "Page changes configured in GA4 or the tag manager", "History API navigation tracked by default; manual mode with auto=0 and spa=0", "Docs: SPA support"],
       ["Ad-blocker exposure", "Loaded from Google's domains, which block lists include", "Default t.sealmetrics.com, or a subdomain of your own domain", "Docs: first-party tracker"],
@@ -145,7 +145,7 @@ export const ctoEn: ProblemLandingContent = {
     title: <>The cost is not the licence.<br /><em>It is the upkeep.</em></>,
     body: "Engineering rarely chooses the analytics tool, but it carries it. Three costs show up in every team.",
     items: [
-      ["01", "Weight on every page view", "The analytics script loads on every page of the site. At about 149 KB against about 1.1 KB, the difference is paid by every visitor on every navigation."],
+      ["01", "Weight on every page view", "The analytics script loads on every page of the site. At about 437 KB against about 2.2 KB (both uncompressed), the difference is paid by every visitor on every navigation."],
       ["02", "Consent wiring that never ends", "Each new tag reopens the banner configuration, the tag manager triggers and the Consent Mode states. Keeping them in step is engineering work that ships no feature."],
       ["03", "Debugging numbers that do not match", (
         <>
@@ -217,7 +217,7 @@ export const ctoEn: ProblemLandingContent = {
     tag: "Measured, with the method published",
     body: "Two measurements engineering can check: a dated weight comparison of analytics scripts, re-run on 27 August 2026, and a 48-day side-by-side run on a Shopify store reconciled with its real orders.",
     figures: [
-      { value: "132×", label: "heavier: GA4's gtag.js against Sealmetrics' t.js, gzip on the wire", client: "Tracker measurement", href: "/blog/we-measured-every-analytics-script/" },
+      { value: "~202×", label: "larger: GA4's gtag.js against Sealmetrics' t.js, uncompressed, 3 Dec 2026", client: "Tracker measurement", href: "/blog/we-measured-every-analytics-script/" },
       { value: "29%", label: "of visits GA4 did not record over 48 days on the same store", client: "Incapto", href: "/case-studies/incapto/" },
       { value: "96%", label: "of the store's real orders recorded over the same 48 days", client: "Incapto", href: "/case-studies/incapto/" },
     ],
@@ -247,7 +247,7 @@ export const ctoEn: ProblemLandingContent = {
   faqTag: "Questions engineering asks",
   faqTitle: <>Before you add<br /><em>another script tag.</em></>,
   faq: [
-    { question: "How much does the Sealmetrics tracker weigh?", answer: "About 1.1 KB gzip on the wire and 1,991 bytes uncompressed for the full t.js, in the measurement of 27 August 2026. GA4's gtag.js measured about 149 KB on the wire the same day, 132 times heavier. The script loads with defer." },
+    { question: "How much does the Sealmetrics tracker weigh?", answer: "About 2.2 KB (2,213 bytes) uncompressed for the full t.js, in the measurement of 3 December 2026. GA4's gtag.js measured about 437 KB uncompressed the same day, about 202 times larger. The script loads with defer." },
     { question: "Does Sealmetrics work with React, Vue, Angular or Next.js single-page apps?", answer: "Yes. Any router built on the History API is tracked automatically: pushState, replaceState and back or forward navigation each fire a pageview, and duplicates of the same URL are skipped. Hash-based routers are not detected automatically; use manual mode with auto=0 and spa=0." },
     { question: "Can we serve the tracker from our own domain?", answer: "Yes. Create the subdomain shown in the dashboard with an A record, email the team to complete the server side, then replace the default snippet with the one served from your subdomain. Requests from your own domain are far less likely to be blocked by ad blockers than those to t.sealmetrics.com." },
     { question: "Does Sealmetrics use cookies, local storage or fingerprinting?", answer: "No cookies and no local storage: the tracker writes nothing to the device and keeps no persistent fingerprint. To group the hits of one visit it computes, in the browser, a hash of the site's account ID and a few browser characteristics; before any use the server replaces it with a keyed hash salted with a random salt that rotates daily, and the previous salt is deleted. The raw value is never stored, and visits cannot be linked across days or across sites." },
@@ -273,9 +273,9 @@ export const ctoEs: ProblemLandingContent = {
     { label: "CTOs" },
   ],
   eyebrow: "Rol · CTO e ingeniería",
-  h1: <>Analítica que tu stack<br />casi no nota.<br /><em>~1,1 KB en red.</em></>,
+  h1: <>Analítica que tu stack<br />casi no nota.<br /><em>~2,2 KB sin comprimir.</em></>,
   heroBody:
-    "El script de GA4 pesa unos 149 KB, necesita cablear el consentimiento con un banner y un gestor de etiquetas, y marketing sigue preguntando a ingeniería por qué no cuadran las cifras. Sealmetrics es un único script diferido de alrededor de 1,1 KB que no instala cookies ni escribe nada en el dispositivo, sigue las rutas de las aplicaciones de una sola página sin configurar nada y expone los mismos datos con una API REST, un servidor MCP y un conector de BigQuery en todos los planes.",
+    "El script de GA4 pesa unos 437 KB sin comprimir, necesita cablear el consentimiento con un banner y un gestor de etiquetas, y marketing sigue preguntando a ingeniería por qué no cuadran las cifras. Sealmetrics es un único script diferido de alrededor de 2,2 KB que no instala cookies ni escribe nada en el dispositivo, sigue las rutas de las aplicaciones de una sola página sin configurar nada y expone los mismos datos con una API REST, un servidor MCP y un conector de BigQuery en todos los planes.",
   heroPrimary: { label: "Ver la implementación", href: "#method" },
   heroSecondary: { label: "Leer la medición de trackers", href: "/es/blog/best-web-analytics-tool/" },
   heroMicro: "Un script · sin almacenamiento en el dispositivo · rutas SPA automáticas · API, MCP y BigQuery en todos los planes · Dublín",
@@ -288,15 +288,15 @@ export const ctoEs: ProblemLandingContent = {
     dateDisplay: "15 de septiembre de 2026",
   },
   module: {
-    title: "Peso del tracker · medido el 27 ago 2026",
-    status: "gzip en red",
+    title: "Peso del tracker · medido el 3 dic 2026",
+    status: "sin comprimir",
     rows: [
-      ["Sealmetrics t.js", "1,1 KB · 1.991 B sin comprimir"],
-      ["GA4 gtag.js", "~149 KB · 132 veces más"],
+      ["Sealmetrics t.js", "2,2 KB (2.213 B)"],
+      ["GA4 gtag.js", "~437 KB · ~202 veces más"],
       ["Almacenamiento en el dispositivo", "Ninguno"],
       ["Instalación", "5–30 min según plataforma"],
     ],
-    foot: "Una petición GET por script con Accept-Encoding: gzip · método en la medición publicada",
+    foot: "Una petición GET por script, tamaño tras descomprimir · método en la medición publicada",
   },
 
   answerLabel: "Respuesta rápida",
@@ -304,11 +304,11 @@ export const ctoEs: ProblemLandingContent = {
     <p>
       La analítica web, vista desde ingeniería, es un script en cada página, un
       flujo de datos que gobernar y una API que el resto de la empresa va a
-      pedir. GA4 envía unos 149 KB de JavaScript en red, instala cookies que un
+      pedir. GA4 envía unos 437 KB de JavaScript (sin comprimir), instala cookies que un
       banner y un gestor de etiquetas tienen que condicionar, y exporta a
       BigQuery con límites diarios en las propiedades estándar. Sealmetrics carga
-      un único script diferido de alrededor de 1,1 KB, 132 veces más ligero en la
-      medición del 27 de agosto de 2026. No escribe cookies ni ningún otro
+      un único script diferido de alrededor de 2,2 KB, unas 202 veces más ligero en la
+      medición sin comprimir del 3 de diciembre de 2026. No escribe cookies ni ningún otro
       almacenamiento en el dispositivo y no guarda direcciones IP; un marcador de
       sesión vive en memoria unas dos horas. Los routers basados en la History API
       de React, Vue, Angular o Next.js se siguen sin configuración. Los datos
@@ -324,7 +324,7 @@ export const ctoEs: ProblemLandingContent = {
     body: "Estas son las preguntas que un responsable de ingeniería responde con cualquier proveedor de analítica. La diferencia es cuánto de la respuesta cae en tu equipo.",
     headers: ["De qué te encargas", "Con GA4, un gestor de etiquetas y Consent Mode", "Con Sealmetrics", "Dónde comprobarlo"],
     rows: [
-      ["Peso del script", "Unos 149 KB de gtag.js en red, antes del contenedor del gestor de etiquetas", "Alrededor de 1,1 KB, diferido", "Medición de trackers, 27 ago 2026"],
+      ["Peso del script", "Unos 437 KB de gtag.js sin comprimir, antes del contenedor del gestor de etiquetas", "Alrededor de 2,2 KB sin comprimir, diferido", "Medición de trackers, 3 dic 2026"],
       ["Cableado del consentimiento", "Etiquetas condicionadas por el banner; estados de Consent Mode que configurar y mantener", "Ninguna cookie ni almacenamiento que condicionar para la propia etiqueta de analítica", "Documentación: qué registramos"],
       ["Aplicaciones de una sola página", "Cambios de página configurados en GA4 o en el gestor de etiquetas", "Navegación por History API seguida por defecto; modo manual con auto=0 y spa=0", "Documentación: soporte SPA"],
       ["Exposición a bloqueadores", "Se carga desde dominios de Google, que las listas incluyen", "t.sealmetrics.com por defecto, o un subdominio de tu propio dominio", "Documentación: tracker first-party"],
@@ -349,7 +349,7 @@ export const ctoEs: ProblemLandingContent = {
     title: <>El coste no es la licencia.<br /><em>Es el mantenimiento.</em></>,
     body: "Ingeniería rara vez elige la herramienta de analítica, pero es quien la sostiene. Hay tres costes que aparecen en cualquier equipo.",
     items: [
-      ["01", "Peso en cada página vista", "El script de analítica se carga en todas las páginas del sitio. Entre unos 149 KB y alrededor de 1,1 KB, la diferencia la paga cada visitante en cada navegación."],
+      ["01", "Peso en cada página vista", "El script de analítica se carga en todas las páginas del sitio. Entre unos 437 KB y alrededor de 2,2 KB (ambos sin comprimir), la diferencia la paga cada visitante en cada navegación."],
       ["02", "Un cableado del consentimiento que no termina", "Cada etiqueta nueva vuelve a abrir la configuración del banner, los activadores del gestor de etiquetas y los estados de Consent Mode. Mantenerlos al día es trabajo de ingeniería que no entrega ninguna funcionalidad."],
       ["03", "Depurar cifras que no cuadran", (
         <>
@@ -421,7 +421,7 @@ export const ctoEs: ProblemLandingContent = {
     tag: "Medido, con el método publicado",
     body: "Dos mediciones que ingeniería puede comprobar: una comparación fechada del peso de los scripts de analítica, repetida el 27 de agosto de 2026, y 48 días de medición en paralelo en una tienda Shopify, conciliada con sus pedidos reales.",
     figures: [
-      { value: "132×", label: "más pesado: gtag.js de GA4 frente a t.js de Sealmetrics, gzip en red", client: "Medición de trackers", href: "/es/blog/best-web-analytics-tool/" },
+      { value: "~202×", label: "más grande: gtag.js de GA4 frente a t.js de Sealmetrics, sin comprimir, 3 dic 2026", client: "Medición de trackers", href: "/es/blog/best-web-analytics-tool/" },
       { value: "29%", label: "de las visitas que GA4 no registró en 48 días en la misma tienda", client: "Incapto", href: "/es/case-studies/incapto/" },
       { value: "96%", label: "de los pedidos reales de la tienda registrados en esos 48 días", client: "Incapto", href: "/es/case-studies/incapto/" },
     ],
@@ -452,7 +452,7 @@ export const ctoEs: ProblemLandingContent = {
   faqTag: "Lo que pregunta ingeniería",
   faqTitle: <>Antes de añadir<br /><em>otra etiqueta.</em></>,
   faq: [
-    { question: "¿Cuánto pesa el tracker de Sealmetrics?", answer: "Alrededor de 1,1 KB gzip en red y 1.991 bytes sin comprimir el t.js completo, en la medición del 27 de agosto de 2026. El gtag.js de GA4 midió unos 149 KB en red ese mismo día, 132 veces más. El script se carga con defer." },
+    { question: "¿Cuánto pesa el tracker de Sealmetrics?", answer: "Alrededor de 2,2 KB (2.213 bytes) sin comprimir el t.js completo, en la medición del 3 de diciembre de 2026. El gtag.js de GA4 midió unos 437 KB sin comprimir ese mismo día, unas 202 veces más. El script se carga con defer." },
     { question: "¿Funciona Sealmetrics con aplicaciones de una sola página en React, Vue, Angular o Next.js?", answer: "Sí. Cualquier router basado en la History API se sigue automáticamente: pushState, replaceState y la navegación atrás o adelante lanzan una página vista, y se omiten los duplicados de la misma URL. Los routers basados en hash no se detectan automáticamente; usa el modo manual con auto=0 y spa=0." },
     { question: "¿Podemos servir el tracker desde nuestro propio dominio?", answer: "Sí. Crea el subdominio que indica el panel con un registro A, escribe al equipo para que complete la parte de servidor y sustituye el snippet por defecto por el que se sirve desde tu subdominio. Las peticiones desde tu propio dominio tienen muchas menos probabilidades de bloquearse que las que van a t.sealmetrics.com." },
     { question: "¿Usa Sealmetrics cookies, almacenamiento local o fingerprinting?", answer: "Ni cookies ni almacenamiento local: el tracker no escribe nada en el dispositivo y no conserva ninguna huella persistente. Para agrupar los hits de una visita calcula, en el navegador, un hash del ID de cuenta del sitio y de unas pocas características del navegador; antes de usarlo, el servidor lo sustituye por un hash con clave y una sal aleatoria que rota cada día, y la sal anterior se borra. El valor original no se guarda nunca y las visitas no se pueden enlazar entre días ni entre webs." },

@@ -10,15 +10,15 @@ import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 const URL = "/es/for/cto";
-const TITLE = "Analítica para CTOs: un tracker de 1,1 KB — Sealmetrics";
+const TITLE = "Analítica para CTOs: un tracker de 2,2 KB — Sealmetrics";
 const DESCRIPTION =
-  "Analítica para ingeniería: un script diferido de 1,1 KB sin almacenamiento en el dispositivo, seguimiento SPA automático y API, MCP y BigQuery.";
+  "Analítica para ingeniería: un script diferido de 2,2 KB sin almacenamiento en el dispositivo, seguimiento SPA automático y API, MCP y BigQuery.";
 const SOCIAL =
-  "GA4 pesa unos 149 KB y exige cablear el consentimiento. Sealmetrics es un script de 1,1 KB sin cookies, con seguimiento SPA y los datos detrás de una API.";
+  "GA4 pesa unos 437 KB sin comprimir y exige cablear el consentimiento. Sealmetrics es un script de 2,2 KB sin cookies, con seguimiento SPA y los datos detrás de una API.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.
-  title: "Analítica para CTOs: un tracker de 1,1 KB — Sealmetrics",
+  title: "Analítica para CTOs: un tracker de 2,2 KB — Sealmetrics",
   description: DESCRIPTION,
   openGraph: {
     title: TITLE,

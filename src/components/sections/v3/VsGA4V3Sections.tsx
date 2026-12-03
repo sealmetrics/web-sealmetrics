@@ -293,8 +293,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       category: "Tracker performance (measured)",
       block: "technical",
       rows: [
-        { feature: "Script weight on the wire (gzip)", ga4: "~146 KB · gtag.js", seal: "1.1 KB · ~132× lighter" },
-        { feature: "JavaScript parsed on the device", ga4: "~409 KB", seal: "2.0 KB" },
+        { feature: "Script size (uncompressed, measured 3 Dec 2026)", ga4: "~437 KB · gtag.js", seal: "2.2 KB · ~202× lighter" },
         { feature: "Pageview hit secured", ga4: "~0.5–0.7 s best case · only after consent", seal: "~0.1–0.3 s · sendBeacon from the head" },
         { feature: "Visits lost before the hit fires", ga4: "~2–5% on mobile · grows on slow networks", seal: "Minimal · hit secured in the first ~0.3 s" },
       ],
@@ -372,8 +371,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       category: "Rendimiento del tracker (medido)",
       block: "technical",
       rows: [
-        { feature: "Peso del script en red (gzip)", ga4: "~146 KB · gtag.js", seal: "1,1 KB · ~132× más ligero" },
-        { feature: "JavaScript parseado en el dispositivo", ga4: "~409 KB", seal: "2,0 KB" },
+        { feature: "Tamaño del script (sin comprimir, medido el 3 dic 2026)", ga4: "~437 KB · gtag.js", seal: "2,2 KB · ~202× más ligero" },
         { feature: "Pageview asegurado", ga4: "~0,5–0,7 s mejor caso · solo tras consentimiento", seal: "~0,1–0,3 s · sendBeacon desde el head" },
         { feature: "Visitas perdidas antes de disparar", ga4: "~2–5% en móvil · crece en redes lentas", seal: "Mínimas · hit asegurado en los primeros ~0,3 s" },
       ],

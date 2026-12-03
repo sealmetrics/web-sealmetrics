@@ -94,8 +94,8 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
 - Attribution is session-scoped last-click: a conversion is credited to the
   source of the session in which it fires; sessions close after about two hours
   of inactivity, with no lookback window across sessions.
-- The tracker is a fraction of the size of the alternatives: roughly 132× smaller
-  than GA4 and 42× smaller than Matomo, measured 27 August 2026.
+- The tracker is a fraction of the size of the alternatives: roughly 202× smaller
+  than GA4 and 103× smaller than Matomo (uncompressed script size, measured 3 December 2026).
 - LENS AI runs on the open-weight gpt-oss-120b model hosted by Scaleway in Paris.
   Users may bring their own Anthropic, OpenAI, Gemini or DeepSeek key instead.
   Automated anomaly detection and forecasting are on the roadmap, not live.
@@ -222,7 +222,7 @@ Open is our public transparency hub: numbered chapters on how we run the company
 ## Role-specific pages
 - /for — Audiences and verticals index
 - /for/cmo — Analytics for CMOs: three sources bring three revenue totals to the budget review; agree the order total with finance, reconcile, read the channel split on a measured base and test before cutting. Dreamplace 15–20% more sales attributed, Incapto paid share 50% vs 62%; limits (last click per session, no conversions sent to ad platforms, no spend import)
-- /for/cto — Analytics for CTOs and engineering: ~1.1 KB deferred script (GA4 gtag.js 132× heavier, measured 27 Aug 2026), no cookies or device storage, History API SPA tracking with auto=0/spa=0 manual mode, first-party subdomain via A record, conv/micro code, REST API with read-only tokens, hosted MCP and BigQuery on every plan, webhooks and audit logs from Scale; limits (no self-hosting, event rows kept 1 day, hash routers manual)
+- /for/cto — Analytics for CTOs and engineering: ~2.2 KB deferred script (GA4 gtag.js ~202× larger, uncompressed, measured 3 Dec 2026), no cookies or device storage, History API SPA tracking with auto=0/spa=0 manual mode, first-party subdomain via A record, conv/micro code, REST API with read-only tokens, hosted MCP and BigQuery on every plan, webhooks and audit logs from Scale; limits (no self-hosting, event rows kept 1 day, hash routers manual)
 - /for/dpo — Analytics for DPOs: the vendor review against the Article 28 DPA (data inventory, retention 1 day / 90 days / 24 months, sub-processors, purposes, clauses 4.6 and 4.7), checking the live site, auditing properties for personal data, privacy notice text; conditional on configuration and national authority; no ISO 27001 or SOC 2
 
 ## Industry-specific pages
@@ -380,7 +380,7 @@ Core pages (ES):
 Role-specific (ES):
 - /es/for — Audiencias y verticales (índice)
 - /es/for/cmo — Analítica para CMOs: acordar el total con finanzas, conciliar y repartir presupuesto por canal sobre una base medida; límites
-- /es/for/cto — Analítica para CTOs: script de ~1,1 KB, sin almacenamiento en el dispositivo, SPA, first-party, API, MCP y BigQuery; límites
+- /es/for/cto — Analítica para CTOs: script de ~2,2 KB sin comprimir, sin almacenamiento en el dispositivo, SPA, first-party, API, MCP y BigQuery; límites
 - /es/for/dpo — Analítica para DPOs: revisión del proveedor con el DPA del artículo 28, conservación, subencargados y finalidades; sin certificaciones
 
 Industry-specific (ES):

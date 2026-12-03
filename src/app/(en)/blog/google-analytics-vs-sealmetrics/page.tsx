@@ -181,7 +181,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
                     <tr><td className={td}><strong>IP address</strong></td><td className={td}>Used for geolocation, then discarded; not logged or stored (<a href="https://support.google.com/analytics/answer/2763052" className={link} target="_blank" rel="noopener noreferrer">Google</a>)</td><td className={td}>Not stored, never used for geo</td></tr>
                     <tr><td className={td}><strong>Data location</strong></td><td className={td}>EU traffic collected and IP lookups done on EU servers, then forwarded to Analytics servers for processing (<a href="https://support.google.com/analytics/answer/12017362" className={link} target="_blank" rel="noopener noreferrer">Google</a>)</td><td className={td}>Analytics data hosted and processed only in the EU (Dublin, Ireland)</td></tr>
                     <tr><td className={td}><strong>Event data retention</strong></td><td className={td}>2 or 14 months; up to 50 on Analytics 360 (<a href="https://support.google.com/analytics/answer/7667196" className={link} target="_blank" rel="noopener noreferrer">Google</a>)</td><td className={td}>24 months</td></tr>
-                    <tr><td className={td}><strong>Script size</strong> (measured 3 Dec 2026)</td><td className={td}>~155 KB gzipped (gtag.js)</td><td className={td}>2.2 KB</td></tr>
+                    <tr><td className={td}><strong>Script size</strong> (uncompressed, measured 3 Dec 2026)</td><td className={td}>~437 KB (gtag.js)</td><td className={td}>2.2 KB</td></tr>
                     <tr><td className={td}><strong>Setup</strong></td><td className={td}>Property, streams, consent mode, TIA</td><td className={td}>One script tag</td></tr>
                 </tbody>
               </table>

@@ -92,7 +92,7 @@ For a full legal analysis, see [GDPR and Cookieless Analytics](/docs/compliance/
 | **Cross-session tracking** | Yes | No |
 | **User-level profiles** | Yes | No |
 | **Data hosting** | Often US-based | Analytics data hosted and processed only in the EU (Dublin) |
-| **Script size** | 50–365 KB | 1.1 KB (gzipped) |
+| **Script size** | 50–365 KB | 2.2 KB (uncompressed) |
 
 The trade-off is clear: cookie-based tools offer user-level metrics (unique visitors, session duration, cohort analysis) but lose a large share of their data to consent rejection. Consentless analytics measures the traffic those tools lose to the banner, but reports aggregate behaviour rather than individual journeys.
 
@@ -161,7 +161,7 @@ All processing and storage of customer analytics data happens in **Dublin, Irela
 - **Nothing for privacy tooling to strip.** Ad blockers and browser tracking protections such as ITP target identifiers and known tracking domains; Sealmetrics stores nothing on the device and uses its own domain, so measurement stays consistent across Safari, Firefox and private browsing modes.
 - **No CMP dependency.** No cookie categorisation, no Consent Mode v2, no region-conditional GTM triggers, and no re-testing the analytics setup every time a banner changes.
 - **No consent-driven attribution gaps.** UTM values are read on arrival rather than after a banner interaction, so traffic is not misfiled as Direct when a visitor accepts cookies mid-journey.
-- **Light footprint.** The tracker is 1.1 KB gzipped, loads asynchronously and does not block rendering.
+- **Light footprint.** The tracker is 2.2 KB uncompressed, loads asynchronously and does not block rendering.
 
 ---
 
@@ -173,7 +173,7 @@ Adding consentless analytics to any website requires one line of code:
 <script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID" defer></script>
 ```
 
-No consent management platform, cookie banner configuration or Consent Mode setup for Sealmetrics itself (our self-assessment; Germany: open question). The tracker loads asynchronously (1.1 KB gzipped), detects SPA navigation automatically, and begins capturing data immediately.
+No consent management platform, cookie banner configuration or Consent Mode setup for Sealmetrics itself (our self-assessment; Germany: open question). The tracker loads asynchronously (2.2 KB uncompressed), detects SPA navigation automatically, and begins capturing data immediately.
 
 For platform-specific installation, see guides for [WordPress](/docs/integrations/cms/wordpress/), [WooCommerce](/docs/integrations/ecommerce/woocommerce/), [Shopify](/docs/integrations/ecommerce/shopify/), [Next.js](/docs/integrations/frameworks/nextjs/), and [more integrations](/docs/integrations/).
 

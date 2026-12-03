@@ -212,7 +212,7 @@ export default function CookielessAnalyticsVsCookieBasedPage() {
                     <tr><td className={td}><strong>Data retention</strong></td><td className={td}>Event data: 2 months by default, up to 14 (<a href="https://support.google.com/analytics/answer/7667196" className={link} target="_blank" rel="noopener noreferrer">Google</a>)</td><td className={td}>24 months without consent</td></tr>
                     <tr><td className={td}><strong>Geolocation</strong></td><td className={td}>City-level (IP-based)</td><td className={td}>Country (browser timezone)</td></tr>
                     <tr><td className={td}><strong>User identification</strong></td><td className={td}>Persistent per browser; cross-device with User-ID</td><td className={td}>Single session, rotated daily</td></tr>
-                    <tr><td className={td}><strong>Script size</strong> (measured 3 Dec 2026)</td><td className={td}>~155 KB gzipped for gtag.js, plus consent tooling</td><td className={td}>2.2 KB</td></tr>
+                    <tr><td className={td}><strong>Script size</strong> (uncompressed, measured 3 Dec 2026)</td><td className={td}>~437 KB for gtag.js, plus consent tooling</td><td className={td}>2.2 KB</td></tr>
                     <tr><td className={td}><strong>CNIL exemption criteria</strong></td><td className={td}>Requires configuration</td><td className={td}>Designed to meet criteria (self-assessed)</td></tr>
                 </tbody>
               </table>
@@ -297,7 +297,7 @@ export default function CookielessAnalyticsVsCookieBasedPage() {
             <p>Because it doesn&apos;t use cookies, Sealmetrics works the same way across Safari, Firefox, Chrome, Brave and other browsers. An ad blocker that stops the script still hides the visit.</p>
             <h2 className={h2}>Performance Comparison</h2>
             <h3 className={h3}>Page Load Impact</h3>
-            <p>Script weight and load timing are measured, not estimated, in the <Link href="/docs/guides/tracker-performance-report" className={link}>tracker performance report</Link>. Measured on 3 December 2026, the Sealmetrics tracker was 2.2 KB and loads with <code className={code}>defer</code>, while a cookie-based setup loads gtag.js (about 155 KB gzipped that day) plus a consent management platform and its banner.</p>
+            <p>Script weight and load timing are measured, not estimated, in the <Link href="/docs/guides/tracker-performance-report" className={link}>tracker performance report</Link>. Measured on 3 December 2026, the Sealmetrics tracker was 2.2 KB uncompressed and loads with <code className={code}>defer</code>, while a cookie-based setup loads gtag.js (about 437 KB uncompressed that day) plus a consent management platform and its banner.</p>
             <h2 className={h2}>Migration Considerations</h2>
             <h3 className={h3}>When to Stay Cookie-Based</h3>
             <p>Cookie-based analytics may still be appropriate if:</p>
