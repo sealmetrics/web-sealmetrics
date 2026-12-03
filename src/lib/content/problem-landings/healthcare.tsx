@@ -130,7 +130,7 @@ export const healthcareEn: ProblemLandingContent = {
     note: (
       <>
         What Sealmetrics stores is listed field by field in{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>{" "}
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>{" "}
         and in Annex 1 of the <Link className={link} href="/dpa/">DPA</Link>, which
         names special categories among the data not stored. Whether any processing
         on your site involves{" "}
@@ -315,7 +315,7 @@ export const healthcareEs: ProblemLandingContent = {
     note: (
       <>
         Lo que guarda Sealmetrics está enumerado campo a campo en{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>{" "}
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>{" "}
         (en inglés) y en el Anexo 1 del <Link className={link} href="/es/dpa/">DPA</Link>,
         que incluye las categorías especiales entre los datos que no se guardan. Si
         algún tratamiento de tu web implica datos personales o de salud lo deciden

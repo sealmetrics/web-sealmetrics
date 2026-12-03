@@ -665,8 +665,6 @@ export function Machine() {
           estructural, no de un incidente.{" "}
           <a
             href={DOCS_PERF}
-            target="_blank"
-            rel="noopener"
             className="text-white underline underline-offset-[3px] decoration-brand hover:decoration-white"
           >
             Metodología completa y limitaciones →
