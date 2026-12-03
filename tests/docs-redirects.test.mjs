@@ -33,6 +33,7 @@ import {
   compileSource,
   fillDestination,
   oldPath,
+  platformNormalize,
   platformRoutes,
   readMap,
 } from "../scripts/docs-redirects.mjs";
@@ -117,11 +118,12 @@ test("every old URL lands on its destination with one 301 and no chain", () => {
       if (final !== newUrl) problems.push(`ends on ${final}`);
       if (ours.length !== 1 || ours[0].status !== 301) problems.push(`${ours.length} docs hop(s)`);
       if (hops.some((h) => h.kind === "apex")) problems.push("reached an apex redirect");
-      // Only Vercel's trailing-slash 308, on the old host, before our 301.
+      // Only one platform 308 (trailingSlash, or cleanUrls for …/index.html), on the old
+      // host, before our 301, and only when Vercel's own routes would add it.
       if (platform.length > 1 || (platform[0] && (hops[0] !== platform[0] || new URL(platform[0].to).host !== DOCS_HOST)))
         problems.push("unexpected platform hop");
-      if ((v.endsWith("/") || v.split("/").pop().includes(".")) && platform.length)
-        problems.push("a slash-ended or file URL got an extra hop");
+      const expectedPlatform = platformNormalize(v, config) === v ? 0 : 1;
+      if (platform.length !== expectedPlatform) problems.push(`${platform.length} platform hop(s), expected ${expectedPlatform}`);
       if (problems.length) failures.push(`${v} → ${newUrl}: ${problems.join("; ")}\n    ${hops.map((h) => `${h.status} ${h.to}`).join(" → ")}`);
     }
   }

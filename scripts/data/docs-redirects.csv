@@ -263,7 +263,7 @@ https://docs.sealmetrics.com/tags/plans,https://sealmetrics.com/docs/,taxonomy
 https://docs.sealmetrics.com/web-analytics-prompts/ecommerce,https://sealmetrics.com/docs/web-analytics-prompts/ecommerce/,page
 https://docs.sealmetrics.com/api/2fa,https://sealmetrics.com/docs/api/2fa/,page
 https://docs.sealmetrics.com/api/authentication/,https://sealmetrics.com/docs/api/authentication/,page
-https://docs.sealmetrics.com/compliance/subprocessors,https://sealmetrics.com/dpa/,page
+https://docs.sealmetrics.com/compliance/subprocessors,https://sealmetrics.com/docs/compliance/subprocessors/,page
 https://docs.sealmetrics.com/guides/tracker-performance-adobe-analytics,https://sealmetrics.com/docs/guides/tracker-performance-adobe-analytics/,page
 https://docs.sealmetrics.com/security-privacy/data-location,https://sealmetrics.com/docs/security-privacy/data-location/,page
 https://docs.sealmetrics.com/security-privacy/privacy-by-design/,https://sealmetrics.com/docs/security-privacy/privacy-by-design/,page
@@ -1469,6 +1469,10 @@ https://docs.sealmetrics.com/favicon.ico,https://sealmetrics.com/favicon.ico,mac
 https://docs.sealmetrics.com/openapi.json,https://sealmetrics.com/docs/openapi.json,machine
 https://docs.sealmetrics.com/openapi.yaml,https://sealmetrics.com/docs/openapi.json,machine
 https://docs.sealmetrics.com/api-reference/,https://sealmetrics.com/docs/api/,machine
+https://docs.sealmetrics.com/api-reference/index.html,https://sealmetrics.com/docs/api/,machine
+https://docs.sealmetrics.com/api-reference/redoc.standalone.js,https://sealmetrics.com/docs/api/,machine
+https://docs.sealmetrics.com/api-reference/redoc.standalone.js.LICENSE.txt,https://sealmetrics.com/docs/api/,machine
+https://docs.sealmetrics.com/knowledge-manifest.json,https://sealmetrics.com/knowledge-manifest.json,machine
 https://docs.sealmetrics.com/docs-raw/docs/intro.txt,https://sealmetrics.com/docs-raw/intro.txt,mcp-compat
 https://docs.sealmetrics.com/docs/intro/,https://sealmetrics.com/docs/intro/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/index.txt,https://sealmetrics.com/docs-raw/index.txt,mcp-compat
@@ -1654,7 +1658,7 @@ https://docs.sealmetrics.com/docs/compliance/gpc-dnt-signals/,https://sealmetric
 https://docs.sealmetrics.com/docs-raw/docs/compliance/analytics-cookies-exemption.txt,https://sealmetrics.com/docs-raw/compliance/analytics-cookies-exemption.txt,mcp-compat
 https://docs.sealmetrics.com/docs/compliance/analytics-cookies-exemption/,https://sealmetrics.com/docs/compliance/analytics-cookies-exemption/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/compliance/subprocessors.txt,https://sealmetrics.com/docs-raw/compliance/subprocessors.txt,mcp-compat
-https://docs.sealmetrics.com/docs/compliance/subprocessors/,https://sealmetrics.com/dpa/,mcp-compat
+https://docs.sealmetrics.com/docs/compliance/subprocessors/,https://sealmetrics.com/docs/compliance/subprocessors/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/compliance/omnibus/impact-analytics.txt,https://sealmetrics.com/docs-raw/compliance/omnibus/impact-analytics.txt,mcp-compat
 https://docs.sealmetrics.com/docs/compliance/omnibus/impact-analytics/,https://sealmetrics.com/docs/compliance/omnibus/impact-analytics/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/compliance/omnibus/index.txt,https://sealmetrics.com/docs-raw/compliance/omnibus/index.txt,mcp-compat

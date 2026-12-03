@@ -49,6 +49,9 @@ const VERCEL_JSON = path.join(ROOT, "vercel.json");
  */
 export const PATTERNS = [
   ["/", "/docs/"],
+  // The old Redoc API reference: the page and everything under it (index.html, its JS).
+  ["/api-reference/:path*/", "/docs/api/"],
+  ["/api-reference/:path*", "/docs/api/"],
   // Files (Vercel's trailingSlash never adds a slash to a path with an extension).
   // The MCP server derives /docs-raw/docs/<route>.txt from the new llms.txt: see cutover/mcp.md.
   ["/docs-raw/docs/:path+", "/docs-raw/:path+"],
