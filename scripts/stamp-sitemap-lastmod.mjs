@@ -85,15 +85,18 @@ const manifest = existsSync(MANIFEST)
 
 let changed = 0;
 let seeded = 0;
+const drifted = [];
 const dateFor = new Map();
 
 for (const [route, hash] of hashes) {
   const prev = manifest[route];
   if (!prev) {
     seeded++;
+    drifted.push(`${route} (new)`);
     manifest[route] = { hash, date: today };
   } else if (prev.hash !== hash) {
     changed++;
+    drifted.push(route);
     manifest[route] = { hash, date: today };
   }
   dateFor.set(route, manifest[route].date);
@@ -162,7 +165,8 @@ if (process.env.CI && changed + seeded > 0) {
     `\n[lastmod] FAIL — ${changed} changed and ${seeded} new route(s) do not ` +
       `match the committed .seo-lastmod.json.\n` +
       `          The sitemap would claim they were all modified today.\n` +
-      `          Fix: run \`npm run build\` locally and commit .seo-lastmod.json.`
+      `          Fix: run \`npm run build\` locally and commit .seo-lastmod.json.\n` +
+      `          Routes: ${drifted.slice(0, 20).join(", ")}`
   );
   process.exit(1);
 }
