@@ -41,12 +41,12 @@ export function homeCopy(l: Locale) {
         guaranteeLink: "Cómo funciona",
         have: "Ya tengo cuenta: conectar mi agente →",
       },
-      logos: "Equipos que miden con Sealmetrics",
+      logos: "Marcas que miden con Sealmetrics",
       source: {
         eyebrow: "Por qué importa la fuente",
         h2: "Alimenta a tus agentes con ",
         h2Glow: "data limpia, sin modelar y completa.",
-        big: "Tus agentes van a ser tan buenos como la calidad del dato con el que les alimentes.",
+        big: "Tus agentes serán tan buenos como los datos con los que los alimentes.",
         b1: (
           <>
             Cada fuente cuenta a su manera. Las plataformas de anuncios y el SEO, sumados,{" "}
@@ -85,7 +85,7 @@ export function homeCopy(l: Locale) {
       },
       proof: {
         eyebrow: "Caso real · Incapto",
-        h2: "Tus datos siempre verificados con los de tu negocio.",
+        h2: "Tus datos, siempre contrastados con tu negocio.",
         sub: "En Incapto, contrastamos con Shopify los ingresos y pedidos que registró Sealmetrics durante 48 días.",
         revenue: "96,53 %",
         revenueL: "de los ingresos que registró Shopify",
