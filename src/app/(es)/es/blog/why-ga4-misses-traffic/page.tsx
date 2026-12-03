@@ -67,7 +67,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Conclusiones clave
           </h2>
@@ -234,18 +234,18 @@ export default function WhyGA4MissesTrafficPageEs() {
             es lo que salió.
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 my-8">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 my-8">
             <p className="text-[0.85rem] font-medium text-text-primary mb-4 uppercase tracking-[0.06em]">
               Incapto: GA4 junto a Sealmetrics
             </p>
             <div className="space-y-3 font-mono text-[0.9rem]">
               <div className="flex justify-between gap-4">
                 <span className="text-text-secondary">Visitas que GA4 no registró</span>
-                <span className="text-red-alert font-medium">29%</span>
+                <span className="text-v5-negative-light font-medium">29%</span>
               </div>
               <div className="flex justify-between gap-4">
                 <span className="text-text-secondary">Páginas vistas que GA4 no registró</span>
-                <span className="text-red-alert font-medium">45%</span>
+                <span className="text-v5-negative-light font-medium">45%</span>
               </div>
               <div className="flex justify-between gap-4">
                 <span className="text-text-secondary">Tráfico extra visto en directo</span>

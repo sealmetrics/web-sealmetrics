@@ -164,7 +164,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
             />
           </header>
 
-          <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Puntos clave
             </h2>
@@ -305,7 +305,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               ofrece una integración que ningún competidor iguala.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
+            <div className="my-5 p-5 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -381,7 +381,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               unificada de inteligencia de marketing.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
+            <div className="my-5 p-5 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -469,7 +469,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               dato personal. No se requiere banner de consentimiento.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
+            <div className="my-5 p-5 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -565,7 +565,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               postura de cumplimiento de Piwik PRO es un diferenciador real.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
+            <div className="my-5 p-5 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -642,7 +642,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               tracking a nivel de visitante y el análisis entre sesiones.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
+            <div className="my-5 p-5 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -712,7 +712,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               plataforma de experimentación está entre las más fuertes disponibles.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
+            <div className="my-5 p-5 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
@@ -780,7 +780,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               disponible.
             </p>
 
-            <div className="my-5 p-5 bg-warm-white border border-warm-100 rounded-v5 text-[0.85rem]">
+            <div className="my-5 p-5 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.85rem]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">

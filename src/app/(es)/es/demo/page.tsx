@@ -51,7 +51,7 @@ export default function DemoPageEs() {
       <Breadcrumbs items={[{ label: "Pide una demo" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Pide una demo", url: "/es/demo" }])} />
 
-      <section className="pt-24 md:pt-28 pb-24 bg-warm-white">
+      <section className="pt-24 md:pt-28 pb-24 bg-v5-paper-white">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-14 lg:gap-20 items-start">
             <div>
@@ -101,7 +101,7 @@ export default function DemoPageEs() {
                   const c = getCaseStudy(slug, "es");
                   return (
                     <figure key={slug} className="m-0 p-6 bg-white rounded-xl" style={{ borderLeft: "3px solid #2E5C8A" }}>
-                      <blockquote className="m-0 text-[15px] text-ink-2 leading-[1.6] italic">
+                      <blockquote className="m-0 text-[15px] text-v5-ink leading-[1.6] italic">
                         &ldquo;{c.quote}&rdquo;
                       </blockquote>
                       <figcaption className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.08em] font-semibold mt-3">

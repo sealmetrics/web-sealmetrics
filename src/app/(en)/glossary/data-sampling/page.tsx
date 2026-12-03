@@ -52,7 +52,7 @@ export default function DataSamplingPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               A technique where analytics tools analyze a subset of data and extrapolate results to the full dataset. Introduces estimation error that grows with the degree of sampling applied.
             </p>

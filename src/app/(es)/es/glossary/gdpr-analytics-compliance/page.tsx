@@ -47,7 +47,7 @@ export default function Page() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Cumplimiento RGPD en analítica</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Cumplir los requisitos del RGPD para la analítica web: base legal para el tratamiento, minimización de datos, limitación de propósito y — si se usan cookies — consentimiento válido recogido antes del tracking.
             </p>

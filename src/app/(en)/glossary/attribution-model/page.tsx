@@ -52,7 +52,7 @@ export default function AttributionModelPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               A set of rules that determines how conversion credit is distributed across the touchpoints in a customer journey. Common models include first-touch, last-touch, linear, time-decay, and data-driven attribution.
             </p>

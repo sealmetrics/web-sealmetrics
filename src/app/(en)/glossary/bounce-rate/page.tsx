@@ -46,7 +46,7 @@ export default function BounceRatePage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               The percentage of sessions in which the visitor viewed only one page before leaving. In standard market tools, bounce rate is redefined as the inverse of engagement rate &mdash; a session is a &ldquo;bounce&rdquo; if it lasts under 10 seconds, triggers no conversion event, and includes fewer than 2 pageviews.
             </p>

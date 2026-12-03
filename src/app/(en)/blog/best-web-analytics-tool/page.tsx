@@ -251,7 +251,7 @@ export default function BestWebAnalyticsToolPage() {
             />
           </header>
 
-          <div className="mb-10 p-6 bg-warm-white border border-warm-100 rounded-v5-lg">
+          <div className="mb-10 p-6 bg-v5-paper-white border border-warm-100 rounded-v5-lg">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Key takeaways
             </h2>
@@ -860,7 +860,7 @@ export default function BestWebAnalyticsToolPage() {
               </p>
             </div>
 
-            <div className="my-8 rounded-v5-lg border-l-2 border-quote bg-warm-white p-6">
+            <div className="my-8 rounded-v5-lg border-l-2 border-quote bg-v5-paper-white p-6">
               <p className="text-[1.02rem] leading-[1.75] text-text-body">
                 A stated, simple, complete model beats a sophisticated model
                 applied to partial data — every time. Last-click over conversions without consent gaps is a defensible instrument. A{" "}
@@ -1058,7 +1058,7 @@ export default function BestWebAnalyticsToolPage() {
 
             <h2 className={h2Class}>How Sealmetrics scores against this list</h2>
 
-            <div className="rounded-v5-lg border-l-2 border-amber bg-amber-soft/30 p-5">
+            <div className="rounded-v5-lg border-l-2 border-v5-warn bg-amber-soft/30 p-5">
               <Chip tone="test">Disclosure</Chip>
               <p className="mt-3 text-[0.95rem] leading-[1.75] text-text-body">
                 We build one of these platforms, so the checklist above is
@@ -1197,7 +1197,7 @@ export default function BestWebAnalyticsToolPage() {
               {faqs.map((faq) => (
                 <div
                   key={faq.question}
-                  className="rounded-v5 border border-warm-100 bg-warm-white p-5"
+                  className="rounded-v5 border border-warm-100 bg-v5-paper-white p-5"
                 >
                   <p className={`${strongClass} text-[1rem]`}>{faq.question}</p>
                   <p className="mt-2 text-[0.95rem] leading-[1.75] text-text-secondary">

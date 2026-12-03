@@ -142,7 +142,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
             visita. Elige por la decisión que necesitas tomar.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 es la opción por defecto de los equipos construidos alrededor de Google Ads. Sin consentimiento no mide nada en modo básico y modela usuarios y sesiones en modo avanzado, por encima de los umbrales de Google.</li>

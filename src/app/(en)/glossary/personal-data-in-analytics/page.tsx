@@ -83,7 +83,7 @@ export default function PersonalDataInAnalyticsPage() {
           </header>
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+            <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
               <p className="text-[1rem] text-text-primary font-medium">
                 Information in an analytics dataset that relates to an identified
                 or identifiable natural person, as defined by GDPR Article 4(1).

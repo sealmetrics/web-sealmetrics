@@ -180,7 +180,7 @@ export default function LighthouseScoresPage() {
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Piwik PRO</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">94</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-red-alert">-6</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-v5-negative-light">-6</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">120</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">710</td>
                   <td className="py-2.5 pl-3 text-right font-mono text-text-body">20</td>
@@ -188,7 +188,7 @@ export default function LighthouseScoresPage() {
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Google Analytics 4</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">92</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-red-alert">-8</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-v5-negative-light">-8</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">210</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">760</td>
                   <td className="py-2.5 pl-3 text-right font-mono text-text-body">40</td>
@@ -196,7 +196,7 @@ export default function LighthouseScoresPage() {
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Mixpanel</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">93</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-red-alert">-7</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-v5-negative-light">-7</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">180</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">740</td>
                   <td className="py-2.5 pl-3 text-right font-mono text-text-body">35</td>
@@ -204,18 +204,18 @@ export default function LighthouseScoresPage() {
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">PostHog</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">91</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-red-alert">-9</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-v5-negative-light">-9</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">250</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">780</td>
                   <td className="py-2.5 pl-3 text-right font-mono text-text-body">45</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Adobe Analytics</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-red-alert">88</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-red-alert">-12</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-red-alert">340</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-red-alert">850</td>
-                  <td className="py-2.5 pl-3 text-right font-mono text-red-alert">60</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-v5-negative-light">88</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-v5-negative-light">-12</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-v5-negative-light">340</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-v5-negative-light">850</td>
+                  <td className="py-2.5 pl-3 text-right font-mono text-v5-negative-light">60</td>
                 </tr>
               </tbody>
             </table>
@@ -225,73 +225,73 @@ export default function LighthouseScoresPage() {
           <div className="my-8 space-y-1.5" aria-label="Lighthouse score comparison chart">
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-tertiary italic w-[110px] shrink-0 text-right">Baseline</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+              <div className="flex-1 bg-v5-paper rounded-v5 h-6">
                 <div className="h-full rounded-v5" style={{ width: '100%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">100</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+              <div className="flex-1 bg-v5-paper rounded-v5 h-6">
                 <div className="h-full rounded-v5" style={{ width: '100%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-[#267A5E] w-[32px] shrink-0 text-right">100</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+              <div className="flex-1 bg-v5-paper rounded-v5 h-6">
                 <div className="h-full rounded-v5" style={{ width: '99%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">99</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+              <div className="flex-1 bg-v5-paper rounded-v5 h-6">
                 <div className="h-full rounded-v5" style={{ width: '99%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">99</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+              <div className="flex-1 bg-v5-paper rounded-v5 h-6">
                 <div className="h-full rounded-v5" style={{ width: '98%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">98</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+              <div className="flex-1 bg-v5-paper rounded-v5 h-6">
                 <div className="h-full rounded-v5" style={{ width: '94%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">94</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
+              <div className="flex-1 bg-v5-paper rounded-v5 h-6">
                 <div className="h-full rounded-v5" style={{ width: '93%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">93</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '92%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-v5-paper rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '92%', backgroundColor: 'var(--color-v5-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-red-alert w-[32px] shrink-0 text-right">92</span>
+              <span className="text-[0.75rem] font-mono text-v5-negative-light w-[32px] shrink-0 text-right">92</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '91%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-v5-paper rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '91%', backgroundColor: 'var(--color-v5-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-red-alert w-[32px] shrink-0 text-right">91</span>
+              <span className="text-[0.75rem] font-mono text-v5-negative-light w-[32px] shrink-0 text-right">91</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '88%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-v5-paper rounded-v5 h-6">
+                <div className="h-full rounded-v5" style={{ width: '88%', backgroundColor: 'var(--color-v5-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-red-alert w-[32px] shrink-0 text-right">88</span>
+              <span className="text-[0.75rem] font-mono text-v5-negative-light w-[32px] shrink-0 text-right">88</span>
             </div>
           </div>
 
@@ -395,12 +395,12 @@ export default function LighthouseScoresPage() {
             which itself requires a script. In our testing, GA4 loaded through
             Google Tag Manager with CookieBot consent management pushed the
             Performance Score from 100 down to{" "}
-            <span className="font-mono font-medium text-red-alert">
+            <span className="font-mono font-medium text-v5-negative-light">
               81
             </span>
             {" "}&mdash; a 19-point drop from the baseline. Adobe Analytics with
             OneTrust and a single remarketing tag reached{" "}
-            <span className="font-mono font-medium text-red-alert">
+            <span className="font-mono font-medium text-v5-negative-light">
               78
             </span>
             .

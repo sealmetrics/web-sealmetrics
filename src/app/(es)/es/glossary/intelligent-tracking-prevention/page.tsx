@@ -49,7 +49,7 @@ export default function ItpEsPage() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es Intelligent Tracking Prevention (ITP)?</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               La función de privacidad de Safari que limita la vida de las cookies y bloquea el seguimiento entre sitios. ITP reduce la vida de las cookies first-party a 7 días (o 24 horas cuando se fijan por JavaScript en una página que llegó con parámetros de seguimiento) y bloquea todas las cookies de terceros.
             </p>

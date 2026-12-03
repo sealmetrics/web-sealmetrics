@@ -51,7 +51,7 @@ export default function UtmParametersPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Query-string tags — utm_source, utm_medium, utm_campaign, utm_term, utm_content — appended to a link so the destination site can attribute the visit. The values are whatever you type, so attribution quality depends entirely on naming discipline.
             </p>

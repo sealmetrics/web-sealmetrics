@@ -51,7 +51,7 @@ export default function ServerSideTrackingPage() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Server-Side Tracking</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Data collection method where analytics events are processed on the server rather than in the browser. Avoids client-side blocking by ad blockers and browser privacy features.
             </p>

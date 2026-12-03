@@ -49,7 +49,7 @@ export default function FirstPartyDataCollectionEsPage() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es la recolección de datos first-party?</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Recoger datos de analítica a través de la infraestructura de tu propio dominio en lugar de servidores de terceros. Las peticiones first-party tienen muchas menos probabilidades de ser bloqueadas y no están sujetas a las restricciones de cookies de terceros.
             </p>

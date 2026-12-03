@@ -125,7 +125,7 @@ export default function FreeAuditPage() {
               </ul>
             </div>
 
-            <div className="mt-5 p-5 border border-warm-100 rounded-v5 bg-warm-50">
+            <div className="mt-5 p-5 border border-warm-100 rounded-v5 bg-v5-paper">
               <p className="text-[0.75rem] text-text-tertiary uppercase tracking-wider mb-2">
                 How it works
               </p>
@@ -161,7 +161,7 @@ export default function FreeAuditPage() {
       </section>
 
       {/* FAQ */}
-      <section className="border-t border-warm-100 bg-warm-white">
+      <section className="border-t border-warm-100 bg-v5-paper-white">
         <div className="max-w-[760px] mx-auto px-6 sm:px-10 py-16 sm:py-20">
           <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] text-text-primary mb-10">
             Common questions

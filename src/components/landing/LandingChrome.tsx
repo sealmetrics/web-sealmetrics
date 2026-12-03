@@ -11,7 +11,7 @@ import { Picture } from "@/components/ui/Picture";
 
 export function LandingHeader({ ctaHref, ctaLabel }: { ctaHref: string; ctaLabel: string }) {
   return (
-    <header className="sticky top-0 z-50 bg-warm-white/90 backdrop-blur-xl border-b border-warm-100">
+    <header className="sticky top-0 z-50 bg-v5-paper-white/90 backdrop-blur-xl border-b border-warm-100">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10 flex items-center justify-between h-16">
         {/* El logo no enlaza: en una landing de pago, volver a la home es una fuga. */}
         <Picture

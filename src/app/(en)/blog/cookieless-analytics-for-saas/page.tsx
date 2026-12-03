@@ -100,7 +100,7 @@ export default function Page() {
             />
           </header>
 
-          <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>SaaS marketing-site attribution breaks in Europe because the standard market analytics tool doesn&apos;t see visitors who reject consent: in our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies.</li>

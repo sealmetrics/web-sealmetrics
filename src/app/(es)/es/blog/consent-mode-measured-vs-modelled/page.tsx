@@ -128,7 +128,7 @@ export default function ConsentModeMeasuredVsModelledPageEs() {
             BigQuery, y no devuelven el origen de cada visita.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>El modo básico no envía nada a Google si se rechaza el consentimiento. El avanzado envía pings sin cookies: hora, user agent, referrer, estado del consentimiento e identificadores de clic en anuncios.</li>

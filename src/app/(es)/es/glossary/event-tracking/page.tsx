@@ -48,7 +48,7 @@ export default function EventTrackingEsPage() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es el tracking de eventos?</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Registrar interacciones concretas del visitante en un sitio web más allá de las páginas vistas: clics, envíos de formulario, profundidad de scroll, reproducciones de vídeo, descargas y acciones personalizadas. GA4 usa un modelo de datos enteramente basado en eventos, donde cada interacción —incluida la página vista— es un evento.
             </p>

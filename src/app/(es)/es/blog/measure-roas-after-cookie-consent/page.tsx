@@ -105,7 +105,7 @@ export default function MeasureRoasAfterConsentPageEs() {
             entre canales.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>El consentimiento distorsiona el ROAS en dos direcciones opuestas: la analítica con consentimiento se queda corta con los ingresos de pago, y las plataformas rellenan el hueco con conversiones modeladas y por visualización que acreditan a sus propios anuncios.</li>

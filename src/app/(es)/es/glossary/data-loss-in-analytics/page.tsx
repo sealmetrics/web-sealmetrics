@@ -47,7 +47,7 @@ export default function Page() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Pérdida de datos en analítica</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               La diferencia entre el tráfico que realmente recibe un sitio y el tráfico que las herramientas con cookies son capaces de observar. Se debe al rechazo de consentimiento, a los bloqueadores de anuncios y a las restricciones del navegador, y su tamaño depende de la tienda y del canal. En la tienda Shopify de Incapto, medida durante 48 días, fue del 29% de las visitas.
             </p>

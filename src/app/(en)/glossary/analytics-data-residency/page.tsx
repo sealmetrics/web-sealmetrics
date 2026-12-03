@@ -52,7 +52,7 @@ export default function AnalyticsDataResidencyPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               The geographic location where analytics data is processed and stored. Data residency determines which legal framework governs the data, what transfer mechanisms are required, and whether the processing meets regional compliance standards such as GDPR.
             </p>

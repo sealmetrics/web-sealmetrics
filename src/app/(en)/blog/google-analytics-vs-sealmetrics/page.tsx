@@ -116,7 +116,7 @@ const h3 = "font-serif text-[1.15rem] font-medium text-text-primary mt-8 mb-3";
 const h4 = "font-serif text-[1rem] font-semibold text-text-primary mt-6 mb-2";
 const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
-const code = "font-mono text-[0.9em] bg-warm-white px-1 rounded-v5-sm [overflow-wrap:anywhere]";
+const code = "font-mono text-[0.9em] bg-v5-paper-white px-1 rounded-v5-sm [overflow-wrap:anywhere]";
 const pre = "font-mono text-[0.85rem] leading-[1.6] bg-v5-night text-v5-text-dark p-4 rounded-v5 overflow-x-auto";
 const quote = "border-l-2 border-warm-200 pl-5 text-text-secondary";
 

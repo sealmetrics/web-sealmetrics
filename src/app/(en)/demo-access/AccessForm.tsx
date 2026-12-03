@@ -384,7 +384,7 @@ export function AccessForm() {
       <LeadTurnstile onToken={setTurnstileToken} resetKey={turnstileResetKey} />
 
       {errorMsg && (
-        <p className="text-[13px] text-red-alert leading-[1.5]" role="alert">
+        <p className="text-[13px] text-v5-negative-light leading-[1.5]" role="alert">
           {errorMsg}
         </p>
       )}

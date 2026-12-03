@@ -19,7 +19,7 @@ export function LeadTurnstile({
 }) {
   if (!SITE_KEY) {
     return (
-      <p role="alert" className="text-sm text-red-alert">
+      <p role="alert" className="text-sm text-v5-negative-light">
         {locale === "es"
           ? "La verificación de seguridad no está disponible. Inténtalo de nuevo en unos minutos."
           : "Security verification is unavailable. Please try again in a few minutes."}

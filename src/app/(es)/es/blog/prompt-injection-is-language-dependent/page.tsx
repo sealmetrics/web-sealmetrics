@@ -155,7 +155,7 @@ export default function PromptInjectionIsLanguageDependentPageEs() {
             probado.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Conclusiones clave
             </h2>

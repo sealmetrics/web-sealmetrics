@@ -49,7 +49,7 @@ export default function ConsentManagementPlatformEsPage() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es una plataforma de gestión de consentimiento (CMP)?</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Software que muestra el banner de consentimiento de cookies y gestiona las preferencias del visitante. Obligatorio bajo el RGPD y la Directiva ePrivacy para los sitios que usan cookies o recogen datos personales mediante analítica.
             </p>

@@ -40,7 +40,7 @@ export default function DemoAccessPage() {
       <Breadcrumbs items={[{ label: "Demo account access" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Demo account access", url: "/demo-access" }])} />
 
-      <section className="pt-24 md:pt-28 pb-24 bg-warm-white">
+      <section className="pt-24 md:pt-28 pb-24 bg-v5-paper-white">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-14 lg:gap-20 items-start">
             {/* Left: info */}
@@ -95,7 +95,7 @@ export default function DemoAccessPage() {
                 className="mt-8 p-6 bg-white rounded-xl"
                 style={{ borderLeft: "3px solid #2E5C8A" }}
               >
-                <p className="text-[15px] text-ink-2 leading-[1.6] italic">
+                <p className="text-[15px] text-v5-ink leading-[1.6] italic">
                   &ldquo;Want a guided walkthrough on your own data instead? Book a 30-minute session and we&apos;ll run the gap calculator on your real site.&rdquo;
                 </p>
                 <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.08em] font-semibold mt-3">

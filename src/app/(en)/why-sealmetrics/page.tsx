@@ -270,7 +270,7 @@ function ChannelDistortion() {
               </span>
               <span
                 className="font-v5-mono text-[10px] font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1"
-                style={{ backgroundColor: "rgba(181,66,59,0.08)", color: "var(--color-red-alert)" }}
+                style={{ backgroundColor: "rgba(181,66,59,0.08)", color: "var(--color-v5-negative-light)" }}
               >
                 Skewed
               </span>
@@ -899,7 +899,7 @@ function ComparisonAnchor() {
 function CrossIcon() {
   return (
     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden className="shrink-0">
-      <path d="M3 3l8 8M11 3l-8 8" stroke="var(--color-red-alert)" strokeWidth="1.6" strokeLinecap="round" />
+      <path d="M3 3l8 8M11 3l-8 8" stroke="var(--color-v5-negative-light)" strokeWidth="1.6" strokeLinecap="round" />
     </svg>
   );
 }

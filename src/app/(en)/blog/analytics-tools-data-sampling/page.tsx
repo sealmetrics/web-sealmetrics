@@ -61,7 +61,7 @@ export default function DataSamplingComparedPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -179,7 +179,7 @@ export default function DataSamplingComparedPage() {
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">GA4 (Free)</td>
-                  <td className="py-2.5 pr-4 font-mono text-red-alert">~10M events/query</td>
+                  <td className="py-2.5 pr-4 font-mono text-v5-negative-light">~10M events/query</td>
                   <td className="py-2.5 pr-4 text-text-body">Exploration reports exceeding 10M events</td>
                   <td className="py-2.5 pr-4 text-center text-text-body">Small shield icon</td>
                   <td className="py-2.5 text-text-body">Upgrade to GA360 (quote-based, from ~$50K/yr)</td>

@@ -92,7 +92,7 @@ export default function GA4GoogleAdsSeparationPage() {
           </header>
 
           {/* Key Takeaways */}
-          <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Puntos clave
             </h2>
@@ -212,7 +212,7 @@ export default function GA4GoogleAdsSeparationPage() {
                   </tr>
                   <tr className="border-b border-warm-100">
                     <td className="py-3 pr-4 font-mono text-[#267A5E]">ON</td>
-                    <td className="py-3 pr-4 font-mono text-red-alert">
+                    <td className="py-3 pr-4 font-mono text-v5-negative-light">
                       denied
                     </td>
                     <td className="py-3">
@@ -220,7 +220,7 @@ export default function GA4GoogleAdsSeparationPage() {
                     </td>
                   </tr>
                   <tr className="border-b border-warm-100">
-                    <td className="py-3 pr-4 font-mono text-red-alert">OFF</td>
+                    <td className="py-3 pr-4 font-mono text-v5-negative-light">OFF</td>
                     <td className="py-3 pr-4 font-mono text-[#267A5E]">
                       granted
                     </td>
@@ -229,8 +229,8 @@ export default function GA4GoogleAdsSeparationPage() {
                     </td>
                   </tr>
                   <tr>
-                    <td className="py-3 pr-4 font-mono text-red-alert">OFF</td>
-                    <td className="py-3 pr-4 font-mono text-red-alert">
+                    <td className="py-3 pr-4 font-mono text-v5-negative-light">OFF</td>
+                    <td className="py-3 pr-4 font-mono text-v5-negative-light">
                       denied
                     </td>
                     <td className="py-3">Doble bloqueo &mdash; nada fluye</td>
@@ -271,7 +271,7 @@ export default function GA4GoogleAdsSeparationPage() {
                     </td>
                   </tr>
                   <tr>
-                    <td className="py-3 pr-4 font-mono text-red-alert">
+                    <td className="py-3 pr-4 font-mono text-v5-negative-light">
                       denied
                     </td>
                     <td className="py-3">

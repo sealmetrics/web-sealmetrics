@@ -51,7 +51,7 @@ export default function FunnelPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               An ordered sequence of steps toward a conversion — product page, cart, checkout, purchase — measured by the drop-off between them. The shape tells you where you lose buyers; the coverage decides whether the shape is true.
             </p>

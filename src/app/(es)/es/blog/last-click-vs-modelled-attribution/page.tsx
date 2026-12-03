@@ -129,7 +129,7 @@ export default function LastClickVsModelledAttributionPageEs() {
             parte alta del embudo.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 ofrece hoy tres modelos: basado en datos, último clic en canales de pago y orgánicos, y último clic en canales de pago de Google. Primer clic, lineal, deterioro temporal y basado en la posición desaparecieron en noviembre de 2023.</li>

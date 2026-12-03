@@ -48,7 +48,7 @@ export default function AttributionModelEsPage() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es un modelo de atribución?</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Conjunto de reglas que determina cómo se reparte el crédito de una conversión entre los puntos de contacto de un recorrido. Los modelos habituales son first-touch, last-touch, lineal, time-decay y data-driven.
             </p>

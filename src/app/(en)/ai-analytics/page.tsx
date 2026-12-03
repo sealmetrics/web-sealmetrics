@@ -176,7 +176,7 @@ export default function AiAnalyticsPage() {
       />
 
       {/* HERO */}
-      <section className="bg-warm-white border-b border-warm-100">
+      <section className="bg-v5-paper-white border-b border-warm-100">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-20 pb-24 md:pt-28 md:pb-32">
           <div className="max-w-[920px]">
             <span className="eyebrow mb-6 block">AI analytics</span>
@@ -204,7 +204,7 @@ export default function AiAnalyticsPage() {
               </Link>
               <Link
                 href="https://lens-lite.sealmetrics.com"
-                className="inline-flex items-center justify-center border border-warm-200 text-ink px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:bg-warm-50"
+                className="inline-flex items-center justify-center border border-warm-200 text-ink px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:bg-v5-paper"
               >
                 Try the live LENS demo
               </Link>
@@ -261,7 +261,7 @@ export default function AiAnalyticsPage() {
             {pillars.map((p) => (
               <div
                 key={p.title}
-                className="rounded-2xl border border-warm-100 bg-warm-50 p-7 hover:border-warm-200 transition-colors"
+                className="rounded-2xl border border-warm-100 bg-v5-paper p-7 hover:border-warm-200 transition-colors"
               >
                 <span className="font-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
                   {p.eyebrow}
@@ -281,7 +281,7 @@ export default function AiAnalyticsPage() {
       </section>
 
       {/* COMPARISON TABLE */}
-      <section className="py-24 border-t border-warm-100 bg-warm-50">
+      <section className="py-24 border-t border-warm-100 bg-v5-paper">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px] mb-14">
             <span className="eyebrow mb-5 block">Side by side</span>
@@ -294,7 +294,7 @@ export default function AiAnalyticsPage() {
           </div>
           <div className="overflow-x-auto rounded-2xl border border-warm-100 bg-white">
             <table className="w-full text-left min-w-[640px]">
-              <thead className="bg-warm-50 border-b border-warm-100">
+              <thead className="bg-v5-paper border-b border-warm-100">
                 <tr>
                   <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
                     Property
@@ -366,13 +366,13 @@ export default function AiAnalyticsPage() {
               </Link>
               <Link
                 href="/how-it-works"
-                className="inline-flex items-center justify-center border border-warm-200 text-ink px-7 py-3.5 rounded-md text-[14px] font-semibold no-underline hover:bg-warm-50"
+                className="inline-flex items-center justify-center border border-warm-200 text-ink px-7 py-3.5 rounded-md text-[14px] font-semibold no-underline hover:bg-v5-paper"
               >
                 How the data is collected
               </Link>
             </div>
           </div>
-          <div className="rounded-2xl border border-warm-100 bg-dark-bg p-8 text-white shadow-[0_24px_60px_-24px_rgba(14,14,12,0.5)]">
+          <div className="rounded-2xl border border-warm-100 bg-ink p-8 text-white shadow-[0_24px_60px_-24px_rgba(14,14,12,0.5)]">
             <div className="font-mono text-[11px] text-white/50 uppercase tracking-[0.12em] mb-4">
               Claude · MCP · Sealmetrics LENS AI
             </div>
@@ -395,7 +395,7 @@ export default function AiAnalyticsPage() {
       </section>
 
       {/* USE CASES */}
-      <section className="py-24 border-t border-warm-100 bg-warm-50">
+      <section className="py-24 border-t border-warm-100 bg-v5-paper">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px] mb-14">
             <span className="eyebrow mb-5 block">Who it&apos;s for</span>

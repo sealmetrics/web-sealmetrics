@@ -130,7 +130,7 @@ export default function ConsentlessAnalyticsForDtcPageEs() {
             de lo que cada visitante pulsó en el banner.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Analítica sin consentimiento significa sin cookies, sin localStorage, sin identificador persistente, sin seguimiento individual y sin seguimiento entre webs. Ese diseño es el que permite medir sin consentimiento allí donde se cumplen los criterios de exención de tu autoridad.</li>

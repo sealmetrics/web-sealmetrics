@@ -48,7 +48,7 @@ export default function CookielessAnalyticsPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Web analytics that captures visitor data without using browser cookies, enabling traffic measurement regardless of consent status or browser restrictions.
             </p>

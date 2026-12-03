@@ -52,7 +52,7 @@ export default function AdBlockerAnalyticsImpactPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Data loss caused by browser extensions that block third-party analytics scripts before they execute. How many visitors it affects varies by country, device and audience, which is why it is best measured on your own site rather than borrowed from a survey.
             </p>
@@ -60,7 +60,7 @@ export default function AdBlockerAnalyticsImpactPage() {
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">How ad blockers affect analytics</h2>
           <p>
-            Ad blockers work by maintaining filter lists &mdash; such as EasyList, EasyPrivacy, and uBlock Origin&rsquo;s default lists &mdash; that match network requests against known tracking domains. When a visitor with an ad blocker loads your site, requests to domains like <code className="text-[0.92em] bg-warm-white px-1.5 py-0.5 rounded-v5">google-analytics.com</code> or <code className="text-[0.92em] bg-warm-white px-1.5 py-0.5 rounded-v5">googletagmanager.com</code> are silently cancelled before any data is sent.
+            Ad blockers work by maintaining filter lists &mdash; such as EasyList, EasyPrivacy, and uBlock Origin&rsquo;s default lists &mdash; that match network requests against known tracking domains. When a visitor with an ad blocker loads your site, requests to domains like <code className="text-[0.92em] bg-v5-paper-white px-1.5 py-0.5 rounded-v5">google-analytics.com</code> or <code className="text-[0.92em] bg-v5-paper-white px-1.5 py-0.5 rounded-v5">googletagmanager.com</code> are silently cancelled before any data is sent.
           </p>
           <p>
             The result: your analytics tool never learns these visitors existed. No pageviews, no events, no conversions. The visitor completes their journey &mdash; browses products, adds to cart, even purchases &mdash; and your dashboard shows nothing.

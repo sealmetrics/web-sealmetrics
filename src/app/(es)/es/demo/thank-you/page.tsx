@@ -43,7 +43,7 @@ export default function ThankYouPageEs() {
         ]}
       />
       <JsonLd data={breadcrumbSchema([{ name: "Pide una demo", url: "/es/demo" }, { name: "Gracias", url: "/es/demo/thank-you" }], "es")} />
-      <section className="pt-12 pb-28 bg-warm-white min-h-[70vh]">
+      <section className="pt-12 pb-28 bg-v5-paper-white min-h-[70vh]">
         <Suspense fallback={<ThankYouFallback locale="es" />}>
           <ThankYouVariantsEs />
         </Suspense>

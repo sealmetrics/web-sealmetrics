@@ -78,28 +78,19 @@
   --color-paper-white: #FFFDF7;
   --color-acid: #CBFF3D;
   --color-acid-ink: #4F6900;
-  --color-signal-ink: #111412;
   --color-hairline: rgba(17, 20, 18, 0.25);
-  --shadow-hard: 3px 3px 0 #111412;
-  --shadow-slab: 20px 20px 0 #CBFF3D;
 
   /* Warm paper palette */
-  --color-white: #FFFFFF;
-  --color-warm-white: #FFFDF7;
-  --color-warm-50: #F4F1E8;
   --color-warm-100: rgba(17, 20, 18, 0.14);
   --color-warm-200: rgba(17, 20, 18, 0.28);
   --color-warm-300: #A3A396;
   --color-warm-400: #78786C;
-  --color-warm-800: #1A1A16;
   --color-warm-900: #0E0E0C;
 
   /* Warm ink */
   --color-ink: #111412;
-  --color-ink-2: #111412;
   --color-ink-soft: #6B6B5E;
   --color-ink-mute: #A3A396;
-  --color-rule: #D4D4C8;
   --color-rule-2: #B8B7AF;
 
   /* Text aliases (back-compat) */
@@ -117,24 +108,15 @@
   --color-brand-soft: #E8FFAA;
 
   /* Accents */
-  --color-amber: #E8B84B;
   --color-amber-soft: #F5E8C7;
   --color-mint: #C9E3D4;
-  --color-lavender: #E8E2F5;
   --color-pink-soft: #F5E1DE;
-  --color-coral: #B5423B;
   --color-quote: #2E5C8A;
 
   /* Back-compat accents */
-  --color-green: #00FF7F;
   --color-green-muted: #2D8B6D;
-  --color-green-dark: #0D3D2E;
-  --color-red-alert: #B5423B;
-  --color-blue-accent: #2E5C8A;
 
   /* Dark slabs */
-  --color-dark-bg: #111412;
-  --color-dark-card: #181C19;
   --color-dark-border: #2B2A28;
   --color-dark-text: #E8E8E8;
   --color-dark-text-secondary: #A3A396;
@@ -171,7 +153,7 @@ html {
 
 body {
   font-family: var(--font-sans);
-  color: var(--color-ink-2);
+  color: var(--color-v5-ink);
   background: var(--color-paper);
   font-weight: 400;
   line-height: 1.5;
@@ -198,10 +180,9 @@ body {
 /* Contrast guard: acid is a highlight surface, never a dark text surface.
    This also fixes legacy buttons that changed from ink to brand on hover but
    kept their old white label. */
-.bg-acid.text-white,
 .bg-brand.text-white,
 .hover\:bg-brand:hover {
-  color: var(--color-signal-ink) !important;
+  color: var(--color-v5-ink) !important;
 }
 
 /* ============================================
@@ -209,7 +190,7 @@ body {
    ============================================ */
 
 :focus-visible {
-  outline: 3px solid var(--color-signal-ink);
+  outline: 3px solid var(--color-v5-ink);
   outline-offset: 3px;
   border-radius: 0;
   box-shadow: 0 0 0 5px var(--color-acid);
@@ -353,7 +334,7 @@ body {
 }
 
 /* Dark grounds: acid accents, light text. */
-.v5-scope :is(.section-dark, .bg-ink, .bg-signal-ink, .bg-dark-bg, .bg-v5-night, .bg-v5-night-2, .bg-v5-night-3, [data-ground="night"], [data-ground="night-2"])
+.v5-scope :is(.section-dark, .bg-ink, .bg-v5-night, .bg-v5-night-2, .bg-v5-night-3, [data-ground="night"], [data-ground="night-2"])
   :is(.eyebrow, .text-brand, .italic-accent, h1 em, h2 em, .h-display em, .h-section em) {
   color: var(--color-v5-acid);
 }
@@ -363,7 +344,7 @@ body {
 }
 
 /* Legacy acid buttons become v5 pills. */
-.v5-scope :is(a, button):is(.bg-acid, .bg-brand) {
+.v5-scope :is(a, button).bg-brand {
   border-radius: var(--radius-v5-pill);
   color: #000;
   box-shadow: var(--shadow-v5-acid);

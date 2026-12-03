@@ -287,7 +287,7 @@ export function DemoForm() {
                   className={`text-left px-5 py-4 rounded-lg border text-[15px] leading-[1.4] transition-all ${
                     selected
                       ? "bg-brand text-ink border-brand"
-                      : "bg-warm-50 border-warm-100 text-ink hover:border-brand hover:bg-white"
+                      : "bg-v5-paper border-warm-100 text-ink hover:border-brand hover:bg-white"
                   }`}
                 >
                   {opt.label}
@@ -397,7 +397,7 @@ export function DemoForm() {
 
           <LeadTurnstile onToken={setTurnstileToken} resetKey={turnstileResetKey} />
 
-          {error && <p className="text-[13px] text-red-alert">{error}</p>}
+          {error && <p className="text-[13px] text-v5-negative-light">{error}</p>}
 
           <button
             type="submit"

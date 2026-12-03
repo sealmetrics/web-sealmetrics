@@ -113,7 +113,7 @@ export default function ConsentModeV2PageEs() {
           </header>
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <div className="p-6 bg-warm-white border border-warm-100">
+            <div className="p-6 bg-v5-paper-white border border-warm-100">
               <p data-speakable className="text-[1rem] text-text-primary font-medium">
                 Google Consent Mode v2 es la API con la que el banner de consentimiento de una web comunica a las etiquetas de Google Analytics y Google Ads lo que eligió el visitante, mediante cuatro tipos de consentimiento. Si el consentimiento se deniega, las etiquetas no envían nada en el modo básico o envían pings sin cookies en el avanzado, y Google modela parte de lo que falta.
               </p>

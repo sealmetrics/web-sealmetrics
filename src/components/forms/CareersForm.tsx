@@ -257,7 +257,7 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
                 className={`px-4 py-2.5 rounded-full border text-[14px] leading-none transition-all cursor-pointer ${
                   selected
                     ? "bg-brand text-ink border-brand"
-                    : "bg-warm-50 border-warm-100 text-ink hover:border-brand hover:bg-white"
+                    : "bg-v5-paper border-warm-100 text-ink hover:border-brand hover:bg-white"
                 }`}
               >
                 {t.teams[id]}
@@ -338,7 +338,7 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
                   onClick={() =>
                     setOthers((prev) => prev.filter((_, j) => j !== i))
                   }
-                  className="w-9 h-9 flex-shrink-0 flex items-center justify-center rounded-md border border-warm-200 text-ink-soft text-[18px] leading-none hover:border-red-alert hover:text-red-alert transition-colors cursor-pointer"
+                  className="w-9 h-9 flex-shrink-0 flex items-center justify-center rounded-md border border-warm-200 text-ink-soft text-[18px] leading-none hover:border-v5-negative-light hover:text-v5-negative-light transition-colors cursor-pointer"
                 >
                   ×
                 </button>
@@ -403,7 +403,7 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
         locale={locale}
       />
 
-      {error && <p className="text-[13px] text-red-alert">{error}</p>}
+      {error && <p className="text-[13px] text-v5-negative-light">{error}</p>}
 
       <button
         type="submit"

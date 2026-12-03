@@ -188,11 +188,11 @@ function typeBadgeColor(type: string): string {
     case "New":
       return "text-v5-acid-ink";
     case "Improved":
-      return "text-blue-accent";
+      return "text-v5-quote";
     case "Launch":
       return "text-text-primary";
     case "Fixed":
-      return "text-red-alert";
+      return "text-v5-negative-light";
     default:
       return "text-text-tertiary";
   }

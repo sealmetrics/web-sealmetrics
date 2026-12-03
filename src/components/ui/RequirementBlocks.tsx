@@ -109,7 +109,7 @@ export function StatRow({
   items: { value: string; label: string; tone?: "risk" | "brand" | "neutral" }[];
 }) {
   const colour = {
-    risk: "text-red-alert",
+    risk: "text-v5-negative-light",
     brand: "text-v5-acid-ink",
     neutral: "text-v5-ink",
   };

@@ -138,7 +138,7 @@ export default function ConsentModeV2Page() {
           </header>
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <div className="p-6 bg-warm-white border border-warm-100">
+            <div className="p-6 bg-v5-paper-white border border-warm-100">
               <p data-speakable className="text-[1rem] text-text-primary font-medium">
                 Google Consent Mode v2 is the API through which a website&rsquo;s consent banner tells Google Analytics and Google Ads tags what a visitor chose, using four consent types. When consent is denied, the tags send nothing in basic mode or cookieless pings in advanced mode, and Google models part of what is missing.
               </p>

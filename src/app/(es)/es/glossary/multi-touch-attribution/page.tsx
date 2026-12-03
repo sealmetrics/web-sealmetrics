@@ -47,7 +47,7 @@ export default function Page() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Atribución multi-touch</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Modelo de atribución que reparte el crédito de conversión entre múltiples touchpoints observados del mismo visitante identificado, en lugar de dar todo el crédito a la primera o última interacción. Requiere tracking por usuario para enlazar touchpoints entre sesiones.
             </p>

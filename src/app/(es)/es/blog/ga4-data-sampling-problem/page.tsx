@@ -63,7 +63,7 @@ export default function GA4DataSamplingPageEs() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Conclusiones clave
           </h2>
@@ -121,7 +121,7 @@ export default function GA4DataSamplingPageEs() {
 
           <p>Considera este escenario:</p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.9rem] my-6">
             <p className="mb-3">
               Tu data real muestra que la Campaña A generó 342 conversiones y
               la Campaña B 298. Tras el muestreo, GA4 estima la Campaña A

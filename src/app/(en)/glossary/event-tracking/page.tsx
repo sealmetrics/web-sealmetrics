@@ -52,7 +52,7 @@ export default function EventTrackingPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               Recording specific user interactions on a website beyond pageviews &mdash; clicks, form submissions, scroll depth, video plays, file downloads, and custom actions. GA4 uses an entirely event-based data model where every interaction, including pageviews, is an event.
             </p>

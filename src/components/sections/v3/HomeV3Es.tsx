@@ -8,7 +8,7 @@ export function HeroV3Es() {
   return (
     <section className="relative overflow-hidden bg-v5-paper-white pt-28 md:pt-32 pb-0">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center pb-16">
-        <div className="inline-flex items-center gap-3 bg-white border border-v5-line-light rounded-full px-4 py-1.5 text-[13px] text-ink-2 mb-10">
+        <div className="inline-flex items-center gap-3 bg-white border border-v5-line-light rounded-full px-4 py-1.5 text-[13px] text-v5-ink mb-10">
           <span className="bg-warm-100 text-v5-ink px-2.5 py-1 rounded text-[10px] font-semibold font-mono tracking-[0.08em] uppercase">
             Nuevo · Caso de estudio
           </span>
@@ -138,7 +138,7 @@ export function ValueProp4MinEs() {
             Tu web · tu gap real · sin instalar nada · sin compromiso
           </p>
         </div>
-        <Link href="/es/audit" className="inline-flex items-center gap-2 bg-amber text-v5-ink px-8 py-4 rounded-v5-pill text-[15px] font-semibold no-underline hover:brightness-105 transition" style={{ backgroundColor: "#E8B84B" }}>
+        <Link href="/es/audit" className="inline-flex items-center gap-2 bg-v5-warn text-v5-ink px-8 py-4 rounded-v5-pill text-[15px] font-semibold no-underline hover:brightness-105 transition" style={{ backgroundColor: "#E8B84B" }}>
           Empieza la auditoría de 3 minutos →
         </Link>
       </div>
@@ -167,7 +167,7 @@ export function CompareSectionEs() {
           <article className="bg-white border border-v5-line-light rounded-v5 p-10 md:p-12 flex flex-col justify-between min-h-[460px]">
             <div>
               <div className="flex items-center gap-3">
-                <span className="w-2.5 h-2.5 rounded-sm bg-red-alert shrink-0" />
+                <span className="w-2.5 h-2.5 rounded-sm bg-v5-negative-light shrink-0" />
                 <h3 className="font-semibold text-v5-ink leading-[1.15] tracking-[-0.015em]" style={{ fontSize: "clamp(20px, 2vw, 26px)" }}>
                   Stack convencional
                 </h3>
@@ -179,7 +179,7 @@ export function CompareSectionEs() {
                 del tráfico sin atribución · source/medium perdido
               </div>
             </div>
-            <p className="text-[17px] text-ink-2 leading-[1.5] max-w-[40ch]">
+            <p className="text-[17px] text-v5-ink leading-[1.5] max-w-[40ch]">
               Cada reporte — marca, agencia, dashboard — se construye sobre la parte que sobrevivió a muros de cookies, muestreo y sesgo de plataforma. Cada decisión de presupuesto, defendida sobre una fracción de lo que realmente ocurrió.
             </p>
             <div className="mt-6 pt-5 border-t border-v5-line-light font-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light font-semibold">
@@ -204,7 +204,7 @@ export function CompareSectionEs() {
               </div>
             </div>
             <p className="text-[17px] text-white/85 leading-[1.5] max-w-[40ch] relative">
-              <b className="text-amber font-semibold">&ldquo;Los datos son agnósticos, neutrales, sin sesgo. No hay caja negra.&rdquo;</b>{" "}
+              <b className="text-v5-warn font-semibold">&ldquo;Los datos son agnósticos, neutrales, sin sesgo. No hay caja negra.&rdquo;</b>{" "}
               El número que todos los stakeholders aceptan — porque no tiene inventario de anuncios que vender ni nada que inflar.
             </p>
             <div className="mt-6 pt-5 border-t border-white/15 font-mono text-[11px] uppercase tracking-[0.08em] text-white/50 font-semibold relative">
@@ -230,7 +230,7 @@ export function CompareSectionEs() {
             ].map((p) => (
               <div key={p.l} className="p-5 bg-white border border-v5-line-light rounded-v5">
                 <div className="text-[26px] font-semibold tracking-[-0.025em] text-v5-ink tabular-nums">{p.n}</div>
-                <div className="text-[13px] text-ink-2 font-medium leading-[1.4] mt-1.5">{p.l}</div>
+                <div className="text-[13px] text-v5-ink font-medium leading-[1.4] mt-1.5">{p.l}</div>
                 <div className="font-mono text-[10px] text-v5-muted-light uppercase tracking-[0.1em] font-semibold mt-1.5">{p.src}</div>
               </div>
             ))}
@@ -301,7 +301,7 @@ export function FeaturedCaseEs() {
                 <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-white/60 font-semibold">Palladium Hotel Group · abril 2026</span>
               </div>
             </div>
-            <Link href="/es/case-studies/palladium-hotel-group" className="mt-7 inline-flex items-center gap-2 bg-amber text-v5-ink px-6 py-3 rounded-v5-pill text-[14px] font-semibold no-underline hover:brightness-105" style={{ backgroundColor: "#E8B84B" }}>
+            <Link href="/es/case-studies/palladium-hotel-group" className="mt-7 inline-flex items-center gap-2 bg-v5-warn text-v5-ink px-6 py-3 rounded-v5-pill text-[14px] font-semibold no-underline hover:brightness-105" style={{ backgroundColor: "#E8B84B" }}>
               Lee el caso completo →
             </Link>
           </div>

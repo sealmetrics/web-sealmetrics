@@ -129,7 +129,7 @@ export default function MetaAdsConversionsVsCrmPageEs() {
             pérdida por consentimiento.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Meta acredita conversiones a sus propios anuncios según la configuración de atribución de cada conjunto de anuncios, que puede incluir visualizaciones e interacciones además de clics, y rellena con modelado lo que no puede observar.</li>

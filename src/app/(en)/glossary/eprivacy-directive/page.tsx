@@ -58,7 +58,7 @@ export default function EPrivacyDirectivePage() {
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">ePrivacy Directive</h1>
           </header>
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+            <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
               <p className="text-[1rem] text-text-primary font-medium">
                 EU Directive 2002/58/EC governing privacy and confidentiality in electronic communications. Article 5(3) — the rule that consent is required before storing or accessing information on a user&rsquo;s terminal device — is the legal basis for cookie consent banners.
               </p>

@@ -51,7 +51,7 @@ export default function CohortPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <p className="text-[1rem] text-text-primary font-medium">
               A group sharing a starting characteristic — usually first visit or first purchase in the same period — tracked over time to compare behaviour between groups rather than across a whole audience.
             </p>

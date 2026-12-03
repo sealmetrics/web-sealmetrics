@@ -58,7 +58,7 @@ export default function LegitimateInterestAnalyticsPage() {
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Legitimate Interest (Analytics)</h1>
           </header>
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+            <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
               <p className="text-[1rem] text-text-primary font-medium">
                 GDPR Article 6(1)(f) lawful basis: a controller may process personal data when it has a legitimate purpose, the processing is necessary for that purpose, and the data subject&rsquo;s rights and freedoms do not override the interest. Sometimes invoked as a basis for analytics — but with important caveats.
               </p>

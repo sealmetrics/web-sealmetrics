@@ -61,7 +61,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -225,11 +225,11 @@ export default function WhatIsDataLossInAnalyticsPage() {
             Sealmetrics side by side on its Shopify store.
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 my-6">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 my-6">
             <div className="space-y-4">
               {[
-                { stage: "Visits GA4 did not record", value: "29%", color: "text-red-alert" },
-                { stage: "Pageviews GA4 did not record", value: "45%", color: "text-red-alert" },
+                { stage: "Visits GA4 did not record", value: "29%", color: "text-v5-negative-light" },
+                { stage: "Pageviews GA4 did not record", value: "45%", color: "text-v5-negative-light" },
                 { stage: "Extra traffic Sealmetrics saw in direct", value: "+11%", color: "text-text-primary" },
                 { stage: "Extra traffic Sealmetrics saw in organic search", value: "+62%", color: "text-text-primary" },
                 { stage: "Extra traffic Sealmetrics saw in organic social", value: "+133%", color: "text-text-primary" },

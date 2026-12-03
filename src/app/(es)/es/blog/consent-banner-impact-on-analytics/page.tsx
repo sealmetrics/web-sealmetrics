@@ -63,7 +63,7 @@ export default function ConsentBannerImpactPageEs() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Conclusiones clave
           </h2>
@@ -95,7 +95,7 @@ export default function ConsentBannerImpactPageEs() {
             su mercado, su audiencia y su banner.
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 my-6">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 my-6">
             <div className="space-y-4">
               {[
                 { label: "Tráfico que no acepta cookies", rate: "40–60%" },

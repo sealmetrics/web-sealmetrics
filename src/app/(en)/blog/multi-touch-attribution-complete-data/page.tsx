@@ -61,7 +61,7 @@ export default function MultiTouchAttributionPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -92,7 +92,7 @@ export default function MultiTouchAttributionPage() {
             final conversion. A typical eCommerce purchase might involve:
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 my-6 text-[0.9rem] space-y-2">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 my-6 text-[0.9rem] space-y-2">
             <p>
               <span className="font-mono text-text-tertiary mr-3">Day 1</span>
               <span className="text-text-body">

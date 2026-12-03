@@ -61,7 +61,7 @@ export default function UkPecrPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -102,7 +102,7 @@ export default function UkPecrPage() {
             conditions are met:
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">1.</span> Sole
               purpose is generating aggregate statistics
@@ -143,7 +143,7 @@ export default function UkPecrPage() {
             each requirement:
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
             <p>
               — Architecture ensuring aggregate-only output
             </p>
@@ -173,7 +173,7 @@ export default function UkPecrPage() {
             steps:
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">1.</span>{" "}
               Operate without consent for analytics (standard configuration)

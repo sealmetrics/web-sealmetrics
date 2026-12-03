@@ -254,7 +254,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
             />
           </header>
 
-          <div className="mb-10 p-6 bg-warm-white border border-warm-100 rounded-v5-lg">
+          <div className="mb-10 p-6 bg-v5-paper-white border border-warm-100 rounded-v5-lg">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Claves
             </h2>
@@ -876,7 +876,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
               </p>
             </div>
 
-            <div className="my-8 rounded-v5-lg border-l-2 border-quote bg-warm-white p-6">
+            <div className="my-8 rounded-v5-lg border-l-2 border-quote bg-v5-paper-white p-6">
               <p className="text-[1.02rem] leading-[1.75] text-text-body">
                 Un modelo declarado, simple y completo gana a un modelo
                 sofisticado aplicado sobre dato parcial — siempre. Last-click
@@ -1078,7 +1078,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
               Cómo puntúa Sealmetrics contra esta lista
             </h2>
 
-            <div className="rounded-v5-lg border-l-2 border-amber bg-amber-soft/30 p-5">
+            <div className="rounded-v5-lg border-l-2 border-v5-warn bg-amber-soft/30 p-5">
               <Chip tone="test">Aviso</Chip>
               <p className="mt-3 text-[0.95rem] leading-[1.75] text-text-body">
                 Nosotros construimos una de estas plataformas, así que la
@@ -1216,7 +1216,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
               {faqs.map((faq) => (
                 <div
                   key={faq.question}
-                  className="rounded-v5 border border-warm-100 bg-warm-white p-5"
+                  className="rounded-v5 border border-warm-100 bg-v5-paper-white p-5"
                 >
                   <p className={`${strongClass} text-[1rem]`}>{faq.question}</p>
                   <p className="mt-2 text-[0.95rem] leading-[1.75] text-text-secondary">

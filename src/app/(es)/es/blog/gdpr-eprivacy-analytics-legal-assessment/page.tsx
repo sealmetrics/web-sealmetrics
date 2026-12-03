@@ -111,7 +111,7 @@ const matrix = [
 ];
 
 const toneCell: Record<string, string> = {
-  warn: "text-red-alert",
+  warn: "text-v5-negative-light",
   mid: "text-text-secondary",
   good: "text-text-primary",
   best: "text-brand",
@@ -151,7 +151,7 @@ const faqs = [
 ];
 
 const accentBar: Record<string, string> = {
-  amber: "before:bg-amber",
+  amber: "before:bg-v5-warn",
   brand: "before:bg-brand",
   neutral: "before:bg-warm-200",
 };
@@ -214,7 +214,7 @@ export default function Page() {
 
             {/* ── Las dos leyes ── */}
             <figure className="my-10 not-prose">
-              <div className="rounded-v5-lg border border-warm-100 bg-warm-white overflow-hidden">
+              <div className="rounded-v5-lg border border-warm-100 bg-v5-paper-white overflow-hidden">
                 {lawSplit.map((layer, i) => (
                   <div
                     key={layer.n}
@@ -246,26 +246,26 @@ export default function Page() {
 
             {/* ── Los dos candados: slab oscuro ── */}
             <figure className="my-10 not-prose">
-              <div className="relative rounded-v5-lg bg-ink text-warm-50 overflow-hidden">
+              <div className="relative rounded-v5-lg bg-ink text-v5-paper overflow-hidden">
                 <div
                   className="absolute inset-0 opacity-[0.30] pointer-events-none"
                   style={{ background: "radial-gradient(120% 90% at 85% 0%, rgba(45,139,109,0.5), transparent 60%)" }}
                 />
                 <div className="relative p-7 sm:p-9 space-y-6">
                   <div>
-                    <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-amber mb-2">Test 1 · el dispositivo</div>
+                    <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-v5-warn mb-2">Test 1 · el dispositivo</div>
                     <p className="text-[0.98rem] leading-[1.65]">
                       No se almacena nada en el dispositivo del visitante — sin cookies, sin localStorage — y el identificador de sesión es efímero y rota cada día. La medición se limita a las estadísticas de audiencia de la propia web, la condición de la exención de medición de audiencia del artículo 5(3) de ePrivacy, el disparador de consentimiento que aplica a <em>todo</em> almacenamiento y acceso, personal o no.
                     </p>
                   </div>
-                  <div className="border-t border-warm-50/15 pt-6">
+                  <div className="border-t border-v5-paper/15 pt-6">
                     <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-brand mb-2">Test 2 · el dato</div>
                     <p className="text-[0.98rem] leading-[1.65]">
                       No se guarda ningún dato que identifique a nadie — sin retención de IP, sin identificadores persistentes, y los informes son siempre agregados. El identificador de sesión es un seudónimo que rota cada día, tratado por interés legítimo (art. 6(1)(f)); al rotar, ni nosotros podemos reconstruirlo.
                     </p>
                   </div>
-                  <div className="border-t border-warm-50/15 pt-6">
-                    <p className="text-[0.98rem] leading-[1.65] text-warm-50/90">
+                  <div className="border-t border-v5-paper/15 pt-6">
+                    <p className="text-[0.98rem] leading-[1.65] text-v5-paper/90">
                       Supera las dos y no se requiere legalmente ningún banner para tu analítica. Falla cualquiera y vuelves al banner — y a la pérdida de dato que trae consigo.
                     </p>
                   </div>

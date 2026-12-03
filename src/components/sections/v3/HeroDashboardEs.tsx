@@ -126,14 +126,14 @@ export function HeroDashboardEs() {
 
   return (
     <div
-      className="relative bg-warm-50 border border-warm-100 rounded-[14px] pt-3.5 px-3.5 pb-0"
+      className="relative bg-v5-paper border border-warm-100 rounded-[14px] pt-3.5 px-3.5 pb-0"
       style={{
         boxShadow:
           "0 24px 60px -20px rgba(15,16,24,0.18), 0 2px 8px rgba(15,16,24,0.05)",
       }}
     >
       <div className="bg-white border border-warm-100 border-b-0 rounded-t-[10px] grid grid-cols-1 md:grid-cols-[260px_1fr] min-h-[520px] overflow-hidden">
-        <aside className="hidden md:flex flex-col gap-1 border-r border-warm-100 bg-warm-50 p-5">
+        <aside className="hidden md:flex flex-col gap-1 border-r border-warm-100 bg-v5-paper p-5">
           <div className="flex items-center justify-between mb-3 px-1">
             <Picture
               src="/logos/logo-sealmetrics.svg"
@@ -172,7 +172,7 @@ export function HeroDashboardEs() {
                     className={`group flex items-center gap-3 px-3 py-2.5 rounded-md text-[14px] font-medium text-left transition-all w-full cursor-pointer border ${
                       isActive
                         ? "bg-white text-ink border-warm-100 shadow-[0_2px_6px_rgba(15,16,24,0.08)]"
-                        : "text-ink-2 border-transparent hover:bg-white hover:border-warm-100 hover:shadow-[0_1px_3px_rgba(15,16,24,0.04)]"
+                        : "text-v5-ink border-transparent hover:bg-white hover:border-warm-100 hover:shadow-[0_1px_3px_rgba(15,16,24,0.04)]"
                     }`}
                     aria-pressed={isActive}
                   >
@@ -228,7 +228,7 @@ export function HeroDashboardEs() {
                 className={`p-4 rounded-lg border transition-all ${
                   k.hl
                     ? "bg-brand border-brand text-white"
-                    : "bg-warm-50 border-warm-100"
+                    : "bg-v5-paper border-warm-100"
                 }`}
               >
                 <div
@@ -243,7 +243,7 @@ export function HeroDashboardEs() {
                 </div>
                 <div
                   className={`text-[11px] font-mono font-semibold mt-1 ${
-                    k.hl ? "text-amber" : "text-brand"
+                    k.hl ? "text-v5-warn" : "text-brand"
                   }`}
                   style={
                     k.d.startsWith("▼")
@@ -327,7 +327,7 @@ function ChartChannelBars() {
       <div className="flex-1 flex flex-col gap-3 justify-center">
         {bars.map((b) => (
           <div key={b.label} className="grid grid-cols-[90px_1fr] items-center gap-4">
-            <div className="text-[12px] font-medium text-ink-2">{b.label}</div>
+            <div className="text-[12px] font-medium text-v5-ink">{b.label}</div>
             <div className="flex flex-col gap-1">
               <div className="h-4 bg-ink rounded-sm flex items-center justify-end pr-2 text-[10px] text-white font-mono font-semibold" style={{ width: `${b.seal}%` }}>{b.seal}%</div>
               <div className="h-4 bg-warm-200 rounded-sm flex items-center justify-end pr-2 text-[10px] text-ink-soft font-mono" style={{ width: `${b.ga}%` }}>{b.ga}%</div>
@@ -356,8 +356,8 @@ function ChartFunnel() {
       <div className="flex-1 flex flex-col gap-2 justify-center">
         {steps.map((s) => (
           <div key={s.label} className="grid grid-cols-[130px_1fr_70px] items-center gap-3">
-            <div className="text-[12px] font-medium text-ink-2">{s.label}</div>
-            <div className="h-7 bg-warm-50 rounded-sm relative overflow-hidden">
+            <div className="text-[12px] font-medium text-v5-ink">{s.label}</div>
+            <div className="h-7 bg-v5-paper rounded-sm relative overflow-hidden">
               <div className={`h-full rounded-sm ${s.hl ? "bg-brand" : "bg-ink"}`} style={{ width: `${s.pct}%` }} />
             </div>
             <div className="text-[11px] font-mono font-semibold text-ink text-right tabular-nums">{s.v}</div>
@@ -444,9 +444,9 @@ function ChartPublishers() {
       <div className="flex-1 flex flex-col gap-2 justify-center">
         {pubs.map((p) => (
           <div key={p.name} className="grid grid-cols-[150px_1fr_40px] items-center gap-3">
-            <div className="text-[11px] font-mono text-ink-2">{p.name}</div>
-            <div className="h-5 bg-warm-50 rounded-sm relative overflow-hidden">
-              <div className={`h-full rounded-sm ${p.quality > 60 ? "bg-brand" : p.quality > 40 ? "bg-warm-300" : "bg-red-alert"}`} style={{ width: `${p.quality}%` }} />
+            <div className="text-[11px] font-mono text-v5-ink">{p.name}</div>
+            <div className="h-5 bg-v5-paper rounded-sm relative overflow-hidden">
+              <div className={`h-full rounded-sm ${p.quality > 60 ? "bg-brand" : p.quality > 40 ? "bg-warm-300" : "bg-v5-negative-light"}`} style={{ width: `${p.quality}%` }} />
             </div>
             <div className="text-[11px] font-mono font-semibold text-ink text-right tabular-nums">{p.quality}</div>
           </div>
@@ -469,10 +469,10 @@ function ChartApiCode() {
           <span className="w-2 h-2 rounded-full bg-[#28CA42]" />
         </div>
         <div className="mt-5">
-          <div><span className="text-amber">GET</span> <span className="text-white">/api/v1/conversions</span> <span className="text-white/40">→ 5.897 eventos</span></div>
-          <div><span className="text-amber">GET</span> <span className="text-white">/api/v1/sources</span> <span className="text-white/40">→ 124.800 visitantes</span></div>
-          <div><span className="text-amber">GET</span> <span className="text-white">/api/v1/journeys</span> <span className="text-white/40">→ cada sesión</span></div>
-          <div><span className="text-amber">POST</span> <span className="text-white">/api/v1/bigquery/sync</span> <span className="text-white/40">→ 200 OK · 1,4s</span></div>
+          <div><span className="text-v5-warn">GET</span> <span className="text-white">/api/v1/conversions</span> <span className="text-white/40">→ 5.897 eventos</span></div>
+          <div><span className="text-v5-warn">GET</span> <span className="text-white">/api/v1/sources</span> <span className="text-white/40">→ 124.800 visitantes</span></div>
+          <div><span className="text-v5-warn">GET</span> <span className="text-white">/api/v1/journeys</span> <span className="text-white/40">→ cada sesión</span></div>
+          <div><span className="text-v5-warn">POST</span> <span className="text-white">/api/v1/bigquery/sync</span> <span className="text-white/40">→ 200 OK · 1,4s</span></div>
           <div className="text-white/40 mt-2">// exporta eventos crudos a cualquier warehouse</div>
           <div className="text-white/40">// sin rate limits, sin exports muestreados</div>
         </div>

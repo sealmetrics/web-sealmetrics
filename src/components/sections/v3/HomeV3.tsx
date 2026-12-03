@@ -78,7 +78,7 @@ export function ValueProp4Min() {
         </div>
         <Link
           href="/audit"
-          className="inline-flex items-center gap-2 bg-amber text-v5-ink px-8 py-4 rounded-v5-pill text-[15px] font-semibold no-underline hover:brightness-105 transition"
+          className="inline-flex items-center gap-2 bg-v5-warn text-v5-ink px-8 py-4 rounded-v5-pill text-[15px] font-semibold no-underline hover:brightness-105 transition"
           style={{ backgroundColor: "#E8B84B" }}
         >
           Start the 3-minute audit →
@@ -112,7 +112,7 @@ export function CompareSection() {
           <article className="bg-white border border-v5-line-light rounded-v5 p-10 md:p-12 flex flex-col justify-between min-h-[460px]">
             <div>
               <div className="flex items-center gap-3">
-                <span className="w-2.5 h-2.5 rounded-sm bg-red-alert shrink-0" />
+                <span className="w-2.5 h-2.5 rounded-sm bg-v5-negative-light shrink-0" />
                 <h3
                   className="font-semibold text-v5-ink leading-[1.15] tracking-[-0.015em]"
                   style={{ fontSize: "clamp(20px, 2vw, 26px)" }}
@@ -130,7 +130,7 @@ export function CompareSection() {
                 of traffic with no attribution · source/medium lost
               </div>
             </div>
-            <p className="text-[17px] text-ink-2 leading-[1.5] max-w-[40ch]">
+            <p className="text-[17px] text-v5-ink leading-[1.5] max-w-[40ch]">
               Every report — brand, agency, dashboard — is built on the share that survived cookie walls, sampling and platform bias. Every budget decision, defended on a fraction of what actually happened.
             </p>
             <div className="mt-6 pt-5 border-t border-v5-line-light font-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light font-semibold">
@@ -174,7 +174,7 @@ export function CompareSection() {
               </div>
             </div>
             <p className="text-[17px] text-white/85 leading-[1.5] max-w-[40ch] relative">
-              <b className="text-amber font-semibold">&ldquo;The data is agnostic, unbiased, neutral. There&apos;s no black box.&rdquo;</b>{" "}
+              <b className="text-v5-warn font-semibold">&ldquo;The data is agnostic, unbiased, neutral. There&apos;s no black box.&rdquo;</b>{" "}
               The number every stakeholder signs against — because it has no ad inventory to sell and nothing to inflate.
             </p>
             <div className="mt-6 pt-5 border-t border-white/15 font-mono text-[11px] uppercase tracking-[0.08em] text-white/50 font-semibold relative">
@@ -209,7 +209,7 @@ export function CompareSection() {
                 <div className="text-[26px] font-semibold tracking-[-0.025em] text-v5-ink tabular-nums">
                   {p.n}
                 </div>
-                <div className="text-[13px] text-ink-2 font-medium leading-[1.4] mt-1.5">
+                <div className="text-[13px] text-v5-ink font-medium leading-[1.4] mt-1.5">
                   {p.l}
                 </div>
                 <div className="font-mono text-[10px] text-v5-muted-light uppercase tracking-[0.1em] font-semibold mt-1.5">
@@ -349,7 +349,7 @@ export function FeaturedCase({ locale = "en" }: { locale?: "en" | "es" }) {
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10 relative">
         <div className="flex flex-col items-center text-center mb-12">
           <span className="inline-flex items-center gap-3 bg-white/8 border border-white/15 rounded-full px-4 py-1.5 text-[12px] text-white/80 mb-7 backdrop-blur-sm">
-            <span className="bg-amber text-v5-ink px-2 py-0.5 rounded text-[10px] font-semibold font-mono tracking-[0.08em] uppercase">
+            <span className="bg-v5-warn text-v5-ink px-2 py-0.5 rounded text-[10px] font-semibold font-mono tracking-[0.08em] uppercase">
               {c.badge}
             </span>
             <span className="font-mono uppercase tracking-[0.08em]">
@@ -540,7 +540,7 @@ export function ProblemSection({ locale = "en" }: { locale?: "en" | "es" }) {
           className="font-semibold text-v5-ink leading-[1.05] tracking-[-0.025em]"
           style={{ fontSize: "clamp(34px, 5vw, 60px)" }}
         >
-          <span className="text-red-alert">62%</span> {c.headline}
+          <span className="text-v5-negative-light">62%</span> {c.headline}
         </p>
         <p className="mt-6 text-[17px] md:text-[18.5px] leading-[1.6] text-v5-muted-light max-w-[58ch] mx-auto">
           {c.body}

@@ -65,7 +65,7 @@ export default function PrivacyEndToEndPage() {
       />
 
       {/* Hero */}
-      <section className="bg-warm-white pt-24 md:pt-28 pb-16 border-t border-warm-100">
+      <section className="bg-v5-paper-white pt-24 md:pt-28 pb-16 border-t border-warm-100">
         <div className="max-w-[900px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Privacy end to end
@@ -89,7 +89,7 @@ export default function PrivacyEndToEndPage() {
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
           <div className="grid md:grid-cols-3 gap-4">
             {STEPS.map((s) => (
-              <article key={s.n} className="bg-warm-50 border border-warm-100 rounded-2xl p-8 flex flex-col">
+              <article key={s.n} className="bg-v5-paper border border-warm-100 rounded-2xl p-8 flex flex-col">
                 <span className="font-mono text-[12px] font-bold uppercase tracking-[0.1em] text-brand">
                   {s.n}
                 </span>
@@ -133,7 +133,7 @@ export default function PrivacyEndToEndPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-warm-white py-20 border-t border-warm-100">
+      <section className="bg-v5-paper-white py-20 border-t border-warm-100">
         <div className="max-w-[820px] mx-auto px-5 sm:px-8 text-center">
           <h2 className="h-section mx-auto">
             See it running on <em>your</em> data.

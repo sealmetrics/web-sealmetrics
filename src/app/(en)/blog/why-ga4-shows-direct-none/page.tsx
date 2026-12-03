@@ -145,7 +145,7 @@ export default function WhyGa4ShowsDirectNonePage() {
             or expired.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 gives a direct session the user&apos;s previous paid or organic source when it has one. What stays in (direct) / (none) had no source at all, for the session or for the user.</li>

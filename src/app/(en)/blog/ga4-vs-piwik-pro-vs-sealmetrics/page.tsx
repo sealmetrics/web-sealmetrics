@@ -169,7 +169,7 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
             click whether or not the visitor accepts the banner. Choose by the decision you need to make.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 is the default for teams built around Google Ads. Without consent it measures nothing in basic mode and models users and sessions in advanced mode above Google&apos;s thresholds.</li>

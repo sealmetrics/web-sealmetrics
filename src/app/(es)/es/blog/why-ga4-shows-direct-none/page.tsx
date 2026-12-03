@@ -127,7 +127,7 @@ export default function WhyGa4ShowsDirectNonePageEs() {
             la cookie se rechazó, se borró o caducó.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 asigna a una sesión directa el origen de pago u orgánico anterior del usuario cuando lo tiene. Lo que se queda en (direct) / (none) no tenía origen ninguno, ni de sesión ni de usuario.</li>
