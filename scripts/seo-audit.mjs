@@ -597,10 +597,12 @@ for (const p of pages) {
     }
     // Strip fenced and inline code first: pages that document the tracking
     // snippet legitimately contain a `<script src="…">` sample, and that is
-    // content, not leaked markup.
+    // content, not leaked markup. Inline code leaves a placeholder rather than
+    // nothing: the docs bold their endpoints (**`GET /conversions/raw`**), and
+    // deleting the code left `****`, which read as two glued bold chips.
     const prose = body
       .replace(/```[\s\S]*?```/g, "")
-      .replace(/`[^`\n]*`/g, "");
+      .replace(/`[^`\n]*`/g, "CODE");
     if (/<\/?(div|span|script|nav|footer|header|section)\b/i.test(prose)) {
       fail("markdown-twin-has-markup", `${p.route} still contains HTML tags outside code blocks`);
     }

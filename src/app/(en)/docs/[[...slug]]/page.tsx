@@ -9,6 +9,7 @@ import { Toc } from "@/components/docs/Toc";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema, ORG_ID, langOf } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
+import { docsFaqSchema, docsIsUnlisted } from "@/lib/docs/schema";
 import { Eyebrow, H1, Lede, V5Page } from "@/components/v5";
 import { Search } from "@/components/docs/Search";
 import "@/components/docs/docs.css";
@@ -18,8 +19,9 @@ import "@/components/docs/docs.css";
  * Fumadocs on our own v5 layout: tree on the left, reading column on paper,
  * "On this page" on the right.
  *
- * PILOT: noindex until the design is approved and the URL map, llms.txt and
- * Markdown twins are wired (docs-kit phase 3). Remove `robots` then.
+ * Indexable, except a page marked `unlisted: true` in its frontmatter. The
+ * sitemap, llms.txt, docs-raw and the Markdown twins follow the same rule
+ * (src/lib/docs/pages.mjs).
  */
 
 type Props = { params: Promise<{ slug?: string[] }> };
@@ -77,7 +79,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description,
-    robots: { index: false, follow: true },
+    ...(docsIsUnlisted(slug) ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title,
       description,
@@ -109,6 +111,7 @@ export default async function DocsPage({ params }: Props) {
   const crumbs = trail(treeUrl).map((c) => ({ ...c, url: c.url && !c.url.endsWith("/") ? `${c.url}/` : c.url }));
   const section = crumbs.length > 2 ? crumbs.slice(1, -1).map((c) => c.name).join(" · ") : "Documentation";
   const { previous, next } = findNeighbour(source.pageTree, treeUrl);
+  const faq = docsFaqSchema(slug, url);
 
   const techArticle = {
     "@context": "https://schema.org",
@@ -126,6 +129,7 @@ export default async function DocsPage({ params }: Props) {
     <V5Page className="bg-v5-paper text-v5-ink">
       <JsonLd data={techArticle} />
       <JsonLd data={breadcrumbSchema(crumbs.filter((c) => c.url).map((c) => ({ name: c.name, url: c.url })))} />
+      {faq ? <JsonLd data={faq} /> : null}
       <div className="docs-shell">
         <aside className="docs-rail docs-rail-left">
           <Search />

@@ -136,6 +136,30 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
 - /authors/rafa-jimenez — Author profile: Rafa Jiménez, founder of Sealmetrics
 - /growth — Practical systems for digital teams: measurement, attribution, privacy, and revenue decisions that growth teams can defend
 
+## Documentation
+Product documentation, some 300 pages under /docs/. The complete index, one line per page with a plain-text mirror for agents, is https://sealmetrics.com/docs/llms.txt, and the full text of every page in one file is https://sealmetrics.com/docs/llms-full.txt. The page each section starts from:
+- /docs — Documentation home: where to start, by task
+- /docs/getting-started/quick-start — First steps: create the account, install the tracker and see the first data arrive
+- /docs/getting-started/install-with-ai — Set up Sealmetrics from Claude, Codex or another MCP-capable assistant: create the site, place the snippet, verify the pixel and instrument conversions from a chat
+- /docs/implementation — Implementation: pageviews, conversions, single-page apps and content grouping
+- /docs/implementation/tracker — The JavaScript tracker: one script tag, no cookies and no localStorage, single-page app support
+- /docs/integrations — Integrations: store platforms, frameworks, tag managers and data exports
+- /docs/integrations/mcp-server — Connect an AI assistant to your analytics through the MCP server, hosted (one URL) or local
+- /docs/reports — The nine reports (Overview, Evolution, Pages, Sources, Geography, Devices, Conversions, Properties, Funnel) and what each one shows
+- /docs/lens — LENS AI: questions about your analytics in natural language; automated detection rules are on the roadmap, not live
+- /docs/web-analytics-prompts — Ready-to-use prompts for the Sealmetrics MCP, alone or with Google Ads, Meta Ads and Search Console
+- /docs/platform — Platform settings: account, organizations, users, and tracking and attribution settings
+- /docs/api — REST API reference: stats, sites, exports and alerts, with an API key, a JWT or OAuth 2.1; the OpenAPI 3.1 file is /docs/openapi.json
+- /docs/api/for-agents — What an agent needs to call the API on one page: the OpenAPI spec, the hosted MCP server, OAuth 2.1, batch queries, export jobs, rate-limit headers and error codes
+- /docs/ga4-migration — Moving from GA4: what to export, how the metrics map, and how to run both in parallel during the transition
+- /docs/compare — How Sealmetrics differs from other analytics tools on identifiers, IP handling, data residency, consent and script size
+- /docs/security-privacy — What Sealmetrics collects and what it does not: a small set of non-identifying fields, nothing stored on the device, analytics data hosted and processed in the EU (Dublin)
+- /docs/compliance — Self-assessments against the CNIL, UK PECR, TDDDG, Garante and FADP criteria, and the DPA. Self-assessed, not certified
+- /docs/billing — Plans, what counts as an event, and billing
+- /docs/troubleshooting — Diagnose missing or lower-than-expected numbers: verify the tracker, check the last hit, compare with other tools
+- /docs/faq — Short answers on attribution (last click), implementation, privacy and what the product does not do
+- /docs/changelog — Release notes
+
 ## Compliance by country (DPO-ready pages)
 - /gdpr-analytics — Problem landing "I have to demonstrate compliance": the five questions a DPO review asks and how Sealmetrics answers each from the DPA (device storage, personal data, location and sub-processors, retention, whose criteria); a five-step review checklist; hub for the CNIL, DSK, AEPD and UK PECR analyses; limits (not legal advice, no certification, attribution is a separate purpose). Consent exemption always depends on configuration and national authority
 - /gdpr-analytics/france — CNIL exemption criteria; "analytics sans consentement france"
