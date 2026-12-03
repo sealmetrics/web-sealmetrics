@@ -492,11 +492,6 @@ sealmetrics.conv('lead', 0, {
   budget_range: formData.budget,         // 'under_5k', '5k_10k', etc.
   timeline: formData.timeline,           // 'immediate', '1_month', '3_months'
   decision_maker: formData.role,         // 'ceo', 'director', 'manager'
-
-  // Engagement signals
-  pages_viewed: sessionStorage.getItem('pages_viewed'),
-  time_on_site: Math.round((Date.now() - sessionStart) / 1000).toString(),
-  content_downloaded: sessionStorage.getItem('downloads') || '0'
 });
 ```
 
