@@ -90,7 +90,9 @@ for (const [url, rawUrl] of listed) {
   }
   const text = readFileSync(file, "utf8");
   if (text.replace(/^# .*\n\nURL: .*\n/, "").trim().length < 100) fail(`docs-raw: ${rawUrl} is empty`);
-  if (/<script\b|<style\b/i.test(text.replace(/```[\s\S]*?```/g, ""))) fail(`docs-raw: ${rawUrl} carries HTML script/style residue`);
+  // Code is content: the tracker pages name `<script>` and `<head>` inline.
+  const prose = text.replace(/```[\s\S]*?```/g, "").replace(/`[^`\n]*`/g, "");
+  if (/<script\b|<style\b/i.test(prose)) fail(`docs-raw: ${rawUrl} carries HTML script/style residue`);
 }
 const walk = (dir, acc = []) => {
   if (!existsSync(dir)) return acc;
