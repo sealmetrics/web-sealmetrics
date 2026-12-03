@@ -60,7 +60,7 @@ The provision is technology-neutral: it covers cookies, localStorage, sessionSto
 | IndexedDB, cache identifiers, ETags | Not used |
 | Any other write to the terminal | None |
 
-**Evidence:** The Sealmetrics tracker (~1 KB) writes nothing to the browser. Session continuity (~2-hour window) is handled **server-side**, not by placing any marker on the device — from a session identifier the tracker computes and sends with each hit (see Criterion 2). You can verify this yourself: load a page with Sealmetrics installed and inspect DevTools → Application → Cookies/Storage. Nothing appears.
+**Evidence:** The Sealmetrics tracker (~2.2 KB uncompressed) writes nothing to the browser. Session continuity (~2-hour window) is handled **server-side**, not by placing any marker on the device — from a session identifier the tracker computes and sends with each hit (see Criterion 2). You can verify this yourself: load a page with Sealmetrics installed and inspect DevTools → Application → Cookies/Storage. Nothing appears.
 
 **Assessment:** The first prohibited act of §25(1) does not occur.
 

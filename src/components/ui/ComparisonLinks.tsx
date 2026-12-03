@@ -33,7 +33,7 @@ const CONTENT: Record<
       {
         href: "/vs/adobe-analytics/",
         label: "Sealmetrics vs Adobe Analytics",
-        blurb: "The deepest segmentation in the market, on ~170 KB of tag and a 3–6 month implementation.",
+        blurb: "The deepest segmentation in the market, on ~730 KB of tag (uncompressed) and a 3–6 month implementation.",
         tag: "Req 1 · pixel weight",
       },
       {
@@ -76,7 +76,7 @@ const CONTENT: Record<
       {
         href: "/es/vs/adobe-analytics/",
         label: "Sealmetrics vs Adobe Analytics",
-        blurb: "La segmentación más profunda del mercado, sobre ~170 KB de etiqueta y una implantación de 3 a 6 meses.",
+        blurb: "La segmentación más profunda del mercado, sobre ~730 KB de etiqueta (sin comprimir) y una implantación de 3 a 6 meses.",
         tag: "Req 1 · peso del píxel",
       },
       {
