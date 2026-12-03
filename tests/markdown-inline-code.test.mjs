@@ -31,7 +31,7 @@ const walk = (dir, acc = []) => {
 /** Twin text with fenced code removed: only inline code is judged here. */
 const prose = (file) => readFileSync(file, "utf8").replace(/```[\s\S]*?```/g, "");
 
-test("inline code that holds an HTML tag keeps it", { skip }, async (t) => {
+test("HTML tags written as text keep their text", { skip }, async (t) => {
   await t.test("tracker installation twin names <script> and <head>", () => {
     const md = prose(INSTALL);
     assert.match(md, /`<script>`/, "the `<script>` tag is missing from the twin");
@@ -41,6 +41,12 @@ test("inline code that holds an HTML tag keeps it", { skip }, async (t) => {
   await t.test("the docs-raw mirror carries the same text", () => {
     const raw = readFileSync(path.join(OUT, "docs-raw/implementation/tracker/installation.txt"), "utf8");
     assert.match(raw.replace(/```[\s\S]*?```/g, ""), /`<script>`/);
+  });
+
+  await t.test("an escaped tag in prose stays as text", () => {
+    // The HTML says "Inside &lt;head&gt; tag" outside any <code>.
+    const md = prose(path.join(OUT, "docs/integrations/website-builders/webflow.md"));
+    assert.match(md, /Inside <head> tag/, "the <head> named in prose is missing from the twin");
   });
 
   await t.test("no twin has an empty inline code span", () => {
