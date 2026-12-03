@@ -9,7 +9,7 @@ import { Toc } from "@/components/docs/Toc";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema, ORG_ID, langOf } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
-import { docsFaqSchema, docsIsUnlisted } from "@/lib/docs/schema";
+import { docsDates, docsFaqSchema, docsIsUnlisted } from "@/lib/docs/schema";
 import { Eyebrow, H1, Lede, V5Page } from "@/components/v5";
 import { Search } from "@/components/docs/Search";
 import "@/components/docs/docs.css";
@@ -122,6 +122,8 @@ export default async function DocsPage({ params }: Props) {
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${url}` },
     inLanguage: langOf(url),
     publisher: { "@id": ORG_ID },
+    // First publication in the docs repo; no dateModified is invented.
+    ...docsDates(slug),
     isPartOf: { "@type": "WebSite", "@id": `${SITE}/#website` },
   };
 
@@ -131,7 +133,7 @@ export default async function DocsPage({ params }: Props) {
       <JsonLd data={breadcrumbSchema(crumbs.filter((c) => c.url).map((c) => ({ name: c.name, url: c.url })))} />
       {faq ? <JsonLd data={faq} /> : null}
       <div className="docs-shell">
-        <aside className="docs-rail docs-rail-left">
+        <aside className="docs-rail docs-rail-left" data-md="skip">
           <Search />
           <p className="docs-rail-label">Documentation</p>
           <Sidebar tree={source.pageTree} current={treeUrl} labels={navLabels} />
@@ -197,7 +199,7 @@ export default async function DocsPage({ params }: Props) {
 
         </article>
 
-        <aside className="docs-rail docs-rail-right">
+        <aside className="docs-rail docs-rail-right" data-md="skip">
           <Toc items={page.data.toc} />
         </aside>
       </div>
