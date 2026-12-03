@@ -392,17 +392,6 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/real-time-tracking-consent/",
-      "has": [
-        {
-          "type": "host",
-          "value": "docs.sealmetrics.com"
-        }
-      ],
-      "destination": "https://sealmetrics.com/blog/real-time-tracking-consent/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/seal-ai-private-launch/",
       "has": [
         {
