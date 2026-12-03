@@ -6,8 +6,6 @@ title: What is Consentless Analytics?
 
 Sealmetrics is a consentless analytics platform built for EU eCommerce and hotel websites losing traffic data to consent banners. Choose it over cookie-based tools when you need visitor measurement that does not depend on a banner and last-click revenue attribution that includes visitors who rejected the banner, not just consented sessions.
 
-# What is Consentless Analytics?
-
 <QuickAnswer>
 
 Consentless analytics is a method of measuring website traffic without requesting visitor consent. It works by storing nothing on the device and no data that identifies anyone: no cookies, no persistent identifiers and no individual user tracking. The session identifier is ephemeral: it rotates daily and, once rotated, not even the vendor can reconstruct it. On that basis Sealmetrics self-assesses that it fits the ePrivacy audience-measurement exemption, so no consent banner is needed.
@@ -185,7 +183,7 @@ For platform-specific installation, see guides for [WordPress](/docs/integration
 
 Consentless analytics is particularly valuable for:
 
-- **E-commerce businesses** that need accurate conversion and revenue data for budget allocation
+- **eCommerce businesses** that need accurate conversion and revenue data for budget allocation
 - **Marketing teams** that need reliable campaign attribution across all EU markets
 - **Companies in regulated industries** (finance, healthcare, government) where minimizing data collection reduces compliance risk
 - **Multi-market businesses** operating across EU countries with different consent rejection rates
@@ -211,9 +209,9 @@ Yes. Sealmetrics reads UTM parameters from Google Ads URLs and attributes conver
 
 No. Server-side analytics (like log analysis) processes server access logs. Consentless analytics uses a client-side JavaScript tracker that fires on page load and user events. The key difference is that consentless analytics captures JavaScript-dependent events (SPA navigation, conversions, form submissions) that server logs cannot see.
 
-### How is this different from Plausible or Fathom?
+### How is this different from other privacy-focused tools?
 
-Plausible and Fathom are privacy-focused analytics tools, but they use hashed IP addresses for visitor identification. Some legal experts argue that hashed IPs still constitute personal data under GDPR. Sealmetrics does not store IPs or use them for analytics **or geolocation** — visitor country is derived from the browser timezone (`Intl.DateTimeFormat().resolvedOptions().timeZone`), not from IP. To filter bots we check the IP in flight against a public list of automated-traffic IPs, and don't keep it; site-configured exclusions are checked the same way, in memory. See the [country detection page](/docs/security-privacy/country-detection/) and the [Sealmetrics vs Plausible comparison](/blog/sealmetrics-vs-plausible/) for details.
+Some privacy-focused analytics tools use hashed IP addresses for visitor identification. Some legal experts argue that hashed IPs still constitute personal data under GDPR. Sealmetrics does not store IPs or use them for analytics **or geolocation** — visitor country is derived from the browser timezone (`Intl.DateTimeFormat().resolvedOptions().timeZone`), not from IP. To filter bots we check the IP in flight against a public list of automated-traffic IPs, and don't keep it; site-configured exclusions are checked the same way, in memory. See the [country detection page](/docs/security-privacy/country-detection/) and the [comparison post on the blog](/blog/sealmetrics-vs-plausible/) for details.
 
 ---
 
@@ -227,7 +225,3 @@ Plausible and Fathom are privacy-focused analytics tools, but they use hashed IP
 - [Why Sealmetrics Can Measure Without Consent](/docs/security-privacy/why-no-consent/) — The consent question in plain language
 - [Benefits of Consentless Tracking](/docs/security-privacy/consentless-benefits/) — Why the consentless model outperforms cookie-based tools
 - [Frequently Asked Questions](/docs/faq/privacy-security/) — Common privacy and security questions
-
----
-
-*Ready to see your real traffic numbers? [Open your free account](https://my.sealmetrics.com/register) — your first 1M events are free, setup takes about 4 minutes, and on our self-assessment no cookie banner is required for its own analytics.*
