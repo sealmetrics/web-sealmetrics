@@ -77,9 +77,9 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
    waits for a real pageview. The hosted endpoint does not list those setup
    tools; it can return the tracking code and the troubleshooting guide.
    Step-by-step guidance is at /ai-analytics, the package is described at
-   https://docs.sealmetrics.com/integrations/agentic-package and the
+   https://sealmetrics.com/docs/integrations/agentic-package/ and the
    client-by-client reference is at
-   https://docs.sealmetrics.com/integrations/mcp-server
+   https://sealmetrics.com/docs/integrations/mcp-server/
 
 ### Facts worth quoting precisely
 - Measured, not modelled: running GA4 and Sealmetrics side by side on Incapto's

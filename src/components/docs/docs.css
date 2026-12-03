@@ -167,7 +167,7 @@
 [data-series="legacy"]{background:var(--color-v5-dim-light)}
 [data-series="matomo"]{background:var(--color-v5-quote)}
 [data-series="piwik"]{background:var(--color-v5-line-light-2)}
-@media(max-width:640px){.docs-chart-row,.docs-chart-tlrow{grid-template-columns:1fr}.docs-chart-lbl{text-align:left}.docs-chart-axis{margin-left:0}}
+@media(max-width:640px){.docs-chart-track{height:44px}.docs-chart-val{left:0!important;top:22px;max-width:none}.docs-chart-row,.docs-chart-tlrow{grid-template-columns:1fr}.docs-chart-lbl{text-align:left}.docs-chart-axis{margin-left:0}}
 
 /* Flow (process diagrams) */
 .docs-flow{margin:8px 0 28px;padding:20px;border:1px solid var(--color-v5-line-light);border-radius:var(--radius-v5-lg);background:var(--color-v5-paper-white)}
