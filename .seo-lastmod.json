@@ -1502,5 +1502,17 @@
   "/design-system/": {
     "hash": "0031933bca10f613",
     "date": "2026-12-02"
+  },
+  "/docs/api/quick-start/": {
+    "hash": "f69cd8ceb0987b86",
+    "date": "2026-12-03"
+  },
+  "/docs/implementation/tracker/installation/": {
+    "hash": "508da18df12d1426",
+    "date": "2026-12-03"
+  },
+  "/docs/": {
+    "hash": "524f8d0c4fff9d81",
+    "date": "2026-12-03"
   }
 }
