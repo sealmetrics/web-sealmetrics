@@ -249,7 +249,7 @@ In **Settings → Checkout → Additional scripts**:
 
 | Type | Amount | When to Use |
 |------|--------|-------------|
-| `purchase` | Order total | E-commerce checkout complete |
+| `purchase` | Order total | eCommerce checkout complete |
 | `lead` | `0` | Contact form submitted |
 | `signup` | `0` | Account created |
 | `subscription` | Monthly price | SaaS subscription started |
@@ -307,9 +307,9 @@ sealmetrics.micro('add_to_cart', {
 });
 ```
 
-### 5.3 E-commerce Funnel Example
+### 5.3 eCommerce Funnel Example
 
-Track the complete customer journey:
+Track the funnel from product view to purchase:
 
 ```javascript
 // Step 1: Product viewed (automatic pageview)

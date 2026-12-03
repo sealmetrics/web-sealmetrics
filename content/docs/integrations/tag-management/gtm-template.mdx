@@ -66,13 +66,13 @@ dataLayer.push({
 });
 ```
 
-### 4. Sealmetrics - E-commerce Purchase
+### 4. Sealmetrics - eCommerce Purchase
 
 - **Trigger**: Custom Event `purchase`
-- **Purpose**: Track purchases from standard e-commerce dataLayer
-- **Compatible with**: GA4 e-commerce, UA Enhanced Ecommerce
+- **Purpose**: Track purchases from standard eCommerce dataLayer
+- **Compatible with**: GA4 eCommerce, UA Enhanced eCommerce
 
-This tag automatically converts your existing e-commerce dataLayer events to Sealmetrics format.
+This tag automatically converts your existing eCommerce dataLayer events to Sealmetrics format.
 
 ## Variables
 
@@ -85,11 +85,11 @@ This tag automatically converts your existing e-commerce dataLayer events to Sea
 | `Conversion Properties` | Additional data | `{}` |
 | `Micro Event Type` | Event name | `event` |
 | `Micro Event Properties` | Additional data | `{}` |
-| `Ecommerce Data` | E-commerce object | (from dataLayer) |
+| `Ecommerce Data` | eCommerce object | (from dataLayer) |
 
-## E-commerce DataLayer Format
+## eCommerce DataLayer Format
 
-The template is compatible with standard e-commerce dataLayer format:
+The template is compatible with standard eCommerce dataLayer format:
 
 ```javascript
 dataLayer.push({
@@ -175,7 +175,7 @@ dataLayer.push({
 
 ## Using with Existing GA4 Setup
 
-If you already have GA4 e-commerce tracking configured, the template will automatically capture purchase events. Your existing dataLayer pushes will work without modification:
+If you already have GA4 eCommerce tracking configured, the template will automatically capture purchase events. Your existing dataLayer pushes will work without modification:
 
 ```javascript
 // This existing GA4 purchase event will be captured
@@ -209,7 +209,7 @@ Sealmetrics does not use cookies, stores nothing on the device and stores no dat
 
 ### Purchases not tracking
 
-1. Verify your e-commerce dataLayer format matches the expected structure
+1. Verify your eCommerce dataLayer format matches the expected structure
 2. Check the `purchase` event fires on the confirmation page
 3. Review variables in GTM Preview mode
 

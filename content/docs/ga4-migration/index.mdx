@@ -13,7 +13,7 @@ Document the following from your current GA4 property:
 
 - Core metrics you rely on (sessions, users, pageviews, conversions, revenue).
 - Custom events and the parameters they carry.
-- E-commerce tracking implementation (GA4 events or GTM-based).
+- eCommerce tracking implementation (GA4 events or GTM-based).
 - Audiences and custom definitions.
 - Connected integrations (Google Ads, Search Console, Data Studio, BigQuery export).
 - Retention settings and historical data you need to export before shutdown.
@@ -46,7 +46,7 @@ The steps in order, from the pre-migration inventory to switching GA4 off:
 
 ```mermaid
 flowchart TD
-    A["Document your GA4 setup: metrics, custom events, e-commerce, integrations"] --> B["Install the Sealmetrics tracker alongside GA4"]
+    A["Document your GA4 setup: metrics, custom events, eCommerce, integrations"] --> B["Install the Sealmetrics tracker alongside GA4"]
     B --> C["Map GA4 custom events to Sealmetrics events and conversions"]
     C --> D["Configure attribution: channel rules and passthrough referrers"]
     D --> E["Validate in parallel for 2–4 weeks"]
