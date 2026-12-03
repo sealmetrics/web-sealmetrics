@@ -121,24 +121,24 @@ Different cookieless analytics platforms use different technical methods:
 
 | Aspect | Session-Based | Server-Side | Persistent fingerprinting | Sealmetrics |
 |--------|---------------|-------------|----------------|------------|
-| Persistent Cookies | ❌ No | ❌ No | ⚠️ Optional | ❌ No |
-| Requires Consent | ❌ No | ❌ No | ✅ Yes | ❌ No (self-assessed) |
-| IP Storage | ❌ No | ❌ No | ✅ Yes | ❌ **No** |
-| Designed to comply with the GDPR | ✅ Yes | ✅ Yes | ❌ No | ✅ **Designed for it (self-assessed)** |
+| Persistent Cookies | No | No | Optional | No |
+| Requires Consent | No | No | Yes | No (self-assessed) |
+| IP Storage | No | No | Yes | **No** |
+| Designed to comply with the GDPR | Yes | Yes | No | **Designed for it (self-assessed)** |
 | Cost | $ | $$$ | $$ | **$** |
 
 ## Cookieless vs Cookie-Based Analytics: Complete Comparison
 
 | Feature | Google Analytics 4 | Sealmetrics |
 |---------|-------------------|-------------|
-| **Cookies** | Yes (`_ga`) | ❌ **No** — nothing stored on the device |
+| **Cookies** | Yes (`_ga`) | **No** — nothing stored on the device |
 | **Consent in the EU** | Required for analytics cookies ([source](https://www.google.com/about/company/user-consent-policy/)) | **Not required for its own analytics** (self-assessed; Germany: open question) |
 | **Consent-driven data loss** | Depends on the site | **None from consent** |
 | **IP address** | Not stored for EU/UK/CH users; used for geolocation, then discarded ([source](https://support.google.com/analytics/answer/12017362)) | **Not stored**; checked in flight against a public list of bot IPs, then dropped |
 | **GDPR** | Configuration, DPA and consent are the site's job | **Designed to comply with the GDPR** (self-assessed, not certified) |
 | **Data retention** | 2 or 14 months for event data ([source](https://support.google.com/analytics/answer/7667196)) | **24 months**, fixed for every plan |
 | **Price** | Standard properties free; Analytics 360 paid | **First 1M events free**, then from €499/month billed annually ([pricing](/docs/billing/)) |
-| **Captures visitors who ignore the banner** | ❌ No | ✅ **Yes** |
+| **Captures visitors who ignore the banner** | No | **Yes** |
 
 For side-by-side comparisons with other analytics vendors, see the [comparisons](/docs/compare/): every claim about another vendor there links to its public source.
 
@@ -189,12 +189,12 @@ Once you confirm Sealmetrics data is flowing, you can remove Google Analytics if
 ### Verification Checklist
 
 ```
-☐ Sealmetrics code added to <head>
-☐ Dashboard shows visitor count
-☐ Page views appear in real-time
-☐ Conversion tracking configured (if needed)
-☐ No console errors in browser DevTools
-☐ Privacy policy updated (mention Sealmetrics)
+[ ] Sealmetrics code added to <head>
+[ ] Dashboard shows visitor count
+[ ] Page views appear in real-time
+[ ] Conversion tracking configured (if needed)
+[ ] No console errors in browser DevTools
+[ ] Privacy policy updated (mention Sealmetrics)
 ```
 
 ## Cookieless Analytics Best Practices

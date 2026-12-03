@@ -50,9 +50,9 @@ When a cookie contains a unique identifier that can be linked to an individual�
 
 **Problems**:
 - Must pass three-part test:
-  1. Legitimate interest exists ✅ (understanding website performance)
-  2. Processing is necessary ❓ (are cookies necessary for analytics?)
-  3. Balancing test ❓ (interests vs. rights)
+  1. Legitimate interest exists (understanding website performance)
+  2. Processing is necessary (uncertain) (are cookies necessary for analytics?)
+  3. Balancing test (uncertain) (interests vs. rights)
 - Data protection authorities skeptical of legitimate interest for tracking cookies
 - Right to object must be provided
 - EDPB guidance suggests consent is safer route for most cookies
@@ -152,11 +152,11 @@ When a cookie contains a unique identifier that can be linked to an individual�
 **Question**: Does the controller have a legitimate interest?
 
 **For a minimal analytics tool that still processes personal data** (e.g., a hashed IP or a daily-rotating session pseudonym):
-- ✅ Understanding website performance
-- ✅ Improving user experience
-- ✅ Optimizing content
-- ✅ Technical operations and security
-- ✅ Business planning and development
+- Understanding website performance
+- Improving user experience
+- Optimizing content
+- Technical operations and security
+- Business planning and development
 
 **GDPR Recital 47**: "The processing of personal data for direct marketing purposes may be regarded as carried out for a legitimate interest."
 
@@ -169,9 +169,9 @@ When a cookie contains a unique identifier that can be linked to an individual�
 **Question**: Is processing necessary for that interest?
 
 **For a minimal analytics tool that still processes personal data**:
-- ✅ Cannot understand traffic without measurement
-- ✅ Cookieless approach is far less intrusive than cookie-based tracking
-- ⚠️ Check for less invasive alternatives: a tool that stores no IP and whose session identifier rotates daily and becomes unrecoverable is less intrusive than one that keeps a hashed IP
+- Cannot understand traffic without measurement
+- Cookieless approach is far less intrusive than cookie-based tracking
+- Check for less invasive alternatives: a tool that stores no IP and whose session identifier rotates daily and becomes unrecoverable is less intrusive than one that keeps a hashed IP
 
 **[Article 5(1)(c)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679)**: Data minimization—collect only what is necessary
 
@@ -216,12 +216,12 @@ When a cookie contains a unique identifier that can be linked to an individual�
 
 | Factor | Cookieless Analytics (no IP, no persistent identifier) | Cookie-Based Tracking |
 |--------|----------------------|----------------------|
-| **Personal data processed** | Minimal and pseudonymised (a session identifier that rotates daily) ✅ | Yes (persistent unique identifiers) ❌ |
-| **Article 6 basis needed** | Yes — legitimate interest, with a strong balancing test ✅ | Yes — consent, or a contested legitimate interest claim ❓ |
-| **Legitimate interest assessment** | Required, and short ✅ | Required if relying on 6(1)(f) ⚠️ |
-| **Privacy impact** | Low (no tracking) ✅ | High (persistent tracking) ❌ |
-| **User expectations** | Reasonable ✅ | Negative (tracking) ❌ |
-| **Safeguards** | Built-in (no persistent IDs) ✅ | Requires controls ⚠️ |
+| **Personal data processed** | Minimal and pseudonymised (a session identifier that rotates daily)  | Yes (persistent unique identifiers) No |
+| **Article 6 basis needed** | Yes — legitimate interest, with a strong balancing test  | Yes — consent, or a contested legitimate interest claim  |
+| **Legitimate interest assessment** | Required, and short  | Required if relying on 6(1)(f)  |
+| **Privacy impact** | Low (no tracking)  | High (persistent tracking) No |
+| **User expectations** | Reasonable  | Negative (tracking) No |
+| **Safeguards** | Built-in (no persistent IDs)  | Requires controls  |
 
 **Result**: A minimal, pseudonymised cookieless dataset sits comfortably on legitimate interest. Cookie-based tracking needs a basis too, but legitimate interest is questionable for it — consent is the safer route.
 
@@ -229,17 +229,17 @@ When a cookie contains a unique identifier that can be linked to an individual�
 
 ### Principle 1: Lawfulness, Fairness, Transparency (Article 5(1)(a))
 
-**Lawfulness**: Legitimate interest (Article 6(1)(f)) for the pseudonymised operational data, documented in a short assessment ✅
+**Lawfulness**: Legitimate interest (Article 6(1)(f)) for the pseudonymised operational data, documented in a short assessment 
 
 **Fairness**:
 - Users not deceived
 - No hidden tracking
-- Processing aligns with reasonable expectations ✅
+- Processing aligns with reasonable expectations 
 
 **Transparency**:
 - Privacy policy discloses analytics
 - Clear explanation of what's measured
-- How to exercise rights ✅
+- How to exercise rights 
 
 **Cookieless advantage**: Easier to explain ("we count visitors, we don't track you") vs. complex cookie ecosystems.
 
@@ -248,9 +248,9 @@ When a cookie contains a unique identifier that can be linked to an individual�
 **Requirement**: Data collected for specified, explicit, legitimate purposes; not further processed incompatibly
 
 **Cookieless analytics**:
-- ✅ Clear purpose: Website performance measurement
-- ✅ Limited scope: Traffic statistics for website operator's use
-- ✅ No secondary uses: Not sold, not used for advertising, not shared
+- Clear purpose: Website performance measurement
+- Limited scope: Traffic statistics for website operator's use
+- No secondary uses: Not sold, not used for advertising, not shared
 
 **Compliance**: Purpose limitation naturally satisfied by design.
 
@@ -259,10 +259,10 @@ When a cookie contains a unique identifier that can be linked to an individual�
 **Requirement**: Adequate, relevant, and limited to what is necessary
 
 **Cookieless analytics**:
-- ✅ No persistent user IDs (eliminates unnecessary tracking)
-- ✅ Aggregated metrics (only what's needed for statistics)
-- ✅ No individual profiles (unnecessary for traffic measurement)
-- ✅ Minimal, pseudonymised data (no IP stored, no persistent identifier, no cross-session linking; the session identifier rotates daily)
+- No persistent user IDs (eliminates unnecessary tracking)
+- Aggregated metrics (only what's needed for statistics)
+- No individual profiles (unnecessary for traffic measurement)
+- Minimal, pseudonymised data (no IP stored, no persistent identifier, no cross-session linking; the session identifier rotates daily)
 
 **Gold standard**: Cookieless is **data minimization by design**.
 
@@ -271,9 +271,9 @@ When a cookie contains a unique identifier that can be linked to an individual�
 **Requirement**: Personal data must be accurate and kept up to date
 
 **Cookieless analytics**:
-- ✅ Aggregate statistics (accuracy inherent in counting)
-- ✅ No individual data to be inaccurate
-- ✅ Session-based measurement (no stale profiles)
+- Aggregate statistics (accuracy inherent in counting)
+- No individual data to be inaccurate
+- Session-based measurement (no stale profiles)
 
 **Benefit**: Less risk of inaccuracy when not maintaining user profiles.
 
@@ -282,10 +282,10 @@ When a cookie contains a unique identifier that can be linked to an individual�
 **Requirement**: Kept in identifiable form no longer than necessary
 
 **Cookieless analytics**:
-- ✅ Session-only tracking (no long-term storage of identifiers)
-- ✅ Aggregated data quickly (raw logs not retained long)
-- ✅ Typical retention: 24 months maximum (align with AEPD requirements)
-- ✅ Aggregated reports can be kept indefinitely (non-identifying)
+- Session-only tracking (no long-term storage of identifiers)
+- Aggregated data quickly (raw logs not retained long)
+- Typical retention: 24 months maximum (align with AEPD requirements)
+- Aggregated reports can be kept indefinitely (non-identifying)
 
 **Best practice**: Delete raw server logs after aggregation; retain only statistics.
 
@@ -294,10 +294,10 @@ When a cookie contains a unique identifier that can be linked to an individual�
 **Requirement**: Appropriate security measures
 
 **Cookieless analytics**:
-- ✅ Less data to secure (no long-term user profiles)
-- ✅ Encryption in transit (HTTPS)
-- ✅ Access controls
-- ✅ Secure infrastructure
+- Less data to secure (no long-term user profiles)
+- Encryption in transit (HTTPS)
+- Access controls
+- Secure infrastructure
 
 **Reduced risk**: Less valuable to attackers (no persistent user data to breach).
 
@@ -306,10 +306,10 @@ When a cookie contains a unique identifier that can be linked to an individual�
 **Requirement**: Controller must demonstrate compliance
 
 **Cookieless analytics**:
-- ✅ Document the legitimate interest assessment for the analytics, and separately for any identifier-based tools you also run
-- ✅ Maintain records of processing activities (Article 30)
-- ✅ Privacy policy reflects cookieless approach
-- ✅ Data protection by design (Article 25)
+- Document the legitimate interest assessment for the analytics, and separately for any identifier-based tools you also run
+- Maintain records of processing activities (Article 30)
+- Privacy policy reflects cookieless approach
+- Data protection by design (Article 25)
 
 **Demonstration**: Easier to show compliance when processing is minimal.
 
@@ -391,13 +391,13 @@ When a cookie contains a unique identifier that can be linked to an individual�
 **Key question**: Do cookieless analytics access/store information in terminal equipment?
 
 **If NO cookies or client-side storage, and nothing is read from the device**:
-- ✅ ePrivacy Directive does not apply
-- ✅ No consent required under ePrivacy
+- ePrivacy Directive does not apply
+- No consent required under ePrivacy
 
 **If nothing is stored but the script reads browser properties** (for example, to compute a session hash — as Sealmetrics does):
 - Reading those properties is "access" under Article 5(3), so the provision is engaged
 - The consent exemption then depends on the audience-measurement / strictly-necessary criteria (see [Analytics Cookies Exemption](/docs/compliance/analytics-cookies-exemption/))
-- ✅ On the GDPR side, the session identifier is pseudonymised personal data while it can be re-keyed, and legitimate interest is the usual basis — for Sealmetrics as for tools that keep a hashed IP
+- On the GDPR side, the session identifier is pseudonymised personal data while it can be re-keyed, and legitimate interest is the usual basis — for Sealmetrics as for tools that keep a hashed IP
 
 **If minimal cookies (e.g., session cookie)**:
 - "Strictly necessary" exception may apply (if truly needed for service)
@@ -447,13 +447,13 @@ When a cookie contains a unique identifier that can be linked to an individual�
 **If using Sealmetrics**: the default configuration is designed to meet the criteria above (our self-assessment)
 
 **If using other tools**:
-- ✅ Disable cookies
-- ✅ Disable user ID tracking
-- ✅ Disable cross-site tracking
-- ✅ Enable IP anonymization
-- ✅ Limit data retention (24 months max recommended)
-- ✅ Disable any advertising features
-- ✅ Ensure first-party data only
+- Disable cookies
+- Disable user ID tracking
+- Disable cross-site tracking
+- Enable IP anonymization
+- Limit data retention (24 months max recommended)
+- Disable any advertising features
+- Ensure first-party data only
 
 ### Step 3: Document the Legitimate Interest Assessment
 

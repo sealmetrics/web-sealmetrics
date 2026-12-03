@@ -111,8 +111,8 @@ With the standard tracker, screen resolution and browser languages are read only
 
 ### 8. Geographic Data
 - **Country — primary source: browser timezone.** Every visit's country comes from [`Intl.DateTimeFormat().resolvedOptions().timeZone`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/resolvedOptions), mapped to the country most represented by that [IANA zone](https://www.iana.org/time-zones). No IP lookup involved.
-- ❌ GeoIP country — **not collected**. A stateless GeoLite2 lookup was designed for the Agent Analytics bot detector, but that feature is **not live and cannot be enabled**, so no IP-based country lookup runs on any account.
-- ❌ Region / City — **not collected**.
+- GeoIP country — **not collected**. A stateless GeoLite2 lookup was designed for the Agent Analytics bot detector, but that feature is **not live and cannot be enabled**, so no IP-based country lookup runs on any account.
+- Region / City — **not collected**.
 
 ### 9. Automated-traffic detection signals — not collected
 
@@ -135,53 +135,53 @@ If it ships, it would store aggregate, per-hit **environmental** and **behaviora
 ## What We DO NOT Track
 
 ### No Identifying Data Stored
-❌ IP addresses (checked in flight against a public list of automated-traffic IPs to filter bots, never stored)
-❌ User IDs
-❌ Emails
-❌ Phone numbers
-❌ Names
-❌ Persistent identifiers (the session identifier is re-keyed daily; no cross-day or cross-device linking)
+- IP addresses (checked in flight against a public list of automated-traffic IPs to filter bots, never stored)
+- User IDs
+- Emails
+- Phone numbers
+- Names
+- Persistent identifiers (the session identifier is re-keyed daily; no cross-day or cross-device linking)
 
 ### No Individual-Level Tracking
-❌ User journeys across sessions
-❌ Returning-visitor recognition
-❌ Individual preferences
-❌ Personal browsing behavior
-❌ Any join between a hit and a person's identity
+- User journeys across sessions
+- Returning-visitor recognition
+- Individual preferences
+- Personal browsing behavior
+- Any join between a hit and a person's identity
 
 ### No Cross-Site Tracking
-❌ Third-party cookies  
-❌ Advertising identifiers  
-❌ Cross-domain identification  
-❌ Social media identifiers  
+- Third-party cookies
+- Advertising identifiers
+- Cross-domain identification
+- Social media identifiers
 
 ### No Sensitive Personal Data
-❌ Health  
-❌ Financial  
-❌ Political  
-❌ Religious  
-❌ Demographic profiling  
+- Health
+- Financial
+- Political
+- Religious
+- Demographic profiling
 
 ### No Persistent Device Identifiers
-❌ Persistent device IDs  
-❌ MAC addresses  
-❌ Stored device fingerprints (the in-browser hash is re-keyed daily on the server — see [Session identifier](#6-session-identifier))  
-❌ Advertising IDs  
+- Persistent device IDs
+- MAC addresses
+- Stored device fingerprints (the in-browser hash is re-keyed daily on the server — see [Session identifier](#6-session-identifier))
+- Advertising IDs
 
 ### Nothing stored on the device
-❌ Cookies  
-❌ LocalStorage  
-❌ SessionStorage  
+- Cookies
+- LocalStorage
+- SessionStorage
 
 The tracker does compute a device-characteristics hash in the browser (see [Session identifier](#6-session-identifier)); it is sent with each hit, re-keyed daily on the server and never stored as sent. Hits are sent with `navigator.sendBeacon` (with a `fetch` fallback).
 
 ### No Private Communications or Content
-❌ Email contents  
-❌ Chat messages  
-❌ Form personal data (only event counts)  
-❌ Uploaded files  
-❌ Social media posts  
-❌ Documents  
+- Email contents
+- Chat messages
+- Form personal data (only event counts)
+- Uploaded files
+- Social media posts
+- Documents
 
 ---
 

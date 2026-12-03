@@ -43,22 +43,22 @@ This page analyzes how the Omnibus affects different analytics approaches, who w
 Website operators face a difficult choice:
 
 **Option 1: Require consent for analytics**
-- ❌ Lose the traffic of visitors who reject the banner
-- ❌ Cookie banner costs
-- ❌ Poor user experience
-- ✅ Use full-featured analytics tools
+- Lose the traffic of visitors who reject the banner
+- Cookie banner costs
+- Poor user experience
+- Use full-featured analytics tools
 
 **Option 2: Skip analytics to avoid consent**
-- ✅ No cookie banner needed
-- ✅ Better user experience
-- ❌ Fly blind (no performance data)
-- ❌ Cannot optimize conversion, content, or UX
+- No cookie banner needed
+- Better user experience
+- Fly blind (no performance data)
+- Cannot optimize conversion, content, or UX
 
 **Option 3: Use consentless analytics**
-- ✅ No cookie banner
-- ✅ Complete traffic data
-- ⚠️ Limited features vs. traditional tools
-- ⚠️ Legal uncertainty (until now)
+- No cookie banner
+- Complete traffic data
+- Limited features vs. traditional tools
+- Legal uncertainty (until now)
 
 ## What the Omnibus Changes for Analytics
 
@@ -75,9 +75,9 @@ The European data protection authorities **support** the audience measurement ex
 > "Creating aggregated information about the usage of an online service to measure the audience of such a service, where it is carried out by the controller of that online service solely for its own use"
 
 **No consent required when:**
-1. ✅ Data is **aggregated** (not individual user tracking)
-2. ✅ Processing is by the **controller** (website owner)
-3. ✅ For the controller's **own use only** (not shared/sold)
+1. Data is **aggregated** (not individual user tracking)
+2. Processing is by the **controller** (website owner)
+3. For the controller's **own use only** (not shared/sold)
 
 ### What "Aggregated" Means
 
@@ -141,12 +141,12 @@ The European data protection authorities **support** the audience measurement ex
 - Provider doesn't use your data for their purposes
 
 **Example:**
-- ✅ **Sealmetrics**: First-party, consentless, data not shared = EXEMPT (our self-assessment)
-- ✅ **Self-hosted Matomo**: First-party, your data only = EXEMPT
-- ⚠️ **Google Analytics 4** (configured for no data sharing): Likely exempt if properly configured
-- ❌ **Google Analytics with ads features**: Needs consent (data used for advertising)
-- ❌ **Facebook Pixel**: Needs consent (cross-site tracking, ad targeting)
-- ❌ **Ad network tracking**: Needs consent (third-party profiling)
+- **Sealmetrics**: First-party, consentless, data not shared = EXEMPT (our self-assessment)
+- **Self-hosted Matomo**: First-party, your data only = EXEMPT
+- **Google Analytics 4** (configured for no data sharing): Likely exempt if properly configured
+- **Google Analytics with ads features**: Needs consent (data used for advertising)
+- **Facebook Pixel**: Needs consent (cross-site tracking, ad targeting)
+- **Ad network tracking**: Needs consent (third-party profiling)
 
 ## Winners and Losers
 
@@ -303,17 +303,17 @@ These technologies align perfectly with the "aggregated measurement" exemption.
 
 Sealmetrics is designed precisely for the exemption criteria (our self-assessment, on a text still under negotiation):
 
-**✅ Aggregated measurement:**
+**Aggregated measurement:**
 - No individual user tracking across sessions
 - Privacy-first architecture
 - Minimal, pseudonymised data: nothing stored on the device, no IP, a session identifier that rotates daily and cannot be reconstructed afterwards
 
-**✅ First-party data only:**
+**First-party data only:**
 - Data belongs to the website owner (controller)
 - Sealmetrics acts as processor
 - No cross-site tracking
 
-**✅ For controller's own use:**
+**For controller's own use:**
 - Data not shared with third parties
 - Not sold or monetized by Sealmetrics
 - Used solely for client's audience insights
@@ -365,9 +365,9 @@ Create an inventory:
 4. **Cross-site tracking**: Affiliate networks, attribution tools?
 
 **Classify each tool:**
-- ✅ **Exempt** (first-party, aggregated, own use)
-- ⚠️ **Consent required** (third-party, tracking, profiling)
-- ❓ **Uncertain** (need further analysis)
+- **Exempt** (first-party, aggregated, own use)
+- **Consent required** (third-party, tracking, profiling)
+- **Uncertain** (need further analysis)
 
 ### Evaluate Consentless Alternatives
 
@@ -451,12 +451,12 @@ If you need individual user tracking, cross-device tracking, or behavioral profi
 
 | Analytics Type | Consent Needed? | Article 88a Basis | Browser Signals Impact | Data Quality |
 |---------------|----------------|-------------------|----------------------|--------------|
-| **First-party, aggregated** | ❌ No | 88a(3)(c) exemption | None (exempt) | No consent loss |
-| **First-party, individual tracking** | ⚠️ Depends | 88a(1) or Art 6 | High (if consent basis) | Varies |
-| **Third-party analytics (no sharing)** | ❌ No | 88a(3)(c) if structured properly | None (exempt) | No consent loss |
-| **Third-party with data sharing** | ✅ Yes | 88a(1) consent | High | Consent loss, specific to each site |
-| **Ad networks, retargeting** | ✅ Yes | 88a(1) consent | Very high | Consent loss, specific to each site |
-| **Cross-site tracking** | ✅ Yes | 88a(1) consent | Very high | Consent loss, specific to each site |
+| **First-party, aggregated** | No | 88a(3)(c) exemption | None (exempt) | No consent loss |
+| **First-party, individual tracking** | Depends | 88a(1) or Art 6 | High (if consent basis) | Varies |
+| **Third-party analytics (no sharing)** | No | 88a(3)(c) if structured properly | None (exempt) | No consent loss |
+| **Third-party with data sharing** | Yes | 88a(1) consent | High | Consent loss, specific to each site |
+| **Ad networks, retargeting** | Yes | 88a(1) consent | Very high | Consent loss, specific to each site |
+| **Cross-site tracking** | Yes | 88a(1) consent | Very high | Consent loss, specific to each site |
 
 ## Timeline and Action Items
 

@@ -52,11 +52,11 @@ If all these requirements are met, the Session ID is considered **non-identifyin
 
 Against the conditions above:
 
-- ✔ Used exclusively for audience measurement — no marketing or profiling
-- ✔ No cross-site tracking — the account ID is part of the hash, so the same browser yields different identifiers on different sites
-- ✔ Nothing stored on the device — no cookies, localStorage or sessionStorage
-- ✔ No persistent stored identifier — the stored value changes every day and cannot be linked across days
-- ✔ No personal identification — no IP, user ID or other identifier is stored alongside it
+- Used exclusively for audience measurement — no marketing or profiling
+- No cross-site tracking — the account ID is part of the hash, so the same browser yields different identifiers on different sites
+- Nothing stored on the device — no cookies, localStorage or sessionStorage
+- No persistent stored identifier — the stored value changes every day and cannot be linked across days
+- No personal identification — no IP, user ID or other identifier is stored alongside it
 
 **Fingerprinting condition — stated plainly.** The identifier is computed from device characteristics read in the browser, so Sealmetrics does not claim "no fingerprinting techniques" in absolute terms. What it does claim is that no fingerprint is stored or persists: the hash is never stored as sent, and the stored value is re-keyed daily with a salt that is then destroyed. Reading those browser properties is also an "access" to terminal equipment under Art. 5(3), so the consent exemption rests on the audience-measurement criteria described in [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/), not on nothing being read.
 

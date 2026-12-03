@@ -79,25 +79,25 @@ Sealmetrics never tracks individuals and never correlates hits across sessions o
 ## 5. How the Architecture Maps to Each Regulation
 
 ### GDPR  
-✔ No data that identifies anyone stored  
-✔ No persistent identifiers; the pseudonymised session identifier is unrecoverable after daily rotation  
-✔ Legal basis: legitimate interest (Art. 6(1)(f)); consent not used  
-✔ EU-based processing  
+- No data that identifies anyone stored
+- No persistent identifiers; the pseudonymised session identifier is unrecoverable after daily rotation
+- Legal basis: legitimate interest (Art. 6(1)(f)); consent not used
+- EU-based processing
 
 ### ePrivacy Directive  
-✔ No individual user tracking  
-✔ No cross-session reconstruction  
-✔ Nothing stored on the device; no stored device fingerprint  
-✔ Session identifier computed in the browser from device characteristics and re-keyed on the server with a daily-rotating salt that is destroyed — not linkable across days or across sites (exemption self-assessed against the audience-measurement criteria)  
+- No individual user tracking
+- No cross-session reconstruction
+- Nothing stored on the device; no stored device fingerprint
+- Session identifier computed in the browser from device characteristics and re-keyed on the server with a daily-rotating salt that is destroyed — not linkable across days or across sites (exemption self-assessed against the audience-measurement criteria)
 
 ### CCPA  
-✔ No information that identifies a consumer stored; reports aggregated  
-✔ No user profiling  
-✔ No cross-site tracking  
+- No information that identifies a consumer stored; reports aggregated
+- No user profiling
+- No cross-site tracking
 
 ### PECR  
-✔ No cookies or identifiers stored on the device  
-✔ No persistent technology used  
+- No cookies or identifiers stored on the device
+- No persistent technology used
 
 ---
 

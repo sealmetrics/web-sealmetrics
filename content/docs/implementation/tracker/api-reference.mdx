@@ -386,7 +386,7 @@ SPA navigation listeners (`pushState` / `replaceState` / `popstate`) stay active
 | `0` | Automatic SPA pageviews OFF (manual SPA mode) |
 | any other value | Automatic SPA pageviews ON (defensive default) |
 
-Combine `?auto=0&spa=0` for fully manual control — the pattern to use with Google Tag Manager or per-route [content grouping](/docs/implementation/content-site-structure/content-grouping/). ⚠️ Manual calls are **never de-duplicated**: if you fire pageviews manually on route changes without `spa=0`, each navigation is counted twice.
+Combine `?auto=0&spa=0` for fully manual control — the pattern to use with Google Tag Manager or per-route [content grouping](/docs/implementation/content-site-structure/content-grouping/). Manual calls are **never de-duplicated**: if you fire pageviews manually on route changes without `spa=0`, each navigation is counted twice.
 
 ---
 

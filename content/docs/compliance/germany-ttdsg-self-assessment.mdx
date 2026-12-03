@@ -21,11 +21,11 @@ This self-assessment follows the published legal framework and the guidance of t
 ## Is a consent banner required for Sealmetrics in Germany? [#executive-summary]
 | Category | Status |
 |----------|--------|
-| **§25(1) TDDDG — storage of information on terminal equipment** | ✅ Not triggered — nothing is stored |
-| **§25(1) TDDDG — access to information stored on terminal equipment** | ⚠️ Sealmetrics' position: not triggered — no cookies or storage are read; runtime browser properties are read to compute the session identifier (see Criterion 2) |
-| **GDPR layer (visitor data)** | ✅ No data that identifies anyone; session identifier pseudonymised and unrecoverable after daily rotation; Art. 6(1)(f) legitimate interest |
-| **DSK Orientierungshilfe alignment** | ⚠️ Our reading: consistent on storage; on access, an open question (see Criterion 2) |
-| **Consent banner required** | ⚠️ Our reading: not required — an open question; check with your DPO or counsel (the tracker reads device properties, and the DSK does not extend §25(2) to audience measurement) |
+| **§25(1) TDDDG — storage of information on terminal equipment** | Not triggered — nothing is stored |
+| **§25(1) TDDDG — access to information stored on terminal equipment** | Sealmetrics' position: not triggered — no cookies or storage are read; runtime browser properties are read to compute the session identifier (see Criterion 2) |
+| **GDPR layer (visitor data)** | No data that identifies anyone; session identifier pseudonymised and unrecoverable after daily rotation; Art. 6(1)(f) legitimate interest |
+| **DSK Orientierungshilfe alignment** | Our reading: consistent on storage; on access, an open question (see Criterion 2) |
+| **Consent banner required** | Our reading: not required — an open question; check with your DPO or counsel (the tracker reads device properties, and the DSK does not extend §25(2) to audience measurement) |
 | **Last Assessment Date** | February 2026 |
 
 ---
@@ -55,14 +55,14 @@ The provision is technology-neutral: it covers cookies, localStorage, sessionSto
 
 | Aspect | Sealmetrics Compliance |
 |--------|----------------------|
-| Cookies (first- or third-party) | ✅ None set |
-| localStorage / sessionStorage | ✅ Not used by the tracker |
-| IndexedDB, cache identifiers, ETags | ✅ Not used |
-| Any other write to the terminal | ✅ None |
+| Cookies (first- or third-party) | None set |
+| localStorage / sessionStorage | Not used by the tracker |
+| IndexedDB, cache identifiers, ETags | Not used |
+| Any other write to the terminal | None |
 
 **Evidence:** The Sealmetrics tracker (~1 KB) writes nothing to the browser. Session continuity (~2-hour window) is handled **server-side**, not by placing any marker on the device — from a session identifier the tracker computes and sends with each hit (see Criterion 2). You can verify this yourself: load a page with Sealmetrics installed and inspect DevTools → Application → Cookies/Storage. Nothing appears.
 
-**Assessment:** ✅ The first prohibited act of §25(1) does not occur.
+**Assessment:** The first prohibited act of §25(1) does not occur.
 
 ---
 
@@ -72,9 +72,9 @@ The provision is technology-neutral: it covers cookies, localStorage, sessionSto
 
 | Aspect | Sealmetrics Compliance |
 |--------|----------------------|
-| Reading cookies or storage APIs | ✅ Never — nothing was stored, nothing is read |
+| Reading cookies or storage APIs | Never — nothing was stored, nothing is read |
 | Fingerprinting | The tracker computes, in the browser, a hash of runtime device characteristics — a device fingerprint (see below). No cookies or storage are read to do so |
-| Reading files, contacts, or device identifiers | ✅ Not performed |
+| Reading files, contacts, or device identifiers | Not performed |
 
 **The nuance, stated honestly:** the tracker does evaluate runtime browser parameters via standard JavaScript APIs — the browser timezone (`Intl.DateTimeFormat().resolvedOptions().timeZone`, used for country detection and as a hash input) and, as inputs to the session-identifier hash only, languages, screen resolution, colour depth, dark-mode and reduced-motion preferences, CPU core count and device memory. Whether reading such runtime environment parameters constitutes "access to information stored in the terminal equipment" under §25(1) is a debated question in German commentary. The EDPB's [Guidelines 2/2023](https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-22023-technical-scope-art-53-eprivacy-directive_en) on the technical scope of Art. 5(3) read "access" broadly, and on that reading a script retrieving these properties can count as access; a DPO who follows them may conclude that §25(1) is engaged.
 
@@ -114,14 +114,14 @@ This is the structural difference Sealmetrics claims from consent-managed tools:
 
 | Aspect | Compliance |
 |--------|------------|
-| IP addresses | ✅ Never stored — used ephemerally in memory for anti-bot protection only |
-| User IDs / cross-session identifiers | ✅ None exist |
-| Device fingerprints | ✅ None stored — the in-browser hash is re-keyed daily on the server and never stored as sent |
-| Country detection | ✅ Derived from browser timezone, not IP geolocation |
-| Session handling | ✅ Server-side, short-lived (~2h); the identifier is a pseudonym re-keyed with a daily salt that is destroyed, so it cannot recognize a returning visitor on another day |
-| Retention | ✅ Fixed for every plan: per-hit log 1 day, hourly aggregates 90 days, daily aggregates and conversion events 24 months, then automatic deletion |
+| IP addresses | Never stored — used ephemerally in memory for anti-bot protection only |
+| User IDs / cross-session identifiers | None exist |
+| Device fingerprints | None stored — the in-browser hash is re-keyed daily on the server and never stored as sent |
+| Country detection | Derived from browser timezone, not IP geolocation |
+| Session handling | Server-side, short-lived (~2h); the identifier is a pseudonym re-keyed with a daily salt that is destroyed, so it cannot recognize a returning visitor on another day |
+| Retention | Fixed for every plan: per-hit log 1 day, hourly aggregates 90 days, daily aggregates and conversion events 24 months, then automatic deletion |
 
-**Assessment:** ✅ Stored records contain no data that identifies anyone. The session identifier is pseudonymised data while the daily salt exists (the per-hit log keeps it for 1 day) and is processed under **Article 6(1)(f) GDPR** (legitimate interest in measuring one's own website); once the salt rotates, not even Sealmetrics can reconstruct it. Reports are always aggregated. In practice, rights requests from visitors cannot be matched to a record — see [Data Subject Rights](/docs/compliance/data-subject-rights/).
+**Assessment:** Stored records contain no data that identifies anyone. The session identifier is pseudonymised data while the daily salt exists (the per-hit log keeps it for 1 day) and is processed under **Article 6(1)(f) GDPR** (legitimate interest in measuring one's own website); once the salt rotates, not even Sealmetrics can reconstruct it. Reports are always aggregated. In practice, rights requests from visitors cannot be matched to a record — see [Data Subject Rights](/docs/compliance/data-subject-rights/).
 
 ### Criterion 5: Transient processing of the IP address
 
@@ -129,16 +129,16 @@ During request handling, the visitor's IP address is technically received (as wi
 
 No other use of the IP occurs. A GeoLite2 lookup was designed for the **Agent Analytics** bot detector, but that feature is **not live and cannot be enabled on any account**, so it runs on no site today. See [What We Track](/docs/security-privacy/what-we-track/).
 
-**Assessment:** ✅ Compliant — minimal, transient, security-purposed, never persisted.
+**Assessment:** Meets criterion (self-assessed) — minimal, transient, security-purposed, never persisted.
 
 ### Criterion 6: Data location and transfers
 
 | Aspect | Detail |
 |--------|--------|
-| Processing location of analytics data | ✅ Dublin, Ireland (EU) |
-| Transfers of analytics data outside the EU | ✅ None |
-| US cloud storage of analytics data | ✅ None |
-| Subprocessors | ✅ Visitor analytics data processed exclusively in the EU — see [Subprocessors](/docs/compliance/subprocessors/) |
+| Processing location of analytics data | Dublin, Ireland (EU) |
+| Transfers of analytics data outside the EU | None |
+| US cloud storage of analytics data | None |
+| Subprocessors | Visitor analytics data processed exclusively in the EU — see [Subprocessors](/docs/compliance/subprocessors/) |
 
 German authorities have scrutinized US-linked analytics transfers intensively since *Schrems II*. Sealmetrics' visitor analytics data is hosted and processed only in the EU (Dublin) and is not transferred outside it.
 
@@ -162,7 +162,7 @@ The DSK's guidance for telemedia providers frames the questions a German control
 
 ## Part 4: Configuration Checklist for German Publishers
 
-### Required ✅
+### Required 
 
 - [ ] Standard tracking mode (default configuration)
 - [ ] No custom user IDs enabling cross-session tracking
@@ -184,7 +184,7 @@ berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO). Die Daten werden
 ausschließlich in der EU (Dublin, Irland) verarbeitet.
 ```
 
-### Prohibited ❌
+### Prohibited 
 
 - [ ] Do NOT pass email addresses or other PII as properties
 - [ ] Do NOT combine Sealmetrics data with advertising or profiling tools

@@ -21,9 +21,9 @@ This self-assessment follows CNIL guidelines but **does not constitute CNIL cert
 ## Does Sealmetrics meet the CNIL exemption criteria? [#executive-summary]
 | Category | Status |
 |----------|--------|
-| **5 Permitted Objectives** | ✅ All compliant |
-| **14 Technical Criteria** | ✅ All compliant |
-| **Consent Exemption Eligible** | ✅ Yes |
+| **5 Permitted Objectives** | All compliant |
+| **14 Technical Criteria** | All compliant |
+| **Consent Exemption Eligible** | Yes |
 | **Last Assessment Date** | February 2026 |
 
 ---
@@ -37,9 +37,9 @@ CNIL allows consent exemption **only** when analytics are used for these 5 speci
 
 | Criterion | Sealmetrics Compliance |
 |-----------|----------------------|
-| Traffic and conversion performance | ✅ Yes — page views, entrances and conversions, in aggregate |
-| Page load times or error rates | ❌ Not measured — the tracker collects no timings and no errors |
-| Limited to performance data | ✅ Yes - no behavioral profiling |
+| Traffic and conversion performance | Yes — page views, entrances and conversions, in aggregate |
+| Page load times or error rates | Not measured — the tracker collects no timings and no errors |
+| Limited to performance data | Yes - no behavioral profiling |
 
 **Evidence:** Sealmetrics measures site performance through aggregate traffic and conversion metrics only. It does not collect load timings or technical errors.
 
@@ -50,9 +50,9 @@ CNIL allows consent exemption **only** when analytics are used for these 5 speci
 
 | Criterion | Sealmetrics Compliance |
 |-----------|----------------------|
-| Detects 404 errors | ✅ Yes — error pages appear in the Pages report when they load the pixel |
-| Identifies drop-off between funnel steps | ✅ Yes — aggregate, via the Funnel report |
-| Tracks individual user flows or exit pages | ❌ No — would require per-visitor page sequencing |
+| Detects 404 errors | Yes — error pages appear in the Pages report when they load the pixel |
+| Identifies drop-off between funnel steps | Yes — aggregate, via the Funnel report |
+| Tracks individual user flows or exit pages | No — would require per-visitor page sequencing |
 
 **Evidence:** The Funnel report shows aggregate drop-off between defined steps, and the Pages report surfaces underperforming or erroring URLs. Sealmetrics does **not** reconstruct individual navigation paths or exit pages, because both require following one visitor across page loads — precisely the processing this exemption depends on avoiding.
 
@@ -63,9 +63,9 @@ CNIL allows consent exemption **only** when analytics are used for these 5 speci
 
 | Criterion | Sealmetrics Compliance |
 |-----------|----------------------|
-| Device/browser analysis | ✅ Yes — browser family, OS family, device type |
-| Screen resolution data | ❌ Not reported — read only as an input to the session-identifier hash, never stored |
-| Used only for optimization | ✅ Yes - not for targeting |
+| Device/browser analysis | Yes — browser family, OS family, device type |
+| Screen resolution data | Not reported — read only as an input to the session-identifier hash, never stored |
+| Used only for optimization | Yes - not for targeting |
 
 **Evidence:** Device reports provide aggregated, non-identifying data for UX optimization only.
 
@@ -76,9 +76,9 @@ CNIL allows consent exemption **only** when analytics are used for these 5 speci
 
 | Criterion | Sealmetrics Compliance |
 |-----------|----------------------|
-| Traffic volume metrics | ✅ Yes |
-| Peak usage identification | ✅ Yes |
-| Real-time visitor counts | ❌ No — the Overview shows the time of the last hit received, not a count of active visitors |
+| Traffic volume metrics | Yes |
+| Peak usage identification | Yes |
+| Real-time visitor counts | No — the Overview shows the time of the last hit received, not a count of active visitors |
 
 **Evidence:** Traffic reports by day and by hour enable infrastructure planning.
 
@@ -89,9 +89,9 @@ CNIL allows consent exemption **only** when analytics are used for these 5 speci
 
 | Criterion | Sealmetrics Compliance |
 |-----------|----------------------|
-| Page view tracking | ✅ Yes |
-| Content grouping | ✅ Yes |
-| Aggregated statistics only | ✅ Yes |
+| Page view tracking | Yes |
+| Content grouping | Yes |
+| Aggregated statistics only | Yes |
 
 **Evidence:** Pages report shows aggregated content performance without individual user tracking.
 
@@ -104,9 +104,9 @@ CNIL allows consent exemption **only** when analytics are used for these 5 speci
 
 | Aspect | Compliance |
 |--------|------------|
-| Single-purpose tool | ✅ Sealmetrics is exclusively for analytics |
-| Publisher's own account | ✅ Each client has isolated account |
-| No secondary uses | ✅ No advertising, profiling, or resale |
+| Single-purpose tool | Sealmetrics is exclusively for analytics |
+| Publisher's own account | Each client has isolated account |
+| No secondary uses | No advertising, profiling, or resale |
 
 **Configuration:** Default configuration. No additional setup required.
 
@@ -117,9 +117,9 @@ CNIL allows consent exemption **only** when analytics are used for these 5 speci
 
 | Aspect | Compliance |
 |--------|------------|
-| Aggregated reports | ✅ All reports show aggregated data |
-| No individual user data export | ✅ Cannot export individual sessions |
-| Statistical anonymization | ✅ Data aggregated before display |
+| Aggregated reports | All reports show aggregated data |
+| No individual user data export | Cannot export individual sessions |
+| Statistical anonymization | Data aggregated before display |
 
 **Configuration:** Built into platform architecture. Cannot be disabled.
 
@@ -130,10 +130,10 @@ CNIL allows consent exemption **only** when analytics are used for these 5 speci
 
 | Aspect | Compliance |
 |--------|------------|
-| First-party only | ✅ No third-party cookies (no cookies at all) |
-| Site-isolated identifiers | ✅ Session identifiers incorporate the publisher account into their derivation, so the same browser yields different identifiers on different publishers' sites |
-| No cross-domain identification | ✅ Hits are stored per account and never joined across sites |
-| No unified IDs | ✅ No cross-site user graph, no shared advertising ID |
+| First-party only | No third-party cookies (no cookies at all) |
+| Site-isolated identifiers | Session identifiers incorporate the publisher account into their derivation, so the same browser yields different identifiers on different publishers' sites |
+| No cross-domain identification | Hits are stored per account and never joined across sites |
+| No unified IDs | No cross-site user graph, no shared advertising ID |
 
 **Technical Implementation:**
 ```
@@ -151,9 +151,9 @@ Cross-domain tracking: not performed — data is collected, stored, and reported
 
 | Aspect | Compliance |
 |--------|------------|
-| Isolated data processing | ✅ Analytics data stays in Sealmetrics |
-| No CRM integration for profiling | ✅ No user-level data merge |
-| No external enrichment | ✅ No third-party data added |
+| Isolated data processing | Analytics data stays in Sealmetrics |
+| No CRM integration for profiling | No user-level data merge |
+| No external enrichment | No third-party data added |
 
 **Configuration:** Platform architecture prevents data cross-referencing. The API returns aggregated statistics, plus conversion and microconversion events one row per event, with no session identifier.
 
@@ -164,9 +164,9 @@ Cross-domain tracking: not performed — data is collected, stored, and reported
 
 | Aspect | Compliance |
 |--------|------------|
-| No data sales | ✅ Sealmetrics never sells data |
-| No third-party sharing | ✅ No data shared with external parties |
-| Client owns their data | ✅ Data belongs exclusively to client |
+| No data sales | Sealmetrics never sells data |
+| No third-party sharing | No data shared with external parties |
+| Client owns their data | Data belongs exclusively to client |
 
 **Legal Basis:** [Sealmetrics Privacy Policy](https://sealmetrics.com/privacy) and [DPA](https://sealmetrics.com/dpa) guarantee no third-party data sharing.
 
@@ -177,9 +177,9 @@ Cross-domain tracking: not performed — data is collected, stored, and reported
 
 | Aspect | Compliance |
 |--------|------------|
-| Cookie duration | ✅ **No persistent cookies used** |
-| Session-based identification | ✅ No cookie; the stored session identifier changes every day (daily salt, destroyed on rotation) and cannot link days |
-| No automatic renewal | ✅ N/A - no persistent storage |
+| Cookie duration | **No persistent cookies used** |
+| Session-based identification | No cookie; the stored session identifier changes every day (daily salt, destroyed on rotation) and cannot link days |
+| No automatic renewal | N/A - no persistent storage |
 
 **Technical Implementation:**
 ```
@@ -196,9 +196,9 @@ Maximum lifetime of the stored identifier: 1 day (daily pseudonym); live session
 
 | Aspect | Compliance |
 |--------|------------|
-| Analytics data retention | ✅ 24 months maximum |
-| Automatic deletion | ✅ Data purged after retention period |
-| Raw logs retention | ✅ 1 day only |
+| Analytics data retention | 24 months maximum |
+| Automatic deletion | Data purged after retention period |
+| Raw logs retention | 1 day only |
 
 **Data Retention Schedule:**
 | Data Type | Retention Period |
@@ -216,9 +216,9 @@ Maximum lifetime of the stored identifier: 1 day (daily pseudonym); live session
 
 | Aspect | Compliance |
 |--------|------------|
-| IP storage | ✅ **IP is never persisted in the analytics database** (operational request logs are retained a maximum of 1 day) |
-| Geolocation (default) | ✅ Country derived from browser timezone, not IP |
-| In-memory use | ✅ IP is used in-memory only to check it against blocklists (a public list of automated-traffic IPs and your own exclusions), then discarded. It is never associated with a hit that reaches ClickHouse. (A GeoIP lookup was designed for the Agent Analytics bot detector, but that feature is **not live and cannot be enabled**, so no such lookup runs today.) |
+| IP storage | **IP is never persisted in the analytics database** (operational request logs are retained a maximum of 1 day) |
+| Geolocation (default) | Country derived from browser timezone, not IP |
+| In-memory use | IP is used in-memory only to check it against blocklists (a public list of automated-traffic IPs and your own exclusions), then discarded. It is never associated with a hit that reaches ClickHouse. (A GeoIP lookup was designed for the Agent Analytics bot detector, but that feature is **not live and cannot be enabled**, so no such lookup runs today.) |
 
 **Technical Implementation:**
 ```javascript
@@ -238,9 +238,9 @@ Intl.DateTimeFormat().resolvedOptions().timeZone
 
 | Aspect | Compliance |
 |--------|------------|
-| Location precision | ✅ Country level only |
-| No precise geolocation | ✅ No city/region/postal code |
-| Privacy-preserving method | ✅ Timezone-based detection |
+| Location precision | Country level only |
+| No precise geolocation | No city/region/postal code |
+| Privacy-preserving method | Timezone-based detection |
 
 **Geolocation Data Collected:**
 - Country (derived from timezone)
@@ -254,9 +254,9 @@ Intl.DateTimeFormat().resolvedOptions().timeZone
 
 | Aspect | Compliance |
 |--------|------------|
-| Client data isolation | ✅ Complete separation of datasets |
-| Per-account tracking IDs | ✅ Each account has a unique tracking ID |
-| Independent databases | ✅ Logical separation per account |
+| Client data isolation | Complete separation of datasets |
+| Per-account tracking IDs | Each account has a unique tracking ID |
+| Independent databases | Logical separation per account |
 
 **Architecture:**
 ```
@@ -273,9 +273,9 @@ Account B ──► Isolated dataset B ──► Reports B only
 
 | Aspect | Compliance |
 |--------|------------|
-| Unique tracking IDs | ✅ Each account has unique ID |
-| No shared infrastructure impact | ✅ Client A cannot affect Client B |
-| Independent configuration | ✅ Each account configured separately |
+| Unique tracking IDs | Each account has unique ID |
+| No shared infrastructure impact | Client A cannot affect Client B |
+| Independent configuration | Each account configured separately |
 
 **Implementation:**
 ```html
@@ -290,9 +290,9 @@ Account B ──► Isolated dataset B ──► Reports B only
 
 | Aspect | Compliance |
 |--------|------------|
-| Documentation provided | ✅ Privacy policy template available |
-| Clear information | ✅ Plain language explanation |
-| Purpose explanation | ✅ Audience measurement stated |
+| Documentation provided | Privacy policy template available |
+| Clear information | Plain language explanation |
+| Purpose explanation | Audience measurement stated |
 
 **Recommended Privacy Policy Text:**
 ```
@@ -313,9 +313,9 @@ using your browser's privacy settings or an ad blocker.
 
 | Aspect | Compliance |
 |--------|------------|
-| Opt-out available | ✅ Yes - by blocking the script in the browser, or by the site not loading the tracker for a visitor who objects. Sealmetrics has no built-in opt-out API and does not read DNT or GPC signals |
-| Easy to access | ✅ Standard browser controls |
-| No individual tracking | ✅ No tracking across days or sites to opt out of |
+| Opt-out available | Yes - by blocking the script in the browser, or by the site not loading the tracker for a visitor who objects. Sealmetrics has no built-in opt-out API and does not read DNT or GPC signals |
+| Easy to access | Standard browser controls |
+| No individual tracking | No tracking across days or sites to opt out of |
 
 **Important Context:**
 
@@ -350,9 +350,9 @@ Sealmetrics does **not use localStorage, cookies, or any persistent storage**, a
 
 | Aspect | Compliance |
 |--------|------------|
-| No data monetization | ✅ Sealmetrics never sells data |
-| No model training | ✅ Client data not used for AI/ML |
-| No benchmarking without consent | ✅ No cross-client analysis |
+| No data monetization | Sealmetrics never sells data |
+| No model training | Client data not used for AI/ML |
+| No benchmarking without consent | No cross-client analysis |
 
 **Legal Guarantee:** Our [Terms of Service](https://sealmetrics.com/terms) and [DPA](https://sealmetrics.com/dpa) legally prohibit any reuse of client data.
 
@@ -364,15 +364,15 @@ Sealmetrics does **not use localStorage, cookies, or any persistent storage**, a
 
 | Data Point | Collected | Purpose | Anonymization |
 |------------|-----------|---------|---------------|
-| Page URL | ✅ | Content analysis | Aggregated |
-| Referrer | ✅ | Traffic source | Aggregated |
-| User agent | ✅ | Device analysis | Aggregated |
+| Page URL | Yes | Content analysis | Aggregated |
+| Referrer | Yes | Traffic source | Aggregated |
+| User agent | Yes | Device analysis | Aggregated |
 | Screen resolution, languages | Read, not stored | Session-identifier hash input only | Not stored or reported |
-| Timezone | ✅ | Country detection | Country only |
-| Session ID | ✅ | Visit counting | Hashed in the browser, re-keyed daily on the server; purged after 1 day |
+| Timezone | Yes | Country detection | Country only |
+| Session ID | Yes | Visit counting | Hashed in the browser, re-keyed daily on the server; purged after 1 day |
 | IP address | Read in flight, not stored | Checked against a public list of automated-traffic IPs and your exclusions, then discarded | Not stored |
-| Email/name | ❌ | Not collected | N/A |
-| Precise location | ❌ | Not collected | N/A |
+| Email/name | No | Not collected | N/A |
+| Precise location | No | Not collected | N/A |
 
 ### Data NOT Collected
 
@@ -411,7 +411,7 @@ Sealmetrics explicitly does **not** collect:
 
 To ensure CNIL compliance, verify your Sealmetrics configuration:
 
-### Required Settings ✅
+### Required Settings 
 
 - [ ] Standard tracking mode enabled (not debug mode)
 - [ ] No custom user ID implementation
@@ -424,7 +424,7 @@ To ensure CNIL compliance, verify your Sealmetrics configuration:
 - [ ] Content grouping for aggregated analysis
 - [ ] Conversion tracking without PII
 
-### Prohibited Configurations ❌
+### Prohibited Configurations 
 
 - [ ] Do NOT pass email addresses as properties
 - [ ] Do NOT use custom user IDs for cross-session tracking
@@ -447,15 +447,15 @@ Sealmetrics declares that:
 ### What does this mean for publishers in France?
 
 Publishers using Sealmetrics in France can:
-- ✅ Measure website traffic without a consent banner for their own audience measurement (on this self-assessment)
-- ✅ Track conversions for their own business analysis
-- ✅ Analyze content performance
-- ✅ Monitor technical performance
+- Measure website traffic without a consent banner for their own audience measurement (on this self-assessment)
+- Track conversions for their own business analysis
+- Analyze content performance
+- Monitor technical performance
 
 Publishers **cannot**:
-- ❌ Claim Sealmetrics is "CNIL certified" or "CNIL validated"
-- ❌ Use Sealmetrics data for advertising purposes
-- ❌ Combine Sealmetrics with profiling tools and claim exemption
+- Claim Sealmetrics is "CNIL certified" or "CNIL validated"
+- Use Sealmetrics data for advertising purposes
+- Combine Sealmetrics with profiling tools and claim exemption
 
 ---
 

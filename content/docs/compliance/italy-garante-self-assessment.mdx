@@ -22,9 +22,9 @@ This self-assessment follows the Garante's published guidelines but **does not c
 | Category | Status |
 |----------|--------|
 | **Art. 122 Privacy Code — storage/access on terminal equipment** | Nothing stored; browser properties are read to compute the session identifier — exemption assessed against the Garante's analytics conditions (Part 2) |
-| **Garante 2021 guidelines — analytics conditions** | ✅ Met (and exceeded — no cookie is used at all) |
-| **No US transfers (post-GA decisions of 2022)** | ✅ EU-only processing (Dublin, Ireland) |
-| **Consent banner required for analytics** | ✅ No |
+| **Garante 2021 guidelines — analytics conditions** | Met (and exceeded — no cookie is used at all) |
+| **No US transfers (post-GA decisions of 2022)** | EU-only processing (Dublin, Ireland) |
+| **Consent banner required for analytics** | No |
 | **Last Assessment Date** | February 2026 |
 
 ---
@@ -47,9 +47,9 @@ Sealmetrics addresses all three pillars structurally: it uses no cookies or term
 
 | Aspect | Sealmetrics Compliance |
 |--------|----------------------|
-| Cookies (technical, analytics, or profiling) | ✅ None set |
-| localStorage / sessionStorage | ✅ Not used |
-| Other terminal storage (IndexedDB, cache tricks) | ✅ Not used |
+| Cookies (technical, analytics, or profiling) | None set |
+| localStorage / sessionStorage | Not used |
+| Other terminal storage (IndexedDB, cache tricks) | Not used |
 
 **Evidence:** The tracker writes nothing to the browser. Session continuity (~2-hour window) is handled server-side, from a session identifier sent with each hit (see Criterion 2). Verifiable in browser DevTools on any page running Sealmetrics.
 
@@ -61,7 +61,7 @@ The 2021 guidelines explicitly extend to "other tracking tools", including **fin
 |--------|----------------------|
 | Reading terminal information | Performed — the tracker reads standard browser properties (user agent, timezone, languages, screen resolution, colour depth, dark-mode and reduced-motion preferences, CPU core count, device memory) to compute a session hash in the browser |
 | Device fingerprinting | That in-browser hash is a device fingerprint. It is never written to the device and never stored as sent: the server re-keys it with a daily salt that is destroyed on rotation, so the stored identifier changes every day |
-| Cross-session recognition of any kind | ✅ Not possible across days — nothing stored can link the same device from one day to the next, not even for Sealmetrics |
+| Cross-session recognition of any kind | Not possible across days — nothing stored can link the same device from one day to the next, not even for Sealmetrics |
 
 **Assessment:** Article 122 is engaged by the reading of browser properties, so Sealmetrics does not claim that no act under Article 122 occurs. Its self-assessed consent exemption rests on the Garante's analytics conditions in Part 2 — aggregate statistics only, minimized identifying power, no combination with other processing — applied to this non-persistent, site-scoped identifier. See [What We Track](/docs/security-privacy/what-we-track/#6-session-identifier) for how the identifier is built.
 
@@ -77,9 +77,9 @@ The guidelines allow analytics cookies to be treated like technical cookies (con
 
 | Aspect | Compliance |
 |--------|------------|
-| Reports show aggregated data only | ✅ Yes |
-| No individual user journeys across sessions | ✅ Not possible — no cross-session identifier |
-| No unique-visitor or user-level metrics | ✅ Deliberately excluded (no unique visitors, no session duration) |
+| Reports show aggregated data only | Yes |
+| No individual user journeys across sessions | Not possible — no cross-session identifier |
+| No unique-visitor or user-level metrics | Deliberately excluded (no unique visitors, no session duration) |
 
 ### Criterion 4: Minimized identifying power (IP masking)
 
@@ -87,9 +87,9 @@ The guidelines allow analytics cookies to be treated like technical cookies (con
 
 | Aspect | Compliance |
 |--------|------------|
-| IP masking | ✅ Exceeded — the IP is **never stored in the analytics database** (transient server-side use for anti-bot protection) |
-| Geolocation method | ✅ Country from browser timezone, not IP; country-level only, no city/region |
-| Identifiers in stored data | ✅ No user ID, device ID or persistent fingerprint — only a daily-re-keyed session pseudonym, purged from the per-hit log after 1 day |
+| IP masking | Exceeded — the IP is **never stored in the analytics database** (transient server-side use for anti-bot protection) |
+| Geolocation method | Country from browser timezone, not IP; country-level only, no city/region |
+| Identifiers in stored data | No user ID, device ID or persistent fingerprint — only a daily-re-keyed session pseudonym, purged from the per-hit log after 1 day |
 
 **Note:** the Garante's masking condition presupposes a tool that stores IP-derived data. Sealmetrics goes beyond the condition: there is nothing to mask because no IP or IP-derived identifier is persisted in the analytics database.
 
@@ -99,9 +99,9 @@ The guidelines allow analytics cookies to be treated like technical cookies (con
 
 | Aspect | Compliance |
 |--------|------------|
-| Cross-referencing with CRM or advertising data | ✅ Not possible — no user-level key exists to join on |
-| Data enrichment from third parties | ✅ None |
-| Cross-site combination by the provider | ✅ None — each account's data is isolated |
+| Cross-referencing with CRM or advertising data | Not possible — no user-level key exists to join on |
+| Data enrichment from third parties | None |
+| Cross-site combination by the provider | None — each account's data is isolated |
 
 ### Criterion 6: No transmission to third parties
 
@@ -109,9 +109,9 @@ The guidelines allow analytics cookies to be treated like technical cookies (con
 
 | Aspect | Compliance |
 |--------|------------|
-| Data sales or sharing | ✅ Never — contractually excluded by the [DPA](https://sealmetrics.com/dpa) |
-| Advertising network integrations | ✅ None exist in the product |
-| Provider reuse of client data | ✅ Prohibited by the [Terms of Service](https://sealmetrics.com/terms) |
+| Data sales or sharing | Never — contractually excluded by the [DPA](https://sealmetrics.com/dpa) |
+| Advertising network integrations | None exist in the product |
+| Provider reuse of client data | Prohibited by the [Terms of Service](https://sealmetrics.com/terms) |
 
 ### Criterion 7: Per-publisher independence
 
@@ -119,9 +119,9 @@ The guidelines allow analytics cookies to be treated like technical cookies (con
 
 | Aspect | Compliance |
 |--------|------------|
-| Account isolation | ✅ Each customer's dataset is fully isolated |
-| Shared identifiers across sites | ✅ None — the site's account ID is part of the session hash, so the same browser yields a different identifier on each site |
-| Cross-account analysis | ✅ Not performed |
+| Account isolation | Each customer's dataset is fully isolated |
+| Shared identifiers across sites | None — the site's account ID is part of the session hash, so the same browser yields a different identifier on each site |
+| Cross-account analysis | Not performed |
 
 ---
 
@@ -133,12 +133,12 @@ In June 2022 the Garante ruled (Caffeina Media decision, and subsequent cases) t
 
 | Aspect | Sealmetrics Compliance |
 |--------|----------------------|
-| Analytics data processing location | ✅ Dublin, Ireland (EU) exclusively |
-| Transfers of analytics data outside the EU | ✅ None — no SCCs or adequacy mechanisms needed because no transfer occurs |
-| US-hosted subprocessing of analytics data | ✅ None — see [Subprocessors](/docs/compliance/subprocessors/) |
-| Data that could be transferred | ✅ Even hypothetically minimal — stored records contain no data that identifies anyone |
+| Analytics data processing location | Dublin, Ireland (EU) exclusively |
+| Transfers of analytics data outside the EU | None — no SCCs or adequacy mechanisms needed because no transfer occurs |
+| US-hosted subprocessing of analytics data | None — see [Subprocessors](/docs/compliance/subprocessors/) |
+| Data that could be transferred | Even hypothetically minimal — stored records contain no data that identifies anyone |
 
-**Assessment:** ✅ The transfer problem that ended Google Analytics' compliant use in Italy does not arise for Sealmetrics.
+**Assessment:** The transfer problem that ended Google Analytics' compliant use in Italy does not arise for Sealmetrics.
 
 ---
 
@@ -150,9 +150,9 @@ In June 2022 the Garante ruled (Caffeina Media decision, and subsequent cases) t
 
 | Aspect | Compliance |
 |--------|------------|
-| Privacy policy template provided | ✅ Yes (below) |
-| Cookie banner required for Sealmetrics | ✅ No (self-assessed) — no cookies are used; the session identifier is assessed against the Garante's analytics conditions in Part 2 |
-| Cookie policy entry | ✅ Sealmetrics can be truthfully listed as "no cookies used" |
+| Privacy policy template provided | Yes (below) |
+| Cookie banner required for Sealmetrics | No (self-assessed) — no cookies are used; the session identifier is assessed against the Garante's analytics conditions in Part 2 |
+| Cookie policy entry | Sealmetrics can be truthfully listed as "no cookies used" |
 
 **Recommended Privacy Policy Text (Italian):**
 ```
@@ -170,14 +170,14 @@ esclusivamente nell'Unione Europea (Dublino, Irlanda).
 
 ## Part 5: Configuration Checklist for Italian Publishers
 
-### Required ✅
+### Required 
 
 - [ ] Standard tracking mode (default configuration)
 - [ ] No custom user IDs enabling cross-session tracking
 - [ ] No PII in custom event properties
 - [ ] Privacy policy (informativa) updated to mention Sealmetrics
 
-### Prohibited ❌
+### Prohibited 
 
 - [ ] Do NOT pass email addresses or other PII as properties
 - [ ] Do NOT combine Sealmetrics data with profiling or advertising tools and claim the analytics treatment
