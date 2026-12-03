@@ -1,0 +1,131 @@
+---
+title: LENS AI Overview
+description: The natural-language assistant for your analytics data — ask questions, build reports. Automated detection rules are on the roadmap.
+heading: "LENS AI"
+---
+
+LENS is Sealmetrics' AI layer. Today it does two things: it lets you **ask questions about your data in natural language**, and it turns those answers into **reports** you can schedule and share.
+
+:::caution[Automated detection rules are not live yet]
+
+The rule-based detection library described on these pages is **built but not active**. No detection rule currently runs on customer accounts, and no automated anomaly alert is generated. The catalog below documents the planned library and the categories it is organised into; treat it as roadmap, not as shipped behaviour. What is live today is LENS chat and LENS reports.
+
+:::
+
+## What is LENS?
+
+LENS (Learning Engine for Notifications & Signals) puts a large language model on top of your full-resolution data so you can:
+
+- **Understand your data faster** — ask questions in natural language and get answers grounded in your own numbers
+- **Build and share reports** — turn any answer into a report, on demand or on a schedule
+- **(Planned) Detect problems automatically** — rule-based detection of traffic drops, conversion changes and tracking breaks is built but not yet active on accounts
+
+## Key Components
+
+### Insight Detection
+
+LENS has a rule library for automated insight detection. **No rule is active today** — the library is documented here because it defines the categories and signals we will ship, and because the API surface already reflects them.
+
+The planned rules are organized into **11 categories**, which will be available on every plan:
+
+| Category | What it covers |
+|----------|----------------|
+| Critical Alerts | Issues requiring immediate attention |
+| Business Monitoring | General business health tracking |
+| Risk Management | Structural business risks (e.g. source concentration) |
+| Autopilot Checks | Automated monitoring and tracking-health tasks |
+| Instant Wins | Immediate value from day 1 |
+| Forecasting & Prediction | AI-powered predictions |
+| Growth & Revenue Upside | Direct growth opportunities |
+| E-commerce Performance | Product & catalog insights |
+| User Experience & Funnel | UX frictions & behavior |
+| Multi-site & Portfolio | Multi-web management |
+| Reporting | Executive summaries |
+
+LENS produces five types of insight: **anomaly**, **opportunity**, **trend**, **alert**, and **health** (tracking/system status).
+
+[Learn more about anomaly detection →](/docs/lens/anomaly-detection/)
+
+### AI Assistant
+
+Ask LENS questions about your data in natural language:
+
+- *"Why did conversions drop last week?"*
+- *"Which campaigns are performing best this month?"*
+- *"Compare traffic from Google vs Facebook"*
+
+The assistant supports two provider modes: **[Seal AI Private](/docs/billing/seal-ai-private/)** (the managed EU platform LLM, no key required — usage counts against your org's monthly 5M-token quota plus any purchased packs) and **bring-your-own-key (BYOK)** with Anthropic (`claude-haiku-5-5` / `claude-sonnet-5-5` / `claude-opus-5-5`), OpenAI (`gpt-4o-mini` / `gpt-4o`), DeepSeek (`deepseek-chat`), or Google Gemini (`gemini-2.5-flash` / `gemini-2.5-pro`). BYOK has no quota — you pay your provider directly. LENS picks the appropriate model automatically based on task complexity.
+
+[Learn more about the AI assistant →](/docs/lens/ai-assistant/)
+
+### Insight Delivery
+
+Receive proactive insights automatically, with no manual setup required:
+
+- **In-app insights** (planned) - Once detection ships, new insights will appear in the LENS dashboard as they are detected
+- **Email summaries** - Key metrics, trends, and recommendations delivered to your inbox
+
+Email is currently the only delivery channel for LENS notifications.
+
+## Availability by Plan
+
+LENS AI (chat + insights) is included in every paid plan — **Growth, Scale, and Enterprise** — and all LENS insight categories are available on every tier. Plans differ in how the AI is powered:
+
+| Plan | BYOK (your own key) | [Seal AI Private](/docs/billing/seal-ai-private/) (managed, EU) |
+|------|---------------------|------------------------------------------------------------|
+| Free | — | Not available |
+| Growth | Yes, unmetered | Available as a paid add-on |
+| Scale | Yes, unmetered | **Included** (5M tokens/month) |
+| Enterprise | Yes, unmetered | **Included** (5M tokens/month) |
+
+**BYOK is free from Sealmetrics** — no add-on fee, no per-plan cap on questions, no token quota. You pay only your own LLM provider for what you use. The [Seal AI Private](/docs/billing/seal-ai-private/) pricing applies only if you opt for the managed EU provider instead of your own key; its usage draws from the monthly token quota (plus optional non-expiring packs).
+
+## Getting Started
+
+<div style={{
+  display: 'grid',
+  gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
+  gap: '1rem',
+  marginTop: '1rem'
+}}>
+  <a href="/docs/lens/getting-started/" style={{
+    display: 'block',
+    border: '2px solid #00825C',
+    borderRadius: '8px',
+    padding: '1.5rem',
+    textDecoration: 'none',
+    color: 'inherit',
+    background: 'linear-gradient(135deg, rgba(0,130,92,0.05) 0%, rgba(0,130,92,0.02) 100%)'
+  }}>
+    <strong style={{ color: '#00825C' }}>Quick Start</strong>
+    <p style={{ margin: '0.5rem 0 0', fontSize: '0.9rem' }}>
+      Set up LENS and get your first insights in 5 minutes.
+    </p>
+  </a>
+  <a href="/docs/lens/anomaly-detection/" style={{
+    display: 'block',
+    border: '1px solid #e0e0e0',
+    borderRadius: '8px',
+    padding: '1.5rem',
+    textDecoration: 'none',
+    color: 'inherit'
+  }}>
+    <strong style={{ color: '#00825C' }}>Anomaly Detection</strong>
+    <p style={{ margin: '0.5rem 0 0', fontSize: '0.9rem' }}>
+      Learn how LENS detects and alerts on data anomalies.
+    </p>
+  </a>
+  <a href="/docs/lens/ai-assistant/" style={{
+    display: 'block',
+    border: '1px solid #e0e0e0',
+    borderRadius: '8px',
+    padding: '1.5rem',
+    textDecoration: 'none',
+    color: 'inherit'
+  }}>
+    <strong style={{ color: '#00825C' }}>AI Assistant</strong>
+    <p style={{ margin: '0.5rem 0 0', fontSize: '0.9rem' }}>
+      Ask questions and get instant answers about your data.
+    </p>
+  </a>
+</div>

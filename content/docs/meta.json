@@ -1,4 +1,26 @@
 {
   "title": "Docs",
-  "pages": ["index", "implementation", "api"]
+  "pages": [
+    "index",
+    "intro",
+    "getting-started",
+    "implementation",
+    "integrations",
+    "reports",
+    "lens",
+    "web-analytics-prompts",
+    "platform",
+    "api",
+    "guides",
+    "ga4-migration",
+    "compare",
+    "use-cases",
+    "security-privacy",
+    "compliance",
+    "billing",
+    "troubleshooting",
+    "faq",
+    "ai-usage",
+    "changelog"
+  ]
 }

@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "tracker-not-working",
+    "sealmetrics-is-not-defined",
+    "gtm-consent-mode-blocking",
+    "csp-errors-domains-to-allow",
+    "duplicate-pageviews",
+    "dates-timezone-mismatch",
+    "unauthorized-domain",
+    "data-delay",
+    "conversions-not-appearing",
+    "lower-numbers-than-other-tools",
+    "test-traffic-blocked-as-bot",
+    "erp-crm-database-discrepancy"
+  ],
+  "title": "Troubleshooting"
+}

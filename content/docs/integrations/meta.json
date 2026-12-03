@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "agentic-package",
+    "cms",
+    "ecommerce",
+    "extensions",
+    "frameworks",
+    "google-tag-manager",
+    "google-tag-manager-advanced",
+    "website-builders",
+    "mcp-server",
+    "tag-management",
+    "microsoft-copilot",
+    "bigquery"
+  ],
+  "title": "Integrations"
+}

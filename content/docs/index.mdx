@@ -1,50 +1,45 @@
 ---
-title: "Sealmetrics Docs: Consentless Analytics Platform"
-description: "Documentation for Sealmetrics — consentless analytics that measures traffic without cookies and, by its own assessment, without consent banners, storing nothing that identifies anyone, designed for GDPR."
+title: "Sealmetrics Docs — Consentless Web Analytics"
+description: "Official documentation for Sealmetrics, the consentless web analytics platform that measures traffic without cookies and, by its own assessment, without consent banners, storing nothing that identifies anyone."
 heading: "Sealmetrics Documentation"
-sidebar_label: Introduction
 ---
 
-This documentation covers everything you need to run **Sealmetrics**, the consentless web analytics platform that measures your traffic without cookies, persistent identifiers, or (by our self-assessment) consent banners. It spans getting started, tracker implementation, reports, the API reference, and legal compliance — so you can install tracking, measure conversions, and check how Sealmetrics fits GDPR.
+**Sealmetrics** is a consentless web analytics platform that measures your traffic without cookies or consent banners — designed for GDPR and ePrivacy and self-assessed against the CNIL and AEPD criteria for consent-exempt audience measurement. That is our self-assessment, not a certification, and in Germany the consent question is open — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/).
 
-## Explore the Docs
+These docs cover everything you need to implement, operate, and build on top of Sealmetrics: tracker installation, the HTTP and JavaScript APIs, every built-in report, compliance posture, and CMS/framework integrations.
+
+## Choose your path
 
 <DocCards>
-  <DocCard href="https://docs.sealmetrics.com/getting-started" title="Getting Started">Learn the basics of Sealmetrics, including installation, setup, and key privacy principles behind consentless analytics.</DocCard>
-  <DocCard href="https://docs.sealmetrics.com/implementation" title="Implementation">Step-by-step implementation guide for integrating Sealmetrics into your website or app with just one script tag.</DocCard>
-  <DocCard href="https://docs.sealmetrics.com/reports" title="Reports">Explore detailed reports for traffic acquisition, funnels, ROAS, and key metric definitions.</DocCard>
-  <DocCard href="https://docs.sealmetrics.com/api" title="API Reference">Complete API documentation for developers — including endpoints, authentication, and data retrieval examples.</DocCard>
-  <DocCard href="https://docs.sealmetrics.com/compliance" title="Legal & Compliance">Learn how Sealmetrics is designed to comply with the GDPR, CNIL guidance and ePrivacy (self-assessed, not certified), without cookies and without storing anything that identifies anyone.</DocCard>
-  <DocCard href="https://docs.sealmetrics.com/guides" title="Guides">Step-by-step tutorials and comprehensive guides on cookieless analytics, GDPR compliance, and implementation best practices.</DocCard>
+  <DocCard href="/docs/getting-started/quick-start/" title="Install the pixel">Add the tracker to your site and verify your first event in under 5 minutes — no cookies, and no consent banner for Sealmetrics itself (self-assessed; Germany is an open question).</DocCard>
+  <DocCard href="/docs/api/quick-start/" title="Explore the API">Generate a token, find your Site ID, and pull traffic data via REST — your first API call in three steps.</DocCard>
+  <DocCard href="/docs/compliance/" title="Compliance for your DPO">Regulator-by-regulator self-assessments — GDPR, ePrivacy, CNIL, UK PECR — plus subprocessors and data subject rights.</DocCard>
 </DocCards>
 
----
+## Reports at a glance
 
-## What is Sealmetrics?
+Every report shares one definition layer — the same entrances, conversions, and revenue whether you read them in the dashboard, the API, or a raw export.
 
-Sealmetrics is a **consentless web analytics platform** that measures your traffic without cookies, persistent identifiers, or (by our self-assessment) consent banners. Traditional analytics tools like Google Analytics do not record the visitors who reject or ignore the cookie banner, and how much that costs is specific to each site. In the [Incapto case](https://sealmetrics.com/case-studies/incapto/) — one Shopify store using Consent Mode, both tools on the same site and the same days (14 June–31 July 2026) — GA4 did not record 29% of real visits and 45% of pageviews, while Sealmetrics recorded 95.7% of the store's real online orders. That is one store, not a benchmark: measure your own gap side by side. Sealmetrics does not ask for consent for its own analytics, so that loss does not apply. That is our self-assessment, not a certification; in Germany it is an open question, because the DSK does not extend §25(2) TDDDG to audience measurement and the tracker reads device properties via JavaScript, which may count as "access" under §25(1) — see [Germany](https://docs.sealmetrics.com/compliance/germany-ttdsg-self-assessment).
+<DocCards>
+  <DocCard href="/docs/reports/overview/" title="Sealmetrics Dashboard">Overview of visits, page views, conversions, and micro-conversions — your central analytics hub.</DocCard>
+  <DocCard href="/docs/reports/sources/" title="Traffic Source Analysis">Analyze acquisition channels, sources, campaigns, and referrers — with conversions and revenue per row.</DocCard>
+  <DocCard href="/docs/reports/evolution/" title="Evolution Report">Track entrances, conversions, and revenue over time and spot trends across periods.</DocCard>
+  <DocCard href="/docs/reports/funnel/" title="Sales Funnel Report">Visualize user behavior through funnel stages — from micro-conversions to completed sales.</DocCard>
+  <DocCard href="/docs/reports/definitions/" title="Definitions">Learn the meaning of all key Sealmetrics metrics — entrances, conversions, revenue, and advanced KPIs.</DocCard>
+</DocCards>
 
-**How it works:** Sealmetrics records [a small set of non-identifying fields](https://docs.sealmetrics.com/security-privacy/what-we-track) per hit and groups hits into sessions with an ephemeral identifier that is re-keyed every day and, once rotated, cannot be reconstructed — not even by Sealmetrics ([how it works](https://docs.sealmetrics.com/security-privacy/how-consentless-works)). No IP addresses are retained, no cookies are set, nothing is stored on the visitor's device, and no persistent or stored fingerprint exists — nothing stored can link a device across days. During the day that identifier is pseudonymised data processed under legitimate interest (GDPR Art. 6(1)(f)), with the per-hit log purged after one day; reports are always aggregated. Sealmetrics has self-assessed against the audience-measurement criteria published by [CNIL](https://docs.sealmetrics.com/compliance/cnil-self-assessment) ([sheet n°16](https://www.cnil.fr/en/sheet-ndeg16-use-analytics-your-websites-and-applications)) and [AEPD](https://www.aepd.es/guias/guia-cookies-analiticas-externas.pdf); no supervisory authority certifies analytics tools.
+## Why Sealmetrics
 
-**Key capabilities:**
-- **No consent-driven data loss** — visits are measured without a consent banner (self-assessed; Germany: open question)
-- **Conversion and revenue tracking** — attribute sales to campaigns via UTM parameters
-- **Funnel analysis** — visualize user progression through conversion steps
-- **Real-time dashboards** — daily aggregates that update continuously
-- **1.1 KB tracker script** — [measured](https://docs.sealmetrics.com/guides/tracker-performance-report), gzipped
-- **EU data residency** — analytics data is hosted and processed only in the EU (Dublin)
+- **Privacy by architecture** — no cookies, no consent banner for its own analytics (self-assessed; Germany: open question), and we measure all the traffic you lose today to the cookie banner.
+- **Legitimate interest by design** — checked criterion by criterion in our public [regulator self-assessments](/docs/compliance/).
+- **Unified metrics** — dashboard, ROAS, funnels, attribution, and raw exports share one definition layer.
+- **24-month retention** without consent, within GDPR bounds.
 
-Sealmetrics is used by eCommerce brands, SaaS companies, and hospitality businesses across Europe that need accurate traffic data with less legal exposure than consent-based tools. See the [full comparison with GA4](https://docs.sealmetrics.com/faq/ga4-vs-sealmetrics) or [Plausible](https://docs.sealmetrics.com/blog/sealmetrics-vs-plausible).
+> Sealmetrics gives you actionable insights — without cookies and (by our self-assessment) without a consent banner, measuring all the traffic you lose today to the cookie banner.
 
----
+## Keep exploring
 
-*Ready to see what your consent banner is hiding? [Open your free account](https://my.sealmetrics.com/register) — your first 1M events are free — or [visit sealmetrics.com](https://sealmetrics.com) to learn more.*
-
-:::note[In short]
-
-- Sealmetrics measures traffic without cookies, persistent identifiers or (by our self-assessment; Germany: open question) consent banners, so banner rejection does not remove visits; consent-based tools miss the visitors who reject the banner, by an amount specific to each site — measure it side by side.
-- Nothing is stored on the device and no data that identifies anyone is kept: the session identifier rotates daily and cannot be reconstructed afterwards, and reports are aggregated; the compliance pages are self-assessments — no supervisory authority certifies analytics tools.
-- The tracker script is 1.1 KB and analytics data is hosted and processed only in the EU (Dublin).
-
-:::
-
+- **[Implementation guide →](/docs/implementation/)** — tracking methods, e-commerce, and framework-specific recipes.
+- **[Guides →](/docs/guides/)** — long-form playbooks: cookieless analytics, GA4 migration, UTM governance.
+- **[Troubleshooting →](/docs/troubleshooting/)** — fix missing conversions, CSP errors, data delays, and timezone mismatches.
+- **[Changelog →](/docs/changelog/)** — what shipped, when.

@@ -1,0 +1,11 @@
+{
+  "pages": [
+    "pixel-builder",
+    "content-grouping",
+    "custom-dimensions",
+    "channel-grouping",
+    "utm-mapping",
+    "ip-exclusions"
+  ],
+  "title": "Tracking"
+}

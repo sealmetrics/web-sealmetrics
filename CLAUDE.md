@@ -57,6 +57,23 @@ Ported from the Sites redesign. **v3 tokens still exist in `globals.css` and mus
 - **Green and amber survive as data semantics only** — positive delta, warning — never as emphasis or CTA. **Red alert** `#B5423B` for negative data. **Blue quote** `#2E5C8A` for pull-quote left border
 - **Case studies are named, not anonymized.** Palladium Hotel Group (Toni Andújar), Dreamplace Hotels and Incapto (Rosa Tomàs, approved 2 Sep 2026) are approved by name with their published figures. Do not re-anonymize them and do not introduce a new client name that is not already approved
 
+## Docs (`/docs/`, content in `content/docs`)
+
+- The documentation lives at `sealmetrics.com/docs/`, moved from docs.sealmetrics.com (Docusaurus). **Fumadocs is the engine only** (`source.config.ts`, `src/lib/docs/source.ts`): it compiles the MDX, builds the tree and the table of contents. The layout is ours, on v5 tokens: `src/app/(en)/docs/[[...slug]]/page.tsx` and `src/components/docs`
+- Pages are MDX in `content/docs/<path>.mdx`; the URL is `/docs/<path>/`, **always lowercase**. Folder order and names live in `meta.json`, never in the page
+- Frontmatter: `title` (the `<title>`), `description`, optional `heading` (the visible H1 when it differs from the title) and `sidebar_label`. **No `# H1` in the body**: the layout renders it, and a second one fails `multiple-h1`
+- Docusaurus syntax that still works: admonitions `:::note[Title]` with blank lines around the fences, `<ApiMethod>`, `<Card>`/`<CardGrid>`, `<QuickAnswer>`, `<BarChart>`/`<Timeline>`. Custom heading ids are `## Title [#id]`
+- Search is Pagefind, built in `postbuild` from the exported docs HTML (what sits inside `data-pagefind-body`); nothing to maintain per page
+- English only. No closing CTA block on docs pages (Rafa, 3 Dec 2026): the site footer carries it
+- Every content rule in this file and in the brain applies to docs as to any other page; the build checks docs like the rest
+
+### Docs migration team rules (temporary, removed when the migration merges)
+
+- Integration branch `docs-migration`. Each agent owns the folders in its brief and nothing else; `source.config.ts`, `src/components/docs`, the docs page, every `meta.json`, `package.json`, `CLAUDE.md` and `.seo-lastmod.json` are the orchestrator's. If you need a change there, ask for it
+- Never commit `.seo-lastmod.json`, the `public/og` images or the image manifests that a local build rewrites: restore them with `git checkout --` before committing
+- Content fixes are minimal and logged: change only what a rule requires, and record it (file, before, after, rule) in the change log your brief names. URLs never change
+- Until the content agents finish, `npm run build` fails on docs content (`seo-audit`). Judge your work by the violations on your own routes: `node scripts/seo-audit.mjs --json`
+
 ## Content rules — DO NOT include
 
 - **Two content rules are enforced by the build**, the only ones that judge words rather than structure. Both were added after the same false claim shipped in two generated posts two days apart:

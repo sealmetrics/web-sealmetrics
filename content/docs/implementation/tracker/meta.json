@@ -1,1 +1,13 @@
-{ "title": "Tracker", "pages": ["installation"] }
+{
+  "pages": [
+    "step-by-step-guide",
+    "installation",
+    "conversions",
+    "first-party",
+    "microconversions",
+    "spa-support",
+    "api-reference",
+    "migration-from-v1"
+  ],
+  "title": "Tracker"
+}

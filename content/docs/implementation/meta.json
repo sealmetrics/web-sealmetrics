@@ -1,1 +1,11 @@
-{ "title": "Implementation", "pages": ["tracker"] }
+{
+  "pages": [
+    "tracker",
+    "custom-properties",
+    "defer-attribute-pixel-script",
+    "content-site-structure",
+    "ecommerce-conversion-tracking",
+    "tracking-methods"
+  ],
+  "title": "Implementation"
+}

@@ -1,0 +1,21 @@
+{
+  "pages": [
+    "01-revenue-leak",
+    "02-conversion-optimization",
+    "03-traffic-quality",
+    "04-attribution-channels",
+    "05-geography",
+    "06-spend-efficiency",
+    "07-alerts-monitoring",
+    "08-executive-reporting",
+    "09-hotels",
+    "10-ecommerce",
+    "11-product-properties",
+    "12-forecasting",
+    "13-google-ads",
+    "14-meta-ads",
+    "15-search-console",
+    "16-cross-platform"
+  ],
+  "title": "Web Analytics Prompts"
+}
