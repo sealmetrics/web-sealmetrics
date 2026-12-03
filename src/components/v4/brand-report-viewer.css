@@ -10,7 +10,7 @@
   padding-top:0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--font-v5-sans), Onest, sans-serif;
+  font-family: var(--font-v5-sans);
 }
 .sig-report-viewer *,
 .sig-report-viewer *:before,

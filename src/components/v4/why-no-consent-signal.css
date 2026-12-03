@@ -21,7 +21,7 @@
   padding-top:0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--font-v5-sans), Onest, sans-serif;
+  font-family: var(--font-v5-sans);
 }
 .sig-wnc-page *,
 .sig-wnc-page *:before,
@@ -343,7 +343,7 @@
 .sig-wnc-svg-text,
 .sig-wnc-svg-strong {
   fill: currentColor;
-  font-family: var(--font-v5-sans), Onest, sans-serif;
+  font-family: var(--font-v5-sans);
 }
 .sig-wnc-svg-mono {
   font: 500 10px var(--font-v5-mono), monospace;
@@ -643,7 +643,7 @@
   border: 1px solid var(--color-v5-line-light-2);
   background: var(--color-v5-night);
   color: var(--white);
-  font: 600 12px/1 var(--font-v5-sans), Onest, sans-serif;
+  font: 600 12px/1 var(--font-v5-sans);
   cursor: pointer;border-radius:var(--radius-v5-pill)}
 .sig-wnc-copy button:hover {
   box-shadow:var(--shadow-v5-float);

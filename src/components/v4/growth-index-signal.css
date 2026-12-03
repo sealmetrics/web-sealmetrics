@@ -1,4 +1,4 @@
-.sig-growth-page{--ink:var(--color-v5-ink);--acid:var(--color-v5-acid);--acid-ink:var(--color-v5-acid-ink);--paper:var(--color-v5-paper);--white:var(--color-v5-paper-white);--muted:var(--color-v5-muted-light);--rule:rgba(17,20,18,.24);overflow-x:clip;padding-top:0;background:var(--paper);color:var(--ink);font-family:var(--font-v5-sans),Onest,sans-serif}
+.sig-growth-page{--ink:var(--color-v5-ink);--acid:var(--color-v5-acid);--acid-ink:var(--color-v5-acid-ink);--paper:var(--color-v5-paper);--white:var(--color-v5-paper-white);--muted:var(--color-v5-muted-light);--rule:rgba(17,20,18,.24);overflow-x:clip;padding-top:0;background:var(--paper);color:var(--ink);font-family:var(--font-v5-sans)}
 .sig-growth-page *,.sig-growth-page *::before,.sig-growth-page *::after{box-sizing:border-box}
 .sig-growth-page h1,.sig-growth-page h2,.sig-growth-page h3,.sig-growth-page p,.sig-growth-page dl,.sig-growth-page dd{margin:0}
 .sig-growth-page a{color:inherit;text-decoration:none}

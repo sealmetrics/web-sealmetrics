@@ -97,7 +97,7 @@ mkdirSync(path.join(outDir, "case-studies"), { recursive: true });
 mkdirSync(path.join(outDir, "glossary"), { recursive: true });
 
 // Onest 700 for the cards, committed in scripts/fonts/ (SIL OFL 1.1, see
-// public/fonts/OFL-Onest.txt). It used to be fetched from Google Fonts on every
+// scripts/fonts/OFL-Onest.txt). It used to be fetched from Google Fonts on every
 // fresh checkout — i.e. every CI run — and a failed fetch silently skipped OG
 // generation. Reading it from the repo means the cards never depend on the network.
 const fontPath = path.join(repoRoot, "scripts", "fonts", "onest-700.ttf");
