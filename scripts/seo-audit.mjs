@@ -557,9 +557,15 @@ for (const p of pages) {
 
 // 13. No broken internal links.
 const ASSET = /\.(png|jpe?g|svg|webp|avif|ico|txt|xml|pdf|webmanifest|mp4|md)$/;
+// Any other file link (e.g. /docs/openapi.json) must exist in the export.
+const FILE = /\/[^/]+\.[a-z0-9]{2,5}$/i;
 for (const p of pages) {
   for (const l of p.links) {
     if (ASSET.test(l) || l.startsWith("/_next/")) continue;
+    if (FILE.test(l)) {
+      if (!existsSync(path.join(OUT, decodeURIComponent(l)))) fail("broken-internal-link", `${p.route} → ${l}`);
+      continue;
+    }
     const norm = l.endsWith("/") ? l : l + "/";
     if (!builtRoutes.has(norm)) fail("broken-internal-link", `${p.route} → ${l}`);
   }
