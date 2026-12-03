@@ -1,12 +1,11 @@
 ---
 title: Technical Privacy Model
 description: Learn exactly what data Sealmetrics collects, what it does not collect, and how privacy is enforced technically.
+heading: "Technical Privacy FAQ"
 ---
 
 {/* AUTO-FAQ-SCHEMA:START */}
 {/* AUTO-FAQ-SCHEMA:END */}
-
-# Technical Privacy FAQ
 
 Sealmetrics records a small set of non-identifying fields per hit — timestamp, URL, referral URL, user agent (raw string never written to storage), browser timezone and a session identifier re-keyed every day — with no IP address, no persistent identifier, no cookies or local storage and no stored fingerprint; the visitor's country is estimated from the browser timezone rather than the IP address.
 
@@ -41,7 +40,7 @@ Hits are grouped only within a single session (2 hours of inactivity) and nothin
 ## How can the country of origin of my visitors be determined without knowing their IP and while respecting user privacy?
 
 Sealmetrics estimates the country using the timezone configured in the visitor’s browser, a technical value that does not identify the user and does not require processing IP addresses. Each timezone is mapped to the countries that use it. For unique timezones, the estimation is highly accurate; for shared timezones, the most likely country is selected.
-This method is reliable for aggregated analytics and fully aligns with privacy and data-minimization principles, as no IPs or personal identifiers are collected.
+This method is reliable for aggregated analytics and is designed to align with privacy and data-minimization principles, as no IPs or personal identifiers are collected.
 
 ## Why doesn’t Sealmetrics use IP addresses for geolocation?
 
@@ -53,7 +52,7 @@ No. The timezone is a technical value exposed automatically by the browser and d
 
 ## How does timezone-based detection affect the accuracy of my reports?
 
-Reports show a country estimation based on the browser’s timezone. This is more than adequate for traffic analysis, marketing, attribution, and global trends. It does not provide city- or region-level accuracy, but it avoids processing IP addresses and keeps analytics within strict privacy compliance.
+Reports show a country estimation based on the browser’s timezone. This is more than adequate for traffic analysis, marketing, attribution, and global trends. It does not provide city- or region-level accuracy, but it avoids processing IP addresses and is designed to keep analytics privacy-first.
 
 ---
 

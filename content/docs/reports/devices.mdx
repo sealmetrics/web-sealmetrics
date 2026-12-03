@@ -246,9 +246,9 @@ Sealmetrics does not use cookies, so Safari's Intelligent Tracking Prevention co
 3. Remember that Safari includes every browser on iPhone and iPad, so this is effectively "iOS vs the rest"
 4. If Safari is clearly behind, test your key pages and checkout on an iPhone
 
-## E-commerce use cases
+## eCommerce use cases
 
-These cases assume your store sends a `purchase` conversion with the order amount; the funnel steps also need the `add_to_cart` and `begin_checkout` microconversions. See [E-commerce conversion tracking](/docs/implementation/ecommerce-conversion-tracking/) for the event names and platform guides.
+These cases assume your store sends a `purchase` conversion with the order amount; the funnel steps also need the `add_to_cart` and `begin_checkout` microconversions. See [eCommerce conversion tracking](/docs/implementation/ecommerce-conversion-tracking/) for the event names and platform guides.
 
 Keep in mind that **Conv.** and **Revenue** in this report include every conversion type you track, and **Events** includes every microconversion type. If you track other conversions besides `purchase` (a newsletter signup, for example), use the [Conversions report](/docs/reports/conversions/) with a device Segment for purchase-only figures.
 
@@ -270,7 +270,7 @@ Keep in mind that **Conv.** and **Revenue** in this report include every convers
 1. Open the **Browsers** table and add a filter: **Entrances greater than** a threshold that is meaningful for your traffic.
 2. Look for rows with healthy **Events** but **Conv.** at or near 0, or a Conv. Rate far below the other browsers with similar traffic. Shoppers are adding to cart and starting checkout on that browser, but purchases are not arriving.
 3. If the browser is offered in the Segment panel (Chrome, Safari, Firefox, Edge, Opera), set **Segment → Browser** to it and open the [Funnel report](/docs/reports/funnel/) to see which step collapses.
-4. Reproduce the purchase on that browser. If the order goes through but no purchase shows up in Sealmetrics, the problem is in the conversion tracking rather than the checkout — see [E-commerce conversion tracking](/docs/implementation/ecommerce-conversion-tracking/).
+4. Reproduce the purchase on that browser. If the order goes through but no purchase shows up in Sealmetrics, the problem is in the conversion tracking rather than the checkout — see [eCommerce conversion tracking](/docs/implementation/ecommerce-conversion-tracking/).
 
 ### Did my mobile redesign actually lift sales?
 

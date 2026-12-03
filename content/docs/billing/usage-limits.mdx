@@ -26,9 +26,8 @@ All tracked interactions count toward your event limit:
 | Custom event | Yes | User-defined events |
 | Conversion | Yes | Purchase, signup, etc. |
 | Micro-conversion | Yes | Add-to-cart, etc. |
-| AI Agent events | No | Agent Analytics is coming soon; when live, detected agents are tracked but never billed |
 
-**Agent Analytics:** *(coming soon)* AI agent traffic (bots from OpenAI, Anthropic, Google, etc.) will be detected and tracked separately, and will **not** count toward your event limit. Agent Analytics will be included on all plans. It is not live today.
+Bots are filtered out before they count: traditional bots neither consume the allowance nor appear in reports.
 
 ### Events Are Pooled
 
@@ -72,7 +71,7 @@ Sealmetrics can be billed through one of two channels (never both at once):
 - **Stripe** — for accounts that sign up directly on sealmetrics.com. Prices are in EUR. This is the only channel where the auto-upgrade described above applies.
 - **Shopify App Store** — for merchants who installed Sealmetrics from Shopify. Billing is managed from your **Shopify Admin** and prices are shown in USD. Sealmetrics cannot upgrade your plan automatically here; if you stay over your limit, you'll receive an email asking you to approve the new plan in Shopify Admin.
 
-After your free trial, accounts that haven't selected a paid plan fall back to an internal **free** tier, which is not subject to event-limit usage tracking or auto-upgrade.
+Accounts that have used their free 1M events and haven't selected a paid plan fall back to an internal **free** tier, which is not subject to event-limit usage tracking or auto-upgrade.
 
 ## Monitoring Usage
 
@@ -80,7 +79,7 @@ After your free trial, accounts that haven't selected a paid plan fall back to a
 
 1. Go to **Settings > Billing**
 2. View the **Event Usage** card showing current period usage
-3. See breakdown of human events and AI agent events
+3. See the breakdown of human events
 
 ### Usage Alerts
 
@@ -121,7 +120,6 @@ If you're approaching limits, consider:
 
 1. **Exclude internal traffic** — Don't install pixel on staging/development environments
 2. **Filter bot traffic** — Enabled by default, removes known bots
-3. **Agent Analytics** *(coming soon)* — AI agent events will be excluded from your event count automatically
 
 ### Monitor by Website
 
@@ -145,9 +143,9 @@ Consider upgrading when:
 
 ## FAQ
 
-### Do AI agent events count toward my limit?
+### Do bots count toward my limit?
 
-Agent Analytics *(coming soon — not live today)* will detect AI agent traffic (bots from OpenAI, Anthropic, Google, etc.) and track it separately. Those events will not count toward your monthly event limit, and the feature will be included on all plans.
+No. Bots are filtered out before they count, and Sealmetrics does not show bot statistics.
 
 ### What happens if I hit my limit mid-month?
 

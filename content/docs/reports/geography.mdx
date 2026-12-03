@@ -1,6 +1,6 @@
 ---
 title: Geography Report
-description: "See where your visitors come from and which countries buy: country-level entrances, bounce rate, conversions and revenue, with a world map, filters and e-commerce use cases."
+description: "See where your visitors come from and which countries buy: country-level entrances, bounce rate, conversions and revenue, with a world map, filters and eCommerce use cases."
 heading: "Geography"
 ---
 
@@ -194,9 +194,9 @@ The Geography report cannot be filtered by UTM source, medium or campaign. To ev
 3. Calculate revenue per entrance (Revenue ÷ Entrances)
 4. Prioritize high-value markets
 
-## E-commerce use cases
+## eCommerce use cases
 
-These cases assume your store sends a `purchase` [conversion](/docs/reports/definitions/#conversions) **with the order amount**, so that Conversions and Revenue per country are populated. See [E-commerce conversion tracking](/docs/implementation/ecommerce-conversion-tracking/) or your platform's integration (for example [Shopify](/docs/integrations/ecommerce/shopify/) or [WooCommerce](/docs/integrations/ecommerce/woocommerce/)).
+These cases assume your store sends a `purchase` [conversion](/docs/reports/definitions/#conversions) **with the order amount**, so that Conversions and Revenue per country are populated. See [eCommerce conversion tracking](/docs/implementation/ecommerce-conversion-tracking/) or your platform's integration (for example [Shopify](/docs/integrations/ecommerce/shopify/) or [WooCommerce](/docs/integrations/ecommerce/woocommerce/)).
 
 ### Which countries actually buy, not just visit?
 
@@ -211,7 +211,7 @@ These cases assume your store sends a `purchase` [conversion](/docs/reports/defi
 1. Open **Filters** and add a group with **Entrances greater than** your threshold **AND** **Conversions equals 0**
 2. Look at the **Bounce Rate** of the countries left
 
-**How to read it:** a high bounce rate means visitors leave on the first page — look at language, landing page relevance and the traffic you are buying for that country. A normal bounce rate with no purchases means people browse but stop later — shipping costs, delivery options, payment methods or pricing are the usual suspects. To see *at which step* they stop, open the [Funnel report](/docs/reports/funnel/#country-filter) and select the country: this needs `add_to_cart` and `begin_checkout` microconversions (see [E-commerce conversion tracking](/docs/implementation/ecommerce-conversion-tracking/)), because the Geography report shows purchases but not microconversions.
+**How to read it:** a high bounce rate means visitors leave on the first page — look at language, landing page relevance and the traffic you are buying for that country. A normal bounce rate with no purchases means people browse but stop later — shipping costs, delivery options, payment methods or pricing are the usual suspects. To see *at which step* they stop, open the [Funnel report](/docs/reports/funnel/#country-filter) and select the country: this needs `add_to_cart` and `begin_checkout` microconversions (see [eCommerce conversion tracking](/docs/implementation/ecommerce-conversion-tracking/)), because the Geography report shows purchases but not microconversions.
 
 ### Is mobile underperforming in one market?
 
@@ -270,7 +270,7 @@ Click **Export** above the table and choose **Export as CSV** or **Export as PDF
 
 - [How Sealmetrics determines the country without using IP addresses](/docs/security-privacy/country-detection/) — The privacy-first geolocation method
 - [Filters](/docs/reports/filters/) — Segment reports by country and device
-- [Funnel Report](/docs/reports/funnel/) — The e-commerce funnel for a single country
+- [Funnel Report](/docs/reports/funnel/) — The eCommerce funnel for a single country
 - [Devices Report](/docs/reports/devices/) — Cross-reference geography with device usage
 - [Overview Report](/docs/reports/overview/) — The high-level dashboard for all reports
 - [Metrics Reference](/docs/reports/definitions/) — Definitions for the country-level metrics

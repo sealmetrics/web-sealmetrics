@@ -21,7 +21,7 @@ Plausible facts checked 2026-09-04 on plausible.io; each row links to the page i
 | Vendor's position on consent | No banner needed for its own measurement (self-assessed; Germany: open question) | "No need for cookie banners or GDPR consent" ([source](https://plausible.io/)) |
 | Cookies / local storage | None | "We do not use cookies, browser cache or local storage" ([source](https://plausible.io/data-policy)) |
 | Script size (gzipped) | 1.1 KB ([measured](/docs/guides/tracker-performance-report/)) | 2.5 KB, stated by the vendor ([source](https://plausible.io/lightweight-web-analytics)) |
-| Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card; 14-day free trial of paid plans ([billing](/docs/billing/)) | 30-day free trial, no credit card; no free plan — see [pricing](https://plausible.io/) |
+| Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | 30-day free trial, no credit card; no free plan — see [pricing](https://plausible.io/) |
 
 ## How each one measures visitors
 
@@ -38,7 +38,7 @@ Sealmetrics also computes a hash, but not from the IP: the tracker hashes standa
 ## When Sealmetrics is the better choice
 
 - Your legal review treats a hashed IP as derived from personal data and you would rather have no IP-derived identifier to explain at all.
-- You need item-level e-commerce data, custom channel grouping, an API on every plan and an AI layer ([LENS](/docs/lens/), included in every paid plan and free to run on your own LLM key).
+- You need item-level eCommerce data, custom channel grouping, an API on every plan and an AI layer ([LENS](/docs/lens/), included in every paid plan and free to run on your own LLM key).
 - You want retention that is the same on every plan (24 months for daily aggregates and conversion events), with no per-plan variation to document.
 
 ## Frequently asked questions
@@ -63,7 +63,7 @@ Yes. Neither tool interferes with the other, and a parallel run is the simplest 
 
 - Both are cookieless and EU-hosted with no banner required per their own docs.
 - Plausible's daily identifier includes the IP address; Sealmetrics derives nothing from it.
-- Plausible reports unique visitors and is open source; Sealmetrics reports entrances and adds e-commerce depth and AI.
+- Plausible reports unique visitors and is open source; Sealmetrics reports entrances and adds eCommerce depth and AI.
 
 :::
 

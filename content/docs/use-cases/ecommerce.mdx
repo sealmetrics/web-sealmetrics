@@ -1,7 +1,7 @@
 ---
-title: E-commerce Store
+title: eCommerce Store
 description: Complete implementation guide for tracking an online store with Sealmetrics - from product views to purchases.
-heading: "E-commerce Implementation Guide"
+heading: "eCommerce Implementation Guide"
 ---
 
 To track an online store with Sealmetrics, add the tracking script to your store's header, then instrument three event types across the funnel: **pageviews** (automatic, for product and category pages), **microconversions** via `sealmetrics.micro()` (add to cart, begin checkout), and **conversions** via `sealmetrics.conv()` (purchase, with revenue and items). This guide covers each step with copy-paste examples for WooCommerce, Shopify, Magento, and PrestaShop.
@@ -395,7 +395,7 @@ public function hookDisplayOrderConfirmation($params)
 
 ---
 
-## Step 5: Additional E-commerce Events
+## Step 5: Additional eCommerce Events
 
 ### Wishlist
 
@@ -458,7 +458,7 @@ document.querySelector('#search-form').addEventListener('submit', function() {
 
 ---
 
-## Complete E-commerce Funnel
+## Complete eCommerce Funnel
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -521,8 +521,8 @@ After implementing, you can analyze:
 
 ## Related documentation
 
-- [E-commerce Conversion Tracking](/docs/implementation/ecommerce-conversion-tracking/) — full reference for the purchase and revenue events used in this guide
-- [E-commerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/) — step-by-step store setup with deduplication patterns
+- [eCommerce Conversion Tracking](/docs/implementation/ecommerce-conversion-tracking/) — full reference for the purchase and revenue events used in this guide
+- [eCommerce Setup Guide](/docs/implementation/ecommerce-conversion-tracking/ecommerce-setup-guide/) — step-by-step store setup with deduplication patterns
 - [Installation](/docs/implementation/tracker/installation/) — detailed guide for adding the tracking script
 - [Conversions Report](/docs/reports/conversions/) — analyze purchases and revenue by source once data flows
 - [Funnel Report](/docs/reports/funnel/) — measure cart abandonment and checkout drop-off

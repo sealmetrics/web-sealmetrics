@@ -1,105 +1,19 @@
 ---
 title: Use Cases
 sidebar_label: Overview
-description: "Sealmetrics implementation guides by business type, with ready-to-use code for tracking the full customer journey — e-commerce, SaaS, and more."
+description: "Sealmetrics implementation guides by business type, with ready-to-use code for tracking conversions, microconversions and revenue — eCommerce, SaaS, and more."
 ---
 
-Complete implementation guides tailored to your business type. Each guide includes ready-to-use code examples for tracking the full customer journey.
+Complete implementation guides tailored to your business type. Each guide includes ready-to-use code examples for tracking conversions, microconversions and revenue.
 
 ## Choose Your Business Type
 
-<div style={{
-  display: 'grid',
-  gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-  gap: '1.5rem',
-  marginTop: '2rem'
-}}>
-
-<a href="./ecommerce" style={{
-  display: 'block',
-  border: '1px solid #e0e0e0',
-  borderRadius: '8px',
-  padding: '1.5rem',
-  textDecoration: 'none',
-  color: 'inherit',
-  transition: 'border-color 0.2s'
-}}>
-  <h3 style={{ marginTop: 0, color: '#00825C' }}>E-commerce Store</h3>
-  <p style={{ color: '#666', marginBottom: '1rem' }}>
-    Online stores, marketplaces, product sales
-  </p>
-  <strong>You'll track:</strong>
-  <ul style={{ marginBottom: 0 }}>
-    <li>Add to cart</li>
-    <li>Checkout funnel</li>
-    <li>Purchases with revenue</li>
-  </ul>
-</a>
-
-<a href="./saas" style={{
-  display: 'block',
-  border: '1px solid #e0e0e0',
-  borderRadius: '8px',
-  padding: '1.5rem',
-  textDecoration: 'none',
-  color: 'inherit',
-  transition: 'border-color 0.2s'
-}}>
-  <h3 style={{ marginTop: 0, color: '#00825C' }}>SaaS Application</h3>
-  <p style={{ color: '#666', marginBottom: '1rem' }}>
-    Software products, subscription services
-  </p>
-  <strong>You'll track:</strong>
-  <ul style={{ marginBottom: 0 }}>
-    <li>Trial signups</li>
-    <li>Onboarding completion</li>
-    <li>Subscriptions & upgrades</li>
-  </ul>
-</a>
-
-<a href="./lead-generation" style={{
-  display: 'block',
-  border: '1px solid #e0e0e0',
-  borderRadius: '8px',
-  padding: '1.5rem',
-  textDecoration: 'none',
-  color: 'inherit',
-  transition: 'border-color 0.2s'
-}}>
-  <h3 style={{ marginTop: 0, color: '#00825C' }}>Lead Generation</h3>
-  <p style={{ color: '#666', marginBottom: '1rem' }}>
-    Service businesses, agencies, B2B
-  </p>
-  <strong>You'll track:</strong>
-  <ul style={{ marginBottom: 0 }}>
-    <li>Form submissions</li>
-    <li>Demo/call bookings</li>
-    <li>Content downloads</li>
-  </ul>
-</a>
-
-<a href="./content-media" style={{
-  display: 'block',
-  border: '1px solid #e0e0e0',
-  borderRadius: '8px',
-  padding: '1.5rem',
-  textDecoration: 'none',
-  color: 'inherit',
-  transition: 'border-color 0.2s'
-}}>
-  <h3 style={{ marginTop: 0, color: '#00825C' }}>Content & Media</h3>
-  <p style={{ color: '#666', marginBottom: '1rem' }}>
-    Blogs, news sites, publishers
-  </p>
-  <strong>You'll track:</strong>
-  <ul style={{ marginBottom: 0 }}>
-    <li>Reading engagement</li>
-    <li>Newsletter signups</li>
-    <li>Paid subscriptions</li>
-  </ul>
-</a>
-
-</div>
+<DocCards>
+  <DocCard href="/docs/use-cases/ecommerce/" title="eCommerce Store">Online stores, marketplaces, product sales. You'll track: add to cart, checkout funnel, purchases with revenue.</DocCard>
+  <DocCard href="/docs/use-cases/saas/" title="SaaS Application">Software products, subscription services. You'll track: trial signups, onboarding completion, subscriptions &amp; upgrades.</DocCard>
+  <DocCard href="/docs/use-cases/lead-generation/" title="Lead Generation">Service businesses, agencies, B2B. You'll track: form submissions, demo/call bookings, content downloads.</DocCard>
+  <DocCard href="/docs/use-cases/content-media/" title="Content & Media">Blogs, news sites, publishers. You'll track: reading engagement, newsletter signups, paid subscriptions.</DocCard>
+</DocCards>
 
 ---
 
@@ -107,7 +21,7 @@ Complete implementation guides tailored to your business type. Each guide includ
 
 | Use Case | Key Conversion | Typical Funnel |
 |----------|----------------|----------------|
-| **E-commerce** | `purchase` with revenue | Product → Cart → Checkout → Purchase |
+| **eCommerce** | `purchase` with revenue | Product → Cart → Checkout → Purchase |
 | **SaaS** | `signup`, `subscription` | Pricing → Trial → Onboarding → Paid |
 | **Lead Gen** | `lead`, `demo_request` | Content → CTA → Form → Submit |
 | **Content** | `newsletter_signup` | Article → Engage → Subscribe |
@@ -132,7 +46,7 @@ Most businesses combine elements from multiple use cases:
 
 | Your Business | Primary | Secondary |
 |---------------|---------|-----------|
-| Online store with blog | E-commerce | Content |
+| Online store with blog | eCommerce | Content |
 | Software with free trial | SaaS | Lead Gen |
 | Agency with case studies | Lead Gen | Content |
 | News site with subscriptions | Content | SaaS |
@@ -151,9 +65,9 @@ These guides cover the most common scenarios. For custom implementations:
 
 :::note[In short]
 
-- Four implementation guides by business type: E-commerce (`purchase` with revenue), SaaS (`signup`, `subscription`), Lead Gen (`lead`, `demo_request`) and Content (`newsletter_signup`).
+- Four implementation guides by business type: eCommerce (`purchase` with revenue), SaaS (`signup`, `subscription`), Lead Gen (`lead`, `demo_request`) and Content (`newsletter_signup`).
 - Every guide includes installation with content grouping, ready-to-use event code, platform-specific examples, a funnel diagram and the key metrics to analyze.
-- Most businesses combine a primary guide with a secondary one — for example an online store with a blog uses E-commerce plus Content.
+- Most businesses combine a primary guide with a secondary one — for example an online store with a blog uses eCommerce plus Content.
 
 :::
 
@@ -161,6 +75,6 @@ These guides cover the most common scenarios. For custom implementations:
 
 - [Installation](/docs/implementation/tracker/installation/) — add the tracking script before following any use-case guide
 - [Understanding Event Properties in Sealmetrics](/docs/implementation/custom-properties/event-properties/) — the event and property model shared by every guide
-- [E-commerce Conversion Tracking](/docs/implementation/ecommerce-conversion-tracking/) — reference for the purchase and revenue events
+- [eCommerce Conversion Tracking](/docs/implementation/ecommerce-conversion-tracking/) — reference for the purchase and revenue events
 - [Conversions Report](/docs/reports/conversions/) — where your tracked conversions appear
 - [Funnel Report](/docs/reports/funnel/) — build the funnels described in each guide
