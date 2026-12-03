@@ -92,8 +92,8 @@ export default function Page() {
             Remix, SvelteKit — use the standard tag plus the event API. Setup
             takes 5 to 30 minutes depending on the platform, and the modules
             send order events without manual configuration. The tracker weighs
-            about 1.1 KB gzipped, roughly 132 times lighter than GA4 as measured
-            in August 2026. It writes no cookie and no identifier to the
+            about 2.2 KB uncompressed, roughly 202 times smaller than GA4 as measured
+            on 3 December 2026. It writes no cookie and no identifier to the
             visitor&rsquo;s device; whether a deployment needs no consent
             banner depends on its configuration and each national
             authority&rsquo;s criteria.

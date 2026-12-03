@@ -70,7 +70,7 @@ How many visitors reject or ignore the banner varies by country, industry, banne
 
 | Spec | GA4 (gtag.js) | Sealmetrics |
 |------|---------------|-------------|
-| Script size (gzipped) | Not published; Sealmetrics measured ~145 KB on 27 Aug 2026 ([method](/docs/guides/tracker-performance-report/)) | **1.1 KB** ([measured](/docs/guides/tracker-performance-report/)) |
+| Script size (uncompressed) | Not published; Sealmetrics measured ~437 KB on 3 Dec 2026 ([method](/docs/guides/tracker-performance-report/)) | **2.2 KB** ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) |
 | Cookies set | First-party `_ga` cookie ([source](https://support.google.com/analytics/answer/11397207)) | 0 |
 | SPA support | Yes (manual config) | Yes (automatic detection) |
 | Server-side event collection | Yes (GA4 Measurement Protocol) | Shopify order webhooks only; otherwise the JS tracker |
@@ -174,7 +174,7 @@ For platform-specific guides, see our [integration docs](/docs/integrations/) fo
 
 ### Can I use GA4 and Sealmetrics at the same time?
 
-Yes. Many customers run both during a transition period. Sealmetrics does not interfere with GA4, and the 1.1 KB script adds negligible load. Running both lets you verify data differences firsthand.
+Yes. Many customers run both during a transition period. Sealmetrics does not interfere with GA4, and the 2.2 KB script adds negligible load. Running both lets you verify data differences firsthand.
 
 ### Does Sealmetrics integrate with Google Ads?
 
@@ -202,7 +202,7 @@ Sealmetrics includes built-in [bot filtering](/docs/compliance/compliance-overvi
 | **Data accuracy (EU)** | Only visitors who consent | Not reduced by consent rejection |
 | **Consent required** | Yes, where legally required | Not for its own analytics (self-assessed; Germany: open question) |
 | **Privacy exposure** | Personal data processed, transferred to the US | Minimal pseudonymised data (no IP, daily-rotating identifier), EU-only storage |
-| **Script size** | ~146 KB | 1.1 KB |
+| **Script size** (uncompressed, 3 Dec 2026) | ~437 KB | 2.2 KB |
 | **Pricing** | Free (with hidden costs) | From €499/mo (annual billing) |
 
 The question is not whether GA4 or Sealmetrics has more features. The question is whether you can make business decisions while the visitors who reject your banner are missing from your data.

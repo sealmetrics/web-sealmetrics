@@ -33,8 +33,8 @@ import { V5Page } from "@/components/v5";
  *   export 1M events/day standard, 20B on 360), 16291112 (attribution models),
  *   11161109 (behavioural modelling thresholds).
  * - googleanalytics/google-analytics-mcp: official, experimental, read-only.
- * - Tracker weights measured 27 Aug 2026 (gzip on the wire): t.js 1.1 KB,
- *   ppms.js ~26.8 KB, gtag.js ~149 KB.
+ * - Tracker sizes measured 3 Dec 2026 (uncompressed): t.js 2.2 KB,
+ *   ppms.js ~69 KB, gtag.js ~437 KB.
  * - Sealmetrics: PricingSignal.tsx (plans, 24-month retention), docs BigQuery
  *   integration (Growth, Scale, Enterprise; hourly or daily), attribution-model.
  * No competitor figure from a side-by-side test is claimed for Piwik PRO: none
@@ -98,7 +98,7 @@ const FAQ = [
   {
     question: "Which of the three has the lightest tracking script?",
     answer:
-      "Measured on 27 August 2026, gzip on the wire: the Sealmetrics tracker is about 1.1 KB, Piwik PRO's ppms.js about 26.8 KB and GA4's gtag.js about 149 KB. Script weight affects page performance, not what each tool is allowed to measure.",
+      "Measured on 3 December 2026, uncompressed script size: the Sealmetrics tracker is about 2.2 KB, Piwik PRO's ppms.js about 69 KB and GA4's gtag.js about 437 KB. Script weight affects page performance, not what each tool is allowed to measure.",
   },
   {
     question: "Can I run Sealmetrics alongside GA4 or Piwik PRO?",
@@ -124,7 +124,7 @@ const ROWS: [string, string, string, string][] = [
   ["Retention", "2 or 14 months for explorations and funnels; up to 50 months on 360", "25 months on Business; flexible on Enterprise", "24 months"],
   ["Hosting", "Google infrastructure", "Public cloud in Germany, the Netherlands, the US, Sweden, Hong Kong or UAE North; private cloud on Enterprise", "Dublin, Ireland"],
   ["Raw data export", "BigQuery: 1M events/day on standard, up to 20B on 360", "API access; check the export options of your plan", "BigQuery connector on every plan, free tier included, hourly or daily"],
-  ["Tracker weight (gzip, measured 27 Aug 2026)", "~149 KB", "~26.8 KB", "~1.1 KB"],
+  ["Tracker size (uncompressed, measured 3 Dec 2026)", "~437 KB", "~69 KB", "~2.2 KB"],
   ["MCP server for AI assistants", "Official, experimental, read-only", "Beta, runs locally, queries and configures", "Yes"],
 ];
 
@@ -277,7 +277,7 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
             <ul className={dashList}>
               <li><strong>The decision is budget between channels and campaigns.</strong> Revenue by channel, campaign and creative, credited without consent loss, and checkable against orders.</li>
               <li><strong>You do not want to govern an identifier configuration.</strong> There is no privacy mode to choose per site, because there is nothing to identify.</li>
-              <li><strong>Page weight matters.</strong> The tracker is about 1.1 KB on the wire.</li>
+              <li><strong>Page weight matters.</strong> The tracker is about 2.2 KB uncompressed.</li>
             </ul>
 
             <h2 className={h2}>What Sealmetrics does not do</h2>

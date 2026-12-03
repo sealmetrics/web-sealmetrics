@@ -1,6 +1,6 @@
 ---
 title: Tracker Overview
-description: "Sealmetrics' 1.2 KB gzipped JavaScript tracker: one-line install, no cookies or localStorage, automatic SPA detection, and size comparisons vs GA4."
+description: "Sealmetrics' 2.2 KB JavaScript tracker (uncompressed): one-line install, no cookies or localStorage, automatic SPA detection, and size comparisons vs GA4."
 heading: "Tracker"
 ---
 
@@ -8,8 +8,7 @@ Ultra-lightweight JavaScript tracker for collecting analytics data.
 
 | Specification | Value |
 |---------------|-------|
-| Size (minified) | ~2,228 bytes |
-| Size (gzipped) | **~1,227 bytes** |
+| Size (uncompressed, measured 3 Dec 2026) | **2,213 bytes (~2.2 KB)** |
 | Dependencies | None (vanilla JavaScript) |
 | Cookies | None |
 | localStorage | None |
@@ -19,23 +18,23 @@ Ultra-lightweight JavaScript tracker for collecting analytics data.
 
 ## Size Comparison
 
-Script weight on the wire (gzip), against the tracker scripts of established analytics platforms. These are dated snapshots: vendors change their scripts, and so do we.
+Script size, **uncompressed** for every script (the size of the code), against the tracker scripts of established analytics platforms. All measured on 3 December 2026. These are dated snapshots: vendors change their scripts, and so do we.
 
-| Platform | Gzipped (on the wire) | vs Sealmetrics | Measured |
-|----------|-----------------------|----------------|----------|
-| **Sealmetrics** | **1.1 KB** | — | 27 Aug 2026 |
-| Piwik PRO | ~26 KB | ~24× heavier | 27 Aug 2026 |
-| Mixpanel | 32.6 KB | ~30× heavier | 9 Aug 2026 |
-| Matomo | ~46 KB | ~42× heavier | 27 Aug 2026 |
-| PostHog | 76.2 KB | ~70× heavier | 9 Aug 2026 |
-| Google Analytics 4 | ~145 KB | ~132× heavier | 27 Aug 2026 |
-| Adobe Analytics | ~170 KB | ~155× heavier | field measurement, Jul 2026 |
+| Platform | Uncompressed | vs Sealmetrics | Measured |
+|----------|--------------|----------------|----------|
+| **Sealmetrics** | **2.2 KB** (2,213 B) | — | 3 Dec 2026 |
+| Piwik PRO | ~69 KB | ~32× heavier | 3 Dec 2026 |
+| Mixpanel | ~126 KB | ~58× heavier | 3 Dec 2026 |
+| Matomo | ~222 KB | ~103× heavier | 3 Dec 2026 |
+| PostHog | ~400 KB | ~185× heavier | 3 Dec 2026 |
+| Google Analytics 4 | ~437 KB | ~202× heavier | 3 Dec 2026 |
+| Adobe Analytics | ~730 KB parsed | ~330× heavier | field measurement, Jul 2026 |
 
 :::info[Measurement methodology]
 
-One GET per script with `Accept-Encoding: gzip`, bytes counted on disk, headers read from the same request, on production scripts served by each vendor. Sealmetrics, Piwik PRO, Matomo and GA4 were measured together on 27 August 2026; Mixpanel and PostHog on 9 August 2026. Adobe Analytics has no single public script: the figure is a field measurement of the Launch container plus AppMeasurement on a real site, so it is a stack, not a single file. The multiples for Mixpanel and PostHog are computed from their 9 August weights against the Sealmetrics weight of that pass.
+One GET per script with `Accept-Encoding: gzip` and a desktop Chrome User-Agent, bytes counted on disk, on production scripts served by each vendor; the table shows the size after decompression, so that every row measures the same thing. Matomo and Piwik PRO were measured on the vendors' own demo instances; Matomo compiles installed plugins into its file, so its size varies by installation. Adobe Analytics has no single public script: the figure is the code parsed on a real site (Launch container plus AppMeasurement, a field measurement from July 2026), so it is a stack, not a single file.
 
-Full method, raw bytes and caveats: the [Tracker Performance Report](/docs/guides/tracker-performance-report/) and the [Adobe Analytics report](/docs/guides/tracker-performance-adobe-analytics/). The 9 August snapshot of ten tools is published in [We measured every analytics script](/blog/we-measured-every-analytics-script/).
+Full method, raw bytes and caveats: the [Tracker Performance Report](/docs/guides/tracker-performance-report/) and the [Adobe Analytics report](/docs/guides/tracker-performance-adobe-analytics/).
 
 :::
 

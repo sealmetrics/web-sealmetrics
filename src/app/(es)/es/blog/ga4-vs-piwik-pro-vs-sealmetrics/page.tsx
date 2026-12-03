@@ -70,7 +70,7 @@ const FAQ = [
   {
     question: "¿Cuál de las tres tiene el script de seguimiento más ligero?",
     answer:
-      "Medido el 27 de agosto de 2026, comprimido en gzip: el tracker de Sealmetrics pesa unos 1,1 KB, el ppms.js de Piwik PRO unos 26,8 KB y el gtag.js de GA4 unos 149 KB. El peso del script afecta al rendimiento de la página, no a lo que cada herramienta puede medir.",
+      "Medido el 3 de diciembre de 2026, tamaño del script sin comprimir: el tracker de Sealmetrics pesa unos 2,2 KB, el ppms.js de Piwik PRO unos 69 KB y el gtag.js de GA4 unos 437 KB. El peso del script afecta al rendimiento de la página, no a lo que cada herramienta puede medir.",
   },
   {
     question: "¿Puedo usar Sealmetrics junto a GA4 o Piwik PRO?",
@@ -96,7 +96,7 @@ const ROWS: [string, string, string, string][] = [
   ["Retención", "2 o 14 meses para exploraciones y embudos; hasta 50 meses en 360", "25 meses en Business; flexible en Enterprise", "24 meses"],
   ["Alojamiento", "Infraestructura de Google", "Nube pública en Alemania, Países Bajos, EE. UU., Suecia, Hong Kong o Emiratos (UAE North); nube privada en Enterprise", "Dublín, Irlanda"],
   ["Exportación de datos en bruto", "BigQuery: 1M de eventos al día en estándar, hasta 20.000 M en 360", "Acceso por API; revisa las opciones de exportación de tu plan", "Conector de BigQuery en todos los planes, también el gratuito, cada hora o cada día"],
-  ["Peso del tracker (gzip, medido el 27 ago 2026)", "~149 KB", "~26,8 KB", "~1,1 KB"],
+  ["Tamaño del tracker (sin comprimir, medido el 3 dic 2026)", "~437 KB", "~69 KB", "~2,2 KB"],
   ["Servidor MCP para asistentes de IA", "Oficial, experimental y de solo lectura", "En beta, se ejecuta en local, consulta y configura", "Sí"],
 ];
 
@@ -254,7 +254,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
             <ul className={dashList}>
               <li><strong>La decisión es el presupuesto entre canales y campañas.</strong> Ingresos por canal, campaña y creatividad, acreditados sin pérdida por consentimiento y contrastables con los pedidos.</li>
               <li><strong>No quieres gobernar una configuración de identificadores.</strong> No hay un modo de privacidad que elegir por web, porque no hay nada que identificar.</li>
-              <li><strong>El peso de la página importa.</strong> El tracker pesa unos 1,1 KB comprimido.</li>
+              <li><strong>El peso de la página importa.</strong> El tracker pesa unos 2,2 KB sin comprimir.</li>
             </ul>
 
             <h2 className={h2}>Lo que Sealmetrics no hace</h2>

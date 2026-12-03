@@ -4,14 +4,13 @@ description: "A technical comparison of tracking pixel weight, delivery chain, a
 date: 2026-07-26
 ---
 
-The Sealmetrics tracker weighs **1.1 KB on the wire**. The Adobe Analytics stack it competed against on a real page — Adobe Launch container, AppMeasurement, ActivityMap module, and rule payloads — weighs **~170 KB on the wire and ~730 KB once decompressed**. And the difference is not just weight: measured on a real European media site that runs both vendors side by side, **Adobe's pageview left the device at ~3.0 seconds** into the page load, while the Sealmetrics hit was secured at ~1.8 seconds — despite Sealmetrics being loaded late through the site's own tag chain. Installed directly in the `<head>`, Sealmetrics secures the hit at ~0.1–0.3 s.
+The Sealmetrics tracker is **2.2 KB uncompressed** (measured 3 December 2026). The Adobe Analytics stack it competed against on a real page — Adobe Launch container, AppMeasurement, ActivityMap module, and rule payloads — is **~730 KB of JavaScript to parse** (field measurement, July 2026). And the difference is not just weight: measured on a real European media site that runs both vendors side by side, **Adobe's pageview left the device at ~3.0 seconds** into the page load, while the Sealmetrics hit was secured at ~1.8 seconds — despite Sealmetrics being loaded late through the site's own tag chain. Installed directly in the `<head>`, Sealmetrics secures the hit at ~0.1–0.3 s.
 
 **Key numbers at a glance:**
 
 | | Sealmetrics | Adobe Analytics stack |
 |---|---|---|
-| Wire weight (scripts) | 1.1 KB | ~170 KB (~155× more) |
-| JavaScript to parse | 2.0 KB | ~730 KB (~365× more) |
+| Script size (uncompressed; Adobe: parsed on the reference site) | 2.2 KB (3 Dec 2026) | ~730 KB (~330× more; field, Jul 2026) |
 | Pageview hit secured (field, fiber) | ~1.8 s (late tag-chain load) / ~0.1–0.3 s (`<head>` install) | ~3.0 s |
 | Measured traffic (30-day dual-tag, reference site) | **+25% pageviews** | baseline |
 
@@ -41,7 +40,7 @@ What has to happen before Adobe Analytics registers a pageview, as observed on t
 5. Other Experience Cloud calls on the same container (Adobe Target delivery, in this case) execute.
 6. The **pageview finally fires as an image GET request** to a first-party collection domain (`smetrics.` + the site's domain, a CNAME that resolves to Adobe's `data.adobedc.net`).
 
-The Sealmetrics chain, for comparison: `t.js` downloads (1.1 KB, one TCP packet), executes, and dispatches the pageview via `sendBeacon` from inside the script. One script, no identity round-trips, no rule payloads.
+The Sealmetrics chain, for comparison: `t.js` downloads (2.2 KB, well inside TCP's initial congestion window), executes, and dispatches the pageview via `sendBeacon` from inside the script. One script, no identity round-trips, no rule payloads.
 
 ## Field timeline: the same page load, both vendors
 
@@ -83,22 +82,12 @@ A note of fairness: part of Adobe's ~3.0 s is this site's specific rule sequenci
 
 | | Sealmetrics | Adobe: Launch container | Adobe: AppMeasurement + modules + rules | Adobe total |
 |---|---|---|---|---|
-| Transferred (gzip) | **1.1 KB** | ~150 KB | ~20 KB | **~170 KB** |
-| Uncompressed (what the CPU parses) | 2.0 KB | ~670 KB | ~55 KB | **~730 KB** |
+| Uncompressed (what the CPU parses) | **2.2 KB** (3 Dec 2026) | ~670 KB | ~55 KB | **~730 KB** (field, Jul 2026) |
 
 <BarChart
-  note="Transferred over the network (gzip) — true linear scale"
+  note="Uncompressed script size — Sealmetrics 3 Dec 2026, Adobe field measurement Jul 2026"
   items={[
-    {label: 'Sealmetrics', sublabel: 't.js', value: 1122, display: '1.1 KB', color: 'seal'},
-    {label: 'Adobe', sublabel: 'Launch container', value: 150000, display: '~150 KB', color: 'adobe'},
-    {label: 'Adobe', sublabel: 'AppMeasurement + rules', value: 20000, display: '~20 KB', color: 'adobe'},
-  ]}
-/>
-
-<BarChart
-  note="Uncompressed JavaScript the device has to parse"
-  items={[
-    {label: 'Sealmetrics', value: 1985, display: '2.0 KB', color: 'seal'},
+    {label: 'Sealmetrics', value: 2213, display: '2.2 KB', color: 'seal'},
     {label: 'Adobe', sublabel: 'full stack', value: 730000, display: '~730 KB', color: 'adobe'},
   ]}
 />

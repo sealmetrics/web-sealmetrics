@@ -332,7 +332,7 @@ export default function CookielessAnalyticsGuidePage() {
             <h3 className={h3}>4. Better Performance</h3>
             <p><strong>Technical advantages</strong>:</p>
             <ul className={dashList}>
-              <li>Smaller tracking script (measured on 3 December 2026: Sealmetrics 2.2 KB; GA4&apos;s gtag.js about 155 KB gzipped; method in the <Link href="/docs/guides/tracker-performance-report" className={link}>tracker performance report</Link>)</li>
+              <li>Smaller tracking script (measured on 3 December 2026, uncompressed: Sealmetrics 2.2 KB; GA4&apos;s gtag.js about 437 KB; method in the <Link href="/docs/guides/tracker-performance-report" className={link}>tracker performance report</Link>)</li>
               <li>No cookies for browsers to block or expire</li>
               <li>Faster page loads</li>
             </ul>

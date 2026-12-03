@@ -139,7 +139,7 @@ export const howItWorksAnswer: Record<Locale, ReactNode> = {
     <p>
       Sealmetrics works in four separable stages, each with a defined input, a
       visible output and a boundary your technical team can inspect. Collection
-      is first-party and server-side: a script under 5 KB gzipped records the
+      is first-party and server-side: a script of about 2.2 KB (uncompressed) records the
       event, and no cookie, identifier or IP is stored on the way. Processing
       filters bot traffic and derives channel context from the URL and referrer
       alone. Attribution assigns revenue on last click across data without
@@ -156,8 +156,8 @@ export const howItWorksAnswer: Record<Locale, ReactNode> = {
     <p>
       Sealmetrics funciona en cuatro etapas separables, cada una con una entrada
       definida, una salida visible y una frontera que tu equipo técnico puede
-      inspeccionar. La recogida es first-party y server-side: un script de menos
-      de 5 KB comprimido registra el evento, y por el camino no se guarda
+      inspeccionar. La recogida es first-party y server-side: un script de unos
+      2,2 KB sin comprimir registra el evento, y por el camino no se guarda
       ninguna cookie, ningún identificador ni ninguna IP. El procesado filtra el
       tráfico de bots y deriva el contexto de canal solo a partir de la URL y el
       referrer. La atribución asigna los ingresos a último clic sobre el dato

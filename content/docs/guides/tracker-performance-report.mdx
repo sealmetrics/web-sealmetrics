@@ -1,42 +1,43 @@
 ---
 title: "Tracker Performance Report: Sealmetrics vs GA4, Matomo and Piwik PRO"
-description: "Sealmetrics t.js measures 1.1 KB on the wire — 12× lighter than the legacy v1 tracker and ~132× lighter than GA4 gtag.js; Matomo and Piwik PRO sit between."
+description: "Sealmetrics t.js is 2.2 KB uncompressed (3 Dec 2026) — ~6× lighter than the legacy v1 tracker, ~202× lighter than GA4 gtag.js; Matomo and Piwik PRO sit between."
 date: 2026-07-24
 ---
 
-The current Sealmetrics tracker weighs **1.1 KB on the wire** — 12× less than the legacy Sealmetrics v1 tracker and roughly 132× less than GA4's `gtag.js`. The two open-source-lineage alternatives sit in between and much closer to GA4 than to Sealmetrics: Piwik PRO's `ppms.js` is ~24× heavier than `t.js`, Matomo's `matomo.js` ~42× heavier. That weight, combined with a single-step dispatch chain and an ingestion pipeline rebuilt from scratch (Go → RabbitMQ → ClickHouse), translates into more hits captured: dual-tagged sites (running both Sealmetrics trackers in parallel) measure **25–30% more traffic on average with the current tracker than with v1**, with the gain concentrated in mobile traffic and in visitors geographically far from our Dublin servers.
+The current Sealmetrics tracker is **2.2 KB uncompressed** (measured 3 December 2026; every figure in this report that compares scripts is uncompressed) — about 6× less than the legacy Sealmetrics v1 tracker and roughly 202× less than GA4's `gtag.js`. The two open-source-lineage alternatives sit in between and much closer to GA4 than to Sealmetrics: Piwik PRO's `ppms.js` is ~32× larger than `t.js`, Matomo's `matomo.js` ~103× larger. That weight, combined with a single-step dispatch chain and an ingestion pipeline rebuilt from scratch (Go → RabbitMQ → ClickHouse), translates into more hits captured: dual-tagged sites (running both Sealmetrics trackers in parallel) measure **25–30% more traffic on average with the current tracker than with v1**, with the gain concentrated in mobile traffic and in visitors geographically far from our Dublin servers.
 
 **Key numbers at a glance:**
 
-| Sealmetrics compared with | Wire weight advantage | Measured traffic difference |
+| Sealmetrics compared with | Script size advantage (uncompressed) | Measured traffic difference |
 |---|---|---|
-| Legacy Sealmetrics v1 | 12× lighter | +25–30% (dual-tag average) |
-| GA4 (`gtag.js`) | ~132× lighter | Specific to each site (EU markets) |
-| Matomo (`matomo.js`) | ~42× lighter | not measured |
-| Piwik PRO (`ppms.js`) | ~24× lighter | not measured |
+| Legacy Sealmetrics v1 | ~6× lighter | +25–30% (dual-tag average) |
+| GA4 (`gtag.js`) | ~202× lighter | Specific to each site (EU markets) |
+| Matomo (`matomo.js`) | ~103× lighter | not measured |
+| Piwik PRO (`ppms.js`) | ~32× lighter | not measured |
 
 Matomo and Piwik PRO appear here on **script weight only** — see [Matomo and Piwik PRO](#matomo-and-piwik-pro) for why this report makes no timing or traffic-capture claim about either.
 
 :::note[Measurement dates]
 
-Two dated passes, both taken the same way: one GET per script with `Accept-Encoding: gzip`, bytes counted on disk, headers read from that same GET.
+Three dated passes, all taken the same way: one GET per script with `Accept-Encoding: gzip`, bytes counted on disk, headers read from that same GET.
 
-- **9 August 2026** — Sealmetrics (current and v1) and GA4. These are the figures used throughout the report.
-- **27 August 2026** — Matomo and Piwik PRO added, with Sealmetrics and GA4 re-measured alongside them so the comparison shares one pass.
+- **9 August 2026** — Sealmetrics (current and v1) and GA4.
+- **27 August 2026** — Matomo and Piwik PRO added, with Sealmetrics and GA4 re-measured alongside them.
+- **3 December 2026** — Sealmetrics, GA4, Matomo and Piwik PRO re-measured with a desktop Chrome User-Agent. **These are the figures published in this report.** `t.js` is currently served without compression, so the comparison uses the **uncompressed size of every script**; compressed and uncompressed values are never mixed in one comparison. The legacy v1 tracker (13.7 KB, also served uncompressed) was last measured in August 2026.
 
-Vendor scripts change: `gtag.js` went from ~171 KB to ~146 KB between earlier passes, and drifted another ~1 KB between these two. Treat every figure here as a dated snapshot, not a constant.
+Vendor scripts change: `gtag.js` was ~408 KB uncompressed on 27 August and ~437 KB on 3 December, and the Sealmetrics tracker itself grew from 1,991 B to 2,213 B. Treat every figure here as a dated snapshot, not a constant.
 
 :::
 
 ## Methodology
 
-The weight and latency figures in this report come from **direct measurements** taken in July 2026 against production scripts, downloaded exactly as a real browser receives them (`Accept-Encoding: gzip`, 3 samples per measurement, fiber connection from Spain):
+The latency figures in this report come from **direct measurements** taken in July 2026 (script sizes were re-measured on 3 December 2026, see above) against production scripts, downloaded exactly as a real browser receives them (`Accept-Encoding: gzip`, 3 samples per measurement, fiber connection from Spain):
 
 - **Sealmetrics (current)**: `t.sealmetrics.com/t.js` — the production script.
 - **Sealmetrics v1 (legacy)**: `app.sealmetrics.com/tag/v3/tracker` (version `sm 16.x`).
 - **GA4**: `googletagmanager.com/gtag/js` with the ID of a real GA4 property in production.
-- **Matomo**: `demo.matomo.cloud/matomo.js` — the vendor's own public demo instance (27 August pass).
-- **Piwik PRO**: `demo.piwik.pro/ppms.js` — the vendor's own public demo instance (27 August pass).
+- **Matomo**: `demo.matomo.cloud/matomo.js` — the vendor's own public demo instance (3 December pass).
+- **Piwik PRO**: `demo.piwik.pro/ppms.js` — the vendor's own public demo instance (3 December pass).
 
 Script URLs and tag configurations were extracted from the **real Google Tag Manager container** of a European eCommerce site that runs both Sealmetrics trackers in parallel alongside GA4. To preserve the site's anonymity, the GA4 figures and latency values have been rounded and lightly adjusted; orders of magnitude and ratios between systems are preserved. The Sealmetrics tracker weights are exact — they are product scripts, identical for every customer.
 
@@ -50,10 +51,10 @@ Script URLs and tag configurations were extracted from the **real Google Tag Man
 
 The weight figures are the part of this report easiest to verify independently, and the one most often cited back at us. Four things trip up a re-run:
 
-- **`t.js` needs a query parameter**: `https://t.sealmetrics.com/t.js?id=<account-id>`. A bare GET returns HTTP 400. The account id is echoed into the script body, so the uncompressed size is a function of its length by a handful of bytes — the canonical 1,991 B corresponds to a 4-character id.
+- **`t.js` needs a query parameter**: `https://t.sealmetrics.com/t.js?id=<account-id>`. A bare GET returns HTTP 400. The account id is echoed into the script body, so the uncompressed size is a function of its length by a handful of bytes — the canonical 2,213 B corresponds to the id `measure`.
 - **Do not read `content-encoding` from `curl -I`.** Servers routinely skip compression on HEAD requests, so a gzipped asset looks uncompressed and the wire figure comes out several times too high. Read the headers from the same GET that fetches the bytes.
 - **Do not use `curl`'s `%{size_download}`.** It reports bytes handed to the transfer regardless of `--compressed`. Count the bytes on disk instead.
-- **Validate against `t.js` before measuring any vendor.** It should return ~1,128 B on the wire and 1,991 B uncompressed (the wire figure varies by a byte or two — gzip encoder variance). If it does not, the method is wrong and every other number in the run is too.
+- **Validate against `t.js` before measuring any vendor.** It should return 2,213 B on 3 December 2026 (served uncompressed, so wire and uncompressed bytes are the same; the figure changes with the account id length and with each release). If it does not, the method is wrong and every other number in the run is too.
 
 ### How consent is treated
 
@@ -61,74 +62,54 @@ Every GA4 measurement and model in this report represents its technical chain *o
 
 ## Script weight
 
-What travels over the network determines when the first hit can fire. The legacy v1 tracker is also served **uncompressed**, so its wire weight is its raw weight.
+Script size determines how long the first hit takes to fire. All figures below are **uncompressed** sizes, the only value that is comparable across scripts while `t.js` is served without compression. The legacy v1 tracker is also served uncompressed.
 
 | | Sealmetrics (current) | Sealmetrics v1 (legacy) | GA4 (gtag.js) |
 |---|---|---|---|
-| **Transferred over the network** | **1.1 KB** (gzip) | 13.7 KB (no gzip) | ~146 KB (gzip) |
-| **Uncompressed (what the CPU parses)** | 2.0 KB | 13.7 KB | ~409 KB |
-| **Relative wire weight** | 1× | 12× | ~132× |
+| **Uncompressed script size** | **2.2 KB** (2,213 B, 3 Dec 2026) | 13.7 KB (Aug 2026) | ~437 KB (447,537 B, 3 Dec 2026) |
+| **Relative size** | 1× | ~6× | ~202× |
 
 <BarChart
-  note="Transferred over the network — true linear scale"
+  note="Uncompressed script size"
   items={[
-    {label: 'Sealmetrics', sublabel: 't.js', value: 1122, display: '1.1 KB', color: 'seal'},
-    {label: 'Sealmetrics v1', sublabel: 'legacy', value: 13686, display: '13.7 KB — no gzip', color: 'legacy'},
-    {label: 'GA4', sublabel: 'gtag.js', value: 149087, display: '~146 KB', color: 'ga4'},
-  ]}
-/>
-
-<BarChart
-  note="Uncompressed JavaScript the device has to parse"
-  items={[
-    {label: 'Sealmetrics', value: 1985, display: '2.0 KB', color: 'seal'},
+    {label: 'Sealmetrics', value: 2213, display: '2.2 KB', color: 'seal'},
     {label: 'Sealmetrics v1', value: 13686, display: '13.7 KB', color: 'legacy'},
-    {label: 'GA4', value: 419259, display: '~409 KB', color: 'ga4'},
+    {label: 'GA4', value: 447537, display: '~437 KB', color: 'ga4'},
   ]}
 />
 
-**The TCP detail that matters:** the current tracker's 1.1 KB fits in a single packet and arrives in the first round-trip. The v1 tracker's 13.7 KB uncompressed sits right at the edge of TCP's initial congestion window (~14.6 KB, [RFC 6928](https://datatracker.ietf.org/doc/html/rfc6928)), and GA4's ~146 KB needs 4–5 slow-start round-trips. When the visitor is far from the server, every extra round-trip multiplies latency.
+**The TCP detail that matters:** the current tracker's 2.2 KB fits well inside TCP's initial congestion window (~14.6 KB, [RFC 6928](https://datatracker.ietf.org/doc/html/rfc6928)) and arrives in the first round-trip. The v1 tracker's 13.7 KB sits right at the edge of that window, and GA4's payload needs 4–5 slow-start round-trips. When the visitor is far from the server, every extra round-trip multiplies latency.
 
 ## Matomo and Piwik PRO
 
 Matomo and Piwik PRO are the alternatives most often evaluated alongside Sealmetrics by teams leaving GA4 for privacy reasons, so they belong in a weight comparison even though the rest of this report predates them. Both descend from the same open-source `piwik.js` tracking client, and both land between Sealmetrics and GA4 — far closer to GA4.
 
-Measured **27 August 2026**, identical method to the pass above: one GET per script with `Accept-Encoding: gzip`, bytes counted on disk, headers read from that same GET. Sealmetrics and GA4 were re-measured in the same pass so all four rows share one snapshot.
+Measured **3 December 2026**, same method as above (desktop Chrome User-Agent, `Accept-Encoding: gzip`, bytes counted on disk, headers read from that same GET), uncompressed sizes. Sealmetrics and GA4 were measured in the same pass so all four rows share one snapshot.
 
-| Vendor | Script measured | On the wire (gzip) | Parsed by the CPU | Wire weight vs Sealmetrics |
-|---|---|---|---|---|
-| **Sealmetrics** | `t.sealmetrics.com/t.js` | **1,126 B** | **1,991 B** | 1× |
-| Piwik PRO | `demo.piwik.pro/ppms.js` | 26,762 B (~26 KB) | 69,075 B (~67 KB) | **~24×** |
-| Matomo | `demo.matomo.cloud/matomo.js` | 47,354 B (~46 KB) | 156,183 B (~153 KB) | **~42×** |
-| GA4 | `googletagmanager.com/gtag/js` | 148,679 B (~145 KB) | 417,429 B (~408 KB) | **132×** |
-
-<BarChart
-  note="Transferred over the network (gzip), 27 August 2026 — true linear scale"
-  items={[
-    {label: 'Sealmetrics', sublabel: 't.js', value: 1126, display: '1.1 KB', color: 'seal'},
-    {label: 'Piwik PRO', sublabel: 'ppms.js', value: 26762, display: '~26 KB', color: 'piwik'},
-    {label: 'Matomo', sublabel: 'matomo.js', value: 47354, display: '~46 KB', color: 'matomo'},
-    {label: 'GA4', sublabel: 'gtag.js', value: 148679, display: '~145 KB', color: 'ga4'},
-  ]}
-/>
+| Vendor | Script measured | Uncompressed | Size vs Sealmetrics |
+|---|---|---|---|
+| **Sealmetrics** | `t.sealmetrics.com/t.js` | **2,213 B** (~2.2 KB) | 1× |
+| Piwik PRO | `demo.piwik.pro/ppms.js` | 70,242 B (~69 KB) | **~32×** |
+| Matomo | `demo.matomo.cloud/matomo.js` | 227,274 B (~222 KB) | **~103×** |
+| GA4 | `googletagmanager.com/gtag/js` | 447,537 B (~437 KB) | **~202×** |
 
 <BarChart
-  note="Uncompressed JavaScript the device has to parse, 27 August 2026"
+  note="Uncompressed script size, 3 December 2026"
   items={[
-    {label: 'Sealmetrics', value: 1991, display: '2.0 KB', color: 'seal'},
-    {label: 'Piwik PRO', value: 69075, display: '~67 KB', color: 'piwik'},
-    {label: 'Matomo', value: 156183, display: '~153 KB', color: 'matomo'},
-    {label: 'GA4', value: 417429, display: '~408 KB', color: 'ga4'},
+    {label: 'Sealmetrics', value: 2213, display: '2.2 KB', color: 'seal'},
+    {label: 'Piwik PRO', value: 70242, display: '~69 KB', color: 'piwik'},
+    {label: 'Matomo', value: 227274, display: '~222 KB', color: 'matomo'},
+    {label: 'GA4', value: 447537, display: '~437 KB', color: 'ga4'},
   ]}
 />
 
 Reading these numbers:
 
-- **Piwik PRO is the lightest of the three incumbents**, and by a wide margin over GA4 — roughly a fifth of `gtag.js` on the wire. It is still ~24× the Sealmetrics tracker, and its ~67 KB of JavaScript still has to be parsed on the visitor's device.
-- **Matomo sits between the two**, at ~42×. Its ~153 KB parse cost is the figure that matters on mobile: the TCP and CPU arguments made earlier in this report apply to it in the same direction as to GA4, just at a smaller multiple.
-- **`matomo.js` is not a fixed size.** Matomo compiles the tracker code of installed plugins into the file it serves — the build measured here carries the MediaAnalytics and FormAnalytics extensions. A bare install serves less, a plugin-heavy one more. Treat ~46 KB as this instance's figure, not a constant for every Matomo deployment.
-- **Only the Sealmetrics tracker fits in one TCP packet.** At 1,126 B it arrives in the first round-trip; `ppms.js` and `matomo.js` both exceed TCP's initial congestion window (~14.6 KB) and need extra slow-start round-trips before the script is even complete.
-- **GA4 drifted ~1 KB between the 9 and 27 August passes** — visible in the ~146 KB above versus ~145 KB here. The ratio holds at 132×, and the drift is the reason these figures carry dates.
+- **Piwik PRO is the lightest of the three incumbents**, and by a wide margin over GA4 — roughly a sixth of `gtag.js` by size. It is still ~32× the Sealmetrics tracker, and its ~69 KB of JavaScript still has to be parsed on the visitor's device.
+- **Matomo sits between the two**, at ~103×. Its ~222 KB parse cost is the figure that matters on mobile: the TCP and CPU arguments made earlier in this report apply to it in the same direction as to GA4, just at a smaller multiple.
+- **`matomo.js` is not a fixed size.** Matomo compiles the tracker code of installed plugins into the file it serves — the build measured here carries the MediaAnalytics and FormAnalytics extensions. A bare install serves less, a plugin-heavy one more. Treat ~222 KB as this instance's figure (it was ~153 KB uncompressed on 27 August), not a constant for every Matomo deployment.
+- **Only the Sealmetrics tracker is small enough to arrive in the first round-trip.** At 2,213 B it fits inside TCP's initial congestion window (~14.6 KB); `ppms.js` and `matomo.js` are ~32× and ~103× larger and still exceed that window when compressed, so they need extra slow-start round-trips before the script is even complete.
+- **Every script moves between passes.** `gtag.js` was ~408 KB uncompressed on 27 August and ~437 KB on 3 December; `ppms.js` ~67 KB and ~69 KB; and `t.js` itself 1,991 B and 2,213 B. The drift is the reason these figures carry dates.
 
 :::note[What this pass covers, and what it does not]
 
@@ -141,10 +122,10 @@ This is a **script-weight measurement only**. The delivery-chain, latency, time-
 | | Sealmetrics (current) | Sealmetrics v1 (legacy) | GA4 |
 |---|---|---|---|
 | Protocol | HTTP/2 | HTTP/1.1 | HTTP/2 + HTTP/3 |
-| Compression | gzip (1.1 KB) | none | gzip |
+| Compression | none (served uncompressed as of 3 Dec 2026) | none | gzip |
 | Origin | Dedicated Go service (Dublin) | nginx (Dublin) | Google global anycast CDN |
-| Requests until first hit | 1 script → immediate beacon | loader + script + hit (2 steps) | gtag ~146 KB + collect on a 2nd domain |
-| Hit transport | `sendBeacon` — survives page close | standard request after tracker loads | beacon/fetch after evaluating ~409 KB |
+| Requests until first hit | 1 script → immediate beacon | loader + script + hit (2 steps) | gtag script + collect on a 2nd domain |
+| Hit transport | `sendBeacon` — survives page close | standard request after tracker loads | beacon/fetch after evaluating ~437 KB |
 | Data pipeline | Go → RabbitMQ → ClickHouse (columnar, real time) | legacy monolithic stack | batch processing; reports lag 24–48 h with thresholds |
 
 ## Measured latency (fiber, Spain)
@@ -158,7 +139,7 @@ Median of 3 samples with warm DNS. Even in the best possible network scenario, t
 | Time to first byte | ~110 ms | ~190–280 ms | ~110–140 ms |
 | Script fully downloaded | **~110 ms** | ~190–340 ms | ~210–290 ms |
 
-GA4 wins on network proximity (a Google edge in every city) but loses it all on volume: even with a better RTT, downloading ~146 KB takes twice as long as downloading 1.1 KB from Dublin — and after that, ~409 KB of JavaScript still has to be parsed on the visitor's device.
+GA4 wins on network proximity (a Google edge in every city) but loses it all on volume: even with a better RTT, downloading the gtag.js payload took about twice as long as downloading `t.js` from Dublin in the July 2026 latency run — and after that, ~437 KB of JavaScript still has to be parsed on the visitor's device.
 
 ## Time to first hit: four network scenarios
 
@@ -188,7 +169,7 @@ GA4's connection phase is the shortest of the three — its edge is 15 ms away. 
 | Sealmetrics v1 | ~260 ms | ~250 ms | ~35 ms | ~80 ms | ~0.6–0.9 s |
 | GA4 | ~120 ms | ~380 ms | ~400 ms | ~100 ms | ~1.0–1.5 s |
 
-On a mid-range phone, CPU becomes GA4's largest phase: parsing ~409 KB costs more than the current tracker's entire chain.
+On a mid-range phone, CPU becomes GA4's largest phase: parsing ~437 KB costs more than the current tracker's entire chain.
 
 **3G / weak signal** (RTT ~200 ms, 1.5 Mbps, slow CPU):
 
@@ -216,14 +197,13 @@ The most illustrative case: GA4 has its best connection here (an edge in the vis
 |---|---|---|---|
 | TLS connections needed | 1 | 1 | 2 (gtag + collect) |
 | Round-trips until the hit | ~3 | ~5–6 | ~7–9 |
-| Bytes over the network | 1.1 KB | 13.7 KB | ~170 KB |
-| JavaScript to parse | 2.0 KB | 13.7 KB | ~510 KB |
+| Script size (uncompressed) | 2.2 KB | 13.7 KB | ~510 KB (scenario model) |
 
 ### The hidden cost: parsing JavaScript has no CDN
 
 A global edge brings bytes closer, but parsing always happens on the visitor's device. Estimated parse + execution cost by device class:
 
-| Device | Sealmetrics · 2 KB | v1 · 13.7 KB | GA4 · ~510 KB |
+| Device | Sealmetrics · 2.2 KB | v1 · 13.7 KB | GA4 · ~510 KB (modeled) |
 |---|---|---|---|
 | Laptop / high-end | under 1 ms | ~5 ms | ~120–250 ms |
 | Mid-range phone | ~2 ms | ~15 ms | ~300–500 ms |
@@ -244,7 +224,7 @@ Every visit that abandons the page **before** the pixel fires is invisible traff
 
 **Current tracker chain — one step:**
 
-1. `t.js` downloads: 1.1 KB, HTTP/2, one packet.
+1. `t.js` downloads: 2.2 KB, HTTP/2, within the first congestion window.
 2. The pageview fires from inside the script itself via `sendBeacon` — no dependencies, no race.
 3. The beacon survives even if the visitor closes or navigates away: the browser delivers it anyway.
 4. The Go ingestion service acknowledges in milliseconds → RabbitMQ → ClickHouse.
@@ -273,7 +253,7 @@ GA4 also uses beacon-style transport — its problem is not the transport but th
 
 | Comparison | Traffic difference | Where it comes from |
 |---|---|---|
-| Current vs legacy v1 | **+25–30% on average** | Observed on dual-tagged accounts (both trackers in parallel on the same site). Gain concentrated in mobile traffic, slow connections, and visitors far from Dublin: earlier fire, race-free chain, `sendBeacon`, HTTP/2, and compression. |
+| Current vs legacy v1 | **+25–30% on average** | Observed on dual-tagged accounts (both trackers in parallel on the same site). Gain concentrated in mobile traffic, slow connections, and visitors far from Dublin: earlier fire, race-free chain, `sendBeacon`, HTTP/2, and HTTP/2. |
 | Current vs GA4 (EU markets) | **Specific to each site** | Three GA4 losses the Sealmetrics tracker does not have: consent banner rejection/ignoring, blocking of Google domains by browsers and filter lists (partially overlapping), and abandonment before gtag fires. How large they are depends on the site — measure it side by side; in the [Incapto case](https://sealmetrics.com/case-studies/incapto/) (one store, not a benchmark), GA4 did not record 29% of real visits. |
 
 ### Session window change ("Rejoined Traffic"): 6 h → 2 h
@@ -304,9 +284,9 @@ This effect is **more granular measurement, not newly captured traffic**: it add
 
 :::note[In short]
 
-- Measured 9 and 27 August 2026: Sealmetrics `t.js` is 1.1 KB on the wire (2.0 KB parsed) — 12× lighter than the legacy v1 tracker, ~24× lighter than Piwik PRO, ~42× lighter than Matomo and ~132× lighter than GA4's gtag.js.
+- Measured 3 December 2026, uncompressed: Sealmetrics `t.js` is 2.2 KB — ~6× lighter than the legacy v1 tracker (measured August 2026), ~32× lighter than Piwik PRO, ~103× lighter than Matomo and ~202× lighter than GA4's gtag.js.
 - Dual-tagged sites measure 25–30% more traffic with the current tracker than with v1; the gap vs GA4 in EU markets is specific to each site, and no timing or capture claim is made for Matomo or Piwik PRO.
-- The current tracker fires from a single 1-packet script via `sendBeacon`, so the hit survives page close; install it directly in the `<head>` and never gate it behind consent in GTM.
+- The current tracker fires from a single small script via `sendBeacon`, so the hit survives page close; install it directly in the `<head>` and never gate it behind consent in GTM.
 
 :::
 

@@ -73,8 +73,8 @@ export default function Page() {
             Astro, Remix, SvelteKit — usan el script estándar más la API de
             eventos. La instalación lleva entre 5 y 30 minutos según la
             plataforma, y los módulos envían los eventos de pedido sin
-            configurarlos a mano. El tracker pesa unos 1,1 KB comprimido, unas
-            132 veces menos que GA4 según la medición de agosto de 2026. No
+            configurarlos a mano. El tracker pesa unos 2,2 KB sin comprimir, unas
+            202 veces menos que GA4 según la medición del 3 de diciembre de 2026. No
             escribe cookies ni identificadores en el dispositivo del visitante;
             que un despliegue pueda prescindir del banner de consentimiento
             depende de su configuración y del criterio de cada autoridad

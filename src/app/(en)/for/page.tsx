@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 
 const roles = [
   { slug: "cmo", name: "CMOs", tagline: "Agree the total with finance, then argue the channel split." },
-  { slug: "cto", name: "CTOs & engineering", tagline: "A 1.1 KB script, no device storage, and the data behind an API." },
+  { slug: "cto", name: "CTOs & engineering", tagline: "A 2.2 KB script, no device storage, and the data behind an API." },
   { slug: "dpo", name: "DPOs & legal", tagline: "The vendor review against the DPA: data, retention, sub-processors." },
 ];
 

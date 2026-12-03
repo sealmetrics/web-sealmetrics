@@ -76,7 +76,7 @@ const FAQ = [
   },
   {
     "question": "Which has better performance?",
-    "answer": "Both scripts are a few kilobytes and load deferred: measured on 3 December 2026, Plausible's script was 1.3 KB gzipped and Sealmetrics' 2.2 KB. Neither will move your Core Web Vitals in a way users notice."
+    "answer": "Both scripts are a few kilobytes and load deferred: measured on 3 December 2026, Plausible's script was 2.8 KB and Sealmetrics' 2.2 KB, both uncompressed. Neither will move your Core Web Vitals in a way users notice."
   },
   {
     "question": "Can I use both together?",
@@ -176,7 +176,7 @@ export default function SealmetricsVsPlausiblePage() {
             <ul className={dashList}>
               <li>Open source under the AGPLv3 (<a href="https://plausible.io/open-source-website-analytics" className={link} target="_blank" rel="noopener noreferrer">open source</a>)</li>
               <li>Cloud service, or the free self-hosted Community Edition (<a href="https://plausible.io/open-source-website-analytics" className={link} target="_blank" rel="noopener noreferrer">open source</a>)</li>
-              <li>Lightweight script: 1.3 KB gzipped, 2.8 KB uncompressed (<code className={code}>plausible.io/js/script.js</code>, measured 3 December 2026)</li>
+              <li>Lightweight script: 2.8 KB uncompressed (<code className={code}>plausible.io/js/script.js</code>, measured 3 December 2026)</li>
               <li>No cookies (<a href="https://plausible.io/data-policy" className={link} target="_blank" rel="noopener noreferrer">data policy</a>)</li>
               <li>Made and hosted in the EU (<a href="https://plausible.io/#pricing" className={link} target="_blank" rel="noopener noreferrer">plausible.io</a>)</li>
               <li>Simple, minimalist dashboard</li>
@@ -324,7 +324,7 @@ export default function SealmetricsVsPlausiblePage() {
                   <tr><th className={th}>Feature</th><th className={th}>Plausible</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
                 <tbody>
-                    <tr><td className={td}><strong>Script size</strong> (measured 3 Dec 2026)</td><td className={td}>1.3 KB gzipped / 2.8 KB</td><td className={td}>2.2 KB</td></tr>
+                    <tr><td className={td}><strong>Script size</strong> (uncompressed, measured 3 Dec 2026)</td><td className={td}>2.8 KB</td><td className={td}>2.2 KB</td></tr>
                     <tr><td className={td}><strong>Self-hosted option</strong></td><td className={td}>Yes, Community Edition</td><td className={td}>No (cloud only)</td></tr>
                     <tr><td className={td}><strong>Google Search Console</strong></td><td className={td}>Native integration (<a href="https://plausible.io/docs/google-search-console-integration" className={link} target="_blank" rel="noopener noreferrer">docs</a>)</td><td className={td}>Via MCP, not a native connector</td></tr>
                     <tr><td className={td}><strong>Data Studio</strong></td><td className={td}>Connector on Business</td><td className={td}>Official connector</td></tr>

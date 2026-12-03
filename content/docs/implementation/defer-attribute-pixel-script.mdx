@@ -13,7 +13,7 @@ Without `defer`, a `<script src="...">` tag is **render-blocking** by default: t
 
 ## Why It Matters for the Sealmetrics Pixel
 
-The Sealmetrics tracker is a tiny script (around 1 KB gzipped) that runs once on load, hooks the History API for SPA navigation, and sends the initial pageview. None of this work needs to happen before the page renders, so making it render-blocking only delays your content for no benefit. Adding `defer` lets the browser paint your page first and run the tracker afterward, with no loss of tracking accuracy.
+The Sealmetrics tracker is a tiny script (about 2.2 KB uncompressed) that runs once on load, hooks the History API for SPA navigation, and sends the initial pageview. None of this work needs to happen before the page renders, so making it render-blocking only delays your content for no benefit. Adding `defer` lets the browser paint your page first and run the tracker afterward, with no loss of tracking accuracy.
 
 `defer` does **not** change what the tracker does or measures. It only changes *when* the script executes:
 

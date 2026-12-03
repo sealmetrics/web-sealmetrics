@@ -20,7 +20,7 @@ Matomo facts checked 2026-09-04 on matomo.org; each row links to the page it was
 | Data residency | Dublin, Ireland only ([details](/docs/security-privacy/data-location/)) | Cloud: Frankfurt, Germany; On-Premise: your choice ([source](https://matomo.org/pricing/)) |
 | Vendor's position on consent | No banner needed for its own measurement (self-assessed; Germany: open question) | "No need for cookie consent screens" once anonymisation techniques are configured ([source](https://matomo.org/gdpr-analytics/)); consent-free operation depends on a checklist of settings ([source](https://matomo.org/faq/new-to-piwik/how-do-i-use-matomo-analytics-without-consent-or-cookie-banner/)) |
 | Accuracy without cookies | Designed for it — no unique-visitor metric to degrade | Unique and returning visitors "will be inaccurate" when cookies are disabled ([source](https://matomo.org/faq/general/faq_156/)) |
-| Script size (gzipped) | 1.1 KB ([measured](/docs/guides/tracker-performance-report/)) | Not published; Sealmetrics measured ~46 KB on the vendor demo instance, 27 Aug 2026 — varies with installed plugins ([method](/docs/guides/tracker-performance-report/)) |
+| Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | Not published; Sealmetrics measured ~222 KB on the vendor demo instance, 3 Dec 2026 — varies with installed plugins ([method](/docs/guides/tracker-performance-report/)) |
 | Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | On-Premise free; Cloud has a free trial, paid plans from about €29/month — see [pricing](https://matomo.org/pricing/) |
 
 ## How each one measures visitors
@@ -39,7 +39,7 @@ Sealmetrics has no cookie mode to switch off. Every hit carries only what's need
 
 - You want consent-free measurement without a configuration checklist — there is no IP masking to set, no cookie to disable, no User ID feature to leave off.
 - You do not want any identifier derived from the IP address, even a daily-rotated hash.
-- You want a light tracker: Matomo's script measured roughly 42 times heavier on the wire than Sealmetrics'.
+- You want a light tracker: Matomo's script measured roughly 103 times heavier uncompressed than Sealmetrics' (3 Dec 2026).
 
 ## Frequently asked questions
 

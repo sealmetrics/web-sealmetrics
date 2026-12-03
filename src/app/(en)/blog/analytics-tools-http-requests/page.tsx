@@ -109,8 +109,8 @@ export default function AnalyticsHttpRequestsPage() {
                   <td className="py-2.5 pr-4 font-medium text-text-primary">Sealmetrics</td>
                   <td className="py-2.5 px-3 text-center font-mono text-[#267A5E]">2</td>
                   <td className="py-2.5 px-3 text-center font-mono text-[#267A5E]">1</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">1.3</td>
-                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">Script (1.1 KB) + beacon to first-party endpoint</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">2.4</td>
+                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">Script (2.2 KB, served uncompressed) + beacon to first-party endpoint</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Plausible</td>
@@ -191,9 +191,9 @@ export default function AnalyticsHttpRequestsPage() {
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '1.7%', minWidth: '5px', backgroundColor: 'var(--color-green-muted)' }} />
+                <div className="h-full rounded-v5" style={{ width: '1.4%', minWidth: '5px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-primary w-[65px] shrink-0 text-right">1.3 KB</span>
+              <span className="text-[0.75rem] font-mono text-text-primary w-[65px] shrink-0 text-right">2.4 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
@@ -245,15 +245,15 @@ export default function AnalyticsHttpRequestsPage() {
               6 requests across 4 domains
             </span>{" "}
             and transfers 175 KB. Sealmetrics fires 2 requests to 1 domain
-            and transfers 1.3 KB. That is a{" "}
+            and transfers 2.4 KB. That is a{" "}
             <span className="font-mono font-medium text-text-primary">
-              134x difference
+              73x difference
             </span>{" "}
             in bytes transferred.
           </p>
 
           <CommercialModule
-            hook="The Sealmetrics row reads 2 requests, 1 domain, 2.7 KB. Open your own network tab, filter by analytics, and compare."
+            hook="The Sealmetrics row reads 2 requests, 1 domain, 2.4 KB. Open your own network tab, filter by analytics, and compare."
           />
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -348,7 +348,7 @@ export default function AnalyticsHttpRequestsPage() {
           </p>
 
           <p>
-            Sealmetrics&apos; 1.3 KB total — a 1.1 KB script and a small
+            Sealmetrics&apos; 2.4 KB total — a 2.2 KB script and a small
             beacon — goes to a single first-party endpoint. No visitor IDs
             to sync. No cross-domain stitching. No remarketing payloads.{" "}
             <Link
@@ -367,7 +367,9 @@ export default function AnalyticsHttpRequestsPage() {
 
           <p>
             We tested each tool on an identical HTML page with a single
-            analytics snippet. The steps were reproducible:
+            analytics snippet. The Sealmetrics row was updated on 3 December
+            2026 for the current t.js, which is served uncompressed (2.2 KB, plus
+            the beacon); the other rows are as first measured. The steps were reproducible:
           </p>
 
           <ol className="list-decimal list-inside space-y-2 ml-1">
@@ -391,7 +393,7 @@ export default function AnalyticsHttpRequestsPage() {
 
           <p>
             Your analytics tool should measure your site, not slow it down.
-            Two requests totaling 1.3 KB to one first-party domain measures traffic without depending on consent through{" "}
+            Two requests totaling 2.4 KB to one first-party domain measures traffic without depending on consent through{" "}
             <Link
               href="/how-it-works"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"

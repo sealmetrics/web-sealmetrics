@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "We Measured Every Analytics Script. Here Is What We Found.",
   description:
-    "We measured major analytics scripts from production CDNs. GA4 was 132x heavier than Sealmetrics, the lightest of the ten tools tested.",
+    "We measured ten analytics scripts from production CDNs. GA4 was about 202x larger than Sealmetrics, the smallest (uncompressed, 3 Dec 2026).",
   openGraph: {
     title: "We Measured Every Analytics Script. Here Is What We Found.",
     description:
@@ -66,10 +66,8 @@ export default function MeasuredScriptsPage() {
             Key Takeaways
           </h2>
           <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
-            <li>GA4 is 132x heavier than Sealmetrics (145.6 KB vs 1.1 KB gzipped), and the Adobe stack is 155x heavier at ~170 KB. Sealmetrics was the lightest measured, ahead of Plausible at 1.3 KB.</li>
-            <li>For a site with 100,000 monthly visitors, GA4 consumes 14.9 GB of bandwidth per month versus 113 MB for Sealmetrics.</li>
+            <li>GA4 is about 202x larger than Sealmetrics (437 KB vs 2.2 KB uncompressed), and the Adobe stack about 330x larger at ~730 KB parsed. Sealmetrics was the smallest measured, ahead of Plausible at 2.8 KB.</li>
             <li>Enterprise analytics scripts carry legacy code for cross-site tracking and fingerprinting — features now illegal under GDPR or blocked by browsers.</li>
-            <li>At 1 million pageviews/month, GA4 generates approximately 30 kg of CO2 annually versus 0.6 kg for Sealmetrics.</li>
           </ul>
         </div>
 
@@ -77,18 +75,19 @@ export default function MeasuredScriptsPage() {
           <p>
             We downloaded the main analytics scripts from every major provider
             — directly from their production CDNs. Not from documentation
-            pages. Not from marketing claims. The actual minified, gzipped
-            files that load on your visitors&apos; browsers.
+            pages. Not from marketing claims. The actual files that load on
+            your visitors&apos; browsers.
           </p>
 
           <p className="text-[0.95rem] text-text-tertiary border-l-2 border-warm-200 pl-4">
             <strong className="text-text-secondary">Method.</strong> One GET per
             script with <code className="font-mono text-[0.85rem]">Accept-Encoding: gzip</code>,
             bytes counted on disk, response headers read from the same request.
-            &ldquo;On the wire&rdquo; is what actually crosses the network;
-            &ldquo;uncompressed&rdquo; is what the browser then has to parse.
-            Measured 9 August 2026 — vendors ship changes constantly, so treat
-            these as a dated snapshot rather than fixed constants.
+            The table shows the size after decompression for every script, so
+            all rows measure the same thing: the code the browser has to parse.
+            Measured 3 December 2026 with a desktop Chrome User-Agent — vendors
+            ship changes constantly, so treat these as a dated snapshot rather
+            than fixed constants.
           </p>
 
           <p className="text-[0.95rem] text-text-tertiary border-l-2 border-warm-200 pl-4">
@@ -97,9 +96,9 @@ export default function MeasuredScriptsPage() {
             fetch: it loads as a per-customer Launch container plus
             AppMeasurement, the ActivityMap module and rule payloads. Those
             figures come from a field measurement on a real European media site
-            running Adobe and Sealmetrics side by side — ~150 KB for the Launch
-            container and ~20 KB for AppMeasurement and modules, ~170 KB in
-            total. It is a real number from a real page, but it is a stack, not
+            running Adobe and Sealmetrics side by side (July 2026) — ~670 KB of
+            JavaScript for the Launch container and ~55 KB for AppMeasurement
+            and modules, ~730 KB parsed in total. It is a real number from a real page, but it is a stack, not
             a single file, so it is not strictly like-for-like with the rows
             above.
           </p>
@@ -113,60 +112,59 @@ export default function MeasuredScriptsPage() {
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-2.5 pr-4 text-text-secondary font-medium">Tool</th>
-                  <th className="text-right py-2.5 text-text-secondary font-medium">On the wire (gzip)</th>
                   <th className="text-right py-2.5 text-text-secondary font-medium">Uncompressed</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 font-medium text-text-primary">Sealmetrics</td>
-                  <td className="py-2.5 text-right font-mono text-[#267A5E]">1.1 KB</td>
-                  <td className="py-2.5 text-right font-mono text-text-tertiary">1.9 KB</td>
+                  <td className="py-2.5 text-right font-mono text-[#267A5E]">2.2 KB</td>
+
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Plausible</td>
-                  <td className="py-2.5 text-right font-mono text-text-body">1.3 KB</td>
-                  <td className="py-2.5 text-right font-mono text-text-tertiary">2.8 KB</td>
+                  <td className="py-2.5 text-right font-mono text-text-body">2.8 KB</td>
+
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Fathom</td>
-                  <td className="py-2.5 text-right font-mono text-text-body">2.0 KB</td>
-                  <td className="py-2.5 text-right font-mono text-text-tertiary">6.7 KB</td>
+                  <td className="py-2.5 text-right font-mono text-text-body">6.8 KB</td>
+
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Simple Analytics</td>
-                  <td className="py-2.5 text-right font-mono text-text-body">3.8 KB</td>
-                  <td className="py-2.5 text-right font-mono text-text-tertiary">7.3 KB</td>
+                  <td className="py-2.5 text-right font-mono text-text-body">9.4 KB</td>
+
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Piwik PRO</td>
-                  <td className="py-2.5 text-right font-mono text-text-body">26.2 KB</td>
-                  <td className="py-2.5 text-right font-mono text-text-tertiary">67.5 KB</td>
+                  <td className="py-2.5 text-right font-mono text-text-body">69 KB</td>
+
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Mixpanel</td>
-                  <td className="py-2.5 text-right font-mono text-text-body">32.6 KB</td>
-                  <td className="py-2.5 text-right font-mono text-text-tertiary">101.5 KB</td>
+                  <td className="py-2.5 text-right font-mono text-text-body">126 KB</td>
+
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Matomo</td>
-                  <td className="py-2.5 text-right font-mono text-text-body">46.2 KB</td>
-                  <td className="py-2.5 text-right font-mono text-text-tertiary">152.5 KB</td>
+                  <td className="py-2.5 text-right font-mono text-text-body">222 KB</td>
+
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">PostHog</td>
-                  <td className="py-2.5 text-right font-mono text-text-body">76.2 KB</td>
-                  <td className="py-2.5 text-right font-mono text-text-tertiary">237.8 KB</td>
+                  <td className="py-2.5 text-right font-mono text-text-body">400 KB</td>
+
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Google Analytics 4</td>
-                  <td className="py-2.5 text-right font-mono text-red-alert">145.6 KB</td>
-                  <td className="py-2.5 text-right font-mono text-text-tertiary">409.4 KB</td>
+                  <td className="py-2.5 text-right font-mono text-red-alert">437 KB</td>
+
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Adobe Analytics&nbsp;†</td>
-                  <td className="py-2.5 text-right font-mono text-red-alert">~170 KB</td>
-                  <td className="py-2.5 text-right font-mono text-text-tertiary">~730 KB</td>
+                  <td className="py-2.5 text-right font-mono text-red-alert">~730 KB</td>
+
                 </tr>
               </tbody>
             </table>
@@ -177,86 +175,86 @@ export default function MeasuredScriptsPage() {
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '0.6%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+                <div className="h-full rounded-v5" style={{ width: '0.3%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-primary w-[65px] shrink-0 text-right">1.1 KB</span>
+              <span className="text-[0.75rem] font-mono text-text-primary w-[65px] shrink-0 text-right">2.2 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '0.8%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+                <div className="h-full rounded-v5" style={{ width: '0.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">1.3 KB</span>
+              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">2.8 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '1.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+                <div className="h-full rounded-v5" style={{ width: '0.9%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">2.0 KB</span>
+              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">6.8 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '2.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+                <div className="h-full rounded-v5" style={{ width: '1.3%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">3.8 KB</span>
+              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">9.4 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '15.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+                <div className="h-full rounded-v5" style={{ width: '9.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">26.2 KB</span>
+              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">69 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '19.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+                <div className="h-full rounded-v5" style={{ width: '17.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">32.6 KB</span>
+              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">126 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Matomo</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '27.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+                <div className="h-full rounded-v5" style={{ width: '30.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">46.2 KB</span>
+              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">222 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '44.8%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+                <div className="h-full rounded-v5" style={{ width: '54.8%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">76.2 KB</span>
+              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">400 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Google Analytics 4</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '85.6%', minWidth: '4px', backgroundColor: 'var(--color-red-alert)' }} />
+                <div className="h-full rounded-v5" style={{ width: '59.9%', minWidth: '4px', backgroundColor: 'var(--color-red-alert)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-red-alert w-[65px] shrink-0 text-right">145.6 KB</span>
+              <span className="text-[0.75rem] font-mono text-red-alert w-[65px] shrink-0 text-right">437 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe Analytics</span>
               <div className="flex-1 bg-warm-50 rounded-v5 h-6">
                 <div className="h-full rounded-v5" style={{ width: '100.0%', minWidth: '4px', backgroundColor: 'var(--color-red-alert)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-red-alert w-[65px] shrink-0 text-right">~170 KB</span>
+              <span className="text-[0.75rem] font-mono text-red-alert w-[65px] shrink-0 text-right">~730 KB</span>
             </div>
           </div>
 
           <p>
             GA4 is{" "}
             <span className="font-mono font-medium text-text-primary">
-              132x heavier
+              about 202x larger
             </span>{" "}
-            than Sealmetrics, and the Adobe stack is 155x heavier. Sealmetrics
-            is the lightest of the ten, just ahead of Plausible.
+            than Sealmetrics, and the Adobe stack about 330x larger. Sealmetrics
+            is the smallest of the ten, just ahead of Plausible.
           </p>
 
           <CommercialModule
-            hook="GA4 is 52x heavier than the 2.5 KB Sealmetrics script in this test. Weigh your own stack on your own pages and compare."
+            hook="GA4 is about 202x larger than the 2.2 KB Sealmetrics script in this test (uncompressed). Weigh your own stack on your own pages and compare."
           />
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -264,10 +262,11 @@ export default function MeasuredScriptsPage() {
           </h2>
 
           <p>
-            For a site with 100,000 monthly visitors, <a href="https://developers.google.com/tag-platform/gtagjs" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4&apos;s script</a> alone
-            consumes 14.9 GB of bandwidth per month. Sealmetrics consumes
-            113 MB. That is not a rounding error — it is a 132x difference in
-            network resources, battery drain, and page load time.
+            <a href="https://developers.google.com/tag-platform/gtagjs" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4&apos;s script</a> is
+            about 437 KB of JavaScript; Sealmetrics&apos; is 2.2 KB. That is not a
+            rounding error — it is a roughly 202x difference in code the visitor&apos;s
+            device has to download and parse, and it shows up in battery drain and
+            page load time.
           </p>
 
           <p>
@@ -311,9 +310,9 @@ export default function MeasuredScriptsPage() {
 
           <p>
             We downloaded scripts directly from production CDNs — the same
-            files that load on real visitor browsers. We measured minified
-            file sizes and applied standard gzip compression for consistency
-            across all tools. No marketing claims, no documentation numbers.
+            files that load on real visitor browsers. We requested each script
+            with gzip enabled and compared the size after decompression, so
+            every tool is measured on the same basis. No marketing claims, no documentation numbers.
             Just the actual bytes.
           </p>
 
@@ -323,7 +322,7 @@ export default function MeasuredScriptsPage() {
 
           <p>
             The script that measures your site performance is itself degrading
-            your site performance. A 1.1 KB script measures traffic without depending on consent
+            your site performance. A 2.2 KB script measures traffic without depending on consent
             through{" "}
             <Link href="/how-it-works" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless first-party collection</Link>
             , is designed for{" "}
@@ -346,7 +345,7 @@ export default function MeasuredScriptsPage() {
         </div>
 
         <CommercialModule
-          hook="Script weight is a tax every visitor pays on every pageview. See what measurement at 2.5 KB changes in your Core Web Vitals."
+          hook="Script weight is a tax every visitor pays on every pageview. See what measurement at 2.2 KB changes in your Core Web Vitals."
         />
 
         {/* Related */}

@@ -83,7 +83,7 @@ const FAQ = [
   },
   {
     "question": "What's the performance impact on my website?",
-    "answer": "Sealmetrics is light: measured on 3 December 2026, the tracker was 2.2 KB, loaded with defer, and it needs no consent banner script of its own. See the tracker performance report."
+    "answer": "Sealmetrics is light: measured on 3 December 2026, the tracker was 2.2 KB uncompressed, loaded with defer, and it needs no consent banner script of its own. See the tracker performance report."
   },
   {
     "question": "Is Sealmetrics suitable for mobile apps?",

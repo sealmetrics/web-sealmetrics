@@ -472,7 +472,7 @@ export const blogPosts: BlogPost[] = [
     slug: "we-measured-every-analytics-script",
     title: "We Measured Every Analytics Script. Here Is What We Found.",
     description:
-      "We measured major analytics scripts from production CDNs. GA4 was 132x heavier than Sealmetrics, the lightest of the ten tools tested.",
+      "We measured ten analytics scripts from production CDNs. GA4 was about 202x larger than Sealmetrics, the smallest (uncompressed, 3 Dec 2026).",
     date: "2026-02-20",
     dateModified: "2026-05-04",
     category: "Performance",
