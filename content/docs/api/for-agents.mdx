@@ -10,7 +10,7 @@ Everything an autonomous agent needs to read Sealmetrics analytics, in one place
 | | |
 |---|---|
 | **Base URL** | `https://my.sealmetrics.com/api/v1` |
-| **OpenAPI 3.1 spec** | [`/openapi.json`](https://docs.sealmetrics.com/openapi.json) · [`/openapi.yaml`](https://docs.sealmetrics.com/openapi.yaml) |
+| **OpenAPI 3.1 spec** | [`/docs/openapi.json`](/docs/openapi.json) |
 | **Hosted MCP server** | `https://mcp.sealmetrics.com/mcp` (Streamable HTTP) — [setup](/docs/integrations/mcp-server/) |
 | **Auth** | API key (`X-API-Key`), JWT bearer, or [OAuth 2.1 + PKCE](/docs/api/oauth/) |
 | **Headless account creation** | [`POST /provision`](/docs/api/provision/) |
@@ -18,7 +18,7 @@ Everything an autonomous agent needs to read Sealmetrics analytics, in one place
 | **Long-running work** | [Async export jobs + completion webhooks](/docs/api/exports/) |
 | **Error format** | One envelope, stable `error.code` — [catalogue](/docs/api/errors/) |
 | **Rate limits** | `X-RateLimit-*` on every response, `Retry-After` on 429 — [details](/docs/api/rate-limits/) |
-| **Docs for LLMs** | [`/llms.txt`](https://docs.sealmetrics.com/llms.txt) · [`/llms-full.txt`](https://docs.sealmetrics.com/llms-full.txt) |
+| **Docs for LLMs** | [`/docs/llms.txt`](/docs/llms.txt) · [`/docs/llms-full.txt`](/docs/llms-full.txt) |
 
 ## The recommended path: use the MCP server
 
@@ -38,10 +38,10 @@ Full client-by-client setup (Claude, ChatGPT, Cursor, Codex, VS Code): **[MCP Se
 
 ### 1. Read the spec first
 
-The complete machine-readable contract lives at **`https://docs.sealmetrics.com/openapi.json`** (OpenAPI 3.1, also available as YAML). Every operation carries an `operationId`, tags, parameter schemas, response schemas and the error responses described below. Generate a client from it rather than hand-rolling one:
+The complete machine-readable contract lives at **`https://sealmetrics.com/docs/openapi.json`** (OpenAPI 3.1). Every operation carries an `operationId`, tags, parameter schemas, response schemas and the error responses described below. Generate a client from it rather than hand-rolling one:
 
 ```bash
-curl -sO https://docs.sealmetrics.com/openapi.json
+curl -sO https://sealmetrics.com/docs/openapi.json
 npx @redocly/cli lint openapi.json          # validate
 npx @openapitools/openapi-generator-cli generate -i openapi.json -g python -o ./sm-client
 ```

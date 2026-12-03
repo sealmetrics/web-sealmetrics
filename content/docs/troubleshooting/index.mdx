@@ -114,15 +114,6 @@ For substantial discrepancies between Sealmetrics and your ERP / CRM / internal 
    }
    ```
 
-2. **Client-side check**
-   ```javascript
-   var orderId = 'ORD-123';
-   if (!localStorage.getItem('tracked_' + orderId)) {
-     sealmetrics.conv('purchase', 99.99, { order_id: orderId });
-     localStorage.setItem('tracked_' + orderId, 'true');
-   }
-   ```
-
 ### SPA Navigation Not Tracked
 
 **Symptoms:** Only first page view appears, navigation ignored

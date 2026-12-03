@@ -260,7 +260,7 @@ In **Settings → Checkout → Additional scripts**:
 
 Users might refresh the thank-you page. Prevent duplicates:
 
-**Option A: Server-side flag (recommended)**
+**Server-side flag**
 
 ```php
 <?php
@@ -273,16 +273,6 @@ if (!$order->is_tracked()) {
   $order->mark_as_tracked();
 }
 ?>
-```
-
-**Option B: Client-side localStorage**
-
-```javascript
-var orderId = 'ORD-12345';
-if (!localStorage.getItem('tracked_' + orderId)) {
-  sealmetrics.conv('purchase', 99.99);
-  localStorage.setItem('tracked_' + orderId, 'true');
-}
 ```
 
 ---
@@ -528,6 +518,6 @@ Now that tracking is set up:
 
 ## Need Help?
 
-- **Documentation**: [docs.sealmetrics.com](https://docs.sealmetrics.com)
+- **Documentation**: [sealmetrics.com/docs](/docs/)
 - **API Reference**: [Tracker API Reference](/docs/implementation/tracker/api-reference/)
 - **Support**: support@sealmetrics.com

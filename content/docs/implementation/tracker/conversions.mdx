@@ -278,19 +278,14 @@ Sealmetrics does not deduplicate conversions automatically. To prevent duplicate
 2. **One-time page**: Redirect after conversion so refreshing doesn't re-trigger
 3. **Session check**: Use your own session logic to track if conversion was already sent
 
-Example with localStorage (client-side):
+Example: render the conversion call only once per order ID, from your order system:
 
-```javascript
-var orderId = 'ORD-2025-001234';
-if (!localStorage.getItem('tracked_' + orderId)) {
-  sealmetrics.conv('purchase', 99.99);
-  localStorage.setItem('tracked_' + orderId, 'true');
+```php
+// PHP example
+if (!$order->isTracked()) {
+  echo '<script>sealmetrics.conv("purchase", ' . $order->getTotal() . ');</script>';
+  $order->markAsTracked();
 }
 ```
 
-:::note
-
-Sealmetrics does not use localStorage, but your deduplication logic can.
-
-:::
 
