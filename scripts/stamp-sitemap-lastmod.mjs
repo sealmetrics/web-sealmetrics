@@ -72,11 +72,14 @@ function walk(dir, acc = []) {
 }
 
 const hashes = new Map();
+const texts = new Map(); // kept to print on CI drift, so the difference can be compared
 for (const file of walk(OUT)) {
   let route = "/" + path.relative(OUT, file).replace(/\\/g, "/");
   route = route.replace(/index\.html$/, "").replace(/\.html$/, "/");
   if (!route.endsWith("/")) route += "/";
-  hashes.set(route, contentHash(readFileSync(file, "utf8")));
+  const html = readFileSync(file, "utf8");
+  hashes.set(route, contentHash(html));
+  if (process.env.CI) texts.set(route, html);
 }
 
 const manifest = existsSync(MANIFEST)
@@ -168,5 +171,13 @@ if (process.env.CI && changed + seeded > 0) {
       `          Fix: run \`npm run build\` locally and commit .seo-lastmod.json.\n` +
       `          Routes: ${drifted.slice(0, 20).join(", ")}`
   );
+  // The visible text of up to 3 drifted routes, to diff against a local build.
+  for (const r of drifted.slice(0, 3)) {
+    const html = texts.get(r.replace(/ \(new\)$/, ""));
+    if (!html) continue;
+    const main = html.match(/<main\b[\s\S]*?<\/main>/)?.[0] ?? html;
+    const text = main.replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    console.error(`\n[lastmod] TEXT ${r}\n${text}\n[lastmod] END ${r}`);
+  }
   process.exit(1);
 }
