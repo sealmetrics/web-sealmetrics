@@ -31,7 +31,7 @@ export function OpenChapterSidebar({ currentSlug }: { currentSlug: string }) {
                           aria-current={isActive ? "page" : undefined}
                           className={`flex items-baseline gap-3 py-1.5 pl-3 pr-2 -ml-3 border-l-2 no-underline text-[0.85rem] leading-snug transition-colors ${
                             isActive
-                              ? "border-brand text-ink font-medium bg-v5-paper"
+                              ? "border-brand text-ink font-medium bg-paper"
                               : "border-transparent text-text-secondary hover:text-ink hover:border-warm-200"
                           }`}
                         >

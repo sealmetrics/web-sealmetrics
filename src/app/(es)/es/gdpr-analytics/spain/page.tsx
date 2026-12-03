@@ -146,7 +146,7 @@ export default function Page() {
         })}
       />
 
-      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-12">
+      <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             País — España · AEPD
@@ -158,7 +158,7 @@ export default function Page() {
             </em>
           </h1>
           <p
-            className="text-v5-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]"
+            className="text-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]"
             style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
           >
             La guía de cookies de la AEPD de 2024 deja la medición de audiencia
@@ -194,10 +194,10 @@ export default function Page() {
         ]}
       />
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Las 4 condiciones de la excepción de la AEPD</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             La guía de la AEPD es menos prescriptiva que la autoevaluación de
             14 puntos de la CNIL, pero las condiciones de fondo convergen.
             Cuatro requisitos de arquitectura:
@@ -205,23 +205,23 @@ export default function Page() {
 
           <div className="mt-10 space-y-7">
             {criteria.map((c) => (
-              <div key={c.n} className="border border-v5-line-light rounded-v5-lg p-6 bg-v5-paper-white">
+              <div key={c.n} className="border border-line-light rounded-card p-6 bg-paper-white">
                 <div className="flex items-baseline gap-4 mb-3">
-                  <span className="font-v5-mono text-[13px] font-semibold text-brand">{c.n}</span>
-                  <h3 className="text-[18px] font-semibold text-v5-ink">{c.title}</h3>
+                  <span className="font-mono text-[13px] font-semibold text-brand">{c.n}</span>
+                  <h3 className="text-[18px] font-semibold text-ink">{c.title}</h3>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-4">
                   <div>
-                    <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.12em] text-v5-muted-light font-semibold">
+                    <span className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-muted-light font-semibold">
                       Requisito español
                     </span>
-                    <p className="mt-2 text-[14.5px] leading-[1.65] text-v5-muted-light">{c.requirement}</p>
+                    <p className="mt-2 text-[14.5px] leading-[1.65] text-muted-light">{c.requirement}</p>
                   </div>
                   <div>
-                    <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-semibold">
+                    <span className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-semibold">
                       Sealmetrics
                     </span>
-                    <p className="mt-2 text-[14.5px] leading-[1.65] text-v5-ink">{c.us}</p>
+                    <p className="mt-2 text-[14.5px] leading-[1.65] text-ink">{c.us}</p>
                   </div>
                 </div>
               </div>
@@ -230,17 +230,17 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Sector público y sectores regulados</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             La contratación pública española — administraciones públicas,
             universidades, hospitales, gobiernos autonómicos — aplica reglas
             más estrictas que un eCommerce comercial, y la exención por
             arquitectura encaja limpiamente con esos requisitos:
           </p>
 
-          <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-v5-muted-light list-none pl-0">
+          <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-muted-light list-none pl-0">
             {[
               "Los datos de analítica de visitante se alojan y procesan solo en la UE (Dublín). El único subencargado en EE. UU., Resend, envía emails de cuenta con CCT + DPF.",
               "DPA firmado bajo el art. 28 del RGPD, disponible precumplimentado para contrafirma.",
@@ -257,10 +257,10 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Fuentes primarias españolas</h2>
-          <ul className="mt-8 space-y-3 text-[15.5px] leading-[1.7] text-v5-muted-light list-none pl-0">
+          <ul className="mt-8 space-y-3 text-[15.5px] leading-[1.7] text-muted-light list-none pl-0">
             <li className="flex gap-3">
               <span className="text-brand" aria-hidden>—</span>
               <a
@@ -298,16 +298,16 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Preguntas frecuentes de DPO</h2>
-          <dl className="mt-12 divide-y divide-v5-line-light border-y border-v5-line-light">
+          <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
             {faqs.map((f) => (
               <div key={f.q} className="py-7">
-                <dt className="text-[17px] font-semibold text-v5-ink mb-3">{f.q}</dt>
+                <dt className="text-[17px] font-semibold text-ink mb-3">{f.q}</dt>
                 <dd
                   data-speakable
-                  className="faq-answer text-[15.5px] leading-[1.7] text-v5-muted-light max-w-[68ch]"
+                  className="faq-answer text-[15.5px] leading-[1.7] text-muted-light max-w-[68ch]"
                 >
                   {f.a}
                 </dd>
@@ -317,67 +317,67 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[960px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Para seguir leyendo</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
             <Link
               href="/es/consentless-analytics"
-              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
+              className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pilar</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pilar</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">
                 Analítica sin consentimiento
               </h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 El marco jurídico completo — RGPD, ePrivacy y seis autoridades europeas alineadas.
               </p>
             </Link>
             <Link
               href="/es/blog/gdpr-analytics-spain-faq"
-              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
+              className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Blog</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Blog</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">
                 FAQ España — 7 respuestas directas
               </h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 Si hace falta banner, si GA4 es legal, multas de la LSSI — lo que preguntan las tiendas online.
               </p>
             </Link>
             <Link
               href="/es/reg-gap-analysis"
-              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
+              className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Herramienta</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Herramienta</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">
                 Análisis de brecha regulatoria
               </h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 Audita tu stack requisito a requisito y ve dónde deja de cumplir.
               </p>
             </Link>
             <Link
               href="/es/vs/matomo"
-              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
+              className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Comparativa</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Comparativa</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">
                 Sealmetrics vs Matomo
               </h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 Qué cuesta de verdad una configuración exenta: UTMs, eCommerce y dato a nivel de visita.
               </p>
             </Link>
             <Link
               href="/es/dpa"
-              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
+              className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Legal</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Legal</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">
                 Contrato de encargo (DPA)
               </h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 Términos del art. 28, garantías de medición de audiencia, tratamiento solo en la UE y subencargados.
               </p>
             </Link>

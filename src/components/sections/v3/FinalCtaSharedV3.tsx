@@ -44,9 +44,9 @@ export function FinalCtaSharedV3({
     : { title: titleEn, lede: ledeEn, primary: primaryTextEn, secondary: secondaryTextEn };
 
   return (
-    <section className="py-20 bg-white border-t border-v5-line-light">
+    <section className="py-20 bg-white border-t border-line-light">
       <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
-        <div className="bg-v5-night text-white rounded-v5-lg px-12 py-16 md:py-20 text-center relative overflow-hidden">
+        <div className="bg-night text-white rounded-card px-12 py-16 md:py-20 text-center relative overflow-hidden">
           <div
             aria-hidden
             className="absolute pointer-events-none"
@@ -71,14 +71,14 @@ export function FinalCtaSharedV3({
             {isExternalPrimary ? (
               <a
                 href={resolvedPrimaryHref}
-                className="inline-flex items-center justify-center gap-2 bg-white text-v5-ink px-8 py-4 rounded-v5-pill text-[15px] font-semibold no-underline hover:brightness-95"
+                className="inline-flex items-center justify-center gap-2 bg-white text-ink px-8 py-4 rounded-pill text-[15px] font-semibold no-underline hover:brightness-95"
               >
                 {t.primary}
               </a>
             ) : (
               <Link
                 href={resolvedPrimaryHref}
-                className="inline-flex items-center justify-center gap-2 bg-white text-v5-ink px-8 py-4 rounded-v5-pill text-[15px] font-semibold no-underline hover:brightness-95"
+                className="inline-flex items-center justify-center gap-2 bg-white text-ink px-8 py-4 rounded-pill text-[15px] font-semibold no-underline hover:brightness-95"
               >
                 {t.primary}
               </Link>
@@ -86,14 +86,14 @@ export function FinalCtaSharedV3({
             {isExternalSecondary ? (
               <a
                 href={resolvedSecondaryHref}
-                className="inline-flex items-center justify-center gap-2 border border-white/25 text-white px-8 py-4 rounded-v5-pill text-[15px] font-semibold no-underline hover:bg-white/5"
+                className="inline-flex items-center justify-center gap-2 border border-white/25 text-white px-8 py-4 rounded-pill text-[15px] font-semibold no-underline hover:bg-white/5"
               >
                 {t.secondary}
               </a>
             ) : (
               <Link
                 href={resolvedSecondaryHref}
-                className="inline-flex items-center justify-center gap-2 border border-white/25 text-white px-8 py-4 rounded-v5-pill text-[15px] font-semibold no-underline hover:bg-white/5"
+                className="inline-flex items-center justify-center gap-2 border border-white/25 text-white px-8 py-4 rounded-pill text-[15px] font-semibold no-underline hover:bg-white/5"
               >
                 {t.secondary}
               </Link>

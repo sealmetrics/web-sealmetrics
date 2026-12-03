@@ -154,7 +154,7 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
             onClick={() => pick("ga")}
             aria-pressed={isGa}
             className={`font-mono text-[12px] tracking-[0.06em] px-4 py-2.5 transition-colors ${
-              isGa ? "bg-ink text-white" : "bg-transparent text-ink hover:bg-v5-paper"
+              isGa ? "bg-ink text-white" : "bg-transparent text-ink hover:bg-paper"
             }`}
           >
             GA4
@@ -164,7 +164,7 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
             onClick={() => pick("seal")}
             aria-pressed={!isGa}
             className={`font-mono text-[12px] tracking-[0.06em] px-4 py-2.5 transition-colors ${
-              !isGa ? "bg-ink text-white" : "bg-transparent text-ink hover:bg-v5-paper"
+              !isGa ? "bg-ink text-white" : "bg-transparent text-ink hover:bg-paper"
             }`}
           >
             SEALMETRICS
@@ -174,7 +174,7 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
         <div className="flex items-baseline gap-2.5">
           <span
             className={`font-mono font-semibold text-[34px] leading-none tracking-[-0.03em] tabular-nums transition-colors ${
-              isGa ? "text-v5-negative-light" : "text-brand"
+              isGa ? "text-negative-light" : "text-brand"
             }`}
           >
             {pct}%
@@ -199,7 +199,7 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
               key={i}
               className={`aspect-square rounded-[1px] transition-[background-color,box-shadow] duration-300 ${
                 hidden
-                  ? "bg-transparent shadow-[inset_0_0_0_1.5px_var(--color-v5-negative-light)] opacity-85"
+                  ? "bg-transparent shadow-[inset_0_0_0_1.5px_var(--color-negative-light)] opacity-85"
                   : "bg-ink shadow-none"
               }`}
               /* Barrido en orden de lectura (~460 ms de principio a fin). Se
@@ -216,7 +216,7 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
         {isGa ? (
           <>
             {t.footGa[0]}
-            <b className="text-v5-negative-light font-medium">{t.footGa[1]}</b>
+            <b className="text-negative-light font-medium">{t.footGa[1]}</b>
             {t.footGa[2]}
           </>
         ) : (
@@ -276,7 +276,7 @@ export function RevealBar({
   return (
     <span
       ref={ref}
-      className={`block h-6 overflow-hidden rounded-[2px] ${dark ? "bg-white/[0.06]" : "bg-v5-paper"}`}
+      className={`block h-6 overflow-hidden rounded-[2px] ${dark ? "bg-white/[0.06]" : "bg-paper"}`}
     >
       <span
         className={`block h-full ${fill}`}

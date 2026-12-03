@@ -148,7 +148,7 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -169,7 +169,7 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
             click whether or not the visitor accepts the banner. Choose by the decision you need to make.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 is the default for teams built around Google Ads. Without consent it measures nothing in basic mode and models users and sessions in advanced mode above Google&apos;s thresholds.</li>

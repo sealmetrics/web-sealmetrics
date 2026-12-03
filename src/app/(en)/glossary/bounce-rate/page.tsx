@@ -37,7 +37,7 @@ export default function BounceRatePage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Bounce Rate" }]} />
       <JsonLd data={definedTermSchema({ name: "Bounce Rate", description: "Percentage of sessions where the visitor viewed only one page before leaving the site.", url: "/glossary/bounce-rate", related: [{ name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Sampling", url: "/glossary/data-sampling" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Bounce Rate", url: "/glossary/bounce-rate" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -46,7 +46,7 @@ export default function BounceRatePage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               The percentage of sessions in which the visitor viewed only one page before leaving. In standard market tools, bounce rate is redefined as the inverse of engagement rate &mdash; a session is a &ldquo;bounce&rdquo; if it lasts under 10 seconds, triggers no conversion event, and includes fewer than 2 pageviews.
             </p>

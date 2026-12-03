@@ -89,7 +89,7 @@ export default function VsGA4Page() {
         ]}
       />
       <LogosStrip />
-      <section className="bg-v5-paper-white border-t border-v5-line-light py-12">
+      <section className="bg-paper-white border-t border-line-light py-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <QuickAnswer>
             <p>
@@ -112,26 +112,26 @@ export default function VsGA4Page() {
         ledeEn="What CMOs and CTOs actually ask before replacing (or complementing) GA4."
       />
       {/* Migration callout — Palladium Hotel Group switched from GA-stack to Sealmetrics */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[860px] mx-auto px-5 sm:px-8">
-          <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
+          <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
             Switched from a Google-Analytics stack
           </span>
-          <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-v5-ink mt-3 mb-6 leading-[1.15]">
+          <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-ink mt-3 mb-6 leading-[1.15]">
             How Palladium Hotel Group recovered <em className="italic-accent">40% of unattributed traffic</em>.
           </h2>
           <blockquote
             className="border-l-[3px] pl-6 py-1 italic"
-            style={{ borderColor: "var(--color-v5-quote)", color: "var(--color-v5-ink)" }}
+            style={{ borderColor: "var(--color-quote)", color: "var(--color-ink)" }}
           >
             <p className="text-[20px] leading-[1.45] tracking-[-0.01em] font-medium">
               &ldquo;The data Sealmetrics delivers is agnostic, unbiased and neutral. There&rsquo;s no black box.&rdquo;
             </p>
-            <cite className="block mt-4 not-italic font-v5-mono text-[11px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold">
+            <cite className="block mt-4 not-italic font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
               Toni Andújar · Digital &amp; Direct Sales Director · Palladium Hotel Group
             </cite>
           </blockquote>
-          <p className="mt-6 text-[15.5px] leading-[1.65] text-v5-ink">
+          <p className="mt-6 text-[15.5px] leading-[1.65] text-ink">
             Palladium ran Sealmetrics alongside their existing GA-tier stack. The audit
             surfaced 40% of inbound traffic with no source/medium attribution, 35% of
             bookings unassigned to a channel in GA4, and a +165% Cost-per-Search
@@ -141,7 +141,7 @@ export default function VsGA4Page() {
           </p>
           <Link
             href="/case-studies/palladium-hotel-group"
-            className="inline-flex items-center gap-2 mt-6 text-v5-ink font-semibold no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink"
+            className="inline-flex items-center gap-2 mt-6 text-ink font-semibold no-underline border-b border-line-light-2 pb-px hover:border-ink"
           >
             Read the full Palladium case study →
           </Link>

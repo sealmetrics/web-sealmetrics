@@ -138,7 +138,7 @@ export default function ConsentlessAnalyticsPillar() {
       />
 
       {/* HERO */}
-      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-12">
+      <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span
             className="eyebrow mb-5"
@@ -157,7 +157,7 @@ export default function ConsentlessAnalyticsPillar() {
           </h1>
           <ComparisonByline dateModified={PILLAR_DATE_MODIFIED} locale="en" />
           <p
-            className="text-v5-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]"
+            className="text-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]"
             style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
           >
             Consent requirements depend on the processing and the applicable
@@ -204,7 +204,7 @@ export default function ConsentlessAnalyticsPillar() {
         ]}
       />
 
-      <p className="max-w-[840px] mx-auto px-5 sm:px-8 mt-6 text-[14px] leading-[1.7] text-v5-muted-light text-center">
+      <p className="max-w-[840px] mx-auto px-5 sm:px-8 mt-6 text-[14px] leading-[1.7] text-muted-light text-center">
         Review the scope and conditions in the{" "}
         <a
           href="https://www.cnil.fr/fr/node/677"
@@ -216,10 +216,10 @@ export default function ConsentlessAnalyticsPillar() {
       </p>
 
       {/* WHY BANNERS FAILED */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Why cookie banners stopped working</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             Consent banners were never a measurement strategy — they were a
             compliance instrument bolted onto a measurement strategy that
             assumed everyone said yes. Three things broke that assumption,
@@ -228,10 +228,10 @@ export default function ConsentlessAnalyticsPillar() {
 
           <div className="mt-10 space-y-8">
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">
                 Rejection rates climbed past the break-even line
               </h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 When most European visitors said yes, cookie analytics could
                 absorb the loss. Today, in our experience with clients,
                 between 40% and 60% of traffic doesn&rsquo;t accept cookies, and
@@ -244,10 +244,10 @@ export default function ConsentlessAnalyticsPillar() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">
                 Review the consent interface as well as the analytics
               </h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 If other tools on the site require consent, review their interface
                 and behavior separately. Check whether the choices shown to
                 visitors match the tracking that actually occurs, using the
@@ -256,10 +256,10 @@ export default function ConsentlessAnalyticsPillar() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">
                 Measure the effect of your consent interface
               </h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 Check how your consent interface affects engagement on your own site.
                 Compare page interaction and consent choices using a measurement
                 method that respects those choices. Do not assume a universal
@@ -268,10 +268,10 @@ export default function ConsentlessAnalyticsPillar() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">
                 The Digital Omnibus would redraw the line
               </h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 The Commission&apos;s proposal of November 2025 would move
                 the terminal-device rules into the GDPR and exempt
                 first-party, aggregated audience measurement from consent.
@@ -294,10 +294,10 @@ export default function ConsentlessAnalyticsPillar() {
       </section>
 
       {/* THE LEGAL ROUTE */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">The architectural route to lawfulness</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             The exemption is not a clever interpretation; it is the original
             wording. Three regulatory anchors define the path, and a
             measurement system either sits inside them by design or it does
@@ -305,14 +305,14 @@ export default function ConsentlessAnalyticsPillar() {
           </p>
 
           <div className="mt-10 space-y-6">
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">
                 Anchor 1
               </h3>
-              <h4 className="text-[18px] font-semibold text-v5-ink mb-3">
+              <h4 className="text-[18px] font-semibold text-ink mb-3">
                 GDPR Article 2 — material scope
               </h4>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 GDPR applies to &ldquo;the processing of personal
                 data.&rdquo; Personal data is any information that relates
                 to an identified or identifiable natural person. If a
@@ -325,14 +325,14 @@ export default function ConsentlessAnalyticsPillar() {
               </p>
             </div>
 
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">
                 Anchor 2
               </h3>
-              <h4 className="text-[18px] font-semibold text-v5-ink mb-3">
+              <h4 className="text-[18px] font-semibold text-ink mb-3">
                 ePrivacy Article 5(3) — terminal-device storage
               </h4>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 ePrivacy requires consent before storing or accessing
                 information on the user&apos;s terminal device. The classic
                 example is a cookie. If the measurement system writes no
@@ -345,14 +345,14 @@ export default function ConsentlessAnalyticsPillar() {
               </p>
             </div>
 
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">
                 Anchor 3
               </h3>
-              <h4 className="text-[18px] font-semibold text-v5-ink mb-3">
+              <h4 className="text-[18px] font-semibold text-ink mb-3">
                 The CNIL analytics exemption criteria
               </h4>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 The CNIL describes a conditional exemption for audience measurement.
                 Its scope includes restrictions on purpose, combining data and
                 use across sites, alongside other requirements. Review the
@@ -363,7 +363,7 @@ export default function ConsentlessAnalyticsPillar() {
             </div>
           </div>
 
-          <p className="mt-10 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-10 text-[17px] leading-[1.75] text-muted-light">
             The technical implementation — first-party server-side
             collection without persistent identifiers — is documented at{" "}
             <Link
@@ -393,12 +393,12 @@ export default function ConsentlessAnalyticsPillar() {
       </section>
 
       {/* COUNTRY AUTHORITIES */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[1000px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">
             Authority guidance, by country
           </h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light text-center max-w-[64ch] mx-auto">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light text-center max-w-[64ch] mx-auto">
                 Consent rules and exemptions depend on the jurisdiction and the
                 deployed configuration. The official sources below provide
                 starting points for review; they are not product endorsements.
@@ -408,24 +408,24 @@ export default function ConsentlessAnalyticsPillar() {
             {authorities.map((a) => (
               <div
                 key={a.country}
-                className="border border-v5-line-light rounded-v5-lg p-6 bg-v5-paper-white"
+                className="border border-line-light rounded-card p-6 bg-paper-white"
               >
                 <div className="flex items-baseline justify-between mb-3">
-                  <h3 className="text-[16px] font-semibold text-v5-ink">
+                  <h3 className="text-[16px] font-semibold text-ink">
                     {a.country}
                   </h3>
-                  <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand">
+                  <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand">
                     {a.body}
                   </span>
                 </div>
-                <p className="text-[14px] leading-[1.6] text-v5-muted-light">
+                <p className="text-[14px] leading-[1.6] text-muted-light">
                   {a.summary}
                 </p>
               </div>
             ))}
           </div>
 
-          <p className="mt-12 text-[15px] leading-[1.7] text-v5-muted-light text-center max-w-[60ch] mx-auto">
+          <p className="mt-12 text-[15px] leading-[1.7] text-muted-light text-center max-w-[60ch] mx-auto">
             Country-specific deep-dives — including the CNIL
             self-assessment, the UK PECR exemption walkthrough, and the
             Digital Omnibus marketer guide — live on the{" "}
@@ -441,13 +441,13 @@ export default function ConsentlessAnalyticsPillar() {
       </section>
 
       {/* CONSENTLESS VS CONSENT-LIGHT */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">
             &ldquo;Consentless&rdquo; vs &ldquo;consent-light&rdquo; — the
             distinction that matters for DPOs
           </h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             A common confusion: lightweight analytics tools that claim
             &ldquo;no cookie banner needed&rdquo; while still setting a
             first-party cookie or a randomised visitor ID. From a CMP-
@@ -456,11 +456,11 @@ export default function ConsentlessAnalyticsPillar() {
           </p>
 
           <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] mb-3" style={{ color: "var(--color-v5-negative-light)" }}>
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] mb-3" style={{ color: "var(--color-negative-light)" }}>
                 Consent-light
               </h3>
-              <ul className="space-y-2 text-[15px] leading-[1.6] text-v5-ink list-none pl-0">
+              <ul className="space-y-2 text-[15px] leading-[1.6] text-ink list-none pl-0">
                 {[
                   "Sets a first-party cookie or visitor ID (often randomised).",
                   "Justifies under &ldquo;legitimate interest&rdquo; — a position several authorities have rejected for cross-session tracking.",
@@ -468,18 +468,18 @@ export default function ConsentlessAnalyticsPillar() {
                   "Argument depends on banner-free interpretation that authorities can challenge case-by-case.",
                 ].map((s) => (
                   <li key={s} className="flex gap-3">
-                    <span style={{ color: "var(--color-v5-negative-light)" }} aria-hidden>—</span>
+                    <span style={{ color: "var(--color-negative-light)" }} aria-hidden>—</span>
                     <span dangerouslySetInnerHTML={{ __html: s }} />
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-3">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-3">
                 Consentless (Sealmetrics)
               </h3>
-              <ul className="space-y-2 text-[15px] leading-[1.6] text-v5-ink list-none pl-0">
+              <ul className="space-y-2 text-[15px] leading-[1.6] text-ink list-none pl-0">
                 {[
                   "Sets no cookie, writes no localStorage, no visitor ID generated.",
                   "Review the collection and processing stages to establish whether personal data is involved.",
@@ -495,7 +495,7 @@ export default function ConsentlessAnalyticsPillar() {
             </div>
           </div>
 
-          <p className="mt-10 text-[15px] leading-[1.7] text-v5-muted-light">
+          <p className="mt-10 text-[15px] leading-[1.7] text-muted-light">
             For a DPO reviewing vendor risk, the practical question is:
             does the tool&apos;s defence rely on regulatory interpretation,
             or on the absence of triggering conditions? Consentless
@@ -505,10 +505,10 @@ export default function ConsentlessAnalyticsPillar() {
       </section>
 
       {/* COMPLIANCE STACK */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">What ships with the platform</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             The architectural exemption removes the consent burden. The
             following documentation supports the rest of a vendor review:
           </p>
@@ -543,19 +543,19 @@ export default function ConsentlessAnalyticsPillar() {
             ].map((row) => (
               <div
                 key={row.name}
-                className="flex gap-5 pb-5 border-b border-v5-line-light last:border-0"
+                className="flex gap-5 pb-5 border-b border-line-light last:border-0"
               >
-                <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand whitespace-nowrap pt-1 min-w-[120px]">
+                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand whitespace-nowrap pt-1 min-w-[120px]">
                   {row.name}
                 </span>
-                <p className="text-[15px] leading-[1.7] text-v5-ink">
+                <p className="text-[15px] leading-[1.7] text-ink">
                   {row.detail}
                 </p>
               </div>
             ))}
           </div>
 
-          <p className="mt-10 text-[15px] leading-[1.7] text-v5-muted-light">
+          <p className="mt-10 text-[15px] leading-[1.7] text-muted-light">
             Full security and architecture documentation lives at{" "}
             <Link
               href="/security"
@@ -571,12 +571,12 @@ export default function ConsentlessAnalyticsPillar() {
       </section>
 
       {/* BY SECTOR */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[960px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">
             Deep-dives by jurisdiction and scenario
           </h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light text-center max-w-[60ch] mx-auto">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light text-center max-w-[60ch] mx-auto">
             The legal pattern is portable. The friction points are local.
           </p>
 
@@ -622,18 +622,18 @@ export default function ConsentlessAnalyticsPillar() {
               <Link
                 key={s.href}
                 href={s.href}
-                className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
+                className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
               >
-                <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">
+                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">
                   {s.tag}
                 </span>
-                <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">
+                <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">
                   {s.title}
                 </h3>
-                <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+                <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                   {s.lede}
                 </p>
-                <span className="inline-flex items-center gap-1.5 mt-5 font-v5-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">
+                <span className="inline-flex items-center gap-1.5 mt-5 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">
                   Read →
                 </span>
               </Link>
@@ -643,18 +643,18 @@ export default function ConsentlessAnalyticsPillar() {
       </section>
 
       {/* FAQ */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Common DPO questions</h2>
-          <dl className="mt-12 divide-y divide-v5-line-light border-y border-v5-line-light">
+          <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
             {faqs.map((f) => (
               <div key={f.q} className="py-7">
-                <dt className="text-[17px] font-semibold text-v5-ink mb-3">
+                <dt className="text-[17px] font-semibold text-ink mb-3">
                   {f.q}
                 </dt>
                 <dd
                   data-speakable
-                  className="faq-answer text-[15.5px] leading-[1.7] text-v5-muted-light max-w-[68ch]"
+                  className="faq-answer text-[15.5px] leading-[1.7] text-muted-light max-w-[68ch]"
                 >
                   {f.a}
                 </dd>

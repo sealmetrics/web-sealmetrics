@@ -16,7 +16,7 @@ interface ScoreBannerProps {
 function MiniBar({ label, value }: { label: string; value: number }) {
   const barColor =
     value >= 75
-      ? "var(--color-v5-negative-light)"
+      ? "var(--color-negative-light)"
       : value >= 50
         ? "#C4883B"
         : "var(--color-green-muted)";
@@ -47,7 +47,7 @@ export function ScoreBanner({ answers }: ScoreBannerProps) {
 
   const levelColor =
     level === "critical"
-      ? "text-v5-negative-light"
+      ? "text-negative-light"
       : level === "high"
         ? "text-[#C4883B]"
         : level === "moderate"

@@ -43,7 +43,7 @@ export default function DataSamplingComparedPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Data Sampling Thresholds Compared" }]} />
       <JsonLd data={articleSchema({ headline: "When Your Analytics Starts Guessing: Data Sampling Thresholds Compared", description: "We reviewed sampling thresholds for GA4, Adobe Analytics, Piwik PRO, Mixpanel, PostHog, and more. Here is when each tool starts guessing your data.", ...dates, url: "/blog/analytics-tools-data-sampling", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Data Sampling Thresholds Compared", url: "/blog/analytics-tools-data-sampling" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -61,7 +61,7 @@ export default function DataSamplingComparedPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -179,7 +179,7 @@ export default function DataSamplingComparedPage() {
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">GA4 (Free)</td>
-                  <td className="py-2.5 pr-4 font-mono text-v5-negative-light">~10M events/query</td>
+                  <td className="py-2.5 pr-4 font-mono text-negative-light">~10M events/query</td>
                   <td className="py-2.5 pr-4 text-text-body">Exploration reports exceeding 10M events</td>
                   <td className="py-2.5 pr-4 text-center text-text-body">Small shield icon</td>
                   <td className="py-2.5 text-text-body">Upgrade to GA360 (quote-based, from ~$50K/yr)</td>

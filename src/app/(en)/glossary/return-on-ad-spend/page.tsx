@@ -42,7 +42,7 @@ export default function ReturnOnAdSpendPage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Return on Ad Spend (ROAS)" }]} />
       <JsonLd data={definedTermSchema({ name: "Return on Ad Spend (ROAS)", description: "Attributed revenue divided by ad spend, the standard efficiency ratio for paid media.", url: "/glossary/return-on-ad-spend", related: [{ name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Last-Click Attribution", url: "/glossary/last-click-attribution" }, { name: "Customer Lifetime Value (LTV)", url: "/glossary/customer-lifetime-value" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Return on Ad Spend (ROAS)", url: "/glossary/return-on-ad-spend" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -51,7 +51,7 @@ export default function ReturnOnAdSpendPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               Attributed revenue divided by ad spend. A ROAS of 4 means every euro of advertising returned four euros of measured revenue. The ratio is only as accurate as the revenue measurement feeding its numerator.
             </p>

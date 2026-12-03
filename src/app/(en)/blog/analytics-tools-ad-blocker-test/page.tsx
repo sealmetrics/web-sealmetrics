@@ -44,7 +44,7 @@ export default function AdBlockerTestPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "We Tested 9 Analytics Tools Against Ad Blockers" }]} />
       <JsonLd data={articleSchema({ headline: "We Tested 9 Analytics Tools Against Every Major Ad Blocker", description: "Binary pass/fail results for 9 analytics platforms across 5 major ad blockers. GA4, Adobe, and PostHog are blocked by all five.", ...dates, url: "/blog/analytics-tools-ad-blocker-test", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "We Tested 9 Analytics Tools Against Ad Blockers", url: "/blog/analytics-tools-ad-blocker-test" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -174,75 +174,75 @@ export default function AdBlockerTestPage() {
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Plausible</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
                   <td className="py-2.5 px-2 text-center font-mono text-[#267A5E]">Pass</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
                   <td className="py-2.5 px-2 text-center font-mono text-[#267A5E]">Pass</td>
-                  <td className="py-2.5 pl-4 text-right font-mono text-v5-negative-light">3/5</td>
+                  <td className="py-2.5 pl-4 text-right font-mono text-negative-light">3/5</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Fathom</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
                   <td className="py-2.5 px-2 text-center font-mono text-[#267A5E]">Pass</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
                   <td className="py-2.5 px-2 text-center font-mono text-[#267A5E]">Pass</td>
-                  <td className="py-2.5 pl-4 text-right font-mono text-v5-negative-light">3/5</td>
+                  <td className="py-2.5 pl-4 text-right font-mono text-negative-light">3/5</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Simple Analytics</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
                   <td className="py-2.5 px-2 text-center font-mono text-[#267A5E]">Pass</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
                   <td className="py-2.5 px-2 text-center font-mono text-[#267A5E]">Pass</td>
                   <td className="py-2.5 px-2 text-center font-mono text-[#267A5E]">Pass</td>
                   <td className="py-2.5 pl-4 text-right font-mono text-text-body">2/5</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Piwik PRO</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
                   <td className="py-2.5 px-2 text-center font-mono text-[#267A5E]">Pass</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 pl-4 text-right font-mono text-v5-negative-light">4/5</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 pl-4 text-right font-mono text-negative-light">4/5</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Mixpanel</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
                   <td className="py-2.5 px-2 text-center font-mono text-[#267A5E]">Pass</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 pl-4 text-right font-mono text-v5-negative-light">4/5</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 pl-4 text-right font-mono text-negative-light">4/5</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">PostHog</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 pl-4 text-right font-mono text-v5-negative-light">5/5</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 pl-4 text-right font-mono text-negative-light">5/5</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Google Analytics 4</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 pl-4 text-right font-mono text-v5-negative-light">5/5</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 pl-4 text-right font-mono text-negative-light">5/5</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Adobe Analytics</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 px-2 text-center font-mono text-v5-negative-light">Blocked</td>
-                  <td className="py-2.5 pl-4 text-right font-mono text-v5-negative-light">5/5</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 px-2 text-center font-mono text-negative-light">Blocked</td>
+                  <td className="py-2.5 pl-4 text-right font-mono text-negative-light">5/5</td>
                 </tr>
               </tbody>
             </table>
@@ -260,80 +260,80 @@ export default function AdBlockerTestPage() {
               <div />
               {/* Sealmetrics */}
               <div className="text-[0.8rem] font-medium text-text-primary text-right pr-2 py-0.5">Sealmetrics</div>
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
               <div className="text-[0.75rem] font-mono text-[#267A5E] text-right py-0.5">0/5</div>
               {/* Plausible */}
               <div className="text-[0.8rem] text-text-secondary text-right pr-2 py-0.5">Plausible</div>
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
               <div className="text-[0.75rem] font-mono text-text-body text-right py-0.5">3/5</div>
               {/* Fathom */}
               <div className="text-[0.8rem] text-text-secondary text-right pr-2 py-0.5">Fathom</div>
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
               <div className="text-[0.75rem] font-mono text-text-body text-right py-0.5">3/5</div>
               {/* Simple Analytics */}
               <div className="text-[0.8rem] text-text-secondary text-right pr-2 py-0.5">Simple Analytics</div>
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
               <div className="text-[0.75rem] font-mono text-text-body text-right py-0.5">2/5</div>
               {/* Piwik PRO */}
               <div className="text-[0.8rem] text-text-secondary text-right pr-2 py-0.5">Piwik PRO</div>
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="text-[0.75rem] font-mono text-v5-negative-light text-right py-0.5">4/5</div>
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="text-[0.75rem] font-mono text-negative-light text-right py-0.5">4/5</div>
               {/* Mixpanel */}
               <div className="text-[0.8rem] text-text-secondary text-right pr-2 py-0.5">Mixpanel</div>
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="text-[0.75rem] font-mono text-v5-negative-light text-right py-0.5">4/5</div>
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="text-[0.75rem] font-mono text-negative-light text-right py-0.5">4/5</div>
               {/* PostHog */}
               <div className="text-[0.8rem] text-text-secondary text-right pr-2 py-0.5">PostHog</div>
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="text-[0.75rem] font-mono text-v5-negative-light text-right py-0.5">5/5</div>
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="text-[0.75rem] font-mono text-negative-light text-right py-0.5">5/5</div>
               {/* GA4 */}
               <div className="text-[0.8rem] text-text-secondary text-right pr-2 py-0.5">GA4</div>
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="text-[0.75rem] font-mono text-v5-negative-light text-right py-0.5">5/5</div>
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="text-[0.75rem] font-mono text-negative-light text-right py-0.5">5/5</div>
               {/* Adobe */}
               <div className="text-[0.8rem] text-text-secondary text-right pr-2 py-0.5">Adobe</div>
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="h-6 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} />
-              <div className="text-[0.75rem] font-mono text-v5-negative-light text-right py-0.5">5/5</div>
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="h-6 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} />
+              <div className="text-[0.75rem] font-mono text-negative-light text-right py-0.5">5/5</div>
             </div>
             <div className="flex gap-4 mt-3 text-[0.7rem] text-text-tertiary">
-              <div className="flex items-center gap-1.5"><div className="w-3 h-3 rounded-v5" style={{ backgroundColor: 'var(--color-green-muted)' }} /><span>Pass</span></div>
-              <div className="flex items-center gap-1.5"><div className="w-3 h-3 rounded-v5" style={{ backgroundColor: 'var(--color-v5-negative-light)' }} /><span>Blocked</span></div>
+              <div className="flex items-center gap-1.5"><div className="w-3 h-3 rounded-box" style={{ backgroundColor: 'var(--color-green-muted)' }} /><span>Pass</span></div>
+              <div className="flex items-center gap-1.5"><div className="w-3 h-3 rounded-box" style={{ backgroundColor: 'var(--color-negative-light)' }} /><span>Blocked</span></div>
             </div>
           </div>
 
@@ -401,7 +401,7 @@ export default function AdBlockerTestPage() {
             European website using a client-side analytics tool:
           </p>
 
-          <div className="bg-v5-paper-white rounded-v5 p-6 my-6 space-y-3 text-[0.95rem]">
+          <div className="bg-paper-white rounded-box p-6 my-6 space-y-3 text-[0.95rem]">
             <div className="flex justify-between items-center">
               <span className="text-text-secondary">Total visitors</span>
               <span className="font-mono text-text-primary font-medium">100,000</span>
@@ -416,7 +416,7 @@ export default function AdBlockerTestPage() {
             </div>
             <div className="flex justify-between items-center border-t border-warm-200 pt-3">
               <span className="text-text-secondary font-medium">Visible to your analytics</span>
-              <span className="font-mono text-v5-negative-light font-medium">21&ndash;28%</span>
+              <span className="font-mono text-negative-light font-medium">21&ndash;28%</span>
             </div>
           </div>
 

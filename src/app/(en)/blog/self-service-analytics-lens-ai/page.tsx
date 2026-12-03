@@ -127,7 +127,7 @@ const faqs = [
 ];
 
 const accentBar: Record<string, string> = {
-  amber: "before:bg-v5-warn",
+  amber: "before:bg-warn",
   brand: "before:bg-brand",
   neutral: "before:bg-warm-200",
 };
@@ -151,7 +151,7 @@ export default function Page() {
       />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Self-Service Analytics With LENS AI", url: "/blog/self-service-analytics-lens-ai" }])} />
 
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -187,7 +187,7 @@ export default function Page() {
 
             {/* ── Architecture diagram: the stack ── */}
             <figure className="my-10 not-prose">
-              <div className="rounded-v5-lg border border-warm-100 bg-v5-paper-white overflow-hidden">
+              <div className="rounded-card border border-warm-100 bg-paper-white overflow-hidden">
                 {stack.map((layer, i) => (
                   <div
                     key={layer.n}
@@ -220,7 +220,7 @@ export default function Page() {
               Layer 02 — A surface the model can&apos;t misread
             </h2>
             <p>
-              The second failure mode — the model guessing which field means what — is solved by not giving it a warehouse to guess about. The Sealmetrics MCP (Model Context Protocol) server doesn&apos;t hand the model a SQL prompt. It exposes several dozen named, read-only tools, and each maps a single business concept to a single canonical metric with a fixed contract: <code className="font-mono text-[0.85rem] bg-v5-paper px-1.5 py-0.5 rounded-v5">get_overview</code> for headline KPIs, <code className="font-mono text-[0.85rem] bg-v5-paper px-1.5 py-0.5 rounded-v5">get_channels</code> and <code className="font-mono text-[0.85rem] bg-v5-paper px-1.5 py-0.5 rounded-v5">get_campaigns</code> for acquisition, <code className="font-mono text-[0.85rem] bg-v5-paper px-1.5 py-0.5 rounded-v5">get_funnel</code> and <code className="font-mono text-[0.85rem] bg-v5-paper px-1.5 py-0.5 rounded-v5">get_conversions</code> for outcomes, <code className="font-mono text-[0.85rem] bg-v5-paper px-1.5 py-0.5 rounded-v5">get_landing_pages</code> for entry performance.
+              The second failure mode — the model guessing which field means what — is solved by not giving it a warehouse to guess about. The Sealmetrics MCP (Model Context Protocol) server doesn&apos;t hand the model a SQL prompt. It exposes several dozen named, read-only tools, and each maps a single business concept to a single canonical metric with a fixed contract: <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_overview</code> for headline KPIs, <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_channels</code> and <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_campaigns</code> for acquisition, <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_funnel</code> and <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_conversions</code> for outcomes, <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_landing_pages</code> for entry performance.
             </p>
             <p>
               When the model wants revenue by country, there is one tool for it and one definition behind it. It cannot accidentally sum a staging column, because there is no staging column within reach — only the metric your team actually agreed on. This is the same idea a good data org implements internally as a semantic layer: force every question through a small set of governed definitions before it touches raw data. The difference is that here it ships as the product. The tool contract <em>is</em> the guardrail — you don&apos;t build or maintain it.
@@ -261,26 +261,26 @@ export default function Page() {
 
             {/* ── Worked transcript: dark slab ── */}
             <figure className="my-10 not-prose">
-              <div className="relative rounded-v5-lg bg-ink text-v5-paper overflow-hidden">
+              <div className="relative rounded-card bg-ink text-paper overflow-hidden">
                 <div
                   className="absolute inset-0 opacity-[0.30] pointer-events-none"
                   style={{ background: "radial-gradient(120% 90% at 85% 0%, rgba(45,139,109,0.5), transparent 60%)" }}
                 />
                 <div className="relative p-7 sm:p-9">
                   <div className="flex items-center gap-2 mb-6">
-                    <span className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-v5-paper/50">eCommerce · a real question, start to finish</span>
+                    <span className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-paper/50">eCommerce · a real question, start to finish</span>
                   </div>
 
                   <p className="text-[0.95rem] leading-[1.6] mb-6">
-                    <span className="font-mono text-[0.7rem] uppercase tracking-[0.1em] text-v5-warn mr-2">You</span>
+                    <span className="font-mono text-[0.7rem] uppercase tracking-[0.1em] text-warn mr-2">You</span>
                     &ldquo;Sales look soft this week versus last. What happened?&rdquo;
                   </p>
 
-                  <div className="font-mono text-[0.8rem] leading-[1.9] text-v5-paper/85 space-y-1 border-l border-v5-paper/15 pl-4 mb-6">
-                    <div><span className="text-brand">→ get_overview</span> · this_week vs previous <span className="text-v5-paper/45">— entrances flat, conversions down</span></div>
-                    <div><span className="text-brand">→ get_channels</span> <span className="text-v5-paper/45">— paid search steady; direct conversions dropped</span></div>
-                    <div><span className="text-brand">→ get_landing_pages</span> <span className="text-v5-paper/45">— one checkout page&apos;s conversion rate fell by a third</span></div>
-                    <div><span className="text-brand">→ get_conversions</span> <span className="text-v5-paper/45">— revenue loss concentrated in a single category</span></div>
+                  <div className="font-mono text-[0.8rem] leading-[1.9] text-paper/85 space-y-1 border-l border-paper/15 pl-4 mb-6">
+                    <div><span className="text-brand">→ get_overview</span> · this_week vs previous <span className="text-paper/45">— entrances flat, conversions down</span></div>
+                    <div><span className="text-brand">→ get_channels</span> <span className="text-paper/45">— paid search steady; direct conversions dropped</span></div>
+                    <div><span className="text-brand">→ get_landing_pages</span> <span className="text-paper/45">— one checkout page&apos;s conversion rate fell by a third</span></div>
+                    <div><span className="text-brand">→ get_conversions</span> <span className="text-paper/45">— revenue loss concentrated in a single category</span></div>
                   </div>
 
                   <p className="text-[0.95rem] leading-[1.65]">
@@ -300,26 +300,26 @@ export default function Page() {
 
             {/* ── Worked transcript: hotels (dark slab) ── */}
             <figure className="my-10 not-prose">
-              <div className="relative rounded-v5-lg bg-ink text-v5-paper overflow-hidden">
+              <div className="relative rounded-card bg-ink text-paper overflow-hidden">
                 <div
                   className="absolute inset-0 opacity-[0.30] pointer-events-none"
                   style={{ background: "radial-gradient(120% 90% at 85% 0%, rgba(232,184,75,0.4), transparent 60%)" }}
                 />
                 <div className="relative p-7 sm:p-9">
                   <div className="flex items-center gap-2 mb-6">
-                    <span className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-v5-paper/50">Hotels · the same loop, direct bookings</span>
+                    <span className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-paper/50">Hotels · the same loop, direct bookings</span>
                   </div>
 
                   <p className="text-[0.95rem] leading-[1.6] mb-6">
-                    <span className="font-mono text-[0.7rem] uppercase tracking-[0.1em] text-v5-warn mr-2">You</span>
+                    <span className="font-mono text-[0.7rem] uppercase tracking-[0.1em] text-warn mr-2">You</span>
                     &ldquo;Direct bookings are down week over week. Is it our channels or the site?&rdquo;
                   </p>
 
-                  <div className="font-mono text-[0.8rem] leading-[1.9] text-v5-paper/85 space-y-1 border-l border-v5-paper/15 pl-4 mb-6">
-                    <div><span className="text-brand">→ get_overview</span> · this_week vs previous <span className="text-v5-paper/45">— sessions steady, bookings down</span></div>
-                    <div><span className="text-brand">→ get_channels</span> <span className="text-v5-paper/45">— metasearch and paid referrals held; direct softened</span></div>
-                    <div><span className="text-brand">→ get_landing_pages</span> <span className="text-v5-paper/45">— one property&apos;s booking-engine step lost conversion</span></div>
-                    <div><span className="text-brand">→ get_conversions</span> <span className="text-v5-paper/45">— revenue loss concentrated in that property&apos;s rooms</span></div>
+                  <div className="font-mono text-[0.8rem] leading-[1.9] text-paper/85 space-y-1 border-l border-paper/15 pl-4 mb-6">
+                    <div><span className="text-brand">→ get_overview</span> · this_week vs previous <span className="text-paper/45">— sessions steady, bookings down</span></div>
+                    <div><span className="text-brand">→ get_channels</span> <span className="text-paper/45">— metasearch and paid referrals held; direct softened</span></div>
+                    <div><span className="text-brand">→ get_landing_pages</span> <span className="text-paper/45">— one property&apos;s booking-engine step lost conversion</span></div>
+                    <div><span className="text-brand">→ get_conversions</span> <span className="text-paper/45">— revenue loss concentrated in that property&apos;s rooms</span></div>
                   </div>
 
                   <p className="text-[0.95rem] leading-[1.65]">
@@ -350,7 +350,7 @@ export default function Page() {
               <li><strong>Provenance you can trace.</strong> Every answer resolves to a named tool over an explicit period in your account timezone — so you can always see which metric produced it, and attribution is <Link href="/glossary/revenue-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">last-click at the event level</Link>.</li>
             </ul>
             <p>
-              And the model runs where your compliance team wants it to. With <Link href="/product" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">LENS private AI</Link>, inference runs on an open-weight model (gpt-oss-120b) hosted by Scaleway in Paris while your analytics data stays in Dublin — both EU, never shared, never used to train third-party models. Prefer your own stack? Bring your own Anthropic, OpenAI or Gemini key, or connect the hosted MCP at <code className="font-mono text-[0.85rem] bg-v5-paper px-1.5 py-0.5 rounded-v5">mcp.sealmetrics.com</code> from any compatible client. The data foundation is identical either way; you&apos;re only choosing the algorithm.
+              And the model runs where your compliance team wants it to. With <Link href="/product" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">LENS private AI</Link>, inference runs on an open-weight model (gpt-oss-120b) hosted by Scaleway in Paris while your analytics data stays in Dublin — both EU, never shared, never used to train third-party models. Prefer your own stack? Bring your own Anthropic, OpenAI or Gemini key, or connect the hosted MCP at <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">mcp.sealmetrics.com</code> from any compatible client. The data foundation is identical either way; you&apos;re only choosing the algorithm.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -367,7 +367,7 @@ export default function Page() {
               Getting started
             </h2>
             <p>
-              The lightest possible start is the open LENS demo at <code className="font-mono text-[0.85rem] bg-v5-paper px-1.5 py-0.5 rounded-v5">lens-lite.sealmetrics.com</code>, which runs the whole self-service loop on sample data — ask it to boost ROAS, find growth, or cut waste, and watch it work through the method. When you&apos;re ready with real data, connect the MCP at <code className="font-mono text-[0.85rem] bg-v5-paper px-1.5 py-0.5 rounded-v5">mcp.sealmetrics.com</code> from Claude, ChatGPT, Cursor or Claude Code; the same server can even provision a fresh site from the chat, so the tool that answers your questions is also the one that sets you up. The measurement foundation is covered end-to-end on the <Link href="/how-it-works" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">how it works</Link> page.
+              The lightest possible start is the open LENS demo at <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">lens-lite.sealmetrics.com</code>, which runs the whole self-service loop on sample data — ask it to boost ROAS, find growth, or cut waste, and watch it work through the method. When you&apos;re ready with real data, connect the MCP at <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">mcp.sealmetrics.com</code> from Claude, ChatGPT, Cursor or Claude Code; the same server can even provision a fresh site from the chat, so the tool that answers your questions is also the one that sets you up. The measurement foundation is covered end-to-end on the <Link href="/how-it-works" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">how it works</Link> page.
             </p>
             <p>
               The upshot is simple, and it&apos;s the through-line of all four layers: self-service analytics doesn&apos;t start with the model. It starts with data complete enough to trust and a surface constrained enough that the model can&apos;t misread it. Get those right — as Sealmetrics does — and the analyst&apos;s queue mostly answers itself.

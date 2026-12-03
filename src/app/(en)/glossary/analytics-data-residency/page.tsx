@@ -43,7 +43,7 @@ export default function AnalyticsDataResidencyPage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Analytics Data Residency" }]} />
       <JsonLd data={definedTermSchema({ name: "Analytics Data Residency", description: "The geographic location where analytics data is processed and stored, determining the applicable legal framework.", url: "/glossary/analytics-data-residency", related: [{ name: "GDPR Analytics Compliance", url: "/glossary/gdpr-analytics-compliance" }, { name: "First-Party Data Collection", url: "/glossary/first-party-data-collection" }, { name: "Consent Management Platform (CMP)", url: "/glossary/consent-management-platform" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Analytics Data Residency", url: "/glossary/analytics-data-residency" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -52,7 +52,7 @@ export default function AnalyticsDataResidencyPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               The geographic location where analytics data is processed and stored. Data residency determines which legal framework governs the data, what transfer mechanisms are required, and whether the processing meets regional compliance standards such as GDPR.
             </p>

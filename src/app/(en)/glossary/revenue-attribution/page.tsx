@@ -38,14 +38,14 @@ export default function RevenueAttributionPage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Revenue Attribution" }]} />
       <JsonLd data={definedTermSchema({ name: "Revenue Attribution", description: "Connecting revenue events to the marketing channels that drove them.", url: "/glossary/revenue-attribution", related: [{ name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }, { name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Revenue Attribution</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               The process of connecting revenue events (purchases, subscriptions) to the marketing channels and campaigns that drove them. Accuracy depends on how many events the analytics system actually observes.
             </p>

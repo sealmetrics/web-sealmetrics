@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { V5Home } from "@/components/v5-home/V5Home";
-import { HomeJsonLd } from "@/components/v5-home/HomeJsonLd";
+import { V5Home } from "@/components/home/V5Home";
+import { HomeJsonLd } from "@/components/home/HomeJsonLd";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { ogImage } from "@/lib/seo/og";
 

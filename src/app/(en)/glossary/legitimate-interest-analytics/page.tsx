@@ -51,14 +51,14 @@ export default function LegitimateInterestAnalyticsPage() {
         })}
       />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Legitimate Interest (Analytics)", url: "/glossary/legitimate-interest-analytics" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Legitimate Interest (Analytics)</h1>
           </header>
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+            <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
               <p className="text-[1rem] text-text-primary font-medium">
                 GDPR Article 6(1)(f) lawful basis: a controller may process personal data when it has a legitimate purpose, the processing is necessary for that purpose, and the data subject&rsquo;s rights and freedoms do not override the interest. Sometimes invoked as a basis for analytics — but with important caveats.
               </p>

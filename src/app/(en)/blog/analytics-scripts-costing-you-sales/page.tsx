@@ -43,7 +43,7 @@ export default function AnalyticsScriptsPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Analytics Scripts Costing You Sales" }]} />
       <JsonLd data={articleSchema({ headline: "The Hidden Conversion Killer: How Analytics Scripts Are Costing You Sales", description: "Heavy analytics scripts slow your site, consent banners hide visitors, and ad blockers erase data.", ...dates, url: "/blog/analytics-scripts-costing-you-sales", category: "Performance", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Analytics Scripts Costing You Sales", url: "/blog/analytics-scripts-costing-you-sales" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -61,7 +61,7 @@ export default function AnalyticsScriptsPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -105,7 +105,7 @@ export default function AnalyticsScriptsPage() {
             measurable conversion lifts:
           </p>
 
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-2">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-2">
             <p>
               <span className="font-mono font-medium text-text-primary">+8.4%</span>{" "}
               conversions per 100ms improvement in eCommerce
@@ -150,7 +150,7 @@ export default function AnalyticsScriptsPage() {
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Adobe Analytics</td>
-                  <td className="py-2.5 text-right font-mono text-v5-negative-light">~730 KB parsed</td>
+                  <td className="py-2.5 text-right font-mono text-negative-light">~730 KB parsed</td>
                 </tr>
               </tbody>
             </table>
@@ -236,7 +236,7 @@ export default function AnalyticsScriptsPage() {
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Tracked visitors</td>
-                  <td className="py-2.5 text-right pr-6 font-mono text-v5-negative-light">30-75%</td>
+                  <td className="py-2.5 text-right pr-6 font-mono text-negative-light">30-75%</td>
                   <td className="py-2.5 text-right font-mono text-[#267A5E]">No consent loss</td>
                 </tr>
                 <tr className="border-b border-warm-100">

@@ -37,7 +37,7 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "Calculadora de crecimiento", url: "/es/growth-calculator" }])} />
       <JsonLd data={webApplicationSchema({ name: "Calculadora de crecimiento", description: "Estima el crecimiento potencial al cambiar a analítica completa.", url: "/es/growth-calculator" })} />
 
-      <section className="relative overflow-hidden bg-v5-paper-white pt-28 md:pt-32 pb-10">
+      <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-10">
         <div className="max-w-[900px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Calculadora de crecimiento</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
@@ -49,7 +49,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="pb-28 bg-v5-paper-white">
+      <section className="pb-28 bg-paper-white">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <Calculator locale="es" />
         </div>
@@ -58,7 +58,7 @@ export default function Page() {
       <FinalCtaSharedV3
         locale="es"
         titleEn={<>See where to scale.</>}
-        titleEs={<>Ve dónde <em className="not-italic font-medium text-v5-acid">escalar ahora.</em></>}
+        titleEs={<>Ve dónde <em className="not-italic font-medium text-acid">escalar ahora.</em></>}
         ledeEn="30 min live review."
         ledeEs="30 min. Pasamos tu tráfico por la proyección de crecimiento — en directo, contra tu analítica actual."
       />

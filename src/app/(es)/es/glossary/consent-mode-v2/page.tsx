@@ -105,7 +105,7 @@ export default function ConsentModeV2PageEs() {
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Google Consent Mode v2", url: URL }])} />
       <JsonLd data={faqPageSchema(FAQ, URL)} />
 
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
@@ -113,7 +113,7 @@ export default function ConsentModeV2PageEs() {
           </header>
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <div className="p-6 bg-v5-paper-white border border-warm-100">
+            <div className="p-6 bg-paper-white border border-warm-100">
               <p data-speakable className="text-[1rem] text-text-primary font-medium">
                 Google Consent Mode v2 es la API con la que el banner de consentimiento de una web comunica a las etiquetas de Google Analytics y Google Ads lo que eligió el visitante, mediante cuatro tipos de consentimiento. Si el consentimiento se deniega, las etiquetas no envían nada en el modo básico o envían pings sin cookies en el avanzado, y Google modela parte de lo que falta.
               </p>

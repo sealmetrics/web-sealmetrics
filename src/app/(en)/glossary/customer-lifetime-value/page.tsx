@@ -42,7 +42,7 @@ export default function CustomerLifetimeValuePage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Customer Lifetime Value (LTV)" }]} />
       <JsonLd data={definedTermSchema({ name: "Customer Lifetime Value (LTV)", description: "The expected total margin from a customer relationship over its full duration.", url: "/glossary/customer-lifetime-value", related: [{ name: "Return on Ad Spend (ROAS)", url: "/glossary/return-on-ad-spend" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Cohort", url: "/glossary/cohort" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Customer Lifetime Value (LTV)", url: "/glossary/customer-lifetime-value" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -51,7 +51,7 @@ export default function CustomerLifetimeValuePage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               The expected total margin a customer generates over the full duration of the relationship, not just the first order. The metric that decides how much you can afford to pay for acquisition.
             </p>

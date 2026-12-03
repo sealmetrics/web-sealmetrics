@@ -128,7 +128,7 @@ export default async function DocsPage({ params }: Props) {
   };
 
   return (
-    <V5Page className="bg-v5-paper text-v5-ink">
+    <V5Page className="bg-paper text-ink">
       <JsonLd data={techArticle} />
       <JsonLd data={breadcrumbSchema(crumbs.filter((c) => c.url).map((c) => ({ name: c.name, url: c.url })))} />
       {faq ? <JsonLd data={faq} /> : null}

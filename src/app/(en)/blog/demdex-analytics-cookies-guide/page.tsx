@@ -107,7 +107,7 @@ export default function DemdexAnalyticsCookiesPage() {
         }
       } />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Demdex Analytics Cookies: Why They Are Being Blocked and How to Fix Data Loss", url: "/blog/demdex-analytics-cookies-guide" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">

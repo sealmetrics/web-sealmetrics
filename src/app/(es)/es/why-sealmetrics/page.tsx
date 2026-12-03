@@ -55,13 +55,13 @@ const LOST_HATCH = {
    ============================================ */
 function Hero() {
   return (
-    <section className="relative overflow-hidden bg-v5-paper pt-10 md:pt-14 pb-14">
+    <section className="relative overflow-hidden bg-paper pt-10 md:pt-14 pb-14">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
-        <div className="inline-flex items-center gap-3 bg-v5-paper-white border border-v5-line-light rounded-full px-4 py-1.5 text-[13px] text-v5-ink mb-10">
-          <span className="bg-v5-line-light text-v5-ink px-2.5 py-1 rounded-v5-sm text-[10px] font-semibold font-v5-mono tracking-[0.08em] uppercase">
+        <div className="inline-flex items-center gap-3 bg-paper-white border border-line-light rounded-full px-4 py-1.5 text-[13px] text-ink mb-10">
+          <span className="bg-line-light text-ink px-2.5 py-1 rounded-chip text-[10px] font-semibold font-mono tracking-[0.08em] uppercase">
             Auditado
           </span>
-          <Link href="/es/case-studies/palladium-hotel-group" className="text-v5-ink border-b border-v5-line-light-2 hover:border-v5-ink no-underline">
+          <Link href="/es/case-studies/palladium-hotel-group" className="text-ink border-b border-line-light-2 hover:border-ink no-underline">
             Palladium Hotel Group: 40% del tráfico sin atribución → +165% CPS en Display
           </Link>
         </div>
@@ -71,7 +71,7 @@ function Hero() {
         </h1>
 
         <p
-          className="text-v5-muted-light mt-7 mx-auto max-w-[54ch] leading-[1.55]"
+          className="text-muted-light mt-7 mx-auto max-w-[54ch] leading-[1.55]"
           style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
         >
           Sealmetrics mide tráfico y ventas observados sin cookies ni identificadores del
@@ -80,10 +80,10 @@ function Hero() {
 
         <DualCTA locale="es" className="justify-center mt-8" />
 
-        <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 mt-6 font-v5-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light">
+        <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 mt-6 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
           {["Arquitectura orientada a privacidad", "Sin identificadores persistentes", "Proceso UE", "Alojado en UE · Dublín"].map((b) => (
             <span key={b} className="inline-flex items-center gap-1.5">
-              <span className="w-1.5 h-1.5 rounded-full bg-v5-acid-ink shrink-0" />
+              <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
               {b}
             </span>
           ))}
@@ -109,33 +109,33 @@ function WhereDataDies() {
       note: "la realidad",
       width: 100,
       value: "100%",
-      valueClass: "text-v5-ink",
+      valueClass: "text-ink",
     },
     {
       label: "Tras el muro de consentimiento",
       note: "el 40–60% del tráfico no acepta cookies · nuestra experiencia con clientes",
       width: 50,
       value: "40–60%",
-      valueClass: "text-v5-negative-light",
+      valueClass: "text-negative-light",
     },
     {
       label: "Tras la prevención de rastreo",
       note: "cookies caducan a 7 días · ad-blockers · depende de la web",
       width: 38,
       value: "menos",
-      valueClass: "text-v5-negative-light",
+      valueClass: "text-negative-light",
     },
     {
       label: "En el canal correcto",
       note: "auditoría Palladium: el 40% no tenía fuente",
       width: 0,
       value: "?",
-      valueClass: "text-v5-negative-light",
+      valueClass: "text-negative-light",
     },
   ];
 
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-v5-line-light">
+    <section className="py-24 bg-paper-white border-t border-line-light">
       <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
         <div className="max-w-[52ch] mb-12">
           <span className="eyebrow mb-5">El problema, en una imagen</span>
@@ -148,8 +148,8 @@ function WhereDataDies() {
           {rows.map((r) => (
             <div key={r.label} className="grid md:grid-cols-[260px_1fr] gap-2 md:gap-6 items-center">
               <div>
-                <div className="text-[15px] font-semibold text-v5-ink leading-tight">{r.label}</div>
-                <div className="font-v5-mono text-[10.5px] uppercase tracking-[0.08em] text-v5-muted-light mt-1">
+                <div className="text-[15px] font-semibold text-ink leading-tight">{r.label}</div>
+                <div className="font-mono text-[10.5px] uppercase tracking-[0.08em] text-muted-light mt-1">
                   {r.note}
                 </div>
               </div>
@@ -158,20 +158,20 @@ function WhereDataDies() {
                   {r.width > 0 ? (
                     <>
                       <div
-                        className="h-full bg-v5-night transition-none"
+                        className="h-full bg-night transition-none"
                         style={{ width: `${r.width}%` }}
                       />
                       <div className="h-full flex-1" style={LOST_HATCH} />
                     </>
                   ) : (
-                    <div className="h-full w-full flex items-center justify-center border border-dashed border-v5-negative-light/50 rounded-[4px]">
-                      <span className="font-v5-mono text-[11px] uppercase tracking-[0.1em] text-v5-negative-light font-semibold">
+                    <div className="h-full w-full flex items-center justify-center border border-dashed border-negative-light/50 rounded-[4px]">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-negative-light font-semibold">
                         imposible de saber con estos datos
                       </span>
                     </div>
                   )}
                 </div>
-                <div className={`font-v5-mono text-[18px] font-semibold tabular-nums w-20 text-right ${r.valueClass}`}>
+                <div className={`font-mono text-[18px] font-semibold tabular-nums w-20 text-right ${r.valueClass}`}>
                   {r.value}
                 </div>
               </div>
@@ -179,16 +179,16 @@ function WhereDataDies() {
           ))}
         </div>
 
-        <div className="mt-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-v5-line-light">
+        <div className="mt-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-line-light">
           <p
-            className="text-v5-ink font-medium leading-[1.3] max-w-[38ch]"
+            className="text-ink font-medium leading-[1.3] max-w-[38ch]"
             style={{ fontSize: "clamp(20px, 2.2vw, 27px)", letterSpacing: "-0.02em" }}
           >
             El ROAS que defiendes el lunes <em className="italic-accent">se calcula sobre la última barra.</em>
           </p>
           <Link
             href="/es/data-loss-calculator/"
-            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill border border-v5-line-light-2 px-6 text-[15px] font-medium text-v5-ink no-underline transition hover:bg-v5-paper-white shrink-0"
+            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-[15px] font-medium text-ink no-underline transition hover:bg-paper-white shrink-0"
           >
             Calcula tu pérdida de datos →
           </Link>
@@ -220,7 +220,7 @@ function ChannelDistortion() {
       big: "50.000 €",
       cap: (
         <>
-          al mes en ads. Se cierran <strong className="font-semibold text-v5-ink">1.000 ventas</strong> reales.
+          al mes en ads. Se cierran <strong className="font-semibold text-ink">1.000 ventas</strong> reales.
         </>
       ),
     },
@@ -244,33 +244,33 @@ function ChannelDistortion() {
   ];
 
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-v5-line-light">
+    <section className="py-24 bg-paper-white border-t border-line-light">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="max-w-[54ch] mb-12">
           <span className="eyebrow mb-5">La forma de la pérdida</span>
           <h2 className="h-section mt-5">
             La pérdida por consentimiento <em>no se distribuye por igual.</em>
           </h2>
-          <p className="text-[17px] leading-[1.6] text-v5-muted-light mt-6">
+          <p className="text-[17px] leading-[1.6] text-muted-light mt-6">
             El ejemplo es ilustrativo. En nuestra experiencia con clientes, entre el 40% y el
             60% del tráfico no acepta cookies; la tasa real debe medirse en tu propia web. Si perdieras conversiones al azar, verías una foto más pequeña
             con las mismas proporciones — y decidirías igual. Pero la tasa de rechazo de
             cookies cambia según el canal: el paid social en móvil rechaza mucho más que
             una búsqueda de marca en desktop. GA4 no te da una foto pequeña.{" "}
-            <strong className="font-semibold text-v5-ink">Te da una foto deformada.</strong>
+            <strong className="font-semibold text-ink">Te da una foto deformada.</strong>
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-4">
           {/* Como lo ve GA4 */}
-          <article className="bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-7">
+          <article className="bg-paper-white border border-line-light rounded-card p-7">
             <div className="flex items-center gap-3 mb-6">
-              <span className="font-v5-mono text-[11px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold">
+              <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
                 Como lo ve GA4
               </span>
               <span
-                className="font-v5-mono text-[10px] font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1"
-                style={{ backgroundColor: "rgba(181,66,59,0.08)", color: "var(--color-v5-negative-light)" }}
+                className="font-mono text-[10px] font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1"
+                style={{ backgroundColor: "rgba(181,66,59,0.08)", color: "var(--color-negative-light)" }}
               >
                 Sesgado
               </span>
@@ -278,42 +278,42 @@ function ChannelDistortion() {
             <div className="grid gap-3.5">
               {ga4View.map((r) => (
                 <div key={r.label} className="grid grid-cols-[150px_1fr_44px] items-center gap-3">
-                  <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.05em] text-v5-muted-light">{r.label}</span>
-                  <div className="h-5 rounded-[3px] bg-v5-line-light overflow-hidden">
+                  <span className="font-mono text-[10.5px] uppercase tracking-[0.05em] text-muted-light">{r.label}</span>
+                  <div className="h-5 rounded-[3px] bg-line-light overflow-hidden">
                     <div
                       className="h-full rounded-[3px]"
                       style={{ width: `${r.width}%`, backgroundColor: "var(--color-warm-300)" }}
                     />
                   </div>
                   <span
-                    className={`font-v5-mono text-[12px] font-semibold tabular-nums text-right ${r.alert ? "text-v5-negative-light" : "text-v5-ink"}`}
+                    className={`font-mono text-[12px] font-semibold tabular-nums text-right ${r.alert ? "text-negative-light" : "text-ink"}`}
                   >
                     {r.share}
                   </span>
                 </div>
               ))}
             </div>
-            <p className="text-[14px] leading-[1.55] text-v5-muted-light mt-6 pt-5 border-t border-v5-line-light">
+            <p className="text-[14px] leading-[1.55] text-muted-light mt-6 pt-5 border-t border-line-light">
               Social parece el canal débil; marca y directo parecen los héroes.{" "}
-              <strong className="font-semibold text-v5-negative-light">La decisión lógica: recortar social.</strong>
+              <strong className="font-semibold text-negative-light">La decisión lógica: recortar social.</strong>
             </p>
           </article>
 
           {/* La realidad */}
-          <article className="bg-v5-paper-white border border-v5-acid-ink/30 rounded-v5-lg p-7">
+          <article className="bg-paper-white border border-acid-ink/30 rounded-card p-7">
             <div className="flex items-center gap-3 mb-6">
-              <span className="font-v5-mono text-[11px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold">
+              <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
                 Dato observado — sin gate de consentimiento
               </span>
-              <span className="font-v5-mono text-[10px] font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1 bg-v5-acid-dim text-brand">
+              <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1 bg-acid-dim text-brand">
                 Agregado
               </span>
             </div>
             <div className="grid gap-3.5">
               {realView.map((r) => (
                 <div key={r.label} className="grid grid-cols-[150px_1fr_44px] items-center gap-3">
-                  <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.05em] text-v5-muted-light">{r.label}</span>
-                  <div className="h-5 rounded-[3px] bg-v5-line-light overflow-hidden">
+                  <span className="font-mono text-[10.5px] uppercase tracking-[0.05em] text-muted-light">{r.label}</span>
+                  <div className="h-5 rounded-[3px] bg-line-light overflow-hidden">
                     <div
                       className="h-full rounded-[3px]"
                       style={{
@@ -323,47 +323,47 @@ function ChannelDistortion() {
                     />
                   </div>
                   <span
-                    className={`font-v5-mono text-[12px] font-semibold tabular-nums text-right ${r.hero ? "text-brand" : "text-v5-ink"}`}
+                    className={`font-mono text-[12px] font-semibold tabular-nums text-right ${r.hero ? "text-brand" : "text-ink"}`}
                   >
                     {r.share}
                   </span>
                 </div>
               ))}
             </div>
-            <p className="text-[14px] leading-[1.55] text-v5-muted-light mt-6 pt-5 border-t border-v5-line-light">
+            <p className="text-[14px] leading-[1.55] text-muted-light mt-6 pt-5 border-t border-line-light">
               Social era tu mayor motor de adquisición. La búsqueda de marca era gente que{" "}
-              <strong className="font-semibold text-v5-ink">ya venía a comprar.</strong>
+              <strong className="font-semibold text-ink">ya venía a comprar.</strong>
             </p>
           </article>
         </div>
 
-        <p className="font-v5-mono text-[10.5px] uppercase tracking-[0.08em] text-v5-muted-light mt-4">
+        <p className="font-mono text-[10.5px] uppercase tracking-[0.08em] text-muted-light mt-4">
           Escenario ilustrativo — la desviación real depende de tu mix de canales. Mídela en tu propio tráfico.
         </p>
 
         {/* Ejemplo con números */}
-        <div className="mt-14 pt-12 border-t border-v5-line-light">
-          <h3 className="text-[22px] font-semibold text-v5-ink tracking-[-0.01em] mb-10 max-w-[30ch]">
+        <div className="mt-14 pt-12 border-t border-line-light">
+          <h3 className="text-[22px] font-semibold text-ink tracking-[-0.01em] mb-10 max-w-[30ch]">
             Mismo presupuesto. Menos ventas. Sin saber por qué.
           </h3>
           <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-y-8">
             {steps.map((s, i) => (
-              <div key={s.n} className={`px-6 ${i === 0 ? "md:pl-0 pl-6 sm:pl-0" : ""} ${i > 0 ? "md:border-l border-v5-line-light" : ""} ${i % 2 === 1 ? "sm:border-l sm:border-v5-line-light md:border-l" : ""}`}>
-                <div className={`font-v5-mono text-[11px] font-bold uppercase tracking-[0.1em] ${s.err ? "text-v5-negative-light" : "text-brand"}`}>
+              <div key={s.n} className={`px-6 ${i === 0 ? "md:pl-0 pl-6 sm:pl-0" : ""} ${i > 0 ? "md:border-l border-line-light" : ""} ${i % 2 === 1 ? "sm:border-l sm:border-line-light md:border-l" : ""}`}>
+                <div className={`font-mono text-[11px] font-bold uppercase tracking-[0.1em] ${s.err ? "text-negative-light" : "text-brand"}`}>
                   {s.n}
                 </div>
                 <div
-                  className={`font-semibold tracking-[-0.03em] tabular-nums leading-none mt-3 mb-2.5 ${s.err ? "text-v5-negative-light" : "text-v5-ink"}`}
+                  className={`font-semibold tracking-[-0.03em] tabular-nums leading-none mt-3 mb-2.5 ${s.err ? "text-negative-light" : "text-ink"}`}
                   style={{ fontSize: "clamp(28px, 3vw, 38px)" }}
                 >
                   {s.big}
                 </div>
-                <p className="text-[13.5px] leading-[1.5] text-v5-muted-light">{s.cap}</p>
+                <p className="text-[13.5px] leading-[1.5] text-muted-light">{s.cap}</p>
               </div>
             ))}
           </div>
           <p
-            className="text-v5-ink font-medium leading-[1.35] max-w-[46ch] mt-12"
+            className="text-ink font-medium leading-[1.35] max-w-[46ch] mt-12"
             style={{ fontSize: "clamp(19px, 2.1vw, 26px)", letterSpacing: "-0.015em" }}
           >
             No pierdes dinero por gastar de más. Lo pierdes por{" "}
@@ -380,7 +380,7 @@ function ChannelDistortion() {
    ============================================ */
 function CfoObjection() {
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-v5-line-light">
+    <section className="py-24 bg-paper-white border-t border-line-light">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="max-w-[54ch] mb-12">
           <span className="eyebrow mb-5">La objeción legítima</span>
@@ -391,36 +391,36 @@ function CfoObjection() {
 
         <div className="grid md:grid-cols-[1fr_1.15fr] gap-10 md:gap-16 items-start">
           <figure className="border-l-2 pl-6 md:sticky md:top-24" style={{ borderColor: "#2E5C8A" }}>
-            <blockquote className="text-[22px] md:text-[26px] leading-[1.4] text-v5-ink font-medium tracking-[-0.01em]">
+            <blockquote className="text-[22px] md:text-[26px] leading-[1.4] text-ink font-medium tracking-[-0.01em]">
               «Esas ventas ya se cerraron. Ver el número completo no me hace vender más.»
             </blockquote>
-            <figcaption className="mt-4 font-v5-mono text-[11px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold">
+            <figcaption className="mt-4 font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
               Lo que dirá tu CFO
             </figcaption>
           </figure>
 
           <div className="grid gap-5">
-            <p className="text-[16.5px] leading-[1.6] text-v5-ink">
+            <p className="text-[16.5px] leading-[1.6] text-ink">
               Tiene razón en lo primero: Sealmetrics no crea revenue nuevo.{" "}
-              <strong className="font-semibold text-v5-ink">Ese revenue ya está.</strong> Lo que
+              <strong className="font-semibold text-ink">Ese revenue ya está.</strong> Lo que
               recuperas es la capacidad de decidir bien sobre él.
             </p>
-            <p className="text-[16.5px] leading-[1.6] text-v5-ink">
+            <p className="text-[16.5px] leading-[1.6] text-ink">
               Hoy, la foto deformada te empuja a recortar los canales cuyos compradores
               rechazan cookies y a financiar los que solo parecen fuertes. Con eventos
               agregados independientes del consentimiento y{" "}
-              <Link href="/glossary/last-click-attribution" className="text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink">
+              <Link href="/glossary/last-click-attribution" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 atribución last-click
               </Link>{" "}
               sobre el dataset observado — ese sabotaje silencioso es más fácil de detectar.
             </p>
-            <p className="text-[16.5px] leading-[1.6] text-v5-ink">
+            <p className="text-[16.5px] leading-[1.6] text-ink">
               Y en el próximo recorte de presupuesto: si solo puedes demostrar la mitad del
               retorno, te recortan. Con más retorno observado atribuido,{" "}
-              <strong className="font-semibold text-v5-ink">marketing lo defiende — o lo amplía.</strong>
+              <strong className="font-semibold text-ink">marketing lo defiende — o lo amplía.</strong>
             </p>
             <p
-              className="text-v5-ink font-medium leading-[1.4] mt-3 pt-6 border-t border-v5-line-light"
+              className="text-ink font-medium leading-[1.4] mt-3 pt-6 border-t border-line-light"
               style={{ fontSize: "clamp(19px, 2vw, 24px)", letterSpacing: "-0.015em" }}
             >
               Mismo presupuesto, <em className="italic-accent">más ventas.</em> O mismas
@@ -440,18 +440,18 @@ function CfoObjection() {
 function MiniBar({ label, pct, color, textColor }: { label: string; pct: number; color: string; textColor: string }) {
   return (
     <div className="grid grid-cols-[92px_1fr_44px] items-center gap-3">
-      <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.06em] text-v5-muted-light">{label}</span>
-      <div className="h-6 rounded-[3px] bg-v5-line-light overflow-hidden">
+      <span className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-muted-light">{label}</span>
+      <div className="h-6 rounded-[3px] bg-line-light overflow-hidden">
         <div className="h-full rounded-[3px]" style={{ width: `${pct}%`, backgroundColor: color }} />
       </div>
-      <span className={`font-v5-mono text-[12px] font-semibold tabular-nums text-right ${textColor}`}>{pct}%</span>
+      <span className={`font-mono text-[12px] font-semibold tabular-nums text-right ${textColor}`}>{pct}%</span>
     </div>
   );
 }
 
 function FiveOutcomes() {
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-v5-line-light">
+    <section className="py-24 bg-paper-white border-t border-line-light">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="max-w-[52ch] mb-12">
           <span className="eyebrow mb-5">Qué cambia con Sealmetrics</span>
@@ -462,21 +462,21 @@ function FiveOutcomes() {
 
         <div className="grid md:grid-cols-6 gap-4">
           {/* 01 · Mide sin gate de consentimiento */}
-          <article className="md:col-span-3 bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-7 flex flex-col gap-5">
+          <article className="md:col-span-3 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
-              <span className="font-v5-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">01</span>
-              <h3 className="text-[20px] font-semibold text-v5-ink leading-[1.25] mt-2">
+              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">01</span>
+              <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
                 Mide sin gate de consentimiento
               </h3>
             </div>
             <div className="grid gap-2.5">
-              <MiniBar label="GA4 · UE" pct={55} color="var(--color-v5-dim-light)" textColor="text-v5-muted-light" />
+              <MiniBar label="GA4 · UE" pct={55} color="var(--color-dim-light)" textColor="text-muted-light" />
               <MiniBar label="Sealmetrics" pct={100} color="var(--color-brand)" textColor="text-brand" />
             </div>
-            <p className="text-[14px] leading-[1.55] text-v5-muted-light mt-auto">
+            <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
               La capa analítica no usa identificadores del navegador ni gate de
               consentimiento. La cobertura depende de implementación, red y bloqueadores.{" "}
-              <Link href="/es/complete-data" className="text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink">
+              <Link href="/es/complete-data" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 Datos completos
               </Link>
               , observados — no modelados. Las barras ilustran el gate de consentimiento,
@@ -485,36 +485,36 @@ function FiveOutcomes() {
           </article>
 
           {/* 02 · Atribuye ventas observadas */}
-          <article className="md:col-span-3 bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-7 flex flex-col gap-5">
+          <article className="md:col-span-3 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
-              <span className="font-v5-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">02</span>
-              <h3 className="text-[20px] font-semibold text-v5-ink leading-[1.25] mt-2">
+              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">02</span>
+              <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
                 Atribuye ventas observadas
               </h3>
             </div>
-            <div className="grid gap-2.5 font-v5-mono text-[12.5px]">
-              <div className="flex items-center justify-between bg-v5-paper border border-v5-line-light rounded-v5-sm px-4 py-2.5">
-                <span className="text-v5-muted-light uppercase tracking-[0.05em] text-[10.5px]">Tráfico sin atribuir</span>
+            <div className="grid gap-2.5 font-mono text-[12.5px]">
+              <div className="flex items-center justify-between bg-paper border border-line-light rounded-chip px-4 py-2.5">
+                <span className="text-muted-light uppercase tracking-[0.05em] text-[10.5px]">Tráfico sin atribuir</span>
                 <span className="tabular-nums font-semibold">
-                  <span className="text-v5-negative-light">40%</span>
-                  <span className="text-v5-muted-light font-normal"> → </span>
+                  <span className="text-negative-light">40%</span>
+                  <span className="text-muted-light font-normal"> → </span>
                   <span className="text-brand">0%</span>
                 </span>
               </div>
-              <div className="flex items-center justify-between bg-v5-paper border border-v5-line-light rounded-v5-sm px-4 py-2.5">
-                <span className="text-v5-muted-light uppercase tracking-[0.05em] text-[10.5px]">Atribuido last-click</span>
+              <div className="flex items-center justify-between bg-paper border border-line-light rounded-chip px-4 py-2.5">
+                <span className="text-muted-light uppercase tracking-[0.05em] text-[10.5px]">Atribuido last-click</span>
                 <span className="tabular-nums font-semibold">
-                  <span className="text-v5-negative-light">60%</span>
-                  <span className="text-v5-muted-light font-normal"> → </span>
+                  <span className="text-negative-light">60%</span>
+                  <span className="text-muted-light font-normal"> → </span>
                   <span className="text-brand">100%</span>
                 </span>
               </div>
-              <div className="font-v5-mono text-[10px] uppercase tracking-[0.08em] text-v5-muted-light mt-0.5">
+              <div className="font-mono text-[10px] uppercase tracking-[0.08em] text-muted-light mt-0.5">
                 Auditoría Palladium Hotel Group · abril 2026
               </div>
             </div>
-            <p className="text-[14px] leading-[1.55] text-v5-muted-light mt-auto">
-              <Link href="/glossary/last-click-attribution" className="text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink">
+            <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
+              <Link href="/glossary/last-click-attribution" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 Last-click
               </Link>{" "}
               sobre eventos observados — «directo» deja de ser un vertedero.
@@ -522,10 +522,10 @@ function FiveOutcomes() {
           </article>
 
           {/* 03 · Nivel SKU */}
-          <article className="md:col-span-2 bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-7 flex flex-col gap-5">
+          <article className="md:col-span-2 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
-              <span className="font-v5-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">03</span>
-              <h3 className="text-[20px] font-semibold text-v5-ink leading-[1.25] mt-2">
+              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">03</span>
+              <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
                 Analítica a nivel de SKU
               </h3>
             </div>
@@ -536,23 +536,23 @@ function FiveOutcomes() {
                 { l: "Compra", pct: 11 },
               ].map((s) => (
                 <div key={s.l} className="grid grid-cols-[110px_1fr] items-center gap-3">
-                  <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.05em] text-v5-muted-light">{s.l}</span>
-                  <div className="h-5 rounded-[3px] bg-v5-line-light overflow-hidden">
-                    <div className="h-full bg-v5-night rounded-[3px]" style={{ width: `${s.pct}%` }} />
+                  <span className="font-mono text-[10.5px] uppercase tracking-[0.05em] text-muted-light">{s.l}</span>
+                  <div className="h-5 rounded-[3px] bg-line-light overflow-hidden">
+                    <div className="h-full bg-night rounded-[3px]" style={{ width: `${s.pct}%` }} />
                   </div>
                 </div>
               ))}
               <div className="flex flex-wrap gap-1.5 mt-1.5">
                 {["talla M", "color marino", "modelo 8421"].map((c) => (
-                  <span key={c} className="font-v5-mono text-[10px] uppercase tracking-[0.06em] text-v5-ink bg-v5-line-light rounded-full px-2.5 py-1">
+                  <span key={c} className="font-mono text-[10px] uppercase tracking-[0.06em] text-ink bg-line-light rounded-full px-2.5 py-1">
                     {c}
                   </span>
                 ))}
               </div>
             </div>
-            <p className="text-[14px] leading-[1.55] text-v5-muted-light mt-auto">
+            <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
               Embudos y desgloses por cualquier{" "}
-              <Link href="/es/product" className="text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink">
+              <Link href="/es/product" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 propiedad de producto
               </Link>
               .
@@ -560,26 +560,26 @@ function FiveOutcomes() {
           </article>
 
           {/* 04 · IA que no entrena a nadie */}
-          <article className="md:col-span-2 bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-7 flex flex-col gap-5">
+          <article className="md:col-span-2 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
-              <span className="font-v5-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">04</span>
-              <h3 className="text-[20px] font-semibold text-v5-ink leading-[1.25] mt-2">
+              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">04</span>
+              <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
                 IA que no entrena a nadie
               </h3>
             </div>
             <div className="grid gap-2">
-              <div className="bg-v5-paper border border-v5-line-light rounded-v5 px-4 py-3 font-v5-mono text-[12px] text-v5-ink leading-snug">
+              <div className="bg-paper border border-line-light rounded-box px-4 py-3 font-mono text-[12px] text-ink leading-snug">
                 «¿Qué campañas desperdiciaron inversión la semana pasada?»
               </div>
               <div className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-v5-acid-ink shrink-0" />
-                <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.08em] text-v5-muted-light">
+                <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
+                <span className="font-mono text-[10.5px] uppercase tracking-[0.08em] text-muted-light">
                   LENS IA privada · responde en la UE
                 </span>
               </div>
             </div>
-            <p className="text-[14px] leading-[1.55] text-v5-muted-light mt-auto">
-              <Link href="/es/ai-analytics" className="text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink">
+            <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
+              <Link href="/es/ai-analytics" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 IA privada
               </Link>{" "}
               o tu propia clave — tus datos no alimentan ningún algoritmo.
@@ -587,19 +587,19 @@ function FiveOutcomes() {
           </article>
 
           {/* 05 · En marcha en 5 a 30 minutos */}
-          <article className="md:col-span-2 bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-7 flex flex-col gap-5">
+          <article className="md:col-span-2 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
-              <span className="font-v5-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">05</span>
-              <h3 className="text-[20px] font-semibold text-v5-ink leading-[1.25] mt-2">
+              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">05</span>
+              <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
                 En marcha en 5 a 30 minutos
               </h3>
             </div>
-            <div className="bg-v5-night rounded-v5 px-4 py-3.5 font-v5-mono text-[12px] text-white/85 leading-snug overflow-x-auto whitespace-nowrap">
+            <div className="bg-night rounded-box px-4 py-3.5 font-mono text-[12px] text-white/85 leading-snug overflow-x-auto whitespace-nowrap">
               <code>{"<script src=\"//app.sealmetrics.com/…\">"}</code>
             </div>
-            <p className="text-[14px] leading-[1.55] text-v5-muted-light mt-auto">
+            <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
               Un tag — o{" "}
-              <a href="#agentic-setup" className="text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink">
+              <a href="#agentic-setup" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 un prompt al MCP
               </a>
               . En paralelo con GA4, sin migración.
@@ -634,7 +634,7 @@ function CmoOutcomes() {
   ];
 
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-v5-line-light">
+    <section className="py-24 bg-paper-white border-t border-line-light">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="max-w-[54ch] mb-12">
           <span className="eyebrow mb-5">Qué ganas tú</span>
@@ -646,12 +646,12 @@ function CmoOutcomes() {
         {/* Cabeceras de columna */}
         <div className="hidden md:grid md:grid-cols-[190px_1fr_1fr] gap-4 mb-3">
           <div />
-          <div className="font-v5-mono text-[10.5px] uppercase tracking-[0.12em] text-v5-negative-light font-bold flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-v5-negative-light" />
+          <div className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-negative-light font-bold flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-negative-light" />
             Hoy
           </div>
-          <div className="font-v5-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-bold flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-v5-acid-ink" />
+          <div className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-bold flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-acid-ink" />
             Con Sealmetrics
           </div>
         </div>
@@ -659,16 +659,16 @@ function CmoOutcomes() {
         <div className="grid gap-3">
           {rows.map((r) => (
             <div key={r.label} className="grid md:grid-cols-[190px_1fr_1fr] gap-3 md:gap-4 items-stretch">
-              <div className="font-v5-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light font-semibold md:py-5">
+              <div className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light font-semibold md:py-5">
                 {r.label}
               </div>
               <div
-                className="rounded-v5-lg border p-5 text-[14.5px] leading-[1.5] text-v5-ink"
+                className="rounded-card border p-5 text-[14.5px] leading-[1.5] text-ink"
                 style={{ borderColor: "rgba(181,66,59,0.25)", backgroundColor: "rgba(181,66,59,0.04)" }}
               >
                 {r.before}
               </div>
-              <div className="rounded-v5-lg border border-v5-acid-ink/30 bg-v5-acid-dim p-5 text-[14.5px] leading-[1.5] text-v5-ink font-medium">
+              <div className="rounded-card border border-acid-ink/30 bg-acid-dim p-5 text-[14.5px] leading-[1.5] text-ink font-medium">
                 {r.after}
               </div>
             </div>
@@ -690,7 +690,7 @@ function Mechanism() {
   ];
 
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-v5-line-light">
+    <section className="py-24 bg-paper-white border-t border-line-light">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="max-w-[52ch] mb-12">
           <span className="eyebrow mb-5">La pregunta obvia</span>
@@ -703,31 +703,31 @@ function Mechanism() {
           {steps.map((s, i) => (
             <div key={s.n} className="contents">
               {i > 0 && (
-                <div className="hidden md:flex items-center justify-center text-v5-muted-light text-[22px]" aria-hidden>
+                <div className="hidden md:flex items-center justify-center text-muted-light text-[22px]" aria-hidden>
                   →
                 </div>
               )}
-              <article className="bg-v5-paper border border-v5-line-light rounded-v5-lg p-7">
-                <span className="font-v5-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">{s.n}</span>
-                <h3 className="text-[19px] font-semibold text-v5-ink leading-[1.3] mt-2.5 mb-2">{s.t}</h3>
-                <p className="text-[14px] leading-[1.55] text-v5-muted-light">{s.d}</p>
+              <article className="bg-paper border border-line-light rounded-card p-7">
+                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">{s.n}</span>
+                <h3 className="text-[19px] font-semibold text-ink leading-[1.3] mt-2.5 mb-2">{s.t}</h3>
+                <p className="text-[14px] leading-[1.55] text-muted-light">{s.d}</p>
               </article>
             </div>
           ))}
         </div>
 
-        <div className="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-v5-line-light">
-          <div className="flex flex-wrap gap-x-5 gap-y-2 font-v5-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light">
+        <div className="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-line-light">
+          <div className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
             {["Diseñada para el RGPD", "ePrivacy", "Analítica solo en la UE", "Alojado en UE · Dublín", "DPA incluido", "Paquete TPSR"].map((b) => (
               <span key={b} className="inline-flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-v5-acid-ink shrink-0" />
+                <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
                 {b}
               </span>
             ))}
           </div>
           <Link
             href="/es/security"
-            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill border border-v5-line-light-2 px-6 text-[15px] font-medium text-v5-ink no-underline transition hover:bg-v5-paper-white shrink-0"
+            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-[15px] font-medium text-ink no-underline transition hover:bg-paper-white shrink-0"
           >
             Lee la arquitectura de compliance →
           </Link>
@@ -742,7 +742,7 @@ function Mechanism() {
    ============================================ */
 function ProofSlab() {
   return (
-    <section className="section-dark bg-v5-night text-white py-24 border-t border-v5-line-light relative overflow-hidden">
+    <section className="section-dark bg-night text-white py-24 border-t border-line-light relative overflow-hidden">
       <div
         aria-hidden
         className="absolute pointer-events-none"
@@ -769,10 +769,10 @@ function ProofSlab() {
             { n: "35%", l: "de las reservas en GA4 sin canal asignado" },
             { n: "+165%", l: "Cost-per-Search de Display en DV360 después" },
           ].map((s) => (
-            <div key={s.n} className="bg-white/5 border border-white/10 rounded-v5-lg p-7">
+            <div key={s.n} className="bg-white/5 border border-white/10 rounded-card p-7">
               <div
                 className="font-semibold tracking-[-0.04em] tabular-nums leading-none"
-                style={{ fontSize: "clamp(44px, 5vw, 64px)", color: "var(--color-v5-acid)" }}
+                style={{ fontSize: "clamp(44px, 5vw, 64px)", color: "var(--color-acid)" }}
               >
                 {s.n}
               </div>
@@ -786,18 +786,18 @@ function ProofSlab() {
             «Los datos que entrega Sealmetrics son agnósticos, imparciales y neutrales.
             No hay caja negra.»
           </blockquote>
-          <figcaption className="mt-4 font-v5-mono text-[11px] uppercase tracking-[0.1em] text-white/50 font-semibold">
+          <figcaption className="mt-4 font-mono text-[11px] uppercase tracking-[0.1em] text-white/50 font-semibold">
             Toni Andújar · Digital &amp; Direct Sales Director · Palladium Hotel Group
           </figcaption>
         </figure>
 
         <div className="mt-10 flex flex-col sm:flex-row items-start sm:items-center gap-6 justify-between pt-8 border-t border-white/10">
-          <p className="font-v5-mono text-[11px] uppercase tracking-[0.08em] text-white/50">
+          <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-white/50">
             Dreamplace Hotels · +30% tráfico vs GA · 15–20% más ventas atribuidas
           </p>
           <Link
             href="/es/case-studies/palladium-hotel-group"
-            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-white px-6 text-[15px] font-medium text-black no-underline transition hover:bg-[#e6e6e6] shrink-0"
+            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-white px-6 text-[15px] font-medium text-black no-underline transition hover:bg-[#e6e6e6] shrink-0"
           >
             Lee el caso completo →
           </Link>
@@ -821,7 +821,7 @@ function ComparisonAnchor() {
   ];
 
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-v5-line-light">
+    <section className="py-24 bg-paper-white border-t border-line-light">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-10 md:gap-16 items-end mb-12">
           <div>
@@ -830,34 +830,34 @@ function ComparisonAnchor() {
               Datos de nivel enterprise <em>sin la factura enterprise.</em>
             </h2>
           </div>
-          <p className="text-[16px] leading-[1.6] text-v5-muted-light max-w-[50ch]">
+          <p className="text-[16px] leading-[1.6] text-muted-light max-w-[50ch]">
             GA4 funciona bien cuando las tasas de consentimiento son altas y las
             transferencias fuera de la UE no son tu problema. GA360 y Adobe son plataformas
             serias — con facturas serias.
           </p>
         </div>
 
-        <div className="overflow-x-auto rounded-v5-lg border border-v5-line-light">
+        <div className="overflow-x-auto rounded-card border border-line-light">
           <table className="w-full min-w-[760px] border-collapse text-left">
             <thead>
-              <tr className="bg-v5-paper">
-                <th className="p-4 border-b border-v5-line-light w-[18%]"></th>
-                <th className="p-4 text-[15px] font-semibold text-v5-ink border-b border-v5-line-light w-[19%]">GA4 (gratis)</th>
-                <th className="p-4 text-[15px] font-semibold text-v5-ink border-b border-v5-line-light w-[19%]">GA360</th>
-                <th className="p-4 text-[15px] font-semibold text-v5-ink border-b border-v5-line-light w-[19%]">Adobe Analytics</th>
-                <th className="p-4 text-[15px] font-semibold text-v5-ink border-b border-v5-line-light bg-v5-acid-dim w-[25%]">Sealmetrics</th>
+              <tr className="bg-paper">
+                <th className="p-4 border-b border-line-light w-[18%]"></th>
+                <th className="p-4 text-[15px] font-semibold text-ink border-b border-line-light w-[19%]">GA4 (gratis)</th>
+                <th className="p-4 text-[15px] font-semibold text-ink border-b border-line-light w-[19%]">GA360</th>
+                <th className="p-4 text-[15px] font-semibold text-ink border-b border-line-light w-[19%]">Adobe Analytics</th>
+                <th className="p-4 text-[15px] font-semibold text-ink border-b border-line-light bg-acid-dim w-[25%]">Sealmetrics</th>
               </tr>
             </thead>
             <tbody>
               {rows.map((r) => (
-                <tr key={r.label} className="border-b border-v5-line-light last:border-b-0">
-                  <td className="p-4 font-v5-mono text-[11px] uppercase tracking-[0.08em] text-v5-muted-light font-semibold align-middle">
+                <tr key={r.label} className="border-b border-line-light last:border-b-0">
+                  <td className="p-4 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light font-semibold align-middle">
                     {r.label}
                   </td>
-                  <td className="p-4 text-[14px] leading-snug text-v5-ink align-middle">{r.ga4}</td>
-                  <td className="p-4 text-[14px] leading-snug text-v5-ink align-middle">{r.ga360}</td>
-                  <td className="p-4 text-[14px] leading-snug text-v5-ink align-middle">{r.adobe}</td>
-                  <td className="p-4 text-[14px] leading-snug text-v5-ink font-semibold bg-v5-acid-dim align-middle">
+                  <td className="p-4 text-[14px] leading-snug text-ink align-middle">{r.ga4}</td>
+                  <td className="p-4 text-[14px] leading-snug text-ink align-middle">{r.ga360}</td>
+                  <td className="p-4 text-[14px] leading-snug text-ink align-middle">{r.adobe}</td>
+                  <td className="p-4 text-[14px] leading-snug text-ink font-semibold bg-acid-dim align-middle">
                     {r.seal}
                   </td>
                 </tr>
@@ -868,22 +868,22 @@ function ComparisonAnchor() {
 
         <div className="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <p
-            className="text-v5-ink font-medium leading-[1.35] max-w-[48ch]"
+            className="text-ink font-medium leading-[1.35] max-w-[48ch]"
             style={{ fontSize: "clamp(18px, 2vw, 24px)", letterSpacing: "-0.015em" }}
           >
             La analítica más barata que puedes tener es <em className="italic-accent">la que evita una mala reasignación de presupuesto.</em>
           </p>
           <div className="flex flex-wrap gap-x-5 gap-y-2 text-[14px] shrink-0">
-            <Link href="/es/vs-ga4" className="text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink">
+            <Link href="/es/vs-ga4" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
               vs GA4
             </Link>
-            <Link href="/es/vs/ga360" className="text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink">
+            <Link href="/es/vs/ga360" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
               vs GA360
             </Link>
-            <Link href="/es/vs/adobe-analytics" className="text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink">
+            <Link href="/es/vs/adobe-analytics" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
               vs Adobe Analytics
             </Link>
-            <Link href="/es/pricing" className="text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink">
+            <Link href="/es/pricing" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
               Ver precios
             </Link>
           </div>
@@ -899,14 +899,14 @@ function ComparisonAnchor() {
 function CrossIcon() {
   return (
     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden className="shrink-0">
-      <path d="M3 3l8 8M11 3l-8 8" stroke="var(--color-v5-negative-light)" strokeWidth="1.6" strokeLinecap="round" />
+      <path d="M3 3l8 8M11 3l-8 8" stroke="var(--color-negative-light)" strokeWidth="1.6" strokeLinecap="round" />
     </svg>
   );
 }
 
 function PrivateAI() {
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-v5-line-light">
+    <section className="py-24 bg-paper-white border-t border-line-light">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
         <div className="max-w-[52ch] mb-12">
           <span className="eyebrow mb-5">Tus datos, tus algoritmos</span>
@@ -917,37 +917,37 @@ function PrivateAI() {
 
         <div className="grid md:grid-cols-[1.6fr_1fr] gap-4 items-stretch">
           {/* Frontera UE */}
-          <div className="border-2 border-v5-acid-ink rounded-v5-lg p-6 md:p-8 bg-v5-paper-white relative">
-            <span className="absolute -top-3 left-6 bg-v5-paper-white px-3 font-v5-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-bold">
+          <div className="border-2 border-acid-ink rounded-card p-6 md:p-8 bg-paper-white relative">
+            <span className="absolute -top-3 left-6 bg-paper-white px-3 font-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-bold">
               Frontera UE — tus datos nunca la cruzan
             </span>
             <div className="grid sm:grid-cols-[1fr_auto_1fr] gap-4 items-center h-full">
-              <div className="bg-v5-paper border border-v5-line-light rounded-v5-lg p-6 text-center">
-                <div className="font-v5-mono text-[10.5px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold mb-2">
+              <div className="bg-paper border border-line-light rounded-card p-6 text-center">
+                <div className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-muted-light font-semibold mb-2">
                   Tus datos de analítica
                 </div>
-                <div className="text-[19px] font-semibold text-v5-ink">Dublín, Irlanda</div>
+                <div className="text-[19px] font-semibold text-ink">Dublín, Irlanda</div>
               </div>
-              <div className="text-v5-muted-light text-[22px] text-center rotate-90 sm:rotate-0" aria-hidden>
+              <div className="text-muted-light text-[22px] text-center rotate-90 sm:rotate-0" aria-hidden>
                 ⇄
               </div>
-              <div className="bg-v5-paper border border-v5-line-light rounded-v5-lg p-6 text-center">
-                <div className="font-v5-mono text-[10.5px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold mb-2">
+              <div className="bg-paper border border-line-light rounded-card p-6 text-center">
+                <div className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-muted-light font-semibold mb-2">
                   LENS IA privada
                 </div>
-                <div className="text-[19px] font-semibold text-v5-ink">gpt-oss-120b · París</div>
+                <div className="text-[19px] font-semibold text-ink">gpt-oss-120b · París</div>
               </div>
             </div>
           </div>
 
           {/* A lo que nunca llegan */}
-          <div className="border border-v5-line-light rounded-v5-lg p-6 md:p-8 bg-v5-paper-white">
-            <div className="font-v5-mono text-[10.5px] uppercase tracking-[0.12em] text-v5-muted-light font-bold mb-4">
+          <div className="border border-line-light rounded-card p-6 md:p-8 bg-paper-white">
+            <div className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-muted-light font-bold mb-4">
               Sin camino hacia
             </div>
             <ul className="grid gap-3">
               {["Entrenamiento de modelos de terceros", "Algoritmos de plataformas de ads", "Tus competidores"].map((x) => (
-                <li key={x} className="flex items-center gap-3 text-[15px] text-v5-ink">
+                <li key={x} className="flex items-center gap-3 text-[15px] text-ink">
                   <CrossIcon />
                   {x}
                 </li>
@@ -958,11 +958,11 @@ function PrivateAI() {
 
         <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2">
           {["LENS IA privada", "BYOK · Anthropic / OpenAI / Gemini / DeepSeek", "MCP · 40+ herramientas de solo lectura"].map((c) => (
-            <span key={c} className="font-v5-mono text-[11px] uppercase tracking-[0.08em] text-v5-ink bg-v5-paper-white border border-v5-line-light rounded-full px-4 py-1.5">
+            <span key={c} className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink bg-paper-white border border-line-light rounded-full px-4 py-1.5">
               {c}
             </span>
           ))}
-          <Link href="/es/ai-analytics" className="text-[14px] text-brand no-underline border-b border-v5-acid-ink/30 hover:border-v5-acid-ink ml-auto">
+          <Link href="/es/ai-analytics" className="text-[14px] text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink ml-auto">
             Ver la capa de IA →
           </Link>
         </div>
@@ -1064,7 +1064,7 @@ export default function WhySealmetricsPageEs() {
         ledeEs="Ejecuta Sealmetrics en paralelo con GA4 — un tag o módulo, de 5 a 30 minutos, el primer millón de eventos gratis. Si el gap en tu propio tráfico no justifica actuar, quédate con GA4."
       />
 
-      <section className="bg-v5-paper-white border-t border-v5-line-light py-12">
+      <section className="bg-paper-white border-t border-line-light py-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <QuickAnswer label="Respuesta rápida">
             <p>

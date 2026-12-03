@@ -176,7 +176,7 @@ export default function AiAnalyticsEsPage() {
       />
 
       {/* HERO */}
-      <section className="bg-v5-paper-white border-b border-warm-100">
+      <section className="bg-paper-white border-b border-warm-100">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-20 pb-24 md:pt-28 md:pb-32">
           <div className="max-w-[920px]">
             <span className="eyebrow mb-6 block">Analítica con IA</span>
@@ -185,7 +185,7 @@ export default function AiAnalyticsEsPage() {
               style={{ fontSize: "clamp(44px, 6.4vw, 88px)" }}
             >
               Pregúntale lo que sea a tu analítica.{" "}
-              <em className="not-italic font-medium text-v5-acid-ink">
+              <em className="not-italic font-medium text-acid-ink">
                 Fíate de la respuesta.
               </em>
             </h1>
@@ -198,13 +198,13 @@ export default function AiAnalyticsEsPage() {
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
                 href="/es/demo"
-                className="inline-flex items-center justify-center bg-v5-acid text-black px-8 py-4 rounded-v5-pill shadow-v5-acid text-[15px] font-semibold no-underline hover:brightness-110"
+                className="inline-flex items-center justify-center bg-acid text-black px-8 py-4 rounded-pill shadow-acid text-[15px] font-semibold no-underline hover:brightness-110"
               >
                 Reserva una demo →
               </Link>
               <Link
                 href="https://lens-lite.sealmetrics.com"
-                className="inline-flex items-center justify-center border border-warm-200 text-ink px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:bg-v5-paper"
+                className="inline-flex items-center justify-center border border-warm-200 text-ink px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:bg-paper"
               >
                 Prueba la demo de LENS
               </Link>
@@ -245,7 +245,7 @@ export default function AiAnalyticsEsPage() {
               style={{ fontSize: "clamp(36px, 4.4vw, 60px)" }}
             >
               El LLM es la parte fácil.{" "}
-              <em className="not-italic font-medium text-v5-acid-ink">
+              <em className="not-italic font-medium text-acid-ink">
                 Las respuestas fiables son lo difícil.
               </em>
             </h2>
@@ -262,7 +262,7 @@ export default function AiAnalyticsEsPage() {
             {pillars.map((p) => (
               <div
                 key={p.title}
-                className="rounded-2xl border border-warm-100 bg-v5-paper p-7 hover:border-warm-200 transition-colors"
+                className="rounded-2xl border border-warm-100 bg-paper p-7 hover:border-warm-200 transition-colors"
               >
                 <span className="font-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
                   {p.eyebrow}
@@ -282,7 +282,7 @@ export default function AiAnalyticsEsPage() {
       </section>
 
       {/* TABLA COMPARATIVA */}
-      <section className="py-24 border-t border-warm-100 bg-v5-paper">
+      <section className="py-24 border-t border-warm-100 bg-paper">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px] mb-14">
             <span className="eyebrow mb-5 block">Lado a lado</span>
@@ -295,7 +295,7 @@ export default function AiAnalyticsEsPage() {
           </div>
           <div className="overflow-x-auto rounded-2xl border border-warm-100 bg-white">
             <table className="w-full text-left min-w-[640px]">
-              <thead className="bg-v5-paper border-b border-warm-100">
+              <thead className="bg-paper border-b border-warm-100">
                 <tr>
                   <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
                     Propiedad
@@ -362,13 +362,13 @@ export default function AiAnalyticsEsPage() {
             <div className="mt-9 flex flex-col sm:flex-row gap-3">
               <Link
                 href="/es/product"
-                className="inline-flex items-center justify-center bg-v5-acid text-black px-7 py-3.5 rounded-v5-pill shadow-v5-acid text-[14px] font-semibold no-underline hover:brightness-110"
+                className="inline-flex items-center justify-center bg-acid text-black px-7 py-3.5 rounded-pill shadow-acid text-[14px] font-semibold no-underline hover:brightness-110"
               >
                 Ver LENS AI en la plataforma →
               </Link>
               <Link
                 href="/es/how-it-works"
-                className="inline-flex items-center justify-center border border-warm-200 text-ink px-7 py-3.5 rounded-md text-[14px] font-semibold no-underline hover:bg-v5-paper"
+                className="inline-flex items-center justify-center border border-warm-200 text-ink px-7 py-3.5 rounded-md text-[14px] font-semibold no-underline hover:bg-paper"
               >
                 Cómo se recoge el dato
               </Link>
@@ -385,7 +385,7 @@ export default function AiAnalyticsEsPage() {
             <div className="my-6 h-px bg-white/10" />
             <p className="text-[13px] leading-[1.7] text-white/80">
               El tráfico aguantó — esto es un problema de conversión, no de adquisición. Está aislado en tu
-              página de <code className="text-v5-acid">/checkout</code>, donde la tasa cayó a mitad de semana
+              página de <code className="text-acid">/checkout</code>, donde la tasa cayó a mitad de semana
               y arrastró las conversiones de directo, mientras la búsqueda de pago no se vio afectada. La
               pérdida de revenue se concentra en una sola categoría. Empieza por la página de checkout, no
               por el presupuesto de medios.
@@ -398,7 +398,7 @@ export default function AiAnalyticsEsPage() {
       </section>
 
       {/* CASOS DE USO */}
-      <section className="py-24 border-t border-warm-100 bg-v5-paper">
+      <section className="py-24 border-t border-warm-100 bg-paper">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px] mb-14">
             <span className="eyebrow mb-5 block">Para quién es</span>
@@ -495,7 +495,7 @@ export default function AiAnalyticsEsPage() {
         titleEn={
           <>
             Give your AI complete data.{" "}
-            <em className="not-italic font-medium text-v5-acid">
+            <em className="not-italic font-medium text-acid">
               Then trust what it tells you.
             </em>
           </>
@@ -503,7 +503,7 @@ export default function AiAnalyticsEsPage() {
         titleEs={
           <>
             Dale a tu IA datos completos.{" "}
-            <em className="not-italic font-medium text-v5-acid">
+            <em className="not-italic font-medium text-acid">
               Y fíate de lo que te diga.
             </em>
           </>

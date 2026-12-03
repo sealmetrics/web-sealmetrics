@@ -38,27 +38,27 @@ export default function DataLossPage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Data Loss in Analytics" }]} />
       <JsonLd data={definedTermSchema({ name: "Data Loss in Analytics", description: "The gap between actual website traffic and what analytics tools report.", url: "/glossary/data-loss-in-analytics", related: [{ name: "Ad Blocker Impact on Analytics", url: "/glossary/ad-blocker-analytics-impact" }, { name: "Consent Management Platform (CMP)", url: "/glossary/consent-management-platform" }, { name: "Intelligent Tracking Prevention (ITP)", url: "/glossary/intelligent-tracking-prevention" }, { name: "Data Sampling", url: "/glossary/data-sampling" }, { name: "Cookieless Analytics", url: "/glossary/cookieless-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Data Loss in Analytics</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               The gap between actual website traffic and what analytics tools report. Caused by consent rejection, ad blockers, browser restrictions, and data sampling. How much depends on the store and the channel; at Incapto, GA4 missed 29% of visits over 48 days.
             </p>
           </div>
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Where does data loss come from in cookie-based analytics?</h2>
           <p>Data loss in web analytics is not caused by a single factor. It is a cascade where each loss acts on what the previous one left:</p>
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 my-6 text-[0.9rem] space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box my-6 text-[0.9rem] space-y-3">
             <div className="flex justify-between gap-4"><span className="text-text-secondary">Consent banner rejection</span><span className="font-mono text-text-primary text-right">40&ndash;60% of traffic*</span></div>
             <div className="flex justify-between gap-4"><span className="text-text-secondary">Consent given after the landing page (source lost)</span><span className="font-mono text-text-primary text-right">40% of those who accept*</span></div>
             <div className="flex justify-between gap-4"><span className="text-text-secondary">Ad blocker blocking</span><span className="font-mono text-text-primary text-right">Varies by audience</span></div>
             <div className="flex justify-between gap-4"><span className="text-text-secondary"><Link href="/glossary/intelligent-tracking-prevention" className="text-text-primary no-underline border-b border-warm-200 pb-0.5">ITP</Link> / ETP cookie limits</span><span className="font-mono text-text-primary text-right">Breaks returning sessions</span></div>
             <div className="flex justify-between gap-4"><span className="text-text-secondary"><Link href="/glossary/data-sampling" className="text-text-primary no-underline border-b border-warm-200 pb-0.5">Data sampling</Link></span><span className="font-mono text-text-primary text-right">Large explorations</span></div>
-            <div className="flex justify-between gap-4 border-t border-warm-100 pt-3"><span className="text-text-primary font-medium">Total gap on your site</span><span className="font-mono text-v5-negative-light font-medium text-right">Measure it</span></div>
+            <div className="flex justify-between gap-4 border-t border-warm-100 pt-3"><span className="text-text-primary font-medium">Total gap on your site</span><span className="font-mono text-negative-light font-medium text-right">Measure it</span></div>
             <p className="text-[0.8rem] text-text-tertiary pt-1">* In our experience with clients. Where a site lands depends on sector, brand strength, traffic mix and banner design.</p>
           </div>
           <p>There is no universal figure for the total: GA4 doesn&rsquo;t see part of your traffic, and how much depends on the store and the channel. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 did not record 29% of visits and 45% of pageviews, and the loss was uneven by channel &mdash; see the <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto case study</Link>.</p>

@@ -21,10 +21,10 @@ export function NotFoundContent() {
   }, []);
 
   return (
-    <section className="pt-40 pb-28 bg-v5-paper-white min-h-[70vh] flex items-center">
+    <section className="pt-40 pb-28 bg-paper-white min-h-[70vh] flex items-center">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
         <p
-          className="font-mono font-medium text-v5-dim-light leading-none mb-8 tabular-nums"
+          className="font-mono font-medium text-dim-light leading-none mb-8 tabular-nums"
           style={{ fontSize: "clamp(6rem, 15vw, 10rem)" }}
         >
           404
@@ -32,19 +32,19 @@ export function NotFoundContent() {
         <h1 className="h-display mx-auto" style={{ fontSize: "clamp(36px, 5vw, 60px)", maxWidth: "20ch" }}>
           Page <em>not found.</em>
         </h1>
-        <p className="mt-8 text-v5-muted-light max-w-[50ch] mx-auto leading-[1.55]" style={{ fontSize: "clamp(15px, 1.3vw, 18px)" }}>
+        <p className="mt-8 text-muted-light max-w-[50ch] mx-auto leading-[1.55]" style={{ fontSize: "clamp(15px, 1.3vw, 18px)" }}>
           The page you are looking for does not exist or has been moved. Here are some helpful links instead.
         </p>
         <div data-md="skip" className="mt-9 flex flex-wrap justify-center gap-3">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 h-[46px] px-5 rounded-v5-pill bg-v5-acid text-black text-[15px] font-medium no-underline shadow-v5-acid hover:-translate-y-px transition-transform"
+            className="inline-flex items-center gap-2 h-[46px] px-5 rounded-pill bg-acid text-black text-[15px] font-medium no-underline shadow-acid hover:-translate-y-px transition-transform"
           >
             Go to homepage →
           </Link>
           <a
             href="https://my.sealmetrics.com/register"
-            className="inline-flex items-center gap-2 px-7 py-4 border border-v5-line-light-2 text-v5-ink rounded-v5 text-[15px] font-semibold no-underline hover:bg-v5-paper-white transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-4 border border-line-light-2 text-ink rounded-box text-[15px] font-semibold no-underline hover:bg-paper-white transition-colors"
           >
             Start free
           </a>
@@ -57,7 +57,7 @@ export function NotFoundContent() {
             { href: "/blog", label: "Blog" },
             { href: "/glossary", label: "Glossary" },
           ].map((l) => (
-            <Link key={l.href} href={l.href} className="text-v5-muted-light no-underline border-b border-v5-line-light-2 pb-0.5 hover:text-v5-ink transition-colors">
+            <Link key={l.href} href={l.href} className="text-muted-light no-underline border-b border-line-light-2 pb-0.5 hover:text-ink transition-colors">
               {l.label}
             </Link>
           ))}

@@ -52,7 +52,7 @@ export default function DemoPage() {
       <Breadcrumbs items={[{ label: "Book a demo" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Book a demo", url: "/demo" }])} />
 
-      <section className="pt-24 md:pt-28 pb-24 bg-v5-paper-white">
+      <section className="pt-24 md:pt-28 pb-24 bg-paper-white">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-14 lg:gap-20 items-start">
             {/* Left: info */}
@@ -127,7 +127,7 @@ export default function DemoPage() {
                       className="m-0 p-6 bg-white rounded-xl"
                       style={{ borderLeft: "3px solid #2E5C8A" }}
                     >
-                      <blockquote className="m-0 text-[15px] text-v5-ink leading-[1.6] italic">
+                      <blockquote className="m-0 text-[15px] text-ink leading-[1.6] italic">
                         &ldquo;{c.quote}&rdquo;
                       </blockquote>
                       <figcaption className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.08em] font-semibold mt-3">
@@ -168,7 +168,7 @@ export default function DemoPage() {
                 offers must be a calendar, not a 6-question form and a 24h wait. */}
             <div className="lg:sticky lg:top-24">
               <div className="p-6 bg-ink text-white rounded-xl">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-v5-acid">
+                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-acid">
                   Book directly
                 </span>
                 <h2

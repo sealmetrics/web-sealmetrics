@@ -526,7 +526,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
         >
           {t.result.title}
         </h2>
-        <p className="text-v5-ink text-[16px] leading-[1.6] max-w-[52ch] mx-auto mt-5">
+        <p className="text-ink text-[16px] leading-[1.6] max-w-[52ch] mx-auto mt-5">
           {t.result[scoreTier]}
         </p>
         <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.1em] font-semibold mt-8">
@@ -581,7 +581,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
                   className={`text-left rounded-[10px] px-5 py-4 text-[15px] leading-[1.4] border transition-colors ${
                     selected
                       ? "bg-ink text-white border-ink"
-                      : "bg-v5-paper border-warm-100 text-ink hover:border-warm-200 hover:bg-white"
+                      : "bg-paper border-warm-100 text-ink hover:border-warm-200 hover:bg-white"
                   }`}
                 >
                   {opt.label}
@@ -615,7 +615,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
                 setContact({ ...contact, company: e.target.value })
               }
               placeholder={t.contact.company}
-              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-v5-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
+              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
               autoComplete="organization"
               required
             />
@@ -626,7 +626,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
                 setContact({ ...contact, website: e.target.value })
               }
               placeholder={t.contact.website}
-              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-v5-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
+              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
               autoComplete="url"
               required
             />
@@ -637,7 +637,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
                 setContact({ ...contact, email: e.target.value })
               }
               placeholder={t.contact.email}
-              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-v5-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
+              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
               autoComplete="email"
               required
             />
@@ -646,7 +646,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
               value={contact.name}
               onChange={(e) => setContact({ ...contact, name: e.target.value })}
               placeholder={t.contact.name}
-              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-v5-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
+              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
               autoComplete="name"
               required
             />
@@ -673,7 +673,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
               locale={locale}
             />
           </div>
-          {deliveryError && <p role="alert" className="mt-3 text-[13px] text-v5-negative-light">{deliveryError}</p>}
+          {deliveryError && <p role="alert" className="mt-3 text-[13px] text-negative-light">{deliveryError}</p>}
         </div>
       )}
 
@@ -692,7 +692,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
           type="button"
           onClick={handleNext}
           disabled={!canAdvance || submitting}
-          className="inline-flex items-center gap-2 px-6 py-3 bg-v5-acid text-black rounded-v5-pill shadow-v5-acid text-[14px] font-semibold no-underline hover:-translate-y-px transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-v5-acid"
+          className="inline-flex items-center gap-2 px-6 py-3 bg-acid text-black rounded-pill shadow-acid text-[14px] font-semibold no-underline hover:-translate-y-px transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-acid"
         >
           {isContactStep ? t.submit : t.next}
         </button>

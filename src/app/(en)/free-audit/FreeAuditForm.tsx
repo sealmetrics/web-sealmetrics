@@ -177,7 +177,7 @@ export function FreeAuditForm() {
 
   if (stage === "completed") {
     return (
-      <div className="p-10 sm:p-12 border border-warm-100 rounded-v5 bg-v5-paper-white text-center">
+      <div className="p-10 sm:p-12 border border-warm-100 rounded-box bg-paper-white text-center">
         <p className="font-serif text-[1.6rem] text-text-primary mb-3">
           Your audit is on its way
         </p>
@@ -189,7 +189,7 @@ export function FreeAuditForm() {
         <button
           type="button"
           onClick={handleReset}
-          className="inline-flex items-center px-6 py-2.5 text-[0.85rem] font-medium text-text-primary border border-warm-200 rounded-v5 bg-white hover:bg-warm-100 transition-colors cursor-pointer"
+          className="inline-flex items-center px-6 py-2.5 text-[0.85rem] font-medium text-text-primary border border-warm-200 rounded-box bg-white hover:bg-warm-100 transition-colors cursor-pointer"
         >
           Run another audit
         </button>
@@ -199,7 +199,7 @@ export function FreeAuditForm() {
 
   if (stage === "queued" || stage === "running") {
     return (
-      <div className="p-10 sm:p-12 border border-warm-100 rounded-v5 bg-v5-paper-white text-center">
+      <div className="p-10 sm:p-12 border border-warm-100 rounded-box bg-paper-white text-center">
         <div className="inline-block w-8 h-8 mb-5 border-2 border-warm-200 border-t-text-primary rounded-full animate-spin" />
         <p className="font-serif text-[1.4rem] text-text-primary mb-2">
           Auditing your site
@@ -215,7 +215,7 @@ export function FreeAuditForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-v5-paper-white border border-warm-100 rounded-v5 p-8 sm:p-10"
+      className="bg-paper-white border border-warm-100 rounded-box p-8 sm:p-10"
     >
       <h2 className="font-serif text-[1.35rem] text-text-primary mb-1">
         Audit your tracking implementation
@@ -242,7 +242,7 @@ export function FreeAuditForm() {
             value={url}
             onChange={(e) => setUrl(e.target.value)}
             disabled={stage === "submitting"}
-            className="w-full px-4 py-3 text-[0.95rem] border border-warm-200 rounded-v5 bg-white text-text-primary focus:border-text-body focus:outline-none focus-visible:outline-2 focus-visible:outline-v5-quote focus-visible:outline-offset-2 transition-colors disabled:opacity-60"
+            className="w-full px-4 py-3 text-[0.95rem] border border-warm-200 rounded-box bg-white text-text-primary focus:border-text-body focus:outline-none focus-visible:outline-2 focus-visible:outline-quote focus-visible:outline-offset-2 transition-colors disabled:opacity-60"
           />
         </div>
 
@@ -262,7 +262,7 @@ export function FreeAuditForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             disabled={stage === "submitting"}
-            className="w-full px-4 py-3 text-[0.95rem] border border-warm-200 rounded-v5 bg-white text-text-primary focus:border-text-body focus:outline-none focus-visible:outline-2 focus-visible:outline-v5-quote focus-visible:outline-offset-2 transition-colors disabled:opacity-60"
+            className="w-full px-4 py-3 text-[0.95rem] border border-warm-200 rounded-box bg-white text-text-primary focus:border-text-body focus:outline-none focus-visible:outline-2 focus-visible:outline-quote focus-visible:outline-offset-2 transition-colors disabled:opacity-60"
           />
           <p className="text-[0.7rem] text-text-tertiary mt-1.5 leading-relaxed">
             We send the report here. No newsletter spam — opt-out anytime.
@@ -305,7 +305,7 @@ export function FreeAuditForm() {
             }}
           />
         ) : (
-          <p className="text-[0.75rem] text-v5-negative-light">
+          <p className="text-[0.75rem] text-negative-light">
             Captcha not configured. Contact support.
           </p>
         )}
@@ -314,13 +314,13 @@ export function FreeAuditForm() {
         <button
           type="submit"
           disabled={!canSubmit}
-          className="w-full py-3.5 text-[0.95rem] font-medium text-black bg-v5-acid shadow-v5-acid rounded-v5-pill hover:-translate-y-px transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+          className="w-full py-3.5 text-[0.95rem] font-medium text-black bg-acid shadow-acid rounded-pill hover:-translate-y-px transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
         >
           {stage === "submitting" ? "Submitting…" : "Run free audit"}
         </button>
 
         {error && (
-          <p className="text-[0.8rem] text-v5-negative-light leading-relaxed">
+          <p className="text-[0.8rem] text-negative-light leading-relaxed">
             {error.code === 429
               ? "You have reached today's audit limit. Try again tomorrow or contact us for more."
               : error.message}

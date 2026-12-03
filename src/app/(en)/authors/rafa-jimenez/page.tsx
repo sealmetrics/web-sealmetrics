@@ -71,7 +71,7 @@ export default function Page() {
         })}
       />
 
-      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-16">
+      <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
         <div className="max-w-[1000px] mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Author profile
@@ -79,7 +79,7 @@ export default function Page() {
           <h1 className="h-display mt-5" style={{ maxWidth: "24ch" }}>
             Rafa Jiménez — <em>founder-led analytics for Europe.</em>
           </h1>
-          <p className="text-v5-muted-light mt-8 max-w-[68ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-muted-light mt-8 max-w-[68ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             Two decades in European eCommerce analytics. Founder &amp; CEO of Sealmetrics. Writes about GDPR-compliant attribution, cookieless infrastructure and why reconciling three sets of numbers is not a job.
           </p>
         </div>
@@ -96,12 +96,12 @@ export default function Page() {
         ]}
       />
 
-      <section className="py-28 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-28 bg-paper-white border-t border-line-light">
         <div className="max-w-[900px] mx-auto px-5 sm:px-10">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>Background</span>
           <h2 className="h-section mt-5">20 years watching teams decide with <em>data they didn&apos;t trust.</em></h2>
 
-          <div className="mt-10 space-y-6 text-[17px] leading-[1.7] text-v5-ink">
+          <div className="mt-10 space-y-6 text-[17px] leading-[1.7] text-ink">
             <p>
               Rafa&apos;s first roles were in digital marketing for European DTC brands, running paid acquisition across Google, Meta and affiliates. Every month, the meetings followed the same pattern: the GA4 number, the pixel number, the CRM number — three sets of figures, all different, all defended, none reconciled.
             </p>
@@ -115,7 +115,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-24 bg-v5-paper border-t border-v5-line-light">
+      <section className="py-24 bg-paper border-t border-line-light">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>Areas of expertise</span>
           <h2 className="h-section mt-5">What Rafa <em>writes and speaks about.</em></h2>
@@ -128,20 +128,20 @@ export default function Page() {
               { n: "Schrems II & data residency", d: "Why EU-hosted matters and how sub-processor chains compromise compliance." },
               { n: "AI-native analytics", d: "MCP servers and LLM-ready data warehouses." },
             ].map((t) => (
-              <article key={t.n} className="bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-6">
-                <h3 className="text-[17px] font-semibold text-v5-ink tracking-[-0.015em]">{t.n}</h3>
-                <p className="text-[13.5px] leading-[1.6] text-v5-muted-light mt-2">{t.d}</p>
+              <article key={t.n} className="bg-paper-white border border-line-light rounded-card p-6">
+                <h3 className="text-[17px] font-semibold text-ink tracking-[-0.015em]">{t.n}</h3>
+                <p className="text-[13.5px] leading-[1.6] text-muted-light mt-2">{t.d}</p>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-24 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-24 bg-paper-white border-t border-line-light">
         <div className="max-w-[900px] mx-auto px-5 sm:px-10">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>Published on</span>
           <h2 className="h-section mt-5">Where to <em>read more.</em></h2>
-          <ul className="mt-10 space-y-4 text-[16px] text-v5-ink">
+          <ul className="mt-10 space-y-4 text-[16px] text-ink">
             <li>
               — <Link href="/blog" className="text-brand hover:underline">Sealmetrics blog</Link> — essays on attribution, compliance and European analytics
             </li>

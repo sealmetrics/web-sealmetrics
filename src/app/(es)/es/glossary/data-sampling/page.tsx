@@ -41,14 +41,14 @@ export default function DataSamplingEsPage() {
       <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Muestreo de datos" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Muestreo de datos", description: "Técnica por la que una herramienta de analítica analiza un subconjunto de datos y extrapola el resultado.", url: "/es/glossary/data-sampling", related: [{ name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Tracking de eventos", url: glossaryHref("event-tracking", "es") }, { name: "Atribución de ingresos", url: glossaryHref("revenue-attribution", "es") }, { name: "Modelo de atribución", url: glossaryHref("attribution-model", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Muestreo de datos", url: "/es/glossary/data-sampling" }], "es")} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es el muestreo de datos en analítica?</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               Técnica por la que una herramienta de analítica analiza un subconjunto de los datos y extrapola el resultado al conjunto completo. Introduce un error de estimación que crece con el grado de muestreo aplicado.
             </p>

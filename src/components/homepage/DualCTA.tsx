@@ -34,23 +34,23 @@ export function DualCTA({
   const primary =
     variant === "dark"
       ? "bg-white text-black hover:bg-[#e6e6e6]"
-      : "bg-v5-acid text-black shadow-v5-acid hover:-translate-y-px";
+      : "bg-acid text-black shadow-acid hover:-translate-y-px";
   const secondary =
     variant === "dark"
-      ? "border border-v5-line-dark-2 text-v5-text-dark hover:border-white/40"
-      : "border border-v5-line-light-2 text-v5-ink hover:bg-v5-paper-white";
+      ? "border border-line-dark-2 text-text-dark hover:border-white/40"
+      : "border border-line-light-2 text-ink hover:bg-paper-white";
 
   return (
     <div data-md="skip" className={`flex flex-col sm:flex-row gap-3 ${className}`}>
       <Link
         href={demoHref}
-        className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill font-medium no-underline transition ${sizeClasses} ${primary}`}
+        className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-pill font-medium no-underline transition ${sizeClasses} ${primary}`}
       >
         {c.primary} <span>→</span>
       </Link>
       <a
         href="https://my.sealmetrics.com/register"
-        className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill font-medium no-underline transition ${sizeClasses} ${secondary}`}
+        className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-pill font-medium no-underline transition ${sizeClasses} ${secondary}`}
       >
         {c.secondary}
       </a>

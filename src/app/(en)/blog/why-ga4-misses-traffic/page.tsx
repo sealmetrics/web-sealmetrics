@@ -50,7 +50,7 @@ export default function WhyGA4MissesTrafficPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: TITLE }]} />
       <JsonLd data={articleSchema({ headline: TITLE, description: "Consent rejection, ad blockers and browser restrictions each hide part of your traffic from GA4. How much depends on the store and the channel; one measured case shows the shape of the gap.", ...dates, url: "/blog/why-ga4-misses-traffic", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: TITLE, url: "/blog/why-ga4-misses-traffic" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -69,7 +69,7 @@ export default function WhyGA4MissesTrafficPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -238,18 +238,18 @@ export default function WhyGA4MissesTrafficPage() {
             between 14 June and 31 July 2026, this is what came out.
           </p>
 
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 my-8">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box my-8">
             <p className="text-[0.85rem] font-medium text-text-primary mb-4 uppercase tracking-[0.06em]">
               Incapto: GA4 next to Sealmetrics
             </p>
             <div className="space-y-3 font-mono text-[0.9rem]">
               <div className="flex justify-between gap-4">
                 <span className="text-text-secondary">Visits GA4 did not record</span>
-                <span className="text-v5-negative-light font-medium">29%</span>
+                <span className="text-negative-light font-medium">29%</span>
               </div>
               <div className="flex justify-between gap-4">
                 <span className="text-text-secondary">Pageviews GA4 did not record</span>
-                <span className="text-v5-negative-light font-medium">45%</span>
+                <span className="text-negative-light font-medium">45%</span>
               </div>
               <div className="flex justify-between gap-4">
                 <span className="text-text-secondary">Extra traffic seen in direct</span>

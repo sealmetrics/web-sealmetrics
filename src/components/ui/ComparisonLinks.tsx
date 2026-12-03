@@ -107,7 +107,7 @@ export function ComparisonLinks({ locale = "en" }: { locale?: Locale }) {
   return (
     <section className="mt-16">
       <div
-        className="relative overflow-hidden rounded-v5-lg bg-v5-night px-6 py-12 sm:px-10 sm:py-14"
+        className="relative overflow-hidden rounded-card bg-night px-6 py-12 sm:px-10 sm:py-14"
         style={{
           backgroundImage:
             "radial-gradient(120% 90% at 12% 0%, rgba(45,139,109,0.30) 0%, rgba(45,139,109,0) 58%)",
@@ -128,9 +128,9 @@ export function ComparisonLinks({ locale = "en" }: { locale?: Locale }) {
             <li key={c.href}>
               <Link
                 href={c.href}
-                className="group flex h-full flex-col rounded-[14px] border border-white/10 bg-white/[0.04] p-5 no-underline transition-colors hover:border-white/25 hover:bg-v5-paper-white/[0.07]"
+                className="group flex h-full flex-col rounded-[14px] border border-white/10 bg-white/[0.04] p-5 no-underline transition-colors hover:border-white/25 hover:bg-paper-white/[0.07]"
               >
-                <span className="inline-flex w-fit rounded-full bg-v5-warn/15 px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.05em] text-v5-warn">
+                <span className="inline-flex w-fit rounded-full bg-warn/15 px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.05em] text-warn">
                   {c.tag}
                 </span>
                 <span className="mt-3 flex items-center gap-2 text-[1rem] font-medium text-white">

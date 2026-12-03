@@ -40,7 +40,7 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "Calculadora de pérdida de datos", url: "/es/data-loss-calculator" }])} />
       <JsonLd data={webApplicationSchema({ name: "Calculadora de pérdida de datos", description: "Estima cuánto tráfico e ingreso no vería GA4, según el rechazo del consentimiento que vemos en clientes.", url: "/es/data-loss-calculator" })} />
 
-      <section className="relative overflow-hidden bg-v5-paper-white pt-28 md:pt-32 pb-10">
+      <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-10">
         <div className="max-w-[900px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Calculadora de pérdida de datos
@@ -54,7 +54,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="pb-28 bg-v5-paper-white">
+      <section className="pb-28 bg-paper-white">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <Calculator locale="es" />
         </div>
@@ -63,7 +63,7 @@ export default function Page() {
       <FinalCtaSharedV3
         locale="es"
         titleEn={<>See the gap on your actual traffic.</>}
-        titleEs={<>Ve el gap sobre <em className="not-italic font-medium text-v5-acid">tu tráfico real.</em></>}
+        titleEs={<>Ve el gap sobre <em className="not-italic font-medium text-acid">tu tráfico real.</em></>}
         ledeEn="30 min live review."
         ledeEs="30 min. Pasamos tu web por Sealmetrics y comparamos con tu analítica actual — en directo."
       />

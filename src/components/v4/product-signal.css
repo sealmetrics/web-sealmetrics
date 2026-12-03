@@ -1,20 +1,20 @@
-/* /product — v5. Tokens come from globals.css (--color-v5-*, --radius-v5*, --shadow-v5-*).
+/* /product — v5. Tokens come from globals.css (--color-*, --radius-*, --shadow-*).
    Grounds: night hero → paper answer + problem → night-2 definition → paper layers →
    paper-white features → paper reports → night-2 proof → paper-white integrations → night closing CTA. */
 .sig-product-page {
-  --sig-ink: var(--color-v5-ink);
-  --sig-acid: var(--color-v5-acid);
-  --sig-acid-ink: var(--color-v5-acid-ink);
-  --sig-paper: var(--color-v5-paper);
-  --sig-white: var(--color-v5-paper-white);
-  --sig-muted: var(--color-v5-muted-light);
-  --sig-rule: var(--color-v5-line-light-2);
-  --px: max(16px, calc((100vw - var(--container-v5)) / 2));
+  --sig-ink: var(--color-ink);
+  --sig-acid: var(--color-acid);
+  --sig-acid-ink: var(--color-acid-ink);
+  --sig-paper: var(--color-paper);
+  --sig-white: var(--color-paper-white);
+  --sig-muted: var(--color-muted-light);
+  --sig-rule: var(--color-line-light-2);
+  --px: max(16px, calc((100vw - var(--container-page)) / 2));
   overflow-x: clip;
   padding-top: 76px;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--sig-ink);
-  font-family: var(--font-v5-sans);
+  font-family: var(--font-sans);
 }
 
 .sig-product-page *,
@@ -40,9 +40,9 @@
 .sig-product-final { padding-inline: var(--px); }
 
 /* Answer-first block (shared v4 component, restyled here for v5 pages). */
-.sig-product-page .sig-answer { --answer-rule: var(--color-v5-line-light); border-top: 0; background: var(--sig-paper); padding: 56px var(--px) 8px; font-family: var(--font-v5-sans); }
-.sig-product-page .sig-answer-inner { max-width: none; border: 1px solid var(--color-v5-line-light); border-radius: var(--radius-v5-lg); background: var(--sig-white); box-shadow: var(--shadow-v5-float); }
-.sig-product-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--sig-acid-ink); font-family: var(--font-v5-mono); font-size: 12px; font-weight: 500; letter-spacing: var(--tracking-v5-label); }
+.sig-product-page .sig-answer { --answer-rule: var(--color-line-light); border-top: 0; background: var(--sig-paper); padding: 56px var(--px) 8px; font-family: var(--font-sans); }
+.sig-product-page .sig-answer-inner { max-width: none; border: 1px solid var(--color-line-light); border-radius: var(--radius-card); background: var(--sig-white); box-shadow: var(--shadow-float); }
+.sig-product-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--sig-acid-ink); font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: var(--tracking-label); }
 .sig-product-page .sig-answer-body { max-width: 72ch; }
 
 /* Hero — night */
@@ -53,8 +53,8 @@
   gap: clamp(40px, 6vw, 96px);
   align-items: center;
   padding-block: 56px 96px;
-  background: radial-gradient(60% 55% at 85% 0%, rgba(203, 255, 61, 0.09), transparent 70%), var(--color-v5-night);
-  color: var(--color-v5-text-dark);
+  background: radial-gradient(60% 55% at 85% 0%, rgba(203, 255, 61, 0.09), transparent 70%), var(--color-night);
+  color: var(--color-text-dark);
   isolation: isolate;
 }
 
@@ -63,11 +63,11 @@
   gap: 10px;
   align-items: center;
   margin-bottom: 40px;
-  color: var(--color-v5-muted-dark);
-  font-family: var(--font-v5-mono);
+  color: var(--color-muted-dark);
+  font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 500;
-  letter-spacing: var(--tracking-v5-label);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 .sig-product-breadcrumbs a { border-bottom: 1px solid currentColor; }
@@ -75,10 +75,10 @@
 .sig-product-eyebrow,
 .sig-product-tag {
   margin-bottom: 14px !important;
-  font-family: var(--font-v5-mono);
+  font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 500;
-  letter-spacing: var(--tracking-v5-label);
+  letter-spacing: var(--tracking-label);
   line-height: 1.5;
   text-transform: uppercase;
 }
@@ -86,28 +86,28 @@
 .sig-product-tag { display: inline-block; padding: 0; background: none; color: var(--sig-acid-ink); }
 .sig-product-hero .sig-product-eyebrow span,
 .sig-product-tag-light,
-.sig-product-final .sig-product-tag { color: var(--color-v5-acid); }
+.sig-product-final .sig-product-tag { color: var(--color-acid); }
 
 .sig-product-hero h1 {
   max-width: 900px;
-  color: var(--color-v5-text-dark);
-  font-size: var(--text-v5-h1);
+  color: var(--color-text-dark);
+  font-size: var(--text-h1);
   font-weight: 600;
-  letter-spacing: var(--tracking-v5-display);
-  line-height: var(--leading-v5-display);
+  letter-spacing: var(--tracking-display);
+  line-height: var(--leading-display);
 }
 .sig-product-hero h1 em,
 .sig-product-page h2 em { color: var(--sig-acid-ink); font-style: normal; -webkit-text-stroke: 0; }
 .sig-product-page .sig-product-hero h1 em,
 .sig-product-page .sig-product-definition h2 em,
 .sig-product-page .sig-product-proof h2 em,
-.sig-product-page .sig-product-final h2 em { color: var(--color-v5-acid); }
+.sig-product-page .sig-product-final h2 em { color: var(--color-acid); }
 
 .sig-product-hero-body {
   max-width: 640px;
   margin-top: 28px !important;
-  color: var(--color-v5-muted-dark);
-  font-size: var(--text-v5-lede);
+  color: var(--color-muted-dark);
+  font-size: var(--text-lede);
   line-height: 1.55;
 }
 
@@ -128,7 +128,7 @@
   justify-content: center;
   height: 46px;
   padding: 0 20px;
-  border-radius: var(--radius-v5-pill);
+  border-radius: var(--radius-pill);
   font-size: 15px;
   font-weight: 500;
   white-space: nowrap;
@@ -137,7 +137,7 @@
 .sig-product-button:hover { transform: translateY(-1px); }
 /* Two classes, to outrank `.sig-product-page a { color: inherit }`. */
 .sig-product-page .sig-product-button-acid,
-.sig-product-page .sig-product-button-dark { background: var(--color-v5-acid); box-shadow: var(--shadow-v5-acid); color: #000; }
+.sig-product-page .sig-product-button-dark { background: var(--color-acid); box-shadow: var(--shadow-acid); color: #000; }
 
 .sig-product-text-link,
 .sig-product-dark-link,
@@ -150,8 +150,8 @@
 
 .sig-product-micro {
   margin-top: 24px !important;
-  color: var(--color-v5-muted-dark);
-  font-family: var(--font-v5-mono);
+  color: var(--color-muted-dark);
+  font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.04em;
@@ -163,11 +163,11 @@
 .sig-product-board,
 .sig-product-attribution-board {
   overflow: hidden;
-  border: 1px solid var(--color-v5-line-dark-2);
-  border-radius: var(--radius-v5-lg);
-  background: var(--color-v5-night-2);
-  box-shadow: var(--shadow-v5-window);
-  color: var(--color-v5-text-dark);
+  border: 1px solid var(--color-line-dark-2);
+  border-radius: var(--radius-card);
+  background: var(--color-night-2);
+  box-shadow: var(--shadow-window);
+  color: var(--color-text-dark);
 }
 
 .sig-product-module-top,
@@ -176,18 +176,18 @@
   justify-content: space-between;
   gap: 12px;
   padding: 15px 20px;
-  border-bottom: 1px solid var(--color-v5-line-dark);
-  font-family: var(--font-v5-mono);
+  border-bottom: 1px solid var(--color-line-dark);
+  font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.05em;
   line-height: 1.4;
   text-transform: uppercase;
 }
-.sig-product-module-top { background: var(--color-v5-night-3); }
+.sig-product-module-top { background: var(--color-night-3); }
 
-.sig-product-live { display: inline-flex; gap: 8px; align-items: center; color: var(--color-v5-acid); }
-.sig-product-live i { width: 7px; height: 7px; border-radius: 50%; background: var(--color-v5-acid); box-shadow: 0 0 10px var(--color-v5-acid); }
+.sig-product-live { display: inline-flex; gap: 8px; align-items: center; color: var(--color-acid); }
+.sig-product-live i { width: 7px; height: 7px; border-radius: 50%; background: var(--color-acid); box-shadow: 0 0 10px var(--color-acid); }
 
 .sig-product-layer-list > div {
   display: grid;
@@ -196,21 +196,21 @@
   align-items: center;
   min-height: 100px;
   padding: 22px 20px;
-  border-bottom: 1px solid var(--color-v5-line-dark);
+  border-bottom: 1px solid var(--color-line-dark);
 }
 .sig-product-layer-list span,
 .sig-product-layer-list b,
 .sig-product-board-foot {
-  font-family: var(--font-v5-mono);
+  font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
-.sig-product-layer-list span { color: var(--color-v5-muted-dark); }
+.sig-product-layer-list span { color: var(--color-muted-dark); }
 .sig-product-layer-list strong { font-size: 16px; font-weight: 600; }
-.sig-product-layer-list b { color: var(--color-v5-acid); }
-.sig-product-board-foot { border-bottom: 0; color: var(--color-v5-muted-dark); }
+.sig-product-layer-list b { color: var(--color-acid); }
+.sig-product-board-foot { border-bottom: 0; color: var(--color-muted-dark); }
 
 /* Sections */
 .sig-product-problem,
@@ -232,10 +232,10 @@
 .sig-product-proof h2,
 .sig-product-integrations h2,
 .sig-product-final h2 {
-  font-size: var(--text-v5-h2);
+  font-size: var(--text-h2);
   font-weight: 600;
-  letter-spacing: var(--tracking-v5-heading);
-  line-height: var(--leading-v5-heading);
+  letter-spacing: var(--tracking-heading);
+  line-height: var(--leading-heading);
 }
 
 .sig-product-section-head > p,
@@ -261,10 +261,10 @@
 .sig-product-problem-grid article,
 .sig-product-layer-grid article,
 .sig-product-report-grid article {
-  border: 1px solid var(--color-v5-line-light);
-  border-radius: var(--radius-v5-lg);
+  border: 1px solid var(--color-line-light);
+  border-radius: var(--radius-card);
   background: var(--sig-white);
-  box-shadow: var(--shadow-v5-float);
+  box-shadow: var(--shadow-float);
 }
 .sig-product-problem-grid article { display: flex; flex-direction: column; min-height: 270px; padding: 26px; }
 .sig-product-layer-grid article { min-height: 330px; padding: 26px; }
@@ -276,10 +276,10 @@
 .sig-product-case-grid article > span,
 .sig-product-report-grid article > span {
   color: var(--sig-acid-ink);
-  font-family: var(--font-v5-mono);
+  font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 500;
-  letter-spacing: var(--tracking-v5-label);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 
@@ -312,8 +312,8 @@
   grid-template-columns: minmax(280px, 0.72fr) minmax(0, 1.28fr);
   gap: clamp(40px, 8vw, 128px);
   padding-block: clamp(64px, 8vw, 104px);
-  background: var(--color-v5-night-2);
-  color: var(--color-v5-text-dark);
+  background: var(--color-night-2);
+  color: var(--color-text-dark);
 }
 .sig-product-definition-lead {
   font-size: clamp(26px, 3vw, 44px);
@@ -322,7 +322,7 @@
   line-height: 1.1;
 }
 .sig-product-definition-lead a {
-  color: var(--color-v5-acid);
+  color: var(--color-acid);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
@@ -330,11 +330,11 @@
 .sig-product-definition-lead + p {
   max-width: 700px;
   margin-top: 28px !important;
-  color: var(--color-v5-muted-dark);
+  color: var(--color-muted-dark);
   font-size: 16px;
   line-height: 1.65;
 }
-.sig-product-dark-link { color: var(--color-v5-text-dark) !important; }
+.sig-product-dark-link { color: var(--color-text-dark) !important; }
 
 .sig-product-layer-grid h3 { margin-top: 84px !important; font-size: 24px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; }
 
@@ -346,10 +346,10 @@
   align-items: center;
   margin-bottom: 28px;
   padding: clamp(28px, 4vw, 56px);
-  border: 1px solid var(--color-v5-line-light);
-  border-radius: var(--radius-v5-lg);
+  border: 1px solid var(--color-line-light);
+  border-radius: var(--radius-card);
   background: var(--sig-paper);
-  box-shadow: var(--shadow-v5-float);
+  box-shadow: var(--shadow-float);
 }
 .sig-product-feature-copy h3,
 .sig-product-feature-card h3 {
@@ -367,11 +367,11 @@
   gap: 14px;
   align-items: center;
   padding: 14px 20px 0;
-  font-family: var(--font-v5-mono);
+  font-family: var(--font-mono);
   font-size: 12px;
 }
-.sig-product-bar > i { display: block; height: 14px; border-radius: var(--radius-v5-pill); background: var(--color-v5-line-dark); overflow: hidden; }
-.sig-product-bar > i > b { display: block; height: 100%; border-radius: var(--radius-v5-pill); background: var(--color-v5-acid); }
+.sig-product-bar > i { display: block; height: 14px; border-radius: var(--radius-pill); background: var(--color-line-dark); overflow: hidden; }
+.sig-product-bar > i > b { display: block; height: 100%; border-radius: var(--radius-pill); background: var(--color-acid); }
 .sig-product-bar strong { text-align: right; font-weight: 500; }
 
 .sig-product-feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
@@ -379,14 +379,14 @@
   overflow: hidden;
   min-height: 600px;
   padding: 28px;
-  border: 1px solid var(--color-v5-line-light);
-  border-radius: var(--radius-v5-lg);
+  border: 1px solid var(--color-line-light);
+  border-radius: var(--radius-card);
   background: var(--sig-paper);
-  box-shadow: var(--shadow-v5-float);
+  box-shadow: var(--shadow-float);
 }
 .sig-product-feature-card .sig-product-module-top {
   margin: -28px -28px 0;
-  border-color: var(--color-v5-line-light);
+  border-color: var(--color-line-light);
   background: var(--sig-white);
   color: var(--sig-ink);
 }
@@ -394,14 +394,14 @@
 .sig-product-question {
   margin-top: 26px;
   padding: 20px;
-  border: 1px solid var(--color-v5-line-light);
-  border-radius: var(--radius-v5);
+  border: 1px solid var(--color-line-light);
+  border-radius: var(--radius-box);
   background: var(--sig-white);
 }
 .sig-product-question span,
 .sig-product-feature-card small,
 .sig-product-final small {
-  font-family: var(--font-v5-mono);
+  font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.05em;
@@ -416,12 +416,12 @@
   overflow-x: auto;
   margin: 36px 0 0;
   padding: 24px;
-  border: 1px solid var(--color-v5-line-dark-2);
-  border-radius: var(--radius-v5);
-  background: var(--color-v5-night-2);
-  box-shadow: var(--shadow-v5-window);
-  color: var(--color-v5-acid);
-  font-family: var(--font-v5-mono);
+  border: 1px solid var(--color-line-dark-2);
+  border-radius: var(--radius-box);
+  background: var(--color-night-2);
+  box-shadow: var(--shadow-window);
+  color: var(--color-acid);
+  font-family: var(--font-mono);
   font-size: 12px;
   line-height: 1.7;
 }
@@ -434,20 +434,20 @@
   grid-template-columns: minmax(300px, 0.65fr) minmax(0, 1.35fr);
   gap: clamp(40px, 7vw, 112px);
   padding-block: clamp(64px, 8vw, 104px);
-  background: var(--color-v5-night-2);
-  color: var(--color-v5-text-dark);
+  background: var(--color-night-2);
+  color: var(--color-text-dark);
 }
-.sig-product-proof-copy > p:last-child { margin-top: 28px !important; color: var(--color-v5-muted-dark); }
+.sig-product-proof-copy > p:last-child { margin-top: 28px !important; color: var(--color-muted-dark); }
 
 .sig-product-case-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-self: start; }
 .sig-product-case-grid article {
   padding: 28px;
-  border: 1px solid var(--color-v5-line-dark);
-  border-radius: var(--radius-v5-lg);
-  background: var(--color-v5-surface-2);
+  border: 1px solid var(--color-line-dark);
+  border-radius: var(--radius-card);
+  background: var(--color-surface-2);
 }
 .sig-product-case-grid article > span,
-.sig-product-case-grid article > a { color: var(--color-v5-acid); }
+.sig-product-case-grid article > a { color: var(--color-acid); }
 
 .sig-product-stat {
   display: grid;
@@ -455,24 +455,24 @@
   gap: 20px;
   align-items: center;
   padding-block: 22px;
-  border-bottom: 1px solid var(--color-v5-line-dark);
+  border-bottom: 1px solid var(--color-line-dark);
 }
-.sig-product-stat:first-of-type { margin-top: 24px; border-top: 1px solid var(--color-v5-line-dark); }
-.sig-product-stat strong { min-width: 88px; white-space: nowrap; color: var(--color-v5-acid); font-family: var(--font-v5-mono); font-size: 30px; font-weight: 500; }
-.sig-product-stat p { color: var(--color-v5-muted-dark); font-size: 14px; line-height: 1.5; }
+.sig-product-stat:first-of-type { margin-top: 24px; border-top: 1px solid var(--color-line-dark); }
+.sig-product-stat strong { min-width: 88px; white-space: nowrap; color: var(--color-acid); font-family: var(--font-mono); font-size: 30px; font-weight: 500; }
+.sig-product-stat p { color: var(--color-muted-dark); font-size: 14px; line-height: 1.5; }
 
 .sig-product-case-grid blockquote {
   margin-top: 32px;
   padding-left: 18px;
-  border-left: 3px solid var(--color-v5-quote);
+  border-left: 3px solid var(--color-quote);
   font-size: 17px;
   line-height: 1.55;
 }
 .sig-product-case-grid cite {
   display: block;
   margin: 18px 0 30px;
-  color: var(--color-v5-muted-dark);
-  font-family: var(--font-v5-mono);
+  color: var(--color-muted-dark);
+  font-family: var(--font-mono);
   font-size: 11px;
   font-style: normal;
   letter-spacing: 0.04em;
@@ -495,10 +495,10 @@
   place-items: center;
   min-height: 84px;
   padding: 16px;
-  border: 1px solid var(--color-v5-line-light);
-  border-radius: var(--radius-v5);
+  border: 1px solid var(--color-line-light);
+  border-radius: var(--radius-box);
   background: var(--sig-paper);
-  font-family: var(--font-v5-mono);
+  font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.04em;
@@ -509,18 +509,18 @@
 /* Closing CTA — night */
 .sig-product-final {
   padding-block: clamp(72px, 9vw, 120px);
-  background: var(--color-v5-night);
-  color: var(--color-v5-text-dark);
+  background: var(--color-night);
+  color: var(--color-text-dark);
 }
-.sig-product-final h2 { max-width: 1050px; font-size: var(--text-v5-close); }
+.sig-product-final h2 { max-width: 1050px; font-size: var(--text-close); }
 /* :not(.sig-product-tag): the eyebrow is a <p> too; this two-class rule would repaint its label. */
 .sig-product-final > p:not(.sig-product-tag) {
   max-width: 720px;
   margin-top: 28px !important;
-  color: var(--color-v5-muted-dark);
-  font-size: var(--text-v5-lede);
+  color: var(--color-muted-dark);
+  font-size: var(--text-lede);
 }
-.sig-product-final small { display: block; margin-top: 28px; color: var(--color-v5-muted-dark); }
+.sig-product-final small { display: block; margin-top: 28px; color: var(--color-muted-dark); }
 
 @media (max-width: 1020px) {
   .sig-product-hero,

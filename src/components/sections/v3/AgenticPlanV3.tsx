@@ -58,14 +58,14 @@ export function AgenticSetupSteps({ locale = "en" }: { locale?: Locale }) {
   const t = SETUP_COPY[locale];
 
   return (
-    <Section ground="paper-white" className="border-t border-v5-line-light">
+    <Section ground="paper-white" className="border-t border-line-light">
       <Container>
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
           <div>
             <Eyebrow>{t.eyebrow}</Eyebrow>
             <H2>{t.title}</H2>
           </div>
-          <p className="text-[18px] leading-[1.55] text-v5-muted-light max-w-[54ch]">
+          <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">
             {t.lede}
           </p>
         </div>
@@ -74,23 +74,23 @@ export function AgenticSetupSteps({ locale = "en" }: { locale?: Locale }) {
           {t.steps.map((s) => (
             <article
               key={s.n}
-              className="bg-v5-paper border border-v5-line-light rounded-v5-lg p-8"
+              className="bg-paper border border-line-light rounded-card p-8"
             >
-              <span className="font-v5-mono text-[12px] font-medium uppercase tracking-[0.06em] text-v5-acid-ink">
+              <span className="font-mono text-[12px] font-medium uppercase tracking-[0.06em] text-acid-ink">
                 {s.n}
               </span>
               <h3
-                className="font-semibold text-v5-ink tracking-[-0.015em] leading-[1.25] mt-3 mb-3"
+                className="font-semibold text-ink tracking-[-0.015em] leading-[1.25] mt-3 mb-3"
                 style={{ fontSize: "clamp(18px, 1.9vw, 22px)" }}
               >
                 {s.title}
               </h3>
-              <p className="text-[14.5px] leading-[1.65] text-v5-muted-light">{s.p}</p>
+              <p className="text-[14.5px] leading-[1.65] text-muted-light">{s.p}</p>
             </article>
           ))}
         </div>
 
-        <p className="mt-8 font-v5-mono text-[12px] text-v5-muted-light uppercase tracking-[0.06em]">
+        <p className="mt-8 font-mono text-[12px] text-muted-light uppercase tracking-[0.06em]">
           {t.note}
         </p>
       </Container>

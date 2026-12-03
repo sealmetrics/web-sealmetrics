@@ -287,7 +287,7 @@ export function DemoForm() {
                   className={`text-left px-5 py-4 rounded-lg border text-[15px] leading-[1.4] transition-all ${
                     selected
                       ? "bg-brand text-ink border-brand"
-                      : "bg-v5-paper border-warm-100 text-ink hover:border-brand hover:bg-white"
+                      : "bg-paper border-warm-100 text-ink hover:border-brand hover:bg-white"
                   }`}
                 >
                   {opt.label}
@@ -397,12 +397,12 @@ export function DemoForm() {
 
           <LeadTurnstile onToken={setTurnstileToken} resetKey={turnstileResetKey} />
 
-          {error && <p className="text-[13px] text-v5-negative-light">{error}</p>}
+          {error && <p className="text-[13px] text-negative-light">{error}</p>}
 
           <button
             type="submit"
             disabled={submitting || !turnstileToken}
-            className="w-full py-3.5 text-[15px] font-semibold text-black bg-v5-acid rounded-v5-pill shadow-v5-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+            className="w-full py-3.5 text-[15px] font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
           >
             {submitting ? "Sending…" : "Talk with a Privacy-Analytics Specialist →"}
           </button>

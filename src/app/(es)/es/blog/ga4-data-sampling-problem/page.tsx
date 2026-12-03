@@ -44,7 +44,7 @@ export default function GA4DataSamplingPageEs() {
       <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Muestreo de datos en GA4" }]} locale="es" />
       <JsonLd data={articleSchema({ headline: "Muestreo de datos en GA4: por qué tus números de tráfico están mal", description: "GA4 aplica muestreo de datos que distorsiona tu analítica.", ...dates, url: "/es/blog/ga4-data-sampling-problem", category: "Calidad del dato", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "Muestreo de datos en GA4", url: "/es/blog/ga4-data-sampling-problem" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -63,7 +63,7 @@ export default function GA4DataSamplingPageEs() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Conclusiones clave
           </h2>
@@ -121,7 +121,7 @@ export default function GA4DataSamplingPageEs() {
 
           <p>Considera este escenario:</p>
 
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.9rem] my-6">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6">
             <p className="mb-3">
               Tu data real muestra que la Campaña A generó 342 conversiones y
               la Campaña B 298. Tras el muestreo, GA4 estima la Campaña A

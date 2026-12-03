@@ -50,7 +50,7 @@ function Tbl({ rows }: { rows: string[][] }) {
               key={i}
               className={
                 i === 0
-                  ? "bg-v5-paper-white font-medium text-text-primary"
+                  ? "bg-paper-white font-medium text-text-primary"
                   : "border-t border-warm-100"
               }
             >

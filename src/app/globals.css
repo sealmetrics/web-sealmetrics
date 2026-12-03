@@ -1,83 +1,84 @@
 @import "tailwindcss";
 
 /* ============================================
-   DESIGN SYSTEM · Sealmetrics v3
-   Editorial authority · warm cream + forest green
+   DESIGN SYSTEM · Sealmetrics v5
+   Dark slabs and paper that alternate, acid accent, Geist only,
+   rounded geometry with soft depth. Reference: /design-system/.
    ============================================ */
 
 @theme {
   /* ------------------------------------------------------------------
-     v5 — redesign (mockup v42–v44). Additive: no page uses these until
-     its phase lands. Prefixed `v5-` so nothing collides with Signal v4
-     or v3 while the three coexist; the prefix goes away at launch.
-     Values are the mockup's, measured from its CSS, not reinvented.
+     v5 tokens (mockup v42–v44). Values are the mockup's, measured from
+     its CSS, not reinvented.
      ------------------------------------------------------------------ */
 
   /* Dark slabs (hero, product window, closing CTA) */
-  --color-v5-night: #050606;
-  --color-v5-night-2: #08090A;
-  --color-v5-night-3: #0D0F10;
-  --color-v5-surface: rgba(255, 255, 255, 0.025);
-  --color-v5-surface-2: rgba(255, 255, 255, 0.045);
-  --color-v5-line-dark: rgba(255, 255, 255, 0.08);
-  --color-v5-line-dark-2: rgba(255, 255, 255, 0.14);
-  --color-v5-text-dark: #EDEDED;
-  --color-v5-muted-dark: #9A9C9E;
-  --color-v5-dim-dark: #6B6E70;      /* 3.95:1 on night: large text, borders and icons only */
+  --color-night: #050606;
+  --color-night-2: #08090A;
+  --color-night-3: #0D0F10;
+  --color-surface: rgba(255, 255, 255, 0.025);
+  --color-surface-2: rgba(255, 255, 255, 0.045);
+  --color-line-dark: rgba(255, 255, 255, 0.08);
+  --color-line-dark-2: rgba(255, 255, 255, 0.14);
+  --color-text-dark: #EDEDED;
+  --color-muted-dark: #9A9C9E;
+  --color-dim-dark: #6B6E70;      /* 3.95:1 on night: large text, borders and icons only */
 
-  /* Light sections (paper) — same paper and ink as Signal */
-  --color-v5-paper: #F4F1E8;
-  --color-v5-paper-white: #FFFDF7;
-  --color-v5-ink: #111412;
-  --color-v5-muted-light: #55594F;
-  --color-v5-dim-light: #7A7D72;     /* 3.72:1 on paper: large text, borders and icons only */
-  --color-v5-line-light: rgba(17, 20, 18, 0.12);
-  --color-v5-line-light-2: rgba(17, 20, 18, 0.2);
-
-  /* Accent. Bright acid only on dark or as a fill; on paper use acid-ink */
-  --color-v5-acid: #CBFF3D;
-  --color-v5-acid-dim: rgba(203, 255, 61, 0.12);
-  --color-v5-acid-ink: #4F6900;
-  --color-v5-acid-ink-strong: #3D5200;
-
-  /* Data semantics only — never emphasis or CTA */
-  --color-v5-positive-dark: #7FD18B;
-  --color-v5-negative-dark: #FF8F86;
-  --color-v5-negative-light: #B5423B;
-  --color-v5-warn: #E8B84B;
-  --color-v5-quote: #2E5C8A;
-
-  /* Type: sans only (Rafa, 2 Dec 2026: no serif) */
-  --font-v5-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
-  --font-v5-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
-  --text-v5-h1: clamp(40px, 4.6vw, 70px);
-  --text-v5-h2: clamp(34px, 4vw, 60px);
-  --text-v5-close: clamp(48px, 7vw, 96px);
-  --text-v5-lede: clamp(17px, 1.5vw, 20px);
-  --text-v5-body: 16px;
-  --text-v5-label: 12px;
-  --tracking-v5-display: -0.055em;
-  --tracking-v5-heading: -0.045em;
-  --tracking-v5-label: 0.06em;
-  --leading-v5-display: 0.98;
-  --leading-v5-heading: 1.02;
-  --leading-v5-body: 1.55;
-
-  /* Geometry: rounded, soft depth (the opposite of Signal's square + hard shadow) */
-  --radius-v5-sm: 8px;
-  --radius-v5: 12px;
-  --radius-v5-lg: 16px;
-  --radius-v5-pill: 999px;
-  --shadow-v5-acid: 0 0 0 1px rgba(203, 255, 61, 0.4), 0 8px 30px -8px rgba(203, 255, 61, 0.55);
-  --shadow-v5-float: 0 40px 80px -30px rgba(17, 20, 18, 0.35);
-  --shadow-v5-window: 0 40px 120px -20px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(0, 0, 0, 0.6);
-  --container-v5: 1200px;
-
-  /* Signal v4 — additive until every v3 page has migrated */
+  /* Light sections (paper) */
   --color-paper: #F4F1E8;
   --color-paper-white: #FFFDF7;
+  --color-ink: #111412;
+  --color-muted-light: #55594F;
+  --color-dim-light: #7A7D72;     /* 3.72:1 on paper: large text, borders and icons only */
+  --color-line-light: rgba(17, 20, 18, 0.12);
+  --color-line-light-2: rgba(17, 20, 18, 0.2);
+
+  /* Accent. Bright acid only on dark or as a fill; on paper use acid-ink */
   --color-acid: #CBFF3D;
+  --color-acid-dim: rgba(203, 255, 61, 0.12);
   --color-acid-ink: #4F6900;
+  --color-acid-ink-strong: #3D5200;
+
+  /* Data semantics only — never emphasis or CTA */
+  --color-positive-dark: #7FD18B;
+  --color-negative-dark: #FF8F86;
+  --color-negative-light: #B5423B;
+  --color-warn: #E8B84B;
+  --color-quote: #2E5C8A;
+
+  /* Type: sans only (Rafa, 2 Dec 2026: no serif) */
+  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+  --text-h1: clamp(40px, 4.6vw, 70px);
+  --text-h2: clamp(34px, 4vw, 60px);
+  --text-close: clamp(48px, 7vw, 96px);
+  --text-lede: clamp(17px, 1.5vw, 20px);
+  --text-body: 16px;
+  --text-label: 12px;
+  --tracking-display: -0.055em;
+  --tracking-heading: -0.045em;
+  --tracking-label: 0.06em;
+  --leading-display: 0.98;
+  --leading-heading: 1.02;
+  --leading-body: 1.55;
+
+  /* Geometry: rounded, soft depth. chip = small boxes, chips and inputs;
+     box = default panel and code block; card = cards (the Card primitive);
+     pill = buttons and badges. */
+  --radius-chip: 8px;
+  --radius-box: 12px;
+  --radius-card: 16px;
+  --radius-pill: 999px;
+  --shadow-acid: 0 0 0 1px rgba(203, 255, 61, 0.4), 0 8px 30px -8px rgba(203, 255, 61, 0.55);
+  --shadow-float: 0 40px 80px -30px rgba(17, 20, 18, 0.35);
+  --shadow-window: 0 40px 120px -20px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(0, 0, 0, 0.6);
+  --container-page: 1200px;
+
+  /* ------------------------------------------------------------------
+     Legacy (v3/v4) tokens still used by page bodies. Their values match
+     no v5 token, so moving them would change what the pages look like;
+     they wait for a design pass (cleanup-kit/leftovers.md).
+     ------------------------------------------------------------------ */
   --color-hairline: rgba(17, 20, 18, 0.25);
 
   /* Warm paper palette */
@@ -88,7 +89,6 @@
   --color-warm-900: #0E0E0C;
 
   /* Warm ink */
-  --color-ink: #111412;
   --color-ink-soft: #6B6B5E;
   --color-ink-mute: #A3A396;
   --color-rule-2: #B8B7AF;
@@ -102,7 +102,7 @@
      the header language switcher — see audits/2026-08-18. */
   --color-text-tertiary: #6A6A5E;
 
-  /* Signal attention colour. Legacy green remains available as data semantics. */
+  /* Old attention colour: text-brand and bg-brand are shared classes (see below). */
   --color-brand: #CBFF3D;
   --color-brand-hover: #B8EC30;
   --color-brand-soft: #E8FFAA;
@@ -111,7 +111,6 @@
   --color-amber-soft: #F5E8C7;
   --color-mint: #C9E3D4;
   --color-pink-soft: #F5E1DE;
-  --color-quote: #2E5C8A;
 
   /* Back-compat accents */
   --color-green-muted: #2D8B6D;
@@ -124,9 +123,7 @@
 
   /* Fonts: sans only (no serif). font-serif is kept as an alias of Geist
      because 1,100+ blog headings still carry the class. */
-  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
 }
 
 /* ============================================
@@ -142,7 +139,7 @@ html {
 
 body {
   font-family: var(--font-sans);
-  color: var(--color-v5-ink);
+  color: var(--color-ink);
   background: var(--color-paper);
   font-weight: 400;
   line-height: 1.5;
@@ -171,7 +168,7 @@ body {
    kept their old white label. */
 .bg-brand.text-white,
 .hover\:bg-brand:hover {
-  color: var(--color-v5-ink) !important;
+  color: var(--color-ink) !important;
 }
 
 /* ============================================
@@ -179,7 +176,7 @@ body {
    ============================================ */
 
 :focus-visible {
-  outline: 3px solid var(--color-v5-ink);
+  outline: 3px solid var(--color-ink);
   outline-offset: 3px;
   border-radius: 0;
   box-shadow: 0 0 0 5px var(--color-acid);
@@ -258,25 +255,25 @@ body {
    ============================================ */
 
 .v5-scope :is(.h-display, .headline-hero) {
-  font-family: var(--font-v5-sans);
-  font-size: var(--text-v5-h1);
+  font-family: var(--font-sans);
+  font-size: var(--text-h1);
   font-weight: 600;
-  line-height: var(--leading-v5-display);
-  letter-spacing: var(--tracking-v5-display);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
   max-width: none;
 }
 
 .v5-scope :is(.h-section, .headline-section) {
-  font-family: var(--font-v5-sans);
-  font-size: var(--text-v5-h2);
+  font-family: var(--font-sans);
+  font-size: var(--text-h2);
   font-weight: 600;
-  line-height: var(--leading-v5-heading);
-  letter-spacing: var(--tracking-v5-heading);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
   max-width: none;
 }
 
 .v5-scope .headline-sub {
-  font-family: var(--font-v5-sans);
+  font-family: var(--font-sans);
   font-size: clamp(22px, 2.2vw, 28px);
   font-weight: 600;
   line-height: 1.2;
@@ -287,7 +284,7 @@ body {
    in v5 every headline is Geist 600 with negative tracking (QA r1 #4). */
 .v5-scope :is(h1, h2, h3).font-serif {
   font-weight: 600;
-  letter-spacing: var(--tracking-v5-heading);
+  letter-spacing: var(--tracking-heading);
 }
 
 /* Emphasis: no outline in v5. Accent colour on its ground. */
@@ -297,7 +294,7 @@ body {
   font-weight: inherit;
   -webkit-text-stroke: 0;
   -webkit-text-fill-color: currentColor;
-  color: var(--color-v5-acid-ink);
+  color: var(--color-acid-ink);
   background: none;
 }
 
@@ -305,38 +302,38 @@ body {
   display: block;
   padding: 0;
   background: none;
-  font-family: var(--font-v5-mono);
-  font-size: var(--text-v5-label);
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
   font-weight: 500;
-  letter-spacing: var(--tracking-v5-label);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: var(--color-v5-acid-ink);
+  color: var(--color-acid-ink);
 }
 
 .v5-scope .text-brand {
-  color: var(--color-v5-acid-ink);
+  color: var(--color-acid-ink);
 }
 
 .v5-scope .section-dark {
-  background: var(--color-v5-night);
-  color: var(--color-v5-text-dark);
+  background: var(--color-night);
+  color: var(--color-text-dark);
 }
 
 /* Dark grounds: acid accents, light text. */
-.v5-scope :is(.section-dark, .bg-ink, .bg-v5-night, .bg-v5-night-2, .bg-v5-night-3, [data-ground="night"], [data-ground="night-2"])
+.v5-scope :is(.section-dark, .bg-ink, .bg-night, .bg-night-2, .bg-night-3, [data-ground="night"], [data-ground="night-2"])
   :is(.eyebrow, .text-brand, .italic-accent, h1 em, h2 em, .h-display em, .h-section em) {
-  color: var(--color-v5-acid);
+  color: var(--color-acid);
 }
 
 .v5-scope :is(.section-dark, [data-ground="night"], [data-ground="night-2"]) :is(.h-display, .h-section, .headline-hero, .headline-section, .headline-sub, h1, h2, h3) {
-  color: var(--color-v5-text-dark);
+  color: var(--color-text-dark);
 }
 
 /* Legacy acid buttons become v5 pills. */
 .v5-scope :is(a, button).bg-brand {
-  border-radius: var(--radius-v5-pill);
+  border-radius: var(--radius-pill);
   color: #000;
-  box-shadow: var(--shadow-v5-acid);
+  box-shadow: var(--shadow-acid);
 }
 
 /* Bullets stay dashes in v5. */
@@ -359,9 +356,9 @@ body {
 
 .v5-scope blockquote:not([class*="border-l"]) {
   padding-left: 1.5rem;
-  border-left: 3px solid var(--color-v5-quote);
+  border-left: 3px solid var(--color-quote);
 }
 
 .v5-scope :is(table, th, td) {
-  border-color: var(--color-v5-line-light-2);
+  border-color: var(--color-line-light-2);
 }

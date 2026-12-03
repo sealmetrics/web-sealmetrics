@@ -1,16 +1,16 @@
 /* Full brand report behind a private link: /ai-brand-monitoring/report/#<token>. */
 .sig-report-viewer {
-  --ink: var(--color-v5-ink);
-  --acid: var(--color-v5-acid);
-  --acid-ink: var(--color-v5-acid-ink);
-  --paper: var(--color-v5-paper);
-  --white: var(--color-v5-paper-white);
-  --muted: var(--color-v5-muted-light);
+  --ink: var(--color-ink);
+  --acid: var(--color-acid);
+  --acid-ink: var(--color-acid-ink);
+  --paper: var(--color-paper);
+  --white: var(--color-paper-white);
+  --muted: var(--color-muted-light);
   --rule: rgba(17, 20, 18, 0.24);
   padding-top:0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--font-v5-sans);
+  font-family: var(--font-sans);
 }
 .sig-report-viewer *,
 .sig-report-viewer *:before,
@@ -39,7 +39,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -58,16 +58,16 @@
 }
 .sig-report-viewer-eyebrow span {
   display: inline-block;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--acid);
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  padding: 5px 10px;border-radius:var(--radius-v5-pill)}
+  padding: 5px 10px;border-radius:var(--radius-pill)}
 .sig-report-viewer h1 {
-  font-size: var(--text-v5-h1);
+  font-size: var(--text-h1);
   font-weight: 600;
   line-height: 0.92;
   letter-spacing: -0.05em;
@@ -88,22 +88,22 @@
   display: inline-block;
   background: var(--acid);
   color: var(--ink);
-  border: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-acid);
+  border: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-acid);
   padding: 12px 18px;
   font-weight: 500;
   font-size: 15px;
   text-decoration: none;
-  transition: transform 0.12s ease, box-shadow 0.12s ease;border-radius:var(--radius-v5);overflow:clip}
+  transition: transform 0.12s ease, box-shadow 0.12s ease;border-radius:var(--radius-box);overflow:clip}
 .sig-report-viewer-actions a:hover,
 .sig-report-viewer-notice div a:hover {
   transform:translateY(-1px);
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 
 .sig-report-viewer-status {
   padding-block: 48px;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -158,16 +158,16 @@
   display: inline-block;
   background: var(--white);
   color: var(--ink);
-  border: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-float);
+  border: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-float);
   padding: 12px 18px;
-  font: 500 15px/1.2 var(--font-v5-sans), sans-serif;
+  font: 500 15px/1.2 var(--font-sans), sans-serif;
   cursor: pointer;
-  transition: transform 0.12s ease, box-shadow 0.12s ease;border-radius:var(--radius-v5-pill)}
+  transition: transform 0.12s ease, box-shadow 0.12s ease;border-radius:var(--radius-pill)}
 .sig-report-viewer-actions button.sig-report-viewer-share-open:hover,
 .sig-report-share-actions button:hover:not(:disabled) {
   transform:translateY(-1px);
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 /* The form takes its own row under the buttons: a flex item with a max-width fits
    beside them, so the row break comes from the full basis and the width cap moves
@@ -180,8 +180,8 @@
   margin-top: 8px;
   padding: 18px;
   background: var(--white);
-  border: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-float);border-radius:var(--radius-v5-pill)}
+  border: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-float);border-radius:var(--radius-pill)}
 .sig-report-share-title {
   font-weight: 600;
   font-size: 18px;
@@ -192,18 +192,18 @@
   gap: 6px;
 }
 .sig-report-share label span {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 .sig-report-share input {
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--paper);
   padding: 10px 12px;
-  font: 400 15px/1.3 var(--font-v5-sans), sans-serif;
-  color: var(--ink);border-radius:var(--radius-v5-sm)}
+  font: 400 15px/1.3 var(--font-sans), sans-serif;
+  color: var(--ink);border-radius:var(--radius-chip)}
 .sig-report-share small {
   color: var(--muted);
   font-size: 13px;
@@ -221,7 +221,7 @@
   flex-wrap: wrap;
 }
 .sig-report-share-actions button[type="submit"] {
-  background: var(--acid);border-radius:var(--radius-v5-pill)}
+  background: var(--acid);border-radius:var(--radius-pill)}
 .sig-report-share-actions button:disabled {
   opacity: 0.55;
   cursor: not-allowed;

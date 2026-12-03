@@ -83,7 +83,7 @@ export default function Page() {
       />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Cookieless Analytics for SaaS", url: "/blog/cookieless-analytics-for-saas" }])} />
 
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -100,7 +100,7 @@ export default function Page() {
             />
           </header>
 
-          <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>SaaS marketing-site attribution breaks in Europe because the standard market analytics tool doesn&apos;t see visitors who reject consent: in our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies.</li>

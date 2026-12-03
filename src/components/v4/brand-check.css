@@ -38,7 +38,7 @@
 
 /* ── Form ─────────────────────────────────────────────────────────────── */
 .sig-check-form {
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
 }
 .sig-check-form-row {
   display: grid;
@@ -77,7 +77,7 @@
   line-height: 1.5;
   padding: 16px 20px;
   border: 1px dashed var(--ink);
-  background: var(--white);border-radius:var(--radius-v5-pill)}
+  background: var(--white);border-radius:var(--radius-pill)}
 .sig-check-alert {
   display: flex;
   align-items: center;
@@ -89,7 +89,7 @@
   border-left-width: 4px;
   background: var(--white);
   font-size: 15px;
-  line-height: 1.5;border-radius:var(--radius-v5);overflow:clip}
+  line-height: 1.5;border-radius:var(--radius-box);overflow:clip}
 .sig-check-link-button,
 .sig-check-open-compare {
   background: none;
@@ -100,7 +100,7 @@
   color: var(--ink);
   text-decoration: underline;
   text-underline-offset: 3px;
-  cursor: pointer;border-radius:var(--radius-v5-pill)}
+  cursor: pointer;border-radius:var(--radius-pill)}
 .sig-check-link-button:focus-visible,
 .sig-check-open-compare:focus-visible,
 .sig-check-share-row a:focus-visible,
@@ -119,22 +119,22 @@
 
 /* The share card: the one line people screenshot, so it is the biggest thing. */
 .sig-check-card {
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--white);
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
   padding: clamp(22px, 3vw, 40px);
   display: grid;
-  gap: 16px;border-radius:var(--radius-v5);overflow:clip}
+  gap: 16px;border-radius:var(--radius-box);overflow:clip}
 .sig-check-card-eyebrow span {
   display: inline-block;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--acid);
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  padding: 5px 10px;border-radius:var(--radius-v5-pill)}
+  padding: 5px 10px;border-radius:var(--radius-pill)}
 .sig-check-page .sig-check-card-brand {
   font-size: clamp(34px, 4.4vw, 64px);
   font-weight: 600;
@@ -146,7 +146,7 @@
 .sig-check-score {
   display: grid;
   gap: 6px;
-  border-top: 1px solid var(--color-v5-line-light-2);
+  border-top: 1px solid var(--color-line-light-2);
   padding-top: 16px;
 }
 .sig-check-score-value {
@@ -166,7 +166,7 @@
   color: var(--muted);
 }
 .sig-check-score-label {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -196,7 +196,7 @@
   font-weight: 500;
 }
 .sig-check-score-how dt span {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 11px;
   letter-spacing: 0.08em;
   color: var(--muted);
@@ -208,13 +208,13 @@
 
 /* The step from the free number to the report, which is what asks for the email. */
 .sig-check-report {
-  border: 1px solid var(--color-v5-line-light-2);
-  background: var(--color-v5-night);
+  border: 1px solid var(--color-line-light-2);
+  background: var(--color-night);
   color: var(--white);
   padding: clamp(22px, 3vw, 36px);
   display: grid;
   gap: 14px;
-  justify-items: start;border-radius:var(--radius-v5);overflow:clip}
+  justify-items: start;border-radius:var(--radius-box);overflow:clip}
 .sig-check-page .sig-check-report h3 {
   font-size: clamp(22px, 2.4vw, 32px);
   font-weight: 600;
@@ -228,7 +228,7 @@
 }
 .sig-check-report .sig-brand-submit {
   text-decoration: none;
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 /* Ink on acid, like every other primary button: `.sig-brand-page a { color:
    inherit }` would hand it the ink box's white text. */
@@ -252,7 +252,7 @@
 .sig-check-progress {
   display: grid;
   gap: 10px;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.06em;
@@ -261,12 +261,12 @@
 }
 .sig-check-bar {
   height: 10px;
-  border: 1px solid var(--color-v5-line-light-2);
-  background: var(--paper);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);
+  background: var(--paper);border-radius:var(--radius-box);overflow:clip}
 .sig-check-bar span {
   display: block;
   height: 100%;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   transition: width 0.4s ease;
 }
 
@@ -278,7 +278,7 @@
   margin: 4px 0 2px;
   padding: 0;
   list-style: none;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.06em;
@@ -299,9 +299,9 @@
   width: 10px;
   height: 10px;
   border: 1px solid currentColor;
-  background: transparent;border-radius:var(--radius-v5);overflow:clip}
+  background: transparent;border-radius:var(--radius-box);overflow:clip}
 .sig-check-stage.is-done .sig-check-stage-dot {
-  background: var(--color-v5-night);
+  background: var(--color-night);
 }
 .sig-check-stage.is-active .sig-check-stage-dot {
   background: var(--acid);
@@ -353,7 +353,7 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
   background: var(--rule);
-  border: 1px solid var(--rule);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--rule);border-radius:var(--radius-box);overflow:clip}
 .sig-check-consensus section {
   background: var(--white);
   padding: 22px;
@@ -364,7 +364,7 @@
 .sig-check-page .sig-check-consensus h3,
 .sig-check-page .sig-check-models > h3,
 .sig-check-page .sig-check-method h3 {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -387,13 +387,13 @@
   gap: 14px;
 }
 .sig-check-model {
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--white);
   padding: 18px;
   display: flex;
   flex-direction: column;
   gap: 12px;
-  min-width: 0;border-radius:var(--radius-v5);overflow:clip}
+  min-width: 0;border-radius:var(--radius-box);overflow:clip}
 /* Not reviewed: the judge did not rule, so the card says so in its outline too. */
 .sig-check-model.is-unreviewed {
   border-style: dashed;
@@ -411,7 +411,7 @@
 }
 .sig-check-page .sig-check-model h4 {
   margin: 0;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 14px;
   font-weight: 500;
   letter-spacing: -0.01em;
@@ -430,16 +430,16 @@
 }
 .sig-check-kind,
 .sig-check-recommends {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   padding: 3px 7px;
-  border: 1px solid var(--color-v5-line-light-2);
-  white-space: nowrap;border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);
+  white-space: nowrap;border-radius:var(--radius-box);overflow:clip}
 .sig-check-kind.is-closed {
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--white);
 }
 .sig-check-kind.is-open {
@@ -451,7 +451,7 @@
   color: var(--ink);
 }
 .sig-check-state {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.1em;
@@ -465,7 +465,7 @@
   height: 10px;
   margin-right: 8px;
   vertical-align: -1px;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--state, transparent);
 }
 .sig-check-state.is-correct { --state: var(--state-correct); }
@@ -487,7 +487,7 @@
   font-size: 13px;
   line-height: 1.45;
   color: var(--ink);
-  border-left: 3px solid var(--color-v5-line-light-2);
+  border-left: 3px solid var(--color-line-light-2);
   padding-left: 10px;
 }
 .sig-check-model.is-confused .sig-check-note {
@@ -517,7 +517,7 @@
 }
 .sig-check-answers summary::after {
   content: "+";
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-weight: 500;
 }
 .sig-check-answers details[open] summary::after {
@@ -546,7 +546,7 @@
 
 /* Methodology. */
 .sig-check-method {
-  border-top: 1px solid var(--color-v5-line-light-2);
+  border-top: 1px solid var(--color-line-light-2);
   padding-top: 18px;
   display: grid;
   gap: 12px;
@@ -558,7 +558,7 @@
   gap: 12px 24px;
 }
 .sig-check-method dt {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -591,27 +591,27 @@
   align-items: center;
   min-height: 44px;
   padding: 10px 16px;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--white);
   color: var(--ink);
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
   font: inherit;
   font-size: 14px;
   font-weight: 500;
   ;
   cursor: pointer;
-  transition: transform 0.12s ease;border-radius:var(--radius-v5-pill)}
+  transition: transform 0.12s ease;border-radius:var(--radius-pill)}
 .sig-check-page .sig-check-share-row a:hover,
 .sig-check-share-row button:hover {
   transform:translateY(-1px);
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 .sig-check-share-status {
   font-size: 13px;
   min-height: 1em;
 }
 .sig-check-url {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   overflow-wrap: anywhere;
 }
 
@@ -658,9 +658,9 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
-  background: var(--color-v5-night);
-  border: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-window);border-radius:var(--radius-v5);overflow:clip}
+  background: var(--color-night);
+  border: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-window);border-radius:var(--radius-box);overflow:clip}
 .sig-check-compare-cards p {
   background: var(--white);
   padding: 20px;
@@ -679,12 +679,12 @@
   width: 100%;
   border-collapse: collapse;
   background: var(--white);
-  border: 1px solid var(--color-v5-line-light-2);
-  font-size: 15px;border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);
+  font-size: 15px;border-radius:var(--radius-box);overflow:clip}
 .sig-check-compare-table caption {
   text-align: left;
   padding-bottom: 8px;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -699,14 +699,14 @@
 }
 .sig-check-compare-table thead th {
   font-weight: 600;
-  border-bottom: 1px solid var(--color-v5-line-light-2);
+  border-bottom: 1px solid var(--color-line-light-2);
 }
 .sig-check-compare-table tbody th {
   font-weight: 400;
   color: var(--muted);
 }
 .sig-check-compare-table td {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-weight: 500;
 }
 .sig-check-compare-table td.is-lead {
@@ -779,10 +779,10 @@
     width: 100%;
   }
   .sig-check-card {
-    box-shadow:var(--shadow-v5-float);
+    box-shadow:var(--shadow-float);
   }
   .sig-check-compare-cards {
-    box-shadow:var(--shadow-v5-float);
+    box-shadow:var(--shadow-float);
   }
 }
 
@@ -793,9 +793,9 @@
   align-items: baseline;
   gap: 10px 18px;
   padding: 16px 20px;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--acid);
-  color: var(--ink);border-radius:var(--radius-v5);overflow:clip}
+  color: var(--ink);border-radius:var(--radius-box);overflow:clip}
 .sig-check-own p {
   font-weight: 500;
   line-height: 1.4;
@@ -820,17 +820,17 @@
   gap: 10px;
   justify-items: start;
   padding: 22px 22px 22px;
-  border: 1px solid var(--color-v5-line-light-2);
-  background: var(--color-v5-night);
+  border: 1px solid var(--color-line-light-2);
+  background: var(--color-night);
   color: var(--white);
-  box-shadow:var(--shadow-v5-window);
+  box-shadow:var(--shadow-window);
   transform: translateY(calc(100% + 48px));
   opacity: 0;
   visibility: hidden;
   transition:
     transform 0.28s ease,
     opacity 0.28s ease,
-    visibility 0s linear 0.28s;border-radius:var(--radius-v5);overflow:clip}
+    visibility 0s linear 0.28s;border-radius:var(--radius-box);overflow:clip}
 .sig-check-float.is-open {
   transform: none;
   opacity: 1;
@@ -844,9 +844,9 @@
   padding: 6px 8px;
   background: var(--acid);
   color: var(--ink);
-  font: 500 10px/1.4 var(--font-v5-mono), monospace;
+  font: 500 10px/1.4 var(--font-mono), monospace;
   letter-spacing: 0.12em;
-  text-transform: uppercase;border-radius:var(--radius-v5-pill)}
+  text-transform: uppercase;border-radius:var(--radius-pill)}
 .sig-check-page .sig-check-float-title {
   padding-right: 22px;
   font-size: 20px;
@@ -872,10 +872,10 @@
   margin-top: 6px;
   padding: 12px 22px;
   text-decoration: none;
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 .sig-check-float .sig-brand-submit:hover {
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 .sig-check-float-close {
   position: absolute;
@@ -907,7 +907,7 @@
     width: auto;
     padding: 16px;
     gap: 8px;
-    box-shadow:var(--shadow-v5-float);
+    box-shadow:var(--shadow-float);
   }
   .sig-check-float-body {
     display: none;
@@ -932,4 +932,4 @@
   }
 }
 
-.sig-brand-page .sig-check-form { border-radius: var(--radius-v5-lg); }
+.sig-brand-page .sig-check-form { border-radius: var(--radius-card); }

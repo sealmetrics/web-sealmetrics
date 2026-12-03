@@ -257,7 +257,7 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
                 className={`px-4 py-2.5 rounded-full border text-[14px] leading-none transition-all cursor-pointer ${
                   selected
                     ? "bg-brand text-ink border-brand"
-                    : "bg-v5-paper border-warm-100 text-ink hover:border-brand hover:bg-white"
+                    : "bg-paper border-warm-100 text-ink hover:border-brand hover:bg-white"
                 }`}
               >
                 {t.teams[id]}
@@ -338,7 +338,7 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
                   onClick={() =>
                     setOthers((prev) => prev.filter((_, j) => j !== i))
                   }
-                  className="w-9 h-9 flex-shrink-0 flex items-center justify-center rounded-md border border-warm-200 text-ink-soft text-[18px] leading-none hover:border-v5-negative-light hover:text-v5-negative-light transition-colors cursor-pointer"
+                  className="w-9 h-9 flex-shrink-0 flex items-center justify-center rounded-md border border-warm-200 text-ink-soft text-[18px] leading-none hover:border-negative-light hover:text-negative-light transition-colors cursor-pointer"
                 >
                   ×
                 </button>
@@ -403,12 +403,12 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
         locale={locale}
       />
 
-      {error && <p className="text-[13px] text-v5-negative-light">{error}</p>}
+      {error && <p className="text-[13px] text-negative-light">{error}</p>}
 
       <button
         type="submit"
         disabled={submitting || !turnstileToken}
-        className="w-full py-3.5 text-[15px] font-semibold text-black bg-v5-acid rounded-v5-pill shadow-v5-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+        className="w-full py-3.5 text-[15px] font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {submitting ? t.submitting : t.submit}
       </button>

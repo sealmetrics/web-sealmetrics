@@ -24,7 +24,7 @@ export function Hero() {
   return (
     /* The landing header is sticky and takes up flow, and there is no
        announcement bar: no need to offset height like the site pages do. */
-    <section className="bg-v5-paper-white pt-14 md:pt-20 pb-20">
+    <section className="bg-paper-white pt-14 md:pt-20 pb-20">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
         <p className="font-mono text-[11.5px] uppercase tracking-[0.16em] text-ink-soft">
           Privacy-by-design analytics · No cookies, no persistent identifiers · Designed for GDPR from the architecture up
@@ -34,7 +34,7 @@ export function Hero() {
           Your real ROAS is <em>higher than you think.</em>
         </h1>
 
-        <p className="mt-7 max-w-[58ch] text-v5-ink leading-[1.5]" style={{ fontSize: "clamp(17px,1.8vw,21px)" }}>
+        <p className="mt-7 max-w-[58ch] text-ink leading-[1.5]" style={{ fontSize: "clamp(17px,1.8vw,21px)" }}>
           In our experience with clients, between 40% and 60% of traffic does not accept cookies, and of those
           who do, 40% do not accept on the first pageview. Their sales happened, you were paid for them, and
           the report you make decisions on does not count them, or files them under the wrong channel. You are switching off campaigns that
@@ -44,13 +44,13 @@ export function Hero() {
         <div className="flex flex-wrap gap-3 items-center mt-9">
           <Link
             href={AUDIT}
-            className="inline-flex items-center gap-2 px-7 py-4 bg-v5-acid text-black rounded-v5-pill shadow-v5-acid text-[15px] font-semibold no-underline hover:-translate-y-px transition"
+            className="inline-flex items-center gap-2 px-7 py-4 bg-acid text-black rounded-pill shadow-acid text-[15px] font-semibold no-underline hover:-translate-y-px transition"
           >
             Request your free audit <span aria-hidden="true">→</span>
           </Link>
           <a
             href="#machine"
-            className="inline-flex items-center gap-2 px-7 py-4 border border-warm-200 text-ink rounded-md text-[15px] font-semibold no-underline hover:bg-v5-paper transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-4 border border-warm-200 text-ink rounded-md text-[15px] font-semibold no-underline hover:bg-paper transition-colors"
           >
             See the specifications
           </a>
@@ -112,7 +112,7 @@ export function RoasMath() {
           You were not underperforming. <em>You were undermeasuring.</em>
         </h2>
 
-        <div className="mt-12 border border-warm-100 rounded-2xl bg-v5-paper-white overflow-hidden">
+        <div className="mt-12 border border-warm-100 rounded-2xl bg-paper-white overflow-hidden">
           <p className="px-8 py-4 border-b border-warm-100 font-mono text-[11.5px] uppercase tracking-[0.14em] text-ink-soft">
             Same campaign · same spend · same month
           </p>
@@ -143,7 +143,7 @@ export function RoasMath() {
             </span>
           </div>
 
-          <div className="px-8 py-7 bg-v5-night section-dark">
+          <div className="px-8 py-7 bg-night section-dark">
             <p
               className="font-semibold text-white leading-[1.25] tracking-[-0.015em] max-w-[44ch]"
               style={{ fontSize: "clamp(18px,2.2vw,24px)" }}
@@ -192,7 +192,7 @@ const STEPS = [
 
 export function Mechanism() {
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-warm-100">
+    <section className="py-24 bg-paper-white border-t border-warm-100">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
         <Eyebrow>03 · Why it happens</Eyebrow>
         <h2 className="h-section mt-5 max-w-[20ch]">Attribution in Europe is broken by design.</h2>
@@ -225,7 +225,7 @@ export function WhatWeDo() {
           </h2>
         </div>
         <div>
-          <p className="text-v5-ink leading-[1.5] max-w-[58ch]" style={{ fontSize: "clamp(17px,1.6vw,20px)" }}>
+          <p className="text-ink leading-[1.5] max-w-[58ch]" style={{ fontSize: "clamp(17px,1.6vw,20px)" }}>
             Sealmetrics does not reconstruct journeys. It records aggregate hits, grouped at most within a visit
             by an ephemeral identifier that rotates daily, with no user identifier, no cookies and no profiling.
             Visits cannot be linked across days or sites, which keeps measurement within the audience-measurement
@@ -252,7 +252,7 @@ export function WhatWeDo() {
 /* ---------- 05 · THE PROOF ---------- */
 export function Proof() {
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-warm-100">
+    <section className="py-24 bg-paper-white border-t border-warm-100">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
         <Eyebrow>05 · The proof</Eyebrow>
         <h2 className="h-section mt-5 max-w-[24ch]">What surfaced when they stopped measuring half of it.</h2>
@@ -267,7 +267,7 @@ export function Proof() {
                 <span className="block text-[46px] font-semibold leading-[0.95] tracking-[-0.04em] text-brand">
                   40%
                 </span>
-                <span className="block mt-2 text-[15px] leading-[1.4] text-v5-ink max-w-[34ch]">
+                <span className="block mt-2 text-[15px] leading-[1.4] text-ink max-w-[34ch]">
                   of traffic that had no attribution, recovered
                 </span>
               </div>
@@ -275,7 +275,7 @@ export function Proof() {
                 <span className="block text-[46px] font-semibold leading-[0.95] tracking-[-0.04em] text-brand">
                   +165%
                 </span>
-                <span className="block mt-2 text-[15px] leading-[1.4] text-v5-ink max-w-[34ch]">
+                <span className="block mt-2 text-[15px] leading-[1.4] text-ink max-w-[34ch]">
                   Display CPS over DV360 after changing the measurement model
                 </span>
               </div>
@@ -297,7 +297,7 @@ export function Proof() {
                 <span className="block text-[46px] font-semibold leading-[0.95] tracking-[-0.04em] text-brand">
                   +30%
                 </span>
-                <span className="block mt-2 text-[15px] leading-[1.4] text-v5-ink max-w-[34ch]">
+                <span className="block mt-2 text-[15px] leading-[1.4] text-ink max-w-[34ch]">
                   more traffic measured than with Google Analytics
                 </span>
               </div>
@@ -305,7 +305,7 @@ export function Proof() {
                 <span className="block text-[46px] font-semibold leading-[0.95] tracking-[-0.04em] text-brand">
                   15–20%
                 </span>
-                <span className="block mt-2 text-[15px] leading-[1.4] text-v5-ink max-w-[34ch]">
+                <span className="block mt-2 text-[15px] leading-[1.4] text-ink max-w-[34ch]">
                   more sales attributed, reconciled against their CRM
                 </span>
               </div>
@@ -376,7 +376,7 @@ export function PrivacyByDesign() {
         <h2 className="h-section mt-5 max-w-[26ch]">
           Privacy is not our policy. It is our <em>architecture.</em>
         </h2>
-        <p className="mt-6 max-w-[64ch] text-v5-ink leading-[1.55]" style={{ fontSize: "clamp(16px,1.5vw,19px)" }}>
+        <p className="mt-6 max-w-[64ch] text-ink leading-[1.55]" style={{ fontSize: "clamp(16px,1.5vw,19px)" }}>
           Almost every tool is privacy by policy: it collects the personal data and then promises to behave
           well with it. We never collect it. The data you would need in order to breach someone&rsquo;s privacy
           does not exist in our database, so there is nothing to promise, nothing to anonymise afterwards and
@@ -407,7 +407,7 @@ export function PrivacyByDesign() {
                  DPO read it without pulling the visitor off the landing. */
               target="_blank"
               rel="noopener"
-              className="font-mono text-[12px] tracking-[0.06em] px-4 py-2 border border-warm-200 rounded-full text-v5-ink no-underline hover:border-brand hover:text-brand transition-colors"
+              className="font-mono text-[12px] tracking-[0.06em] px-4 py-2 border border-warm-200 rounded-full text-ink no-underline hover:border-brand hover:text-brand transition-colors"
             >
               {c.label}
             </a>
@@ -440,31 +440,31 @@ const TRADE_YES = [
 
 export function Tradeoff() {
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-warm-100">
+    <section className="py-24 bg-paper-white border-t border-warm-100">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
         <Eyebrow>07 · The trade-off</Eyebrow>
         <h2 className="h-section mt-5 max-w-[24ch]">
           We tell you what you lose <em>before you find out yourself.</em>
         </h2>
-        <p className="mt-6 max-w-[60ch] text-v5-ink leading-[1.55]" style={{ fontSize: "clamp(16px,1.5vw,19px)" }}>
+        <p className="mt-6 max-w-[60ch] text-ink leading-[1.55]" style={{ fontSize: "clamp(16px,1.5vw,19px)" }}>
           Measuring without cookies or persistent identifiers has a price and we do not hide it in the small print. If what you need is
           in the left-hand column, we are not your tool and we will tell you so on the first call.
         </p>
 
         <div className="grid md:grid-cols-2 gap-px bg-warm-100 border border-warm-100 rounded-xl overflow-hidden mt-12">
           <div className="bg-white p-9">
-            <h3 className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-v5-negative-light mb-5">
+            <h3 className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-negative-light mb-5">
               What you will not get
             </h3>
             <ul className="list-none">
               {TRADE_NO.map((li, i) => (
                 <li
                   key={li}
-                  className={`relative pl-7 py-3.5 text-[15.5px] leading-[1.5] text-v5-ink ${
+                  className={`relative pl-7 py-3.5 text-[15.5px] leading-[1.5] text-ink ${
                     i < TRADE_NO.length - 1 ? "border-b border-dashed border-warm-200" : ""
                   }`}
                 >
-                  <span className="absolute left-0 top-3.5 font-mono text-v5-negative-light" aria-hidden="true">
+                  <span className="absolute left-0 top-3.5 font-mono text-negative-light" aria-hidden="true">
                     —
                   </span>
                   {li}
@@ -481,7 +481,7 @@ export function Tradeoff() {
               {TRADE_YES.map((li, i) => (
                 <li
                   key={li}
-                  className={`relative pl-7 py-3.5 text-[15.5px] leading-[1.5] text-v5-ink ${
+                  className={`relative pl-7 py-3.5 text-[15.5px] leading-[1.5] text-ink ${
                     i < TRADE_YES.length - 1 ? "border-b border-dashed border-warm-200" : ""
                   }`}
                 >
@@ -578,9 +578,9 @@ const SPECS = [
 
 export function Machine() {
   return (
-    <section id="machine" className="py-24 bg-v5-night section-dark scroll-mt-24">
+    <section id="machine" className="py-24 bg-night section-dark scroll-mt-24">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
-        <span className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-v5-acid">08 · The machine</span>
+        <span className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-acid">08 · The machine</span>
         <h2 className="h-section mt-5 max-w-[22ch]">
           It is not another analytics tool. It is <em>different engineering.</em>
         </h2>
@@ -591,7 +591,7 @@ export function Machine() {
 
         {GAUGES.map((g) => (
           <div key={g.title} className="mt-9 border border-dark-border rounded-xl p-7 sm:p-8">
-            <p className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-v5-muted-dark mb-6">
+            <p className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-muted-dark mb-6">
               {g.title}
             </p>
             {g.rows.map((r, i) => (
@@ -620,14 +620,14 @@ export function Machine() {
           <table className="w-full border-collapse text-[14.5px] min-w-[680px]">
             <thead>
               <tr>
-                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-v5-muted-dark font-medium" />
+                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-muted-dark font-medium" />
                 <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-brand font-medium">
                   Sealmetrics
                 </th>
-                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-v5-muted-dark font-medium">
+                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-muted-dark font-medium">
                   GA4
                 </th>
-                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-v5-muted-dark font-medium">
+                <th className="text-left p-4 border-b border-dark-border font-mono text-[11px] uppercase tracking-[0.12em] text-muted-dark font-medium">
                   Adobe Analytics
                 </th>
               </tr>
@@ -635,7 +635,7 @@ export function Machine() {
             <tbody>
               {TABLE_ROWS.map((row) => (
                 <tr key={row[0]}>
-                  <td className="p-4 border-b border-dark-border align-top text-v5-muted-dark">{row[0]}</td>
+                  <td className="p-4 border-b border-dark-border align-top text-muted-dark">{row[0]}</td>
                   <td className="p-4 border-b border-dark-border align-top text-white font-medium">{row[1]}</td>
                   <td className="p-4 border-b border-dark-border align-top text-dark-text-secondary">{row[2]}</td>
                   <td className="p-4 border-b border-dark-border align-top text-dark-text-secondary">{row[3]}</td>
@@ -679,7 +679,7 @@ export function Machine() {
             className="font-semibold tracking-[-0.02em] leading-[1.12] text-white max-w-[24ch] mx-auto"
             style={{ fontSize: "clamp(28px,3.6vw,44px)" }}
           >
-            From data to <span className="text-v5-acid">why</span>.
+            From data to <span className="text-acid">why</span>.
           </p>
         </div>
       </div>
@@ -696,8 +696,8 @@ function CodeBlock({ children }: { children: React.ReactNode }) {
   );
 }
 
-const CM = "text-v5-muted-dark";
-const VAL = "text-v5-acid";
+const CM = "text-muted-dark";
+const VAL = "text-acid";
 
 export function Implementation() {
   return (
@@ -708,7 +708,7 @@ export function Implementation() {
           <h2 className="h-section mt-5">
             One line to measure. One to sell. <em>Or none at all.</em>
           </h2>
-          <p className="mt-6 max-w-[52ch] text-v5-ink leading-[1.55]" style={{ fontSize: "clamp(16px,1.5vw,19px)" }}>
+          <p className="mt-6 max-w-[52ch] text-ink leading-[1.55]" style={{ fontSize: "clamp(16px,1.5vw,19px)" }}>
             In the head, or with the Shopify, Magento or PrestaShop plugin. Your current UTMs work as they are:
             you do not have to retag anything.
           </p>
@@ -823,7 +823,7 @@ const USES = [
 
 export function UseCases() {
   return (
-    <section className="py-24 bg-v5-paper-white border-t border-warm-100">
+    <section className="py-24 bg-paper-white border-t border-warm-100">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
         <Eyebrow>10 · What you do with this on a Tuesday afternoon</Eyebrow>
         <h2 className="h-section mt-5 max-w-[24ch]">
@@ -853,7 +853,7 @@ export function PriceDoors() {
           Enterprise-grade data without the <em>enterprise-grade contract.</em>
         </h2>
 
-        <div className="border border-warm-100 rounded-2xl bg-v5-paper-white p-8 sm:p-10 mt-12">
+        <div className="border border-warm-100 rounded-2xl bg-paper-white p-8 sm:p-10 mt-12">
           <div className="flex flex-wrap items-baseline gap-4 py-4 border-b border-dashed border-warm-200">
             <span className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-soft min-w-[250px]">
               Up to 5M events / month
@@ -871,7 +871,7 @@ export function PriceDoors() {
             Annual contract. We only count the events you tag, so your GA4 figure is not comparable: you will
             start well below it. Seasonal peaks carry no penalty.
           </p>
-          <p className="mt-5 pt-5 border-t border-dashed border-warm-200 text-[15px] leading-[1.6] text-v5-ink">
+          <p className="mt-5 pt-5 border-t border-dashed border-warm-200 text-[15px] leading-[1.6] text-ink">
             For context:{" "}
             <strong className="font-semibold text-ink">
               GA360 is quote-based from around $50,000 a year. Adobe Analytics from around $50,000.
@@ -893,7 +893,7 @@ export function PriceDoors() {
             </p>
             <Link
               href={AUDIT}
-              className="inline-flex items-center gap-2 px-6 py-3.5 bg-v5-acid text-black rounded-v5-pill shadow-v5-acid text-[15px] font-semibold no-underline hover:-translate-y-px transition"
+              className="inline-flex items-center gap-2 px-6 py-3.5 bg-acid text-black rounded-pill shadow-acid text-[15px] font-semibold no-underline hover:-translate-y-px transition"
             >
               Request your free audit <span aria-hidden="true">→</span>
             </Link>
@@ -912,7 +912,7 @@ export function PriceDoors() {
             </p>
             <Link
               href={PRICING}
-              className="inline-flex items-center gap-2 px-6 py-3.5 border border-warm-200 text-ink rounded-md text-[15px] font-semibold no-underline hover:bg-v5-paper transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3.5 border border-warm-200 text-ink rounded-md text-[15px] font-semibold no-underline hover:bg-paper transition-colors"
             >
               Start free <span aria-hidden="true">→</span>
             </Link>
@@ -932,9 +932,9 @@ const CHECKS = [
 
 export function Close() {
   return (
-    <section className="py-28 md:py-32 bg-v5-night section-dark text-center">
+    <section className="py-28 md:py-32 bg-night section-dark text-center">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
-        <span className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-v5-acid">12</span>
+        <span className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-acid">12</span>
 
         <ul className="list-none max-w-[34ch] mx-auto mt-10 mb-10 text-left">
           {CHECKS.map((c, i) => (
@@ -945,7 +945,7 @@ export function Close() {
               }`}
               style={{ fontSize: "clamp(19px,2.6vw,28px)" }}
             >
-              <span className="absolute left-0 top-[1.15em] font-mono text-[15px] text-v5-acid" aria-hidden="true">
+              <span className="absolute left-0 top-[1.15em] font-mono text-[15px] text-acid" aria-hidden="true">
                 →
               </span>
               {c}
@@ -959,7 +959,7 @@ export function Close() {
         >
           Do you trust that data?
           <br />
-          <span className="text-v5-acid">For how much longer?</span>
+          <span className="text-acid">For how much longer?</span>
         </p>
 
         <div className="flex flex-wrap gap-3 justify-center">

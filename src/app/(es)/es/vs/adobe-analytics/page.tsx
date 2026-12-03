@@ -71,7 +71,7 @@ export default function Page() {
       />
       <LogosStripEs />
       
-      <section className="bg-v5-paper-white border-t border-v5-line-light py-12">
+      <section className="bg-paper-white border-t border-line-light py-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <QuickAnswer label="Respuesta rápida">
             <p>

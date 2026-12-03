@@ -71,7 +71,7 @@ export default function PersonalDataInAnalyticsPage() {
         ])}
       />
 
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -83,7 +83,7 @@ export default function PersonalDataInAnalyticsPage() {
           </header>
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+            <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
               <p className="text-[1rem] text-text-primary font-medium">
                 Information in an analytics dataset that relates to an identified
                 or identifiable natural person, as defined by GDPR Article 4(1).

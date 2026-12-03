@@ -54,13 +54,13 @@ export default function Page() {
       <Breadcrumbs items={[{ label: "Plataformas" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Plataformas", url: "/es/platforms" }])} />
 
-      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-16">
+      <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Plataformas</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Instalación nativa en <em>las plataformas de tu tienda.</em>
           </h1>
-          <p className="text-v5-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             Shopify, Magento, WooCommerce, PrestaShop, OpenCart, WordPress, Webflow, Wix, Squarespace, Drupal, Joomla — más cualquier framework headless vía un script.
           </p>
           <SignalAnswer label="Respuesta rápida">
@@ -83,14 +83,14 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-28 bg-v5-paper border-t border-v5-line-light">
+      <section className="py-28 bg-paper border-t border-line-light">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
           <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
             <div>
               <span className="eyebrow mb-5">Instalaciones nativas</span>
               <h2 className="h-section mt-5">Cada plataforma. <em>De cinco a treinta minutos.</em></h2>
             </div>
-            <p className="text-[18px] leading-[1.55] text-v5-muted-light max-w-[54ch]">
+            <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">
               Módulos para las plataformas que tu equipo ya usa, y un script para el resto. Sin contenedor de GTM server-side y sin configurar Consent Mode.
             </p>
           </div>
@@ -99,22 +99,22 @@ export default function Page() {
               const card = (
                 <>
                   <div className="flex items-center justify-between mb-3">
-                    <h3 className="text-[17px] font-semibold text-v5-ink tracking-[-0.015em] group-hover:text-v5-acid-ink transition-colors">{p.name}</h3>
-                    <span className="inline-flex px-2.5 py-1 bg-v5-acid-dim text-v5-acid-ink font-v5-mono text-[10px] font-bold uppercase tracking-[0.08em] rounded-v5-sm">{p.time}</span>
+                    <h3 className="text-[17px] font-semibold text-ink tracking-[-0.015em] group-hover:text-acid-ink transition-colors">{p.name}</h3>
+                    <span className="inline-flex px-2.5 py-1 bg-acid-dim text-acid-ink font-mono text-[10px] font-bold uppercase tracking-[0.08em] rounded-chip">{p.time}</span>
                   </div>
-                  <p className="text-[13.5px] leading-[1.55] text-v5-muted-light">{p.desc}</p>
+                  <p className="text-[13.5px] leading-[1.55] text-muted-light">{p.desc}</p>
                 </>
               );
               return "href" in p && p.href ? (
                 <Link
                   key={p.name}
                   href={p.href as string}
-                  className="group bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-6 flex flex-col no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
+                  className="group bg-paper-white border border-line-light rounded-card p-6 flex flex-col no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
                 >
                   {card}
                 </Link>
               ) : (
-                <article key={p.name} className="bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-6 flex flex-col">
+                <article key={p.name} className="bg-paper-white border border-line-light rounded-card p-6 flex flex-col">
                   {card}
                 </article>
               );

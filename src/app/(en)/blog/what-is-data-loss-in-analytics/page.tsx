@@ -43,7 +43,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "What Is Data Loss in Analytics?" }]} />
       <JsonLd data={articleSchema({ headline: "What Is Data Loss in Analytics? Causes, Impact, and Solutions", description: "The 4 causes of analytics data loss and how to eliminate them.", ...dates, url: "/blog/what-is-data-loss-in-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "What Is Data Loss in Analytics?", url: "/blog/what-is-data-loss-in-analytics" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -61,7 +61,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -225,11 +225,11 @@ export default function WhatIsDataLossInAnalyticsPage() {
             Sealmetrics side by side on its Shopify store.
           </p>
 
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 my-6">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box my-6">
             <div className="space-y-4">
               {[
-                { stage: "Visits GA4 did not record", value: "29%", color: "text-v5-negative-light" },
-                { stage: "Pageviews GA4 did not record", value: "45%", color: "text-v5-negative-light" },
+                { stage: "Visits GA4 did not record", value: "29%", color: "text-negative-light" },
+                { stage: "Pageviews GA4 did not record", value: "45%", color: "text-negative-light" },
                 { stage: "Extra traffic Sealmetrics saw in direct", value: "+11%", color: "text-text-primary" },
                 { stage: "Extra traffic Sealmetrics saw in organic search", value: "+62%", color: "text-text-primary" },
                 { stage: "Extra traffic Sealmetrics saw in organic social", value: "+133%", color: "text-text-primary" },

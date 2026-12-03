@@ -42,14 +42,14 @@ export default function ServerSideTrackingEsPage() {
       <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Tracking server-side" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Tracking server-side", description: "Método de recolección en el que los eventos se procesan en el servidor en lugar de en el navegador.", url: "/es/glossary/server-side-tracking", related: [{ name: "Recolección de datos first-party", url: glossaryHref("first-party-data-collection", "es") }, { name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Impacto del bloqueador en analítica", url: glossaryHref("ad-blocker-analytics-impact", "es") }, { name: "Tracking de eventos", url: glossaryHref("event-tracking", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Tracking server-side", url: "/es/glossary/server-side-tracking" }], "es")} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es el tracking server-side?</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               Método de recolección en el que los eventos de analítica se procesan en el servidor en lugar de en el navegador. Evita el bloqueo en el lado del cliente por parte de extensiones y funciones de privacidad del navegador.
             </p>

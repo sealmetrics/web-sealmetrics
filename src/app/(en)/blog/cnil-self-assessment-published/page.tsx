@@ -43,7 +43,7 @@ export default function CnilAssessmentPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "CNIL Self-Assessment Published" }]} />
       <JsonLd data={articleSchema({ headline: "We Published Our CNIL Self-Assessment", description: "Sealmetrics meets all 14 CNIL technical criteria for consent-exempt analytics.", ...dates, url: "/blog/cnil-self-assessment-published", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "CNIL Self-Assessment Published", url: "/blog/cnil-self-assessment-published" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -61,7 +61,7 @@ export default function CnilAssessmentPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -109,7 +109,7 @@ export default function CnilAssessmentPage() {
             exceed the requirements:
           </p>
 
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
             <p>
               — CNIL requires last-octet IP removal.{" "}
               <span className="font-medium text-text-primary">

@@ -146,7 +146,7 @@ export function ThankYouVariantsEs() {
 
       <section className="mt-16 md:mt-20">
         <div className="max-w-[1080px] mx-auto px-5 sm:px-8">
-          <div className="bg-v5-night text-white rounded-v5-lg px-8 md:px-14 py-12 md:py-16 relative overflow-hidden">
+          <div className="bg-night text-white rounded-card px-8 md:px-14 py-12 md:py-16 relative overflow-hidden">
             <div
               aria-hidden
               className="absolute pointer-events-none"
@@ -161,14 +161,14 @@ export function ThankYouVariantsEs() {
             />
             <div className="relative grid md:grid-cols-[1.4fr_1fr] gap-8 md:gap-12 items-center">
               <div>
-                <span className="inline-flex items-center gap-2 bg-v5-acid text-black px-3 py-1 rounded-v5-pill text-[11px] font-mono font-bold uppercase tracking-[0.1em] mb-5">
+                <span className="inline-flex items-center gap-2 bg-acid text-black px-3 py-1 rounded-pill text-[11px] font-mono font-bold uppercase tracking-[0.1em] mb-5">
                   Para la sangría de ROAS hoy
                 </span>
                 <h2
                   className="text-white font-semibold leading-[1.15] tracking-[-0.02em]"
                   style={{ fontSize: "clamp(24px, 3vw, 36px)" }}
                 >
-                  No esperes a la llamada. <em className="not-italic font-medium text-v5-acid">Instala el píxel ya.</em>
+                  No esperes a la llamada. <em className="not-italic font-medium text-acid">Instala el píxel ya.</em>
                 </h2>
                 <p className="text-white/75 text-[15.5px] leading-[1.6] mt-5 max-w-[52ch]">
                   Crea una cuenta gratis y pega el script de 846 bytes hoy. Cuando hablemos, tu data ya estará fluyendo — así la conversación va sobre <em>tus</em> números, no sobre un deck genérico. Cada día sin medición completa es paid media gastado sobre realidad incompleta.

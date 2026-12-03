@@ -9,7 +9,7 @@ type Tone = "risk" | "req" | "test";
 const TONES: Record<Tone, string> = {
   risk: "bg-pink-soft text-[#8F332D]",
   req: "bg-mint text-[#1F5C48]",
-  test: "bg-v5-warn/15 text-[#7A5B12]",
+  test: "bg-warn/15 text-[#7A5B12]",
 };
 
 /** Small uppercase mono chip used as a lead-in label above a paragraph. */
@@ -42,7 +42,7 @@ export function ReqHeading({
   return (
     <h2
       id={id}
-      className="mt-14 mb-5 flex items-baseline gap-3 scroll-mt-28 font-semibold tracking-[-0.03em] text-[1.5rem] leading-[1.25] text-v5-ink"
+      className="mt-14 mb-5 flex items-baseline gap-3 scroll-mt-28 font-semibold tracking-[-0.03em] text-[1.5rem] leading-[1.25] text-ink"
     >
       <span className="shrink-0 rounded-full bg-mint px-2.5 py-1 font-mono text-[0.78rem] font-semibold text-[#1F5C48]">
         {String(n).padStart(2, "0")}
@@ -61,8 +61,8 @@ export function ReqIndex({
   items: { n: number; id: string; title: string }[];
 }) {
   return (
-    <nav className="my-10 rounded-[14px] border border-v5-line-light bg-v5-paper-white p-6">
-      <span className="block font-mono text-[0.7rem] font-medium uppercase tracking-[0.08em] text-v5-muted-light">
+    <nav className="my-10 rounded-[14px] border border-line-light bg-paper-white p-6">
+      <span className="block font-mono text-[0.7rem] font-medium uppercase tracking-[0.08em] text-muted-light">
         {label}
       </span>
       <ul className="mt-4 flex list-none flex-wrap gap-2 p-0">
@@ -70,9 +70,9 @@ export function ReqIndex({
           <li key={r.id}>
             <a
               href={`#${r.id}`}
-              className="inline-flex items-center gap-2 rounded-full border border-v5-line-light-2 bg-white px-3 py-1.5 text-[0.82rem] text-v5-muted-light no-underline transition-colors hover:border-v5-acid-ink hover:text-v5-ink"
+              className="inline-flex items-center gap-2 rounded-full border border-line-light-2 bg-white px-3 py-1.5 text-[0.82rem] text-muted-light no-underline transition-colors hover:border-acid-ink hover:text-ink"
             >
-              <span className="font-mono text-[0.7rem] font-semibold text-v5-acid-ink">
+              <span className="font-mono text-[0.7rem] font-semibold text-acid-ink">
                 {String(r.n).padStart(2, "0")}
               </span>
               {r.title}
@@ -93,9 +93,9 @@ export function TestBox({
   children: ReactNode;
 }) {
   return (
-    <div className="my-6 rounded-[12px] border border-v5-warn/40 bg-v5-warn/10 p-5">
+    <div className="my-6 rounded-[12px] border border-warn/40 bg-warn/10 p-5">
       <Chip tone="test">{label}</Chip>
-      <div className="mt-3 space-y-3 text-[0.98rem] leading-[1.75] text-v5-ink">
+      <div className="mt-3 space-y-3 text-[0.98rem] leading-[1.75] text-ink">
         {children}
       </div>
     </div>
@@ -109,23 +109,23 @@ export function StatRow({
   items: { value: string; label: string; tone?: "risk" | "brand" | "neutral" }[];
 }) {
   const colour = {
-    risk: "text-v5-negative-light",
-    brand: "text-v5-acid-ink",
-    neutral: "text-v5-ink",
+    risk: "text-negative-light",
+    brand: "text-acid-ink",
+    neutral: "text-ink",
   };
   return (
     <div className="my-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
       {items.map((s) => (
         <div
           key={s.label}
-          className="rounded-[12px] border border-v5-line-light bg-white p-5"
+          className="rounded-[12px] border border-line-light bg-white p-5"
         >
           <span
             className={`block font-mono text-[1.6rem] font-semibold leading-none ${colour[s.tone || "neutral"]}`}
           >
             {s.value}
           </span>
-          <span className="mt-2.5 block text-[0.82rem] leading-[1.5] text-v5-muted-light">
+          <span className="mt-2.5 block text-[0.82rem] leading-[1.5] text-muted-light">
             {s.label}
           </span>
         </div>
@@ -145,14 +145,14 @@ export function ScoreBands({
   bands: { range: string; verdict: string; detail: string; tone: Tone }[];
 }) {
   const accent: Record<Tone, string> = {
-    // ScoreBands sits on v5-night: dark-ground colours only (QA r1 #2).
-    req: "text-v5-acid border-v5-acid/40",
-    test: "text-v5-warn border-v5-warn/40",
-    risk: "text-v5-negative-dark border-v5-negative-dark/40",
+    // ScoreBands sits on the night ground: dark-ground colours only (QA r1 #2).
+    req: "text-acid border-acid/40",
+    test: "text-warn border-warn/40",
+    risk: "text-negative-dark border-negative-dark/40",
   };
   return (
     <section
-      className="relative my-12 overflow-hidden rounded-v5-lg bg-v5-night px-6 py-11 sm:px-10"
+      className="relative my-12 overflow-hidden rounded-card bg-night px-6 py-11 sm:px-10"
       style={{
         backgroundImage:
           "radial-gradient(110% 80% at 88% 0%, rgba(232,184,75,0.22) 0%, rgba(232,184,75,0) 60%)",
@@ -200,7 +200,7 @@ export function ScrollableTable({
       {/* Below 824px a 760px table stops fitting the prose column (936 max-width
           minus 2×32 padding). Tailwind's max-* variant is `width < N`, so 824
           turns the hint on at exactly 823 and down. */}
-      <p className="mb-2.5 hidden items-center gap-1.5 font-mono text-[0.7rem] uppercase tracking-[0.06em] text-v5-muted-light max-[824px]:flex">
+      <p className="mb-2.5 hidden items-center gap-1.5 font-mono text-[0.7rem] uppercase tracking-[0.06em] text-muted-light max-[824px]:flex">
         {hint}
         <svg
           width="16"
@@ -230,7 +230,7 @@ export function ScorePill({ score }: { score: number }) {
   return (
     <span
       className={`inline-flex h-7 w-7 items-center justify-center rounded-full font-mono text-[0.8rem] font-semibold ${
-        met ? "bg-mint text-[#1F5C48]" : "bg-v5-warn/15 text-[#7A5B12]"
+        met ? "bg-mint text-[#1F5C48]" : "bg-warn/15 text-[#7A5B12]"
       }`}
     >
       {score}

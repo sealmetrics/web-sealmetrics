@@ -40,14 +40,14 @@ export default function Page() {
       <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Atribución multi-touch" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Atribución multi-touch", description: "Modelo de atribución que reparte el crédito de conversión entre múltiples touchpoints.", url: "/es/glossary/multi-touch-attribution", related: [{ name: "Modelo de atribución", url: "/glossary/attribution-model" }, { name: "Atribución de ingresos", url: "/es/glossary/revenue-attribution" }, { name: "Tracking de eventos", url: "/glossary/event-tracking" }, { name: "Pérdida de datos en analítica", url: "/es/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Atribución multi-touch", url: "/es/glossary/multi-touch-attribution" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Atribución multi-touch</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-v5-paper-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               Modelo de atribución que reparte el crédito de conversión entre múltiples touchpoints observados del mismo visitante identificado, en lugar de dar todo el crédito a la primera o última interacción. Requiere tracking por usuario para enlazar touchpoints entre sesiones.
             </p>

@@ -49,16 +49,16 @@ export default function SearchmetricsVsSealmetricsPage() {
         ])}
       />
 
-      <article className="pt-12 pb-28 bg-v5-paper">
+      <article className="pt-12 pb-28 bg-paper">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block font-v5-mono text-[12px] font-medium tracking-[0.06em] uppercase text-v5-acid-ink mb-4">
+            <span className="inline-block font-mono text-[12px] font-medium tracking-[0.06em] uppercase text-acid-ink mb-4">
               Disambiguation
             </span>
-            <h1 className="text-[length:var(--text-v5-h1)] font-semibold tracking-[-0.055em] text-v5-ink leading-[0.98] mb-6">
+            <h1 className="text-[length:var(--text-h1)] font-semibold tracking-[-0.055em] text-ink leading-[0.98] mb-6">
               Searchmetrics vs Sealmetrics
             </h1>
-            <p className="text-[1.15rem] leading-[1.7] text-v5-muted-light">
+            <p className="text-[1.15rem] leading-[1.7] text-muted-light">
               Two companies with similar names in adjacent industries. One of them
               no longer exists under that name. Here is what happened to each.
             </p>
@@ -80,8 +80,8 @@ export default function SearchmetricsVsSealmetricsPage() {
             read alike, the rest of this page explains what Sealmetrics measures.
           </QuickAnswer>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-v5-ink mt-12">
-            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-v5-ink mt-10 mb-4">
+          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-ink mt-12">
+            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
               What happened to Searchmetrics
             </h2>
             <p>
@@ -99,7 +99,7 @@ export default function SearchmetricsVsSealmetricsPage() {
                 href="https://www.conductor.com/newsroom/conductor-acquires-searchmetrics/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-0.5 hover:border-v5-ink transition-colors"
+                className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors"
               >
                 Conductor's acquisition announcement
               </a>{" "}
@@ -109,7 +109,7 @@ export default function SearchmetricsVsSealmetricsPage() {
                 href="https://www.conductor.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-0.5 hover:border-v5-ink transition-colors"
+                className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors"
               >
                 searchmetrics.com now returns a 301 permanent redirect to
                 conductor.com
@@ -126,7 +126,7 @@ export default function SearchmetricsVsSealmetricsPage() {
               no interest in your answer.
             </p>
 
-            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-v5-ink mt-10 mb-4">
+            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
               Two names, two categories
             </h2>
             <p>
@@ -138,39 +138,39 @@ export default function SearchmetricsVsSealmetricsPage() {
             <div className="overflow-x-auto my-8">
               <table className="w-full border-collapse text-[0.95rem]">
                 <thead>
-                  <tr className="border-b border-v5-line-light-2">
-                    <th className="text-left py-3 pr-4 font-medium text-v5-ink"></th>
-                    <th className="text-left py-3 pr-4 font-medium text-v5-ink">
+                  <tr className="border-b border-line-light-2">
+                    <th className="text-left py-3 pr-4 font-medium text-ink"></th>
+                    <th className="text-left py-3 pr-4 font-medium text-ink">
                       Searchmetrics
                     </th>
-                    <th className="text-left py-3 font-medium text-v5-ink">
+                    <th className="text-left py-3 font-medium text-ink">
                       Sealmetrics
                     </th>
                   </tr>
                 </thead>
-                <tbody className="text-v5-ink">
-                  <tr className="border-b border-v5-line-light">
-                    <td className="py-3 pr-4 text-v5-muted-light">Category</td>
+                <tbody className="text-ink">
+                  <tr className="border-b border-line-light">
+                    <td className="py-3 pr-4 text-muted-light">Category</td>
                     <td className="py-3 pr-4">SEO and search visibility</td>
                     <td className="py-3">Web analytics</td>
                   </tr>
-                  <tr className="border-b border-v5-line-light">
-                    <td className="py-3 pr-4 text-v5-muted-light">Question it answers</td>
+                  <tr className="border-b border-line-light">
+                    <td className="py-3 pr-4 text-muted-light">Question it answers</td>
                     <td className="py-3 pr-4">Where do I rank, and against whom?</td>
                     <td className="py-3">What did visitors do, and what did it earn?</td>
                   </tr>
-                  <tr className="border-b border-v5-line-light">
-                    <td className="py-3 pr-4 text-v5-muted-light">Data source</td>
+                  <tr className="border-b border-line-light">
+                    <td className="py-3 pr-4 text-muted-light">Data source</td>
                     <td className="py-3 pr-4">Search engine result pages</td>
                     <td className="py-3">A pixel on your own site</td>
                   </tr>
-                  <tr className="border-b border-v5-line-light">
-                    <td className="py-3 pr-4 text-v5-muted-light">Typical buyer</td>
+                  <tr className="border-b border-line-light">
+                    <td className="py-3 pr-4 text-muted-light">Typical buyer</td>
                     <td className="py-3 pr-4">SEO and content teams</td>
                     <td className="py-3">CMOs and eCommerce managers</td>
                   </tr>
                   <tr>
-                    <td className="py-3 pr-4 text-v5-muted-light">Status</td>
+                    <td className="py-3 pr-4 text-muted-light">Status</td>
                     <td className="py-3 pr-4">Acquired 2023, merged into Conductor</td>
                     <td className="py-3">Independent, founded 2024</td>
                   </tr>
@@ -184,14 +184,14 @@ export default function SearchmetricsVsSealmetricsPage() {
               what happens after the click. Neither replaces the other.
             </p>
 
-            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-v5-ink mt-10 mb-4">
+            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
               What Sealmetrics measures
             </h2>
             <p>
               Sealmetrics is{" "}
               <Link
                 href="/glossary/cookieless-analytics"
-                className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-0.5 hover:border-v5-ink transition-colors"
+                className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors"
               >
                 cookieless analytics
               </Link>{" "}
@@ -209,7 +209,7 @@ export default function SearchmetricsVsSealmetricsPage() {
               with{" "}
               <Link
                 href="/glossary/last-click-attribution"
-                className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-0.5 hover:border-v5-ink transition-colors"
+                className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors"
               >
                 last-click attribution
               </Link>{" "}
@@ -223,14 +223,14 @@ export default function SearchmetricsVsSealmetricsPage() {
               that is the comparison you came for, the{" "}
               <Link
                 href="/vs/adobe-analytics"
-                className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-0.5 hover:border-v5-ink transition-colors"
+                className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors"
               >
                 Adobe Analytics comparison
               </Link>{" "}
               and the{" "}
               <Link
                 href="/product"
-                className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-0.5 hover:border-v5-ink transition-colors"
+                className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors"
               >
                 product overview
               </Link>{" "}
@@ -240,12 +240,12 @@ export default function SearchmetricsVsSealmetricsPage() {
         </div>
       </article>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
-          <h2 className="text-[1.75rem] font-semibold tracking-[-0.03em] text-v5-ink leading-[1.25] mb-4">
+          <h2 className="text-[1.75rem] font-semibold tracking-[-0.03em] text-ink leading-[1.25] mb-4">
             If it was analytics you were looking for
           </h2>
-          <p className="text-[1.05rem] leading-[1.8] text-v5-ink mb-8">
+          <p className="text-[1.05rem] leading-[1.8] text-ink mb-8">
             Most people who land on this page wanted an SEO platform, and
             Conductor is the honest answer for them. If you came looking for
             analytics that still reports the traffic your consent banner turns
@@ -254,18 +254,18 @@ export default function SearchmetricsVsSealmetricsPage() {
           <div data-md="skip" className="flex flex-col sm:flex-row sm:items-center gap-4">
             <Link
               href="/demo"
-              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-[15px] font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
             >
               Book a Demo
             </Link>
             <Link
               href="/pricing"
-              className="text-[0.95rem] text-v5-ink no-underline border-b border-v5-line-light-2 pb-0.5 hover:text-v5-ink transition-colors w-fit"
+              className="text-[0.95rem] text-ink no-underline border-b border-line-light-2 pb-0.5 hover:text-ink transition-colors w-fit"
             >
               See pricing — from €499/mo
             </Link>
           </div>
-          <p className="text-[0.9rem] leading-[1.7] text-v5-muted-light mt-6">
+          <p className="text-[0.9rem] leading-[1.7] text-muted-light mt-6">
             Not sure yet? Start with{" "}
             <Link href="/complete-data" className="underline">
               what complete data means

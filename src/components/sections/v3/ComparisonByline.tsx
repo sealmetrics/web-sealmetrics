@@ -35,13 +35,13 @@ export function ComparisonByline({
     { year: "numeric", month: "long", day: "numeric" }
   );
   return (
-    <p className="font-v5-mono text-[12px] uppercase tracking-[0.06em] text-v5-muted-light mt-5 mb-0 text-center">
+    <p className="font-mono text-[12px] uppercase tracking-[0.06em] text-muted-light mt-5 mb-0 text-center">
       {t.updated} <time dateTime={dateModified}>{formatted}</time>
       {" · "}
       {t.by}{" "}
       <Link
         href={authorHref}
-        className="text-v5-ink no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink transition-colors"
+        className="text-ink no-underline border-b border-line-light-2 pb-px hover:border-ink transition-colors"
         rel="author"
       >
         Rafa Jiménez

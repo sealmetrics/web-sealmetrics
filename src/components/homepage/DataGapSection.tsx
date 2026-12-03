@@ -48,7 +48,7 @@ function DataGap({ answers }: { answers: QuizAnswers }) {
             className="flex items-center justify-center text-[0.75rem] font-mono"
             style={{
               width: `${invisiblePct}%`,
-              backgroundColor: "var(--color-v5-negative-light)",
+              backgroundColor: "var(--color-negative-light)",
               color: "white",
             }}
           >
@@ -71,7 +71,7 @@ function DataGap({ answers }: { answers: QuizAnswers }) {
           className="border border-warm-100 rounded-[4px] p-5"
           style={{ backgroundColor: "rgba(200,90,84,0.05)" }}
         >
-          <p className="font-mono text-[1.5rem] text-v5-negative-light">
+          <p className="font-mono text-[1.5rem] text-negative-light">
             {formatNumber(invisible)}
           </p>
           <p className="text-[0.8rem] text-text-secondary mt-1">
@@ -125,7 +125,7 @@ function AdSpendImpact({ answers }: { answers: QuizAnswers }) {
         underperforming because their conversions are invisible.
       </p>
 
-      <div className="bg-v5-paper border border-warm-100 rounded-[4px] p-5">
+      <div className="bg-paper border border-warm-100 rounded-[4px] p-5">
         <p className="text-[0.85rem] text-text-body leading-relaxed">
           <span className="font-medium text-text-primary">
             The opportunity cost:
@@ -143,7 +143,7 @@ export function DataGapSection({ answers }: DataGapSectionProps) {
   const showAdSpend = shouldShowAdSpend(answers);
 
   return (
-    <section className="py-16 bg-v5-paper-white border-t border-warm-100">
+    <section className="py-16 bg-paper-white border-t border-warm-100">
       <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <DataGap answers={answers} />
         {showAdSpend && <AdSpendImpact answers={answers} />}

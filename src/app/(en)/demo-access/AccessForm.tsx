@@ -384,7 +384,7 @@ export function AccessForm() {
       <LeadTurnstile onToken={setTurnstileToken} resetKey={turnstileResetKey} />
 
       {errorMsg && (
-        <p className="text-[13px] text-v5-negative-light leading-[1.5]" role="alert">
+        <p className="text-[13px] text-negative-light leading-[1.5]" role="alert">
           {errorMsg}
         </p>
       )}
@@ -392,7 +392,7 @@ export function AccessForm() {
       <button
         type="submit"
         disabled={submitting || !turnstileToken}
-        className="w-full py-3.5 text-[15px] font-semibold text-black bg-v5-acid rounded-v5-pill shadow-v5-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+        className="w-full py-3.5 text-[15px] font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {submitting ? "Sending…" : "Send Me Demo Credentials →"}
       </button>

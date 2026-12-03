@@ -101,26 +101,26 @@ export default function VsGA4PageEs() {
         ledeEs="Lo que CMOs y CTOs realmente preguntan antes de reemplazar (o complementar) GA4."
       />
       {/* Migración — Palladium Hotel Group cambió desde un stack GA */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[860px] mx-auto px-5 sm:px-8">
-          <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
+          <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
             Cambiaron desde un stack Google Analytics
           </span>
-          <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-v5-ink mt-3 mb-6 leading-[1.15]">
+          <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-ink mt-3 mb-6 leading-[1.15]">
             Cómo Palladium Hotel Group recuperó <em className="italic-accent">el 40% de tráfico sin atribuir</em>.
           </h2>
           <blockquote
             className="border-l-[3px] pl-6 py-1 italic"
-            style={{ borderColor: "var(--color-v5-quote)", color: "var(--color-v5-ink)" }}
+            style={{ borderColor: "var(--color-quote)", color: "var(--color-ink)" }}
           >
             <p className="text-[20px] leading-[1.45] tracking-[-0.01em] font-medium">
               &ldquo;Los datos que da Sealmetrics son agnósticos, no están sesgados y son neutrales. No hay caja negra.&rdquo;
             </p>
-            <cite className="block mt-4 not-italic font-v5-mono text-[11px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold">
+            <cite className="block mt-4 not-italic font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
               Toni Andújar · Director Digital y Venta Directa · Palladium Hotel Group
             </cite>
           </blockquote>
-          <p className="mt-6 text-[15.5px] leading-[1.65] text-v5-ink">
+          <p className="mt-6 text-[15.5px] leading-[1.65] text-ink">
             Palladium corrió Sealmetrics junto a su stack GA. La auditoría reveló un
             40% del tráfico entrante sin atribución de source/medium, un 35% de las
             reservas sin asignar a canal en GA4, y una mejora del +165% en
@@ -130,7 +130,7 @@ export default function VsGA4PageEs() {
           </p>
           <Link
             href="/es/case-studies/palladium-hotel-group"
-            className="inline-flex items-center gap-2 mt-6 text-v5-ink font-semibold no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink"
+            className="inline-flex items-center gap-2 mt-6 text-ink font-semibold no-underline border-b border-line-light-2 pb-px hover:border-ink"
           >
             Lee el caso completo de Palladium →
           </Link>
@@ -150,7 +150,7 @@ export default function VsGA4PageEs() {
         competitor="Google Analytics 4"
         dateModified={VS_GA4_DATE_MODIFIED}
       />
-      <section className="bg-v5-paper-white border-t border-v5-line-light py-12">
+      <section className="bg-paper-white border-t border-line-light py-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <QuickAnswer label="Respuesta rápida">
             <p>

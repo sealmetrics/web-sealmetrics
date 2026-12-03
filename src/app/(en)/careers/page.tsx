@@ -112,7 +112,7 @@ export default function CareersPage() {
       <JsonLd data={faqPageSchema(FAQ, "/careers")} />
 
       {/* Hero */}
-      <section className="bg-v5-paper-white pt-24 md:pt-28 pb-16">
+      <section className="bg-paper-white pt-24 md:pt-28 pb-16">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Work with us
@@ -132,7 +132,7 @@ export default function CareersPage() {
           <div className="mt-9">
             <a
               href="#apply"
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-v5-pill shadow-v5-acid text-[15px] font-semibold text-black bg-v5-acid no-underline hover:-translate-y-px transition"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-pill shadow-acid text-[15px] font-semibold text-black bg-acid no-underline hover:-translate-y-px transition"
             >
               Apply With Public Links →
             </a>
@@ -149,7 +149,7 @@ export default function CareersPage() {
           <h2 className="h-section mt-5" style={{ maxWidth: "24ch" }}>
             The standard hiring funnel collects data <em>it never needed.</em>
           </h2>
-          <div className="mt-8 space-y-6 text-[17px] leading-[1.7] text-v5-ink">
+          <div className="mt-8 space-y-6 text-[17px] leading-[1.7] text-ink">
             <p>
               A typical application asks for a PDF with your address, your
               photo, your full employment history — then stores it in an ATS
@@ -182,7 +182,7 @@ export default function CareersPage() {
       </section>
 
       {/* Teams */}
-      <section className="bg-v5-paper-white border-t border-warm-100 py-24">
+      <section className="bg-paper-white border-t border-warm-100 py-24">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             The teams
@@ -241,7 +241,7 @@ export default function CareersPage() {
       </section>
 
       {/* Apply */}
-      <section id="apply" className="bg-v5-paper-white border-t border-warm-100 py-24">
+      <section id="apply" className="bg-paper-white border-t border-warm-100 py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-14 lg:gap-20 items-start">
             <div>
