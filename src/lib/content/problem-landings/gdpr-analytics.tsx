@@ -101,7 +101,7 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
         and the{" "}
         <a className={link} href={DSK_SITE} target="_blank" rel="noopener noreferrer">DSK</a>{" "}
         set their own conditions. The field list is public in{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>,
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>,
         and the legal reasoning across the EU is set out under{" "}
         <Link className={link} href="/consentless-analytics/">consentless analytics</Link>, the{" "}
         <Link className={link} href="/glossary/eprivacy-directive/">ePrivacy Directive</Link> and{" "}
@@ -298,7 +298,7 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
         y la{" "}
         <a className={link} href={DSK_SITE} target="_blank" rel="noopener noreferrer">DSK</a>{" "}
         las suyas. La lista de campos es pública en{" "}
-        <a className={link} href={WHAT_WE_TRACK} target="_blank" rel="noopener noreferrer">what we track</a>{" "}
+        <a className={link} href={WHAT_WE_TRACK}>what we track</a>{" "}
         (en inglés), y el razonamiento jurídico para toda la UE está en{" "}
         <Link className={link} href="/es/consentless-analytics/">analítica sin consentimiento</Link> y en la entrada del glosario sobre{" "}
         <Link className={link} href="/es/glossary/gdpr-analytics-compliance/">cumplimiento del RGPD en analítica</Link>.

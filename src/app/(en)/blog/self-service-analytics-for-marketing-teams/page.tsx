@@ -553,8 +553,6 @@ export default function Page() {
               customer figures from sealmetrics.com, the tool inventory and authentication model from{" "}
               <a
                 href="/docs/"
-                target="_blank"
-                rel="noopener noreferrer"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 sealmetrics.com/docs

@@ -46,7 +46,6 @@ function DocCard({
   altHref,
   altLabel,
   version,
-  external,
 }: {
   title: string;
   desc: string;
@@ -54,7 +53,6 @@ function DocCard({
   altHref?: string;
   altLabel?: string;
   version?: string;
-  external?: boolean;
 }) {
   return (
     <div className="border border-warm-100 rounded-md p-5 flex flex-col gap-1.5">
@@ -62,7 +60,6 @@ function DocCard({
         <a
           href={href}
           className="text-[0.98rem] font-semibold text-text-primary underline"
-          {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
         >
           {title}
         </a>
@@ -151,7 +148,6 @@ export default function TrustPage() {
                 href="/docs/compliance/"
                 altHref="/docs/security-privacy/"
                 altLabel="Security &amp; privacy section on sealmetrics.com/docs"
-                external
               />
             </div>
 
