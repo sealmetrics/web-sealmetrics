@@ -106,7 +106,7 @@ Sealmetrics uses a sophisticated approach combining:
 
 ### Key Technical Advantages
 
-**Zero IP Storage**: Unlike Plausible (which hashes IPs) or Matomo (which stores hashed IPs), Sealmetrics doesn't store IP addresses at all. This provides additional privacy benefits and simplifies GDPR compliance.
+**Zero IP Storage**: Unlike tools that hash and keep IPs, Sealmetrics doesn't store IP addresses: to filter bots we check the IP in flight against a public list of automated-traffic IPs, and don't keep it. This provides additional privacy benefits and simplifies GDPR compliance.
 
 **No Consent Required**: nothing is written to the visitor's device, and no data that identifies anyone is stored — the session identifier rotates daily and, once rotated, not even Sealmetrics can reconstruct it. The tracker does read standard browser properties to compute a session identifier (re-keyed daily on the server and never stored as sent), which engages the ePrivacy Directive's Article 5(3); see [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/) for how the audience-measurement exemption criteria apply. In our self-assessment that removes the banner for Sealmetrics' own analytics (in Germany an open question: the DSK does not extend §25(2) TDDDG to audience measurement, and reading device properties via JavaScript may count as "access" under §25(1) — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/)) and captures data from visitors who reject or ignore the banner too.
 
@@ -124,7 +124,7 @@ Different cookieless analytics platforms use different technical methods:
 | Persistent Cookies | ❌ No | ❌ No | ⚠️ Optional | ❌ No |
 | Requires Consent | ❌ No | ❌ No | ✅ Yes | ❌ No (self-assessed) |
 | IP Storage | ❌ No | ❌ No | ✅ Yes | ❌ **No** |
-| GDPR Compliant | ✅ Yes | ✅ Yes | ❌ No | ✅ **Designed for it (self-assessed)** |
+| Designed to comply with the GDPR | ✅ Yes | ✅ Yes | ❌ No | ✅ **Designed for it (self-assessed)** |
 | Cost | $ | $$$ | $$ | **$** |
 
 ## Cookieless vs Cookie-Based Analytics: Complete Comparison
@@ -140,7 +140,7 @@ Different cookieless analytics platforms use different technical methods:
 | **Price** | Standard properties free; Analytics 360 paid | **First 1M events free**, then from €499/month billed annually ([pricing](/docs/billing/)) |
 | **Captures visitors who ignore the banner** | ❌ No | ✅ **Yes** |
 
-For Plausible, Matomo, Piwik PRO, Fathom and Simple Analytics, see the [comparisons](/docs/compare/): every claim about another vendor there links to its public source.
+For side-by-side comparisons with other analytics vendors, see the [comparisons](/docs/compare/): every claim about another vendor there links to its public source.
 
 ## Why GDPR Compliance Matters More Than You Think
 
@@ -166,7 +166,7 @@ Cookieless analytics platforms like Sealmetrics solve this by:
 - Storing nothing on the device and only short-lived pseudonymised data, processed under legitimate interest (GDPR Art. 6(1)(f)), with aggregated reports
 - Eliminating the need for complex consent mechanisms
 
-For a German e-commerce site, the choice between Google Analytics and Sealmetrics isn't just about data accuracy—it's also about legal risk. Germany is also where the consent question for Sealmetrics itself is still open: the DSK does not extend §25(2) TDDDG to audience measurement, and the tracker reads device properties via JavaScript, which may count as "access" under §25(1) — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/).
+For a German eCommerce site, the choice between Google Analytics and Sealmetrics isn't just about data accuracy—it's also about legal risk. Germany is also where the consent question for Sealmetrics itself is still open: the DSK does not extend §25(2) TDDDG to audience measurement, and the tracker reads device properties via JavaScript, which may count as "access" under §25(1) — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/).
 
 ## How to Implement Cookieless Analytics
 

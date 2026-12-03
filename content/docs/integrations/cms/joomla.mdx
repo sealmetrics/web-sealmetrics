@@ -58,9 +58,9 @@ Privacy-first, cookieless analytics for Joomla 4.x and 5.x.
 | Registration | `register` |
 | User profile | `account` |
 
-## E-commerce Support
+## eCommerce Support
 
-Works with popular Joomla e-commerce extensions:
+Works with popular Joomla eCommerce extensions:
 
 ### VirtueMart
 
@@ -124,14 +124,14 @@ Add custom tracking in your template:
 })();
 ```
 
-## E-commerce Conversions
+## eCommerce Conversions
 
 For purchase tracking with VirtueMart/HikaShop, add to your order confirmation template:
 
 ```php
 <?php
 // In order confirmation template
-$order_total = $order->getTotal(); // Adjust based on your e-commerce
+$order_total = $order->getTotal(); // Adjust based on your eCommerce
 $currency = 'EUR';
 ?>
 <script>
