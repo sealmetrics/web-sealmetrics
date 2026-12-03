@@ -60,7 +60,7 @@ Keys are 64 characters long and contain only alphanumeric characters after the p
 
 ### POST /auth/register
 
-Public endpoint for self-service signup. Creates a new user account and sends a verification email. No session is created until the email is verified — verifying it logs the user in. The user then creates an organization, which starts on the [free tier](/docs/billing/faq/#is-there-a-free-plan) (1,000,000 events total, not reset monthly); no plan selection or Stripe checkout is required to sign up.
+Public endpoint for self-service signup. Creates a new user account and sends a verification email. No session is created until the email is verified — verifying it logs the user in. The user then creates an organization, which starts on the [free tier](/docs/billing/faq/#is-there-a-free-tier) (1,000,000 events total, not reset monthly); no plan selection or Stripe checkout is required to sign up.
 
 ```bash
 curl -X POST "https://my.sealmetrics.com/api/v1/auth/register" \

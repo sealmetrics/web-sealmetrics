@@ -444,19 +444,6 @@ if (!$order->isTracked()) {
 }
 ```
 
-### Client-Side Check
-
-Use localStorage for simple deduplication:
-
-```javascript
-// Use your order ID only as a local deduplication key — do not send it in the payload
-var orderId = 'ORD-12345';
-if (!localStorage.getItem('tracked_' + orderId)) {
-  sealmetrics.conv('purchase', 149.99);
-  localStorage.setItem('tracked_' + orderId, 'true');
-}
-```
-
 ---
 
 ## Testing
