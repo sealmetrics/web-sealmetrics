@@ -81,7 +81,7 @@ export function RedirectStub({ to, label }: { to: string; label?: string }) {
           </p>
           <Link
             href={to}
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-ink text-white rounded-md text-[15px] font-semibold no-underline hover:bg-brand transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-3.5 bg-ink text-white text-[15px] font-semibold no-underline hover:bg-brand transition-colors"
           >
             Continue to {shown} →
           </Link>

@@ -29,9 +29,9 @@ function cx(...parts: Array<string | false | null | undefined>) {
 }
 
 /**
- * Wraps the whole body of a migrated page. Its marker switches the page from
- * the Signal rules to the v5 rules: globals.css turns the Signal compatibility
- * layer off inside it, and scripts/audit-signal-design.mjs applies the v5 checks.
+ * Wraps the whole body of every page. `.v5-scope` is what the shared-class
+ * rules in globals.css hang from, and the marker is what
+ * scripts/audit-signal-design.mjs uses to apply the v5 checks.
  * Exactly one per page, as the first child of the page component.
  */
 export function V5Page({ children, className }: { children: ReactNode; className?: string }) {

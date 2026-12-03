@@ -235,157 +235,16 @@ body {
 
 /* ============================================
    TYPOGRAPHY
+   The look of these shared classes is set in "V5 · SHARED CLASSES" below;
+   only the default ink colour lives here, at its original specificity.
    ============================================ */
 
-.h-display {
-  font-family: var(--font-sans);
-  font-size: clamp(56px, 7.2vw, 112px);
-  font-weight: 790;
-  line-height: 0.86;
-  letter-spacing: -0.072em;
-  color: var(--color-ink);
-  max-width: 20ch;
-}
-
-.h-section {
-  font-family: var(--font-sans);
-  font-size: clamp(46px, 6vw, 92px);
-  font-weight: 790;
-  line-height: 0.9;
-  letter-spacing: -0.065em;
-  color: var(--color-ink);
-  max-width: 18ch;
-}
-
-/* Signal outlined headline emphasis.
- *
- * The stroke follows the heading's own colour instead of being hard-coded to
- * ink, and the fill is cleared with -webkit-text-fill-color rather than by
- * setting `color: transparent`. That distinction is the whole fix: `color`
- * stays inherited, so `currentColor` in the stroke resolves to whatever the
- * heading is painted in, and the outline is correct on any background without
- * anyone remembering to add a class.
- *
- * Before this, the stroke was ink and only a `.section-dark` ancestor switched
- * it to paper-white. A dark panel that is dark by its own `bg-ink` class —
- * every v3 final-CTA block — got an ink stroke on an ink background: the
- * emphasised words rendered invisible. "Talk directly to <em>the founder.</em>"
- * shipped as "Talk directly to". 62 elements site-wide. Found by
- * scripts/audit-contrast.mjs. */
-.h-display em,
-.h-section em {
-  /* `color` must be the heading's own colour, not the retired v3 amber some
-     pages still set inline: the stroke reads currentColor, so an amber fill
-     would paint an amber outline on paper (1.81:1) instead of an ink one. */
-  color: inherit;
-  -webkit-text-fill-color: transparent;
-  font-style: normal;
-  font-weight: inherit;
-  -webkit-text-stroke: 1.5px currentColor;
-}
-
-.h-display em::before,
-.h-section em::before {
-  content: none;
-}
-
-/* Plain italic emphasis (no highlight) — for body and pull quotes */
-/* Acid on paper measures 1.04:1 — CLAUDE.md already says never to use it as
- * text on a light background and to reach for --color-acid-ink there. Every
- * failing instance of this class was on paper, white or paper-white, so the
- * token swap is unconditional. */
-.italic-accent {
-  font-style: italic;
-  font-weight: 500;
-  color: var(--color-acid-ink);
-}
-
-/* Back-compat helpers used across existing pages (pre-v3).
-   Kept at weight 400 to preserve the editorial look they were built for.
-   New v3 pages should use .h-display / .h-section instead. */
-.headline-hero {
-  font-family: var(--font-sans);
-  font-size: clamp(2.75rem, 5vw, 4.5rem);
-  font-weight: 400;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  color: var(--color-ink);
-}
-
-.headline-section {
-  font-family: var(--font-sans);
-  font-size: clamp(2rem, 3.5vw, 3rem);
-  font-weight: 400;
-  line-height: 1.2;
-  letter-spacing: -0.015em;
-  color: var(--color-ink);
-}
-
+.h-display,
+.h-section,
+.headline-hero,
+.headline-section,
 .headline-sub {
-  font-family: var(--font-sans);
-  font-size: clamp(1.5rem, 2vw, 2rem);
-  font-weight: 400;
-  line-height: 1.3;
-  letter-spacing: -0.01em;
   color: var(--color-ink);
-}
-
-/* Dark section overrides */
-.section-dark .h-display,
-.section-dark .h-section,
-.section-dark .headline-hero,
-.section-dark .headline-section,
-.section-dark .headline-sub {
-  color: var(--color-dark-text);
-}
-
-/* Kept only to clear the fill for stylesheets that set `color` on the em
- * directly. The stroke colour no longer needs an override — it follows
- * currentColor, which .section-dark already sets. */
-.section-dark .h-display em,
-.section-dark .h-section em {
-  -webkit-text-fill-color: transparent;
-}
-
-.section-dark .h-display em::before,
-.section-dark .h-section em::before {
-  background: transparent;
-}
-
-/* ============================================
-   EYEBROW · mono accent label
-   ============================================ */
-
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0;
-  padding: 0.5rem 0.65rem;
-  background: var(--color-ink);
-  font-family: var(--font-mono);
-  font-size: 0.625rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--color-acid);
-}
-
-.eyebrow::before {
-  content: none;
-}
-
-/* ============================================
-   SECTION TRANSITIONS
-   ============================================ */
-
-.transition-to-dark {
-  height: 120px;
-  background: linear-gradient(to bottom, var(--color-warm-white), var(--color-dark-bg));
-}
-
-.transition-to-light {
-  height: 120px;
-  background: linear-gradient(to bottom, var(--color-dark-bg), var(--color-white));
 }
 
 /* ============================================
@@ -410,22 +269,6 @@ body {
   background-attachment: local, local, scroll, scroll;
 }
 
-/* ============================================
-   TEXT ROTATION ANIMATION
-   ============================================ */
-
-@keyframes text-rotate {
-  0%, 15% { transform: translateY(0); }
-  20%, 35% { transform: translateY(-20%); }
-  40%, 55% { transform: translateY(-40%); }
-  60%, 75% { transform: translateY(-60%); }
-  80%, 95% { transform: translateY(-80%); }
-}
-
-.animate-text-rotate {
-  animation: text-rotate 10s ease-in-out infinite;
-}
-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.001ms !important;
@@ -436,143 +279,11 @@ body {
 }
 
 /* ============================================
-   SIGNAL V4 · SITE-WIDE COMPATIBILITY LAYER
-   Keeps every existing React page structured while the shared visual system
-   replaces retired v3 rounding, soft shadows and italic highlights.
-   Redesign: every rule is scoped to pages WITHOUT a .v5-scope wrapper
-   (<V5Page>), so a migrated page escapes square corners, hard shadows and
-   the forced colours, while pages still waiting for their phase look exactly
-   as before. :has() is supported by every browser the site targets.
-   ============================================ */
-
-#main-content:not(:has(.v5-scope)) {
-  background: var(--color-paper);
-  color: var(--color-signal-ink);
-}
-
-#main-content:not(:has(.v5-scope)) *,
-#main-content:not(:has(.v5-scope)) *::before,
-#main-content:not(:has(.v5-scope)) *::after {
-  border-radius: 0 !important;
-}
-
-#main-content:not(:has(.v5-scope)) :is(.headline-hero, .headline-section, .headline-sub) {
-  font-family: var(--font-sans);
-  font-weight: 790;
-  letter-spacing: -0.06em;
-}
-
-#main-content:not(:has(.v5-scope)) .headline-hero {
-  font-size: clamp(52px, 7vw, 104px);
-  line-height: 0.88;
-}
-
-#main-content:not(:has(.v5-scope)) .headline-section {
-  font-size: clamp(42px, 5.5vw, 82px);
-  line-height: 0.92;
-}
-
-/* Same fix, for the pages that have not been migrated to the Signal classes.
- * `color` must NOT be forced to transparent here: currentColor is what carries
- * the stroke colour onto a dark panel. */
-#main-content:not(:has(.v5-scope)) > :not([class*="sig-"]) :is(h1, h2) em {
-  /* !important because the v3 pages set the retired amber inline. The colour
-     has to land on `inherit` rather than `transparent`: the stroke follows
-     currentColor, and transparent would erase the outline entirely. */
-  color: inherit !important;
-  font-style: normal !important;
-  font-weight: inherit !important;
-  -webkit-text-fill-color: transparent !important;
-  -webkit-text-stroke: 1.5px currentColor;
-  background: transparent !important;
-}
-
-#main-content:not(:has(.v5-scope)) > :not([class*="sig-"]) :is(h1, h2) em::before {
-  content: none !important;
-}
-
-/* Redundant now that the stroke is currentColor, but harmless and explicit:
- * a .section-dark ancestor that does not itself set a text colour still gets
- * a paper-white outline. */
-#main-content:not(:has(.v5-scope)) > :not([class*="sig-"]).section-dark :is(h1, h2) em,
-#main-content:not(:has(.v5-scope)) > :not([class*="sig-"]) .section-dark :is(h1, h2) em {
-  -webkit-text-stroke-color: var(--color-paper-white);
-}
-
-#main-content:not(:has(.v5-scope)) :is(a, button):is(.bg-acid, .bg-brand) {
-  border: 1px solid var(--color-signal-ink) !important;
-  color: var(--color-signal-ink) !important;
-  box-shadow: none;
-  transition: box-shadow 140ms ease, transform 140ms ease;
-}
-
-#main-content:not(:has(.v5-scope)) :is(a, button):is(.bg-acid, .bg-brand):hover {
-  box-shadow: var(--shadow-hard);
-  transform: translate(-2px, -2px);
-}
-
-/* `.text-brand` is forced to ink on light and acid on dark. "Dark" was
- * detected only by a `.section-dark` ancestor, so a panel that is dark by its
- * `bg-ink` utility — the terminal blocks in the blog — got ink on ink and the
- * text vanished. Same root cause as the outlined-<em> bug above: a class
- * standing in for the background it cannot see. Excluding the ink utilities
- * covers the panels that exist and the ones added later. */
-#main-content:not(:has(.v5-scope)) .text-brand:not(.section-dark *):not(.bg-ink *):not(.bg-signal-ink *) {
-  color: var(--color-signal-ink) !important;
-}
-
-#main-content:not(:has(.v5-scope)) .section-dark .text-brand,
-#main-content:not(:has(.v5-scope)) .bg-ink .text-brand,
-#main-content:not(:has(.v5-scope)) .bg-signal-ink .text-brand,
-#main-content:not(:has(.v5-scope)) .text-brand-soft {
-  color: var(--color-acid) !important;
-}
-
-#main-content:not(:has(.v5-scope)) :is(table, th, td) {
-  border-color: var(--color-hairline);
-}
-
-#main-content:not(:has(.v5-scope)) blockquote {
-  border-radius: 0 !important;
-}
-
-#main-content:not(:has(.v5-scope)) blockquote:not([class*="border-l"]) {
-  padding-left: 1.5rem;
-  border-left: 3px solid var(--color-quote);
-}
-
-#main-content:not(:has(.v5-scope)) :is(ul.list-disc, ul:not([class])) {
-  padding-left: 0;
-  list-style: none;
-}
-
-#main-content:not(:has(.v5-scope)) :is(ul.list-disc, ul:not([class])) > li {
-  position: relative;
-  padding-left: 1.35rem;
-}
-
-#main-content:not(:has(.v5-scope)) :is(ul.list-disc, ul:not([class])) > li::before {
-  position: absolute;
-  left: 0;
-  content: "—";
-  font-weight: 700;
-}
-
-#main-content:not(:has(.v5-scope)) [class*="shadow-"]:not(.shadow-hard):not(.shadow-slab) {
-  box-shadow: 3px 3px 0 var(--color-signal-ink) !important;
-}
-
-#main-content:not(:has(.v5-scope)) .section-dark [class*="shadow-"]:not(.shadow-hard):not(.shadow-slab) {
-  box-shadow: 3px 3px 0 var(--color-acid) !important;
-}
-
-/* ============================================
-   V5 · LEGACY-CLASS BRIDGE (redesign, orchestrator-owned)
-   Inside <V5Page> (.v5-scope) the Signal compatibility layer is off. These
-   rules give the legacy global classes that hundreds of page bodies still use
-   the v5 look, so a page migrates by wrapping it in <V5Page> and fixing what
-   is page-specific, instead of rewriting every class by hand. Removed at
-   launch together with the classes themselves.
+   V5 · SHARED CLASSES
+   The v5 look of the global classes that page bodies use (h-display,
+   h-section, headline-*, eyebrow, italic-accent, text-brand, section-dark,
+   acid buttons, lists, quotes, tables). Scoped to .v5-scope (<V5Page>),
+   which wraps every page body.
    "Dark" = inside a dark ground, whichever way the page painted it.
    ============================================ */
 
@@ -683,15 +394,4 @@ body {
 
 .v5-scope :is(table, th, td) {
   border-color: var(--color-v5-line-light-2);
-}
-
-.transition-to-dark,
-.transition-to-light {
-  height: 1px;
-  background: var(--color-hairline);
-}
-
-@media (max-width: 640px) {
-  .h-display { font-size: clamp(46px, 14vw, 68px); }
-  .h-section { font-size: clamp(40px, 12vw, 60px); }
 }
