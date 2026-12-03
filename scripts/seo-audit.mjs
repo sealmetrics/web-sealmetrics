@@ -488,8 +488,18 @@ const BANNED_CLAIM = /full[- ]funnel\s+(?:\w+\s+){0,2}(?:attribution|journey|jou
 // (b) Project vocabulary. Visible copy only, so URL slugs, form values and
 //     object keys — all of which legitimately read "ecommerce" — are out of
 //     scope by construction. Quoted material is exempt: a regulator that
-//     writes "e-commerce" must be quoted as written.
+//     writes "e-commerce" must be quoted as written. Code is exempt for the
+//     same reason as object keys: a GA4 dataLayer key is `ecommerce` and a
+//     sample JSON value is what the API returns, so <pre> and <code> are
+//     removed before the check (added 3 Dec 2026 for the docs code samples).
 const NONSTANDARD_SPELLING = /\b(?:[Ee]-commerce|[Ee]commerce|E-Commerce)\b/;
+const withoutCode = (html) =>
+  decode(
+    html
+      .replace(/<head\b[\s\S]*?<\/head>/gi, " ")
+      .replace(/<(script|style|pre|code)\b[\s\S]*?<\/\1>/gi, " ")
+      .replace(/<[^>]+>/g, " ")
+  ).replace(/\s+/g, " ");
 
 for (const p of pages) {
   const quoted = [...p.html.matchAll(/<(blockquote|q)\b[\s\S]*?<\/\1>/gi)]
@@ -505,12 +515,13 @@ for (const p of pages) {
     );
   }
 
-  const spelling = p.visibleText.match(NONSTANDARD_SPELLING);
+  const spelling = p.visibleText.match(NONSTANDARD_SPELLING) ? withoutCode(p.html).match(NONSTANDARD_SPELLING) : null;
   if (spelling && !inQuote(spelling[0])) {
-    const at = p.visibleText.indexOf(spelling[0]);
+    const prose = withoutCode(p.html);
+    const at = prose.indexOf(spelling[0]);
     fail(
       "nonstandard-spelling",
-      `${p.route}: "${spelling[0]}" should be "eCommerce" — …${p.visibleText
+      `${p.route}: "${spelling[0]}" should be "eCommerce" — …${prose
         .slice(Math.max(0, at - 40), at + 40)
         .trim()}…`
     );
