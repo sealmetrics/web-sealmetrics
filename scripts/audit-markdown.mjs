@@ -21,7 +21,10 @@ for (const route of routes) {
   }
   const content = readFileSync(file, "utf8");
   if (!content.startsWith("---\n")) failures.push(`${route}: missing frontmatter`);
-  if ((content.match(/^# /gm) || []).length !== 1) failures.push(`${route}: expected exactly one H1`);
+  // Outside code fences: a `# comment` line in a bash or Python sample (the
+  // docs API reference has dozens) is code, not a heading.
+  const outsideFences = content.replace(/```[\s\S]*?```/g, "");
+  if ((outsideFences.match(/^# /gm) || []).length !== 1) failures.push(`${route}: expected exactly one H1`);
   // Fenced and inline code first: the platform pages document the tracking
   // snippet, and `<script src="…">` inside a fence is the content, not leaked
   // markup. Until the generator learned to keep code blocks verbatim, those
@@ -31,7 +34,9 @@ for (const route of routes) {
   const prose = content
     .replace(/```[\s\S]*?```/g, "")
     .replace(/`[^`\n]*`/g, "");
-  if (/<script\b|<style\b|<!--|javascript:/i.test(prose)) failures.push(`${route}: unsafe HTML/script residue`);
+  // `javascript:` as a URL scheme, not the prose "add this JavaScript:" — a
+  // scheme is never followed by whitespace.
+  if (/<script\b|<style\b|<!--|(?<![A-Za-z])javascript:(?!\s)/i.test(prose)) failures.push(`${route}: unsafe HTML/script residue`);
   const expected = `canonical_url: "https://sealmetrics.com${route}"`;
   if (!content.includes(expected)) failures.push(`${route}: canonical_url mismatch`);
 }

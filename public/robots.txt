@@ -13,6 +13,9 @@ Disallow: /es/demo/thank-you
 #   /path.md        Markdown twin of every indexable HTML page
 #                   (see /llms-md-index.txt for the full list)
 #   /llms-full.txt  hand-written reference digest of the whole product
+#   /docs-raw/      plain-text mirror of every docs page, read by the
+#                   Sealmetrics MCP server (listed in /docs/llms.txt)
+#   /docs/llms-full.txt  the text of every docs page in one file
 #
 # The site is a static export (on Vercel since Dec 2026; on GitHub Pages
 # before). There is no `Vary: Accept` content negotiation or X-Robots-Tag
@@ -39,6 +42,8 @@ Disallow: /demo/thank-you
 Disallow: /es/demo/thank-you
 Disallow: /*.md$
 Disallow: /llms-full.txt
+Disallow: /docs-raw/
+Disallow: /docs/llms-full.txt
 
 User-agent: Bingbot
 Allow: /
@@ -48,6 +53,8 @@ Disallow: /demo/thank-you
 Disallow: /es/demo/thank-you
 Disallow: /*.md$
 Disallow: /llms-full.txt
+Disallow: /docs-raw/
+Disallow: /docs/llms-full.txt
 
 User-agent: DuckDuckBot
 Allow: /
@@ -57,6 +64,8 @@ Disallow: /demo/thank-you
 Disallow: /es/demo/thank-you
 Disallow: /*.md$
 Disallow: /llms-full.txt
+Disallow: /docs-raw/
+Disallow: /docs/llms-full.txt
 
 User-agent: YandexBot
 Allow: /
@@ -66,6 +75,8 @@ Disallow: /demo/thank-you
 Disallow: /es/demo/thank-you
 Disallow: /*.md$
 Disallow: /llms-full.txt
+Disallow: /docs-raw/
+Disallow: /docs/llms-full.txt
 
 # ============================================================
 # AI / LLM crawlers — allow full public content for citation

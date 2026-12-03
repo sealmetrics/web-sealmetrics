@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { blogPosts } from "@/lib/content/blog";
 import { publishedChapters } from "@/lib/content/open";
 import { EN_ROOT, ES_ROOT, sitemapRoutes } from "@/lib/seo/routes";
+import { indexableDocsPages } from "@/lib/docs/pages.mjs";
 
 export const dynamic = "force-static";
 
@@ -45,6 +46,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Expand dynamic [slug] routes. /open/[slug] is EN-only today.
   for (const c of publishedChapters) {
     enRoutes.push(`/open/${c.slug}`);
+  }
+  // /docs/[[...slug]] is expanded from content/docs (EN-only). Unlisted pages
+  // are noindex and stay out — src/lib/docs/pages.mjs.
+  for (const p of indexableDocsPages()) {
+    enRoutes.push(p.route);
   }
 
   const esSet = new Set(esRoutes);

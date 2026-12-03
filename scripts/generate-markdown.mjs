@@ -88,7 +88,10 @@ function textOf(html) {
  * skipped <aside> containing another <aside> still ends at the right place.
  */
 function stripSkipped(html) {
-  const marker = /<([a-z][a-z0-9]*)\b[^>]*\bdata-md="skip"[^>]*>/i;
+  // `data-pagefind-ignore` is the same decision made for the docs search: the
+  // code-block bar (language label + Copy button) and decorative arrows are
+  // not content there, and they are not content in a quoted passage either.
+  const marker = /<([a-z][a-z0-9]*)\b[^>]*\b(?:data-md="skip"|data-pagefind-ignore\b)[^>]*>/i;
   let out = html;
   for (let guard = 0; guard < 500; guard++) {
     const open = out.match(marker);
@@ -177,6 +180,10 @@ function toMarkdown(html, outerBlocks = null) {
   s = s.replace(/<noscript[\s\S]*?<\/noscript>/gi, "");
   s = s.replace(/<template[\s\S]*?<\/template>/gi, "");
   s = s.replace(/<form[\s\S]*?<\/form>/gi, "");
+  // A <dialog> is interface, never content: the docs search panel renders one
+  // in every page ("↑↓ to move · Enter to open"), and its hint text would
+  // otherwise open every docs twin.
+  s = s.replace(/<dialog\b[\s\S]*?<\/dialog>/gi, "");
   // The FAQ accordions (FaqAccordionV3, FaqV3, FaqV3Es) render
   // each question AND its answer inside the disclosure <button>, so the generic
   // strip below erased every Q&A from the twins — the answers carry the
@@ -191,6 +198,20 @@ function toMarkdown(html, outerBlocks = null) {
   s = s.replace(/<button[\s\S]*?<\/button>/gi, "");
   s = s.replace(/<nav\b[\s\S]*?<\/nav>/gi, "");
   s = s.replace(/<[^>]*aria-hidden="true"[^>]*>[\s\S]*?<\/[a-z]+>/gi, "");
+
+  // Stashed, not tokenised in place: the `inline()` pass near the end collapses
+  // runs of spaces, which silently destroyed the indentation of every code
+  // sample in every twin. A config snippet an agent copies has to survive
+  // verbatim. It runs before the chip and span passes below for the same
+  // reason: syntax-highlighted code (the docs) is one <span> per token, and a
+  // space after every </span> turned `add_action('x', …)` into
+  // `add_action ( 'x' , …)`.
+  s = s.replace(/<pre\b[^>]*>([\s\S]*?)<\/pre>/gi, (_, code) => {
+    const langMatch = code.match(/language-([a-z0-9]+)/i);
+    const body = decodeEntities(code.replace(/<[^>]+>/g, "")).replace(/^\n+|\n+$/g, "");
+    blocks.push(`\`\`\`${langMatch ? langMatch[1] : ""}\n${body}\n\`\`\``);
+    return `\n\n@@BLOCK${blocks.length - 1}@@\n\n`;
+  });
 
   // Restore the boundaries the markup implied but the text does not. Without
   // this, adjacent inline chips collapse into "July 24, 20265 min readBy…".
@@ -239,17 +260,6 @@ function toMarkdown(html, outerBlocks = null) {
       ].join("\n@@TABLE@@") +
       "\n\n"
     );
-  });
-
-  // Stashed, not tokenised in place: the `inline()` pass near the end collapses
-  // runs of spaces, which silently destroyed the indentation of every code
-  // sample in every twin. A config snippet an agent copies has to survive
-  // verbatim.
-  s = s.replace(/<pre\b[^>]*>([\s\S]*?)<\/pre>/gi, (_, code) => {
-    const langMatch = code.match(/language-([a-z0-9]+)/i);
-    const body = decodeEntities(code.replace(/<[^>]+>/g, "")).replace(/^\n+|\n+$/g, "");
-    blocks.push(`\`\`\`${langMatch ? langMatch[1] : ""}\n${body}\n\`\`\``);
-    return `\n\n@@BLOCK${blocks.length - 1}@@\n\n`;
   });
 
   s = s.replace(/<blockquote\b[^>]*>([\s\S]*?)<\/blockquote>/gi, (_, t) => {
@@ -436,6 +446,11 @@ function authorOf(html) {
 }
 
 function contentTypeFor(route) {
+  // Docs first, with the same types docs.sealmetrics.com used for its mirrors.
+  if (/^\/docs\/(?:lens\/)?api\//.test(route)) return "api-reference";
+  if (/^\/docs\/(?:implementation|integrations)\//.test(route)) return "implementation";
+  if (/^\/docs\/(?:security-privacy|compliance)\//.test(route)) return "trust-and-legal";
+  if (route.startsWith("/docs/")) return "documentation";
   if (route.startsWith("/blog")) return "blog";
   if (route.startsWith("/glossary")) return "glossary";
   if (route.startsWith("/vs") || route.startsWith("/alternatives")) return "comparison";
@@ -448,14 +463,15 @@ function contentTypeFor(route) {
 
 function ownerFor(type) {
   if (type === "trust-and-legal") return "legal";
-  if (type === "implementation") return "engineering";
+  if (type === "implementation" || type === "api-reference") return "engineering";
+  if (type === "documentation") return "docs";
   if (type === "blog" || type === "glossary") return "content";
   return "web";
 }
 
 function priorityFor(route, type) {
-  if (type === "trust-and-legal" || type === "implementation") return "critical";
-  if (["/", "/product/", "/pricing/", "/how-it-works/", "/security/"].includes(route)) return "critical";
+  if (type === "trust-and-legal" || type === "implementation" || type === "api-reference") return "critical";
+  if (["/", "/product/", "/pricing/", "/how-it-works/", "/security/", "/docs/", "/docs/intro/"].includes(route)) return "critical";
   return "useful";
 }
 
