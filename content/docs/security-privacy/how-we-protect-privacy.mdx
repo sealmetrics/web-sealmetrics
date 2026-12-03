@@ -16,7 +16,7 @@ In practice that means four things:
 
 ## What happens with data subject requests?
 
-Because visitor analytics data carries no identifier tied to a person (the session pseudonym changes daily and cannot be linked back to anyone), a visitor access or deletion request cannot be matched to any record — there is nothing tied to an individual to produce or erase. Account data (your dashboard users: name, email, billing) is a different category and data subject rights apply to it in full; see [Data Subject Rights (DSAR)](/docs/compliance/data-subject-rights/). A Data Processing Agreement is included and ready to sign at [sealmetrics.com/dpa](https://sealmetrics.com/dpa/).
+Visitor analytics data holds no persistent identifier: the session identifier is a pseudonym, kept in the per-hit log for 1 day and re-keyed with a daily salt; once rotated, not even Sealmetrics can reconstruct it. A visitor cannot supply that pseudonym and nothing else in the data points to them, so in practice a visitor access or deletion request cannot be matched to a stored record (GDPR Art. 11). Account data (your dashboard users: name, email, billing) is a different category and data subject rights apply to it in full; see [Data Subject Rights (DSAR)](/docs/compliance/data-subject-rights/). A Data Processing Agreement is included and ready to sign at [sealmetrics.com/dpa](https://sealmetrics.com/dpa/).
 
 Sealmetrics holds no third-party security certification such as ISO 27001 or SOC 2, and no supervisory authority certifies analytics tools. What exists is our own [compliance self-assessments](/docs/compliance/) against published criteria.
 
