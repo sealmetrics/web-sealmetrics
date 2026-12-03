@@ -52,7 +52,7 @@ export default function Page() {
         })}
       />
 
-      <section className="relative overflow-hidden bg-warm-white pt-28 md:pt-32 pb-12">
+      <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-12">
         <div className="max-w-[760px] mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5">Free measurement audit</span>
           <h1 className="h-display mt-5">

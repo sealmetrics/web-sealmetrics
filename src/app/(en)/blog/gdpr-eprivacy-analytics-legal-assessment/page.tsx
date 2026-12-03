@@ -112,7 +112,7 @@ const matrix = [
 ];
 
 const toneCell: Record<string, string> = {
-  warn: "text-red-alert",
+  warn: "text-negative-light",
   mid: "text-text-secondary",
   good: "text-text-primary",
   best: "text-brand",
@@ -152,7 +152,7 @@ const faqs = [
 ];
 
 const accentBar: Record<string, string> = {
-  amber: "before:bg-amber",
+  amber: "before:bg-warn",
   brand: "before:bg-brand",
   neutral: "before:bg-warm-200",
 };
@@ -177,7 +177,7 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Is Your Analytics GDPR-Compliant?", url: "/blog/gdpr-eprivacy-analytics-legal-assessment" }])} />
       <JsonLd data={faqPageSchema(faqs, "/blog/gdpr-eprivacy-analytics-legal-assessment")} />
 
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -214,7 +214,7 @@ export default function Page() {
 
             {/* ── The two laws ── */}
             <figure className="my-10 not-prose">
-              <div className="rounded-v5-lg border border-warm-100 bg-warm-white overflow-hidden">
+              <div className="rounded-card border border-warm-100 bg-paper-white overflow-hidden">
                 {lawSplit.map((layer, i) => (
                   <div
                     key={layer.n}
@@ -246,26 +246,26 @@ export default function Page() {
 
             {/* ── The two locks: dark slab ── */}
             <figure className="my-10 not-prose">
-              <div className="relative rounded-v5-lg bg-ink text-warm-50 overflow-hidden">
+              <div className="relative rounded-card bg-ink text-paper overflow-hidden">
                 <div
                   className="absolute inset-0 opacity-[0.30] pointer-events-none"
                   style={{ background: "radial-gradient(120% 90% at 85% 0%, rgba(45,139,109,0.5), transparent 60%)" }}
                 />
                 <div className="relative p-7 sm:p-9 space-y-6">
                   <div>
-                    <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-amber mb-2">Test 1 · the device</div>
+                    <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-warn mb-2">Test 1 · the device</div>
                     <p className="text-[0.98rem] leading-[1.65]">
                       Nothing is stored on the visitor&apos;s device — no cookies, no localStorage — and the session identifier is ephemeral and rotates daily. Measurement is limited to the site&apos;s own audience statistics, the condition of the audience-measurement exemption from ePrivacy Article 5(3), the consent trigger that applies to <em>all</em> storage and access, personal or not.
                     </p>
                   </div>
-                  <div className="border-t border-warm-50/15 pt-6">
+                  <div className="border-t border-paper/15 pt-6">
                     <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-brand mb-2">Test 2 · the data</div>
                     <p className="text-[0.98rem] leading-[1.65]">
                       No data that identifies anyone is kept — no IP retention, no persistent identifiers, and reports are always aggregated. The session identifier is a pseudonym that rotates daily, processed under legitimate interest (Art. 6(1)(f)); once rotated, not even we can reconstruct it.
                     </p>
                   </div>
-                  <div className="border-t border-warm-50/15 pt-6">
-                    <p className="text-[0.98rem] leading-[1.65] text-warm-50/90">
+                  <div className="border-t border-paper/15 pt-6">
+                    <p className="text-[0.98rem] leading-[1.65] text-paper/90">
                       Pass both and no consent banner is legally required for your analytics. Fail either and you are back to a banner — and the data loss that comes with it.
                     </p>
                   </div>

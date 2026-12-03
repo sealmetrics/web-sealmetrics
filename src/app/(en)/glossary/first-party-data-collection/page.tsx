@@ -44,14 +44,14 @@ export default function FirstPartyDataCollectionPage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "First-Party Data Collection" }]} />
       <JsonLd data={definedTermSchema({ name: "First-Party Data Collection", description: "Collecting analytics data through your own domain infrastructure.", url: "/glossary/first-party-data-collection", related: [{ name: "Cookieless Analytics", url: "/glossary/cookieless-analytics" }, { name: "Server-Side Tracking", url: "/glossary/server-side-tracking" }, { name: "Ad Blocker Impact on Analytics", url: "/glossary/ad-blocker-analytics-impact" }, { name: "Analytics Data Residency", url: "/glossary/analytics-data-residency" }, { name: "Intelligent Tracking Prevention (ITP)", url: "/glossary/intelligent-tracking-prevention" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "First-Party Data Collection", url: "/glossary/first-party-data-collection" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">First-Party Data Collection</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               Collecting analytics data through your own domain infrastructure rather than third-party servers. First-party requests are far less likely to be blocked by ad blockers and are not subject to third-party cookie restrictions.
             </p>

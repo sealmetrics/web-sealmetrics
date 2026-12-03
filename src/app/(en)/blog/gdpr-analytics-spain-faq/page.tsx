@@ -97,7 +97,7 @@ export default function GdprAnalyticsSpainFaqPage() {
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "GDPR Analytics in Spain: FAQ", url: "/blog/gdpr-analytics-spain-faq" }])} />
       <JsonLd data={faqPageSchema(faqs, "/blog/gdpr-analytics-spain-faq")} />
 
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">

@@ -1,20 +1,20 @@
-/* /pricing — v5. Tokens come from globals.css (--color-v5-*, --radius-v5*, --shadow-v5-*).
+/* /pricing — v5. Tokens come from globals.css (--color-*, --radius-*, --shadow-*).
    Grounds alternate: night hero → paper plans → night-2 included → paper traffic →
    paper-white comparison → night-2 policy → paper FAQ → night closing CTA. */
 .sig-pricing-page {
-  --ink: var(--color-v5-ink);
-  --acid: var(--color-v5-acid);
-  --acid-ink: var(--color-v5-acid-ink);
-  --paper: var(--color-v5-paper);
-  --white: var(--color-v5-paper-white);
-  --muted: var(--color-v5-muted-light);
-  --rule: var(--color-v5-line-light-2);
-  --px: max(16px, calc((100vw - var(--container-v5)) / 2));
+  --ink: var(--color-ink);
+  --acid: var(--color-acid);
+  --acid-ink: var(--color-acid-ink);
+  --paper: var(--color-paper);
+  --white: var(--color-paper-white);
+  --muted: var(--color-muted-light);
+  --rule: var(--color-line-light-2);
+  --px: max(16px, calc((100vw - var(--container-page)) / 2));
   overflow-x: clip;
   padding-top: 76px;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--ink);
-  font-family: var(--font-v5-sans);
+  font-family: var(--font-sans);
 }
 .sig-pricing-page *, .sig-pricing-page *::before, .sig-pricing-page *::after { box-sizing: border-box; }
 .sig-pricing-page h1, .sig-pricing-page h2, .sig-pricing-page h3, .sig-pricing-page p { margin: 0; }
@@ -22,139 +22,139 @@
 .sig-pricing-hero, .sig-pricing-plans, .sig-pricing-included, .sig-pricing-traffic, .sig-pricing-comparison, .sig-pricing-policy, .sig-pricing-faq, .sig-pricing-final { padding-inline: var(--px); }
 
 /* Answer-first block (shared v4 component, restyled here for v5 pages). */
-.sig-pricing-page .sig-answer { --answer-rule: var(--color-v5-line-light); border-top: 0; background: var(--paper); padding: 56px var(--px) 8px; font-family: var(--font-v5-sans); }
-.sig-pricing-page .sig-answer-inner { max-width: none; border: 1px solid var(--color-v5-line-light); border-radius: var(--radius-v5-lg); background: var(--white); box-shadow: var(--shadow-v5-float); }
-.sig-pricing-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--acid-ink); font-family: var(--font-v5-mono); font-size: 12px; font-weight: 500; letter-spacing: var(--tracking-v5-label); }
+.sig-pricing-page .sig-answer { --answer-rule: var(--color-line-light); border-top: 0; background: var(--paper); padding: 56px var(--px) 8px; font-family: var(--font-sans); }
+.sig-pricing-page .sig-answer-inner { max-width: none; border: 1px solid var(--color-line-light); border-radius: var(--radius-card); background: var(--white); box-shadow: var(--shadow-float); }
+.sig-pricing-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--acid-ink); font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: var(--tracking-label); }
 .sig-pricing-page .sig-answer-body { max-width: 72ch; }
 
 /* Hero — night */
-.sig-pricing-hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(360px, .92fr); gap: clamp(40px, 6vw, 96px); align-items: center; padding-block: 56px 96px; background: radial-gradient(60% 55% at 85% 0%, rgba(203, 255, 61, .09), transparent 70%), var(--color-v5-night); color: var(--color-v5-text-dark); isolation: isolate; }
-.sig-pricing-breadcrumbs { display: flex; gap: 10px; align-items: center; margin-bottom: 40px; color: var(--color-v5-muted-dark); font: 500 12px/1.5 var(--font-v5-mono); letter-spacing: var(--tracking-v5-label); text-transform: uppercase; }
+.sig-pricing-hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(360px, .92fr); gap: clamp(40px, 6vw, 96px); align-items: center; padding-block: 56px 96px; background: radial-gradient(60% 55% at 85% 0%, rgba(203, 255, 61, .09), transparent 70%), var(--color-night); color: var(--color-text-dark); isolation: isolate; }
+.sig-pricing-breadcrumbs { display: flex; gap: 10px; align-items: center; margin-bottom: 40px; color: var(--color-muted-dark); font: 500 12px/1.5 var(--font-mono); letter-spacing: var(--tracking-label); text-transform: uppercase; }
 .sig-pricing-breadcrumbs a { border-bottom: 1px solid currentColor; }
-.sig-pricing-eyebrow, .sig-pricing-tag { margin-bottom: 14px !important; font: 500 12px/1.5 var(--font-v5-mono); letter-spacing: var(--tracking-v5-label); text-transform: uppercase; }
+.sig-pricing-eyebrow, .sig-pricing-tag { margin-bottom: 14px !important; font: 500 12px/1.5 var(--font-mono); letter-spacing: var(--tracking-label); text-transform: uppercase; }
 .sig-pricing-eyebrow span, .sig-pricing-tag { display: inline-block; padding: 0; background: none; color: var(--acid-ink); }
-.sig-pricing-hero .sig-pricing-eyebrow span, .sig-pricing-tag-light, .sig-pricing-final .sig-pricing-tag { color: var(--color-v5-acid); }
-.sig-pricing-hero h1 { max-width: 900px; font-size: var(--text-v5-h1); font-weight: 600; letter-spacing: var(--tracking-v5-display); line-height: var(--leading-v5-display); color: var(--color-v5-text-dark); }
-.sig-pricing-page h2 { font-size: var(--text-v5-h2); font-weight: 600; letter-spacing: var(--tracking-v5-heading); line-height: var(--leading-v5-heading); }
+.sig-pricing-hero .sig-pricing-eyebrow span, .sig-pricing-tag-light, .sig-pricing-final .sig-pricing-tag { color: var(--color-acid); }
+.sig-pricing-hero h1 { max-width: 900px; font-size: var(--text-h1); font-weight: 600; letter-spacing: var(--tracking-display); line-height: var(--leading-display); color: var(--color-text-dark); }
+.sig-pricing-page h2 { font-size: var(--text-h2); font-weight: 600; letter-spacing: var(--tracking-heading); line-height: var(--leading-heading); }
 .sig-pricing-page h1 em, .sig-pricing-page h2 em { color: var(--acid-ink); font-style: normal; -webkit-text-stroke: 0; }
 .sig-pricing-page .sig-pricing-hero h1 em,
 .sig-pricing-page .sig-pricing-included h2 em,
 .sig-pricing-page .sig-pricing-policy h2 em,
-.sig-pricing-page .sig-pricing-final h2 em { color: var(--color-v5-acid); }
-.sig-pricing-hero-body { max-width: 640px; margin-top: 28px !important; color: var(--color-v5-muted-dark); font-size: var(--text-v5-lede); line-height: 1.55; }
+.sig-pricing-page .sig-pricing-final h2 em { color: var(--color-acid); }
+.sig-pricing-hero-body { max-width: 640px; margin-top: 28px !important; color: var(--color-muted-dark); font-size: var(--text-lede); line-height: 1.55; }
 .sig-pricing-actions { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; margin-top: 32px; }
-.sig-pricing-button { display: inline-flex; gap: 10px; align-items: center; justify-content: center; height: 46px; padding: 0 20px; border-radius: var(--radius-v5-pill); font-size: 15px; font-weight: 500; white-space: nowrap; transition: transform 140ms ease, background-color 140ms ease; }
+.sig-pricing-button { display: inline-flex; gap: 10px; align-items: center; justify-content: center; height: 46px; padding: 0 20px; border-radius: var(--radius-pill); font-size: 15px; font-weight: 500; white-space: nowrap; transition: transform 140ms ease, background-color 140ms ease; }
 .sig-pricing-button:hover { transform: translateY(-1px); }
 /* `.sig-pricing-page a { color: inherit }` is two classes: matched below so the label keeps its colour. */
-.sig-pricing-page .sig-pricing-button-acid { background: var(--color-v5-acid); box-shadow: var(--shadow-v5-acid); color: #000; }
-.sig-pricing-page .sig-pricing-button-dark { background: var(--color-v5-acid); box-shadow: var(--shadow-v5-acid); color: #000; }
+.sig-pricing-page .sig-pricing-button-acid { background: var(--color-acid); box-shadow: var(--shadow-acid); color: #000; }
+.sig-pricing-page .sig-pricing-button-dark { background: var(--color-acid); box-shadow: var(--shadow-acid); color: #000; }
 .sig-pricing-text-link { border-bottom: 1px solid currentColor; font-size: 15px; font-weight: 500; }
-.sig-pricing-micro { margin-top: 24px !important; color: var(--color-v5-muted-dark); font: 500 12px/1.7 var(--font-v5-mono); letter-spacing: .04em; text-transform: uppercase; }
+.sig-pricing-micro { margin-top: 24px !important; color: var(--color-muted-dark); font: 500 12px/1.7 var(--font-mono); letter-spacing: .04em; text-transform: uppercase; }
 
 /* Plan map — product window */
-.sig-pricing-board { border: 1px solid var(--color-v5-line-dark-2); border-radius: var(--radius-v5-lg); background: var(--color-v5-night-2); box-shadow: var(--shadow-v5-window); color: var(--color-v5-text-dark); overflow: hidden; }
-.sig-pricing-module-top { display: flex; justify-content: space-between; gap: 12px; padding: 15px 20px; border-bottom: 1px solid var(--color-v5-line-dark); background: var(--color-v5-night-3); font: 500 11px/1.4 var(--font-v5-mono); letter-spacing: .05em; text-transform: uppercase; }
-.sig-pricing-board > div:not(.sig-pricing-module-top) { display: grid; grid-template-columns: 1fr auto; gap: 8px 10px; align-items: center; padding: 20px; border-bottom: 1px solid var(--color-v5-line-dark); }
+.sig-pricing-board { border: 1px solid var(--color-line-dark-2); border-radius: var(--radius-card); background: var(--color-night-2); box-shadow: var(--shadow-window); color: var(--color-text-dark); overflow: hidden; }
+.sig-pricing-module-top { display: flex; justify-content: space-between; gap: 12px; padding: 15px 20px; border-bottom: 1px solid var(--color-line-dark); background: var(--color-night-3); font: 500 11px/1.4 var(--font-mono); letter-spacing: .05em; text-transform: uppercase; }
+.sig-pricing-board > div:not(.sig-pricing-module-top) { display: grid; grid-template-columns: 1fr auto; gap: 8px 10px; align-items: center; padding: 20px; border-bottom: 1px solid var(--color-line-dark); }
 .sig-pricing-board strong { font-size: 20px; font-weight: 600; letter-spacing: -.02em; }
-.sig-pricing-board b { color: var(--color-v5-acid); font: 500 18px/1 var(--font-v5-mono); text-align: right; }
-.sig-pricing-board > div > span { grid-column: 1 / -1; color: var(--color-v5-muted-dark); font: 500 11px/1.5 var(--font-v5-mono); letter-spacing: .05em; text-transform: uppercase; }
-.sig-pricing-board > p { padding: 15px 20px; color: var(--color-v5-muted-dark); font: 500 11px/1.5 var(--font-v5-mono); letter-spacing: .05em; text-transform: uppercase; }
+.sig-pricing-board b { color: var(--color-acid); font: 500 18px/1 var(--font-mono); text-align: right; }
+.sig-pricing-board > div > span { grid-column: 1 / -1; color: var(--color-muted-dark); font: 500 11px/1.5 var(--font-mono); letter-spacing: .05em; text-transform: uppercase; }
+.sig-pricing-board > p { padding: 15px 20px; color: var(--color-muted-dark); font: 500 11px/1.5 var(--font-mono); letter-spacing: .05em; text-transform: uppercase; }
 
 /* Sections */
 .sig-pricing-plans, .sig-pricing-traffic, .sig-pricing-faq { padding-block: clamp(64px, 8vw, 104px); background: var(--paper); }
 .sig-pricing-comparison { padding-block: clamp(64px, 8vw, 104px); background: var(--white); }
-.sig-pricing-included, .sig-pricing-policy { padding-block: clamp(64px, 8vw, 104px); background: var(--color-v5-night-2); color: var(--color-v5-text-dark); }
+.sig-pricing-included, .sig-pricing-policy { padding-block: clamp(64px, 8vw, 104px); background: var(--color-night-2); color: var(--color-text-dark); }
 .sig-pricing-section-head { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(280px, .55fr); gap: clamp(32px, 6vw, 96px); align-items: end; margin-bottom: clamp(40px, 5vw, 64px); }
 .sig-pricing-section-head > p { color: var(--muted); font-size: 17px; line-height: 1.6; }
-.sig-pricing-included .sig-pricing-section-head > p, .sig-pricing-policy .sig-pricing-section-head > p { color: var(--color-v5-muted-dark); }
+.sig-pricing-included .sig-pricing-section-head > p, .sig-pricing-policy .sig-pricing-section-head > p { color: var(--color-muted-dark); }
 
 /* Billing switch */
-.sig-pricing-billing { display: flex; width: max-content; max-width: 100%; margin: 0 0 28px auto; padding: 4px; border: 1px solid var(--color-v5-line-light-2); border-radius: var(--radius-v5-pill); background: var(--white); }
-.sig-pricing-billing button { min-height: 48px; padding: 8px 20px; border: 0; border-radius: var(--radius-v5-pill); background: transparent; color: var(--ink); cursor: pointer; font: 500 14px/1 var(--font-v5-sans); }
+.sig-pricing-billing { display: flex; width: max-content; max-width: 100%; margin: 0 0 28px auto; padding: 4px; border: 1px solid var(--color-line-light-2); border-radius: var(--radius-pill); background: var(--white); }
+.sig-pricing-billing button { min-height: 48px; padding: 8px 20px; border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--ink); cursor: pointer; font: 500 14px/1 var(--font-sans); }
 .sig-pricing-billing button[aria-pressed="true"] { background: var(--ink); color: var(--white); }
-.sig-pricing-billing button span { display: block; margin-top: 6px; color: var(--acid-ink); font: 500 11px/1.15 var(--font-v5-mono); letter-spacing: .04em; text-transform: uppercase; }
-.sig-pricing-billing button[aria-pressed="true"] span { color: var(--color-v5-acid); }
+.sig-pricing-billing button span { display: block; margin-top: 6px; color: var(--acid-ink); font: 500 11px/1.15 var(--font-mono); letter-spacing: .04em; text-transform: uppercase; }
+.sig-pricing-billing button[aria-pressed="true"] span { color: var(--color-acid); }
 .sig-pricing-billing button:focus-visible { outline: 2px solid var(--acid-ink); outline-offset: 2px; }
 
 /* Plan cards */
 .sig-pricing-plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding-top: 18px; }
-.sig-pricing-plan-grid article { position: relative; display: flex; flex-direction: column; padding: 28px 24px; border: 1px solid var(--color-v5-line-light); border-radius: var(--radius-v5-lg); background: var(--white); box-shadow: var(--shadow-v5-float); }
-.sig-pricing-plan-grid article.sig-pricing-plan-featured { background: var(--color-v5-night-2); border-color: rgba(203, 255, 61, .4); box-shadow: var(--shadow-v5-window); color: var(--color-v5-text-dark); }
-.sig-pricing-chosen { position: absolute; top: -14px; left: 24px; padding: 6px 12px; border-radius: var(--radius-v5-pill); background: var(--color-v5-acid); color: #000; font: 500 11px/1.4 var(--font-v5-mono); letter-spacing: .05em; text-transform: uppercase; }
-.sig-pricing-plan-grid header { min-height: 130px; padding-bottom: 22px; border-bottom: 1px solid var(--color-v5-line-light-2); }
-.sig-pricing-plan-featured header { border-color: var(--color-v5-line-dark-2) !important; }
+.sig-pricing-plan-grid article { position: relative; display: flex; flex-direction: column; padding: 28px 24px; border: 1px solid var(--color-line-light); border-radius: var(--radius-card); background: var(--white); box-shadow: var(--shadow-float); }
+.sig-pricing-plan-grid article.sig-pricing-plan-featured { background: var(--color-night-2); border-color: rgba(203, 255, 61, .4); box-shadow: var(--shadow-window); color: var(--color-text-dark); }
+.sig-pricing-chosen { position: absolute; top: -14px; left: 24px; padding: 6px 12px; border-radius: var(--radius-pill); background: var(--color-acid); color: #000; font: 500 11px/1.4 var(--font-mono); letter-spacing: .05em; text-transform: uppercase; }
+.sig-pricing-plan-grid header { min-height: 130px; padding-bottom: 22px; border-bottom: 1px solid var(--color-line-light-2); }
+.sig-pricing-plan-featured header { border-color: var(--color-line-dark-2) !important; }
 .sig-pricing-plan-grid h3 { font-size: 26px; font-weight: 600; letter-spacing: -.03em; }
 .sig-pricing-plan-grid header p { margin-top: 12px !important; color: var(--muted); font-size: 14px; line-height: 1.55; }
-.sig-pricing-plan-featured header p, .sig-pricing-plan-featured li { color: var(--color-v5-muted-dark) !important; }
+.sig-pricing-plan-featured header p, .sig-pricing-plan-featured li { color: var(--color-muted-dark) !important; }
 .sig-pricing-price { display: flex; flex-wrap: wrap; gap: 5px; align-items: baseline; margin-top: 26px; }
 .sig-pricing-price strong { font-size: clamp(36px, 3.3vw, 48px); font-weight: 600; letter-spacing: -.05em; line-height: 1; }
 .sig-pricing-price > span { color: var(--muted); font-size: 14px; }
-.sig-pricing-price small { width: 100%; min-height: 32px; color: var(--muted); font: 500 11px/1.5 var(--font-v5-mono); letter-spacing: .03em; text-transform: uppercase; }
-.sig-pricing-plan-featured .sig-pricing-price small, .sig-pricing-plan-featured .sig-pricing-price > span { color: var(--color-v5-muted-dark); }
-.sig-pricing-events { display: block; margin-top: 12px; color: var(--acid-ink); font: 500 12px/1.5 var(--font-v5-mono); letter-spacing: .04em; text-transform: uppercase; }
-.sig-pricing-plan-featured .sig-pricing-events { color: var(--color-v5-acid); }
+.sig-pricing-price small { width: 100%; min-height: 32px; color: var(--muted); font: 500 11px/1.5 var(--font-mono); letter-spacing: .03em; text-transform: uppercase; }
+.sig-pricing-plan-featured .sig-pricing-price small, .sig-pricing-plan-featured .sig-pricing-price > span { color: var(--color-muted-dark); }
+.sig-pricing-events { display: block; margin-top: 12px; color: var(--acid-ink); font: 500 12px/1.5 var(--font-mono); letter-spacing: .04em; text-transform: uppercase; }
+.sig-pricing-plan-featured .sig-pricing-events { color: var(--color-acid); }
 .sig-pricing-plan-grid ul { flex: 1; margin: 24px 0; padding: 0; list-style: none; }
-.sig-pricing-plan-grid li { padding: 9px 0; border-bottom: 1px solid var(--color-v5-line-light); color: var(--muted); font-size: 14px; line-height: 1.4; }
-.sig-pricing-plan-featured li { border-color: var(--color-v5-line-dark); }
-.sig-pricing-plan-cta { display: flex; align-items: center; justify-content: space-between; height: 46px; padding: 0 18px; border: 1px solid var(--color-v5-line-light-2); border-radius: var(--radius-v5-pill); font-size: 14px; font-weight: 500; transition: background-color 140ms ease; }
+.sig-pricing-plan-grid li { padding: 9px 0; border-bottom: 1px solid var(--color-line-light); color: var(--muted); font-size: 14px; line-height: 1.4; }
+.sig-pricing-plan-featured li { border-color: var(--color-line-dark); }
+.sig-pricing-plan-cta { display: flex; align-items: center; justify-content: space-between; height: 46px; padding: 0 18px; border: 1px solid var(--color-line-light-2); border-radius: var(--radius-pill); font-size: 14px; font-weight: 500; transition: background-color 140ms ease; }
 .sig-pricing-plan-cta:hover { background: var(--paper); }
-.sig-pricing-page .sig-pricing-plan-featured .sig-pricing-plan-cta { border-color: transparent; background: var(--color-v5-acid); box-shadow: var(--shadow-v5-acid); color: #000; }
+.sig-pricing-page .sig-pricing-plan-featured .sig-pricing-plan-cta { border-color: transparent; background: var(--color-acid); box-shadow: var(--shadow-acid); color: #000; }
 
 /* Included (night-2) */
 .sig-pricing-included-grid, .sig-pricing-policy-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-.sig-pricing-included-grid > div { min-height: 150px; padding: 22px; border: 1px solid var(--color-v5-line-dark); border-radius: var(--radius-v5); background: var(--color-v5-surface-2); }
-.sig-pricing-included-grid span { color: var(--color-v5-acid); font: 500 12px/1.4 var(--font-v5-mono); }
+.sig-pricing-included-grid > div { min-height: 150px; padding: 22px; border: 1px solid var(--color-line-dark); border-radius: var(--radius-box); background: var(--color-surface-2); }
+.sig-pricing-included-grid span { color: var(--color-acid); font: 500 12px/1.4 var(--font-mono); }
 .sig-pricing-included-grid p { margin-top: 40px !important; font-size: 15px; font-weight: 500; line-height: 1.35; }
 
 /* Tables */
-.sig-pricing-table-label { display: flex; justify-content: space-between; gap: 24px; padding: 14px 18px; border: 1px solid var(--color-v5-line-dark-2); border-bottom: 0; border-radius: var(--radius-v5) var(--radius-v5) 0 0; background: var(--color-v5-night-2); color: var(--color-v5-text-dark); font: 500 11px/1.4 var(--font-v5-mono); letter-spacing: .05em; text-transform: uppercase; }
-.sig-pricing-table-label span:last-child { color: var(--color-v5-acid); }
-.sig-pricing-table-wrap { overflow-x: auto; border: 1px solid var(--color-v5-line-light-2); border-radius: var(--radius-v5); background: var(--white); box-shadow: var(--shadow-v5-float); }
-.sig-pricing-table-label + .sig-pricing-table-wrap { border-radius: 0 0 var(--radius-v5) var(--radius-v5); }
+.sig-pricing-table-label { display: flex; justify-content: space-between; gap: 24px; padding: 14px 18px; border: 1px solid var(--color-line-dark-2); border-bottom: 0; border-radius: var(--radius-box) var(--radius-box) 0 0; background: var(--color-night-2); color: var(--color-text-dark); font: 500 11px/1.4 var(--font-mono); letter-spacing: .05em; text-transform: uppercase; }
+.sig-pricing-table-label span:last-child { color: var(--color-acid); }
+.sig-pricing-table-wrap { overflow-x: auto; border: 1px solid var(--color-line-light-2); border-radius: var(--radius-box); background: var(--white); box-shadow: var(--shadow-float); }
+.sig-pricing-table-label + .sig-pricing-table-wrap { border-radius: 0 0 var(--radius-box) var(--radius-box); }
 .sig-pricing-table-wrap table { width: 100%; min-width: 760px; border-collapse: collapse; }
-.sig-pricing-table-wrap th, .sig-pricing-table-wrap td { padding: 18px 20px; border-right: 1px solid var(--color-v5-line-light); border-bottom: 1px solid var(--color-v5-line-light); text-align: left; }
+.sig-pricing-table-wrap th, .sig-pricing-table-wrap td { padding: 18px 20px; border-right: 1px solid var(--color-line-light); border-bottom: 1px solid var(--color-line-light); text-align: left; }
 .sig-pricing-table-wrap tr > *:last-child { border-right: 0; }
 .sig-pricing-table-wrap tbody tr:last-child > * { border-bottom: 0; }
-.sig-pricing-table-wrap thead th { height: 84px; background: var(--color-v5-night-2); color: var(--color-v5-text-dark); font: 500 13px/1.35 var(--font-v5-mono); letter-spacing: .04em; text-transform: uppercase; vertical-align: bottom; border-color: var(--color-v5-line-dark); }
+.sig-pricing-table-wrap thead th { height: 84px; background: var(--color-night-2); color: var(--color-text-dark); font: 500 13px/1.35 var(--font-mono); letter-spacing: .04em; text-transform: uppercase; vertical-align: bottom; border-color: var(--color-line-dark); }
 .sig-pricing-table-wrap tbody th { font-size: 14px; font-weight: 600; }
 .sig-pricing-table-wrap td { color: var(--muted); font-size: 14px; line-height: 1.5; }
-.sig-pricing-table-wrap tbody tr:not(.sig-pricing-category):hover > * { background: var(--color-v5-acid-dim); }
-.sig-pricing-table-note { max-width: 920px; margin-top: 24px !important; color: var(--muted); font: 500 12px/1.65 var(--font-v5-mono); letter-spacing: .02em; text-transform: uppercase; }
+.sig-pricing-table-wrap tbody tr:not(.sig-pricing-category):hover > * { background: var(--color-acid-dim); }
+.sig-pricing-table-note { max-width: 920px; margin-top: 24px !important; color: var(--muted); font: 500 12px/1.65 var(--font-mono); letter-spacing: .02em; text-transform: uppercase; }
 .sig-pricing-comparison-table table { min-width: 980px; }
 .sig-pricing-comparison-table thead th:not(:first-child), .sig-pricing-comparison-table td { text-align: center; }
 .sig-pricing-comparison-table thead th:first-child, .sig-pricing-comparison-table tbody th { width: 33%; }
-.sig-pricing-comparison-table thead small { display: block; margin-top: 8px; color: var(--color-v5-muted-dark); font-size: 11px; letter-spacing: .04em; }
-.sig-pricing-comparison-table thead .sig-pricing-reference { background: var(--color-v5-acid); color: #000; }
+.sig-pricing-comparison-table thead small { display: block; margin-top: 8px; color: var(--color-muted-dark); font-size: 11px; letter-spacing: .04em; }
+.sig-pricing-comparison-table thead .sig-pricing-reference { background: var(--color-acid); color: #000; }
 .sig-pricing-comparison-table thead .sig-pricing-reference small { color: #000; opacity: .72; }
-.sig-pricing-comparison-table tbody tr:not(.sig-pricing-category) > *:nth-child(4) { background: var(--color-v5-acid-dim); }
+.sig-pricing-comparison-table tbody tr:not(.sig-pricing-category) > *:nth-child(4) { background: var(--color-acid-dim); }
 .sig-pricing-comparison-table tbody tr:not(.sig-pricing-category):hover > *:nth-child(4) { background: rgba(203, 255, 61, .3); }
-.sig-pricing-category th { padding: 14px 20px; background: var(--paper) !important; color: var(--acid-ink); font: 500 12px/1.4 var(--font-v5-mono); letter-spacing: .06em; text-transform: uppercase; }
+.sig-pricing-category th { padding: 14px 20px; background: var(--paper) !important; color: var(--acid-ink); font: 500 12px/1.4 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; }
 .sig-pricing-category th span { display: inline-flex; align-items: center; gap: 10px; }
 .sig-pricing-category th span::before { width: 8px; height: 8px; border-radius: 50%; background: var(--acid-ink); content: ""; }
-.sig-pricing-yes { display: inline-block; padding: 6px 10px; border-radius: var(--radius-v5-pill); background: var(--color-v5-acid-dim); box-shadow: inset 0 0 0 1px rgba(79, 105, 0, .4); color: var(--acid-ink); font: 500 11px/1 var(--font-v5-mono); letter-spacing: .04em; text-transform: uppercase; }
+.sig-pricing-yes { display: inline-block; padding: 6px 10px; border-radius: var(--radius-pill); background: var(--color-acid-dim); box-shadow: inset 0 0 0 1px rgba(79, 105, 0, .4); color: var(--acid-ink); font: 500 11px/1 var(--font-mono); letter-spacing: .04em; text-transform: uppercase; }
 .sig-pricing-no { color: var(--muted); }
 
 /* Policy (night-2) */
-.sig-pricing-policy-grid article { min-height: 270px; padding: 24px; border: 1px solid var(--color-v5-line-dark); border-radius: var(--radius-v5); background: var(--color-v5-surface-2); }
-.sig-pricing-policy-grid strong { color: var(--color-v5-acid); font: 500 28px/1 var(--font-v5-mono); }
+.sig-pricing-policy-grid article { min-height: 270px; padding: 24px; border: 1px solid var(--color-line-dark); border-radius: var(--radius-box); background: var(--color-surface-2); }
+.sig-pricing-policy-grid strong { color: var(--color-acid); font: 500 28px/1 var(--font-mono); }
 .sig-pricing-policy-grid h3 { margin-top: 64px !important; font-size: 22px; font-weight: 600; letter-spacing: -.02em; }
-.sig-pricing-policy-grid p { margin-top: 14px !important; color: var(--color-v5-muted-dark); font-size: 14px; line-height: 1.55; }
+.sig-pricing-policy-grid p { margin-top: 14px !important; color: var(--color-muted-dark); font-size: 14px; line-height: 1.55; }
 
 /* FAQ */
-.sig-pricing-faq-list { border-top: 1px solid var(--color-v5-line-light-2); }
-.sig-pricing-faq-list details { border-bottom: 1px solid var(--color-v5-line-light-2); }
+.sig-pricing-faq-list { border-top: 1px solid var(--color-line-light-2); }
+.sig-pricing-faq-list details { border-bottom: 1px solid var(--color-line-light-2); }
 .sig-pricing-faq-list summary { display: grid; grid-template-columns: 60px 1fr 30px; gap: 24px; align-items: center; padding: 26px 8px; cursor: pointer; font-size: clamp(18px, 2vw, 24px); font-weight: 600; letter-spacing: -.02em; list-style: none; }
 .sig-pricing-faq-list summary::-webkit-details-marker { display: none; }
-.sig-pricing-faq-list summary:focus-visible { outline: 2px solid var(--acid-ink); outline-offset: 2px; border-radius: var(--radius-v5-sm); }
-.sig-pricing-faq-list summary span { color: var(--acid-ink); font: 500 12px/1.4 var(--font-v5-mono); letter-spacing: var(--tracking-v5-label); }
-.sig-pricing-faq-list summary b { font: 400 28px/1 var(--font-v5-mono); text-align: right; }
+.sig-pricing-faq-list summary:focus-visible { outline: 2px solid var(--acid-ink); outline-offset: 2px; border-radius: var(--radius-chip); }
+.sig-pricing-faq-list summary span { color: var(--acid-ink); font: 500 12px/1.4 var(--font-mono); letter-spacing: var(--tracking-label); }
+.sig-pricing-faq-list summary b { font: 400 28px/1 var(--font-mono); text-align: right; }
 .sig-pricing-faq-list details[open] summary b { transform: rotate(45deg); }
 .sig-pricing-faq-list details > p { max-width: 800px; padding: 0 70px 28px 92px; color: var(--muted); font-size: 16px; line-height: 1.65; }
 
 /* Closing CTA — night */
-.sig-pricing-final { padding-block: clamp(72px, 9vw, 120px); background: var(--color-v5-night); color: var(--color-v5-text-dark); }
-.sig-pricing-final h2 { max-width: 1100px; font-size: var(--text-v5-close); }
-.sig-pricing-final > p:not(.sig-pricing-tag) { max-width: 720px; margin-top: 28px !important; color: var(--color-v5-muted-dark); font-size: var(--text-v5-lede); line-height: 1.55; }
+.sig-pricing-final { padding-block: clamp(72px, 9vw, 120px); background: var(--color-night); color: var(--color-text-dark); }
+.sig-pricing-final h2 { max-width: 1100px; font-size: var(--text-close); }
+.sig-pricing-final > p:not(.sig-pricing-tag) { max-width: 720px; margin-top: 28px !important; color: var(--color-muted-dark); font-size: var(--text-lede); line-height: 1.55; }
 
 @media (max-width: 1100px) {
   .sig-pricing-hero { grid-template-columns: 1fr; }

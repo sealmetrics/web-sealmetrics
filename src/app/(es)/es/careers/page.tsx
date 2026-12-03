@@ -115,7 +115,7 @@ export default function CareersPageEs() {
       <JsonLd data={faqPageSchema(FAQ, "/es/careers")} />
 
       {/* Hero */}
-      <section className="bg-warm-white pt-24 md:pt-28 pb-16">
+      <section className="bg-paper-white pt-24 md:pt-28 pb-16">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Trabaja con nosotros
@@ -135,7 +135,7 @@ export default function CareersPageEs() {
           <div className="mt-9">
             <a
               href="#apply"
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-v5-pill shadow-v5-acid text-[15px] font-semibold text-black bg-v5-acid no-underline hover:-translate-y-px transition"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-pill shadow-acid text-[15px] font-semibold text-black bg-acid no-underline hover:-translate-y-px transition"
             >
               Presentar candidatura con enlaces →
             </a>
@@ -153,7 +153,7 @@ export default function CareersPageEs() {
             El funnel de contratación estándar recoge datos{" "}
             <em>que nunca necesitó.</em>
           </h2>
-          <div className="mt-8 space-y-6 text-[17px] leading-[1.7] text-ink-2">
+          <div className="mt-8 space-y-6 text-[17px] leading-[1.7] text-ink">
             <p>
               Una candidatura típica pide un PDF con tu dirección, tu foto y
               todo tu historial laboral — y lo guarda años en un ATS. La mayor
@@ -187,7 +187,7 @@ export default function CareersPageEs() {
       </section>
 
       {/* Teams */}
-      <section className="bg-warm-white border-t border-warm-100 py-24">
+      <section className="bg-paper-white border-t border-warm-100 py-24">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Los equipos
@@ -248,7 +248,7 @@ export default function CareersPageEs() {
       {/* Apply */}
       <section
         id="apply"
-        className="bg-warm-white border-t border-warm-100 py-24"
+        className="bg-paper-white border-t border-warm-100 py-24"
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-14 lg:gap-20 items-start">

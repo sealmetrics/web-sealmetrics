@@ -42,7 +42,7 @@ export default function UtmParametersPage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "UTM Parameters" }]} />
       <JsonLd data={definedTermSchema({ name: "UTM Parameters", description: "Query-string tags appended to links so the destination site can attribute the visit to a source, medium and campaign.", url: "/glossary/utm-parameters", related: [{ name: "Last-Click Attribution", url: "/glossary/last-click-attribution" }, { name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "UTM Parameters", url: "/glossary/utm-parameters" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -51,7 +51,7 @@ export default function UtmParametersPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               Query-string tags — utm_source, utm_medium, utm_campaign, utm_term, utm_content — appended to a link so the destination site can attribute the visit. The values are whatever you type, so attribution quality depends entirely on naming discipline.
             </p>

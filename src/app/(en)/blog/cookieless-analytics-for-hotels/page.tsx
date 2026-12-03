@@ -93,7 +93,7 @@ export default function Page() {
       <JsonLd data={faqPageSchema(faqs, "/blog/cookieless-analytics-for-hotels")} />
       <JsonLd data={speakableWebPageSchema({ url: "/blog/cookieless-analytics-for-hotels", name: "How Hotel Groups Reconcile Direct Bookings With the PMS in 2026", selectors: [".key-takeaways"] })} />
 
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -110,7 +110,7 @@ export default function Page() {
             />
           </header>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>Hotel groups running GA4 lose the channel behind a large share of direct bookings: at Palladium Hotel Group, 35% of the bookings GA4 recorded had no channel.</li>

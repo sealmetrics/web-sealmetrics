@@ -11,7 +11,7 @@ import { Picture } from "@/components/ui/Picture";
 
 export function LandingHeader({ ctaHref, ctaLabel }: { ctaHref: string; ctaLabel: string }) {
   return (
-    <header className="sticky top-0 z-50 bg-warm-white/90 backdrop-blur-xl border-b border-warm-100">
+    <header className="sticky top-0 z-50 bg-paper-white/90 backdrop-blur-xl border-b border-warm-100">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10 flex items-center justify-between h-16">
         {/* El logo no enlaza: en una landing de pago, volver a la home es una fuga. */}
         <Picture
@@ -26,7 +26,7 @@ export function LandingHeader({ ctaHref, ctaLabel }: { ctaHref: string; ctaLabel
         />
         <Link
           href={ctaHref}
-          className="inline-flex items-center gap-2 px-5 py-2.5 bg-v5-acid text-black rounded-v5-pill shadow-v5-acid text-[14px] font-semibold no-underline hover:-translate-y-px transition"
+          className="inline-flex items-center gap-2 px-5 py-2.5 bg-acid text-black rounded-pill shadow-acid text-[14px] font-semibold no-underline hover:-translate-y-px transition"
         >
           {ctaLabel}
         </Link>

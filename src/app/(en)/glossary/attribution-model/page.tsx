@@ -43,7 +43,7 @@ export default function AttributionModelPage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Attribution Model" }]} />
       <JsonLd data={definedTermSchema({ name: "Attribution Model", description: "Rules that determine how conversion credit is distributed across marketing touchpoints in a customer journey.", url: "/glossary/attribution-model", related: [{ name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Attribution Model", url: "/glossary/attribution-model" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -52,7 +52,7 @@ export default function AttributionModelPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               A set of rules that determines how conversion credit is distributed across the touchpoints in a customer journey. Common models include first-touch, last-touch, linear, time-decay, and data-driven attribution.
             </p>

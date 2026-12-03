@@ -43,7 +43,7 @@ export default function ExternalDomainsPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Analytics Tools External Domains" }]} />
       <JsonLd data={articleSchema({ headline: "Your Analytics Tool Contacts 7 Domains. Here Is Why That Matters.", description: "Every external domain is a DNS lookup, a privacy risk, and a GDPR liability. We mapped every domain contacted by 9 analytics tools.", ...dates, url: "/blog/analytics-tools-external-domains", category: "Privacy", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Analytics Tools External Domains", url: "/blog/analytics-tools-external-domains" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -61,7 +61,7 @@ export default function ExternalDomainsPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -88,7 +88,7 @@ export default function ExternalDomainsPage() {
           <p>
             We opened Chrome DevTools on a clean browser profile and mapped
             every unique domain contacted by nine analytics tools. Then we ran{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">dig</code>{" "}
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">dig</code>{" "}
             on each domain to identify where the data actually goes.
           </p>
 
@@ -173,15 +173,15 @@ export default function ExternalDomainsPage() {
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Google Analytics 4</td>
-                  <td className="py-2.5 px-3 text-center font-mono text-red-alert">3</td>
-                  <td className="py-2.5 px-3 text-center font-mono text-red-alert">3</td>
+                  <td className="py-2.5 px-3 text-center font-mono text-negative-light">3</td>
+                  <td className="py-2.5 px-3 text-center font-mono text-negative-light">3</td>
                   <td className="py-2.5 px-3 text-text-body">US/EU (CDN)</td>
                   <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">googletagmanager.com (US), google-analytics.com (EU CDN), region1.google-analytics.com (US)</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Adobe Analytics</td>
-                  <td className="py-2.5 px-3 text-center font-mono text-red-alert">4</td>
-                  <td className="py-2.5 px-3 text-center font-mono text-red-alert">4</td>
+                  <td className="py-2.5 px-3 text-center font-mono text-negative-light">4</td>
+                  <td className="py-2.5 px-3 text-center font-mono text-negative-light">4</td>
                   <td className="py-2.5 px-3 text-text-body">EU (CDN/AWS)</td>
                   <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">assets.adobedtm.com (Akamai CDN), dpm.demdex.net (AWS Dublin), sc.omtrdc.net, d1.sc.omtrdc.net</td>
                 </tr>
@@ -193,66 +193,66 @@ export default function ExternalDomainsPage() {
           <div className="my-8 space-y-1.5" aria-label="External domain count comparison chart">
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-[#267A5E] w-[80px] shrink-0 text-right">1 (0 3P)</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">1 (1 3P)</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">1 (1 3P)</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">1 (1 3P)</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '50%', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '50%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">2 (2 3P)</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '50%', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '50%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">2 (2 3P)</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '50%', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '50%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">2 (2 3P)</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '75%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '75%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-red-alert w-[80px] shrink-0 text-right">3 (3 3P)</span>
+              <span className="text-[0.75rem] font-mono text-negative-light w-[80px] shrink-0 text-right">3 (3 3P)</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '100%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '100%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-red-alert w-[80px] shrink-0 text-right">4 (4 3P)</span>
+              <span className="text-[0.75rem] font-mono text-negative-light w-[80px] shrink-0 text-right">4 (4 3P)</span>
             </div>
           </div>
 
@@ -311,7 +311,7 @@ export default function ExternalDomainsPage() {
           <p>
             GA4 sends data to three Google-owned domains, all resolving to US
             infrastructure. Adobe sends data to four domains &mdash; including{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">dpm.demdex.net</code>
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">dpm.demdex.net</code>
             , Adobe&apos;s audience management platform, which processes data in
             the United States. Each domain is a separate data processor
             relationship that requires{" "}
@@ -337,24 +337,24 @@ export default function ExternalDomainsPage() {
 
           <p>
             Where do the bytes actually go? We ran{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">traceroute</code>{" "}
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">traceroute</code>{" "}
             and GeoIP lookups on every domain in the table.
           </p>
 
           <p>
             GA4&apos;s primary endpoint &mdash;{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">googletagmanager.com</code>{" "}
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">googletagmanager.com</code>{" "}
             &mdash; resolves to Mountain View, California (216.58.215.136).
             Its collect endpoint{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">region1.google-analytics.com</code>{" "}
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">region1.google-analytics.com</code>{" "}
             resolves to Austell, Georgia (216.239.34.36). Note that{" "}
-            <a href="https://support.google.com/analytics/answer/12159447" target="_blank" rel="noopener noreferrer"><code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">google-analytics.com</code></a>{" "}
+            <a href="https://support.google.com/analytics/answer/12159447" target="_blank" rel="noopener noreferrer"><code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">google-analytics.com</code></a>{" "}
             serves from a CDN that may resolve to EU edge nodes,
             but the data processing still occurs on Google&apos;s US infrastructure.
             Adobe&apos;s domains use CDN and AWS endpoints &mdash;{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">assets.adobedtm.com</code>{" "}
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">assets.adobedtm.com</code>{" "}
             serves via Akamai (we measured Madrid),{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">dpm.demdex.net</code>{" "}
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">dpm.demdex.net</code>{" "}
             resolves to AWS Dublin (54.246.175.19). CDN edge location does not
             equal data residency &mdash; the processing and storage may still
             happen elsewhere.
@@ -363,7 +363,7 @@ export default function ExternalDomainsPage() {
           <p>
             Sealmetrics resolves to the customer&apos;s own subdomain
             (e.g.{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">collect.yourdomain.com</code>
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">collect.yourdomain.com</code>
             ), which points to EU infrastructure in Barcelona, Spain
             (91.242.131.41, Noraina) via a CNAME record. The{" "}
             <Link
@@ -373,7 +373,7 @@ export default function ExternalDomainsPage() {
               data residency
             </Link>{" "}
             is verifiable: run{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">dig collect.yourdomain.com</code>{" "}
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">dig collect.yourdomain.com</code>{" "}
             and check the IP yourself.
           </p>
 
@@ -386,9 +386,9 @@ export default function ExternalDomainsPage() {
             The distinction matters for more than compliance. Third-party
             domains are the primary target of ad blockers, browser privacy
             features, and content security policies. When your analytics runs on{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">googletagmanager.com</code>{" "}
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">googletagmanager.com</code>{" "}
             or{" "}
-            <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">demdex.net</code>
+            <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">demdex.net</code>
             , every blocklist in the world knows to intercept it.
           </p>
 
@@ -439,7 +439,7 @@ export default function ExternalDomainsPage() {
             </li>
             <li>
               Run{" "}
-              <code className="text-[0.9em] font-mono bg-warm-50 px-1.5 py-0.5 rounded-v5">dig [domain]</code>{" "}
+              <code className="text-[0.9em] font-mono bg-paper px-1.5 py-0.5 rounded-box">dig [domain]</code>{" "}
               on each domain to get the resolved IP address.
             </li>
             <li>

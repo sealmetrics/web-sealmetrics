@@ -21,7 +21,7 @@ export function ComparisonReveal({ answers }: ComparisonRevealProps) {
   const recovered = Math.round(traffic * lossRate);
 
   return (
-    <section className="py-16 bg-warm-white border-t border-warm-100">
+    <section className="py-16 bg-paper-white border-t border-warm-100">
       <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <p className="text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-3">
           Your comparison
@@ -33,7 +33,7 @@ export function ComparisonReveal({ answers }: ComparisonRevealProps) {
         {/* Comparison table */}
         <div className="border border-warm-100 rounded-[4px] overflow-hidden">
           {/* Header row */}
-          <div className="grid grid-cols-3 bg-warm-50 border-b border-warm-100">
+          <div className="grid grid-cols-3 bg-paper border-b border-warm-100">
             <div className="p-4 text-[0.75rem] font-medium text-text-tertiary uppercase tracking-[0.06em]">
               Metric
             </div>

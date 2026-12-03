@@ -85,13 +85,13 @@ export default function Page() {
       <Breadcrumbs items={[{ label: "Integrations" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Integrations", url: "/integrations" }])} />
 
-      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-16">
+      <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Native integrations</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Plug into <em>the stack you already run.</em>
           </h1>
-          <p className="text-v5-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             Native modules for eCommerce, CMS, website builders, frameworks and tag managers. Plus a BigQuery connector, webhooks, a full REST API and an MCP server for AI agents.
           </p>
           <SignalAnswer>
@@ -104,8 +104,8 @@ export default function Page() {
             everything through GTM. Any framework not on that list works from a
             single script tag. On the consumption side the same aggregate data
             leaves through a REST API, webhooks, a{" "}
-            <Link href="/integrations/bigquery" className="text-v5-ink no-underline border-b border-v5-line-light-2 hover:border-v5-ink">BigQuery connector</Link>,{" "}
-            <Link href="/data-studio" className="text-v5-ink no-underline border-b border-v5-line-light-2 hover:border-v5-ink">Data Studio</Link>, and an MCP server that lets Claude, ChatGPT, Cursor or Codex
+            <Link href="/integrations/bigquery" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">BigQuery connector</Link>,{" "}
+            <Link href="/data-studio" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">Data Studio</Link>, and an MCP server that lets Claude, ChatGPT, Cursor or Codex
             query it in plain language. None of it asks for a cookie or a visitor
             identifier, so adding Sealmetrics adds no consent obligation to a
             stack that already carries one.
@@ -113,18 +113,18 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-28 bg-v5-paper border-t border-v5-line-light">
+      <section className="py-28 bg-paper border-t border-line-light">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {groups.map((g) => (
-              <article key={g.title} className="bg-v5-paper-white border border-v5-line-light rounded-v5-lg p-7">
-                <h2 className="text-[17px] font-semibold text-v5-ink tracking-[-0.015em] mb-4">{g.title}</h2>
+              <article key={g.title} className="bg-paper-white border border-line-light rounded-card p-7">
+                <h2 className="text-[17px] font-semibold text-ink tracking-[-0.015em] mb-4">{g.title}</h2>
                 <ul className="flex flex-col gap-2">
                   {g.items.map((i) => (
-                    <li key={i} className="flex items-center gap-2.5 text-[14px] text-v5-ink">
-                      <span className="w-1.5 h-1.5 rounded-full bg-v5-acid-ink shrink-0" />
+                    <li key={i} className="flex items-center gap-2.5 text-[14px] text-ink">
+                      <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
                       {itemLinks[i] ? (
-                        <Link href={itemLinks[i]} className="text-v5-ink no-underline border-b border-v5-line-light-2 hover:border-v5-ink">{i}</Link>
+                        <Link href={itemLinks[i]} className="text-ink no-underline border-b border-line-light-2 hover:border-ink">{i}</Link>
                       ) : i}
                     </li>
                   ))}
@@ -135,40 +135,40 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-28 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-28 bg-paper-white border-t border-line-light">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
           <div className="grid md:grid-cols-2 gap-14 md:gap-20 items-center">
             <div>
-              <span className="inline-block font-v5-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand bg-v5-acid-dim px-3 py-1 rounded-v5-sm mb-5">
+              <span className="inline-block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand bg-acid-dim px-3 py-1 rounded-chip mb-5">
                 Developer-first
               </span>
-              <h3 className="font-semibold text-v5-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(30px, 3.6vw, 44px)" }}>
+              <h3 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(30px, 3.6vw, 44px)" }}>
                 Full API, <em>native MCP,</em> no sampling.
               </h3>
-              <p className="text-[17px] leading-[1.6] text-v5-muted-light mt-5">
-REST coverage of every metric, every property, at full resolution. Webhooks for ops signals from the Scale plan up. An <Link href="/docs/mcp" className="text-brand no-underline border-b border-v5-line-light-2 hover:border-v5-acid-ink">MCP server</Link> so Claude, ChatGPT or your own copilot can query directly.
+              <p className="text-[17px] leading-[1.6] text-muted-light mt-5">
+REST coverage of every metric, every property, at full resolution. Webhooks for ops signals from the Scale plan up. An <Link href="/docs/mcp" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">MCP server</Link> so Claude, ChatGPT or your own copilot can query directly.
               </p>
               <div className="mt-6 flex gap-3 flex-wrap">
-                <Link href="/product" className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px">
+                <Link href="/product" className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-[15px] font-medium text-black no-underline shadow-acid transition hover:-translate-y-px">
                   See product →
                 </Link>
-                <Link href="/demo" className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill border border-v5-line-light-2 px-6 text-[15px] font-medium text-v5-ink no-underline transition hover:bg-v5-paper-white">
+                <Link href="/demo" className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-[15px] font-medium text-ink no-underline transition hover:bg-paper-white">
                   Book demo
                 </Link>
               </div>
             </div>
-            <div className="bg-v5-night-3 text-v5-text-dark rounded-v5-lg shadow-v5-window p-8 md:p-10 font-v5-mono text-[12.5px] leading-[1.8]">
+            <div className="bg-night-3 text-text-dark rounded-card shadow-window p-8 md:p-10 font-mono text-[12.5px] leading-[1.8]">
               <div className="flex gap-1.5 mb-4">
                 <span className="w-2 h-2 rounded-full bg-[#FF6058]" />
                 <span className="w-2 h-2 rounded-full bg-[#FFBD2E]" />
                 <span className="w-2 h-2 rounded-full bg-[#28CA42]" />
               </div>
               <div>
-                <div><span style={{ color: "var(--color-v5-warn)" }}>GET</span> /api/v1/stats/overview</div>
-                <div><span style={{ color: "var(--color-v5-warn)" }}>GET</span> /api/v1/stats/conversions</div>
-                <div><span style={{ color: "var(--color-v5-warn)" }}>GET</span> /api/v1/stats/sources</div>
-                <div><span style={{ color: "var(--color-v5-warn)" }}>POST</span> /api/v1/webhooks</div>
-                <div><span style={{ color: "var(--color-v5-warn)" }}>MCP</span> mcp.sealmetrics.com/mcp</div>
+                <div><span style={{ color: "var(--color-warn)" }}>GET</span> /api/v1/stats/overview</div>
+                <div><span style={{ color: "var(--color-warn)" }}>GET</span> /api/v1/stats/conversions</div>
+                <div><span style={{ color: "var(--color-warn)" }}>GET</span> /api/v1/stats/sources</div>
+                <div><span style={{ color: "var(--color-warn)" }}>POST</span> /api/v1/webhooks</div>
+                <div><span style={{ color: "var(--color-warn)" }}>MCP</span> mcp.sealmetrics.com/mcp</div>
                 <div className="mt-3 text-white/45">// no sampling · no thresholds · full resolution</div>
               </div>
             </div>

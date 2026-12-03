@@ -103,8 +103,8 @@ const h3 = "font-serif text-[1.15rem] font-medium text-text-primary mt-8 mb-3";
 const h4 = "font-serif text-[1rem] font-semibold text-text-primary mt-6 mb-2";
 const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
-const code = "font-mono text-[0.9em] bg-warm-white px-1 rounded-v5-sm [overflow-wrap:anywhere]";
-const pre = "font-mono text-[0.85rem] leading-[1.6] bg-v5-night text-v5-text-dark p-4 rounded-v5 overflow-x-auto";
+const code = "font-mono text-[0.9em] bg-paper-white px-1 rounded-chip [overflow-wrap:anywhere]";
+const pre = "font-mono text-[0.85rem] leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
 const quote = "border-l-2 border-warm-200 pl-5 text-text-secondary";
 
 export default function LongTermAnalyticsDataRetentionPage() {
@@ -127,7 +127,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".tldr", ".key-takeaways"] })} />
 
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
@@ -143,7 +143,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
             Sealmetrics keeps 24 months of aggregated, non-identifying reports without depending on consent; the per-hit log is purged after one day.
           </p>
 
-          <div className="key-takeaways mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li><strong>24-month retention without consent</strong>: Sealmetrics stores aggregated, non-identifying analytics for two years; the per-hit log is purged after one day</li>

@@ -16,10 +16,10 @@ import type { ComponentProps, ReactNode } from "react";
 type Ground = "night" | "night-2" | "paper" | "paper-white";
 
 const GROUND: Record<Ground, string> = {
-  night: "bg-v5-night text-v5-text-dark",
-  "night-2": "bg-v5-night-2 text-v5-text-dark",
-  paper: "bg-v5-paper text-v5-ink",
-  "paper-white": "bg-v5-paper-white text-v5-ink",
+  night: "bg-night text-text-dark",
+  "night-2": "bg-night-2 text-text-dark",
+  paper: "bg-paper text-ink",
+  "paper-white": "bg-paper-white text-ink",
 };
 
 const isDark = (g: Ground) => g === "night" || g === "night-2";
@@ -29,14 +29,14 @@ function cx(...parts: Array<string | false | null | undefined>) {
 }
 
 /**
- * Wraps the whole body of a migrated page. Its marker switches the page from
- * the Signal rules to the v5 rules: globals.css turns the Signal compatibility
- * layer off inside it, and scripts/audit-signal-design.mjs applies the v5 checks.
+ * Wraps the whole body of every page. `.v5-scope` is what the shared-class
+ * rules in globals.css hang from, and the marker is what
+ * scripts/audit-signal-design.mjs uses to apply the v5 checks.
  * Exactly one per page, as the first child of the page component.
  */
 export function V5Page({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <div data-design-system="v5" className={cx("v5-scope font-v5-sans", className)}>
+    <div data-design-system="v5" className={cx("v5-scope font-sans", className)}>
       {children}
     </div>
   );
@@ -76,8 +76,8 @@ export function Eyebrow({ children, onDark, className }: { children: ReactNode; 
   return (
     <p
       className={cx(
-        "m-0 mb-3.5 font-v5-mono text-[12px] uppercase tracking-[0.06em]",
-        onDark ? "text-v5-acid" : "text-v5-acid-ink",
+        "m-0 mb-3.5 font-mono text-[12px] uppercase tracking-[0.06em]",
+        onDark ? "text-acid" : "text-acid-ink",
         className,
       )}
     >
@@ -89,7 +89,7 @@ export function Eyebrow({ children, onDark, className }: { children: ReactNode; 
 /** Page title. One per page. */
 export function H1({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <h1 className={cx("m-0 text-[length:var(--text-v5-h1)] font-semibold leading-[0.98] tracking-[-0.055em]", className)}>
+    <h1 className={cx("m-0 text-[length:var(--text-h1)] font-semibold leading-[0.98] tracking-[-0.055em]", className)}>
       {children}
     </h1>
   );
@@ -97,7 +97,7 @@ export function H1({ children, className }: { children: ReactNode; className?: s
 
 export function H2({ children, className, id }: { children: ReactNode; className?: string; id?: string }) {
   return (
-    <h2 id={id} className={cx("m-0 text-[length:var(--text-v5-h2)] font-semibold leading-[1.02] tracking-[-0.045em]", className)}>
+    <h2 id={id} className={cx("m-0 text-[length:var(--text-h2)] font-semibold leading-[1.02] tracking-[-0.045em]", className)}>
       {children}
     </h2>
   );
@@ -116,8 +116,8 @@ export function Lede({ children, onDark, className }: { children: ReactNode; onD
   return (
     <p
       className={cx(
-        "mt-5 max-w-[640px] text-[length:var(--text-v5-lede)] leading-[1.55]",
-        onDark ? "text-v5-muted-dark" : "text-v5-muted-light",
+        "mt-5 max-w-[640px] text-[length:var(--text-lede)] leading-[1.55]",
+        onDark ? "text-muted-dark" : "text-muted-light",
         className,
       )}
     >
@@ -129,10 +129,10 @@ export function Lede({ children, onDark, className }: { children: ReactNode; onD
 type ButtonVariant = "acid" | "white" | "ghost-dark" | "ghost-light";
 
 const BUTTON: Record<ButtonVariant, string> = {
-  acid: "bg-v5-acid text-black shadow-v5-acid hover:-translate-y-px",
+  acid: "bg-acid text-black shadow-acid hover:-translate-y-px",
   white: "bg-white text-black hover:bg-[#e6e6e6]",
-  "ghost-dark": "border border-v5-line-dark-2 text-v5-text-dark hover:border-white/40",
-  "ghost-light": "border border-v5-line-light-2 text-v5-ink hover:bg-v5-paper-white",
+  "ghost-dark": "border border-line-dark-2 text-text-dark hover:border-white/40",
+  "ghost-light": "border border-line-light-2 text-ink hover:bg-paper-white",
 };
 
 /**
@@ -150,7 +150,7 @@ export function Button({
   "href" | "className" | "children"
 >) {
   const cls = cx(
-    "inline-flex h-[46px] items-center gap-2.5 whitespace-nowrap rounded-v5-pill px-5 text-[15px] font-medium no-underline transition",
+    "inline-flex h-[46px] items-center gap-2.5 whitespace-nowrap rounded-pill px-5 text-[15px] font-medium no-underline transition",
     BUTTON[variant],
     className,
   );
@@ -182,11 +182,11 @@ export function Badge({ children, className }: { children: ReactNode; className?
   return (
     <span
       className={cx(
-        "inline-flex items-center gap-[7px] whitespace-nowrap rounded-v5-pill border border-[rgba(203,255,61,0.35)] bg-v5-acid-dim px-[11px] py-[5px] font-v5-mono text-[12.5px] font-medium text-v5-acid",
+        "inline-flex items-center gap-[7px] whitespace-nowrap rounded-pill border border-[rgba(203,255,61,0.35)] bg-acid-dim px-[11px] py-[5px] font-mono text-[12.5px] font-medium text-acid",
         className,
       )}
     >
-      <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-v5-acid shadow-[0_0_10px_#CBFF3D]" />
+      <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-acid shadow-[0_0_10px_#CBFF3D]" />
       {children}
     </span>
   );
@@ -205,10 +205,10 @@ export function Card({
   return (
     <div
       className={cx(
-        "rounded-v5-lg p-6",
+        "rounded-card p-6",
         isDark(ground)
-          ? "border border-v5-line-dark bg-v5-surface-2"
-          : "border border-v5-line-light bg-v5-paper-white shadow-v5-float",
+          ? "border border-line-dark bg-surface-2"
+          : "border border-line-light bg-paper-white shadow-float",
         className,
       )}
     >

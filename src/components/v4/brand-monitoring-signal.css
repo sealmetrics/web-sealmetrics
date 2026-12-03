@@ -1,16 +1,16 @@
 .sig-brand-page {
-  --ink: var(--color-v5-ink);
-  --acid: var(--color-v5-acid);
-  --acid-ink: var(--color-v5-acid-ink);
-  --paper: var(--color-v5-paper);
-  --white: var(--color-v5-paper-white);
-  --muted: var(--color-v5-muted-light);
+  --ink: var(--color-ink);
+  --acid: var(--color-acid);
+  --acid-ink: var(--color-acid-ink);
+  --paper: var(--color-paper);
+  --white: var(--color-paper-white);
+  --muted: var(--color-muted-light);
   --rule: rgba(17, 20, 18, 0.24);
   overflow-x: clip;
   padding-top:0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--font-v5-sans), Onest, sans-serif;
+  font-family: var(--font-sans);
 }
 .sig-brand-page *,
 .sig-brand-page *:before,
@@ -35,7 +35,7 @@
 .sig-brand-page em {
   font-style: normal;
   -webkit-text-fill-color:currentColor;
-  -webkit-text-stroke:0;color:var(--color-v5-acid-ink)}
+  -webkit-text-stroke:0;color:var(--color-acid-ink)}
 .sig-brand-hero,
 .sig-brand-sample,
 .sig-brand-clients,
@@ -56,7 +56,7 @@
   display: flex;
   gap: 8px;
   align-items: center;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -69,14 +69,14 @@
 }
 .sig-brand-eyebrow span {
   display: inline-block;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--acid);
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  padding: 5px 10px;border-radius:var(--radius-v5-pill)}
+  padding: 5px 10px;border-radius:var(--radius-pill)}
 .sig-brand-hero h1 {
   margin-top: 20px;
   max-width: 18ch;
@@ -115,20 +115,20 @@
   max-width: 100%;
   background: var(--acid);
   color: var(--ink);
-  border: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-acid);
+  border: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-acid);
   padding: clamp(14px, 2vw, 26px) clamp(18px, 2.6vw, 36px);
   font-size: clamp(44px, 7.2vw, 112px);
   font-weight: 600;
   line-height: 0.9;
-  letter-spacing:-.055em;border-radius:var(--radius-v5);overflow:clip}
+  letter-spacing:-.055em;border-radius:var(--radius-box);overflow:clip}
 .sig-brand-received-check {
   flex: none;
   display: inline-grid;
   place-items: center;
   width: 0.72em;
   height: 0.72em;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--acid);
 }
 .sig-brand-received-check svg {
@@ -151,26 +151,26 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1px;
-  background: var(--color-v5-night);
-  border: 1px solid var(--color-v5-line-light-2);border-radius:var(--radius-v5-pill)}
+  background: var(--color-night);
+  border: 1px solid var(--color-line-light-2);border-radius:var(--radius-pill)}
 .sig-brand-status li {
   display: grid;
   gap: 6px;
   background: var(--white);
-  padding: 14px 16px 16px;border-radius:var(--radius-v5-pill)}
+  padding: 14px 16px 16px;border-radius:var(--radius-pill)}
 .sig-brand-status li:first-child {
-  background: var(--color-v5-night);
-  color: var(--white);border-radius:var(--radius-v5-pill)}
+  background: var(--color-night);
+  color: var(--white);border-radius:var(--radius-pill)}
 .sig-brand-status span,
 .sig-brand-status em {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   font-style: normal;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   -webkit-text-fill-color: currentColor;
-  -webkit-text-stroke:0;color:var(--color-v5-acid-ink)}
+  -webkit-text-stroke:0;color:var(--color-acid-ink)}
 .sig-brand-status span {
   color: var(--muted);
 }
@@ -201,21 +201,21 @@
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
   gap: 28px 48px;
   align-items: center;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--white);
-  border: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-window);
-  padding: clamp(26px, 3.4vw, 48px);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-window);
+  padding: clamp(26px, 3.4vw, 48px);border-radius:var(--radius-box);overflow:clip}
 .sig-brand-offer-tag {
   display: inline-block;
   background: var(--acid);
   color: var(--ink);
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  padding: 5px 10px;border-radius:var(--radius-v5-pill)}
+  padding: 5px 10px;border-radius:var(--radius-pill)}
 .sig-brand-page .sig-brand-offer-value {
   margin-top: 16px;
   font-size: clamp(34px, 4.4vw, 68px);
@@ -257,14 +257,14 @@
   background: var(--acid);
   color: var(--ink);
   border: 1px solid var(--acid);
-  box-shadow:var(--shadow-v5-acid);
+  box-shadow:var(--shadow-acid);
   padding: 18px 28px;
   font-size: clamp(17px, 1.4vw, 20px);
   font-weight: 600;
-  transition: transform 0.12s ease;border-radius:var(--radius-v5-pill)}
+  transition: transform 0.12s ease;border-radius:var(--radius-pill)}
 .sig-brand-page a.sig-brand-offer-button:hover {
   transform:translateY(-1px);
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 .sig-brand-page a.sig-brand-offer-link {
   display: inline-flex;
@@ -286,7 +286,7 @@
 }
 .sig-brand-request > .sig-brand-module-top,
 .sig-brand-request > .sig-brand-form {
-  border-inline: 1px solid var(--color-v5-line-light-2);
+  border-inline: 1px solid var(--color-line-light-2);
 }
 .sig-brand-module-top {
   display: flex;
@@ -294,10 +294,10 @@
   align-items: center;
   gap: 16px;
   flex-wrap: wrap;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--white);
   padding: 12px 20px;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -308,8 +308,8 @@
 }
 .sig-brand-form {
   background: var(--white);
-  border-bottom: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-float);
+  border-bottom: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-float);
   padding: 26px 20px 24px;
 }
 .sig-brand-row {
@@ -324,7 +324,7 @@
   min-width: 0;
 }
 .sig-brand-field > span {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -339,7 +339,7 @@
   padding: 12px 13px;
   font: inherit;
   font-size: 15px;
-  ;border-radius:var(--radius-v5-sm)}
+  ;border-radius:var(--radius-chip)}
 .sig-brand-field input:focus-visible {
   outline: 2px solid var(--acid-ink);
   outline-offset: 1px;
@@ -385,8 +385,8 @@
   gap: 8px;
   background: var(--acid);
   color: var(--ink);
-  border: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-acid);
+  border: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-acid);
   padding: 15px 30px;
   font: inherit;
   font-weight: 500;
@@ -394,10 +394,10 @@
   ;
   cursor: pointer;
   white-space: nowrap;
-  transition: transform 0.12s ease;border-radius:var(--radius-v5-pill)}
+  transition: transform 0.12s ease;border-radius:var(--radius-pill)}
 .sig-brand-submit:hover:not(:disabled) {
   transform:translateY(-1px);
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 .sig-brand-submit:disabled {
   opacity: 0.45;
@@ -443,7 +443,7 @@
   color: var(--muted);
 }
 .sig-brand-notice-title {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -492,7 +492,7 @@
   color: var(--muted);
 }
 .sig-brand-tag {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -514,14 +514,14 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1px;
   background: var(--rule);
-  border: 1px solid var(--color-v5-line-light-2);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);border-radius:var(--radius-box);overflow:clip}
 .sig-brand-stat-grid article {
   background: var(--white);
   padding: 26px 22px;
 }
 .sig-brand-stat-grid strong {
   display: block;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: clamp(28px, 3vw, 42px);
   font-weight: 500;
   letter-spacing: -0.03em;
@@ -547,13 +547,13 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1px;
   background: var(--rule);
-  border: 1px solid var(--rule);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--rule);border-radius:var(--radius-box);overflow:clip}
 .sig-brand-measure-grid article {
   background: var(--paper);
   padding: 24px 22px 28px;
 }
 .sig-brand-measure-grid span {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -574,7 +574,7 @@
 
 /* ── Limits ───────────────────────────────────────────────────────────── */
 .sig-brand-limits {
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--white);
   padding-block: clamp(52px, 6vw, 92px);
 }
@@ -588,9 +588,9 @@
   display: grid;
   gap: 1px;
   background: rgba(255, 253, 247, 0.24);
-  border: 1px solid rgba(255, 253, 247, 0.32);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid rgba(255, 253, 247, 0.32);border-radius:var(--radius-box);overflow:clip}
 .sig-brand-limit-list li {
-  background: var(--color-v5-night);
+  background: var(--color-night);
   padding: 18px 22px 18px 40px;
   position: relative;
   font-size: 15px;
@@ -651,16 +651,16 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--white);
-  border: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-window);
+  border: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-window);
   padding: 13px 22px;
   font-weight: 500;
-  transition: transform 0.12s ease;border-radius:var(--radius-v5-pill)}
+  transition: transform 0.12s ease;border-radius:var(--radius-pill)}
 .sig-brand-page a.sig-brand-button:hover {
   transform:translateY(-1px);
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 
 /* ── Who answers (hero) ───────────────────────────────────────────────── */
@@ -676,7 +676,7 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
   background: var(--rule);
-  border: 1px solid var(--color-v5-line-light-2);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);border-radius:var(--radius-box);overflow:clip}
 .sig-brand-models li {
   background: var(--white);
   padding: 14px 16px;
@@ -698,7 +698,7 @@
   letter-spacing: -0.02em;
 }
 .sig-brand-models span {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.1em;
@@ -732,9 +732,9 @@
 }
 .sig-brand-report {
   margin: 0;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--paper);
-  box-shadow:var(--shadow-v5-float);border-radius:var(--radius-v5);overflow:clip}
+  box-shadow:var(--shadow-float);border-radius:var(--radius-box);overflow:clip}
 .sig-brand-report-stats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -749,7 +749,7 @@
   gap: 8px;
 }
 .sig-brand-report-stats strong {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: clamp(26px, 2.6vw, 36px);
   font-weight: 500;
   letter-spacing: -0.03em;
@@ -761,7 +761,7 @@
   color: var(--muted);
 }
 .sig-brand-report-label {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -782,7 +782,7 @@
 }
 .sig-brand-report-grid ol li {
   height: 28px;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
 }
 .sig-brand-report-grid .is-correct { --state: var(--state-correct); }
 .sig-brand-report-grid .is-partial { --state: var(--state-partial); }
@@ -808,7 +808,7 @@
   height: 10px;
   margin-right: 7px;
   vertical-align: -1px;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--state);
 }
 .sig-brand-report-quotes {
@@ -829,7 +829,7 @@
   display: flex;
   justify-content: space-between;
   gap: 12px;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.1em;
@@ -846,7 +846,7 @@
   width: 8px;
   height: 8px;
   margin-right: 6px;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
 }
 .sig-brand-report-state.is-correct::before { background: var(--state-correct); }
 .sig-brand-report-state.is-partial::before { background: var(--state-partial); }
@@ -889,7 +889,7 @@
   gap: 16px;
   flex-wrap: wrap;
   padding: 14px 20px;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -902,14 +902,14 @@
   gap: 8px;
   background: var(--acid);
   color: var(--ink);
-  border: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-acid);
+  border: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-acid);
   padding: 10px 16px;
-  font-family: var(--font-v5-sans), sans-serif;
+  font-family: var(--font-sans), sans-serif;
   font-size: 14px;
   letter-spacing: 0;
   text-transform: none;
-  transition: transform 0.12s ease;border-radius:var(--radius-v5-pill)}
+  transition: transform 0.12s ease;border-radius:var(--radius-pill)}
 /* The caption carries two actions: the full sample report (outlined) and the form. */
 .sig-brand-report-actions {
   display: inline-flex;
@@ -922,21 +922,21 @@
   align-items: center;
   background: var(--white);
   color: var(--ink);
-  border: 1px solid var(--color-v5-line-light-2);
-  box-shadow:var(--shadow-v5-float);
+  border: 1px solid var(--color-line-light-2);
+  box-shadow:var(--shadow-float);
   padding: 10px 16px;
-  font-family: var(--font-v5-sans), sans-serif;
+  font-family: var(--font-sans), sans-serif;
   font-size: 14px;
   letter-spacing: 0;
   text-transform: none;
-  transition: transform 0.12s ease;border-radius:var(--radius-v5);overflow:clip}
+  transition: transform 0.12s ease;border-radius:var(--radius-box);overflow:clip}
 .sig-brand-page a.sig-brand-report-full:hover {
   transform:translateY(-1px);
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 .sig-brand-page a.sig-brand-report-cta:hover {
   transform:translateY(-1px);
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 .sig-brand-request {
   scroll-margin-top: 96px;
@@ -1046,7 +1046,7 @@
 }
 .sig-report-optional {
   border: 1px solid var(--rule);
-  background: var(--paper);border-radius:var(--radius-v5);overflow:clip}
+  background: var(--paper);border-radius:var(--radius-box);overflow:clip}
 .sig-report-optional > summary {
   list-style: none;
   cursor: pointer;
@@ -1066,13 +1066,13 @@
   content: "+";
   display: inline-block;
   width: 1.1em;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
 }
 .sig-report-optional[open] > summary > span::before {
   content: "\2212";
 }
 .sig-report-optional > summary small {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.1em;
@@ -1087,7 +1087,7 @@
   padding: 4px 14px 16px;
 }
 .sig-report-optional .sig-brand-field input {
-  background: var(--white);border-radius:var(--radius-v5-sm)}
+  background: var(--white);border-radius:var(--radius-chip)}
 .sig-report-form .sig-brand-consent {
   margin-top: 18px;
   font-size: 12.5px;
@@ -1125,7 +1125,7 @@
   cursor: pointer;
   display: inline-flex;
   align-items: baseline;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -1231,7 +1231,7 @@
     width: 100%;
   }
   .sig-brand-report {
-    box-shadow:var(--shadow-v5-float);
+    box-shadow:var(--shadow-float);
   }
   .sig-brand-report-stats {
     grid-template-columns: minmax(0, 1fr);
@@ -1247,21 +1247,21 @@
 
 /* ── v5 type scale ─────────────────────────────────────────────────────── */
 .sig-brand-page .sig-brand-hero h1 {
-  font-size: var(--text-v5-h1);
-  line-height: var(--leading-v5-display);
+  font-size: var(--text-h1);
+  line-height: var(--leading-display);
 }
 .sig-brand-page .sig-brand-section-head h2,
 .sig-brand-page .sig-brand-final h2 {
-  font-size: var(--text-v5-h2);
-  line-height: var(--leading-v5-heading);
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
 }
-.sig-brand-request > .sig-brand-module-top { border-radius: var(--radius-v5-lg) var(--radius-v5-lg) 0 0; }
-.sig-brand-request > .sig-brand-form { border-radius: 0 0 var(--radius-v5-lg) var(--radius-v5-lg); }
+.sig-brand-request > .sig-brand-module-top { border-radius: var(--radius-card) var(--radius-card) 0 0; }
+.sig-brand-request > .sig-brand-form { border-radius: 0 0 var(--radius-card) var(--radius-card); }
 
 /* v5: emphasis on a dark slab is acid, never acid-ink (the bridge rule would win on specificity). */
 .v5-scope .sig-brand-limits :is(h1,h2) em,
 .v5-scope .sig-brand-offer :is(h1,h2) em {
-  color: var(--color-v5-acid);
+  color: var(--color-acid);
   -webkit-text-fill-color: currentColor;
 }
 .sig-brand-page .sig-brand-hero-body { margin-top: 26px; }

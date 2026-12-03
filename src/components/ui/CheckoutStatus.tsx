@@ -23,7 +23,7 @@ export function CheckoutStatus({
   secondary: Action;
 }) {
   return (
-    <section className="bg-v5-paper-white border-b border-hairline min-h-[70vh]">
+    <section className="bg-paper-white border-b border-hairline min-h-[70vh]">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-16 pb-20 md:pt-20 md:pb-28">
         <div className="max-w-[920px]">
           <span className="eyebrow mb-6 block">{eyebrow}</span>
@@ -31,20 +31,20 @@ export function CheckoutStatus({
             {title} <em>{emphasis}</em>
           </h1>
           {body.map((p) => (
-            <p key={p} className="mt-8 text-[19px] leading-[1.6] text-v5-muted-light max-w-[68ch]">
+            <p key={p} className="mt-8 text-[19px] leading-[1.6] text-muted-light max-w-[68ch]">
               {p}
             </p>
           ))}
           <div data-md="skip" className="mt-12 flex flex-wrap gap-4">
             <Link
               href={primary.href}
-              className="inline-flex items-center h-[46px] px-5 rounded-v5-pill bg-v5-acid text-black font-medium shadow-v5-acid transition-transform hover:-translate-y-px"
+              className="inline-flex items-center h-[46px] px-5 rounded-pill bg-acid text-black font-medium shadow-acid transition-transform hover:-translate-y-px"
             >
               {primary.label}
             </Link>
             <Link
               href={secondary.href}
-              className="inline-flex items-center h-[46px] px-5 rounded-v5-pill border border-v5-line-light-2 text-v5-ink font-medium transition-colors hover:bg-v5-paper"
+              className="inline-flex items-center h-[46px] px-5 rounded-pill border border-line-light-2 text-ink font-medium transition-colors hover:bg-paper"
             >
               {secondary.label}
             </Link>

@@ -179,13 +179,13 @@ const entries = [
 function typeBadgeColor(type: string): string {
   switch (type) {
     case "New":
-      return "text-v5-acid-ink";
+      return "text-acid-ink";
     case "Improved":
-      return "text-blue-accent";
+      return "text-quote";
     case "Launch":
       return "text-text-primary";
     case "Fixed":
-      return "text-red-alert";
+      return "text-negative-light";
     default:
       return "text-text-tertiary";
   }
@@ -249,7 +249,7 @@ export default function ChangelogPage() {
           </p>
           <a
             href="https://my.sealmetrics.com/register"
-            className="inline-flex items-center px-7 py-3 text-[0.9rem] font-medium text-black bg-v5-acid shadow-v5-acid rounded-v5-pill no-underline hover:-translate-y-px transition"
+            className="inline-flex items-center px-7 py-3 text-[0.9rem] font-medium text-black bg-acid shadow-acid rounded-pill no-underline hover:-translate-y-px transition"
           >
             Start free
           </a>

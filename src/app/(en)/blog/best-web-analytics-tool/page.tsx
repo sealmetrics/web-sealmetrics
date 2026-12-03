@@ -234,10 +234,10 @@ export default function BestWebAnalyticsToolPage() {
       />
       <JsonLd data={faqPageSchema(faqs, "/blog/best-web-analytics-tool")} />
 
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block rounded-v5-pill bg-mint px-3 py-1 text-[0.7rem] font-medium tracking-[0.08em] uppercase text-[#1F5C48] mb-5">
+            <span className="inline-block rounded-pill bg-mint px-3 py-1 text-[0.7rem] font-medium tracking-[0.08em] uppercase text-[#1F5C48] mb-5">
               Comparisons
             </span>
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
@@ -251,7 +251,7 @@ export default function BestWebAnalyticsToolPage() {
             />
           </header>
 
-          <div className="mb-10 p-6 bg-warm-white border border-warm-100 rounded-v5-lg">
+          <div className="mb-10 p-6 bg-paper-white border border-warm-100 rounded-card">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
               Key takeaways
             </h2>
@@ -751,7 +751,7 @@ export default function BestWebAnalyticsToolPage() {
             </div>
 
             <div className="my-8 grid gap-3 sm:grid-cols-2">
-              <div className="rounded-v5 border border-warm-100 bg-v5-paper-white p-5">
+              <div className="rounded-box border border-warm-100 bg-paper-white p-5">
                 <Chip tone="req">What MCP is</Chip>
                 <p className="mt-3 text-[0.92rem] leading-[1.7] text-text-secondary">
                   A server you connect your own assistant to, once. It then
@@ -759,7 +759,7 @@ export default function BestWebAnalyticsToolPage() {
                   live, and follows up without anyone re-exporting a thing.
                 </p>
               </div>
-              <div className="rounded-v5 border border-warm-100 bg-v5-paper-white p-5">
+              <div className="rounded-box border border-warm-100 bg-paper-white p-5">
                 <Chip tone="risk">What MCP is not</Chip>
                 <p className="mt-3 text-[0.92rem] leading-[1.7] text-text-secondary">
                   A chat widget inside the vendor&rsquo;s dashboard. That is a
@@ -860,7 +860,7 @@ export default function BestWebAnalyticsToolPage() {
               </p>
             </div>
 
-            <div className="my-8 rounded-v5-lg border-l-2 border-quote bg-warm-white p-6">
+            <div className="my-8 rounded-card border-l-2 border-quote bg-paper-white p-6">
               <p className="text-[1.02rem] leading-[1.75] text-text-body">
                 A stated, simple, complete model beats a sophisticated model
                 applied to partial data — every time. Last-click over conversions without consent gaps is a defensible instrument. A{" "}
@@ -1058,7 +1058,7 @@ export default function BestWebAnalyticsToolPage() {
 
             <h2 className={h2Class}>How Sealmetrics scores against this list</h2>
 
-            <div className="rounded-v5-lg border-l-2 border-amber bg-amber-soft/30 p-5">
+            <div className="rounded-card border-l-2 border-warn bg-amber-soft/30 p-5">
               <Chip tone="test">Disclosure</Chip>
               <p className="mt-3 text-[0.95rem] leading-[1.75] text-text-body">
                 We build one of these platforms, so the checklist above is
@@ -1132,7 +1132,7 @@ export default function BestWebAnalyticsToolPage() {
             </ScrollableTable>
 
             <div className="my-8 grid gap-3 sm:grid-cols-2">
-              <div className="rounded-v5-lg border border-warm-100 bg-v5-paper-white p-6">
+              <div className="rounded-card border border-warm-100 bg-paper-white p-6">
                 <Chip tone="test">Where the points are lost</Chip>
                 <p className="mt-3 text-[0.95rem] leading-[1.7] text-text-body">
                   Requirement 10 — bots are detected and filtered out of the
@@ -1152,7 +1152,7 @@ export default function BestWebAnalyticsToolPage() {
                   the security questionnaire.
                 </p>
               </div>
-              <div className="rounded-v5-lg border border-warm-100 bg-v5-paper-white p-6">
+              <div className="rounded-card border border-warm-100 bg-paper-white p-6">
                 <Chip tone="risk">What it deliberately does not do</Chip>
                 <p className="mt-3 text-[0.95rem] leading-[1.7] text-text-body">
                   It measures events in aggregate — counts at channel, campaign,
@@ -1173,7 +1173,7 @@ export default function BestWebAnalyticsToolPage() {
                   ].map((t) => (
                     <li
                       key={t}
-                      className="rounded-v5-pill bg-pink-soft px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.04em] text-[#8F332D]"
+                      className="rounded-pill bg-pink-soft px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.04em] text-[#8F332D]"
                     >
                       {t}
                     </li>
@@ -1197,7 +1197,7 @@ export default function BestWebAnalyticsToolPage() {
               {faqs.map((faq) => (
                 <div
                   key={faq.question}
-                  className="rounded-v5 border border-warm-100 bg-warm-white p-5"
+                  className="rounded-box border border-warm-100 bg-paper-white p-5"
                 >
                   <p className={`${strongClass} text-[1rem]`}>{faq.question}</p>
                   <p className="mt-2 text-[0.95rem] leading-[1.75] text-text-secondary">

@@ -43,7 +43,7 @@ export default function MultiTouchAttributionPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Multi-Touch Attribution" }]} />
       <JsonLd data={articleSchema({ headline: "Why Multi-Touch Attribution Fails Without Complete Data", description: "Attribution models need complete data to work.", ...dates, url: "/blog/multi-touch-attribution-complete-data", category: "Attribution", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Multi-Touch Attribution", url: "/blog/multi-touch-attribution-complete-data" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -61,7 +61,7 @@ export default function MultiTouchAttributionPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -92,7 +92,7 @@ export default function MultiTouchAttributionPage() {
             final conversion. A typical eCommerce purchase might involve:
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 my-6 text-[0.9rem] space-y-2">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box my-6 text-[0.9rem] space-y-2">
             <p>
               <span className="font-mono text-text-tertiary mr-3">Day 1</span>
               <span className="text-text-body">

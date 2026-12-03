@@ -168,7 +168,7 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
             <LeadTurnstile onToken={setTurnstileToken} resetKey={turnstileResetKey} />
 
             {status === "error" && (
-              <p className="text-[0.85rem] text-red-alert">
+              <p className="text-[0.85rem] text-negative-light">
                 Something went wrong. Please try again.
               </p>
             )}

@@ -143,23 +143,23 @@ export default function McpDocsPage() {
       />
       <JsonLd data={faqPageSchema(faqs, "/docs/mcp")} />
 
-      <section className="bg-v5-paper border-b border-v5-line-light">
+      <section className="bg-paper border-b border-line-light">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-16 pb-20 md:pt-20 md:pb-28">
           <div className="max-w-[920px]">
             <span className="eyebrow mb-6 block">Connector reference</span>
             <h1 className="h-display mt-4">
               One endpoint, <em>your own account.</em>
             </h1>
-            <p className="mt-8 text-[19px] leading-[1.6] text-v5-muted-light max-w-[68ch]">
+            <p className="mt-8 text-[19px] leading-[1.6] text-muted-light max-w-[68ch]">
               The Sealmetrics MCP server exposes your analytics to an AI assistant as tools it can
               call in plain language. It is hosted, so there is nothing to install and nothing to keep
               updated. You point a client at one URL and authorise it with the Sealmetrics account you
               already have.
             </p>
-            <div className="mt-10 border border-v5-ink bg-v5-night text-v5-text-dark p-6 md:p-8 font-v5-mono text-[13px] leading-[1.8] overflow-x-auto">
-              <div className="text-[11px] uppercase tracking-[0.12em] text-v5-text-dark/50">Endpoint</div>
+            <div className="mt-10 border border-ink bg-night text-text-dark p-6 md:p-8 font-mono text-[13px] leading-[1.8] overflow-x-auto">
+              <div className="text-[11px] uppercase tracking-[0.12em] text-text-dark/50">Endpoint</div>
               <div className="mt-2 text-[15px]">{MCP_ENDPOINT}</div>
-              <div className="mt-4 text-v5-text-dark/45">
+              <div className="mt-4 text-text-dark/45">
                 // Streamable HTTP · OAuth 2.1 · read-only tool surface
               </div>
             </div>
@@ -167,20 +167,20 @@ export default function McpDocsPage() {
         </div>
       </section>
 
-      <section className="py-24 border-t border-v5-line-light bg-v5-paper">
+      <section className="py-24 border-t border-line-light bg-paper">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
-          <h2 className="font-semibold text-v5-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(30px, 3.6vw, 44px)" }}>
+          <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(30px, 3.6vw, 44px)" }}>
             At a glance
           </h2>
           <div className="mt-10 overflow-x-auto">
             <table className="w-full border-collapse text-[15px]">
               <tbody>
                 {facts.map((f) => (
-                  <tr key={f.label} className="border-b border-v5-line-light align-top">
-                    <th scope="row" className="text-left font-v5-mono text-[11px] uppercase tracking-[0.12em] text-v5-muted-light py-4 pr-8 whitespace-nowrap w-[240px]">
+                  <tr key={f.label} className="border-b border-line-light align-top">
+                    <th scope="row" className="text-left font-mono text-[11px] uppercase tracking-[0.12em] text-muted-light py-4 pr-8 whitespace-nowrap w-[240px]">
                       {f.label}
                     </th>
-                    <td className="py-4 text-v5-ink">{f.value}</td>
+                    <td className="py-4 text-ink">{f.value}</td>
                   </tr>
                 ))}
               </tbody>
@@ -189,12 +189,12 @@ export default function McpDocsPage() {
         </div>
       </section>
 
-      <section className="py-24 border-t border-v5-line-light bg-v5-paper-white">
+      <section className="py-24 border-t border-line-light bg-paper-white">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
-          <h2 className="font-semibold text-v5-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(30px, 3.6vw, 44px)" }}>
+          <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(30px, 3.6vw, 44px)" }}>
             How authorisation works
           </h2>
-          <p className="mt-6 text-[17px] leading-[1.65] text-v5-muted-light max-w-[70ch]">
+          <p className="mt-6 text-[17px] leading-[1.65] text-muted-light max-w-[70ch]">
             The server implements the MCP authorisation spec end to end, so a compliant client needs no
             manual configuration beyond the URL. An unauthenticated call is refused with a{" "}
             <code>401</code> whose <code>WWW-Authenticate</code> header points at the protected-resource
@@ -203,7 +203,7 @@ export default function McpDocsPage() {
             and runs the authorisation-code flow with PKCE. The user sees one browser screen, signs in
             with their Sealmetrics account and approves the request.
           </p>
-          <ul className="mt-8 space-y-3 text-[16px] leading-[1.65] text-v5-ink max-w-[70ch] list-none p-0">
+          <ul className="mt-8 space-y-3 text-[16px] leading-[1.65] text-ink max-w-[70ch] list-none p-0">
             {[
               "No client ID to request from us and no key to paste anywhere.",
               "The token carries analytics:read, and offline_access only so the client can refresh without asking again.",
@@ -211,7 +211,7 @@ export default function McpDocsPage() {
               "Revoking the authorisation in account settings kills the token immediately.",
             ].map((line) => (
               <li key={line} className="pl-6 relative">
-                <span aria-hidden className="absolute left-0 text-v5-muted-light">—</span>
+                <span aria-hidden className="absolute left-0 text-muted-light">—</span>
                 {line}
               </li>
             ))}
@@ -219,13 +219,13 @@ export default function McpDocsPage() {
         </div>
       </section>
 
-      <section className="py-24 border-t border-v5-line-light bg-v5-paper">
+      <section className="py-24 border-t border-line-light bg-paper">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10 grid md:grid-cols-2 gap-14">
           <div>
-            <h2 className="font-semibold text-v5-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(26px, 2.8vw, 36px)" }}>
+            <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(26px, 2.8vw, 36px)" }}>
               What it can do
             </h2>
-            <p className="mt-5 text-[16px] leading-[1.65] text-v5-muted-light">
+            <p className="mt-5 text-[16px] leading-[1.65] text-muted-light">
               The hosted endpoint lists more than 40 read-only tools and nothing that writes. Each one
               maps a business question to a canonical metric, so the model calls a documented contract
               instead of guessing at raw columns. The full list in the server documentation also covers
@@ -237,27 +237,27 @@ export default function McpDocsPage() {
               by business problem, are in the{" "}
               <Link href="/ai-analytics/prompts">prompt library</Link>.
             </p>
-            <ul className="mt-7 space-y-3 text-[16px] leading-[1.65] text-v5-ink list-none p-0">
+            <ul className="mt-7 space-y-3 text-[16px] leading-[1.65] text-ink list-none p-0">
               {canDo.map((line) => (
                 <li key={line} className="pl-6 relative">
-                  <span aria-hidden className="absolute left-0 text-v5-muted-light">—</span>
+                  <span aria-hidden className="absolute left-0 text-muted-light">—</span>
                   {line}
                 </li>
               ))}
             </ul>
           </div>
           <div>
-            <h2 className="font-semibold text-v5-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(26px, 2.8vw, 36px)" }}>
+            <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(26px, 2.8vw, 36px)" }}>
               What it will not do
             </h2>
-            <p className="mt-5 text-[16px] leading-[1.65] text-v5-muted-light">
+            <p className="mt-5 text-[16px] leading-[1.65] text-muted-light">
               The boundaries are architectural, not policy. Most of them are things the store cannot
               produce because it never collected them.
             </p>
-            <ul className="mt-7 space-y-3 text-[16px] leading-[1.65] text-v5-ink list-none p-0">
+            <ul className="mt-7 space-y-3 text-[16px] leading-[1.65] text-ink list-none p-0">
               {willNotDo.map((line) => (
                 <li key={line} className="pl-6 relative">
-                  <span aria-hidden className="absolute left-0 text-v5-muted-light">—</span>
+                  <span aria-hidden className="absolute left-0 text-muted-light">—</span>
                   {line}
                 </li>
               ))}
@@ -266,12 +266,12 @@ export default function McpDocsPage() {
         </div>
       </section>
 
-      <section className="py-24 border-t border-v5-line-light bg-v5-paper-white">
+      <section className="py-24 border-t border-line-light bg-paper-white">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
-          <h2 className="font-semibold text-v5-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(30px, 3.6vw, 44px)" }}>
+          <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(30px, 3.6vw, 44px)" }}>
             Connecting a client
           </h2>
-          <p className="mt-6 text-[17px] leading-[1.65] text-v5-muted-light max-w-[70ch]">
+          <p className="mt-6 text-[17px] leading-[1.65] text-muted-light max-w-[70ch]">
             Every client takes the same URL. The exact place you paste it differs, and the full
             walkthrough for each one, with the progressive-discovery option for tight context windows,
             lives in the{" "}
@@ -283,22 +283,22 @@ export default function McpDocsPage() {
           <div className="mt-10 overflow-x-auto">
             <table className="w-full border-collapse text-[15px]">
               <thead>
-                <tr className="border-b border-v5-ink">
-                  <th scope="col" className="text-left font-v5-mono text-[11px] uppercase tracking-[0.12em] text-v5-ink py-3 pr-8">Client</th>
-                  <th scope="col" className="text-left font-v5-mono text-[11px] uppercase tracking-[0.12em] text-v5-ink py-3">Where the URL goes</th>
+                <tr className="border-b border-ink">
+                  <th scope="col" className="text-left font-mono text-[11px] uppercase tracking-[0.12em] text-ink py-3 pr-8">Client</th>
+                  <th scope="col" className="text-left font-mono text-[11px] uppercase tracking-[0.12em] text-ink py-3">Where the URL goes</th>
                 </tr>
               </thead>
               <tbody>
                 {clients.map((c) => (
-                  <tr key={c.name} className="border-b border-v5-line-light align-top">
-                    <td className="py-4 pr-8 text-v5-ink font-semibold whitespace-nowrap">{c.name}</td>
-                    <td className="py-4 text-v5-ink font-v5-mono text-[13px]">{c.how}</td>
+                  <tr key={c.name} className="border-b border-line-light align-top">
+                    <td className="py-4 pr-8 text-ink font-semibold whitespace-nowrap">{c.name}</td>
+                    <td className="py-4 text-ink font-mono text-[13px]">{c.how}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="mt-8 text-[16px] leading-[1.65] text-v5-muted-light max-w-[70ch]">
+          <p className="mt-8 text-[16px] leading-[1.65] text-muted-light max-w-[70ch]">
             If a client asks for a local command instead of a URL, it does not support remote MCP yet.
             Use <code>npx @sealmetrics/mcp</code> with <code>SEALMETRICS_API_KEY</code> in the
             environment, which runs the server on your machine; its tools are listed in the server
@@ -307,12 +307,12 @@ export default function McpDocsPage() {
         </div>
       </section>
 
-      <section className="py-24 border-t border-v5-line-light bg-v5-paper">
+      <section className="py-24 border-t border-line-light bg-paper">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
-          <h2 className="font-semibold text-v5-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(30px, 3.6vw, 44px)" }}>
+          <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "clamp(30px, 3.6vw, 44px)" }}>
             Data handling
           </h2>
-          <p className="mt-6 text-[17px] leading-[1.65] text-v5-muted-light max-w-[70ch]">
+          <p className="mt-6 text-[17px] leading-[1.65] text-muted-light max-w-[70ch]">
             Sealmetrics is{" "}
             <Link href="/glossary/cookieless-analytics">cookieless analytics</Link>: no cookie, no
             persistent visitor identifier, and therefore no{" "}
@@ -320,7 +320,7 @@ export default function McpDocsPage() {
             connector reads. That is what makes an AI assistant safe to point at it — the model cannot
             leak an identifier that was never collected.
           </p>
-          <ul className="mt-8 space-y-3 text-[16px] leading-[1.65] text-v5-ink max-w-[70ch] list-none p-0">
+          <ul className="mt-8 space-y-3 text-[16px] leading-[1.65] text-ink max-w-[70ch] list-none p-0">
             {[
               "Data is collected and stored in the European Union, in Dublin, Ireland.",
               "Designed for GDPR from the architecture up (self-assessed) and aligned with the ePrivacy Directive; visitor data is not transferred outside the EU, so no Schrems II transfer arises for it.",
@@ -328,12 +328,12 @@ export default function McpDocsPage() {
               "The connector inherits those terms. It adds a reader, not a new collection.",
             ].map((line) => (
               <li key={line} className="pl-6 relative">
-                <span aria-hidden className="absolute left-0 text-v5-muted-light">—</span>
+                <span aria-hidden className="absolute left-0 text-muted-light">—</span>
                 {line}
               </li>
             ))}
           </ul>
-          <p className="mt-8 text-[16px] leading-[1.65] text-v5-muted-light max-w-[70ch]">
+          <p className="mt-8 text-[16px] leading-[1.65] text-muted-light max-w-[70ch]">
             Full detail on infrastructure and subprocessors is on the{" "}
             <Link href="/security">security page</Link>, and the agreement itself is at{" "}
             <Link href="/dpa">/dpa</Link>.
@@ -341,24 +341,24 @@ export default function McpDocsPage() {
         </div>
       </section>
 
-      <section className="py-24 border-t border-v5-line-light bg-v5-paper-white">
+      <section className="py-24 border-t border-line-light bg-paper-white">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
           <FaqSection items={faqs} locale="en" />
           <div data-md="skip" className="mt-16 flex flex-col sm:flex-row gap-3 flex-wrap">
             <Link
               href="/docs/integrations/mcp-server/"
-              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill bg-v5-acid px-6 text-[15px] font-medium text-black no-underline shadow-v5-acid transition hover:-translate-y-px"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-[15px] font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
             >
               Read the full documentation
             </Link>
             <Link
               href="/demo"
-              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-v5-pill border border-v5-line-light-2 px-6 text-[15px] font-medium text-v5-ink no-underline transition hover:bg-v5-paper"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-[15px] font-medium text-ink no-underline transition hover:bg-paper"
             >
               Book a technical walkthrough
             </Link>
           </div>
-          <p className="mt-8 font-v5-mono text-[11px] text-v5-muted-light uppercase tracking-[0.12em]">
+          <p className="mt-8 font-mono text-[11px] text-muted-light uppercase tracking-[0.12em]">
             Questions about the connector: <Link href="/contact">contact</Link>
           </p>
         </div>

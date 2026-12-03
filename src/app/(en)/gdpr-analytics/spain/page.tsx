@@ -127,7 +127,7 @@ export default function GdprAnalyticsSpainPage() {
         })}
       />
 
-      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-12">
+      <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Country — Spain · AEPD
@@ -138,7 +138,7 @@ export default function GdprAnalyticsSpainPage() {
               Sin banner de cookies.
             </em>
           </h1>
-          <p className="text-v5-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             The AEPD 2024 cookies guide carves out anonymous audience
             measurement from the consent obligation. This is what the
             carve-out requires, how it aligns with the CNIL and DSK
@@ -172,10 +172,10 @@ export default function GdprAnalyticsSpainPage() {
         ]}
       />
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">The 4 conditions of the AEPD exemption</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             The AEPD guide is less prescriptive than the CNIL&rsquo;s
             14-point self-assessment, but the substantive conditions
             converge. Four architectural requirements:
@@ -183,19 +183,19 @@ export default function GdprAnalyticsSpainPage() {
 
           <div className="mt-10 space-y-7">
             {criteria.map((c) => (
-              <div key={c.n} className="border border-v5-line-light rounded-v5-lg p-6 bg-v5-paper-white">
+              <div key={c.n} className="border border-line-light rounded-card p-6 bg-paper-white">
                 <div className="flex items-baseline gap-4 mb-3">
-                  <span className="font-v5-mono text-[13px] font-semibold text-brand">{c.n}</span>
-                  <h3 className="text-[18px] font-semibold text-v5-ink">{c.title}</h3>
+                  <span className="font-mono text-[13px] font-semibold text-brand">{c.n}</span>
+                  <h3 className="text-[18px] font-semibold text-ink">{c.title}</h3>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-4">
                   <div>
-                    <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.12em] text-v5-muted-light font-semibold">Spanish requirement</span>
-                    <p className="mt-2 text-[14.5px] leading-[1.65] text-v5-muted-light">{c.requirement}</p>
+                    <span className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-muted-light font-semibold">Spanish requirement</span>
+                    <p className="mt-2 text-[14.5px] leading-[1.65] text-muted-light">{c.requirement}</p>
                   </div>
                   <div>
-                    <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-semibold">Sealmetrics</span>
-                    <p className="mt-2 text-[14.5px] leading-[1.65] text-v5-ink">{c.us}</p>
+                    <span className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-semibold">Sealmetrics</span>
+                    <p className="mt-2 text-[14.5px] leading-[1.65] text-ink">{c.us}</p>
                   </div>
                 </div>
               </div>
@@ -204,10 +204,10 @@ export default function GdprAnalyticsSpainPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Public-sector and regulated industries</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             Spanish public-sector procurement (administraciones
             públicas, universities, hospitals, regional governments)
             applies stricter rules than commercial eCommerce — and the
@@ -215,7 +215,7 @@ export default function GdprAnalyticsSpainPage() {
             cleanly:
           </p>
 
-          <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-v5-muted-light list-none pl-0">
+          <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-muted-light list-none pl-0">
             {[
               "Analytics data hosted and processed only in the EU (Dublin); the only US sub-processor, Resend, sends account emails under SCCs + DPF.",
               "Signed DPA under GDPR Art. 28, available pre-filled for counter-signature.",
@@ -232,10 +232,10 @@ export default function GdprAnalyticsSpainPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Spanish primary sources</h2>
-          <ul className="mt-8 space-y-3 text-[15.5px] leading-[1.7] text-v5-muted-light list-none pl-0">
+          <ul className="mt-8 space-y-3 text-[15.5px] leading-[1.7] text-muted-light list-none pl-0">
             <li className="flex gap-3">
               <span className="text-brand" aria-hidden>—</span>
               <a href="https://www.aepd.es/guias/guia-cookies.pdf" target="_blank" rel="noopener noreferrer" className="text-brand underline decoration-1 underline-offset-2">
@@ -258,14 +258,14 @@ export default function GdprAnalyticsSpainPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Common DPO questions</h2>
-          <dl className="mt-12 divide-y divide-v5-line-light border-y border-v5-line-light">
+          <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
             {faqs.map((f) => (
               <div key={f.q} className="py-7">
-                <dt className="text-[17px] font-semibold text-v5-ink mb-3">{f.q}</dt>
-                <dd data-speakable className="faq-answer text-[15.5px] leading-[1.7] text-v5-muted-light max-w-[68ch]">
+                <dt className="text-[17px] font-semibold text-ink mb-3">{f.q}</dt>
+                <dd data-speakable className="faq-answer text-[15.5px] leading-[1.7] text-muted-light max-w-[68ch]">
                   {f.a}
                 </dd>
               </div>
@@ -274,42 +274,42 @@ export default function GdprAnalyticsSpainPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[960px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
-            <Link href="/consentless-analytics" className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Consentless analytics</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+            <Link href="/consentless-analytics" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Consentless analytics</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 The full legal framework — GDPR + ePrivacy + 6 EU authorities aligned.
               </p>
             </Link>
-            <Link href="/gdpr-analytics/france" className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Country</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">France — CNIL exemption</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+            <Link href="/gdpr-analytics/france" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Country</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">France — CNIL exemption</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 The 5 CNIL criteria and the 14-point self-assessment.
               </p>
             </Link>
-            <Link href="/gdpr-analytics/germany" className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Country</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Germany — §25 TDDDG</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+            <Link href="/gdpr-analytics/germany" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Country</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Germany — §25 TDDDG</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 The DSK orientation paper and the architectural exemption.
               </p>
             </Link>
-            <Link href="/reg-gap-analysis" className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Tool</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Regulatory gap analysis</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+            <Link href="/reg-gap-analysis" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Tool</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Regulatory gap analysis</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 Audit your stack requirement by requirement — and see where it falls out of compliance.
               </p>
             </Link>
-            <Link href="/blog/gdpr-analytics-spain-faq" className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5">
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Blog</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Spain FAQ — 7 direct answers</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+            <Link href="/blog/gdpr-analytics-spain-faq" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Blog</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Spain FAQ — 7 direct answers</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 Banner necessity, GA4 legality, LSSI fines — the questions online stores ask, also in Spanish.
               </p>
             </Link>

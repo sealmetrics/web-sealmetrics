@@ -43,7 +43,7 @@ export default function OmnibusGuidePage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "EU Digital Omnibus Marketer Guide" }]} />
       <JsonLd data={articleSchema({ headline: "The EU Digital Omnibus Explained: What Every Marketer Needs to Know in 2026", description: "Cookie banners could vanish for 60% of websites. First-party analytics gets explicit legal authorization.", ...dates, url: "/blog/eu-digital-omnibus-marketer-guide-2026", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "EU Digital Omnibus Marketer Guide", url: "/blog/eu-digital-omnibus-marketer-guide-2026" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -61,7 +61,7 @@ export default function OmnibusGuidePage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -76,7 +76,7 @@ export default function OmnibusGuidePage() {
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6">
             <p className="font-medium text-text-primary mb-2">TL;DR</p>
             <p>
               Cookie banners could vanish for approximately 60% of websites.{" "}
@@ -130,7 +130,7 @@ export default function OmnibusGuidePage() {
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">P2B Regulation</td>
-                  <td className="py-2.5 text-red-alert font-medium">Repealed</td>
+                  <td className="py-2.5 text-negative-light font-medium">Repealed</td>
                 </tr>
               </tbody>
             </table>
@@ -157,7 +157,7 @@ export default function OmnibusGuidePage() {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
-            <div className="p-5 bg-warm-white border border-warm-100 rounded-v5">
+            <div className="p-5 bg-paper-white border border-warm-100 rounded-box">
               <p className="text-[0.75rem] font-medium uppercase tracking-wider text-[#267A5E] mb-3">
                 No consent required
               </p>
@@ -167,8 +167,8 @@ export default function OmnibusGuidePage() {
                 <p>— Security cookies (fraud prevention, DDoS)</p>
               </div>
             </div>
-            <div className="p-5 bg-warm-white border border-warm-100 rounded-v5">
-              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-red-alert mb-3">
+            <div className="p-5 bg-paper-white border border-warm-100 rounded-box">
+              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-negative-light mb-3">
                 Still requires consent
               </p>
               <div className="text-[0.85rem] space-y-2 text-text-body">
@@ -228,7 +228,7 @@ export default function OmnibusGuidePage() {
             2. New cookie consent rules (Articles 88a & 88b)
           </h3>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
             <p>— One-click rejection mandatory (equal prominence to &ldquo;accept&rdquo;)</p>
             <p>— Six-month cooling-off period before re-requesting consent</p>
             <p>— Browsers must respect automated privacy preferences (24-48 month window)</p>
@@ -317,7 +317,7 @@ export default function OmnibusGuidePage() {
           </h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
-            <div className="p-5 bg-warm-white border border-warm-100 rounded-v5">
+            <div className="p-5 bg-paper-white border border-warm-100 rounded-box">
               <p className="text-[0.75rem] font-medium uppercase tracking-wider text-[#267A5E] mb-3">
                 Winners
               </p>
@@ -328,8 +328,8 @@ export default function OmnibusGuidePage() {
                 <p>— End users (fewer banners)</p>
               </div>
             </div>
-            <div className="p-5 bg-warm-white border border-warm-100 rounded-v5">
-              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-red-alert mb-3">
+            <div className="p-5 bg-paper-white border border-warm-100 rounded-box">
+              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-negative-light mb-3">
                 Losers
               </p>
               <div className="text-[0.85rem] space-y-2 text-text-body">
@@ -348,7 +348,7 @@ export default function OmnibusGuidePage() {
             Immediate actions (2026)
           </h3>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">1.</span>{" "}
               Audit your analytics stack — what tools do you use? Are they first-party or third-party?
@@ -367,7 +367,7 @@ export default function OmnibusGuidePage() {
             Pre-implementation (late 2026-2027)
           </h3>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">4.</span>{" "}
               Update privacy policies

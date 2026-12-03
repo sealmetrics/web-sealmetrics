@@ -115,7 +115,7 @@ export default function Ga4MigrationPage() {
       />
 
       {/* HERO */}
-      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-12">
+      <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span
             className="eyebrow mb-5"
@@ -130,7 +130,7 @@ export default function Ga4MigrationPage() {
             </em>
           </h1>
           <p
-            className="text-v5-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]"
+            className="text-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]"
             style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
           >
             GA4 is not a tool you migrate <em>off</em> — it is a tool you
@@ -165,10 +165,10 @@ export default function Ga4MigrationPage() {
       />
 
       {/* WHY TEAMS ARE MIGRATING */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Why teams are migrating in 2026</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             GA4 works. For Google Ads integration, for search-keyword
             joining, for the entry-level reporting most sites do not
             outgrow. The teams migrating are the ones that have
@@ -178,10 +178,10 @@ export default function Ga4MigrationPage() {
 
           <div className="mt-10 space-y-8">
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">
                 Pattern 1 — The CFO stopped accepting the reconciliation gap
               </h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 Marketing reports €X. The CRM reports €Y. Finance
                 reports €Z. The 25–40% gap eats hours of every quarterly
                 review and decisions wait another week. Eventually
@@ -198,10 +198,10 @@ export default function Ga4MigrationPage() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">
                 Pattern 2 — The DPO asked questions GA4 cannot answer
               </h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 A DPIA refresh, an authority audit, a Digital Omnibus
                 briefing — and suddenly the cookie banner, the US data
                 transfer and the Consent Mode v2 modelling all need
@@ -220,10 +220,10 @@ export default function Ga4MigrationPage() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">
                 Pattern 3 — The AI stack arrived and GA4 had no plug
               </h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 Marketing wants to query channel performance through
                 ChatGPT, Claude or an internal agent. GA4&rsquo;s
                 Data-Studio path is brittle for agents; the BigQuery
@@ -237,10 +237,10 @@ export default function Ga4MigrationPage() {
       </section>
 
       {/* THE APPROACH */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">The approach: parallel-run, not cutover</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             Every migration plan that says &ldquo;rip out GA4 and
             install the replacement&rdquo; is selling, not advising.
             The plan that works is the one that runs both tools side by
@@ -248,7 +248,7 @@ export default function Ga4MigrationPage() {
             old ones. Three reasons:
           </p>
 
-          <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-v5-muted-light list-none pl-0">
+          <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-muted-light list-none pl-0">
             {[
               "Side-by-side comparison is the only honest way to measure your real data gap against your own CRM.",
               "Google Ads conversion import lives in GA4. Removing GA4 day one breaks bidding signals on Google Ads.",
@@ -264,10 +264,10 @@ export default function Ga4MigrationPage() {
       </section>
 
       {/* THE CHECKLIST */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">The 30-day parallel-run checklist</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             One day of setup, four weeks of comparison, one meeting at
             day 30 to decide what stays where.
           </p>
@@ -306,12 +306,12 @@ export default function Ga4MigrationPage() {
               },
             ].map((item) => (
               <li key={item.week} className="flex gap-6">
-                <span className="font-v5-mono text-[13px] font-semibold text-brand pt-1 min-w-[80px]">
+                <span className="font-mono text-[13px] font-semibold text-brand pt-1 min-w-[80px]">
                   {item.week}
                 </span>
                 <div>
-                  <h3 className="text-[17px] font-semibold text-v5-ink mb-2">{item.title}</h3>
-                  <p className="text-[15.5px] leading-[1.7] text-v5-muted-light">{item.body}</p>
+                  <h3 className="text-[17px] font-semibold text-ink mb-2">{item.title}</h3>
+                  <p className="text-[15.5px] leading-[1.7] text-muted-light">{item.body}</p>
                 </div>
               </li>
             ))}
@@ -319,7 +319,7 @@ export default function Ga4MigrationPage() {
         </div>
       </section>
 
-      <section className="pb-4 bg-v5-paper-white">
+      <section className="pb-4 bg-paper-white">
         <div className="max-w-[1000px] mx-auto px-5 sm:px-8">
           <CommercialModule
             hook="Ready for Day 0? We help you install the pixel alongside GA4 today — the parallel month starts the moment it fires."
@@ -328,16 +328,16 @@ export default function Ga4MigrationPage() {
       </section>
 
       {/* WHAT YOU KEEP / REPLACE */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[1000px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">What you keep, what you replace</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">
                 Keep GA4 for
               </h3>
-              <ul className="space-y-3 text-[15px] leading-[1.7] text-v5-ink list-none pl-0">
+              <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
                 {[
                   "Google Ads conversion import (the bidding signal).",
                   "Search Console keyword joining (organic search query data).",
@@ -352,11 +352,11 @@ export default function Ga4MigrationPage() {
               </ul>
             </div>
 
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">
                 Replace with Sealmetrics
               </h3>
-              <ul className="space-y-3 text-[15px] leading-[1.7] text-v5-ink list-none pl-0">
+              <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
                 {[
                   "Revenue and conversion reporting (the number you decide on).",
                   "Channel mix and paid ROAS for board-level reporting.",
@@ -373,7 +373,7 @@ export default function Ga4MigrationPage() {
             </div>
           </div>
 
-          <p className="mt-10 text-[15px] leading-[1.7] text-v5-muted-light text-center max-w-[60ch] mx-auto">
+          <p className="mt-10 text-[15px] leading-[1.7] text-muted-light text-center max-w-[60ch] mx-auto">
             For the feature-by-feature comparison, see{" "}
             <Link
               href="/vs-ga4"
@@ -394,16 +394,16 @@ export default function Ga4MigrationPage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Common migration questions</h2>
-          <dl className="mt-12 divide-y divide-v5-line-light border-y border-v5-line-light">
+          <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
             {faqs.map((f) => (
               <div key={f.q} className="py-7">
-                <dt className="text-[17px] font-semibold text-v5-ink mb-3">{f.q}</dt>
+                <dt className="text-[17px] font-semibold text-ink mb-3">{f.q}</dt>
                 <dd
                   data-speakable
-                  className="faq-answer text-[15.5px] leading-[1.7] text-v5-muted-light max-w-[68ch]"
+                  className="faq-answer text-[15.5px] leading-[1.7] text-muted-light max-w-[68ch]"
                 >
                   {f.a}
                 </dd>
@@ -414,26 +414,26 @@ export default function Ga4MigrationPage() {
       </section>
 
       {/* CASE STUDY */}
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[860px] mx-auto px-5 sm:px-8">
-          <span className="font-v5-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
+          <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
             Migrated past a Google-Analytics stack
           </span>
-          <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-v5-ink mt-3 mb-6 leading-[1.15]">
+          <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-ink mt-3 mb-6 leading-[1.15]">
             How Palladium Hotel Group ran the <em className="italic-accent">30-day parallel</em>.
           </h2>
           <blockquote
             className="border-l-[3px] pl-6 py-1 italic"
-            style={{ borderColor: "var(--color-v5-quote)", color: "var(--color-v5-ink)" }}
+            style={{ borderColor: "var(--color-quote)", color: "var(--color-ink)" }}
           >
             <p className="text-[20px] leading-[1.45] tracking-[-0.01em] font-medium">
               &ldquo;The data Sealmetrics delivers is agnostic, unbiased and neutral. There&rsquo;s no black box.&rdquo;
             </p>
-            <cite className="block mt-4 not-italic font-v5-mono text-[11px] uppercase tracking-[0.1em] text-v5-muted-light font-semibold">
+            <cite className="block mt-4 not-italic font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
               Toni Andújar · Digital &amp; Direct Sales Director · Palladium Hotel Group
             </cite>
           </blockquote>
-          <p className="mt-6 text-[15.5px] leading-[1.65] text-v5-ink">
+          <p className="mt-6 text-[15.5px] leading-[1.65] text-ink">
             Palladium ran Sealmetrics alongside their existing GA-tier
             stack for the first month. The audit surfaced 40% of inbound
             traffic with no source/medium attribution in GA, 35% of
@@ -445,7 +445,7 @@ export default function Ga4MigrationPage() {
           </p>
           <Link
             href="/case-studies/palladium-hotel-group"
-            className="inline-flex items-center gap-2 mt-6 text-v5-ink font-semibold no-underline border-b border-v5-line-light-2 pb-px hover:border-v5-ink"
+            className="inline-flex items-center gap-2 mt-6 text-ink font-semibold no-underline border-b border-line-light-2 pb-px hover:border-ink"
           >
             Read the full Palladium case study →
           </Link>

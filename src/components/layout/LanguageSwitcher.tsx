@@ -30,7 +30,7 @@ export function LanguageSwitcher({ locale }: { locale: Locale }) {
   return (
     <Link
       href={targetHref}
-      className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] px-2 text-[0.85rem] font-medium text-v5-muted-dark hover:text-white transition-colors no-underline uppercase tracking-wide"
+      className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] px-2 text-[0.85rem] font-medium text-muted-dark hover:text-white transition-colors no-underline uppercase tracking-wide"
       hrefLang={targetLocale}
       aria-label={targetLocale === "es" ? "Cambiar a español" : "Switch to English"}
     >

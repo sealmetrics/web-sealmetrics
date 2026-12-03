@@ -8,12 +8,12 @@
  * reuse the data colours CLAUDE.md allows: red alert, acid-ink, amber.
  */
 .sig-wnc-page {
-  --ink: var(--color-v5-ink);
-  --acid: var(--color-v5-acid);
-  --acid-ink: var(--color-v5-acid-ink);
-  --paper: var(--color-v5-paper);
-  --white: var(--color-v5-paper-white);
-  --muted: var(--color-v5-muted-light);
+  --ink: var(--color-ink);
+  --acid: var(--color-acid);
+  --acid-ink: var(--color-acid-ink);
+  --paper: var(--color-paper);
+  --white: var(--color-paper-white);
+  --muted: var(--color-muted-light);
   --rule: rgba(17, 20, 18, 0.24);
   --alert: #b5423b;
   --amber: #e8b84b;
@@ -21,7 +21,7 @@
   padding-top:0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--font-v5-sans), Onest, sans-serif;
+  font-family: var(--font-sans);
 }
 .sig-wnc-page *,
 .sig-wnc-page *:before,
@@ -81,7 +81,7 @@
   align-items: center;
   margin-bottom: 46px;
   color: var(--muted);
-  font: 500 10px/1.5 var(--font-v5-mono), monospace;
+  font: 500 10px/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -95,7 +95,7 @@
 .sig-wnc-eyebrow,
 .sig-wnc-tag {
   margin-bottom: 24px !important;
-  font: 500 10px/1.5 var(--font-v5-mono), monospace;
+  font: 500 10px/1.5 var(--font-mono), monospace;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -103,38 +103,38 @@
 .sig-wnc-tag {
   display: inline-block;
   padding: 8px 10px;
-  background: var(--color-v5-night);
-  color: var(--acid);border-radius:var(--radius-v5-pill)}
+  background: var(--color-night);
+  color: var(--acid);border-radius:var(--radius-pill)}
 .sig-wnc-tag-light {
   background: var(--acid);
-  color: var(--ink);border-radius:var(--radius-v5-pill)}
+  color: var(--ink);border-radius:var(--radius-pill)}
 .sig-wnc-mini {
   display: block;
   color: var(--muted);
-  font: 500 10px/1.5 var(--font-v5-mono), monospace;
+  font: 500 10px/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 .sig-wnc-hero h1 {
   max-width: 900px;
-  font-size: var(--text-v5-h1);
+  font-size: var(--text-h1);
   font-weight: 600;
   letter-spacing:-.055em;
-  line-height: var(--leading-v5-display);
+  line-height: var(--leading-display);
 }
 .sig-wnc-page h2 {
-  font-size: var(--text-v5-h2);
+  font-size: var(--text-h2);
   font-weight: 600;
   letter-spacing: -0.045em;
-  line-height: var(--leading-v5-heading);
+  line-height: var(--leading-heading);
 }
 .sig-wnc-hero h1 em,
-.sig-wnc-page h2 em {color:var(--color-v5-acid-ink);
+.sig-wnc-page h2 em {color:var(--color-acid-ink);
   font-style: normal;
   -webkit-text-stroke:0;
 }
 .sig-wnc-section-ink h2 em {
-  color:var(--color-v5-acid) !important;-webkit-text-fill-color:currentColor;
+  color:var(--color-acid) !important;-webkit-text-fill-color:currentColor;
 }
 .sig-wnc-hero-body {
   max-width: 700px;
@@ -156,22 +156,22 @@
   justify-content: space-between;
   min-height: 52px;
   padding: 14px 18px;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   font-size: 14px;
   font-weight: 600;
   transition:
     box-shadow 140ms ease,
-    transform 140ms ease;border-radius:var(--radius-v5-pill)}
+    transform 140ms ease;border-radius:var(--radius-pill)}
 .sig-wnc-button:hover {
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
   transform:translateY(-1px);
 }
 .sig-wnc-page .sig-wnc-button-acid {
   background: var(--acid);
-  color: var(--ink);border-radius:var(--radius-v5-pill)}
+  color: var(--ink);border-radius:var(--radius-pill)}
 .sig-wnc-page .sig-wnc-button-dark {
-  background: var(--color-v5-night);
-  color: var(--white);border-radius:var(--radius-v5-pill)}
+  background: var(--color-night);
+  color: var(--white);border-radius:var(--radius-pill)}
 .sig-wnc-text-link {
   border-bottom: 1px solid currentColor;
   font-size: 14px;
@@ -181,7 +181,7 @@
 .sig-wnc-byline {
   margin-top: 28px !important;
   color: var(--muted);
-  font: 500 9px/1.7 var(--font-v5-mono), monospace;
+  font: 500 9px/1.7 var(--font-mono), monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -195,14 +195,14 @@
 
 /* The "what changes / what does not" module, ink slab with the acid shadow. */
 .sig-wnc-frame {
-  border: 1px solid var(--color-v5-line-light-2);
-  background: var(--color-v5-night);
-  box-shadow:var(--shadow-v5-window);
-  color: var(--white);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);
+  background: var(--color-night);
+  box-shadow:var(--shadow-window);
+  color: var(--white);border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-frame-title {
   padding: 15px 18px;
   border-bottom: 1px solid rgba(255, 253, 247, 0.25);
-  font: 500 9px/1.4 var(--font-v5-mono), monospace;
+  font: 500 9px/1.4 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -217,7 +217,7 @@
 }
 .sig-wnc-frame-row > span {
   color: var(--amber);
-  font: 500 9px/1 var(--font-v5-mono), monospace;
+  font: 500 9px/1 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -245,7 +245,7 @@
   background: var(--white);
 }
 .sig-wnc-section-ink {
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--white);
   border-bottom-color: rgba(255, 253, 247, 0.25);
 }
@@ -273,9 +273,9 @@
   display: inline-block;
   padding: 4px 8px;
   border: 1px solid currentColor;
-  font: 500 11px/1.3 var(--font-v5-mono), monospace;
+  font: 500 11px/1.3 var(--font-mono), monospace;
   letter-spacing: 0.04em;
-  white-space: nowrap;border-radius:var(--radius-v5);overflow:clip}
+  white-space: nowrap;border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-mark-no {
   color: var(--alert);
 }
@@ -313,11 +313,11 @@
 }
 .sig-wnc-panel {
   padding: 24px;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--white);
-  box-shadow:var(--shadow-v5-float);border-radius:var(--radius-v5);overflow:clip}
+  box-shadow:var(--shadow-float);border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-panel-acid {
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 .sig-wnc-panel h3 {
   font-size: 22px;
@@ -328,7 +328,7 @@
 .sig-wnc-panel-label {
   margin-bottom: 16px !important;
   color: var(--muted);
-  font: 500 10px/1.5 var(--font-v5-mono), monospace;
+  font: 500 10px/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -343,10 +343,10 @@
 .sig-wnc-svg-text,
 .sig-wnc-svg-strong {
   fill: currentColor;
-  font-family: var(--font-v5-sans), Onest, sans-serif;
+  font-family: var(--font-sans);
 }
 .sig-wnc-svg-mono {
-  font: 500 10px var(--font-v5-mono), monospace;
+  font: 500 10px var(--font-mono), monospace;
   letter-spacing: 0.08em;
 }
 .sig-wnc-svg-text {
@@ -398,22 +398,22 @@
   grid-template-columns: repeat(4, 1fr);
   margin: 0;
   padding: 0;
-  border-top: 1px solid var(--color-v5-line-light-2);
-  border-left: 1px solid var(--color-v5-line-light-2);
+  border-top: 1px solid var(--color-line-light-2);
+  border-left: 1px solid var(--color-line-light-2);
   list-style: none;
 }
 .sig-wnc-steps li {
   min-height: 280px;
   padding: 24px;
-  border-right: 1px solid var(--color-v5-line-light-2);
-  border-bottom: 1px solid var(--color-v5-line-light-2);
+  border-right: 1px solid var(--color-line-light-2);
+  border-bottom: 1px solid var(--color-line-light-2);
   background: var(--white);
 }
 .sig-wnc-steps li > span {
   display: inline-block;
   padding: 6px 8px;
   background: var(--acid);
-  font: 500 10px/1 var(--font-v5-mono), monospace;
+  font: 500 10px/1 var(--font-mono), monospace;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -441,11 +441,11 @@
   align-items: center;
   margin-top: 24px;
   padding: 18px 24px;
-  border: 1px solid var(--color-v5-line-light-2);
-  background: var(--white);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);
+  background: var(--white);border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-retention-label {
   color: var(--muted);
-  font: 500 10px/1.5 var(--font-v5-mono), monospace;
+  font: 500 10px/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -459,13 +459,13 @@
   gap: 10px;
   align-items: baseline;
   padding: 8px 12px;
-  border: 1px solid var(--color-v5-line-light-2);
-  font-size: 14px;border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);
+  font-size: 14px;border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-retention dt {
   color: var(--muted);
 }
 .sig-wnc-retention dd {
-  font: 500 12px/1.4 var(--font-v5-mono), monospace;
+  font: 500 12px/1.4 var(--font-mono), monospace;
 }
 
 /* ---------- The three questions ---------- */
@@ -481,7 +481,7 @@
 .sig-wnc-lcol-head {
   padding: 0 18px;
   color: var(--muted);
-  font: 500 10px/1.5 var(--font-v5-mono), monospace;
+  font: 500 10px/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -507,8 +507,8 @@
   gap: 6px;
   align-content: start;
   padding: 18px;
-  border: 1px solid var(--color-v5-line-light-2);
-  background: var(--white);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);
+  background: var(--white);border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-la .sig-wnc-mini {
   display: none;
 }
@@ -532,7 +532,7 @@
   border-left: 4px solid var(--amber);
 }
 .sig-wnc-la-res {
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
 }
 .sig-wnc-la-ok.sig-wnc-la-res {
   background: var(--acid);
@@ -544,8 +544,8 @@
 /* ---------- Tables ---------- */
 .sig-wnc-table-wrap {
   overflow-x: auto;
-  border: 1px solid var(--color-v5-line-light-2);
-  background: var(--white);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--color-line-light-2);
+  background: var(--white);border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-table-wrap table {
   width: 100%;
   min-width: 760px;
@@ -554,8 +554,8 @@
 .sig-wnc-table-wrap th,
 .sig-wnc-table-wrap td {
   padding: 16px 18px;
-  border-right: 1px solid var(--color-v5-line-light-2);
-  border-bottom: 1px solid var(--color-v5-line-light-2);
+  border-right: 1px solid var(--color-line-light-2);
+  border-bottom: 1px solid var(--color-line-light-2);
   text-align: left;
   vertical-align: top;
 }
@@ -566,9 +566,9 @@
   border-bottom: 0;
 }
 .sig-wnc-table-wrap thead th {
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--acid);
-  font: 500 9px/1.5 var(--font-v5-mono), monospace;
+  font: 500 9px/1.5 var(--font-mono), monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -598,7 +598,7 @@
 .sig-wnc-code {
   min-width: 0;
   padding: 24px;
-  border: 1px solid rgba(255, 253, 247, 0.3);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid rgba(255, 253, 247, 0.3);border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-code .sig-wnc-panel-label {
   color: rgba(255, 253, 247, 0.72);
 }
@@ -609,8 +609,8 @@
   border: 1px solid rgba(255, 253, 247, 0.3);
   background: #181c19;
   color: var(--white);
-  font: 500 12.5px/1.6 var(--font-v5-mono), monospace;
-  white-space: pre;border-radius:var(--radius-v5);overflow:clip}
+  font: 500 12.5px/1.6 var(--font-mono), monospace;
+  white-space: pre;border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-code .sig-wnc-verdict {
   color: var(--white);
 }
@@ -622,9 +622,9 @@
 .sig-wnc-copy {
   min-width: 0;
   padding: 22px 24px;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--paper);
-  box-shadow:var(--shadow-v5-float);border-radius:var(--radius-v5);overflow:clip}
+  box-shadow:var(--shadow-float);border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-copy-head {
   display: flex;
   flex-wrap: wrap;
@@ -640,13 +640,13 @@
 }
 .sig-wnc-copy button {
   padding: 8px 12px;
-  border: 1px solid var(--color-v5-line-light-2);
-  background: var(--color-v5-night);
+  border: 1px solid var(--color-line-light-2);
+  background: var(--color-night);
   color: var(--white);
-  font: 600 12px/1 var(--font-v5-sans), Onest, sans-serif;
-  cursor: pointer;border-radius:var(--radius-v5-pill)}
+  font: 600 12px/1 var(--font-sans);
+  cursor: pointer;border-radius:var(--radius-pill)}
 .sig-wnc-copy button:hover {
-  box-shadow:var(--shadow-v5-float);
+  box-shadow:var(--shadow-float);
   transform:translateY(-1px);
 }
 .sig-wnc-copy button:focus-visible {
@@ -664,16 +664,16 @@
   gap: 10px;
   margin-top: 24px;
   padding: 26px;
-  border: 1px solid var(--color-v5-line-light-2);
-  background: var(--color-v5-night);
+  border: 1px solid var(--color-line-light-2);
+  background: var(--color-night);
   color: var(--white);
-  box-shadow:var(--shadow-v5-window);border-radius:var(--radius-v5);overflow:clip}
+  box-shadow:var(--shadow-window);border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-proof .sig-wnc-mini {
   color: rgba(255, 253, 247, 0.72);
 }
 .sig-wnc-proof strong {
   color: var(--acid);
-  font: 500 clamp(32px, 4vw, 56px)/1 var(--font-v5-mono), monospace;
+  font: 500 clamp(32px, 4vw, 56px)/1 var(--font-mono), monospace;
   letter-spacing: -0.04em;
 }
 .sig-wnc-proof p {
@@ -687,18 +687,18 @@
 
 /* ---------- FAQ (plain, not an accordion) ---------- */
 .sig-wnc-faq {
-  border-top: 1px solid var(--color-v5-line-light-2);
+  border-top: 1px solid var(--color-line-light-2);
 }
 .sig-wnc-faq > div {
   display: grid;
   grid-template-columns: 60px minmax(0, 1fr);
   gap: 24px;
   padding: 30px 18px;
-  border-bottom: 1px solid var(--color-v5-line-light-2);
+  border-bottom: 1px solid var(--color-line-light-2);
 }
 .sig-wnc-faq > div > span {
   padding-top: 8px;
-  font: 500 10px/1.4 var(--font-v5-mono), monospace;
+  font: 500 10px/1.4 var(--font-mono), monospace;
   letter-spacing: 0.1em;
 }
 .sig-wnc-faq h3 {
@@ -730,12 +730,12 @@
 /* ---------- Final ---------- */
 .sig-wnc-final {
   padding-block: clamp(100px, 12vw, 180px);
-  background: var(--color-v5-night);
-  color: var(--color-v5-text-dark);
+  background: var(--color-night);
+  color: var(--color-text-dark);
 }
 .sig-wnc-final h2 em,
 .sig-wnc-final .sig-wnc-tag {
-  color:var(--color-v5-acid) !important;
+  color:var(--color-acid) !important;
 }
 .sig-wnc-final h2 {
   max-width: 1100px;
@@ -802,14 +802,14 @@
     margin-bottom: 34px;
   }
   .sig-wnc-hero h1 {
-    font-size: var(--text-v5-h2);
+    font-size: var(--text-h2);
   }
   .sig-wnc-page h2 {
-    font-size: var(--text-v5-h2);
+    font-size: var(--text-h2);
   }
   .sig-wnc-frame {
     margin-right: 10px;
-    box-shadow:var(--shadow-v5-float);
+    box-shadow:var(--shadow-float);
   }
   .sig-wnc-steps {
     grid-template-columns: 1fr;
@@ -831,19 +831,19 @@
 
 /* v5: the closing slab is dark, so its primary button turns acid and its text stays light. */
 .sig-wnc-page .sig-wnc-final .sig-wnc-button-dark {
-  background: var(--color-v5-acid);
+  background: var(--color-acid);
   color: #000;
   border-color: transparent;
 }
 .sig-wnc-page .sig-wnc-final .sig-wnc-text-link,
 .sig-wnc-page .sig-wnc-final > p:not(.sig-wnc-tag) {
-  color: var(--color-v5-text-dark);
+  color: var(--color-text-dark);
 }
 
 /* v5: emphasis on a dark slab is acid, never acid-ink (the bridge rule would win on specificity). */
 .v5-scope .sig-wnc-section-ink :is(h1,h2) em,
 .v5-scope .sig-wnc-proof :is(h1,h2) em,
 .v5-scope .sig-wnc-final :is(h1,h2) em {
-  color: var(--color-v5-acid);
+  color: var(--color-acid);
   -webkit-text-fill-color: currentColor;
 }

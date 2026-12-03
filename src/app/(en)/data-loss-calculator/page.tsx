@@ -43,7 +43,7 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "Data Loss Calculator", url: "/data-loss-calculator" }])} />
       <JsonLd data={webApplicationSchema({ name: "Data Loss Calculator", description: "Estimate how much traffic and revenue GA4 would miss, based on the consent rejection we see across our clients.", url: "/data-loss-calculator" })} />
 
-      <section className="relative overflow-hidden bg-warm-white pt-28 md:pt-32 pb-10">
+      <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-10">
         <div className="max-w-[900px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Data loss calculator
@@ -57,7 +57,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="pb-28 bg-warm-white">
+      <section className="pb-28 bg-paper-white">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <Calculator />
         </div>
@@ -102,8 +102,8 @@ export default function Page() {
 
       <FinalCtaSharedV3
         locale="en"
-        titleEn={<>See the gap on <em className="not-italic font-medium text-v5-acid">your actual traffic.</em></>}
-        titleEs={<>Ve el gap sobre <em className="not-italic font-medium text-v5-acid">tu tráfico real.</em></>}
+        titleEn={<>See the gap on <em className="not-italic font-medium text-acid">your actual traffic.</em></>}
+        titleEs={<>Ve el gap sobre <em className="not-italic font-medium text-acid">tu tráfico real.</em></>}
         ledeEn="30 minutes. We run your own site through Sealmetrics and compare with your current analytics — live."
         ledeEs="30 min. Pasamos tu web por Sealmetrics y comparamos con tu analítica actual — en directo."
       />

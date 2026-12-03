@@ -71,7 +71,7 @@ export default function Page() {
         })}
       />
 
-      <section className="relative overflow-hidden bg-warm-white pt-28 md:pt-32 pb-16">
+      <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-16">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Glossary</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
@@ -83,14 +83,14 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-10 bg-v5-paper-white border-t border-warm-100 sticky top-0 z-10">
+      <section className="py-10 bg-paper-white border-t border-warm-100 sticky top-0 z-10">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <nav aria-label="Jump to letter" className="flex flex-wrap gap-1.5">
             {letters.map((letter) => (
               <a
                 key={letter}
                 href={`#${letter}`}
-                className="inline-flex items-center justify-center min-w-[32px] h-8 px-2 font-mono text-[12px] font-bold text-ink-soft no-underline border border-warm-100 rounded-v5 hover:border-warm-200 hover:text-ink transition-colors"
+                className="inline-flex items-center justify-center min-w-[32px] h-8 px-2 font-mono text-[12px] font-bold text-ink-soft no-underline border border-warm-100 rounded-box hover:border-warm-200 hover:text-ink transition-colors"
               >
                 {letter}
               </a>
@@ -102,7 +102,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-16 bg-v5-paper-white">
+      <section className="py-16 bg-paper-white">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           {letters.map((letter) => (
             <div key={letter} id={letter} className="mb-14 last:mb-0 scroll-mt-24">
@@ -129,14 +129,14 @@ export default function Page() {
                     <Link
                       key={term.slug}
                       href={`/glossary/${term.slug}`}
-                      className="block p-5 bg-v5-paper-white border border-warm-100 rounded-v5-lg no-underline group transition-all hover:border-warm-200 hover:-translate-y-0.5"
+                      className="block p-5 bg-paper-white border border-warm-100 rounded-card no-underline group transition-all hover:border-warm-200 hover:-translate-y-0.5"
                     >
                       {body}
                     </Link>
                   ) : (
                     <div
                       key={term.slug}
-                      className="block p-5 bg-warm-white border border-warm-100 rounded-v5-lg group"
+                      className="block p-5 bg-paper-white border border-warm-100 rounded-card group"
                     >
                       {body}
                     </div>

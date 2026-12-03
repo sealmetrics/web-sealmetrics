@@ -4,9 +4,9 @@
 .sig-sector-contrast {
   width: 100%;
   border-collapse: collapse;
-  border: 1px solid var(--color-v5-line-light-2);
+  border: 1px solid var(--color-line-light-2);
   background: var(--white);
-  box-shadow:var(--shadow-v5-float);border-radius:var(--radius-v5);overflow:clip}
+  box-shadow:var(--shadow-float);border-radius:var(--radius-box);overflow:clip}
 .sig-sector-contrast th,
 .sig-sector-contrast td {
   padding: 18px 22px;
@@ -14,9 +14,9 @@
   text-align: left;
 }
 .sig-sector-contrast thead th {
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--white);
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -28,7 +28,7 @@
   letter-spacing: -0.03em;
 }
 .sig-sector-contrast td {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: clamp(20px, 2vw, 30px);
   font-weight: 500;
   letter-spacing: -0.03em;
@@ -39,7 +39,7 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
   background: var(--rule);
-  border: 1px solid var(--rule);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--rule);border-radius:var(--radius-box);overflow:clip}
 .sig-sector-questions article {
   background: var(--white);
   padding: 24px 22px 28px;
@@ -76,17 +76,17 @@
 .sig-sector-bar-track {
   height: 10px;
   background: var(--paper);
-  border: 1px solid var(--rule);border-radius:var(--radius-v5);overflow:clip}
+  border: 1px solid var(--rule);border-radius:var(--radius-box);overflow:clip}
 .sig-sector-bar-track span {
   display: block;
   height: 100%;
-  background: var(--color-v5-night);
+  background: var(--color-night);
 }
 .sig-sector-bars li:first-child .sig-sector-bar-track span {
   background: var(--acid-ink);
 }
 .sig-sector-bar-count {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 12px;
   font-weight: 500;
   min-width: 5ch;
@@ -101,7 +101,7 @@
   flex-wrap: wrap;
 }
 .sig-sector-download span {
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -147,7 +147,7 @@
   display: block;
   margin-top: 12px;
   font-style: normal;
-  font-family: var(--font-v5-mono), monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;

@@ -51,14 +51,14 @@ export default function AttributionWindowPage() {
         })}
       />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Attribution Window", url: "/glossary/attribution-window" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
           <header className="mb-12">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Attribution Window</h1>
           </header>
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+            <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
               <p className="text-[1rem] text-text-primary font-medium">
                 The time period after a marketing touchpoint during which a subsequent conversion is credited to that touchpoint. Outside the window, the touchpoint receives no credit.
               </p>

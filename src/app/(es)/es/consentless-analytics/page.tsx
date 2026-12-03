@@ -133,7 +133,7 @@ export default function ConsentlessAnalyticsPillarEs() {
         })}
       />
 
-      <section className="relative overflow-hidden bg-v5-paper pt-28 md:pt-32 pb-12">
+      <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Pillar — Analítica sin consentimiento
@@ -144,7 +144,7 @@ export default function ConsentlessAnalyticsPillarEs() {
               Diseñado para cumplir el RGPD, no por papeleo.
             </em>
           </h1>
-          <p className="text-v5-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             Los requisitos de consentimiento dependen del tratamiento y de
             las normas aplicables. Revisa la configuración técnica junto a
             la guía oficial para entender cuándo la medición puede
@@ -178,10 +178,10 @@ export default function ConsentlessAnalyticsPillarEs() {
         ]}
       />
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Por qué los banners de cookies dejaron de funcionar</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             Los banners de consentimiento nunca fueron una estrategia de
             medición — fueron un instrumento de compliance pegado encima
             de una estrategia de medición que asumía que todos decían
@@ -191,8 +191,8 @@ export default function ConsentlessAnalyticsPillarEs() {
 
           <div className="mt-10 space-y-8">
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">Las tasas de rechazo superaron la línea de break-even</h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">Las tasas de rechazo superaron la línea de break-even</h3>
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 Cuando el visitante europeo medio decía sí el 80% del
                 tiempo, la analítica de cookies absorbía la pérdida del
                 20%. Hoy la media de marcas consumer está entre 40% y
@@ -204,8 +204,8 @@ export default function ConsentlessAnalyticsPillarEs() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">El enforcement de dark-patterns cerró el agujero</h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">El enforcement de dark-patterns cerró el agujero</h3>
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 La CNIL multó a Google y Amazon por diseño asimétrico
                 de banner en 2023. El Garante italiano siguió, y los
                 reguladores nacionales de la UE tratan ya un botón de
@@ -218,8 +218,8 @@ export default function ConsentlessAnalyticsPillarEs() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">La fatiga de banner es ahora un coste UX documentado</h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">La fatiga de banner es ahora un coste UX documentado</h3>
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 Un estudio de la Universidad de Amsterdam de 2025 midió
                 una caída del 14% en el engagement de primera página
                 cuando el banner era la primera interacción. Para un
@@ -230,8 +230,8 @@ export default function ConsentlessAnalyticsPillarEs() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-v5-ink mb-2">El Digital Omnibus redibujaría la línea</h3>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+              <h3 className="text-[18px] font-semibold text-ink mb-2">El Digital Omnibus redibujaría la línea</h3>
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 La propuesta de la Comisión de noviembre de 2025
                 trasladaría las reglas sobre el equipo terminal al RGPD
                 y eximiría de consentimiento la medición de audiencia
@@ -254,10 +254,10 @@ export default function ConsentlessAnalyticsPillarEs() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">La ruta arquitectónica a la legalidad</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             La exención no es una interpretación inteligente; es la
             redacción original. Tres anclajes regulatorios definen la
             vía, y un sistema de medición o vive dentro de ellos por
@@ -265,10 +265,10 @@ export default function ConsentlessAnalyticsPillarEs() {
           </p>
 
           <div className="mt-10 space-y-6">
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">Anclaje 1</h3>
-              <h4 className="text-[18px] font-semibold text-v5-ink mb-3">Art. 2 RGPD — ámbito material</h4>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">Anclaje 1</h3>
+              <h4 className="text-[18px] font-semibold text-ink mb-3">Art. 2 RGPD — ámbito material</h4>
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 El RGPD aplica al «tratamiento de datos personales». Dato
                 personal es cualquier información que se refiere a una
                 persona física identificada o identificable. Si un
@@ -283,10 +283,10 @@ export default function ConsentlessAnalyticsPillarEs() {
               </p>
             </div>
 
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">Anclaje 2</h3>
-              <h4 className="text-[18px] font-semibold text-v5-ink mb-3">Art. 5(3) ePrivacy — almacenamiento en dispositivo</h4>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">Anclaje 2</h3>
+              <h4 className="text-[18px] font-semibold text-ink mb-3">Art. 5(3) ePrivacy — almacenamiento en dispositivo</h4>
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 ePrivacy exige consentimiento antes de almacenar o acceder
                 a información en el dispositivo del usuario. El ejemplo
                 clásico es una cookie. Si el sistema de medición no
@@ -300,10 +300,10 @@ export default function ConsentlessAnalyticsPillarEs() {
               </p>
             </div>
 
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">Anclaje 3</h3>
-              <h4 className="text-[18px] font-semibold text-v5-ink mb-3">Los criterios de exención de la CNIL</h4>
-              <p className="text-[16px] leading-[1.7] text-v5-muted-light">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-2">Anclaje 3</h3>
+              <h4 className="text-[18px] font-semibold text-ink mb-3">Los criterios de exención de la CNIL</h4>
+              <p className="text-[16px] leading-[1.7] text-muted-light">
                 La CNIL describe una exención condicionada para la
                 medición de audiencia. Su alcance incluye límites de
                 finalidad, de combinación de datos y de uso entre sitios,
@@ -315,7 +315,7 @@ export default function ConsentlessAnalyticsPillarEs() {
             </div>
           </div>
 
-          <p className="mt-10 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-10 text-[17px] leading-[1.75] text-muted-light">
             La implementación técnica — recolección first-party server-side sin identificadores persistentes — está documentada en{" "}
             <Link href="/es/cookieless-analytics" className="text-brand underline decoration-1 underline-offset-2">
               analítica sin cookies
@@ -333,10 +333,10 @@ export default function ConsentlessAnalyticsPillarEs() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[1000px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Guía de autoridades, por país</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light text-center max-w-[64ch] mx-auto">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light text-center max-w-[64ch] mx-auto">
             Seis autoridades europeas de protección de datos han
             publicado guía explícita de exención para analítica que
             cumple los criterios arquitectónicos. La redacción cambia;
@@ -345,30 +345,30 @@ export default function ConsentlessAnalyticsPillarEs() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
             {authorities.map((a) => (
-              <div key={a.country} className="border border-v5-line-light rounded-v5-lg p-6 bg-v5-paper-white">
+              <div key={a.country} className="border border-line-light rounded-card p-6 bg-paper-white">
                 <div className="flex items-baseline justify-between mb-3">
-                  <h3 className="text-[16px] font-semibold text-v5-ink">{a.country}</h3>
-                  <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand">{a.body}</span>
+                  <h3 className="text-[16px] font-semibold text-ink">{a.country}</h3>
+                  <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand">{a.body}</span>
                 </div>
-                <p className="text-[14px] leading-[1.6] text-v5-muted-light">{a.summary}</p>
+                <p className="text-[14px] leading-[1.6] text-muted-light">{a.summary}</p>
               </div>
             ))}
           </div>
 
-          <p className="mt-12 text-[15px] leading-[1.7] text-v5-muted-light text-center max-w-[60ch] mx-auto">
+          <p className="mt-12 text-[15px] leading-[1.7] text-muted-light text-center max-w-[60ch] mx-auto">
             Las páginas dedicadas por país (
-            <code className="font-v5-mono text-[13px] bg-v5-line-light px-1.5 py-0.5 rounded-v5-sm">/es/gdpr-analytics/france</code>,
-            <code className="font-v5-mono text-[13px] bg-v5-line-light px-1.5 py-0.5 rounded-v5-sm ml-1">/spain</code>,
-            <code className="font-v5-mono text-[13px] bg-v5-line-light px-1.5 py-0.5 rounded-v5-sm ml-1">/germany</code>) son
+            <code className="font-mono text-[13px] bg-line-light px-1.5 py-0.5 rounded-chip">/es/gdpr-analytics/france</code>,
+            <code className="font-mono text-[13px] bg-line-light px-1.5 py-0.5 rounded-chip ml-1">/spain</code>,
+            <code className="font-mono text-[13px] bg-line-light px-1.5 py-0.5 rounded-chip ml-1">/germany</code>) son
             parte del roadmap de contenido para Q3 2026.
           </p>
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">«Sin consentimiento» vs «consent-light» — la distinción que importa para DPOs</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             Confusión común: herramientas de analítica ligera que dicen
             «no banner needed» mientras siguen instalando una cookie
             first-party o un ID de visitante aleatorio. Desde la
@@ -378,9 +378,9 @@ export default function ConsentlessAnalyticsPillarEs() {
           </p>
 
           <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] mb-3" style={{ color: "var(--color-v5-negative-light)" }}>Consent-light</h3>
-              <ul className="space-y-2 text-[15px] leading-[1.6] text-v5-ink list-none pl-0">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] mb-3" style={{ color: "var(--color-negative-light)" }}>Consent-light</h3>
+              <ul className="space-y-2 text-[15px] leading-[1.6] text-ink list-none pl-0">
                 {[
                   "Instala una cookie first-party o ID de visitante (a menudo aleatorio).",
                   "Se justifica bajo «interés legítimo» — postura que varias autoridades han rechazado para tracking entre sesiones.",
@@ -388,16 +388,16 @@ export default function ConsentlessAnalyticsPillarEs() {
                   "El argumento depende de una interpretación banner-free que las autoridades pueden cuestionar caso por caso.",
                 ].map((s) => (
                   <li key={s} className="flex gap-3">
-                    <span style={{ color: "var(--color-v5-negative-light)" }} aria-hidden>—</span>
+                    <span style={{ color: "var(--color-negative-light)" }} aria-hidden>—</span>
                     <span>{s}</span>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white">
-              <h3 className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-3">Sin consentimiento (Sealmetrics)</h3>
-              <ul className="space-y-2 text-[15px] leading-[1.6] text-v5-ink list-none pl-0">
+            <div className="border border-line-light rounded-card p-7 bg-paper-white">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-3">Sin consentimiento (Sealmetrics)</h3>
+              <ul className="space-y-2 text-[15px] leading-[1.6] text-ink list-none pl-0">
                 {[
                   "No instala cookie, no escribe localStorage, no genera ID de visitante.",
                   "El ámbito material RGPD no se activa — no se procesan datos personales.",
@@ -413,7 +413,7 @@ export default function ConsentlessAnalyticsPillarEs() {
             </div>
           </div>
 
-          <p className="mt-10 text-[15px] leading-[1.7] text-v5-muted-light">
+          <p className="mt-10 text-[15px] leading-[1.7] text-muted-light">
             Para un DPO evaluando riesgo de vendor, la pregunta práctica
             es: ¿la defensa de la herramienta depende de interpretación
             regulatoria, o de la ausencia de condiciones disparadoras?
@@ -422,10 +422,10 @@ export default function ConsentlessAnalyticsPillarEs() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Qué viene con la plataforma</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-v5-muted-light">
+          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             La exención arquitectónica elimina la carga del consentimiento.
             La siguiente documentación cubre el resto de una revisión de
             vendor:
@@ -439,14 +439,14 @@ export default function ConsentlessAnalyticsPillarEs() {
               { name: "Hosting y residencia", detail: "Todo el procesamiento en Dublín, Irlanda, sobre infraestructura europea. Sin sub-procesadores estadounidenses en la ruta de datos analíticos. Evaluación de transferencia Schrems II innecesaria — no hay transferencia." },
               { name: "Retención", detail: "Fija e idéntica para todos los planes, aplicada por TTL automático de base de datos: log técnico a nivel de evento 1 día, agregados horarios 90 días, agregados diarios y conversiones 24 meses. No se almacenan datos crudos a nivel individual más allá de la ventana de agregación al milisegundo." },
             ].map((row) => (
-              <div key={row.name} className="flex gap-5 pb-5 border-b border-v5-line-light last:border-0">
-                <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand whitespace-nowrap pt-1 min-w-[120px]">{row.name}</span>
-                <p className="text-[15px] leading-[1.7] text-v5-ink">{row.detail}</p>
+              <div key={row.name} className="flex gap-5 pb-5 border-b border-line-light last:border-0">
+                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand whitespace-nowrap pt-1 min-w-[120px]">{row.name}</span>
+                <p className="text-[15px] leading-[1.7] text-ink">{row.detail}</p>
               </div>
             ))}
           </div>
 
-          <p className="mt-10 text-[15px] leading-[1.7] text-v5-muted-light">
+          <p className="mt-10 text-[15px] leading-[1.7] text-muted-light">
             La documentación completa de seguridad y arquitectura vive en{" "}
             <Link href="/es/security" className="text-brand underline decoration-1 underline-offset-2">Seguridad</Link>
             . Actualmente no estamos certificados en ISO 27001 ni SOC 2
@@ -456,46 +456,46 @@ export default function ConsentlessAnalyticsPillarEs() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[960px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Lectura relacionada</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-12">
             <Link
               href="/es/blog/gdpr-analytics-without-consent"
-              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
+              className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">RGPD</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Analítica RGPD sin consentimiento</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">RGPD</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Analítica RGPD sin consentimiento</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 El razonamiento completo Art. 6 / Art. 5(3) con ejemplos de la CNIL, DSK y AEPD.
               </p>
-              <span className="inline-flex items-center gap-1.5 mt-5 font-v5-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">Leer →</span>
+              <span className="inline-flex items-center gap-1.5 mt-5 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">Leer →</span>
             </Link>
 
             <Link
               href="/es/blog/consent-banner-impact-on-analytics"
-              className="group block border border-v5-line-light rounded-v5-lg p-7 bg-v5-paper-white no-underline transition-all hover:border-v5-line-light-2 hover:-translate-y-0.5"
+              className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
-              <span className="font-v5-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pérdida de medición</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-v5-ink leading-[1.3] group-hover:text-v5-acid-ink transition-colors">Lo que los banners de consentimiento le cuestan a tu dato</h3>
-              <p className="mt-3 text-[14.5px] leading-[1.6] text-v5-muted-light">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pérdida de medición</span>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Lo que los banners de consentimiento le cuestan a tu dato</h3>
+              <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 Tasas de rechazo por industria y el coste de las decisiones sobre la muestra superviviente.
               </p>
-              <span className="inline-flex items-center gap-1.5 mt-5 font-v5-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">Leer →</span>
+              <span className="inline-flex items-center gap-1.5 mt-5 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">Leer →</span>
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-v5-line-light">
+      <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Preguntas frecuentes de DPOs</h2>
-          <dl className="mt-12 divide-y divide-v5-line-light border-y border-v5-line-light">
+          <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
             {faqs.map((f) => (
               <div key={f.q} className="py-7">
-                <dt className="text-[17px] font-semibold text-v5-ink mb-3">{f.q}</dt>
-                <dd data-speakable className="faq-answer text-[15.5px] leading-[1.7] text-v5-muted-light max-w-[68ch]">
+                <dt className="text-[17px] font-semibold text-ink mb-3">{f.q}</dt>
+                <dd data-speakable className="faq-answer text-[15.5px] leading-[1.7] text-muted-light max-w-[68ch]">
                   {f.a}
                 </dd>
               </div>

@@ -42,14 +42,14 @@ export default function FirstPartyDataCollectionEsPage() {
       <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Recolección de datos first-party" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Recolección de datos first-party", description: "Recoger datos de analítica a través de la infraestructura de tu propio dominio en lugar de servidores de terceros.", url: "/es/glossary/first-party-data-collection", related: [{ name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Tracking server-side", url: glossaryHref("server-side-tracking", "es") }, { name: "Impacto del bloqueador en analítica", url: glossaryHref("ad-blocker-analytics-impact", "es") }, { name: "Residencia del dato en analítica", url: glossaryHref("analytics-data-residency", "es") }, { name: "Intelligent Tracking Prevention", url: glossaryHref("intelligent-tracking-prevention", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Recolección de datos first-party", url: "/es/glossary/first-party-data-collection" }], "es")} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es la recolección de datos first-party?</h1>
         </header>
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               Recoger datos de analítica a través de la infraestructura de tu propio dominio en lugar de servidores de terceros. Las peticiones first-party tienen muchas menos probabilidades de ser bloqueadas y no están sujetas a las restricciones de cookies de terceros.
             </p>

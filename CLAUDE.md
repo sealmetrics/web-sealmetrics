@@ -18,44 +18,26 @@ The rules on claims (Schrems II, "100%", universal figures), competitors, ICP, t
 
 ## Design System Rules (v5)
 
-> v5 is the site's design system since December 2026, built from the home mockup (v42–v44); `MIGRATION-INVENTORY.md` records how the 318 pages were migrated. **Every page body is wrapped in `<V5Page>`**; only the 44 redirect stubs and the four noindex `/preview/` pages are not. New and edited pages use v5 only. The Signal v4 section below is kept until the legacy tokens, the compatibility layer and the `v5-` prefix are removed in a cleanup PR; do not use it for new work.
+> Canonical source is this file. `AGENTS.md` is a symlink to it, so the two cannot drift — an earlier untracked copy went stale and reintroduced retired rules.
+
+> v5 is the site's only design system since December 2026, built from the home mockup (v42–v44); `MIGRATION-INVENTORY.md` records how the pages were migrated. **Every page body is wrapped in `<V5Page>`**; only the 44 redirect stubs are not. The earlier systems (v3, Signal v4) are retired and their code was removed on 3 Dec 2026.
 
 - **The contract is `src/components/v5` (orchestrator-owned):** `V5Page` (one per page, outermost element of the page body), `Section` (ground: `night`, `night-2`, `paper`, `paper-white`), `Container`, `Eyebrow`, `H1`/`H2`/`H3`, `Lede`, `Button` (`acid`, `white`, `ghost-dark`, `ghost-light`), `Actions` (carries `data-md="skip"`), `Badge`, `Card`. Use them instead of re-creating styles; if a page needs something new, ask for it rather than forking a local copy
-- **`<V5Page>` switches the page off the Signal compatibility layer:** every rule of that layer in `globals.css` is scoped to `#main-content:not(:has(.v5-scope))`, so a migrated page escapes square corners, hard shadows and forced colours while unmigrated pages look exactly as before
+- **`<V5Page>` renders `.v5-scope` and `data-design-system="v5"`:** the shared-class rules in `globals.css` ("V5 · SHARED CLASSES") hang from `.v5-scope`, and the build gate reads the marker. Do not rename either without updating `scripts/audit-signal-design.mjs`
 - **The shared components in `src/components/ui` are already restyled with v5 tokens** and keep their semantic structure (visible FAQ, HowTo, `data-md="skip"`, PostByline dates). Use them as they are
 - **Reference page:** `/design-system/` (noindex, internal) renders the tokens, the primitives and the shared components inside the real shell
 
-- **Tokens live in `globals.css` with a `v5-` prefix** (`--color-v5-*`, `--font-v5-*`, `--text-v5-*`, `--radius-v5*`, `--shadow-v5-*`, `--container-v5`). Use them; do not hard-code new values. They were measured from the mockup's CSS, not invented
-- **Two grounds that alternate:** dark slabs (`v5-night` #050606, `night-2`, `night-3`, text `#EDEDED`, muted `#9A9C9E`) for the hero, product windows and the closing CTA; paper (`v5-paper` #F4F1E8, `paper-white`, ink #111412, muted `#55594F`) for reading sections
-- **Acid `#CBFF3D` is the accent:** primary CTA fill, live badges, glows, and text only on dark. On paper, accent text is `v5-acid-ink` #4F6900 (5.55:1). Green, red and amber are data semantics only, never emphasis or CTA
-- **Type is sans only (Rafa, 2 Dec 2026: no serif):** Geist for headlines and body, Geist Mono for labels, data and code. Both are self-hosted in `public/fonts` (`fonts.css`); never load Google Fonts. Headlines weight 600 with negative tracking (`--tracking-v5-display` −0.055em, `--tracking-v5-heading` −0.045em); labels Geist Mono 12px uppercase with +0.06em
-- **Geometry is rounded with soft depth:** radius 8/12/16px, and pill (999px) for buttons and badges. Shadows are soft (`--shadow-v5-acid` on the acid CTA, `--shadow-v5-float` on paper cards, `--shadow-v5-window` on product windows). This is the opposite of Signal's square corners and hard offset shadow, which is why `<V5Page>` turns the Signal compatibility layer off
-- **Contrast:** every text token passes WCAG AA on its ground except `v5-dim-dark` (3.95:1) and `v5-dim-light` (3.72:1), which are for large text, borders and icons only. Run `npm run audit:contrast` before a PR, because a dark ground changes every pair
+- **Tokens live in the `@theme` block of `globals.css`**: `--color-*`, `--font-sans`/`--font-mono`, `--text-*` (`h1`, `h2`, `close`, `lede`, `body`, `label`), `--tracking-*` and `--leading-*` (`display`, `heading`, …), `--radius-chip` (8px), `--radius-box` (12px), `--radius-card` (16px), `--radius-pill`, `--shadow-acid`/`-float`/`-window` and `--container-page`. Use them; do not hard-code new values. They were measured from the mockup's CSS, not invented. The radii have their own names so that Tailwind's default radius scale, which `rounded-lg` uses, keeps its values
+- **Legacy tokens and classes:** the end of the `@theme` block still holds older tokens whose values match no v5 token (`text-primary`/`-body`/`-secondary`/`-tertiary`, `warm-100`…`warm-900`, `ink-soft`, `brand`, `green-muted`, `dark-text*`, `hairline`…), and older page bodies still use the shared classes `h-display`, `h-section`, `headline-*`, `eyebrow`, `italic-accent`, `text-brand`, `bg-brand` and `section-dark`, styled in v5 under `.v5-scope`. `font-serif` is an alias of Geist. Never use any of them in new work; they wait for a design pass
+- **Two grounds that alternate:** dark slabs (`night` #050606, `night-2`, `night-3`, text `#EDEDED`, muted `#9A9C9E`) for the hero, product windows and the closing CTA; paper (`paper` #F4F1E8, `paper-white`, ink #111412, muted `#55594F`) for reading sections
+- **Acid `#CBFF3D` is the accent:** primary CTA fill, live badges, glows, and text only on dark. On paper, accent text is `acid-ink` #4F6900 (5.55:1). Green, red and amber are data semantics only (`positive-dark`, `negative-dark`, `negative-light` #B5423B, `warn`; `quote` #2E5C8A for the pull-quote border), never emphasis or CTA
+- **Type is sans only (Rafa, 2 Dec 2026: no serif):** Geist for headlines and body, Geist Mono for labels, data and code. Both are self-hosted in `public/fonts` (`fonts.css`); never load Google Fonts. Headlines weight 600 with negative tracking (`--tracking-display` −0.055em, `--tracking-heading` −0.045em); labels Geist Mono 12px uppercase with +0.06em
+- **Geometry is rounded with soft depth:** radius 8/12/16px, and pill (999px) for buttons and badges. Shadows are soft (`--shadow-acid` on the acid CTA, `--shadow-float` on paper cards, `--shadow-window` on product windows), never a hard offset
+- **Contrast:** every text token passes WCAG AA on its ground except `dim-dark` (3.95:1) and `dim-light` (3.72:1), which are for large text, borders and icons only. Run `npm run audit:contrast` before a PR, because a dark ground changes every pair
 - **Buttons:** 46px pill. Primary acid fill with black text; secondary white; ghost with a `line-dark-2` border. CTA wording follows the Copywriting Rules (no "Learn more")
-- **Unchanged from Signal:** dashes (—) for bullets, no emojis, SVG line icons, named case studies only, and every SEO/GEO rule in this file
-- **Build gate:** `scripts/audit-signal-design.mjs` applies v5 rules to any route whose HTML carries `data-design-system="v5"` (one H1, self-hosted Geist preloaded, no serif, brand asset) and Signal rules to the rest; on every route it requires the v5 site header, self-hosted Geist and no Google Fonts
-
-## Design System Rules (v4 — Signal, retired)
-
-> Canonical source is this file. `AGENTS.md` is a symlink to it, so the two cannot drift — an earlier untracked copy went stale and reintroduced retired rules.
-
-Ported from the Sites redesign. **v3 tokens still exist in `globals.css` and must not be deleted** until the last page is migrated — see `MIGRATION-MAP.md`. New and ported pages use v4 only.
-
-- **Light mode default** · paper background `#F4F1E8` (`bg-paper`) · alternate with `bg-paper-white` (#FFFDF7) between sections
-- **Ink** `#111412` for dark slabs, header rules and the footer
-- **Border radius: 0 everywhere.** No rounded cards, no pills, no rounded chips. A rounded corner is the tell that a page has not been migrated
-- **Depth is a hard offset shadow, never a blur**: `shadow-hard` (3px 3px 0 ink), `shadow-slab` (20px 20px 0 acid). Buttons lift with `translate(-2px,-2px)` on hover
-- **Acid** (`color-acid: #CBFF3D`) is the accent: primary CTA fill, eyebrow chips (ink background + acid text), live indicators, slab shadows. Replaces brand green and amber as the attention colour. Never use it as text on paper: use `color-acid-ink: #4F6900` there (5.55:1 on paper); keep bright acid for dark backgrounds and filled surfaces
-- **Emphasis in H1/H2 is outlined text**, not italic: `color: transparent; -webkit-text-stroke: 1.5px currentColor`. The v3 italic + amber highlight is retired
-- **Type**: headlines weight 790, `text-display` clamp(62px,7.2vw,112px) / line-height .84 / tracking -.075em. Body 400. Eyebrows and data in JetBrains Mono 650, 10px, tracking .12em, uppercase
-- **Fonts unchanged**: Onest (headlines + body), JetBrains Mono (data, eyebrows)
-- **Hairline rules** `--color-hairline` separate sections — 1px solid, never a shadow
-- **Grid overlay** allowed on hero only: 64px grid at opacity .16, masked to fade horizontally
-- **Bullets**: dashes (—), never dots or icons
-- **No emojis, ever**
-- Icons: minimal, SVG line style only
-- **Green and amber survive as data semantics only** — positive delta, warning — never as emphasis or CTA. **Red alert** `#B5423B` for negative data. **Blue quote** `#2E5C8A` for pull-quote left border
+- **Also part of v5:** dashes (—) for bullets, never dots or icons; no emojis, ever; minimal SVG line icons; every SEO/GEO rule in this file
 - **Case studies are named, not anonymized.** Palladium Hotel Group (Toni Andújar), Dreamplace Hotels and Incapto (Rosa Tomàs, approved 2 Sep 2026) are approved by name with their published figures. Do not re-anonymize them and do not introduce a new client name that is not already approved
+- **Build gate:** `scripts/audit-signal-design.mjs` applies the v5 rules to any route whose HTML carries `data-design-system="v5"` (one H1, self-hosted Geist preloaded, no serif, brand asset) and the base rules to the rest, i.e. the redirect stubs, whose `<main>` still carries `data-design-system="signal-v4"`; on every route it requires the v5 site header, self-hosted Geist and no Google Fonts
 
 ## Docs (`/docs/`, content in `content/docs`)
 
@@ -66,13 +48,6 @@ Ported from the Sites redesign. **v3 tokens still exist in `globals.css` and mus
 - Search is Pagefind, built in `postbuild` from the exported docs HTML (what sits inside `data-pagefind-body`); nothing to maintain per page
 - English only. No closing CTA block on docs pages (Rafa, 3 Dec 2026): the site footer carries it
 - Every content rule in this file and in the brain applies to docs as to any other page; the build checks docs like the rest
-
-### Docs migration team rules (temporary, removed when the migration merges)
-
-- Integration branch `docs-migration`. Each agent owns the folders in its brief and nothing else; `source.config.ts`, `src/components/docs`, the docs page, every `meta.json`, `package.json`, `CLAUDE.md` and `.seo-lastmod.json` are the orchestrator's. If you need a change there, ask for it
-- Never commit `.seo-lastmod.json`, the `public/og` images or the image manifests that a local build rewrites: restore them with `git checkout --` before committing
-- Content fixes are minimal and logged: change only what a rule requires, and record it (file, before, after, rule) in the change log your brief names. URLs never change
-- Until the content agents finish, `npm run build` fails on docs content (`seo-audit`). Judge your work by the violations on your own routes: `node scripts/seo-audit.mjs --json`
 
 ## Content rules — DO NOT include
 

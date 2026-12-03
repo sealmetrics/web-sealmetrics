@@ -44,7 +44,7 @@ export default function AnalyticsHttpRequestsPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Analytics Tools HTTP Requests" }]} />
       <JsonLd data={articleSchema({ headline: "How Many HTTP Requests Does Your Analytics Tool Make? We Counted.", description: "We counted every HTTP request from 9 analytics tools on the same test page. GA4 makes 4 requests across 3 domains. Sealmetrics makes 1.", ...dates, url: "/blog/analytics-tools-http-requests", category: "Performance", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Analytics Tools HTTP Requests", url: "/blog/analytics-tools-http-requests" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -156,16 +156,16 @@ export default function AnalyticsHttpRequestsPage() {
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Google Analytics 4</td>
-                  <td className="py-2.5 px-3 text-center font-mono text-red-alert">4</td>
-                  <td className="py-2.5 px-3 text-center font-mono text-red-alert">3</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-red-alert">134</td>
+                  <td className="py-2.5 px-3 text-center font-mono text-negative-light">4</td>
+                  <td className="py-2.5 px-3 text-center font-mono text-negative-light">3</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-negative-light">134</td>
                   <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">gtag.js + analytics.js + config + collect</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Adobe Analytics</td>
-                  <td className="py-2.5 px-3 text-center font-mono text-red-alert">6</td>
-                  <td className="py-2.5 px-3 text-center font-mono text-red-alert">4</td>
-                  <td className="py-2.5 px-3 text-right font-mono text-red-alert">175</td>
+                  <td className="py-2.5 px-3 text-center font-mono text-negative-light">6</td>
+                  <td className="py-2.5 px-3 text-center font-mono text-negative-light">4</td>
+                  <td className="py-2.5 px-3 text-right font-mono text-negative-light">175</td>
                   <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">AppMeasurement + visitor ID + config + beacon + ID sync + audience mgr</td>
                 </tr>
               </tbody>
@@ -176,66 +176,66 @@ export default function AnalyticsHttpRequestsPage() {
           <div className="my-8 space-y-1.5" aria-label="HTTP transfer size comparison chart">
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '0.9%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '0.9%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">1.5 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '1.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '1.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">2.2 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '1.4%', minWidth: '5px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '1.4%', minWidth: '5px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-primary w-[65px] shrink-0 text-right">2.4 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '2.7%', minWidth: '6px', backgroundColor: 'var(--color-green-muted)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '2.7%', minWidth: '6px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">4.2 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '20.3%', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '20.3%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">32 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '24.1%', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '24.1%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">38 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '37.3%', backgroundColor: 'var(--color-warm-400)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '37.3%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
               <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">59 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '84.8%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '84.8%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-red-alert w-[65px] shrink-0 text-right">134 KB</span>
+              <span className="text-[0.75rem] font-mono text-negative-light w-[65px] shrink-0 text-right">134 KB</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
-              <div className="flex-1 bg-warm-50 rounded-v5 h-6">
-                <div className="h-full rounded-v5" style={{ width: '100%', backgroundColor: 'var(--color-red-alert)' }} />
+              <div className="flex-1 bg-paper rounded-box h-6">
+                <div className="h-full rounded-box" style={{ width: '100%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-red-alert w-[65px] shrink-0 text-right">175 KB</span>
+              <span className="text-[0.75rem] font-mono text-negative-light w-[65px] shrink-0 text-right">175 KB</span>
             </div>
           </div>
 

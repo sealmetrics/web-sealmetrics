@@ -63,10 +63,6 @@ for (const route of routes) {
   if (html.includes('aria-label="Main navigation"') && !html.includes('data-shell="v5"')) failures.push(`${route}: site header is not the v5 shell`);
 }
 
-const css = readFileSync(path.join(root, "src/app/globals.css"), "utf8");
-if (!css.includes("SIGNAL V4 · SITE-WIDE COMPATIBILITY LAYER")) failures.push("global Signal compatibility layer missing");
-if (!css.includes("border-radius: 0 !important")) failures.push("square-geometry enforcement missing");
-
 const v4CssDir = path.join(root, "src/components/v4");
 for (const name of readdirSync(v4CssDir).filter(file => file.endsWith(".css"))) {
   const source = readFileSync(path.join(v4CssDir, name), "utf8");
@@ -88,6 +84,6 @@ if (failures.length) {
 }
 
 console.log(
-  `[audit-signal-design] ${routes.length} exported routes (${sitemapRoutes.length} indexable + ${routes.length - sitemapRoutes.length} noindex) · Signal body marker, v5 shell, self-hosted Geist, one H1, repository brand and square geometry verified` +
+  `[audit-signal-design] ${routes.length} exported routes (${sitemapRoutes.length} indexable + ${routes.length - sitemapRoutes.length} noindex) · Signal body marker, v5 shell, self-hosted Geist, one H1 and repository brand verified` +
     (v5Routes.length ? `; ${v5Routes.length} v5 route(s) checked against the v5 rules (one H1, self-hosted Geist, no serif, brand asset).` : "."),
 );

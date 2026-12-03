@@ -1,20 +1,20 @@
-/* /security — v5. Tokens come from globals.css (--color-v5-*, --radius-v5*, --shadow-v5-*).
+/* /security — v5. Tokens come from globals.css (--color-*, --radius-*, --shadow-*).
    Grounds: night hero → paper answer + principles → night-2 flow → paper controls →
    night-2 retention → paper governance → paper-white documents → night closing CTA. */
 .sig-security-page {
-  --ink: var(--color-v5-ink);
-  --acid: var(--color-v5-acid);
-  --acid-ink: var(--color-v5-acid-ink);
-  --paper: var(--color-v5-paper);
-  --white: var(--color-v5-paper-white);
-  --muted: var(--color-v5-muted-light);
-  --rule: var(--color-v5-line-light-2);
-  --px: max(16px, calc((100vw - var(--container-v5)) / 2));
+  --ink: var(--color-ink);
+  --acid: var(--color-acid);
+  --acid-ink: var(--color-acid-ink);
+  --paper: var(--color-paper);
+  --white: var(--color-paper-white);
+  --muted: var(--color-muted-light);
+  --rule: var(--color-line-light-2);
+  --px: max(16px, calc((100vw - var(--container-page)) / 2));
   overflow-x: clip;
   padding-top: 76px;
-  background: var(--color-v5-night);
+  background: var(--color-night);
   color: var(--ink);
-  font-family: var(--font-v5-sans);
+  font-family: var(--font-sans);
 }
 .sig-security-page *,
 .sig-security-page *:before,
@@ -34,9 +34,9 @@
 .sig-security-final { padding-inline: var(--px); }
 
 /* Answer-first block (shared v4 component, restyled here for v5 pages). */
-.sig-security-page .sig-answer { --answer-rule: var(--color-v5-line-light); border-top: 0; background: var(--paper); padding: 56px var(--px) 8px; font-family: var(--font-v5-sans); }
-.sig-security-page .sig-answer-inner { max-width: none; border: 1px solid var(--color-v5-line-light); border-radius: var(--radius-v5-lg); background: var(--white); box-shadow: var(--shadow-v5-float); }
-.sig-security-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--acid-ink); font-family: var(--font-v5-mono); font-size: 12px; font-weight: 500; letter-spacing: var(--tracking-v5-label); }
+.sig-security-page .sig-answer { --answer-rule: var(--color-line-light); border-top: 0; background: var(--paper); padding: 56px var(--px) 8px; font-family: var(--font-sans); }
+.sig-security-page .sig-answer-inner { max-width: none; border: 1px solid var(--color-line-light); border-radius: var(--radius-card); background: var(--white); box-shadow: var(--shadow-float); }
+.sig-security-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--acid-ink); font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: var(--tracking-label); }
 .sig-security-page .sig-answer-body { max-width: 72ch; }
 
 /* Hero — night */
@@ -48,57 +48,57 @@
   gap: clamp(40px, 6vw, 96px);
   align-items: center;
   padding-block: 56px 96px;
-  background: radial-gradient(60% 55% at 85% 0%, rgba(203, 255, 61, 0.09), transparent 70%), var(--color-v5-night);
-  color: var(--color-v5-text-dark);
+  background: radial-gradient(60% 55% at 85% 0%, rgba(203, 255, 61, 0.09), transparent 70%), var(--color-night);
+  color: var(--color-text-dark);
 }
 .sig-security-breadcrumbs {
   display: flex;
   gap: 10px;
   align-items: center;
   margin-bottom: 40px;
-  color: var(--color-v5-muted-dark);
-  font: 500 12px/1.5 var(--font-v5-mono);
-  letter-spacing: var(--tracking-v5-label);
+  color: var(--color-muted-dark);
+  font: 500 12px/1.5 var(--font-mono);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 .sig-security-breadcrumbs a { border-bottom: 1px solid currentColor; }
 .sig-security-eyebrow,
 .sig-security-tag {
   margin-bottom: 14px !important;
-  font: 500 12px/1.5 var(--font-v5-mono);
-  letter-spacing: var(--tracking-v5-label);
+  font: 500 12px/1.5 var(--font-mono);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 .sig-security-eyebrow span,
 .sig-security-tag { display: inline-block; padding: 0; background: none; color: var(--acid-ink); }
 .sig-security-hero .sig-security-eyebrow span,
 .sig-security-tag-light,
-.sig-security-final .sig-security-tag { color: var(--color-v5-acid); }
+.sig-security-final .sig-security-tag { color: var(--color-acid); }
 .sig-security-hero h1 {
   max-width: 900px;
-  color: var(--color-v5-text-dark);
-  font-size: var(--text-v5-h1);
+  color: var(--color-text-dark);
+  font-size: var(--text-h1);
   font-weight: 600;
-  letter-spacing: var(--tracking-v5-display);
-  line-height: var(--leading-v5-display);
+  letter-spacing: var(--tracking-display);
+  line-height: var(--leading-display);
 }
 .sig-security-page h2 {
-  font-size: var(--text-v5-h2);
+  font-size: var(--text-h2);
   font-weight: 600;
-  letter-spacing: var(--tracking-v5-heading);
-  line-height: var(--leading-v5-heading);
+  letter-spacing: var(--tracking-heading);
+  line-height: var(--leading-heading);
 }
 .sig-security-page h1 em,
 .sig-security-page h2 em { color: var(--acid-ink); font-style: normal; -webkit-text-stroke: 0; }
 .sig-security-page .sig-security-hero h1 em,
 .sig-security-page .sig-security-flow h2 em,
 .sig-security-page .sig-security-retention h2 em,
-.sig-security-page .sig-security-final h2 em { color: var(--color-v5-acid); }
+.sig-security-page .sig-security-final h2 em { color: var(--color-acid); }
 .sig-security-hero-body {
   max-width: 640px;
   margin-top: 28px !important;
-  color: var(--color-v5-muted-dark);
-  font-size: var(--text-v5-lede);
+  color: var(--color-muted-dark);
+  font-size: var(--text-lede);
   line-height: 1.55;
 }
 .sig-security-actions { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; margin-top: 32px; }
@@ -109,7 +109,7 @@
   justify-content: center;
   height: 46px;
   padding: 0 20px;
-  border-radius: var(--radius-v5-pill);
+  border-radius: var(--radius-pill);
   font-size: 15px;
   font-weight: 500;
   white-space: nowrap;
@@ -118,12 +118,12 @@
 .sig-security-button:hover { transform: translateY(-1px); }
 /* Two classes, to outrank `.sig-security-page a { color: inherit }`. */
 .sig-security-page .sig-security-button-acid,
-.sig-security-page .sig-security-button-dark { background: var(--color-v5-acid); box-shadow: var(--shadow-v5-acid); color: #000; }
+.sig-security-page .sig-security-button-dark { background: var(--color-acid); box-shadow: var(--shadow-acid); color: #000; }
 .sig-security-text-link { border-bottom: 1px solid currentColor; font-size: 15px; font-weight: 500; }
 .sig-security-micro {
   margin-top: 24px !important;
-  color: var(--color-v5-muted-dark);
-  font: 500 12px/1.7 var(--font-v5-mono);
+  color: var(--color-muted-dark);
+  font: 500 12px/1.7 var(--font-mono);
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -131,20 +131,20 @@
 /* Boundary panel — product window */
 .sig-security-boundary {
   overflow: hidden;
-  border: 1px solid var(--color-v5-line-dark-2);
-  border-radius: var(--radius-v5-lg);
-  background: var(--color-v5-night-2);
-  box-shadow: var(--shadow-v5-window);
-  color: var(--color-v5-text-dark);
+  border: 1px solid var(--color-line-dark-2);
+  border-radius: var(--radius-card);
+  background: var(--color-night-2);
+  box-shadow: var(--shadow-window);
+  color: var(--color-text-dark);
 }
 .sig-security-module-top {
   display: flex;
   justify-content: space-between;
   gap: 12px;
   padding: 15px 20px;
-  border-bottom: 1px solid var(--color-v5-line-dark);
-  background: var(--color-v5-night-3);
-  font: 500 11px/1.4 var(--font-v5-mono);
+  border-bottom: 1px solid var(--color-line-dark);
+  background: var(--color-night-3);
+  font: 500 11px/1.4 var(--font-mono);
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -155,20 +155,20 @@
   align-items: center;
   min-height: 88px;
   padding: 18px 20px;
-  border-bottom: 1px solid var(--color-v5-line-dark);
+  border-bottom: 1px solid var(--color-line-dark);
 }
-.sig-security-boundary > div > span { color: var(--color-v5-acid); font: 500 12px/1 var(--font-v5-mono); }
+.sig-security-boundary > div > span { color: var(--color-acid); font: 500 12px/1 var(--font-mono); }
 .sig-security-boundary strong { font-size: 17px; font-weight: 600; }
 .sig-security-boundary b {
-  color: var(--color-v5-muted-dark);
-  font: 500 11px/1.5 var(--font-v5-mono);
+  color: var(--color-muted-dark);
+  font: 500 11px/1.5 var(--font-mono);
   text-align: right;
   text-transform: uppercase;
 }
 .sig-security-boundary > p {
   padding: 16px 20px;
-  color: var(--color-v5-muted-dark);
-  font: 500 11px/1.5 var(--font-v5-mono);
+  color: var(--color-muted-dark);
+  font: 500 11px/1.5 var(--font-mono);
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -179,7 +179,7 @@
 .sig-security-governance { padding-block: clamp(64px, 8vw, 104px); background: var(--paper); }
 .sig-security-documents { padding-block: clamp(64px, 8vw, 104px); background: var(--white); }
 .sig-security-flow,
-.sig-security-retention { padding-block: clamp(64px, 8vw, 104px); background: var(--color-v5-night-2); color: var(--color-v5-text-dark); }
+.sig-security-retention { padding-block: clamp(64px, 8vw, 104px); background: var(--color-night-2); color: var(--color-text-dark); }
 .sig-security-section-head {
   display: grid;
   grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.55fr);
@@ -189,7 +189,7 @@
 }
 .sig-security-section-head > p { color: var(--muted); font-size: 17px; line-height: 1.6; }
 .sig-security-flow .sig-security-section-head > p,
-.sig-security-retention .sig-security-section-head > p { color: var(--color-v5-muted-dark); }
+.sig-security-retention .sig-security-section-head > p { color: var(--color-muted-dark); }
 
 /* Cards on paper */
 .sig-security-principle-grid,
@@ -198,12 +198,12 @@
 .sig-security-governance-grid article {
   min-height: 290px;
   padding: 24px;
-  border: 1px solid var(--color-v5-line-light);
-  border-radius: var(--radius-v5-lg);
+  border: 1px solid var(--color-line-light);
+  border-radius: var(--radius-card);
   background: var(--white);
-  box-shadow: var(--shadow-v5-float);
+  box-shadow: var(--shadow-float);
 }
-.sig-security-principle-grid span { color: var(--acid-ink); font: 500 12px/1 var(--font-v5-mono); letter-spacing: var(--tracking-v5-label); }
+.sig-security-principle-grid span { color: var(--acid-ink); font: 500 12px/1 var(--font-mono); letter-spacing: var(--tracking-label); }
 .sig-security-principle-grid h3 { margin-top: 88px !important; font-size: 24px; font-weight: 600; letter-spacing: -0.03em; }
 .sig-security-principle-grid p,
 .sig-security-governance-grid p { margin-top: 16px !important; color: var(--muted); font-size: 14px; line-height: 1.6; }
@@ -213,55 +213,55 @@
 .sig-security-flow-grid article {
   min-height: 330px;
   padding: 24px;
-  border: 1px solid var(--color-v5-line-dark);
-  border-radius: var(--radius-v5-lg);
-  background: var(--color-v5-surface-2);
+  border: 1px solid var(--color-line-dark);
+  border-radius: var(--radius-card);
+  background: var(--color-surface-2);
 }
 .sig-security-flow-grid > article > span {
-  color: var(--color-v5-acid);
-  font: 500 12px/1.4 var(--font-v5-mono);
-  letter-spacing: var(--tracking-v5-label);
+  color: var(--color-acid);
+  font: 500 12px/1.4 var(--font-mono);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 .sig-security-flow-grid article div { margin-top: 100px; }
 .sig-security-flow-grid h3 { font-size: 24px; font-weight: 600; letter-spacing: -0.03em; }
-.sig-security-flow-grid p { margin-top: 14px !important; color: var(--color-v5-muted-dark); font-size: 14px; line-height: 1.58; }
+.sig-security-flow-grid p { margin-top: 14px !important; color: var(--color-muted-dark); font-size: 14px; line-height: 1.58; }
 
 /* Tables */
 .sig-security-table-wrap {
   overflow-x: auto;
-  border: 1px solid var(--color-v5-line-light-2);
-  border-radius: var(--radius-v5);
+  border: 1px solid var(--color-line-light-2);
+  border-radius: var(--radius-box);
   background: var(--white);
-  box-shadow: var(--shadow-v5-float);
+  box-shadow: var(--shadow-float);
 }
 .sig-security-table-wrap table { width: 100%; min-width: 760px; border-collapse: collapse; }
 .sig-security-table-wrap th,
 .sig-security-table-wrap td {
   padding: 18px 20px;
-  border-right: 1px solid var(--color-v5-line-light);
-  border-bottom: 1px solid var(--color-v5-line-light);
+  border-right: 1px solid var(--color-line-light);
+  border-bottom: 1px solid var(--color-line-light);
   text-align: left;
 }
 .sig-security-table-wrap tr > *:last-child { border-right: 0; }
 .sig-security-table-wrap tbody tr:last-child > * { border-bottom: 0; }
 .sig-security-table-wrap thead th {
-  background: var(--color-v5-night-2);
-  border-color: var(--color-v5-line-dark);
-  color: var(--color-v5-text-dark);
-  font: 500 12px/1.5 var(--font-v5-mono);
-  letter-spacing: var(--tracking-v5-label);
+  background: var(--color-night-2);
+  border-color: var(--color-line-dark);
+  color: var(--color-text-dark);
+  font: 500 12px/1.5 var(--font-mono);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 .sig-security-table-wrap tbody th { font-size: 14px; font-weight: 600; }
 .sig-security-table-wrap td { color: var(--muted); font-size: 14px; line-height: 1.5; }
-.sig-security-table-dark { border-color: var(--color-v5-line-dark-2); background: var(--color-v5-night-3); box-shadow: none; }
+.sig-security-table-dark { border-color: var(--color-line-dark-2); background: var(--color-night-3); box-shadow: none; }
 .sig-security-table-dark table { min-width: 620px; }
 .sig-security-table-dark th,
-.sig-security-table-dark td { border-color: var(--color-v5-line-dark); }
-.sig-security-table-dark thead th { background: var(--color-v5-night); color: var(--color-v5-acid); }
-.sig-security-table-dark tbody th { color: var(--color-v5-text-dark); }
-.sig-security-table-dark td { color: var(--color-v5-muted-dark); }
+.sig-security-table-dark td { border-color: var(--color-line-dark); }
+.sig-security-table-dark thead th { background: var(--color-night); color: var(--color-acid); }
+.sig-security-table-dark tbody th { color: var(--color-text-dark); }
+.sig-security-table-dark td { color: var(--color-muted-dark); }
 
 /* Governance + documents */
 .sig-security-governance-grid { grid-template-columns: repeat(3, 1fr); }
@@ -270,11 +270,11 @@
 .sig-security-governance-grid article span { font-size: 22px; font-weight: 600; letter-spacing: -0.03em; }
 .sig-security-governance-grid article b {
   padding: 6px 10px;
-  border-radius: var(--radius-v5-pill);
-  background: var(--color-v5-acid-dim);
+  border-radius: var(--radius-pill);
+  background: var(--color-acid-dim);
   box-shadow: inset 0 0 0 1px rgba(79, 105, 0, 0.4);
   color: var(--acid-ink);
-  font: 500 11px/1.2 var(--font-v5-mono);
+  font: 500 11px/1.2 var(--font-mono);
   letter-spacing: 0.04em;
   text-align: right;
   text-transform: uppercase;
@@ -284,12 +284,12 @@
   position: relative;
   min-height: 220px;
   padding: 24px;
-  border: 1px solid var(--color-v5-line-light);
-  border-radius: var(--radius-v5-lg);
+  border: 1px solid var(--color-line-light);
+  border-radius: var(--radius-card);
   background: var(--paper);
   transition: box-shadow 140ms ease, transform 140ms ease;
 }
-.sig-security-doc-grid a:hover { box-shadow: var(--shadow-v5-float); transform: translateY(-2px); }
+.sig-security-doc-grid a:hover { box-shadow: var(--shadow-float); transform: translateY(-2px); }
 .sig-security-doc-grid span { font-size: 26px; font-weight: 600; letter-spacing: -0.03em; }
 .sig-security-doc-grid p { margin-top: 72px !important; color: var(--muted); font-size: 14px; }
 .sig-security-doc-grid a > span:last-child { position: absolute; right: 24px; bottom: 20px; }
@@ -297,15 +297,15 @@
 /* Closing CTA — night */
 .sig-security-final {
   padding-block: clamp(72px, 9vw, 120px);
-  background: var(--color-v5-night);
-  color: var(--color-v5-text-dark);
+  background: var(--color-night);
+  color: var(--color-text-dark);
 }
-.sig-security-final h2 { max-width: 1100px; font-size: var(--text-v5-close); }
+.sig-security-final h2 { max-width: 1100px; font-size: var(--text-close); }
 .sig-security-final > p:not(.sig-security-tag) {
   max-width: 720px;
   margin-top: 28px !important;
-  color: var(--color-v5-muted-dark);
-  font-size: var(--text-v5-lede);
+  color: var(--color-muted-dark);
+  font-size: var(--text-lede);
   line-height: 1.55;
 }
 @media (max-width: 1100px) {

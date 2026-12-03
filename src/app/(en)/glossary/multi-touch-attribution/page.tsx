@@ -39,7 +39,7 @@ export default function MultiTouchAttributionPage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Multi-Touch Attribution" }]} />
       <JsonLd data={definedTermSchema({ name: "Multi-Touch Attribution", description: "An attribution model that distributes conversion credit across multiple touchpoints.", url: "/glossary/multi-touch-attribution", related: [{ name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <header className="mb-12">
           <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
@@ -47,7 +47,7 @@ export default function MultiTouchAttributionPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               An attribution model that splits conversion credit across multiple observed touchpoints of the same identified visitor, instead of giving all credit to the first or last interaction. It requires per-user tracking to link touchpoints across sessions.
             </p>

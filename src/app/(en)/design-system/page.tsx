@@ -42,39 +42,39 @@ export const metadata: Metadata = {
 
 type Swatch = { name: string; value: string; note?: string };
 const DARK: Swatch[] = [
-  { name: "v5-night", value: "#050606", note: "hero, closing CTA" },
-  { name: "v5-night-2", value: "#08090A", note: "base dark" },
-  { name: "v5-night-3", value: "#0D0F10", note: "raised dark" },
-  { name: "v5-text-dark", value: "#EDEDED", note: "17.3:1 on night" },
-  { name: "v5-muted-dark", value: "#9A9C9E", note: "7.4:1 on night" },
-  { name: "v5-dim-dark", value: "#6B6E70", note: "3.95:1 · large text only" },
+  { name: "night", value: "#050606", note: "hero, closing CTA" },
+  { name: "night-2", value: "#08090A", note: "base dark" },
+  { name: "night-3", value: "#0D0F10", note: "raised dark" },
+  { name: "text-dark", value: "#EDEDED", note: "17.3:1 on night" },
+  { name: "muted-dark", value: "#9A9C9E", note: "7.4:1 on night" },
+  { name: "dim-dark", value: "#6B6E70", note: "3.95:1 · large text only" },
 ];
 const LIGHT: Swatch[] = [
-  { name: "v5-paper", value: "#F4F1E8" },
-  { name: "v5-paper-white", value: "#FFFDF7" },
-  { name: "v5-ink", value: "#111412", note: "16.4:1 on paper" },
-  { name: "v5-muted-light", value: "#55594F", note: "6.4:1 on paper" },
-  { name: "v5-dim-light", value: "#7A7D72", note: "3.7:1 · large text only" },
-  { name: "v5-acid-ink", value: "#4F6900", note: "accent text on paper · 5.6:1" },
+  { name: "paper", value: "#F4F1E8" },
+  { name: "paper-white", value: "#FFFDF7" },
+  { name: "ink", value: "#111412", note: "16.4:1 on paper" },
+  { name: "muted-light", value: "#55594F", note: "6.4:1 on paper" },
+  { name: "dim-light", value: "#7A7D72", note: "3.7:1 · large text only" },
+  { name: "acid-ink", value: "#4F6900", note: "accent text on paper · 5.6:1" },
 ];
 const ACCENT: Swatch[] = [
-  { name: "v5-acid", value: "#CBFF3D", note: "fills and dark only" },
-  { name: "v5-positive-dark", value: "#7FD18B", note: "data only" },
-  { name: "v5-negative-dark", value: "#FF8F86", note: "data only" },
-  { name: "v5-negative-light", value: "#B5423B", note: "data only, on paper" },
-  { name: "v5-warn", value: "#E8B84B", note: "data only" },
+  { name: "acid", value: "#CBFF3D", note: "fills and dark only" },
+  { name: "positive-dark", value: "#7FD18B", note: "data only" },
+  { name: "negative-dark", value: "#FF8F86", note: "data only" },
+  { name: "negative-light", value: "#B5423B", note: "data only, on paper" },
+  { name: "warn", value: "#E8B84B", note: "data only" },
 ];
 
 function Swatches({ items, dark }: { items: Swatch[]; dark?: boolean }) {
   return (
     <ul className="m-0 grid list-none grid-cols-[repeat(auto-fill,minmax(170px,1fr))] gap-3 p-0">
       {items.map((s) => (
-        <li key={s.name} className={`overflow-hidden rounded-v5 border ${dark ? "border-v5-line-dark" : "border-v5-line-light"}`}>
+        <li key={s.name} className={`overflow-hidden rounded-box border ${dark ? "border-line-dark" : "border-line-light"}`}>
           <div className="h-16" style={{ background: s.value }} />
           <div className="px-3 py-2.5">
             <div className="font-semibold">{s.name}</div>
-            <div className="font-v5-mono text-[12px] opacity-80">{s.value}</div>
-            {s.note && <div className={`text-[13px] ${dark ? "text-v5-muted-dark" : "text-v5-muted-light"}`}>{s.note}</div>}
+            <div className="font-mono text-[12px] opacity-80">{s.value}</div>
+            {s.note && <div className={`text-[13px] ${dark ? "text-muted-dark" : "text-muted-light"}`}>{s.note}</div>}
           </div>
         </li>
       ))}
@@ -121,11 +121,11 @@ export default function DesignSystemPage() {
           <div className="mt-10 grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-4">
             <Card ground="night">
               <Eyebrow onDark>Card on dark</Eyebrow>
-              <p className="m-0 text-v5-muted-dark">Faint panel with a hairline border.</p>
+              <p className="m-0 text-muted-dark">Faint panel with a hairline border.</p>
             </Card>
-            <div className="rounded-v5-lg bg-v5-night-3 p-6 shadow-v5-window">
+            <div className="rounded-card bg-night-3 p-6 shadow-window">
               <Eyebrow onDark>Product window</Eyebrow>
-              <p className="m-0 text-v5-muted-dark">--shadow-v5-window</p>
+              <p className="m-0 text-muted-dark">--shadow-window</p>
             </div>
           </div>
         </Container>
@@ -143,8 +143,8 @@ export default function DesignSystemPage() {
           <div className="mt-10 grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-4">
             <Card>
               <Eyebrow>Real case · Incapto</Eyebrow>
-              <div className="font-v5-mono text-[44px] font-semibold tracking-[-0.04em]">96.53%</div>
-              <div className="text-v5-muted-light">of the revenue Shopify recorded</div>
+              <div className="font-mono text-[44px] font-semibold tracking-[-0.04em]">96.53%</div>
+              <div className="text-muted-light">of the revenue Shopify recorded</div>
             </Card>
             <Card>
               <Eyebrow>Buttons on paper</Eyebrow>
@@ -179,7 +179,7 @@ export default function DesignSystemPage() {
           />
           <RelatedReading currentSlug="server-side-tracking-gdpr" />
           <CommercialModule hook="See your own gap between analytics and sales before you change anything." />
-          <p className="mt-10 font-v5-mono text-[13px] text-v5-muted-light">Geist Mono · 0123456789 · ñ á é í ó ú ü € ¿ ¡</p>
+          <p className="mt-10 font-mono text-[13px] text-muted-light">Geist Mono · 0123456789 · ñ á é í ó ú ü € ¿ ¡</p>
         </Container>
       </Section>
     </V5Page>

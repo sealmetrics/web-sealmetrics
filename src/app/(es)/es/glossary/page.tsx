@@ -63,7 +63,7 @@ export default function Page() {
         })}
       />
 
-      <section className="relative overflow-hidden bg-warm-white pt-28 md:pt-32 pb-16">
+      <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-16">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Glosario</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
@@ -79,7 +79,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-20 bg-v5-paper-white border-t border-warm-100">
+      <section className="py-20 bg-paper-white border-t border-warm-100">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           {categories.map((category) => (
             <div key={category} className="mb-16 last:mb-0">
@@ -97,12 +97,12 @@ export default function Page() {
                     <Link
                       key={term.slug}
                       href={glossaryHref(term.slug, "es")}
-                      className="block p-5 bg-v5-paper-white border border-warm-100 rounded-v5-lg no-underline group transition-all hover:border-warm-200 hover:-translate-y-0.5"
+                      className="block p-5 bg-paper-white border border-warm-100 rounded-card no-underline group transition-all hover:border-warm-200 hover:-translate-y-0.5"
                     >
                       {body}
                     </Link>
                   ) : (
-                    <div key={term.slug} className="block p-5 bg-warm-white border border-warm-100 rounded-v5-lg group">
+                    <div key={term.slug} className="block p-5 bg-paper-white border border-warm-100 rounded-card group">
                       {body}
                     </div>
                   );

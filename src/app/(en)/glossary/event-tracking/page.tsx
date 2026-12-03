@@ -43,7 +43,7 @@ export default function EventTrackingPage() {
       <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Event Tracking" }]} />
       <JsonLd data={definedTermSchema({ name: "Event Tracking", description: "Recording specific user interactions on a website beyond pageviews, such as clicks, form submissions, and video plays.", url: "/glossary/event-tracking", related: [{ name: "Server-Side Tracking", url: "/glossary/server-side-tracking" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Bounce Rate", url: "/glossary/bounce-rate" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Event Tracking", url: "/glossary/event-tracking" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[720px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -52,7 +52,7 @@ export default function EventTrackingPage() {
         </header>
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
               Recording specific user interactions on a website beyond pageviews &mdash; clicks, form submissions, scroll depth, video plays, file downloads, and custom actions. GA4 uses an entirely event-based data model where every interaction, including pageviews, is an event.
             </p>

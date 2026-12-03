@@ -2,7 +2,7 @@
    Home v5 (EN at /, ES at /es/), built from the mockup v44.
    Server component; the four interactive pieces are client islands:
    HeroChat, SourceStage, AssistantPicker, ConnectDrawer (+ GuaranteeLink).
-   Styles: ./v5-home.css, scoped under .v5h.
+   Styles: ./home.css, scoped under .v5h.
    ============================================================ */
 import Link from "next/link";
 import { Actions, Button, Container, Eyebrow, H1, H2, H3, Section, V5Page } from "@/components/v5";
@@ -14,7 +14,7 @@ import { SourceStage } from "./SourceStage";
 import { AssistantPicker } from "./AssistantPicker";
 import { ConnectDrawer } from "./ConnectDrawer";
 import { GuaranteeLink } from "./GuaranteeLink";
-import "./v5-home.css";
+import "./home.css";
 
 const LOGOS: { src: string; alt: string; cls?: string }[] = [
   { src: "/logos/clients/incapto.svg", alt: "Incapto" },

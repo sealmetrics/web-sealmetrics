@@ -19,11 +19,11 @@ export function Breadcrumbs({
       aria-label="Breadcrumb"
       className="max-w-[1200px] mx-auto px-5 sm:px-8 pt-28 pb-0"
     >
-      <ol className="flex items-center gap-1.5 text-[0.75rem] text-v5-muted-light">
+      <ol className="flex items-center gap-1.5 text-[0.75rem] text-muted-light">
         <li>
           <Link
             href={rootHref}
-            className="no-underline hover:text-v5-ink transition-colors"
+            className="no-underline hover:text-ink transition-colors"
           >
             {rootLabel}
           </Link>
@@ -34,7 +34,7 @@ export function Breadcrumbs({
             {item.href && i < items.length - 1 ? (
               <Link
                 href={item.href}
-                className="no-underline hover:text-v5-ink transition-colors"
+                className="no-underline hover:text-ink transition-colors"
               >
                 {item.label}
               </Link>

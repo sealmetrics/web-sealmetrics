@@ -45,7 +45,7 @@ export default function ConsentBannerImpactPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Consent Banner Impact" }]} />
       <JsonLd data={articleSchema({ headline: "How Consent Banners Destroy Your Analytics Data", description: "Consent banners hide part of your traffic from analytics — and even accepted cookies often arrive too late for attribution.", ...dates, url: "/blog/consent-banner-impact-on-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Consent Banner Impact", url: "/blog/consent-banner-impact-on-analytics" }])} />
-      <article className="pt-12 pb-28 bg-v5-paper-white">
+      <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
@@ -63,7 +63,7 @@ export default function ConsentBannerImpactPage() {
             />
         </header>
 
-        <div className="mb-12 p-6 bg-warm-white border border-warm-100 rounded-v5">
+        <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
           <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
@@ -97,7 +97,7 @@ export default function ConsentBannerImpactPage() {
             range depends on its market, its audience and its banner.
           </p>
 
-          <div className="p-6 bg-warm-white border border-warm-100 rounded-v5 my-6">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box my-6">
             <div className="space-y-4">
               {[
                 { label: "Traffic that doesn't accept cookies", rate: "40–60%" },
