@@ -27,7 +27,7 @@ export function CodeBlock({ children, title, ...props }: ComponentProps<"pre"> &
 
   return (
     <figure className="docs-code">
-      <figcaption className="docs-code-bar">
+      <figcaption className="docs-code-bar" data-pagefind-ignore>
         <span>{title ?? lang ?? "code"}</span>
         <button type="button" onClick={copy} className="docs-code-copy" aria-label="Copy code">
           {copied ? "Copied" : "Copy"}

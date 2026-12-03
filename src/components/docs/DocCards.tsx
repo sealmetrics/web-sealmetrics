@@ -11,7 +11,7 @@ export function DocCard({ href, title, children }: { href: string; title: string
     <>
       <span className="docs-card-title">{title}</span>
       <span className="docs-card-desc">{children}</span>
-      <span aria-hidden className="docs-card-arrow">→</span>
+      <span aria-hidden data-pagefind-ignore className="docs-card-arrow">→</span>
     </>
   );
   return /^https?:/.test(href) ? (

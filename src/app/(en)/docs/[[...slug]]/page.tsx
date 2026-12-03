@@ -9,7 +9,8 @@ import { Toc } from "@/components/docs/Toc";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema, ORG_ID, langOf } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
-import { Actions, Button, Eyebrow, H1, Lede, V5Page } from "@/components/v5";
+import { Eyebrow, H1, Lede, V5Page } from "@/components/v5";
+import { Search } from "@/components/docs/Search";
 import "@/components/docs/docs.css";
 
 /**
@@ -127,12 +128,16 @@ export default async function DocsPage({ params }: Props) {
       <JsonLd data={breadcrumbSchema(crumbs.filter((c) => c.url).map((c) => ({ name: c.name, url: c.url })))} />
       <div className="docs-shell">
         <aside className="docs-rail docs-rail-left">
+          <Search />
           <p className="docs-rail-label">Documentation</p>
           <Sidebar tree={source.pageTree} current={treeUrl} labels={navLabels} />
         </aside>
 
         <article className="docs-main">
           {/* Below 1024px the tree folds into a menu above the article. */}
+          <div className="docs-search-mobile" data-md="skip">
+            <Search shortcut={false} />
+          </div>
           <details className="docs-nav-mobile" data-md="skip">
             <summary>Docs menu</summary>
             <Sidebar tree={source.pageTree} current={treeUrl} labels={navLabels} />
@@ -155,6 +160,7 @@ export default async function DocsPage({ params }: Props) {
             </ol>
           </nav>
 
+          <div data-pagefind-body>
           <header className="docs-header">
             <Eyebrow>{section}</Eyebrow>
             <H1 className="docs-h1">{page.data.heading ?? page.data.title}</H1>
@@ -163,6 +169,7 @@ export default async function DocsPage({ params }: Props) {
 
           <div className="docs-prose">
             <MDX components={docsMdxComponents} />
+          </div>
           </div>
 
           {(previous || next) && (
@@ -184,18 +191,6 @@ export default async function DocsPage({ params }: Props) {
             </nav>
           )}
 
-          <section className="docs-cta" aria-labelledby="docs-cta-title">
-            <p id="docs-cta-title" className="docs-cta-title">
-              Measure the visits your cookie banner hides.
-            </p>
-            <p className="docs-cta-text">The first 1M events are free and no card is needed.</p>
-            <Actions className="mt-5">
-              <Button href="/free-account/">Open my free account</Button>
-              <Button href="/demo/" variant="ghost-dark">
-                Book a demo
-              </Button>
-            </Actions>
-          </section>
         </article>
 
         <aside className="docs-rail docs-rail-right">
