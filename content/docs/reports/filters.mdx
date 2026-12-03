@@ -152,8 +152,6 @@ Save filter combinations for quick access.
    - Apply the segment (click it)
    - Delete the segment (click the X)
 
-Saved segments are stored in your browser. See [Filter Persistence](#filter-persistence) for details.
-
 ## Filter Strategies
 
 ### Performance Analysis
@@ -199,17 +197,6 @@ Analyze specific markets:
 | Local filters | Reset when leaving the report |
 | Segments | Saved until deleted |
 | Date range | Persists across reports |
-
-### How Persistence Works
-
-Global filters and saved segments are stored locally in your browser (using `localStorage`), not in the page URL.
-
-This means:
-
-- Filters and segments are remembered when you return to Sealmetrics in the **same browser**, even after closing the tab
-- They are **not** shared via the URL: copying or bookmarking a report link does not carry your active filters
-- They are **per browser and per device**: filters set on your laptop will not appear on your phone or in another browser
-- Clearing your browser data removes saved filters and segments
 
 ## Best Practices
 

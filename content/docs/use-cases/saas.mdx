@@ -232,17 +232,17 @@ Track which features users engage with to understand product-market fit.
 ### Feature Activation
 
 ```javascript
-// First time using a feature
+// Fire this only the first time an account uses a feature.
+// Deduplicate on your server: render this call once per account and feature
+// (your application already knows whether the feature was activated before).
+// Sealmetrics does not deduplicate this event for you, and nothing is stored in the browser.
 function trackFeatureActivation(featureName) {
-  if (!localStorage.getItem('activated_' + featureName)) {
-    sealmetrics.micro('feature_activated', {
-      feature: featureName
-    });
-    localStorage.setItem('activated_' + featureName, 'true');
-  }
+  sealmetrics.micro('feature_activated', {
+    feature: featureName
+  });
 }
 
-// Examples
+// Examples: your server renders each call only on first use
 trackFeatureActivation('dashboard');
 trackFeatureActivation('reports');
 trackFeatureActivation('exports');

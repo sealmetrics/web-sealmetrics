@@ -814,10 +814,10 @@ LENS endpoints use standard HTTP status codes. Common cases:
 |--------|---------|
 | `400` | Invalid request (e.g. malformed `period_end`, invalid email) |
 | `401` | Missing/invalid token, or provider auth failure (assistant) |
-| `403` | No access to the account, or LENS not available on the free plan |
+| `403` | No access to the account, or LENS not available for the account's tier (accounts still on the free first 1M events) |
 | `404` | Resource not found |
 | `409` | No LLM provider configured (assistant chat) |
 | `429` | Rate limit reached (assistant chat — includes `Retry-After`) |
 
-LENS is not available on the free plan; insight endpoints return `403` for
-accounts on that tier.
+Insight endpoints return `403` for accounts still on the free first 1M events
+(no paid plan chosen yet).
