@@ -32,10 +32,10 @@ This template includes all the tags, triggers, and variables you need. Just impo
 
 ### 1. Sealmetrics - Base Tracker
 
-- **Trigger**: All Pages
+- **Trigger**: Initialization (`gtm.init`), the built-in trigger. It fires before any other tag, which catches visitors who leave within a second.
 - **Purpose**: Loads the Sealmetrics tracker on every page
 
-This tag loads automatically on all pages and initializes the tracker with your Account ID.
+This tag loads the tracker on every page, at the Initialization event, and initializes it with your Account ID. Do not move it to All Pages: that trigger fires after `gtm.js`, later than the earliest hits.
 
 ### 2. Sealmetrics - Conversion
 
