@@ -10,10 +10,10 @@ Installing the Sealmetrics tracker adds cookieless, consentless analytics to you
 Add this script tag to your HTML, preferably in `<head>`:
 
 ```html
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_SITE_ID" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID" defer></script>
 ```
 
-Replace `YOUR_SITE_ID` with your Sealmetrics Site ID (found in Settings → Sites → [your site]).
+Replace `YOUR_ACCOUNT_ID` with your Sealmetrics Site ID — some screens label it Account ID; it is the same value. See [How to find your Site ID](/docs/platform/account-setup/find-account-id/).
 
 The `defer` attribute ensures the script loads asynchronously without blocking page rendering.
 
@@ -25,16 +25,16 @@ Add the `group` parameter:
 
 ```html
 <!-- Blog pages -->
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_SITE_ID&group=blog" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=blog" defer></script>
 
 <!-- Product pages -->
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_SITE_ID&group=product" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=product" defer></script>
 
 <!-- Documentation pages -->
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_SITE_ID&group=docs" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=docs" defer></script>
 
 <!-- Checkout flow -->
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_SITE_ID&group=checkout" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=checkout" defer></script>
 ```
 
 Content grouping enables reports like:
@@ -47,7 +47,7 @@ Content grouping enables reports like:
 For self-hosted deployments or custom domains:
 
 ```html
-<script src="https://your-pixel-domain.com/t.js?id=YOUR_SITE_ID" defer></script>
+<script src="https://your-pixel-domain.com/t.js?id=YOUR_ACCOUNT_ID" defer></script>
 ```
 
 ## Parameters Reference
@@ -64,7 +64,7 @@ For self-hosted deployments or custom domains:
 By default the tracker fires the initial pageview as soon as it loads. Add `auto=0` to keep everything wired up (SPA listeners, `conv()`, `micro()`) while firing the pageview yourself — useful when you need to set a content group after your dataLayer is ready:
 
 ```html
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_SITE_ID&auto=0" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&auto=0" defer></script>
 <script>
   window.addEventListener('load', function () {
     sealmetrics({ group: 'checkout' });
@@ -153,7 +153,7 @@ Once the tracker is installed, the **Pixel Builder** on the Pixels page generate
 
 ### Script not loading
 
-1. Check that `YOUR_SITE_ID` is replaced with your actual Site ID
+1. Check that `YOUR_ACCOUNT_ID` is replaced with your actual Site ID
 2. Verify the site is active in Sealmetrics dashboard
 3. Check browser console for errors
 

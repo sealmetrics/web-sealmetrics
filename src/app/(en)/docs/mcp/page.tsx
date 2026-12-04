@@ -359,7 +359,7 @@ export default function McpDocsPage() {
             </Link>
           </div>
           <p className="mt-8 font-mono text-[11px] text-muted-light uppercase tracking-[0.12em]">
-            Questions about the connector: <Link href="/contact">contact</Link>
+            Questions about the connector: <a href="mailto:support@sealmetrics.com">support@sealmetrics.com</a>
           </p>
         </div>
       </section>

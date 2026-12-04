@@ -1108,8 +1108,8 @@
     "date": "2026-10-08"
   },
   "/docs/mcp/": {
-    "hash": "ad9d53924bcbaadd",
-    "date": "2026-10-08"
+    "hash": "08aac1e2ea1314f7",
+    "date": "2026-12-04"
   },
   "/es/mide-la-realidad/": {
     "hash": "9ef60e4399ac2695",
@@ -1492,12 +1492,12 @@
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/installation/": {
-    "hash": "9389625650f94e7d",
-    "date": "2026-12-03"
+    "hash": "fb4cd092875ce636",
+    "date": "2026-12-04"
   },
   "/docs/": {
-    "hash": "989bc3ff9fe482a3",
-    "date": "2026-12-03"
+    "hash": "242842063b6d1a3d",
+    "date": "2026-12-04"
   },
   "/docs/ai-usage/": {
     "hash": "7efdd9ea342b9f7a",
@@ -1580,8 +1580,8 @@
     "date": "2026-12-03"
   },
   "/docs/api/": {
-    "hash": "b72ed31faaa49b0a",
-    "date": "2026-12-03"
+    "hash": "cf65ffe10887d898",
+    "date": "2026-12-04"
   },
   "/docs/api/invitations/": {
     "hash": "ded04a09d5d9c68b",
@@ -1688,8 +1688,8 @@
     "date": "2026-12-03"
   },
   "/docs/billing/": {
-    "hash": "033ac8fd74320fc3",
-    "date": "2026-12-03"
+    "hash": "69f336500fd43836",
+    "date": "2026-12-04"
   },
   "/docs/billing/invoices/": {
     "hash": "99adefb30b83cfdb",
@@ -1712,8 +1712,8 @@
     "date": "2026-12-03"
   },
   "/docs/billing/usage-limits/": {
-    "hash": "a737b830876a8e58",
-    "date": "2026-12-03"
+    "hash": "bc701e5b187f9b48",
+    "date": "2026-12-04"
   },
   "/docs/changelog/": {
     "hash": "0195e42073d875b8",
@@ -1752,8 +1752,8 @@
     "date": "2026-12-03"
   },
   "/docs/compliance/cnil-self-assessment/": {
-    "hash": "52105e9957818abe",
-    "date": "2026-12-03"
+    "hash": "1258283167cab7eb",
+    "date": "2026-12-04"
   },
   "/docs/compliance/compliance-overview/how-sealmetrics-blocks-bot-traffic/": {
     "hash": "23cc029a477614c8",
@@ -1856,8 +1856,8 @@
     "date": "2026-12-03"
   },
   "/docs/compliance/uk-pecr-self-assessment/": {
-    "hash": "5e751121737f0f75",
-    "date": "2026-12-03"
+    "hash": "0cf33e42135d2d44",
+    "date": "2026-12-04"
   },
   "/docs/faq/attribution/": {
     "hash": "1736e9c58806631a",
@@ -1908,8 +1908,8 @@
     "date": "2026-12-03"
   },
   "/docs/getting-started/": {
-    "hash": "faa1118d145af949",
-    "date": "2026-12-03"
+    "hash": "8f317ed8b2d88eff",
+    "date": "2026-12-04"
   },
   "/docs/getting-started/install-with-ai/": {
     "hash": "26fc22c28e019a85",
@@ -1996,8 +1996,8 @@
     "date": "2026-12-03"
   },
   "/docs/implementation/ecommerce-conversion-tracking/event-properties/": {
-    "hash": "57810838c8b6c0ac",
-    "date": "2026-12-03"
+    "hash": "2ead19983c338d10",
+    "date": "2026-12-04"
   },
   "/docs/implementation/ecommerce-conversion-tracking/": {
     "hash": "f5112115b80ed04d",
@@ -2008,8 +2008,8 @@
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/api-reference/": {
-    "hash": "2e4d8c6c949464f8",
-    "date": "2026-12-03"
+    "hash": "ae9e95dfcc2274b1",
+    "date": "2026-12-04"
   },
   "/docs/implementation/tracker/conversions/": {
     "hash": "98e39cbc8cc098b1",
@@ -2036,8 +2036,8 @@
     "date": "2026-12-03"
   },
   "/docs/implementation/tracker/step-by-step-guide/": {
-    "hash": "562d1271b81d43cd",
-    "date": "2026-12-03"
+    "hash": "fffde3d27cd7e10a",
+    "date": "2026-12-04"
   },
   "/docs/implementation/tracking-methods/how-to-track-ajax-forms/": {
     "hash": "4946b1d563dcf9d0",
@@ -2076,8 +2076,8 @@
     "date": "2026-12-03"
   },
   "/docs/integrations/ecommerce/bigcommerce/": {
-    "hash": "a6b3ea14e31475d8",
-    "date": "2026-12-03"
+    "hash": "c71224d29fe8bacf",
+    "date": "2026-12-04"
   },
   "/docs/integrations/ecommerce/magento/": {
     "hash": "58adc3b34ef72130",
@@ -2128,8 +2128,8 @@
     "date": "2026-12-03"
   },
   "/docs/integrations/mcp-server/": {
-    "hash": "eca94dce85a15ddd",
-    "date": "2026-12-03"
+    "hash": "c26024866d76af18",
+    "date": "2026-12-04"
   },
   "/docs/integrations/microsoft-copilot/": {
     "hash": "3c77c82085c7207c",
@@ -2232,8 +2232,8 @@
     "date": "2026-12-03"
   },
   "/docs/platform/": {
-    "hash": "2985d972dcf37cde",
-    "date": "2026-12-03"
+    "hash": "860da93e82e384b9",
+    "date": "2026-12-04"
   },
   "/docs/platform/organizations/": {
     "hash": "b9aa264e8e9dd6f5",
@@ -2264,8 +2264,8 @@
     "date": "2026-12-03"
   },
   "/docs/platform/settings/integrations/bigquery/": {
-    "hash": "92fc7ade28a933f4",
-    "date": "2026-12-03"
+    "hash": "50f04e5a81512460",
+    "date": "2026-12-04"
   },
   "/docs/platform/settings/integrations/looker-studio/": {
     "hash": "cb41eeaa13672fb7",
@@ -2468,8 +2468,8 @@
     "date": "2026-12-03"
   },
   "/docs/security-privacy/account-security/session-management/": {
-    "hash": "b0f735709f321b97",
-    "date": "2026-12-03"
+    "hash": "5062a37dd99d89c6",
+    "date": "2026-12-04"
   },
   "/docs/security-privacy/account-security/two-factor-auth/": {
     "hash": "3b0d4e7f78fbde6f",
@@ -2572,8 +2572,8 @@
     "date": "2026-12-03"
   },
   "/docs/troubleshooting/": {
-    "hash": "240fa382c2991bf5",
-    "date": "2026-12-03"
+    "hash": "981dbbf22a8a8033",
+    "date": "2026-12-04"
   },
   "/docs/troubleshooting/lower-numbers-than-other-tools/": {
     "hash": "fdd4e0f7b7fd2e0a",
@@ -2596,24 +2596,24 @@
     "date": "2026-12-03"
   },
   "/docs/use-cases/content-media/": {
-    "hash": "514f0b5a98afb2d9",
-    "date": "2026-12-03"
+    "hash": "f8e52fece5a42fc6",
+    "date": "2026-12-04"
   },
   "/docs/use-cases/ecommerce/": {
-    "hash": "0f3e572e900a5486",
-    "date": "2026-12-03"
+    "hash": "b997e70b0260bc8d",
+    "date": "2026-12-04"
   },
   "/docs/use-cases/": {
     "hash": "51a6ad397f12cd6d",
     "date": "2026-12-03"
   },
   "/docs/use-cases/lead-generation/": {
-    "hash": "71e6d6e0856e27e2",
-    "date": "2026-12-03"
+    "hash": "782d84eabfce7aef",
+    "date": "2026-12-04"
   },
   "/docs/use-cases/saas/": {
-    "hash": "763b8d24fae689e7",
-    "date": "2026-12-03"
+    "hash": "9263676d924fc375",
+    "date": "2026-12-04"
   },
   "/docs/web-analytics-prompts/alerts-monitoring/": {
     "hash": "85d53c0fed69dfba",
