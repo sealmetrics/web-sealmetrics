@@ -13,7 +13,7 @@ If data seems delayed, the goal of this page is to distinguish the three very di
 
 ## First check: the "Last hit" timestamp
 
-The fastest source of truth is the **Last hit** timestamp at the top right of the **Overview** report. It shows when the most recent hit for the site was received, and it updates within seconds of a tracked visit.
+The fastest source of truth is the **Last hit** timestamp at the top right of the **Overview** report. It shows when the most recent hit for the site was received, and it updates within about a minute of a tracked visit.
 
 1. Open the **Overview** report for the site.
 2. Visit your website in another tab (with no ad blocker interfering).
@@ -21,7 +21,7 @@ The fastest source of truth is the **Last hit** timestamp at the top right of th
 
 | Observation | Meaning |
 |---|---|
-| **Last hit updates within seconds** | Ingestion is healthy. If a report still looks empty, the problem is on the report side — see below. |
+| **Last hit updates within about a minute** | Ingestion is healthy. If a report still looks empty, the problem is on the report side — see below. |
 | **Last hit does not update after your test visit** | The hit never arrived. This is not a delay — it's a tracking problem. |
 | **Last hit lags by minutes during a big traffic spike** | Brief processing delays while the queue catches up are normal under spikes; data is not lost, it arrives slightly later. |
 
