@@ -73,6 +73,9 @@ export const PATTERNS = [
   [`/legal/:path+${OPT_SLASH}`, "/docs/compliance/:path+/"],
   [`/metrics-insights/:path+${OPT_SLASH}`, "/docs/reports/insights/:path+/"],
   [`/tracker/:path+${OPT_SLASH}`, "/docs/implementation/tracker/:path+/"],
+  // Sealmetrics v1 documentation, older than the Docusaurus site and not in the CSV.
+  [`/legacy/v1/api/:path*${OPT_SLASH}`, "/docs/api/migration-from-v1/"],
+  [`/legacy/:path*${OPT_SLASH}`, "/docs/getting-started/migration-from-v1/"],
   [`/:path+${OPT_SLASH}`, "/docs/:path+/"],
 ];
 

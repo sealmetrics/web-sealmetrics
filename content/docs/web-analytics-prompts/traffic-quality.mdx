@@ -1,9 +1,9 @@
 ---
 title: Traffic & Quality Control
-description: "Sealmetrics MCP prompts for daily anomaly detection, suspicious sessions, referrer spam, UTM hygiene and tracking health checks to keep your data clean."
+description: "Sealmetrics MCP prompts for daily anomaly detection, referrer spam, UTM hygiene and tracking health checks to keep your data clean."
 ---
 
-Keep your data clean: detect anomalies, suspicious traffic, broken UTMs, and tracking regressions before they corrupt decisions.
+Keep your data clean: detect anomalies, referrer spam, broken UTMs, and tracking regressions before they corrupt decisions.
 
 **MCPs required:** Sealmetrics MCP
 
@@ -18,39 +18,12 @@ Check anomalies on:
 - Total entrances
 - Conversions
 - Revenue
-- % bot/agent traffic
 - Top 10 channels (entrances delta)
 - Top 10 landing pages (entrances delta)
 
 Flag any metric that deviates more than 2 standard deviations from its 30-day mean. For each flagged anomaly, provide: metric, baseline, today, % delta, plausible cause (paid spike, organic shift, tracking break, attack, holiday).
 
 Output: a "Today's anomalies" markdown report ready to paste in Slack. Maximum 8 anomalies, ranked by business impact.
-```
-
----
-
-## SEAL-015 — Top suspicious sessions of the week
-
-```text
-Using Sealmetrics MCP for site {site_id}, return the top 50 most suspicious sessions in the last 7 days based on the bot suspicion score.
-
-For each session: session id, suspicion score, detected flags, browser and device family, country, traffic source, entry landing, number of pageviews, micro and macro conversions if any. (Sealmetrics never stores visitor IPs or raw user-agent strings, so neither column exists.)
-
-Group by source. End with a "candidates to block" list: the flags, browser/device families and sources that recur.
-```
-
----
-
-## SEAL-016 — Bot share weekly trend
-
-```text
-Using Sealmetrics MCP for site {site_id}, compute the weekly share of bot/agent_suspected traffic for the last 12 weeks.
-
-Per week: total entrances, bot entrances, % bot, week-over-week delta.
-
-Plot the trend in ASCII or describe it in a one-paragraph summary. Alert me if the latest week is more than 15% AND more than 3 percentage points above the trailing 12-week mean.
-
-Add a section listing the top 5 sources contributing to the bot share this week vs last week.
 ```
 
 ---
@@ -62,7 +35,7 @@ For site {site_id}, query Sealmetrics MCP for the last 7 days.
 
 List the top 20 referrers by entrances. For each referrer indicate whether it appeared in the top 20 in any of the last 8 weeks before this one (yes/no, last seen date if any).
 
-Highlight referrers that are brand new in the top 20. For each new referrer flag: probable spam vs probable opportunity (use signal heuristics: domain TLD, bounce rate, session duration, % bot).
+Highlight referrers that are brand new in the top 20. For each new referrer flag: probable spam vs probable opportunity (use signal heuristics: domain TLD, bounce rate, pages per entrance, conversions).
 
 Output: 1 table + a "new this week" subsection.
 ```
@@ -98,20 +71,6 @@ Compute the % of paid traffic (utm_medium in cpc, paid, ppc, paidsocial, paid_se
 Group by destination platform (Google, Meta, Microsoft, etc.) and by campaign. List the top 10 problematic campaigns with sample URLs.
 
 End with a recommended fix list (which campaigns/templates to update first).
-```
-
----
-
-## SEAL-020 — Suspicious sessions by device and country
-
-```text
-Using Sealmetrics MCP for site {site_id}, for the last 14 days:
-
-1. Pull all sessions classified as suspicious (bot or agent_suspected).
-2. Break them down by device type and by country.
-3. Highlight country-device combinations that account for more than 5% of suspicious sessions and that historically have had less than 1% of legitimate traffic for this site.
-
-Output: a heatmap-style table country × device. End with a 3-line proposal: which combinations to add to the blocklist, which to rate-limit, which to investigate further.
 ```
 
 ---

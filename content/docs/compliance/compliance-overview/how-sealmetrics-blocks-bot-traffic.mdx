@@ -57,23 +57,6 @@ Automated clients frequently send request headers that are inconsistent with the
 
 ---
 
-## Layer 4 — Agent Analytics (not available)
-
-:::caution[Not available today]
-
-Agent Analytics is **not live and cannot be enabled on any account**. No site performs the processing described below. It is documented here only so that this page stays a complete description of the detection design; treat it as roadmap, not as current behaviour.
-
-:::
-
-If it ships, sites that explicitly enable it would get deeper detection of AI agents and automated browsers on entrance hits:
-
-- A **stateless GeoLite2 lookup** deriving datacenter/ISP signals from the IP (is this a datacenter? does the network belong to a known AI provider?) and a country label used to detect geo/timezone mismatches, with only the derived signals kept and the IP discarded.
-- **Environmental signals** about the browser (e.g. WebDriver flag, rendering characteristics) and **behavioral signals** about the interaction pattern (e.g. mouse-movement linearity, click-timing variance) feeding a score that classifies each session as human or automated.
-
-Those signals would describe the *software environment*, not the person, and would never be associated with an identifier. **Today, no account collects any of it** — Layers 1 to 3 above are the whole of what runs.
-
----
-
 ## Why this approach is privacy-compliant
 
 - **User agents** are used in flight as device-category signals — the raw string is never written to storage; only the derived browser/OS/device categories persist, in aggregates, for up to 24 months — never linked to any personal or persistent identifier (the only identifier is a session pseudonym that rotates daily), and never used to reconstruct anyone's history.
@@ -92,7 +75,6 @@ This is why, on our assessment, bot filtering adds **no consent requirement of i
 | Bot UA signatures | User-agent string | No | No |
 | IP/datacenter blocklists | IP, in memory only | No | No |
 | Header consistency | Request headers | No | No |
-| Agent Analytics *(not available)* | Derived geo/ISP + environment + behavior | No | No |
 
 The result: clean analytics and an honest architecture, with no consent needed for bot filtering.
 

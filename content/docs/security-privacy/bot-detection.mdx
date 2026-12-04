@@ -78,31 +78,6 @@ When bot traffic is detected:
 
 ---
 
-## Agent Detection (not available)
-
-:::caution[Not live]
-
-Advanced agent detection — also referred to as Agent Analytics — is **designed but not live, and cannot be enabled on any account**, including on request. Nothing described in this section runs today, and no account collects behavioral signals. The layers above are the whole of what filters bot traffic.
-
-:::
-
-If it ships, it would work like this:
-
-1. **Initial classification** — first hit analyzed
-2. **Behavioral signals** — mouse movements, scroll patterns, timing
-3. **Final classification** — human vs. suspected agent
-
-Planned classification results:
-
-| Classification | Meaning |
-|----------------|---------|
-| `human` | Confirmed human behavior |
-| `agent_suspected` | Automated behavior detected |
-
-Classification would happen at session level: the entrance is classified and its pageviews inherit the result.
-
----
-
 ## Custom Blocklists
 
 ### Adding IPs to Blocklist
@@ -174,7 +149,7 @@ In your reports, look for:
 
 - Bot traffic is filtered by IP blocklists (the IP is checked in flight and not stored), User-Agent signatures, a burst detector, HMAC token validation and domain authorization; blocked hits are never counted.
 - Search engine crawlers, SEO tools, uptime monitors, security scanners, automated testing and IPs on the public automated-traffic list are filtered; real browsers, in-app browsers and VPN users pass through.
-- Custom IP/CIDR and User-Agent blocklists are configurable per account; Agent Analytics (behavioral human-vs-agent classification) is designed but not live and cannot be enabled.
+- Custom IP/CIDR and User-Agent blocklists are configurable per account.
 
 :::
 
@@ -185,5 +160,4 @@ In your reports, look for:
 - [Domain Authorization](/docs/platform/account-setup/how-to-add-domains/)
 - [First-Party Tracking](/docs/implementation/tracker/first-party/)
 - [Security & Privacy overview](/docs/security-privacy/)
-- [Bot Stats](/docs/api/bot-stats/) — query filtered bot traffic through the API
 - [Frequently Asked Questions](/docs/faq/privacy-security/) — common privacy and traffic-quality questions

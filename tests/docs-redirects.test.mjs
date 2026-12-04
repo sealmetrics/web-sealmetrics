@@ -22,7 +22,7 @@
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import {
   DOCS_HOST,
@@ -35,6 +35,7 @@ import {
   render,
   variants,
 } from "../scripts/docs-redirects.mjs";
+import { EXTRA_PATTERNS, renderWebVercel } from "../scripts/web-docs-redirects.mjs";
 
 const APEX_HOST = new URL(SITE).host;
 const DOCS_JSON = "ops/docs-redirects/vercel.json";
@@ -127,13 +128,21 @@ test("every old URL, with and without the trailing slash, is one 301 to its dest
 test("the web's vercel.json holds no docs.sealmetrics.com rule", () => {
   const text = readFileSync("vercel.json", "utf8");
   assert.ok(!text.includes(DOCS_HOST), "vercel.json names docs.sealmetrics.com");
+  const extra = new Set(EXTRA_PATTERNS.map(([source]) => source));
   for (const r of webVercel.redirects ?? []) {
     // The web's own redirects: exact, relative, unconditioned. A pattern or an
-    // absolute destination here could redirect pages of sealmetrics.com.
-    assert.ok(!/[:*+?(){}]/.test(r.source), `web redirect with a pattern: ${r.source}`);
+    // absolute destination here could redirect pages of sealmetrics.com. The
+    // one exception is the generated legacy-tree patterns (EXTRA_PATTERNS),
+    // checked below against every built page.
+    if (!extra.has(r.source)) assert.ok(!/[:*+?(){}]/.test(r.source), `web redirect with a pattern: ${r.source}`);
     assert.ok(r.destination.startsWith("/"), `web redirect with an absolute destination: ${r.source} → ${r.destination}`);
     assert.ok(!r.has && !r.missing, `web redirect with a condition: ${JSON.stringify(r)}`);
+    assert.equal(r.statusCode, 301, `${r.source} is not a 301`);
   }
+});
+
+test("the web's /docs redirects are generated", () => {
+  assert.equal(readFileSync("vercel.json", "utf8"), renderWebVercel(), "stale: run `node scripts/web-docs-redirects.mjs`");
 });
 
 /* ------------------------------------------------- destinations exist */
@@ -164,3 +173,44 @@ test("every destination exists in the build, is indexable and is not a redirect"
   }
   assert.deepEqual(problems, [], `${problems.length} destination problem(s)`);
 });
+
+/* ------------------------------------------- sealmetrics.com's own /docs rules */
+
+/** Every exported route of the build, as a URL path. */
+function builtPaths(dir = OUT, acc = []) {
+  for (const e of readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) { if (e.name !== "_next") builtPaths(p, acc); continue; }
+    const rel = `/${path.relative(OUT, p).split(path.sep).join("/")}`;
+    acc.push(rel.endsWith("/index.html") ? rel.slice(0, -"index.html".length) : rel);
+  }
+  return acc;
+}
+
+test("the web's /docs redirects shadow no built file and land on a page in one 301", { skip: haveBuild ? false : "no build in out/" }, () => {
+  const problems = [];
+  const docsRules = (webVercel.redirects ?? []).filter((r) => /^\/docs(?:-raw)?\//.test(r.source));
+  const compiledRules = docsRules.map((r) => ({ r, ...compileSource(r.source) }));
+  for (const p of builtPaths()) {
+    if (!/^\/docs(?:-raw)?\//.test(p)) continue;
+    const hit = compiledRules.find((c) => c.re.test(p));
+    if (hit) problems.push(`${hit.r.source} redirects a built file: ${p}`);
+  }
+  for (const r of docsRules) {
+    if (/[:*+?(){}]/.test(r.source)) continue;
+    const { final, hops } = resolve(APEX_HOST, r.source);
+    if (hops.length !== 1 || hops[0].status !== 301) problems.push(`${r.source}: ${hops.map((h) => `${h.status} ${h.to}`).join(" → ")}`);
+    const file = outFile(final);
+    if (!existsSync(file)) { problems.push(`${r.source} → missing ${final}`); continue; }
+    if (file.endsWith(".html")) {
+      const html = readFileSync(file, "utf8");
+      if (REFRESH.test(html)) problems.push(`${r.source} → redirect stub ${final}`);
+    }
+  }
+  for (const probe of ["/docs/legacy/v1/reports/sources/", "/docs/legacy/v1/api/stats/"]) {
+    const { final, hops } = resolve(APEX_HOST, probe);
+    if (hops.length !== 1 || !existsSync(outFile(final))) problems.push(`${probe} → ${final} (${hops.length} hop(s))`);
+  }
+  assert.deepEqual(problems.slice(0, 20), [], `${problems.length} problem(s)`);
+});
+

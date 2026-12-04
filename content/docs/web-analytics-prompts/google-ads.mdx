@@ -64,23 +64,6 @@ End with a "pause / refine / scale" verdict per campaign in the top 20 by spend.
 
 ---
 
-## SEAL-099 — Wasted spend on bot traffic
-
-```text
-Using Sealmetrics MCP for site {site_id} and Google Ads MCP for account {google_ads_account}:
-
-For the last 30 days, per campaign and per keyword:
-- Clicks (Google Ads)
-- Spend (Google Ads)
-- Real entrances (Sealmetrics)
-- Of those entrances, % classified as bot/agent_suspected
-- Estimated wasted spend = spend × (% bot / 100)
-
-Output: top 30 keywords by wasted spend. End with a list of negative keywords or audience exclusions to add.
-```
-
----
-
 ## SEAL-100 — High CTR but low conversion landings
 
 ```text
@@ -120,7 +103,6 @@ For site {site_id} (Sealmetrics MCP) and Google Ads account {google_ads_account}
 List campaigns with Search Lost Impression Share due to budget greater than 20%. For each, pull from Sealmetrics:
 - Real CR of the campaign's traffic
 - Revenue per session
-- Bot share
 
 Highlight campaigns where Lost IS is high AND real CR is above account median. Those are budget-starved winners.
 

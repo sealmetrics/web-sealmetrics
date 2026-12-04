@@ -30,7 +30,7 @@ Tone: factual, executive, no jargon, no emojis, English. Output as clean markdow
 
 ```text
 For site {site_id}, query Sealmetrics MCP and compare the current quarter (Q-to-date) vs the previous full quarter on:
-- Entrances, conversions, conversion rate, revenue, AOV, % bot share, top 5 channels, top 5 landings.
+- Entrances, conversions, conversion rate, revenue, AOV, top 5 channels, top 5 landings.
 
 Output: a single KPI table with two columns (current Q, previous Q) plus a delta column.
 
@@ -87,7 +87,7 @@ Output as markdown email-ready. Sign off as "Sealmetrics analyst".
 ## SEAL-050 — Daily anomaly digest (3 most relevant)
 
 ```text
-Using Sealmetrics MCP for site {site_id}, scan the last 24 hours for anomalies on entrances, conversions, revenue, bot share, channel mix, and landing pages.
+Using Sealmetrics MCP for site {site_id}, scan the last 24 hours for anomalies on entrances, conversions, revenue, channel mix, and landing pages.
 
 Pick exactly 3 anomalies, ranked by business impact (estimated revenue affected). For each:
 - Metric, magnitude, % delta vs trailing 7-day baseline, plausible cause, suggested action, owner (Marketing / Tech / Revenue ops).
