@@ -153,7 +153,7 @@ export const metaAdsEn: ProblemLandingContent = {
       { name: "Add the URL parameters to each ad", text: "In Meta Ads Manager, open the ad, find the URL Parameters field under the destination and add utm_source, utm_medium and utm_campaign, plus utm_term for the ad set and utm_content for the ad or creative. Meta's parameter builder can insert campaign, ad set and ad names dynamically." },
       { name: "Check the resolved URL", text: "Preview the ad and open its link, or use Meta's URL preview, and check that the landing page URL carries the parameters with real names filled in, not placeholders." },
       { name: "Confirm the hit in Sealmetrics", text: "Load a tagged URL on your site. The Last hit timestamp in Overview should read seconds ago, and the Sources report should show your medium, facebook or instagram as the source, the campaign under Campaigns and the ad set under Terms." },
-      { name: "Check redirects and parameter names", text: "Open a live ad link and look at the address bar after every redirect: the parameters must still be there. If your team uses other parameter names, map them in Settings → Sites → UTM Mappings instead of retagging every ad." },
+      { name: "Check redirects and parameter names", text: "Open a live ad link and look at the address bar after every redirect: the parameters must still be there. If your team uses other parameter names, map them in Site Config → Settings → UTM Mappings instead of retagging every ad." },
     ],
   },
 
@@ -358,7 +358,7 @@ export const metaAdsEs: ProblemLandingContent = {
       { name: "Añade los parámetros de URL a cada anuncio", text: "En el Administrador de anuncios, abre el anuncio, busca el campo Parámetros de URL junto al destino y añade utm_source, utm_medium y utm_campaign, más utm_term para el conjunto y utm_content para el anuncio o la creatividad. El generador de parámetros de Meta puede insertar dinámicamente los nombres de campaña, conjunto y anuncio." },
       { name: "Comprueba la URL resuelta", text: "Previsualiza el anuncio y abre su enlace, o usa la vista previa de URL de Meta, y comprueba que la URL de la página de llegada lleva los parámetros con los nombres reales, no con los marcadores." },
       { name: "Confirma el hit en Sealmetrics", text: "Carga una URL etiquetada en tu web. La marca Last hit de Overview debe decir hace unos segundos, y el informe Sources debe mostrar tu medium, facebook o instagram como source, la campaña en Campaigns y el conjunto de anuncios en Terms." },
-      { name: "Revisa redirecciones y nombres de parámetros", text: "Abre el enlace de un anuncio real y mira la barra de direcciones tras cada redirección: los parámetros tienen que seguir ahí. Si tu equipo usa otros nombres de parámetro, asígnalos en Settings → Sites → UTM Mappings en lugar de volver a etiquetar cada anuncio." },
+      { name: "Revisa redirecciones y nombres de parámetros", text: "Abre el enlace de un anuncio real y mira la barra de direcciones tras cada redirección: los parámetros tienen que seguir ahí. Si tu equipo usa otros nombres de parámetro, asígnalos en Site Config → Settings → UTM Mappings en lugar de volver a etiquetar cada anuncio." },
     ],
   },
 

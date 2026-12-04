@@ -97,7 +97,7 @@ https://yoursite.com/landing?utm_medium=cpc&utm_source=google&utm_campaign=12345
 Redirect chains frequently strip query parameters. Because Sealmetrics reads UTMs from the URL of the page where the pixel fires, anything dropped in a redirect is gone for good. Load the ad URL and inspect the address bar *after* all redirects settle — the parameters must still be there.
 
 **Your marketing stack uses different parameter names.**  
-If your team standardises on names like `campaign_id` instead of `utm_campaign`, map them in **Settings → Sites → UTM Mappings** rather than editing the template. See [How to Change UTM Parameters](/docs/reports/insights/how-to-change-utm-parameters/).
+If your team standardises on names like `campaign_id` instead of `utm_campaign`, map them in **Site Config → Settings → UTM Mappings** rather than editing the template. See [How to Change UTM Parameters](/docs/reports/insights/how-to-change-utm-parameters/).
 
 **Medium shows `(none)` instead of `(not set)`.**  
 That is specific to a missing `utm_medium`, and is aligned with GA4's behaviour. It means `utm_medium=cpc` did not survive to the landing URL.
