@@ -56,8 +56,8 @@
     "date": "2026-10-29"
   },
   "/security/": {
-    "hash": "046dd78babb483d5",
-    "date": "2026-11-28"
+    "hash": "b8d0dd969b20f62d",
+    "date": "2026-12-04"
   },
   "/ai-analytics/": {
     "hash": "4ceb4e52f0bbc535",
@@ -96,8 +96,8 @@
     "date": "2026-10-08"
   },
   "/dpa/": {
-    "hash": "938f5e4b0f83e1d9",
-    "date": "2026-08-10"
+    "hash": "84aa35a4dc537618",
+    "date": "2026-12-04"
   },
   "/product/": {
     "hash": "8815c08f2eb9333b",
@@ -252,8 +252,8 @@
     "date": "2026-12-03"
   },
   "/es/security/": {
-    "hash": "d18f31d70418e019",
-    "date": "2026-11-28"
+    "hash": "612cfb02b9432e95",
+    "date": "2026-12-04"
   },
   "/es/ai-analytics/": {
     "hash": "3a0adfe413a25012",
@@ -284,8 +284,8 @@
     "date": "2026-10-08"
   },
   "/es/dpa/": {
-    "hash": "d3f279a0e6ced256",
-    "date": "2026-08-10"
+    "hash": "b03811803c7e4f93",
+    "date": "2026-12-04"
   },
   "/es/product/": {
     "hash": "a6eba38643cbeeff",
