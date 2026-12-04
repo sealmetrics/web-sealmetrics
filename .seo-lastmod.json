@@ -76,8 +76,8 @@
     "date": "2026-04-25"
   },
   "/terms/": {
-    "hash": "424f50fdbcfc031c",
-    "date": "2026-08-10"
+    "hash": "0d8d83763863822f",
+    "date": "2026-12-04"
   },
   "/gdpr-analytics/": {
     "hash": "eee5ff7650d97d94",
@@ -268,8 +268,8 @@
     "date": "2026-10-08"
   },
   "/es/terms/": {
-    "hash": "4802903bcca144e7",
-    "date": "2026-08-10"
+    "hash": "6af46ce12e13b239",
+    "date": "2026-12-04"
   },
   "/es/consentless-analytics/": {
     "hash": "5c575d1955c51b64",
@@ -448,8 +448,8 @@
     "date": "2026-09-15"
   },
   "/es/for/finance/": {
-    "hash": "8ad2afa61d6caae2",
-    "date": "2026-09-21"
+    "hash": "ba592c2b5b2d6291",
+    "date": "2026-12-04"
   },
   "/es/for/agencies/": {
     "hash": "60932767f5ee260c",
@@ -748,8 +748,8 @@
     "date": "2026-09-15"
   },
   "/for/finance/": {
-    "hash": "7fc9846825821b51",
-    "date": "2026-09-21"
+    "hash": "bb27b0c19afc5031",
+    "date": "2026-12-04"
   },
   "/for/agencies/": {
     "hash": "0e888e7e03ac1358",
@@ -1748,7 +1748,7 @@
     "date": "2026-12-04"
   },
   "/docs/compliance/cnil-self-assessment/": {
-    "hash": "14d74186eaec765f",
+    "hash": "b9869b1fe318a787",
     "date": "2026-12-04"
   },
   "/docs/compliance/compliance-overview/how-sealmetrics-blocks-bot-traffic/": {
@@ -1848,11 +1848,11 @@
     "date": "2026-12-04"
   },
   "/docs/compliance/switzerland-fadp-self-assessment/": {
-    "hash": "032fbc16745ba716",
+    "hash": "67c425c88d2be540",
     "date": "2026-12-04"
   },
   "/docs/compliance/uk-pecr-self-assessment/": {
-    "hash": "1f7bb5fdd9e20ba0",
+    "hash": "87b776df546c6728",
     "date": "2026-12-04"
   },
   "/docs/faq/attribution/": {
@@ -2500,7 +2500,7 @@
     "date": "2026-12-04"
   },
   "/docs/security-privacy/data-location/": {
-    "hash": "11ff45b38696ef4d",
+    "hash": "0e077ff8adaa44a4",
     "date": "2026-12-04"
   },
   "/docs/security-privacy/demdex-net-cookies/": {
@@ -2512,7 +2512,7 @@
     "date": "2026-12-04"
   },
   "/docs/security-privacy/how-we-protect-privacy/": {
-    "hash": "9b8e65c78278a8dd",
+    "hash": "e0d56aa4fed6a4b4",
     "date": "2026-12-04"
   },
   "/docs/security-privacy/": {
@@ -2524,7 +2524,7 @@
     "date": "2026-12-04"
   },
   "/docs/security-privacy/privacy-by-design/": {
-    "hash": "8f1117c62bbc9e16",
+    "hash": "86f906aa710679bd",
     "date": "2026-12-04"
   },
   "/docs/security-privacy/third-party-analytics-domains/": {
@@ -2700,8 +2700,8 @@
     "date": "2026-12-03"
   },
   "/blog/gdpr-compliant-analytics-framework/": {
-    "hash": "80537e3e0b5787d8",
-    "date": "2026-12-03"
+    "hash": "5b61c08659cda8ad",
+    "date": "2026-12-04"
   },
   "/blog/google-analytics-vs-sealmetrics/": {
     "hash": "ad285494a3061965",

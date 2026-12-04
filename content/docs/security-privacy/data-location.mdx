@@ -149,9 +149,9 @@ When you close your account:
 
 | State | Encryption |
 |-------|------------|
-| In transit | TLS 1.3 |
-| At rest | AES-256 |
-| Backups | AES-256 |
+| In transit | TLS 1.2+ on all external communications, with mandatory HTTP-to-HTTPS redirection. Databases, queues and cache are not exposed to the internet |
+| At rest | Application secrets (API keys, integration credentials) encrypted at application level; customer BYOK keys with AES-256-GCM. Storage encryption follows the hosting provider's measures |
+| Backups | Being implemented: own daily backups encrypted with an asymmetric key before leaving the server, kept in the EU for at most 30 days |
 
 ### Access Control
 

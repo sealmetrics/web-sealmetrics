@@ -473,7 +473,8 @@ export default function TermsEsPage() {
           <H3>10.7 Seguridad y brechas</H3>
           <p>
             Implementamos medidas de seguridad técnicas y organizativas,
-            incluyendo cifrado en tránsito (TLS 1.2+) y en reposo (AES-256),
+            incluyendo cifrado en tránsito (TLS 1.2+) y cifrado de secretos de
+            aplicación en reposo,
             control de acceso basado en roles, monitorización y logging de
             seguridad y copias de seguridad regulares (ver también nuestra{" "}
             <a href="/security/" className="underline">
