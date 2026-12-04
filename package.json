@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "prepare": "git config core.hooksPath .githooks || true",
-    "prebuild": "node scripts/generate-og-images.mjs && node scripts/optimize-images.mjs",
+    "prebuild": "node scripts/web-docs-redirects.mjs --check && node scripts/generate-og-images.mjs && node scripts/optimize-images.mjs",
     "build": "next build",
     "postbuild": "node scripts/build-404.mjs && pagefind --site out --glob \"docs/**/*.html\" --output-subdir docs/pagefind --silent && node scripts/generate-markdown.mjs && node scripts/docs-llms.mjs && node scripts/stamp-sitemap-lastmod.mjs && node scripts/prepare-llms-txt.mjs && node scripts/audit-markdown.mjs && node scripts/audit-knowledge.mjs && node scripts/audit-llms-txt.mjs && node scripts/docs-audit-surface.mjs && node scripts/docs-product-claims.mjs && node scripts/docs-api-contract.mjs && node scripts/docs-geo.mjs && node scripts/audit-csp.mjs && node scripts/seo-audit.mjs && node scripts/audit-signal-design.mjs",
     "test": "node --test 'tests/**/*.test.mjs' 'workers/forms/tests/*.test.mjs'",

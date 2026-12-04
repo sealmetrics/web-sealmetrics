@@ -30,6 +30,1946 @@
       "source": "/support/",
       "destination": "/demo/",
       "statusCode": 301
+    },
+    {
+      "source": "/why-choose-seal-metrics-over-plausible-analytics/",
+      "destination": "/blog/sealmetrics-vs-plausible/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-choose-seal-metrics-over-plausible-analytics/",
+      "destination": "/blog/sealmetrics-vs-plausible/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/demo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap_index.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-cookie-scanner/",
+      "destination": "/free-audit/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/api/bot-stats.txt",
+      "destination": "/docs-raw/api/index.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/compliance/GDPR-and-ePrivacy/do-session-ids-require-consent.txt",
+      "destination": "/docs-raw/compliance/gdpr-and-eprivacy/do-session-ids-require-consent.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/compliance/GDPR-and-ePrivacy/index.txt",
+      "destination": "/docs-raw/compliance/gdpr-and-eprivacy/index.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/implementation/ecommerce-conversion-tracking/event-properties-guide.txt",
+      "destination": "/docs-raw/implementation/ecommerce-conversion-tracking/event-properties.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/integrations/ecommerce/bigcommerce.txt",
+      "destination": "/docs/integrations/ecommerce/bigcommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/01-revenue-leak.txt",
+      "destination": "/docs-raw/web-analytics-prompts/revenue-leak.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/02-conversion-optimization.txt",
+      "destination": "/docs-raw/web-analytics-prompts/conversion-optimization.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/03-traffic-quality.txt",
+      "destination": "/docs-raw/web-analytics-prompts/traffic-quality.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/04-attribution-channels.txt",
+      "destination": "/docs-raw/web-analytics-prompts/attribution-channels.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/05-geography.txt",
+      "destination": "/docs-raw/web-analytics-prompts/geography.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/06-spend-efficiency.txt",
+      "destination": "/docs-raw/web-analytics-prompts/spend-efficiency.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/07-alerts-monitoring.txt",
+      "destination": "/docs-raw/web-analytics-prompts/alerts-monitoring.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/08-executive-reporting.txt",
+      "destination": "/docs-raw/web-analytics-prompts/executive-reporting.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/09-hotels.txt",
+      "destination": "/docs-raw/web-analytics-prompts/hotels.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/10-ecommerce.txt",
+      "destination": "/docs-raw/web-analytics-prompts/ecommerce.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/11-product-properties.txt",
+      "destination": "/docs-raw/web-analytics-prompts/product-properties.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/12-forecasting.txt",
+      "destination": "/docs-raw/web-analytics-prompts/forecasting.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/13-google-ads.txt",
+      "destination": "/docs-raw/web-analytics-prompts/google-ads.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/14-meta-ads.txt",
+      "destination": "/docs-raw/web-analytics-prompts/meta-ads.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/15-search-console.txt",
+      "destination": "/docs-raw/web-analytics-prompts/search-console.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/web-analytics-prompts/16-cross-platform.txt",
+      "destination": "/docs-raw/web-analytics-prompts/cross-platform.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api-reference/",
+      "destination": "/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/accounts/",
+      "destination": "/docs/api/sites/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/appendix/",
+      "destination": "/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/appendix/understanding-rate-limits/",
+      "destination": "/docs/api/rate-limits/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/authentication/api-authentication/",
+      "destination": "/docs/api/authentication/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/authentication/how-to-obtain-api-token/",
+      "destination": "/docs/api/authentication/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/authentication/login-endpoint/",
+      "destination": "/docs/api/authentication/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/bot-stats.md",
+      "destination": "/docs/api.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/bot-stats/",
+      "destination": "/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/core-api-endpoints/",
+      "destination": "/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/core-api-endpoints/account-endpoints/",
+      "destination": "/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/core-api-endpoints/api-endpoints/",
+      "destination": "/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/core-api-endpoints/funnel-endpoint/",
+      "destination": "/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/core-api-endpoints/pages-endpoint/",
+      "destination": "/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/core-api-endpoints/roas-evolution-endpoint/",
+      "destination": "/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/core-api-endpoints/set-click-endpoint/",
+      "destination": "/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/endpoints/",
+      "destination": "/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/event-tracking/",
+      "destination": "/docs/implementation/tracker/api-reference/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/event-tracking/conversions-endpoint/",
+      "destination": "/docs/implementation/tracker/conversions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/event-tracking/microconversions-endpoint/",
+      "destination": "/docs/implementation/tracker/microconversions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/implementation-guide/",
+      "destination": "/docs/api/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/implementation-guide/implementation-guides/",
+      "destination": "/docs/api/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/introduction/",
+      "destination": "/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/introduction/introduction-sealmetrics-api/",
+      "destination": "/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/openapi-reference/",
+      "destination": "/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/overview/",
+      "destination": "/docs/api/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/billing/plans/pro/",
+      "destination": "/docs/billing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/billing/plans/starter/",
+      "destination": "/docs/billing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/category/account-setup/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/category/affiliates--partners/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/category/e-commerce-platforms/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/category/metrics--insights/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/category/tag-management/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/category/tracker/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/category/user-management/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/category/website-builders/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/compliance/compliance-overview/cnil-compliance/",
+      "destination": "/docs/compliance/cnil-self-assessment/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/compliance/GDPR-and-ePrivacy/do-session-ids-require-consent/",
+      "destination": "/docs/compliance/gdpr-and-eprivacy/do-session-ids-require-consent/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/docs/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/faq/legal-compliance/",
+      "destination": "/docs/compliance/compliance-overview/legal-faq/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/features/consentless-analytics/benefits-consentless-analytics/",
+      "destination": "/docs/security-privacy/consentless-benefits/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/features/consentless-analytics/how-consentless-tracking-works/",
+      "destination": "/docs/security-privacy/how-consentless-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/features/event-tracking-and-custom-data/understanding-event-properties/",
+      "destination": "/docs/implementation/custom-properties/event-properties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/features/privacy-first-tracking/1st-party-tracker/",
+      "destination": "/docs/implementation/tracker/first-party/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/features/privacy-first-tracking/if-no-userid-how-attribution-works/",
+      "destination": "/docs/security-privacy/attribution-without-userid/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/features/privacy-first-tracking/privacy-by-design-principles/",
+      "destination": "/docs/security-privacy/privacy-by-design/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/features/privacy-first-tracking/super-privacy-mode-and-isolated-hits/",
+      "destination": "/docs/security-privacy/how-consentless-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/features/privacy-first-tracking/what-we-track-vs-what-we-dont/",
+      "destination": "/docs/security-privacy/what-we-track/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/features/privacy-first-tracking/why-sealmetrics-not-blocked-by-adblockers/",
+      "destination": "/docs/security-privacy/adblocker-bypass/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/first-party-tracker/",
+      "destination": "/docs/implementation/tracker/first-party/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/first-steps-with-sealmetrics/",
+      "destination": "/docs/getting-started/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/how-sealmetrics-works/",
+      "destination": "/docs/getting-started/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/how-superprivacy-tracking-works/",
+      "destination": "/docs/security-privacy/how-consentless-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/how-to-measure-conversions/",
+      "destination": "/docs/getting-started/measure-conversions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/reports/",
+      "destination": "/docs/reports/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/reports/definitions/",
+      "destination": "/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/reports/sales-funnel/",
+      "destination": "/docs/reports/funnel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/setting-up-trackers/",
+      "destination": "/docs/implementation/tracker/installation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/why-sealmetrics-measures-without-consent/",
+      "destination": "/docs/security-privacy/why-no-consent/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/getting-started/quick-journey/",
+      "destination": "/docs/getting-started/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/getting-started/reports/definitions/",
+      "destination": "/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/implementation/content-grouping/",
+      "destination": "/docs/implementation/content-site-structure/content-grouping/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/implementation/ecommerce-conversion-tracking/conversion-funnel-tracking/",
+      "destination": "/docs/reports/funnel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/implementation/event-tracking/",
+      "destination": "/docs/implementation/custom-properties/event-properties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/implementation/tracker/setup/",
+      "destination": "/docs/implementation/tracker/installation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/implementation/tracking-methods/how-to-track-spa-sites/",
+      "destination": "/docs/implementation/tracker/spa-support/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/index.md",
+      "destination": "/docs.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/integrations/api-validator/",
+      "destination": "/docs/integrations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/integrations/ecommerce/bigcommerce.md",
+      "destination": "/docs/integrations/ecommerce/bigcommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/integrations/google-search-console/",
+      "destination": "/docs/web-analytics-prompts/search-console/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/integrations/google-tag-manager/gtm-msr-appspot-and-tag-blocking/",
+      "destination": "/docs/reports/insights/gtm-msr-appspot-and-tag-blocking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legacy/v1/api/introduction/introduction-sealmetrics-api/",
+      "destination": "/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legacy/v1/platform-internals/event-vs-pageview-processing/",
+      "destination": "/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legacy/v1/platform-internals/how-sealmetrics-stores-data/",
+      "destination": "/docs/security-privacy/data-location/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legacy/v1/reports/dashboard/",
+      "destination": "/docs/reports/overview/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legacy/v1/reports/roas-evolution/",
+      "destination": "/docs/reports/evolution/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/analytics-cookies-exemption/",
+      "destination": "/docs/compliance/analytics-cookies-exemption/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/compliance-overview/how-sealmetrics-blocks-bot-traffic/",
+      "destination": "/docs/compliance/compliance-overview/how-sealmetrics-blocks-bot-traffic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/compliance-overview/is-sealmetrics-privacy-compliant/",
+      "destination": "/docs/compliance/compliance-overview/is-sealmetrics-privacy-compliant/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/compliance-overview/legal-faq/",
+      "destination": "/docs/compliance/compliance-overview/legal-faq/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/gdpr-and-eprivacy.md",
+      "destination": "/docs/compliance/gdpr-and-eprivacy.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/gdpr-and-eprivacy/",
+      "destination": "/docs/compliance/gdpr-and-eprivacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/gdpr-and-eprivacy/do-session-ids-require-consent.md",
+      "destination": "/docs/compliance/gdpr-and-eprivacy/do-session-ids-require-consent.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/gdpr-and-eprivacy/do-session-ids-require-consent/",
+      "destination": "/docs/compliance/gdpr-and-eprivacy/do-session-ids-require-consent/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/GDPR-and-ePrivacy/do-session-ids-require-consent/",
+      "destination": "/docs/compliance/gdpr-and-eprivacy/do-session-ids-require-consent/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/gdpr-cookieless-analytics/",
+      "destination": "/docs/compliance/gdpr-cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/omnibus/",
+      "destination": "/docs/compliance/omnibus/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/omnibus/ai-act-amendments/",
+      "destination": "/docs/compliance/omnibus/ai-act-amendments/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/omnibus/cookies-eprivacy/",
+      "destination": "/docs/compliance/omnibus/cookies-eprivacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/omnibus/data-consolidation/",
+      "destination": "/docs/compliance/omnibus/data-consolidation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/omnibus/data-intermediation/",
+      "destination": "/docs/compliance/omnibus/data-intermediation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/omnibus/gdpr-changes/",
+      "destination": "/docs/compliance/omnibus/gdpr-changes/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/omnibus/impact-analytics/",
+      "destination": "/docs/compliance/omnibus/impact-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/omnibus/incident-reporting/",
+      "destination": "/docs/compliance/omnibus/incident-reporting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/omnibus/smes-small-midcaps/",
+      "destination": "/docs/compliance/omnibus/smes-small-midcaps/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legal/omnibus/timeline-implementation/",
+      "destination": "/docs/compliance/omnibus/timeline-implementation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/ai-assistant/question-limits/",
+      "destination": "/docs/billing/seal-ai-private/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/anomaly-detection/custom-rules/",
+      "destination": "/docs/lens/anomaly-detection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/metrics-insights/direct-traffic/",
+      "destination": "/docs/reports/insights/direct-traffic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/metrics-insights/how-sealmetrics-calculates-entrances/",
+      "destination": "/docs/reports/insights/how-sealmetrics-calculates-entrances/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/metrics-insights/how-sealmetrics-calculates-seo-traffic/",
+      "destination": "/docs/reports/insights/how-sealmetrics-calculates-seo-traffic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/metrics-insights/how-to-change-utm-parameters/",
+      "destination": "/docs/reports/insights/how-to-change-utm-parameters/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/metrics-insights/how-to-track-google-ads-campaigns/",
+      "destination": "/docs/reports/insights/how-to-track-google-ads-campaigns/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/metrics-insights/how-to-track-social-ads-campaigns/",
+      "destination": "/docs/reports/insights/how-to-track-social-ads-campaigns/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/metrics-insights/referral-vs-direct-traffic/",
+      "destination": "/docs/reports/insights/referral-vs-direct-traffic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/metrics-insights/understanding-not-set/",
+      "destination": "/docs/reports/insights/understanding-not-set/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/metrics-insights/understanding-referrer-loss-and-direct-traffic/",
+      "destination": "/docs/reports/insights/understanding-referrer-loss-and-direct-traffic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/metrics-insights/what-is-a-term/",
+      "destination": "/docs/reports/insights/what-is-a-term/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/openapi.yaml",
+      "destination": "/docs/openapi.json",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/internals/bot-traffic-filtering/",
+      "destination": "/docs/security-privacy/bot-detection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/internals/data-accuracy-and-reconciliation/",
+      "destination": "/docs/troubleshooting/erp-crm-database-discrepancy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/internals/event-vs-pageview-processing/",
+      "destination": "/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/internals/using-subdomain-differentiation/",
+      "destination": "/docs/platform/account-setup/how-to-add-domains/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/tracking-and-attribution-settings/global-vs-superprivacy-tracker/",
+      "destination": "/docs/security-privacy/how-consentless-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/plugins-and-modules/",
+      "destination": "/docs/integrations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/plugins-and-modules/bigcommerce/",
+      "destination": "/docs/integrations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/plugins-and-modules/docusaurus/",
+      "destination": "/docs/integrations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/plugins-and-modules/magento2/",
+      "destination": "/docs/integrations/ecommerce/magento/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/plugins-and-modules/prestashop/",
+      "destination": "/docs/integrations/ecommerce/prestashop/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/plugins-and-modules/webflow/",
+      "destination": "/docs/integrations/website-builders/webflow/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/plugins-and-modules/woocommerce/",
+      "destination": "/docs/integrations/ecommerce/woocommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/plugins-and-modules/wordpress/",
+      "destination": "/docs/integrations/cms/wordpress/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/privacy-and-consentless/",
+      "destination": "/docs/security-privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/privacy-and-consentless/country-determination-timezone/",
+      "destination": "/docs/security-privacy/country-detection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/privacy-and-consentless/faq/",
+      "destination": "/docs/faq/privacy-security/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/privacy-and-consentless/key-benefits/",
+      "destination": "/docs/security-privacy/consentless-benefits/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/privacy-and-consentless/what-is-consentless-analytics/",
+      "destination": "/docs/security-privacy/consentless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/product/features/",
+      "destination": "/docs/getting-started/features/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/product/how-it-works/",
+      "destination": "/docs/getting-started/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/product/integrations/",
+      "destination": "/docs/integrations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/product/security-privacy/",
+      "destination": "/docs/security-privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/reports/roas-evolution/",
+      "destination": "/docs/reports/evolution/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/search/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/first-party-tracking/",
+      "destination": "/docs/implementation/tracker/first-party/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/key-benefits/",
+      "destination": "/docs/security-privacy/consentless-benefits/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/overview/",
+      "destination": "/docs/security-privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/2-fa/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/account-security/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/acquisition/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/adblock/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/adobe-analytics/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/adobe/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/agents/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/ai-assistant/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/ai/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/analytics/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/anomaly-detection/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/anonymization/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/aov/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/api/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/attribution/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/audit-log/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/authentication/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/authenticator/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/automation/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/batch/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/benchmarks/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/benefits/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/bigquery/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/billing/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/black-friday/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/blocklist/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/bot-detection/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/bot-stats/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/bots/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/bounce-rate/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/breaking-changes/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/byok/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/campaigns/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/channels/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/checklist/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/cmo/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/cmp/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/comparison/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/consentless-analytics/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/content-groups/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/conversion-items/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/conversion-tracking/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/conversion/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/cookie-audit/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/cookieless-analytics/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/cookieless-tracking/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/country/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/crm/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/csp/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/currency/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/custom-dimensions/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/custom-properties/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/customer/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/dashboards/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/data-location/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/data-studio/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/data-warehouse/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/date-range/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/delay/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/digital-omnibus/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/discrepancy/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/dnt/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/dpa/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/dpo/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/dsar/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/dxt/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/ecommerce/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/edps/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/email-verification/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/embed/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/engagement/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/entrances/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/erp/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/event-limits/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/executive-summary/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/export/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/exports/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/facebook/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/faq/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/fathom/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/features-comparison/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/features/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/filtering/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/forecasting/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/france/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/ga-4/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/geo/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/getting-started/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/google-ads-mcp/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/google-ads/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/google-tag-manager/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/gpc/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/gpt-oss-120-b/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/gsc/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/gtm/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/headless-signup/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/hospitality/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/hotels/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/instagram/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/install/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/installation/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/integration/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/integrations/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/invitations/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/invoices/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/ip-exclusions/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/joint-opinion/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/latency/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/legacy/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/lens/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/llm/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/login/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/looker-studio/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/magento/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/matomo/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/mcp/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/mcpb/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/members/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/meta-ads-mcp/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/microconversions/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/migration/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/model-selection/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/monthly-report/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/multi-mcp/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/netherlands/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/newsletter/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/notifications/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/onboarding/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/open-source/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/open-weights/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/organizations/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/pages/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/pageview/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/pagination/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/paid/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/partners/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/payment/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/payments/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/paywall/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/pipeline/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/pixel-builder/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/pixel/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/plans/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/prestashop/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/pricing/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/privacy-first/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/prompts/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/provisioning/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/publishers/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/query/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/reconciliation/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/referenceerror/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/referrer-mappings/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/refunds/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/registration/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/reporting-period/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/reporting/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/reports/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/retention/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/roadmap/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/roas-blended/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/roles/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/scale-plan/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/scaleway/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/scaling/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/seal-ai/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/sealmetrics-mcp/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/search-console/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/seasonality/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/security/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/segmentation/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/self-assessment/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/seo/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/sessions/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/settings/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/shared-dashboards/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/sharing/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/shopify/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/sites/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/size/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/sku/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/sorting/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/spa/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/spend/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/sql/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/squarespace/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/sso/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/stats/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/stripe/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/stub/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/subprocessors/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/subscription/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/testing/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/third-party-apps/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/third-party-cookies/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/third-party-domains/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/thresholds/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/timezone/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/totp/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/tracker/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/tutorial/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/two-factor-auth/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/updates/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/use-cases/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/user-agent/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/users/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/utm/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/variant/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/vat/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/velo/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/verification/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/waste/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/web-analytics/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/webflow/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/website-builder/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/weekly-report/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/wix/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/woocommerce/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tags/wordpress/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tracker/",
+      "destination": "/docs/implementation/tracker/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tracker/installation/",
+      "destination": "/docs/implementation/tracker/installation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tracker/microconversions/",
+      "destination": "/docs/implementation/tracker/microconversions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tracker/setup/",
+      "destination": "/docs/implementation/tracker/installation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tracker/spa-support/",
+      "destination": "/docs/implementation/tracker/spa-support/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legacy/v1/api/:path*{/}?",
+      "destination": "/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/legacy/:path*{/}?",
+      "destination": "/docs/getting-started/migration-from-v1/",
+      "statusCode": 301
     }
   ],
   "headers": [

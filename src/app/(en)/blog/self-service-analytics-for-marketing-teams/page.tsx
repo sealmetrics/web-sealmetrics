@@ -309,7 +309,7 @@ export default function Page() {
               <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_funnel</code>,{" "}
               <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_conversions</code>,{" "}
               <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_campaigns</code>,{" "}
-              <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_bot_stats</code>.
+              <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">get_landing_pages</code>.
               Each function maps one business concept to one canonical metric. There is no second
               revenue column to guess between. The full architecture behind that constraint — and
               why it has four layers rather than one — is covered in{" "}

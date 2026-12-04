@@ -5,6 +5,12 @@ description: Control when pageviews are tracked in Sealmetrics. Useful for SPAs,
 
 The Sealmetrics tracker automatically tracks pageviews on page load and SPA navigation. However, there are scenarios where you need manual control over when pageviews are recorded.
 
+<QuickAnswer>
+
+The tracker records the initial pageview and History API navigation automatically. Call `sealmetrics()` yourself only for hash-based routing, multi-step forms or modals; `conv()` and `micro()` never create additional pageviews.
+
+</QuickAnswer>
+
 ---
 
 ## Automatic Behavior

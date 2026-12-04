@@ -36,6 +36,16 @@
       "statusCode": 301
     },
     {
+      "source": "/api/bot-stats.md",
+      "destination": "https://sealmetrics.com/docs/api.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/bot-stats{/}?",
+      "destination": "https://sealmetrics.com/docs/api/",
+      "statusCode": 301
+    },
+    {
       "source": "/api/core-api-endpoints{/}?",
       "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
       "statusCode": 301
@@ -191,6 +201,11 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/api/bot-stats.txt",
+      "destination": "https://sealmetrics.com/docs-raw/api/index.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/blog/2025-12-06-eu-omnibus-regulation.txt",
       "destination": "https://sealmetrics.com/blog/eu-digital-omnibus-regulation-cookie-consent-changes.md",
       "statusCode": 301
@@ -208,6 +223,11 @@
     {
       "source": "/docs-raw/compliance/GDPR-and-ePrivacy/index.txt",
       "destination": "https://sealmetrics.com/docs-raw/compliance/gdpr-and-eprivacy/index.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/api/bot-stats.txt",
+      "destination": "https://sealmetrics.com/docs-raw/api/index.txt",
       "statusCode": 301
     },
     {
@@ -298,6 +318,11 @@
     {
       "source": "/docs{/}?",
       "destination": "https://sealmetrics.com/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/bot-stats{/}?",
+      "destination": "https://sealmetrics.com/docs/api/",
       "statusCode": 301
     },
     {
@@ -466,11 +491,6 @@
       "statusCode": 301
     },
     {
-      "source": "/legacy/v1/api/introduction/introduction-sealmetrics-api{/}?",
-      "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
-      "statusCode": 301
-    },
-    {
       "source": "/legacy/v1/platform-internals/event-vs-pageview-processing{/}?",
       "destination": "https://sealmetrics.com/docs/reports/definitions/",
       "statusCode": 301
@@ -508,6 +528,11 @@
     {
       "source": "/lens/ai-assistant/question-limits{/}?",
       "destination": "https://sealmetrics.com/docs/billing/seal-ai-private/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/anomaly-detection/custom-rules{/}?",
+      "destination": "https://sealmetrics.com/docs/lens/anomaly-detection/",
       "statusCode": 301
     },
     {
@@ -681,6 +706,11 @@
       "statusCode": 301
     },
     {
+      "source": "/tracker{/}?",
+      "destination": "https://sealmetrics.com/docs/implementation/tracker/",
+      "statusCode": 301
+    },
+    {
       "source": "/tracker/setup{/}?",
       "destination": "https://sealmetrics.com/docs/implementation/tracker/installation/",
       "statusCode": 301
@@ -758,6 +788,16 @@
     {
       "source": "/tracker/:path+{/}?",
       "destination": "https://sealmetrics.com/docs/implementation/tracker/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legacy/v1/api/:path*{/}?",
+      "destination": "https://sealmetrics.com/docs/api/migration-from-v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legacy/:path*{/}?",
+      "destination": "https://sealmetrics.com/docs/getting-started/migration-from-v1/",
       "statusCode": 301
     },
     {

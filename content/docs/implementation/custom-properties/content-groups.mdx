@@ -5,6 +5,12 @@ description: Set content groups dynamically with JavaScript for SPAs and complex
 
 Content grouping lets you categorize pages into logical groups for easier analysis. This page covers how to set the group dynamically with JavaScript, which is useful for SPAs and sites where the group depends on page content rather than URL structure.
 
+<QuickAnswer>
+
+To set the content group dynamically, call `sealmetrics({ group: 'products' })` once the tracker script has loaded. For static or server-rendered pages, the `group` URL parameter is the recommended method and avoids timing issues with `defer`.
+
+</QuickAnswer>
+
 ## Two Approaches
 
 ### 1. URL Parameter (Recommended)

@@ -10,7 +10,6 @@
   "api/bigquery": "2026-02-21",
   "api/billing": "2026-07-23",
   "api/blocklist-ips": "2026-06-22",
-  "api/bot-stats": "2026-06-22",
   "api/channel-groups": "2026-06-22",
   "api/comparison": "2026-01-11",
   "api/email-reports": "2026-06-22",

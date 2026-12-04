@@ -28,22 +28,22 @@ Group content by type for better analysis:
 
 ```html
 <!-- Homepage -->
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_ID&group=home" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=home" defer></script>
 
 <!-- Article pages -->
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_ID&group=article" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=article" defer></script>
 
 <!-- Category/archive pages -->
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_ID&group=category" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=category" defer></script>
 
 <!-- Author pages -->
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_ID&group=author" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=author" defer></script>
 
 <!-- Video content -->
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_ID&group=video" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=video" defer></script>
 
 <!-- Podcast episodes -->
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_ID&group=podcast" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=podcast" defer></script>
 ```
 
 ### Dynamic Grouping (WordPress)
@@ -59,7 +59,7 @@ function get_content_group() {
   return 'other';
 }
 ?>
-<script src="https://t.sealmetrics.com/t.js?id=YOUR_ID&group=<?php echo get_content_group(); ?>" defer></script>
+<script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID&group=<?php echo get_content_group(); ?>" defer></script>
 ```
 
 ---

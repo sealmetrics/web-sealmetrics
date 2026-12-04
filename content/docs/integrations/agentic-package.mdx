@@ -1,6 +1,6 @@
 ---
 title: AI Agentic Package (Claude & Codex)
-description: One-click AI package that creates a free Sealmetrics account, hands you the tracking pixel, and lets your AI assistant query your analytics — all from chat, no terminal and no dashboard login required to start.
+description: "One-click package for Claude Desktop and Codex: your AI assistant creates a free Sealmetrics account, hands you the tracking pixel and queries your analytics."
 ---
 
 The **Sealmetrics Agentic Package** lets an AI assistant set up analytics for you end to end — **from a chat, with no terminal and no dashboard login required to start**. Once installed, your assistant can:
@@ -10,6 +10,12 @@ The **Sealmetrics Agentic Package** lets an AI assistant set up analytics for yo
 3. **Query your traffic and conversions** through more than 40 read-only analytics tools.
 
 It ships as a one-click **extension for Claude Desktop** (a `.mcpb` bundle) and runs via `npx` in **Codex and other MCP clients**.
+
+<QuickAnswer>
+
+Install the `sealmetrics.mcpb` extension in Claude Desktop under Settings → Extensions, leave the API key field empty, and ask the chat to create a Sealmetrics site for your domain. In Codex, the same server runs via `npx` with no API key.
+
+</QuickAnswer>
 
 :::info[Two ways to connect, pick one]
 
@@ -61,7 +67,7 @@ Open a new chat and just ask, for example:
 
 Claude will:
 
-1. Show you the [Sealmetrics Terms of Service](https://sealmetrics.com/terms) and ask you to **confirm you accept them** (it will not accept on your behalf).
+1. Show you the [Sealmetrics Terms of Service](https://sealmetrics.com/terms/) and ask you to **confirm you accept them** (it will not accept on your behalf).
 2. Ask for your **email** (and optionally a site name and your name).
 3. Run the `provision_site` tool, which creates the account and returns:
    - your **account ID**,
@@ -209,7 +215,7 @@ It creates your account and wires up your MCP client in one step.
 Make sure the **API key field is empty** — a key present makes the package assume you already have an account and skips provisioning. Clear it, save, and ask again.
 
 ### "accept_terms must be true"
-The assistant is waiting for you to confirm you accept the [Terms of Service](https://sealmetrics.com/terms). Reply confirming, and it will continue.
+The assistant is waiting for you to confirm you accept the [Terms of Service](https://sealmetrics.com/terms/). Reply confirming, and it will continue.
 
 ### `verify_setup` says "No hits yet"
 The snippet isn't live, or no page has been loaded since you placed it. Confirm the `<script>` is inside the `<head>` of a **published** page, open that page in a browser, then run verify again.
@@ -223,5 +229,5 @@ That's expected if you never saved an API key. Paste the key from your welcome e
 
 - **MCP Server (manual setup with an existing key)**: [MCP Server for AI Assistants](/docs/integrations/mcp-server/)
 - **Web dashboard**: [my.sealmetrics.com](https://my.sealmetrics.com)
-- **Terms of Service**: [sealmetrics.com/terms](https://sealmetrics.com/terms)
+- **Terms of Service**: [sealmetrics.com/terms](https://sealmetrics.com/terms/)
 - **Need help?** [support@sealmetrics.com](mailto:support@sealmetrics.com)

@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 const URL = "/integrations/google-ads";
 const TITLE = "Google Ads Revenue Tracking Without Cookies — Sealmetrics";
 const DESCRIPTION =
-  "Track Google Ads campaigns and keywords in Sealmetrics with ValueTrack UTMs, measured without consent loss. What it does, the templates, and what it does not do.";
+  "Track Google Ads campaigns and keywords in Sealmetrics with ValueTrack UTMs, without consent loss. What it does, the templates, and what it does not do.";
 const SOCIAL =
   "Google Ads bids on its own number. Sealmetrics measures revenue by campaign and keyword without consent loss, so budget decisions use the measured one.";
 

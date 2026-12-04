@@ -168,7 +168,7 @@ Cross-domain tracking: not performed — data is collected, stored, and reported
 | No third-party sharing | No data shared with external parties |
 | Client owns their data | Data belongs exclusively to client |
 
-**Legal Basis:** [Sealmetrics Privacy Policy](https://sealmetrics.com/privacy) and [DPA](https://sealmetrics.com/dpa) guarantee no third-party data sharing.
+**Legal Basis:** [Sealmetrics Privacy Policy](https://sealmetrics.com/privacy/) and [DPA](https://sealmetrics.com/dpa/) guarantee no third-party data sharing.
 
 ---
 
@@ -218,15 +218,14 @@ Maximum lifetime of the stored identifier: 1 day (daily pseudonym); live session
 |--------|------------|
 | IP storage | **IP is never persisted in the analytics database** (operational request logs are retained a maximum of 1 day) |
 | Geolocation (default) | Country derived from browser timezone, not IP |
-| In-memory use | IP is used in-memory only to check it against blocklists (a public list of automated-traffic IPs and your own exclusions), then discarded. It is never associated with a hit that reaches ClickHouse. (A GeoIP lookup was designed for the Agent Analytics bot detector, but that feature is **not live and cannot be enabled**, so no such lookup runs today.) |
+| In-memory use | IP is used in-memory only to check it against blocklists (a public list of automated-traffic IPs and your own exclusions), then discarded. It is never associated with a hit that reaches ClickHouse. No GeoIP lookup runs. |
 
 **Technical Implementation:**
 ```javascript
 // Country detection (default): browser timezone API
 Intl.DateTimeFormat().resolvedOptions().timeZone
 
-// No GeoIP lookup runs today: the Agent Analytics bot detector
-// that would use one is not live and cannot be enabled.
+// No GeoIP lookup runs.
 ```
 
 **Note:** Sealmetrics goes beyond this requirement — no IP anonymization is needed because the IP is never persisted with analytics data in the first place.
@@ -335,7 +334,7 @@ Sealmetrics does **not use localStorage, cookies, or any persistent storage**, a
 <script>
   if (navigator.globalPrivacyControl !== true) {
     var s = document.createElement('script');
-    s.src = 'https://t.sealmetrics.com/t.js?id=YOUR_ID';
+    s.src = 'https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID';
     s.defer = true;
     document.head.appendChild(s);
   }
@@ -355,7 +354,7 @@ Sealmetrics does **not use localStorage, cookies, or any persistent storage**, a
 | No model training | Client data not used for AI/ML |
 | No benchmarking without consent | No cross-client analysis |
 
-**Legal Guarantee:** Our [Terms of Service](https://sealmetrics.com/terms) and [DPA](https://sealmetrics.com/dpa) legally prohibit any reuse of client data.
+**Legal Guarantee:** Our [Terms of Service](https://sealmetrics.com/terms/) and [DPA](https://sealmetrics.com/dpa/) legally prohibit any reuse of client data.
 
 ---
 
@@ -473,8 +472,8 @@ Publishers **cannot**:
 - [CNIL - Cookies: solutions pour les outils de mesure d'audience](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience)
 - [CNIL - Self-Assessment Tool (PDF)](https://www.cnil.fr/sites/default/files/2025-07/outil_d_auto-evaluation_mesure_d_audience.pdf)
 - [CNIL - Sheet n°16: Use analytics on your websites](https://www.cnil.fr/en/sheet-ndeg16-use-analytics-your-websites-and-applications)
-- [Sealmetrics Privacy Policy](https://sealmetrics.com/privacy)
-- [Sealmetrics DPA](https://sealmetrics.com/dpa)
+- [Sealmetrics Privacy Policy](https://sealmetrics.com/privacy/)
+- [Sealmetrics DPA](https://sealmetrics.com/dpa/)
 
 ---
 

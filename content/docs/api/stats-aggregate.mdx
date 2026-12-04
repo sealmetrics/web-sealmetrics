@@ -5,6 +5,12 @@ description: Portfolio-level analytics — aggregate traffic, conversions, pages
 
 Consolidated analytics across **multiple sites at once**. Instead of querying `/stats/*` once per site and merging the results yourself, the `/stats/aggregate/*` endpoints return portfolio-level totals — total entrances, revenue, top pages, top sources — summed across every site you pass in.
 
+<QuickAnswer>
+
+The `/stats/aggregate/*` endpoints sum traffic, conversions, pages, sources, geo and devices across several sites in one query. They require the global superadmin role and the `read` scope, and the request fails with `403` if the caller lacks access to any requested site.
+
+</QuickAnswer>
+
 Typical use case: an internal or agency dashboard that shows "all my properties" in one view.
 
 **Base path:** `/stats/aggregate`

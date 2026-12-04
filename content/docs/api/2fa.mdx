@@ -6,6 +6,12 @@ heading: "Two-Factor Authentication (2FA)"
 
 Sealmetrics supports **TOTP-based** two-factor authentication (compatible with Google Authenticator, 1Password, Authy, Bitwarden, etc.) plus **single-use backup codes** for account recovery.
 
+<QuickAnswer>
+
+The `/2fa` endpoints manage a user's TOTP-based second factor and single-use backup codes. Once 2FA is enabled, `POST /auth/token` returns a challenge instead of a session, and the client completes the login with `POST /2fa/verify-login`.
+
+</QuickAnswer>
+
 Once 2FA is enabled for a user, the standard [`POST /auth/token`](/docs/api/authentication/#obtaining-a-token) login returns a **two-step response**: it does not issue a full session, only a challenge that the client must resolve with [`POST /2fa/verify-login`](#post-2faverify-login) before it can access the API.
 
 **Base path:** `/2fa`

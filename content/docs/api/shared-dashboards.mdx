@@ -6,6 +6,12 @@ heading: "Shared Dashboards API"
 
 Create public or password-protected shareable dashboards, and configure embed parameters for iframe usage. Each dashboard gets a `share_token` for public access and an optional `EmbedConfig` controlling allowed domains, theme, and dimensions.
 
+<QuickAnswer>
+
+API only: the `/shared-dashboards` endpoints store a public or password-protected dashboard configuration and issue a `share_token`, but there is no dashboard screen and no hosted page that renders it. Rendering it for your recipients is something you build.
+
+</QuickAnswer>
+
 :::caution[API only — there is no dashboard screen for this]
 
 These endpoints exist and work, but **the Sealmetrics dashboard has no UI for creating or managing shared dashboards**, and there is no hosted page that renders one. The API stores the configuration and issues the `share_token`; rendering the dashboard your recipients see is something you build.

@@ -5,6 +5,12 @@ description: "Breaking changes and migration steps from Sealmetrics tracker v1 t
 
 This guide covers breaking changes and migration steps from Sealmetrics Tracker v1 to v2.
 
+<QuickAnswer>
+
+Replace the roughly 15-line v1 snippet with the one-line v2 script tag, and rewrite events: `sm('event', 'type', {amount: 99})` becomes `sealmetrics.conv('type', 99)` and microconversions use `sealmetrics.micro()`. The `adin` parameter is removed.
+
+</QuickAnswer>
+
 ## Summary of Changes
 
 | Aspect | v1 (Legacy) | v2 (Current) |

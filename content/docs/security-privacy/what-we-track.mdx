@@ -107,24 +107,14 @@ Exit pages and individual navigation paths are **not** tracked — reconstructin
 - OS category  
 - Desktop / mobile / tablet  
 
-With the standard tracker, screen resolution and browser languages are read only as inputs to the session-identifier hash above; they are not stored and not reported. The one exception is the separate tracker used by [Agent Analytics](#9-automated-traffic-detection-signals--not-collected), which would also send screen and window size, pixel ratio and the number of browser languages as bot-detection signals — that feature is not live and cannot be enabled on any account.
+With the standard tracker, screen resolution and browser languages are read only as inputs to the session-identifier hash above; they are not stored and not reported.
 
 ### 8. Geographic Data
 - **Country — primary source: browser timezone.** Every visit's country comes from [`Intl.DateTimeFormat().resolvedOptions().timeZone`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/resolvedOptions), mapped to the country most represented by that [IANA zone](https://www.iana.org/time-zones). No IP lookup involved.
-- GeoIP country — **not collected**. A stateless GeoLite2 lookup was designed for the Agent Analytics bot detector, but that feature is **not live and cannot be enabled**, so no IP-based country lookup runs on any account.
+- GeoIP country — **not collected**. No IP-based country lookup runs on any account.
 - Region / City — **not collected**.
 
-### 9. Automated-traffic detection signals — not collected
-
-:::caution[Not live]
-
-Agent Analytics, an automated-traffic detector that would classify traffic as human vs. automated, is **designed but not live, and cannot be enabled on any account**. **No account collects any of the signals below today.** They are listed so this page stays a complete statement of what could ever be collected.
-
-:::
-
-If it ships, it would store aggregate, per-hit **environmental** and **behavioral** signals about the browser and the interaction pattern — not about the person. Examples: WebDriver flag, whether the WebGL renderer is `SwiftShader`, screen size buckets, aggregate mouse-movement linearity, click-timing variance. They would never be associated with an identifier, and the purpose would be filtering bot traffic out of reports. See [Bot Detection](/docs/security-privacy/bot-detection/) for what actually runs today.
-
-### 10. Business Intelligence Metrics
+### 9. Business Intelligence Metrics
 - Conversion rate  
 - Average order value  
 - ROAS  

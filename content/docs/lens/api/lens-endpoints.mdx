@@ -5,6 +5,12 @@ description: "REST API reference for LENS: insights, settings and usage, weekly 
 
 Access LENS features programmatically via the REST API.
 
+<QuickAnswer>
+
+LENS endpoints live under `https://my.sealmetrics.com/api/v1` and need a Bearer token. Most take an `account_id` query parameter, and write actions such as dismissing insights or generating reports need a token with the `write` scope.
+
+</QuickAnswer>
+
 LENS exposes three groups of endpoints:
 
 - **Insights** (`/lens/insights/*`) — AI-generated insights (anomalies, opportunities, trends, alerts, health), plus per-insight actions.

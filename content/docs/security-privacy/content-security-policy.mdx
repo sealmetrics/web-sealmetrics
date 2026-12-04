@@ -1,7 +1,7 @@
 ---
 title: "Content Security Policy (CSP) for the Sealmetrics tracker"
 sidebar_label: "Content Security Policy"
-description: "How to allow the Sealmetrics tracker in a Content Security Policy: script-src and connect-src for t.sealmetrics.com, inline snippets with a nonce, first-party hosts, and what a CSP does and does not protect."
+description: "Allowing the Sealmetrics tracker in a Content Security Policy: script-src and connect-src for t.sealmetrics.com, nonces, first-party hosts and what CSP covers."
 ---
 
 A [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP) tells the browser which hosts your pages may load scripts from and send data to. If your site uses one, this page lists exactly what Sealmetrics needs. Nothing else has to be allowed.
@@ -18,7 +18,7 @@ Content-Security-Policy: script-src 'self' https://t.sealmetrics.com; connect-sr
 | Directive | Why Sealmetrics needs it |
 |---|---|
 | `script-src https://t.sealmetrics.com` | Loads the tracker (`/t.js`) and, on Shopify, the loader (`/shopify-loader.js`). |
-| `connect-src https://t.sealmetrics.com` | Sends pageviews, conversions and microconversions to `/event` with `sendBeacon` or `fetch` (and, when Agent Analytics is enabled, signals to `/agent-signals` on the same host). |
+| `connect-src https://t.sealmetrics.com` | Sends pageviews, conversions and microconversions to `/event` with `sendBeacon` or `fetch`. |
 
 The tracker sets no cookies, opens no iframes, and loads no images, fonts or other scripts, so no other directive needs a Sealmetrics entry.
 

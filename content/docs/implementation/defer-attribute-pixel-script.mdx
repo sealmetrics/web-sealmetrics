@@ -5,6 +5,12 @@ description: "Learn why adding defer to the Sealmetrics pixel script improves pa
 
 Adding `defer` to your Sealmetrics pixel script is a small change with a measurable impact on page load performance. This page explains what `defer` does, why it matters for analytics scripts, and how to apply it correctly.
 
+<QuickAnswer>
+
+Add the `defer` attribute to the Sealmetrics tracker script tag. The script then downloads in parallel while the HTML is parsed and executes afterwards, so it no longer blocks rendering, and what the tracker measures does not change.
+
+</QuickAnswer>
+
 ## What Is the Defer Attribute
 
 The `defer` attribute is a standard HTML attribute for `<script>` tags. It tells the browser to download the script in the background while continuing to parse the rest of the HTML, and to execute the script only after the document has been fully parsed.

@@ -5,6 +5,12 @@ description: Flexible query endpoint to cross any combination of dimensions and 
 
 The Query API is the most flexible way to extract analytics data from Sealmetrics. Instead of using pre-built endpoints for each dimension, you define exactly which dimensions and metrics you need in a single request.
 
+<QuickAnswer>
+
+`POST /stats/query` crosses any combination of dimensions and metrics for one site in a single request, with filters and sorting. It is the recommended endpoint for pulling data into an external system such as a data warehouse, instead of calling several stats endpoints.
+
+</QuickAnswer>
+
 **Use cases:**
 - Export data to BigQuery, Snowflake, or any data warehouse
 - Build custom reports crossing multiple dimensions (e.g., source + country + device)

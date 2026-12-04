@@ -22,7 +22,7 @@ const SOCIAL =
   "En GA4, una sesión directa significa que no encontró origen ni para la sesión ni para el usuario. Por qué pasa y por qué arreglar la etiqueta solo recupera una parte.";
 
 export const metadata: Metadata = {
-  title: "Por qué GA4 muestra tráfico (direct) / (none) y cómo arreglarlo",
+  title: "Por qué GA4 muestra (direct) / (none) y cómo arreglarlo",
   description: DESCRIPTION,
   openGraph: {
     title: "Por qué GA4 muestra tanto tráfico (direct) / (none)",

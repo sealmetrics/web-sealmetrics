@@ -1,9 +1,9 @@
 ---
 title: Revenue Leak Detection
-description: Find invisible revenue loss caused by bot traffic, broken pages, weak landing pages, and channel decay. Sealmetrics MCP prompts for ICPs in hospitality and eCommerce.
+description: "Sealmetrics MCP prompts to find hidden revenue loss from broken pages, weak landing pages and channel decay, for hospitality and eCommerce teams."
 ---
 
-Surface hidden revenue loss caused by broken landing pages, bot traffic, and decaying channels. All prompts use the Sealmetrics MCP server only.
+Surface hidden revenue loss caused by broken landing pages and decaying channels. All prompts use the Sealmetrics MCP server only.
 
 **MCPs required:** Sealmetrics MCP
 **Best for:** CMOs, eCommerce Managers, Sales & Direct Directors
@@ -43,23 +43,6 @@ For each page return:
 After the table, propose 2 optimization hypotheses per page (CTA clarity, content depth, intent mismatch, technical issue).
 
 Order the table by entrances desc. Limit output to 25 pages max.
-```
-
----
-
-## SEAL-003 — Bot and agent traffic cost estimate
-
-```text
-For site {site_id}, retrieve bot and agent-suspected traffic from Sealmetrics MCP for the last quarter (last 90 days).
-
-Compute and report:
-1. Total sessions classified as bot or agent_suspected.
-2. Distribution of those sessions by traffic source (top 10 sources).
-3. % of total entrances that were bot/agent.
-4. % of paid traffic (utm_medium = cpc/paid/ppc) that was bot/agent.
-5. If I tell you my average paid CPC ({avg_cpc}€), estimate the wasted ad spend on bot traffic alone.
-
-Format: 1 summary table + 1 narrative paragraph with the wasted spend estimate flagged in bold.
 ```
 
 ---

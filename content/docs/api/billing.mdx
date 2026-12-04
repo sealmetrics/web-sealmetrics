@@ -5,6 +5,12 @@ description: Manage plans, subscriptions, invoices, usage, coupons, and the Seal
 
 Billing operations — plans, checkout, subscription lifecycle, invoices, usage, and the Seal AI Private add-on — exposed through the main API as a **proxy** to the internal billing service. The dashboard (and any cookie-authenticated client) calls these endpoints; the API validates the session and forwards the request to the billing service with internal trust headers.
 
+<QuickAnswer>
+
+The `/billing` endpoints proxy the internal billing service for plans, checkout, subscriptions, invoices, usage, coupons and the Seal AI Private add-on. `GET /billing/plans` is public; most other calls need the `billing:manage` scope, which organization owners get automatically.
+
+</QuickAnswer>
+
 **Base path:** `/billing`
 
 ---

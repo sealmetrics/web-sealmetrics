@@ -1,9 +1,15 @@
 ---
 title: OAuth 2.1
-description: Connect a third-party app or AI assistant to someone else's Sealmetrics account using OAuth 2.1 — discovery metadata, dynamic client registration, authorization code with PKCE, refresh tokens and revocation.
+description: "Connect a third-party app or AI assistant to another user's Sealmetrics account with OAuth 2.1: discovery, dynamic registration, PKCE, refresh and revocation."
 ---
 
 Sealmetrics runs a full **OAuth 2.1 authorization server**. Use it when your application or AI assistant needs to read *someone else's* analytics — the user approves the connection in the Sealmetrics dashboard and you never touch their password or API key.
+
+<QuickAnswer>
+
+Sealmetrics runs an OAuth 2.1 authorization server for apps and AI assistants that read someone else's analytics: the user approves the connection in the dashboard and the app uses the authorization code flow with PKCE. To read your own account, an API key is simpler.
+
+</QuickAnswer>
 
 This is the mechanism behind the [remote MCP server](/docs/integrations/mcp-server/): claude.ai and ChatGPT register themselves dynamically, the user approves one site, and the assistant gets a read-only token.
 

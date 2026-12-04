@@ -6,6 +6,12 @@ heading: "Email Reports API"
 
 Schedule recurring email reports (daily, weekly, monthly) that summarize key analytics for an account. Each report can include selected sections (overview, sources, pages, geography, devices, conversions) and is delivered at a fixed hour in a chosen timezone.
 
+<QuickAnswer>
+
+The `/email-reports` endpoints schedule daily, weekly or monthly email reports for an account, each with selected sections (overview, sources, pages, geography, devices, conversions) delivered at a fixed hour in a chosen timezone. Listing needs `read`; changes need `write`.
+
+</QuickAnswer>
+
 **Base path:** `/email-reports`
 
 Required scope: `read` to list/get; `write` to create, update, send, or delete.

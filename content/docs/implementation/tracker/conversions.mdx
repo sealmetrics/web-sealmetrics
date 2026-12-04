@@ -5,6 +5,12 @@ description: "Track purchases, leads, and signups with sealmetrics.conv(): synta
 
 Track purchases, leads, signups, and other goal completions with monetary value.
 
+<QuickAnswer>
+
+Call `sealmetrics.conv(type, amount, properties)` when a goal is completed, for example `sealmetrics.conv('purchase', 99.99)`. Omit the amount or use `0` for non-monetary conversions, and pass `items` as an array of objects inside the properties.
+
+</QuickAnswer>
+
 ## Syntax
 
 ```javascript
@@ -287,5 +293,4 @@ if (!$order->isTracked()) {
   $order->markAsTracked();
 }
 ```
-
 

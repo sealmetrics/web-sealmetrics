@@ -57,9 +57,14 @@ Role 2: BigQuery Job User
 
 Alternatively, create a custom role with these permissions:
 - `bigquery.datasets.create`
+- `bigquery.datasets.get`
 - `bigquery.tables.create`
+- `bigquery.tables.get`
+- `bigquery.tables.update`
 - `bigquery.tables.updateData`
 - `bigquery.jobs.create`
+
+Do not use `roles/bigquery.dataInserter`: it lacks `bigquery.tables.update`, which Sealmetrics needs to add new columns when the table schema evolves. Without it, new columns stay empty in your export. See [BigQuery permissions](/docs/integrations/bigquery/#4-grant-bigquery-permissions) for details.
 
 ## Step 3: Generate Credentials
 

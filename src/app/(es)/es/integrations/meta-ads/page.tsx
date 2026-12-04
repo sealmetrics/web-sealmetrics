@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 const URL = "/es/integrations/meta-ads";
 const TITLE = "Meta Ads: ingresos por campaña sin cookies — Sealmetrics";
 const DESCRIPTION =
-  "Mide campañas, conjuntos y creatividades de Meta Ads en Sealmetrics con parámetros UTM, sin pérdida por consentimiento. Configuración, parámetros y lo que no hace.";
+  "Mide campañas, conjuntos y creatividades de Meta Ads en Sealmetrics con UTM, sin pérdida por consentimiento. Configuración, parámetros y lo que no hace.";
 const SOCIAL =
   "Meta reporta los resultados que se acredita. Sealmetrics mide los ingresos por campaña, conjunto y creatividad sin pérdida por consentimiento, junto a la cifra de Meta.";
 

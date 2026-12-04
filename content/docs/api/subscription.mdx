@@ -6,6 +6,12 @@ heading: "Subscription Status API"
 
 Return the current subscription state for an organization. The dashboard calls this on every layout load to decide whether to render the paywall, the trial banner, or the free-tier usage gauge.
 
+<QuickAnswer>
+
+`GET /subscription/status` returns an organization's subscription state, including its plan tier, billing period and whether the paywall blocks access. The caller must be a member of the requested `org_id` or a superadmin; otherwise it returns `403`.
+
+</QuickAnswer>
+
 **Base path:** `/subscription`
 
 Authentication is required: the caller must be a member of the requested `org_id` (or be a superadmin). Returns `403` otherwise. No specific scope is required beyond a valid session.

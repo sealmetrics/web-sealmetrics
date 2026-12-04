@@ -1,7 +1,8 @@
 ---
-title: Data Taking Longer Than Expected to Appear
+title: "Data Taking Longer to Appear"
+heading: "Data Taking Longer Than Expected to Appear"
 sidebar_label: Data Delay
-description: "How long data normally takes to reach Sealmetrics reports (seconds, not hours), how to verify with the Last hit timestamp on Overview, and what to check when it seems delayed."
+description: "How long data takes to reach Sealmetrics reports (seconds, not hours), how to verify it with the Last hit timestamp on Overview, and what to check if it lags."
 ---
 
 Sealmetrics processes hits in **seconds, not hours**. Each hit travels through an ingestion pipeline — the tracking pixel receives it, hands it to a processing queue, and a consumer writes it to the reporting database — and the whole trip normally completes within seconds of the visit. There is no daily batch and no scheduled report refresh to wait for.

@@ -6,6 +6,12 @@ heading: "Single Page Application (SPA) Support"
 
 The tracker automatically detects navigation in Single Page Applications. No configuration required, and no router-specific code for any framework built on the History API.
 
+<QuickAnswer>
+
+No configuration is needed: once the script is on the page, the tracker fires a pageview on initial load and on every `pushState`, `replaceState` and `popstate` navigation. Hash-based routers (`/#/path`) are not auto-detected.
+
+</QuickAnswer>
+
 ## How It Works
 
 Once the script is on the page, the tracker will:

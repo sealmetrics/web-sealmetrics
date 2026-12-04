@@ -5,6 +5,12 @@ description: Receive real-time HTTP callbacks for alerts and export events, sign
 
 Receive real-time notifications when events occur in your Sealmetrics account.
 
+<QuickAnswer>
+
+The `/webhooks` endpoints register URLs that receive HTTP callbacks for `alert.triggered` and `export.completed` events. Every delivery is signed with HMAC-SHA256 and retried up to 5 times on failure, and deliveries are logged so they can be replayed.
+
+</QuickAnswer>
+
 ## Overview
 
 Webhooks allow you to:

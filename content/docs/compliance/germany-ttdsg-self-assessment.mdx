@@ -1,7 +1,7 @@
 ---
 title: "Germany TDDDG (formerly TTDSG) Self-Assessment: Sealmetrics"
 sidebar_label: "Germany TDDDG Auto-Evaluation"
-description: "Self-assessment of Sealmetrics against §25 TDDDG (formerly TTDSG): nothing stored on the device, no cookies, and why whether a consent banner is needed in Germany remains an open question."
+description: "Self-assessment of Sealmetrics against §25 TDDDG (formerly TTDSG): nothing stored on the device, no cookies; whether a banner is needed is an open question."
 last_update:
   date: 2026-10-08
 heading: "Germany TDDDG (formerly TTDSG) Self-Assessment: Sealmetrics"
@@ -127,7 +127,7 @@ This is the structural difference Sealmetrics claims from consent-managed tools:
 
 During request handling, the visitor's IP address is technically received (as with any web server) and used **in memory only** to check it against blocklists of automated-traffic IPs (abuse prevention), then discarded. To the extent this transient handling constitutes processing of personal data, it is supported by **Article 6(1)(f) GDPR** (legitimate interest in network and service security), satisfies data minimization (Article 5(1)(c)), and the IP is never stored. The pseudonymised session identifier also rests on Article 6(1)(f) (Criterion 4); consent is not used as the legal basis.
 
-No other use of the IP occurs. A GeoLite2 lookup was designed for the **Agent Analytics** bot detector, but that feature is **not live and cannot be enabled on any account**, so it runs on no site today. See [What We Track](/docs/security-privacy/what-we-track/).
+No other use of the IP occurs, and no GeoIP lookup runs. See [What We Track](/docs/security-privacy/what-we-track/).
 
 **Assessment:** Meets criterion (self-assessed) — minimal, transient, security-purposed, never persisted.
 
@@ -156,7 +156,7 @@ The DSK's guidance for telemedia providers frames the questions a German control
 | Is personal data processed afterwards? | Pseudonymised data only: the IP transiently in memory, and the session identifier for 1 day; nothing that identifies anyone is stored, and reports are aggregated |
 | Legal basis for that processing? | Art. 6(1)(f) GDPR (legitimate interest) for the security check and the pseudonymised session identifier; aggregated reports do not identify anyone |
 | Are users informed? | Yes — via the publisher's privacy policy (template below) |
-| Joint controllership / third-party sharing? | No third-party data sharing; processor relationship under the [DPA](https://sealmetrics.com/dpa) |
+| Joint controllership / third-party sharing? | No third-party data sharing; processor relationship under the [DPA](https://sealmetrics.com/dpa/) |
 
 ---
 
@@ -218,8 +218,8 @@ Publishers **cannot** claim Sealmetrics is "certified" or "approved" by the DSK,
 
 - [TDDDG (formerly TTDSG) — full text (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/ttdsg/)
 - [DSK — Orientierungshilfe für Anbieter von Telemedien](https://www.datenschutzkonferenz-online.de/orientierungshilfen.html)
-- [Sealmetrics Privacy Policy](https://sealmetrics.com/privacy)
-- [Sealmetrics DPA](https://sealmetrics.com/dpa)
+- [Sealmetrics Privacy Policy](https://sealmetrics.com/privacy/)
+- [Sealmetrics DPA](https://sealmetrics.com/dpa/)
 
 ## Contact
 

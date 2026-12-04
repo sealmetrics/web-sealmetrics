@@ -1,9 +1,15 @@
 ---
 title: Advanced GTM Integration
-description: Decouple Sealmetrics library load from the initial pageview using ?auto=0 and the buffer stub. Pass dynamic content grouping from the dataLayer without losing hits or sending duplicates.
+description: Use ?auto=0 and the buffer stub in GTM to send a dynamic content grouping from the dataLayer on the first pageview, without lost hits or duplicates.
 ---
 
 By default, the Sealmetrics tracker fires the initial pageview as soon as the script finishes loading. For most sites that is exactly what you want, and the [no-code GTM Template](/docs/integrations/google-tag-manager/) is the recommended path.
+
+<QuickAnswer>
+
+Load the tracker with `&auto=0` so it skips the automatic initial pageview, add the buffer stub so earlier `sealmetrics(...)` calls are queued, then fire the pageview from a tag once the `dataLayer` holds your `content_grouping`.
+
+</QuickAnswer>
 
 This guide is for a different scenario: **you need to pass dynamic values to the initial pageview** — typically a `content_grouping` derived from `dataLayer` variables — without losing hits and without sending duplicates.
 

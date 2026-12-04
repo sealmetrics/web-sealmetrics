@@ -6,6 +6,12 @@ heading: "IP Blocklist API"
 
 Block individual IPs or CIDR ranges from tracking. Useful for excluding internal traffic, known bots, competitor monitoring, or test infrastructure.
 
+<QuickAnswer>
+
+The `/blocklist-ips` endpoints block individual IPs or CIDR ranges from tracking, for example internal traffic or test infrastructure. Listing needs the `read` scope and changes need `write` (editor or higher); to restrict dashboard access by IP, use the IP Allowlist API.
+
+</QuickAnswer>
+
 **Base path:** `/blocklist-ips`
 
 Default scope: `read`. Mutations require `write` (editor or higher).

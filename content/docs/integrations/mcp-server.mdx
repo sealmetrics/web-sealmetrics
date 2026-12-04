@@ -1,9 +1,15 @@
 ---
 title: MCP Server for AI Assistants
-description: Connect Claude, ChatGPT, Cursor, Codex, and other AI assistants to your Sealmetrics analytics using the Model Context Protocol (MCP) — either the hosted remote server (one URL, no install) or the local npx server.
+description: "Connect Claude, ChatGPT, Cursor, Codex and other AI assistants to Sealmetrics over MCP: the hosted remote server (one URL) or the local npx server."
 ---
 
 The **Sealmetrics MCP Server** lets AI assistants like Claude (Claude Code, Claude Desktop, Claude.ai), ChatGPT, Cursor, Codex, Windsurf, VS Code, Microsoft Copilot ([own guide](/docs/integrations/microsoft-copilot/)), and other MCP clients query your Sealmetrics analytics — traffic, conversions, campaigns, and more — in plain natural language.
+
+<QuickAnswer>
+
+For most clients, add the hosted remote server `https://mcp.sealmetrics.com/mcp`: one URL, no install, read-only with 42 tools. Use the local `npx` server with your API key only to write channel rule drafts or register a site from chat.
+
+</QuickAnswer>
 
 There are **two ways to connect**, and you only need one:
 
@@ -351,8 +357,8 @@ scope or setting brings it back on that connection.
 
 **The 10 read-only tools the hosted endpoint omits** are Segments
 (`list_segments`, `get_segment`), Alerts (`list_alerts`, `get_alert_history`,
-`get_alert_stats`), Bot detection (`get_bot_stats`, `get_suspicious_sessions`)
-and Webhooks (`list_webhooks`, `list_webhook_deliveries`, `get_webhook_stats`).
+`get_alert_stats`), Webhooks (`list_webhooks`, `list_webhook_deliveries`,
+`get_webhook_stats`) and two internal diagnostics tools.
 Their endpoints require a dashboard session, which a hosted connection never
 has. Everything else — including the channel-rule **reads** `get_channels`,
 `list_channel_rules` and `test_channel_rules` — works on both.
@@ -449,13 +455,6 @@ The four write tools exist **only on the local server** and need an API key with
 | Tool | Description |
 |------|-------------|
 | `get_funnel` | Funnel analysis with step-by-step conversion rates and dropoff |
-
-### Bot detection
-
-| Tool | Description |
-|------|-------------|
-| `get_bot_stats` | Bot detection overview: score distribution, top flags, human vs suspected-bot daily trend |
-| `get_suspicious_sessions` | Sessions with high bot-suspicion scores, with detected flags |
 
 ### Segments
 
@@ -635,11 +634,12 @@ Your machine                             Sealmetrics cloud
 
 - **Remote MCP endpoint**: `https://mcp.sealmetrics.com/mcp`
 - **npm (local server)**: [@sealmetrics/mcp](https://www.npmjs.com/package/@sealmetrics/mcp)
-- **Source code**: [github.com/adinton/sealmetrics2/tree/main/mcp-server](https://github.com/adinton/sealmetrics2/tree/main/mcp-server)
+- **Source code**: [github.com/sealmetrics/mcp](https://github.com/sealmetrics/mcp/tree/main/mcp-server)
+- **Connector reference** (endpoint, authorisation, scopes, what the connector refuses to do): [MCP Server Reference](/docs/mcp/)
 - **MCP Protocol**: [modelcontextprotocol.io](https://modelcontextprotocol.io/)
 - **API Reference**: [API Documentation](/docs/api/)
 
 ## Need help?
 
 - **Email**: support@sealmetrics.com
-- **GitHub Issues**: [Report bugs or request features](https://github.com/adinton/sealmetrics2/issues)
+- **GitHub Issues**: [Report bugs or request features](https://github.com/sealmetrics/mcp/issues)

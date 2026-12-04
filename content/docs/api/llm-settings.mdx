@@ -6,6 +6,12 @@ heading: "LLM Settings API"
 
 Manage the current user's LLM provider configuration for LENS AI. Two kinds of provider exist: **Seal AI** (`seal_ai`, the platform-managed private provider — no API key, subject to plan entitlement and token quota) and **Bring-Your-Own-Key** (BYOK) providers, where keys are stored per-user (not per-site) and reused across every site the user can access. LENS AI uses these settings to call Seal AI, OpenAI, Anthropic, Gemini, or DeepSeek Cloud on the user's behalf.
 
+<QuickAnswer>
+
+The `/users/me/llm-settings` endpoints manage the current user's LLM providers for LENS AI: the platform-managed Seal AI provider, or Bring-Your-Own-Key providers (OpenAI, Anthropic, Gemini, DeepSeek) stored per user. Stored keys are never returned, only their last 4 characters.
+
+</QuickAnswer>
+
 **Base path:** `/users/me/llm-settings`
 
 Required scope: `read` for listing, `write` for create/update/delete/test/set-default.

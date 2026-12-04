@@ -44,28 +44,9 @@ Output: alert message + investigation block. If nothing flagged, return "All cle
 ```text
 Using Sealmetrics MCP for site {site_id}, list every utm_campaign that crossed 100 entrances for the first time in the last 24 hours.
 
-For each: campaign, source, medium, entrances, micro-conversions, conversions, top landing pages, % bot.
+For each: campaign, source, medium, entrances, micro-conversions, conversions, top landing pages.
 
-Verdict per new campaign: HEALTHY, AUDIT (high bot share or high bounce), or REVIEW (low conversion despite high intent). End with a 3-item review checklist for the marketer.
-```
-
----
-
-## SEAL-042 — Bot share threshold alert
-
-```text
-For site {site_id}, query Sealmetrics MCP for the last 24 hours.
-
-Compute % of bot/agent_suspected sessions. If above 15%, trigger an alert.
-
-Alert payload:
-- % bot last 24h vs trailing 7-day mean
-- Top 5 sources contributing
-- Top 5 browser and device families
-- Top 5 bot-detection flags
-- Suggested rules to add to the Sealmetrics blocklist or rate limiter
-
-If below threshold, return "All clear, X% bot share".
+Verdict per new campaign: HEALTHY, AUDIT (high bounce), or REVIEW (low conversion despite high intent). End with a 3-item review checklist for the marketer.
 ```
 
 ---

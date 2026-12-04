@@ -421,7 +421,7 @@ https://docs.sealmetrics.com/tags/discrepancy,https://sealmetrics.com/docs/,taxo
 https://docs.sealmetrics.com/tags/embed,https://sealmetrics.com/docs/,taxonomy
 https://docs.sealmetrics.com/tags/pagination,https://sealmetrics.com/docs/,taxonomy
 https://docs.sealmetrics.com/api,https://sealmetrics.com/docs/api/,page
-https://docs.sealmetrics.com/api/bot-stats,https://sealmetrics.com/docs/api/bot-stats/,page
+https://docs.sealmetrics.com/api/bot-stats,https://sealmetrics.com/docs/api/,page
 https://docs.sealmetrics.com/billing/plans/starter/,https://sealmetrics.com/docs/billing/,unknown
 https://docs.sealmetrics.com/blog/tags/analytics/,https://sealmetrics.com/blog/,blog-index
 https://docs.sealmetrics.com/blog/tags/google-analytics/,https://sealmetrics.com/blog/,blog-index
@@ -1099,7 +1099,7 @@ https://docs.sealmetrics.com/api/segments.md,https://sealmetrics.com/docs/api/se
 https://docs.sealmetrics.com/api/for-agents.md,https://sealmetrics.com/docs/api/for-agents.md,markdown-twin
 https://docs.sealmetrics.com/api/saved-pixels.md,https://sealmetrics.com/docs/api/saved-pixels.md,markdown-twin
 https://docs.sealmetrics.com/api/batch.md,https://sealmetrics.com/docs/api/batch.md,markdown-twin
-https://docs.sealmetrics.com/api/bot-stats.md,https://sealmetrics.com/docs/api/bot-stats.md,markdown-twin
+https://docs.sealmetrics.com/api/bot-stats.md,https://sealmetrics.com/docs/api.md,markdown-twin
 https://docs.sealmetrics.com/web-analytics-prompts/search-console.md,https://sealmetrics.com/docs/web-analytics-prompts/search-console.md,markdown-twin
 https://docs.sealmetrics.com/web-analytics-prompts/conversion-optimization.md,https://sealmetrics.com/docs/web-analytics-prompts/conversion-optimization.md,markdown-twin
 https://docs.sealmetrics.com/web-analytics-prompts/executive-reporting.md,https://sealmetrics.com/docs/web-analytics-prompts/executive-reporting.md,markdown-twin
@@ -1376,7 +1376,7 @@ https://docs.sealmetrics.com/docs-raw/api/rate-limits.txt,https://sealmetrics.co
 https://docs.sealmetrics.com/docs-raw/api/referrer-mappings.txt,https://sealmetrics.com/docs-raw/api/referrer-mappings.txt,docs-raw
 https://docs.sealmetrics.com/docs-raw/api/shared-dashboards.txt,https://sealmetrics.com/docs-raw/api/shared-dashboards.txt,docs-raw
 https://docs.sealmetrics.com/docs-raw/api/errors.txt,https://sealmetrics.com/docs-raw/api/errors.txt,docs-raw
-https://docs.sealmetrics.com/docs-raw/api/bot-stats.txt,https://sealmetrics.com/docs-raw/api/bot-stats.txt,docs-raw
+https://docs.sealmetrics.com/docs-raw/api/bot-stats.txt,https://sealmetrics.com/docs-raw/api/index.txt,docs-raw
 https://docs.sealmetrics.com/docs-raw/api/subscription.txt,https://sealmetrics.com/docs-raw/api/subscription.txt,docs-raw
 https://docs.sealmetrics.com/docs-raw/api/batch.txt,https://sealmetrics.com/docs-raw/api/batch.txt,docs-raw
 https://docs.sealmetrics.com/docs-raw/api/2fa.txt,https://sealmetrics.com/docs-raw/api/2fa.txt,docs-raw
@@ -1911,8 +1911,8 @@ https://docs.sealmetrics.com/docs-raw/docs/api/shared-dashboards.txt,https://sea
 https://docs.sealmetrics.com/docs/api/shared-dashboards/,https://sealmetrics.com/docs/api/shared-dashboards/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/api/errors.txt,https://sealmetrics.com/docs-raw/api/errors.txt,mcp-compat
 https://docs.sealmetrics.com/docs/api/errors/,https://sealmetrics.com/docs/api/errors/,mcp-compat
-https://docs.sealmetrics.com/docs-raw/docs/api/bot-stats.txt,https://sealmetrics.com/docs-raw/api/bot-stats.txt,mcp-compat
-https://docs.sealmetrics.com/docs/api/bot-stats/,https://sealmetrics.com/docs/api/bot-stats/,mcp-compat
+https://docs.sealmetrics.com/docs-raw/docs/api/bot-stats.txt,https://sealmetrics.com/docs-raw/api/index.txt,mcp-compat
+https://docs.sealmetrics.com/docs/api/bot-stats/,https://sealmetrics.com/docs/api/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/api/subscription.txt,https://sealmetrics.com/docs-raw/api/subscription.txt,mcp-compat
 https://docs.sealmetrics.com/docs/api/subscription/,https://sealmetrics.com/docs/api/subscription/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/api/batch.txt,https://sealmetrics.com/docs-raw/api/batch.txt,mcp-compat
@@ -2069,3 +2069,5 @@ https://docs.sealmetrics.com/docs-raw/docs/reports/insights/how-sealmetrics-calc
 https://docs.sealmetrics.com/docs/reports/insights/how-sealmetrics-calculates-seo-traffic/,https://sealmetrics.com/docs/reports/insights/how-sealmetrics-calculates-seo-traffic/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/reports/insights/gtm-msr-appspot-and-tag-blocking.txt,https://sealmetrics.com/docs-raw/reports/insights/gtm-msr-appspot-and-tag-blocking.txt,mcp-compat
 https://docs.sealmetrics.com/docs/reports/insights/gtm-msr-appspot-and-tag-blocking/,https://sealmetrics.com/docs/reports/insights/gtm-msr-appspot-and-tag-blocking/,mcp-compat
+https://docs.sealmetrics.com/tracker,https://sealmetrics.com/docs/implementation/tracker/,alias
+https://docs.sealmetrics.com/lens/anomaly-detection/custom-rules,https://sealmetrics.com/docs/lens/anomaly-detection/,unknown

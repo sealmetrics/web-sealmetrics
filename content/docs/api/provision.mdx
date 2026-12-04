@@ -5,6 +5,12 @@ description: Create a free-tier Sealmetrics account from code with POST /provisi
 
 `POST /provision` creates a **free-tier Sealmetrics account without a browser** — no card, no dashboard login, no OAuth round trip. It exists so an AI agent or an installer can go from "this site has no analytics" to "the tracker is live" inside a single conversation.
 
+<QuickAnswer>
+
+`POST /provision` creates a free-tier Sealmetrics account from code, with no card, no dashboard login and no browser. It is gated by a publishable provision key in the `X-Provision-Key` header; the `sealmetrics` CLI and the Agentic Package call it for you.
+
+</QuickAnswer>
+
 This is the endpoint behind the [`sealmetrics` CLI](https://www.npmjs.com/package/sealmetrics) and the `provision_site` tool in the [AI Agentic Package](/docs/integrations/agentic-package/).
 
 :::info[Most people don't call this directly]
@@ -42,7 +48,7 @@ curl -X POST https://my.sealmetrics.com/api/v1/provision \
 |---|---|---|---|
 | `site_name` | string | Yes | 1–255 characters. |
 | `email` | string | Yes | Valid email. Receives the claim link and the API key. |
-| `accept_terms` | boolean | Yes | Must be `true`. The agent passes this on the human's behalf, so make sure the human has actually seen the [terms](https://sealmetrics.com/terms). |
+| `accept_terms` | boolean | Yes | Must be `true`. The agent passes this on the human's behalf, so make sure the human has actually seen the [terms](https://sealmetrics.com/terms/). |
 | `domain` | string | No | Up to 255 characters. |
 | `name` | string | No | The person's name, up to 255 characters. |
 | `install_source` | string | No | Up to 64 characters. Free-form attribution label for your integration. |
