@@ -101,6 +101,11 @@
       "statusCode": 301
     },
     {
+      "source": "/api/for-agents/sm-client{/}?",
+      "destination": "https://sealmetrics.com/docs/api/for-agents/",
+      "statusCode": 301
+    },
+    {
       "source": "/api/implementation-guide{/}?",
       "destination": "https://sealmetrics.com/docs/api/quick-start/",
       "statusCode": 301
@@ -132,6 +137,11 @@
     },
     {
       "source": "/billing/plans/pro{/}?",
+      "destination": "https://sealmetrics.com/docs/billing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/billing/plans/research{/}?",
       "destination": "https://sealmetrics.com/docs/billing/",
       "statusCode": 301
     },
@@ -233,6 +243,16 @@
     {
       "source": "/docs-raw/implementation/ecommerce-conversion-tracking/event-properties-guide.txt",
       "destination": "https://sealmetrics.com/docs-raw/implementation/ecommerce-conversion-tracking/event-properties.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/implementation/event-tracking.txt",
+      "destination": "https://sealmetrics.com/docs-raw/implementation/custom-properties/event-properties.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/first-party-tracking.txt",
+      "destination": "https://sealmetrics.com/docs-raw/implementation/tracker/first-party.txt",
       "statusCode": 301
     },
     {
@@ -411,8 +431,18 @@
       "statusCode": 301
     },
     {
+      "source": "/first-steps/reports/dashboard{/}?",
+      "destination": "https://sealmetrics.com/docs/reports/overview/",
+      "statusCode": 301
+    },
+    {
       "source": "/first-steps/reports/definitions{/}?",
       "destination": "https://sealmetrics.com/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-steps/reports/roas-evolution{/}?",
+      "destination": "https://sealmetrics.com/docs/reports/evolution/",
       "statusCode": 301
     },
     {
@@ -491,6 +521,11 @@
       "statusCode": 301
     },
     {
+      "source": "/lead-generation-implementation-guide{/}?",
+      "destination": "https://sealmetrics.com/docs/use-cases/lead-generation/",
+      "statusCode": 301
+    },
+    {
       "source": "/legacy/v1/platform-internals/event-vs-pageview-processing{/}?",
       "destination": "https://sealmetrics.com/docs/reports/definitions/",
       "statusCode": 301
@@ -561,6 +596,11 @@
       "statusCode": 301
     },
     {
+      "source": "/platform/internals/accessing-real-time-data{/}?",
+      "destination": "https://sealmetrics.com/docs/troubleshooting/data-delay/",
+      "statusCode": 301
+    },
+    {
       "source": "/platform/internals/bot-traffic-filtering{/}?",
       "destination": "https://sealmetrics.com/docs/security-privacy/bot-detection/",
       "statusCode": 301
@@ -573,6 +613,11 @@
     {
       "source": "/platform/internals/event-vs-pageview-processing{/}?",
       "destination": "https://sealmetrics.com/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/internals/how-sealmetrics-consolidates-data{/}?",
+      "destination": "https://sealmetrics.com/docs/getting-started/how-it-works/",
       "statusCode": 301
     },
     {
@@ -671,8 +716,18 @@
       "statusCode": 301
     },
     {
+      "source": "/reports/dashboard{/}?",
+      "destination": "https://sealmetrics.com/docs/reports/overview/",
+      "statusCode": 301
+    },
+    {
       "source": "/reports/roas-evolution{/}?",
       "destination": "https://sealmetrics.com/docs/reports/evolution/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reports/sales-funnel{/}?",
+      "destination": "https://sealmetrics.com/docs/reports/funnel/",
       "statusCode": 301
     },
     {
