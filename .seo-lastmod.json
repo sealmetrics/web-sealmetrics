@@ -1204,8 +1204,8 @@
     "date": "2026-09-15"
   },
   "/es/platforms/magento/": {
-    "hash": "670fbde899bfcd4e",
-    "date": "2026-12-03"
+    "hash": "94ec2087ed64b7db",
+    "date": "2026-12-04"
   },
   "/es/platforms/shopify/": {
     "hash": "b55ee1258f2b8c28",
@@ -1236,8 +1236,8 @@
     "date": "2026-09-15"
   },
   "/platforms/magento/": {
-    "hash": "294de1237b2b17a9",
-    "date": "2026-12-03"
+    "hash": "47f0841f7ddb81ed",
+    "date": "2026-12-04"
   },
   "/use-cases/single-source-of-truth/": {
     "hash": "f9411c02fa95c091",
@@ -1712,7 +1712,7 @@
     "date": "2026-12-04"
   },
   "/docs/changelog/": {
-    "hash": "8e914fecc8ad2133",
+    "hash": "79de6d8ef443fd60",
     "date": "2026-12-04"
   },
   "/docs/compare/fathom/": {
@@ -2076,7 +2076,7 @@
     "date": "2026-12-04"
   },
   "/docs/integrations/ecommerce/magento/": {
-    "hash": "b2fb6f45e2bf3219",
+    "hash": "21dd29f8faac4d40",
     "date": "2026-12-04"
   },
   "/docs/integrations/ecommerce/opencart/": {

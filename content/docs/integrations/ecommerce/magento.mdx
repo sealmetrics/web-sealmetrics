@@ -31,6 +31,12 @@ bin/magento setup:upgrade
 bin/magento cache:clean
 ```
 
+In production mode, also run `bin/magento setup:di:compile` and `bin/magento setup:static-content:deploy`.
+
+### Upgrading from 1.0.x [#upgrading]
+
+Download the module again from **Settings → Integrations**. Delete `app/code/SealMetrics/Analytics` before copying the new files (version 1.1.0 removes `Observer/InjectTracker.php`), then run the same commands. Your settings are kept.
+
 ## Configuration
 
 1. Go to **Admin > Stores > Configuration > Sealmetrics > Analytics**
@@ -46,6 +52,8 @@ bin/magento cache:clean
 | **Enable** | Turn tracking on/off |
 | **Account ID** | Your Sealmetrics Account ID (required) |
 | **Pixel URL** | Custom pixel domain (optional) |
+| **First-party mode** | Serve the tracker from your store's own domain (on by default, see [First-party mode](#first-party-mode)) |
+| **Send coupon codes** | Send the literal coupon code with purchases (off by default, see [Privacy](#privacy)) |
 | **Track Product Views** | Enable `view_item` events |
 | **Track Add to Cart** | Enable `add_to_cart` events |
 | **Track Checkout** | Enable `begin_checkout` events |
@@ -64,9 +72,9 @@ bin/magento cache:clean
 | Event | Type | Properties |
 |-------|------|------------|
 | `view_item` | Micro | product_name, product_id, sku, price, currency, category, brand |
-| `add_to_cart` | Micro | product_name, product_id, price, quantity, currency |
+| `add_to_cart` | Micro | product_name, product_id, sku, price, quantity (units added), currency, variant options; category and brand on the product page |
 | `begin_checkout` | Micro | cart_total, currency, items_count |
-| `purchase` | Conversion | revenue, currency, payment_method, coupon, items array |
+| `purchase` | Conversion | revenue, currency, payment_method, has_coupon and discount_total (coupon code only if enabled), items array |
 
 ## Content Groups
 
@@ -116,17 +124,22 @@ Selected options are tracked automatically:
 
 ### Add to Cart
 
-Captured via Magento's customer-data events:
+Sent only when Magento confirms the add: the standard add-to-cart widget (product page and category listings) fires its `ajax:addToCart` event, and the next cart update shows a line of that product with a higher quantity. That line is the product reported, with its selected options, and the quantity is the number of units added. Failed adds, such as a configurable product without a size chosen or an out-of-stock item, are not sent.
 
 ```javascript
 sealmetrics.micro('add_to_cart', {
   product_id: '123',
   product_name: 'Product Name',
-  price: '49.99',
-  quantity: '2',
-  currency: 'EUR'
+  sku: 'PROD-123-M-Blue',
+  price: 49.99,
+  quantity: 2,
+  currency: 'EUR',
+  size: 'M',
+  color: 'Blue'
 });
 ```
+
+Themes without RequireJS and jQuery, such as Hyvä, are not covered yet: on those themes `add_to_cart` is not sent.
 
 ### Purchase Tracking
 
@@ -136,7 +149,8 @@ Complete order data on success page:
 sealmetrics.conv('purchase', 149.98, {
   currency: 'EUR',
   payment_method: 'Stripe',
-  coupon: 'SAVE20',
+  has_coupon: 'true',
+  discount_total: 20,
   items: [
     {
       product_id: '123',
@@ -153,6 +167,22 @@ sealmetrics.conv('purchase', 149.98, {
 });
 ```
 
+Large orders are trimmed to fit the pixel's request size limit: items are dropped from the end of the list and the purchase carries `items_count` (the real number of items) and `items_truncated`. The purchase itself is always sent.
+
+Reloading the success page does not send the purchase twice. The order is marked as sent only after the tracker has loaded and taken the purchase; if the tracker was blocked, reloading the success page retries it.
+
+## First-party mode [#first-party-mode]
+
+On by default. The tracker and its requests go through your store's own domain (`/smx/tjs`, `/smx/event`, `/smx/agent-signals`) instead of `t.sealmetrics.com`, so ad-blocker rules that only target third-party requests do not apply. The routes also work with the store code in the URL (for example `/en/smx/tjs`).
+
+If the proxy cannot be reached, the module falls back to loading the tracker directly from `t.sealmetrics.com` and writes a warning to `var/log/system.log`. The proxy only forwards events for the Account ID configured in the store.
+
+## Full page cache and CSP
+
+The tracker is rendered as a layout block, so the full page cache (built-in or Varnish) stores each page with its own content group and `view_item`. Never mark the `sealmetrics.tracker` block `cacheable="false"`: that disables the full page cache for the whole store.
+
+The inline scripts go through Magento's `SecureHtmlRenderer`, so they are allowed by the strict Content Security Policy that Magento 2.4.7+ applies to the checkout. The module whitelists `t.sealmetrics.com` for the direct-loading fallback; see [Content Security Policy](/docs/security-privacy/content-security-policy/) for the full list.
+
 ## Multi-store Support
 
 - Works with multiple store views
@@ -164,6 +194,7 @@ sealmetrics.conv('purchase', 149.98, {
 - No cookies used
 - No order IDs stored externally
 - No customer data collected
+- Coupon codes are not sent unless you enable **Send coupon codes**: personal or referral codes can identify a person. With it off, a purchase only says whether a coupon was used and the total discount
 - Designed for GDPR and ePrivacy (self-assessed, see [Compliance](/docs/compliance/))
 - No consent banner for Sealmetrics' own analytics (self-assessed; Germany: open question — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/))
 
@@ -184,9 +215,13 @@ sealmetrics.conv('purchase', 149.98, {
 
 ### Purchases not tracking
 
-1. Check success page loads correctly
-2. Verify order status is complete
-3. Check JavaScript console for errors
+1. Check the success page loads after payment
+2. Check the JavaScript console for errors, including Content Security Policy violations
+3. If the tracker was blocked, reload the success page: the purchase is retried until the tracker has taken it
+
+### Events go to t.sealmetrics.com instead of your domain
+
+First-party mode is off, or the proxy could not be reached. Check **First-party mode** in the settings and look for "first-party proxy degraded" in `var/log/system.log`. That warning usually means the store's domain is not registered for your site in Sealmetrics.
 
 ### Performance
 

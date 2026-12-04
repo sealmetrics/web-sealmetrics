@@ -1,8 +1,29 @@
 ---
 title: Release Notes
-description: "Sealmetrics product updates, new reports, API changes and platform improvements. Latest: a Content Security Policy guide for the tracker (November 2026)."
-date: 2026-11-19
+description: "Sealmetrics product updates, new reports, API changes and platform improvements. Latest: Magento 2 module 1.1.0 (December 2026)."
+date: 2026-12-04
 ---
+
+---
+
+## Magento 2 module 1.1.0 (December 4, 2026)
+
+A new version of the [Magento 2 module](/docs/integrations/ecommerce/magento/) fixes how several funnel events were measured.
+
+### What changed
+
+- **Add to cart reports the right product.** With two or more products in the cart, `add_to_cart` could report the oldest one instead of the product just added. It is now sent only when Magento confirms the add, with the product, its selected options and the number of units added. Failed adds, such as a missing size, are no longer counted.
+- **Product views on cached pages.** With Magento's built-in full page cache, pages served from the cache lost their content group and `view_item`. Both are now stored with the page.
+- **Prices of configurable products.** `view_item` reported a price of 0 for configurable products, and an empty category when the visitor landed directly on the product page.
+- **Checkout on Magento 2.4.7+.** The strict Content Security Policy that Magento applies to the checkout blocked the tracker there, so the checkout pageview and `begin_checkout` were missing. The module's scripts are now allowed by that policy.
+- **One pageview per checkout visit.** Moving between checkout steps no longer counts as extra pageviews.
+- **Purchases.** A purchase is marked as sent only after the tracker has taken it, so a blocked tracker no longer loses it for good, and large orders are trimmed to fit instead of being rejected.
+- **Coupon codes.** By default a purchase now says whether a coupon was used and the total discount. The code itself is sent only if you turn on **Send coupon codes**.
+- **First-party mode on by default.** The tracker and its requests go through your store's own domain.
+
+### What you need to do
+
+Download the module again from **Settings → Integrations** and follow [Upgrading from 1.0.x](/docs/integrations/ecommerce/magento/#upgrading). Your settings are kept.
 
 ---
 
