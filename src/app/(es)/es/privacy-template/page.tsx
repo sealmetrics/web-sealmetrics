@@ -15,12 +15,12 @@ import { ogImage } from "@/lib/seo/og";
 export const metadata: Metadata = {
   title: "Plantilla de privacidad para clientes — Sealmetrics",
   description:
-    "Texto modelo para la sección de analítica de la política de privacidad de un cliente de Sealmetrics: Bloque A siempre, B a F según configuración. v3.0.",
+    "Texto modelo para la sección de analítica de la política de privacidad de un cliente de Sealmetrics: Bloque A siempre, B a D según configuración. v4.0.",
   robots: { index: false, follow: true },
   openGraph: {
     title: "Plantilla de privacidad para clientes de Sealmetrics",
     description:
-      "Texto modelo para la sección de analítica de tu política de privacidad, según lo que tengas activado. Versión 3.0.",
+      "Texto modelo para la sección de analítica de tu política de privacidad, según lo que tengas activado. Versión 4.0.",
     url: "https://sealmetrics.com/es/privacy-template/",
     siteName: "Sealmetrics",
     type: "website",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Plantilla de privacidad para clientes de Sealmetrics",
     description:
-      "Texto modelo para la sección de analítica de tu política de privacidad, según lo que tengas activado. Versión 3.0.",
+      "Texto modelo para la sección de analítica de tu política de privacidad, según lo que tengas activado. Versión 4.0.",
     images: [ogImage("/es/privacy-template/")],
   },
   alternates: {

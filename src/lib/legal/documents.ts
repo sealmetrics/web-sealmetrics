@@ -8,7 +8,7 @@ export type LegalDocumentId = "privacy-template";
 /** Version and date of each document, as its own header or history table states them.
  * `tests/legal.test.mjs` checks both against the synced Markdown. */
 export const LEGAL_DOCUMENTS: Record<LegalDocumentId, { version: string; updated: string }> = {
-  "privacy-template": { version: "3.0", updated: "2026-09-24" },
+  "privacy-template": { version: "4.0", updated: "2026-12-04" },
 };
 
 export function formatLegalDate(iso: string, locale: LegalLocale): string {

@@ -14,12 +14,12 @@ import { ogImage } from "@/lib/seo/og";
 export const metadata: Metadata = {
   title: "Privacy Template for Customers — Sealmetrics",
   description:
-    "Model wording for the analytics section of a Sealmetrics customer's privacy policy: Block A always, Blocks B to F by configuration. Version 3.0.",
+    "Model wording for the analytics section of a Sealmetrics customer's privacy policy: Block A always, Blocks B to D by configuration. Version 4.0.",
   robots: { index: false, follow: true },
   openGraph: {
     title: "Privacy Template for Sealmetrics Customers",
     description:
-      "Model wording for the analytics section of your privacy policy, by the features you have enabled. Version 3.0.",
+      "Model wording for the analytics section of your privacy policy, by the features you have enabled. Version 4.0.",
     url: "https://sealmetrics.com/privacy-template/",
     siteName: "Sealmetrics",
     type: "website",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Privacy Template for Sealmetrics Customers",
     description:
-      "Model wording for the analytics section of your privacy policy, by the features you have enabled. Version 3.0.",
+      "Model wording for the analytics section of your privacy policy, by the features you have enabled. Version 4.0.",
     images: [ogImage("/privacy-template/")],
   },
   alternates: {
