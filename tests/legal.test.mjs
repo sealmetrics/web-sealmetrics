@@ -82,14 +82,14 @@ test("the page shows one heading level 1: the document's own H1 is dropped", () 
   }
 });
 
-test("the customer template keeps its six blocks, A to F, in both languages", () => {
+test("the customer template keeps its four blocks, A to D, in both languages", () => {
   for (const locale of ["en", "es"]) {
     const blocks = parseBlocks(prepareDocument(read(`privacy-template.${locale}.md`)).body);
     const letters = blocks
       .filter((b) => b.type === "heading" && b.level === 3)
-      .map((b) => /^(?:Block|Bloque) ([A-F])\b/.exec(b.raw)?.[1])
+      .map((b) => /^(?:Block|Bloque) ([A-Z])\b/.exec(b.raw)?.[1])
       .filter(Boolean);
-    assert.deepEqual(letters, ["A", "B", "C", "D", "E", "F"], locale);
+    assert.deepEqual(letters, ["A", "B", "C", "D"], locale);
   }
 });
 
