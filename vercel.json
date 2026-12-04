@@ -57,6 +57,656 @@
       "statusCode": 301
     },
     {
+      "source": "/blog/google-consent-mode-explained/",
+      "destination": "/glossary/consent-mode-v2/",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-consent-mode-explained/",
+      "destination": "/glossary/consent-mode-v2/",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-consent-mode-v2/",
+      "destination": "/glossary/consent-mode-v2/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/google-consent-mode-v2-recommendations/",
+      "destination": "/glossary/consent-mode-v2/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/hipaa-privacy-rule/",
+      "destination": "/for/healthcare/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/hipaa-protected-health-information/",
+      "destination": "/for/healthcare/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/is-ga4-hipaa-compliant/",
+      "destination": "/for/healthcare/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/author/rafa/",
+      "destination": "/authors/rafa-jimenez/",
+      "statusCode": 301
+    },
+    {
+      "source": "/founder/",
+      "destination": "/authors/rafa-jimenez/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/founder-story-video-en/",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/founder-story-video-en/",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookie-acceptance-statistics/",
+      "destination": "/blog/consent-banner-impact-on-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookie-acceptance-statistics-2/",
+      "destination": "/blog/consent-banner-impact-on-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookie-acceptance-statistics/",
+      "destination": "/blog/consent-banner-impact-on-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookie-banner-policy/",
+      "destination": "/blog/consent-banner-impact-on-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookie-consent/",
+      "destination": "/blog/consent-banner-impact-on-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/mastering-the-cookie-consent-banner/",
+      "destination": "/blog/consent-banner-impact-on-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookie-consent-table-when-we-must-ask-for-tracking-consent/",
+      "destination": "/why-no-consent/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookie-scan/",
+      "destination": "/free-audit/",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-cookien-scan/",
+      "destination": "/free-audit/",
+      "statusCode": 301
+    },
+    {
+      "source": "/consent-mode-checker/",
+      "destination": "/free-audit/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gdpr-compliance-test/",
+      "destination": "/free-audit/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/tracking-cookies-and-how-to-block-them/",
+      "destination": "/blog/analytics-tools-cookies-cataloged/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/anonymous-vs-individual-tracking-video/",
+      "destination": "/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/anonymous-vs-individual-tracking-video/",
+      "destination": "/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookieless-analytics-wordpress/",
+      "destination": "/docs/integrations/cms/wordpress/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookieless-current-tracking-problem/",
+      "destination": "/blog/why-ga4-misses-traffic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookieless-current-tracking-problem/",
+      "destination": "/blog/why-ga4-misses-traffic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookieless-tracking-guide-to-e-commerce-2024/",
+      "destination": "/blog/cookieless-analytics-for-ecommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookieless-tracking-guide-to-ecommerce-2022-2/",
+      "destination": "/blog/cookieless-analytics-for-ecommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookieless-tracking-guide-to-ecommerce-2022/",
+      "destination": "/blog/cookieless-analytics-for-ecommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookieless-tracking-guide-to-ecommerce-2022-2/",
+      "destination": "/blog/cookieless-analytics-for-ecommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-cookies-regulation-affect-e-commerce/",
+      "destination": "/blog/cookieless-analytics-for-ecommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookieless-tracking/",
+      "destination": "/blog/what-is-cookieless-tracking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookieless-tracking/",
+      "destination": "/blog/what-is-cookieless-tracking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tracking-without-cookies/",
+      "destination": "/blog/what-is-cookieless-tracking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookieless-tracking-solutions/",
+      "destination": "/blog/what-is-cookieless-tracking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cookies-vs-fingerprinting-and-gdpr/",
+      "destination": "/blog/cookieless-analytics-guide/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookies-vs-digital-fingerprinting/",
+      "destination": "/blog/cookieless-analytics-guide/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookieless-tracking-based-on-digital-fingerprinting/",
+      "destination": "/blog/cookieless-analytics-guide/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-digital-fingerprinting-tracking-is/",
+      "destination": "/blog/cookieless-analytics-guide/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-cookie-tracking-is/",
+      "destination": "/blog/cookieless-analytics-vs-cookie-based/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/do-i-need-a-privacy-policy-on-my-site/",
+      "destination": "/privacy-template/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/do-i-need-cookie-consent-for-google-analytics/",
+      "destination": "/blog/gdpr-analytics-without-consent/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/gdpr-and-e-commerce/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/gdpr-ccpa-and-more/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/gdpr-guide-for-marketers/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gdpr-guide-for-marketers/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/final-gdpr-guide-for-marketers/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/gdpr-impact-on-marketing-strategy/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gdpr-impact-on-marketing-strategy/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gdpr-and-google-analytics-guide/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-analytics-and-gdpr/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/gdpr-compliance/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/no-need-to-be-gdpr-compliant/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/frequently-asked-legal-questions/",
+      "destination": "/gdpr-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/gdpr-data-location-top-10-faqs-answered/",
+      "destination": "/glossary/analytics-data-residency/",
+      "statusCode": 301
+    },
+    {
+      "source": "/location-data-eu/",
+      "destination": "/glossary/analytics-data-residency/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/gdpr-vs-eprivacy-regulation/",
+      "destination": "/glossary/eprivacy-directive/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gdpr-vs-eprivacy-regulation/",
+      "destination": "/glossary/eprivacy-directive/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/google-analytics-in-the-netherlands/",
+      "destination": "/blog/dpo-rejected-google-analytics-eu-alternatives/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-does-seal-work/",
+      "destination": "/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-seal-works/",
+      "destination": "/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-sealmetrics-works/",
+      "destination": "/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-does-cookieless-measurement-work/",
+      "destination": "/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tech/",
+      "destination": "/how-it-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/importance-accurate-data-for-google-ads-success/",
+      "destination": "/integrations/google-ads/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/matomo-alternatives/",
+      "destination": "/vs/matomo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/matomo-alternatives/",
+      "destination": "/vs/matomo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/privacy-first-tracking-2/",
+      "destination": "/blog/privacy-first-analytics-2025/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-first-analytics/",
+      "destination": "/blog/privacy-first-analytics-2025/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/seal-metrics-buyer-persona/",
+      "destination": "/open/who-we-build-for/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/seal-privacy-first-web-analytics/",
+      "destination": "/product/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/time-evolution-report/",
+      "destination": "/docs/reports/evolution/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/web-analytics-in-a-cookieless-world/",
+      "destination": "/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-cookieless-world-affects-marketers/",
+      "destination": "/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookieless-web-analytics/",
+      "destination": "/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-data-do-you-get-with-seal/",
+      "destination": "/docs/security-privacy/what-we-track/",
+      "statusCode": 301
+    },
+    {
+      "source": "/what-data-do-you-get-with-seal/",
+      "destination": "/docs/security-privacy/what-we-track/",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal-uses-5-variables/",
+      "destination": "/docs/security-privacy/what-we-track/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-data-does-google-analytics-prohibit-collecting/",
+      "destination": "/glossary/personal-data-in-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-do/",
+      "destination": "/why-sealmetrics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/why-do/",
+      "destination": "/why-sealmetrics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/why/",
+      "destination": "/why-sealmetrics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/corporate/",
+      "destination": "/for/",
+      "statusCode": 301
+    },
+    {
+      "source": "/who-its-for/",
+      "destination": "/for/",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-to-install/",
+      "destination": "/docs/getting-started/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/setup/",
+      "destination": "/docs/getting-started/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/walk-through/",
+      "destination": "/docs/getting-started/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/kickoff/",
+      "destination": "/docs/getting-started/quick-start/",
+      "statusCode": 301
+    },
+    {
+      "source": "/plausible-analytics-vs-seal-metrics/",
+      "destination": "/blog/sealmetrics-vs-plausible/",
+      "statusCode": 301
+    },
+    {
+      "source": "/acquisition-report/",
+      "destination": "/docs/reports/sources/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sales-funnel-report/",
+      "destination": "/docs/reports/funnel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/dashboard-sealmetrics/",
+      "destination": "/docs/reports/overview/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sealmetrics-definitions/",
+      "destination": "/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-to-change-the-your-sealmetrics-account-time-zone/",
+      "destination": "/docs/platform/account-setup/how-to-change-timezone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/documentation/",
+      "destination": "/docs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/customer-stories/agency-partnership-growth/",
+      "destination": "/case-studies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-2/",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-marketing-academy/",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/access-seal-metrics-demo-account/",
+      "destination": "/demo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal-video-demo/",
+      "destination": "/videos/",
+      "statusCode": 301
+    },
+    {
+      "source": "/agency-partners/",
+      "destination": "/for/agencies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/partners-affiliate/",
+      "destination": "/for/agencies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/partners-list/",
+      "destination": "/for/agencies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal-metrics-reseller/",
+      "destination": "/for/agencies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookieless-tracking-for-agencies/",
+      "destination": "/for/agencies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/clone-of-about-us/",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/company/",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/comparisons-page/",
+      "destination": "/vs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookieless-marketing-campaigns-tracking/",
+      "destination": "/use-cases/revenue-attribution/",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-to-manage-marketing-campaigns/",
+      "destination": "/use-cases/revenue-attribution/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tracking-and-measure-offline-conversions-in-a-cookieless-world/",
+      "destination": "/use-cases/conversion-tracking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookies-policy/",
+      "destination": "/privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legally-rock-solid/",
+      "destination": "/trust/",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-analytics-alternative/",
+      "destination": "/alternatives/google-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-analytics-vs-sealmetrics/",
+      "destination": "/vs-ga4/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sealmetrics-vs-google-analytics/",
+      "destination": "/vs-ga4/",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-data-studio-privacy-policy/",
+      "destination": "/data-studio/",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-old/",
+      "destination": "/pricing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/enterprise-package/",
+      "destination": "/pricing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/startup-package-request-invitation/",
+      "destination": "/pricing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sealmetrics-cost-calculator/",
+      "destination": "/pricing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/stop-losing-data/",
+      "destination": "/complete-data/",
+      "statusCode": 301
+    },
+    {
+      "source": "/track-100-of-your-data/",
+      "destination": "/complete-data/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap/",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap-index.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/news-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap.xml.gz",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/api/bot-stats.txt",
       "destination": "/docs-raw/api/index.txt",
       "statusCode": 301
@@ -77,8 +727,18 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/implementation/event-tracking.txt",
+      "destination": "/docs-raw/implementation/custom-properties/event-properties.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/integrations/ecommerce/bigcommerce.txt",
       "destination": "/docs/integrations/ecommerce/bigcommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/first-party-tracking.txt",
+      "destination": "/docs-raw/implementation/tracker/first-party.txt",
       "statusCode": 301
     },
     {
@@ -262,6 +922,11 @@
       "statusCode": 301
     },
     {
+      "source": "/docs/api/for-agents/sm-client/",
+      "destination": "/docs/api/for-agents/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs/api/implementation-guide/",
       "destination": "/docs/api/quick-start/",
       "statusCode": 301
@@ -293,6 +958,11 @@
     },
     {
       "source": "/docs/billing/plans/pro/",
+      "destination": "/docs/billing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/billing/plans/research/",
       "destination": "/docs/billing/",
       "statusCode": 301
     },
@@ -437,8 +1107,18 @@
       "statusCode": 301
     },
     {
+      "source": "/docs/first-steps/reports/dashboard/",
+      "destination": "/docs/reports/overview/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs/first-steps/reports/definitions/",
       "destination": "/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/first-steps/reports/roas-evolution/",
+      "destination": "/docs/reports/evolution/",
       "statusCode": 301
     },
     {
@@ -514,6 +1194,11 @@
     {
       "source": "/docs/integrations/google-tag-manager/gtm-msr-appspot-and-tag-blocking/",
       "destination": "/docs/reports/insights/gtm-msr-appspot-and-tag-blocking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lead-generation-implementation-guide/",
+      "destination": "/docs/use-cases/lead-generation/",
       "statusCode": 301
     },
     {
@@ -707,6 +1392,11 @@
       "statusCode": 301
     },
     {
+      "source": "/docs/platform/internals/accessing-real-time-data/",
+      "destination": "/docs/troubleshooting/data-delay/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs/platform/internals/bot-traffic-filtering/",
       "destination": "/docs/security-privacy/bot-detection/",
       "statusCode": 301
@@ -719,6 +1409,11 @@
     {
       "source": "/docs/platform/internals/event-vs-pageview-processing/",
       "destination": "/docs/reports/definitions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/internals/how-sealmetrics-consolidates-data/",
+      "destination": "/docs/getting-started/how-it-works/",
       "statusCode": 301
     },
     {
@@ -817,8 +1512,18 @@
       "statusCode": 301
     },
     {
+      "source": "/docs/reports/dashboard/",
+      "destination": "/docs/reports/overview/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs/reports/roas-evolution/",
       "destination": "/docs/reports/evolution/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/reports/sales-funnel/",
+      "destination": "/docs/reports/funnel/",
       "statusCode": 301
     },
     {
