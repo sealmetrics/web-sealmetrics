@@ -15,20 +15,18 @@ The tracker exposes `sealmetrics()` for pageviews, `sealmetrics.conv(type, amoun
 
 ## Global Variables
 
-The tracker exposes three identical global variables:
+The tracker always exposes the global `sealmetrics`. It also sets two aliases, `sm` and `_sm`, but only when those names are still free on the page:
 
-| Variable | Description |
-|----------|-------------|
-| `sealmetrics` | Recommended (unique, no conflicts) |
-| `sm` | Short form |
-| `_sm` | Backup if others conflict |
+| Variable | Status |
+|----------|--------|
+| `sealmetrics` | Canonical. Always set by the tracker: use it in all code |
+| `sm` | Alias, set only if `window.sm` is free |
+| `_sm` | Alias, set only if `window._sm` is free |
 
-All three work identically:
+When an alias is set, it is the same function as `sealmetrics`. When another script already owns the name (for example the v1 tracker during a v1→v2 migration, where `window.sm` is the old tracker), the alias is left untouched and does not reach v2. That is why examples and integrations use `sealmetrics`:
 
 ```javascript
 sealmetrics.conv('purchase', 99.99);
-sm.conv('purchase', 99.99);
-_sm.conv('purchase', 99.99);
 ```
 
 ---

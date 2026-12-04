@@ -8,7 +8,7 @@ import type { ProblemLandingContent } from "./types";
  * (checked 15 Sep 2026):
  * - Requirements: PrestaShop 1.7.0+ or 8.x, PHP 7.2+
  * - Installation: sealmetrics-prestashop.zip downloaded from the dashboard under
- *   Settings → Integrations; PrestaShop Admin > Modules > Module Manager >
+ *   Site Config → Integrations; PrestaShop Admin > Modules > Module Manager >
  *   Upload a module; Configure to enter the Account ID
  * - Configuration: Account ID (required), Pixel URL (optional). No per-event toggles
  * - Tracked events: pageview with content grouping; view_item (product_name,
@@ -154,7 +154,7 @@ export const prestashopEn: ProblemLandingContent = {
     howToDescription:
       "Five steps to install cookieless analytics on a PrestaShop 1.7+ or 8.x store and check it against PrestaShop's own orders.",
     steps: [
-      { name: "Download the module", text: "In the Sealmetrics dashboard, open Settings → Integrations and download sealmetrics-prestashop.zip. The module needs PrestaShop 1.7.0 or later, or 8.x, and PHP 7.2 or later." },
+      { name: "Download the module", text: "In the Sealmetrics dashboard, open Site Config → Integrations and download sealmetrics-prestashop.zip. The module needs PrestaShop 1.7.0 or later, or 8.x, and PHP 7.2 or later." },
       { name: "Upload it in the Module Manager", text: "In the PrestaShop admin, go to Modules → Module Manager, click Upload a module and upload the ZIP file. If the module does not appear, clear the PrestaShop cache and check the module folder permissions and your PHP version." },
       { name: "Enter your Account ID", text: "Click Configure on the module and enter your Sealmetrics Account ID. Optionally, set a custom pixel domain in the Pixel URL field so the requests stay on your own domain." },
       { name: "Test the funnel and a purchase", text: "Open a product, add it to the cart and start checkout, and check the events arrive. Place a test order and confirm the purchase appears once the order confirmation page loads. If it does not, check that the displayOrderConfirmation hook is registered and test with the default theme." },
@@ -208,7 +208,7 @@ export const prestashopEn: ProblemLandingContent = {
   faqTag: "Common PrestaShop questions",
   faqTitle: <>Before you install<br /><em>the module.</em></>,
   faq: [
-    { question: "How do I install Sealmetrics on PrestaShop?", answer: "Download sealmetrics-prestashop.zip from the Sealmetrics dashboard under Settings → Integrations. In the PrestaShop admin, go to Modules → Module Manager, click Upload a module, upload the ZIP and click Configure to enter your Account ID." },
+    { question: "How do I install Sealmetrics on PrestaShop?", answer: "Download sealmetrics-prestashop.zip from the Sealmetrics dashboard under Site Config → Integrations. In the PrestaShop admin, go to Modules → Module Manager, click Upload a module, upload the ZIP and click Configure to enter your Account ID." },
     { question: "Which PrestaShop versions does the module support?", answer: "PrestaShop 1.7.0 and later, and PrestaShop 8.x, with PHP 7.2 or later." },
     { question: "Does Sealmetrics count a purchase twice if the confirmation page is refreshed?", answer: "No. The module stores in its configuration that the order has been tracked, so refreshing the order confirmation page does not send the purchase again." },
     { question: "Does it track product combinations?", answer: "Yes. The attributes of a product combination, such as size, colour or material, are recorded with the items of the purchase, together with product name, ID, SKU, price, category and brand." },
@@ -339,7 +339,7 @@ export const prestashopEs: ProblemLandingContent = {
     howToDescription:
       "Cinco pasos para instalar analítica sin cookies en una tienda PrestaShop 1.7+ u 8.x y contrastarla con los pedidos de la propia PrestaShop.",
     steps: [
-      { name: "Descarga el módulo", text: "En el dashboard de Sealmetrics, abre Settings → Integrations y descarga sealmetrics-prestashop.zip. El módulo necesita PrestaShop 1.7.0 o posterior, u 8.x, y PHP 7.2 o posterior." },
+      { name: "Descarga el módulo", text: "En el dashboard de Sealmetrics, abre Site Config → Integrations y descarga sealmetrics-prestashop.zip. El módulo necesita PrestaShop 1.7.0 o posterior, u 8.x, y PHP 7.2 o posterior." },
       { name: "Súbelo en el Gestor de módulos", text: "En el panel de PrestaShop, ve a Módulos → Gestor de módulos, pulsa Subir un módulo y sube el archivo ZIP. Si el módulo no aparece, vacía la caché de PrestaShop y revisa los permisos de la carpeta del módulo y tu versión de PHP." },
       { name: "Introduce tu Account ID", text: "Pulsa Configurar en el módulo e introduce tu Account ID de Sealmetrics. Si quieres, define un dominio de píxel propio en el campo Pixel URL para que las peticiones se queden en tu dominio." },
       { name: "Prueba el funnel y una compra", text: "Abre un producto, añádelo al carrito, empieza el checkout y comprueba que llegan los eventos. Haz un pedido de prueba y confirma que la compra aparece cuando carga la página de confirmación del pedido. Si no aparece, comprueba que el hook displayOrderConfirmation está registrado y prueba con el tema por defecto." },
@@ -393,7 +393,7 @@ export const prestashopEs: ProblemLandingContent = {
   faqTag: "Preguntas frecuentes sobre PrestaShop",
   faqTitle: <>Antes de instalar<br /><em>el módulo.</em></>,
   faq: [
-    { question: "¿Cómo instalo Sealmetrics en PrestaShop?", answer: "Descarga sealmetrics-prestashop.zip desde el dashboard de Sealmetrics en Settings → Integrations. En el panel de PrestaShop, ve a Módulos → Gestor de módulos, pulsa Subir un módulo, sube el ZIP y pulsa Configurar para introducir tu Account ID." },
+    { question: "¿Cómo instalo Sealmetrics en PrestaShop?", answer: "Descarga sealmetrics-prestashop.zip desde el dashboard de Sealmetrics en Site Config → Integrations. En el panel de PrestaShop, ve a Módulos → Gestor de módulos, pulsa Subir un módulo, sube el ZIP y pulsa Configurar para introducir tu Account ID." },
     { question: "¿Qué versiones de PrestaShop admite el módulo?", answer: "PrestaShop 1.7.0 y posteriores, y PrestaShop 8.x, con PHP 7.2 o posterior." },
     { question: "¿Sealmetrics cuenta una compra dos veces si se recarga la página de confirmación?", answer: "No. El módulo guarda en su configuración que el pedido ya se ha medido, así que recargar la página de confirmación del pedido no vuelve a enviar la compra." },
     { question: "¿Mide las combinaciones de producto?", answer: "Sí. Los atributos de una combinación, como la talla, el color o el material, se recogen con los artículos de la compra, junto con el nombre, el ID, el SKU, el precio, la categoría y la marca del producto." },

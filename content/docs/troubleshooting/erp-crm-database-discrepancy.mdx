@@ -94,7 +94,7 @@ Wrong order (conversion is dropped or unattributed)
    or made it without session context and cannot be attributed
 ```
 
-The same rule applies to **microconversions** (`sealmetrics.conv('lead', 0, …)`, form submissions, scroll milestones, button clicks, etc.): the base pixel must always fire first on whatever page the microconversion lives on.
+The same rule applies to every other event, whether a conversion such as a lead (`sealmetrics.conv('lead', 0, …)`) or a microconversion sent with `sealmetrics.micro()` (form submissions, scroll milestones, button clicks, etc.): the base pixel must always fire first on whatever page the event lives on.
 
 ### How to verify it
 
@@ -155,7 +155,7 @@ Once the two primary causes above are confirmed clean, the remaining gap usually
 9. **Attribution-window or accounting-date mismatch.** The ERP books the conversion on payment-capture date; Sealmetrics records it on event date. Same conversions, different buckets at the boundary of the period — looks like "missing" conversions on the edges.
 10. **Pixel installed on the main domain only.** The checkout lives on `pay.example.com`, `checkout.example.com`, a separate landing-page builder (Unbounce, Instapage), a country-specific subdomain, or a partner site — and the base pixel was never added there.
 11. **Agent or bot filtering.** Traffic classified as bot or agent is excluded from the human conversion reports. A legitimate user behind unusual automation tooling can end up filtered. See [Bot detection](/docs/security-privacy/bot-detection/).
-12. **Timezone of day-cutoff mismatch.** Sealmetrics rolls the day in the account timezone (`accounts.timezone`); the ERP may roll in UTC or in a different timezone. Around the day boundary the totals shift.
+12. **Timezone of day-cutoff mismatch.** Sealmetrics rolls the day in the site's timezone (**Site Config → Settings → General**); the ERP may roll in UTC or in a different timezone. Around the day boundary the totals shift.
 
 ### Edge cases
 

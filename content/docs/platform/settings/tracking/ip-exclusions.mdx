@@ -5,7 +5,9 @@ description: Discard tracking hits from specific IPs or CIDR ranges — offices,
 
 IP Exclusions let you tell Sealmetrics to **ignore** traffic coming from IP addresses or ranges you control. Visits from your offices, QA environments, uptime monitors and internal tools are the classic case: they inflate every metric and skew every conversion rate, and they belong nowhere in your reports.
 
-Once an IP is excluded, hits from that IP are **discarded entirely at the edge**. They don't get tagged as "internal", they don't appear in a hidden segment, they don't affect any total, any breakdown, any cohort. They simply never enter your data.
+Once an IP is excluded, hits from that IP are **rejected at the edge**, before they are processed. They don't get tagged as "internal", they don't appear in a hidden segment, they don't affect any total, any breakdown, any cohort. They never enter your reports.
+
+This is the only way to exclude internal traffic: the match is on the IP address of the request. There is no opt-out cookie or browser flag (Sealmetrics stores nothing on the device) and no hostname-based filter.
 
 ## When to use it
 
@@ -43,8 +45,8 @@ If your goal is *"keep our office traffic out of the reports"*, this is the righ
 
 When a visit arrives from an excluded IP:
 
-- The pixel returns a **204 No Content** and **discards the hit before enqueuing it**. No message is published to the internal queue, no row lands in ClickHouse, no ID is generated.
-- **Nothing about the visit is stored** — no page view, no conversion, no session, no location, nothing. The visit is invisible to every part of Sealmetrics.
+- The pixel returns a **204 No Content** and rejects the hit before it is processed: no page view, conversion, session or location is recorded, and the hit counts in no report.
+- Like every rejected hit (unauthorized domain, invalid token, bot), it leaves one line in the internal per-hit log with the rejection reason (`blocklist_ip`), the page's origin, the user agent and the daily-rotating session pseudonym — **not the IP**. That log is used for diagnostics and purged after 1 day.
 - The visitor's browser is unaffected: they still see your website normally, ads still fire, your other analytics tools (if any) still capture them.
 
 Because the discard is total, **you can't "un-exclude" past traffic**. Removing an IP from the list doesn't recover historical hits — it only affects future traffic.

@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     question: "How long does it take to install Sealmetrics on Shopify?",
-    answer: "About five minutes on any Shopify plan: connect the Sealmetrics Pixel app and enable the theme app embed. Purchases are confirmed server-side by Shopify's orders/create webhook — no manual event configuration.",
+    answer: "About five minutes on any Shopify plan: install the Sealmetrics app from the Shopify App Store. It activates a Shopify Web Pixel with no theme code, and purchases are confirmed server-side by Shopify's orders/create webhook — no manual event configuration.",
   },
   {
     question: "Does Sealmetrics work with headless or custom-built sites?",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 };
 
 const platforms = [
-  { name: "Shopify", time: "5 min", desc: "Pixel app plus theme app embed, on any Shopify plan. Purchases confirmed server-side by webhook.", href: "/platforms/shopify" },
+  { name: "Shopify", time: "5 min", desc: "App from the Shopify App Store: a Web Pixel with no theme code. Purchases confirmed server-side by webhook.", href: "/platforms/shopify" },
   { name: "Magento", time: "15 min", desc: "Magento 2.4+ module installed in app/code, including Adobe Commerce. Full funnel per store view and currency.", href: "/platforms/magento" },
   { name: "WooCommerce", time: "10 min", desc: "WooCommerce plugin downloaded from your dashboard. Tracks the funnel from product view to purchase, with no cookies.", href: "/platforms/woocommerce" },
   { name: "PrestaShop", time: "15 min", desc: "Module for PrestaShop 1.7+ and 8.x, uploaded in the Module Manager. Product, cart, checkout and purchase events, with combinations.", href: "/platforms/prestashop" },

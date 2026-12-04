@@ -36,7 +36,7 @@ If you have a promotional code, you can enter it during checkout — the code is
 
 ### What currency do you charge in?
 
-All prices are in Euros (EUR). Charges appear in EUR on your statement; your bank handles conversion if needed.
+Plans bought on sealmetrics.com are priced and charged in Euros (EUR); your bank handles conversion if needed. Plans bought through the Shopify App Store are charged in US dollars (USD) by Shopify — see [Can I subscribe through Shopify?](#can-i-subscribe-through-shopify).
 
 ---
 
@@ -46,20 +46,18 @@ All prices are in Euros (EUR). Charges appear in EUR on your statement; your ban
 
 Yes. Upgrades take effect immediately:
 - You get instant access to new features
-- Prorated charge for the remainder of your billing period
+- There is no proration: the new price applies from your next invoice
 
 ### Can I downgrade at any time?
 
 Yes. Downgrades take effect at your next billing cycle:
 - You keep current features until period ends
 - New (lower) rate applies on next bill
+- There is no credit or refund for the current period
 
 ### Can I switch from monthly to annual?
 
-Yes. You'll:
-1. Pay prorated annual amount (minus credit for current month)
-2. Start saving ~17% immediately
-3. Next charge is in 12 months
+Yes. The change starts on your next billing cycle: the current month runs to its end, then the annual price is charged upfront and the next charge is 12 months later. There is no proration. There is no self-service button for this change yet: write to **billing@sealmetrics.com**.
 
 ---
 
@@ -72,7 +70,7 @@ Yes. You'll:
 
 ### Can I subscribe through Shopify?
 
-Yes. If you install Sealmetrics from the Shopify App Store, billing is handled through Shopify's Managed Pricing and managed from your **Shopify Admin** (prices shown in USD). Otherwise, signing up directly on sealmetrics.com bills through Stripe (in EUR). An account uses one channel or the other, never both at the same time.
+Yes. If you install Sealmetrics from the Shopify App Store, billing is handled through Shopify's Managed Pricing and managed from your **Shopify Admin**, and you are charged in USD: Growth $599/month or $5,988/year, Scale $1,079/month or $10,788/year. Otherwise, signing up directly on sealmetrics.com bills through Stripe (in EUR). An account uses one channel or the other, never both at the same time.
 
 ### What payment methods do you accept?
 
@@ -80,8 +78,10 @@ Yes. If you install Sealmetrics from the Shopify App Store, billing is handled t
 |--------|--------------|
 | Credit/debit cards (Visa, Mastercard, Amex) | All plans |
 | Other Stripe-supported cards | All plans |
+| SEPA Direct Debit | All plans |
+| Bank transfer | Enterprise, subject to prior approval |
 
-Payments are processed securely through Stripe. Bank transfer, SEPA Direct Debit, and PayPal are not currently supported.
+Payments are processed securely through Stripe. The self-service checkout takes cards; to pay by SEPA Direct Debit, write to **billing@sealmetrics.com**. PayPal is not supported.
 
 ### Do I get an invoice?
 
@@ -108,8 +108,8 @@ Events include pageviews, virtual pageviews (SPAs), conversions, micro-conversio
 
 1. Tracking continues (no data loss)
 2. **No overage charges** — your monthly price stays fixed
-3. One free overage month per year is included (used automatically for the first month you go over)
-4. If you exceed your limit for two consecutive months that aren't forgiven, a Growth plan is auto-upgraded to Scale. A Scale plan is **not** auto-upgraded — instead you receive an email to discuss an Enterprise plan. (Auto-upgrade applies to Stripe-billed accounts; Shopify-billed accounts are asked to upgrade manually in Shopify Admin.)
+3. One free overage month per calendar year is included (used automatically for the first month you go over)
+4. If you exceed your limit for two consecutive months that aren't forgiven, a Growth plan is auto-upgraded to Scale, monthly or annual, with no proration: the Scale price applies from your next invoice (on an annual plan, from the renewal). A Scale plan is **not** auto-upgraded — instead you receive an email to discuss an Enterprise plan. (Auto-upgrade applies to Stripe-billed accounts; on Shopify-billed accounts the dashboard and API are blocked until you approve Scale in Shopify Admin — see [Billing channels](/docs/billing/usage-limits/#billing-channels).)
 
 ### Do unused events roll over?
 
@@ -125,10 +125,12 @@ Measurement pauses until you choose a plan. Nothing is charged automatically: bi
 
 ### How do I cancel?
 
-1. Go to **Settings > Billing > Plan**
-2. Click **Cancel Subscription**
-3. Confirm cancellation
-4. Access continues until period ends
+1. Go to **Organization → Billing** in the sidebar
+2. In the **Current Plan** card, click **Downgrade** — it opens the **Cancel Subscription** dialog
+3. Click **Cancel Subscription** to confirm
+4. Access continues until period ends, and you can undo the cancellation until then
+
+You can also email **billing@sealmetrics.com**. A subscription cannot be paused, only cancelled. If you subscribed through Shopify, cancel from your Shopify Admin.
 
 ### Is there a cancellation fee?
 
@@ -136,11 +138,11 @@ No. Cancel anytime with no penalties.
 
 ### Can I get a refund?
 
-Refund eligibility depends on your plan and circumstances. In general, monthly plans run to the end of the current period, while annual plans may qualify for a prorated refund depending on your case. Contact billing@sealmetrics.com to review your situation.
+No. Amounts paid are non-refundable, on monthly and annual plans alike: when you cancel, the plan runs to the end of the period already paid, and an annual plan to the end of its year. Unused Seal AI Private tokens, including token packs, are not refunded either. A billing error is corrected with a credit on a future invoice.
 
 ### What happens to my data after cancellation?
 
-After cancellation your account becomes read-only and your data is retained for a limited period during which you can still export it, after which it may be permanently deleted. Exact retention timing depends on your case, so export your data before cancelling if you need it. Contact billing@sealmetrics.com if you have specific retention questions.
+After the subscription ends, your data stays available for export for 30 days, and it is deleted after 30 to 60 days. For a full export, write to **support@sealmetrics.com**. Export your data before that window closes if you need it.
 
 ---
 
@@ -218,7 +220,7 @@ Yes! For custom pricing or questions:
 
 ### Where can I see my current plan and usage?
 
-Go to **Settings > Billing** for:
+Go to **Organization → Billing** for:
 - Current plan details
 - Usage statistics
 - Invoice history

@@ -68,7 +68,7 @@ Three options, in increasing order of setup cost:
 | **JWT bearer** | `Authorization: Bearer …` | You already hold a dashboard session and need write access. See [Authentication](/docs/api/authentication/). |
 | **OAuth 2.1** | `Authorization: Bearer …` | Your product connects to *other people's* Sealmetrics accounts. PKCE, dynamic client registration, refresh tokens. See [OAuth 2.1](/docs/api/oauth/). |
 
-API keys are read-only by design (`stats:read`, `sites:read`, `accounts:read`). That is the right default for an analytics agent: it cannot mutate anything.
+API keys are read-only by default (`stats:read`, `sites:read`, `accounts:read`). The only write scopes a key can carry are the optional channel-rule ones (`channel_rules:write`, `channel_rules:publish`); leave them off and an analytics agent cannot mutate anything.
 
 ### 3. Ask for a lot in one request
 
@@ -182,7 +182,7 @@ These live at the host root, not under `/api/v1` — for example `https://my.sea
 
 Stated plainly so you do not build around something that does not exist:
 
-- **No SSE or WebSocket streaming.** Real-time updates come from [webhooks](/docs/api/webhooks/), not a persistent stream. Export downloads are chunked HTTP, which is not the same thing.
+- **No SSE or WebSocket streaming.** There is no real-time feed; [webhooks](/docs/api/webhooks/) notify you when an export completes. Export downloads are chunked HTTP, which is not the same thing.
 - **No idempotency keys** on writes (see the caution above).
 - **No cursor pagination** — offset only.
 - **No sandbox or demo dataset.** The closest thing is [`POST /provision`](/docs/api/provision/), which creates a real free-tier account headlessly.

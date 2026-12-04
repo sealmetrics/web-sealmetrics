@@ -14,7 +14,7 @@ const PUBLISHED_ES = "2026-09-14";
 const URL = "/es/platforms/shopify";
 const TITLE = "Analítica para Shopify sin cookies — Sealmetrics";
 const DESCRIPTION =
-  "Analítica sin cookies para Shopify: app Pixel y embed del tema, compras confirmadas por webhook y una prueba de 48 días con el 96% de pedidos reales.";
+  "Analítica sin cookies para Shopify: app de la App Store con Web Pixel, compras confirmadas por webhook y una prueba de 48 días con el 96% de pedidos reales.";
 const SOCIAL =
   "En la tienda Shopify de Incapto, GA4 no vio el 29% de las visitas. Instala Sealmetrics en cualquier plan y ve los canales detrás de cada pedido.";
 

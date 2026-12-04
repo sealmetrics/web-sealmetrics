@@ -40,7 +40,7 @@ The hit arrived; the report just isn't showing it:
 
 ## If "Last hit" does not update at all
 
-Then nothing is being ingested for the site and there is no delay to wait out. Work through the usual silent causes, in order of likelihood:
+Then nothing is being ingested for the site. The one wait that is normal: a **site created, a domain added or an IP exclusion changed in the last 5 minutes**. The collection servers pick up those changes every 5 minutes, and until then hits from the new site or domain are rejected. If it has been longer than that, there is no delay to wait out. Work through the usual silent causes, in order of likelihood:
 
 1. **The beacon never left the browser** — script blocked or missing. See [Quick Diagnostics](/docs/troubleshooting/#quick-diagnostics) and [CSP errors](/docs/troubleshooting/csp-errors-domains-to-allow/).
 2. **The tag is gated behind consent** in GTM — see [GTM Consent Mode blocking](/docs/troubleshooting/gtm-consent-mode-blocking/).

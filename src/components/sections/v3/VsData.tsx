@@ -75,7 +75,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "BigQuery export", them: "Included · raised daily export limit over free GA4", us: "Full resolution · no limits" },
           ]},
           { category: "AI & modern stack", block: "reporting", rows: [
-            { feature: "MCP server", them: "Official server · experimental, read-only", us: "Native · managed · read and act" },
+            { feature: "MCP server", them: "Official server · experimental, read-only", us: "Native · managed · read-only" },
             { feature: "What the agent can read", them: "Post-consent subset", us: "Events without consent gaps" },
             { feature: "Report latency", them: "Realtime report is core · standard reports lag 24–48 h", us: "< 2 minutes · all plans" },
           ]},
@@ -176,7 +176,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Export BigQuery", them: "Incluido · límite diario de export más alto que GA4 gratis", us: "Resolución completa · sin límites" },
           ]},
           { category: "IA y stack moderno", block: "reporting", rows: [
-            { feature: "MCP server", them: "Servidor oficial · experimental, solo lectura", us: "Nativo · gestionado · lee y actúa" },
+            { feature: "MCP server", them: "Servidor oficial · experimental, solo lectura", us: "Nativo · gestionado · solo lectura" },
             { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento", us: "Eventos sin huecos de consentimiento" },
             { feature: "Latencia de informes", them: "El informe Realtime es core · los estándar tardan 24–48 h", us: "< 2 minutos · todos los planes" },
           ]},
@@ -902,7 +902,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Data residency", them: "US", us: "EU · Dublin" },
           ]},
           { category: "Modern stack", block: "reporting", rows: [
-            { feature: "MCP for AI agents", them: "Official server · experimental, read-only", us: "Native · managed · read and act" },
+            { feature: "MCP for AI agents", them: "Official server · experimental, read-only", us: "Native · managed · read-only" },
             { feature: "What the agent can read", them: "Post-consent subset, modelled where consent is missing", us: "Events without consent gaps" },
             { feature: "BigQuery export", them: "Yes · daily export cap on the free tier", us: "Full resolution · all plans" },
             { feature: "Report latency", them: "Realtime report is core · standard reports lag 24–48 h", us: "< 2 minutes" },
@@ -993,7 +993,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Residencia de datos", them: "US", us: "UE · Dublín" },
           ]},
           { category: "Stack moderno", block: "reporting", rows: [
-            { feature: "MCP para agentes IA", them: "Servidor oficial · experimental, solo lectura", us: "Nativo · gestionado · lee y actúa" },
+            { feature: "MCP para agentes IA", them: "Servidor oficial · experimental, solo lectura", us: "Nativo · gestionado · solo lectura" },
             { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento, modelado donde falta consentimiento", us: "Eventos sin huecos de consentimiento" },
             { feature: "Export BigQuery", them: "Sí · tope diario de export en el tier gratuito", us: "Resolución completa · todos los planes" },
             { feature: "Latencia de informes", them: "El informe Realtime es core · los estándar tardan 24–48 h", us: "< 2 minutos" },

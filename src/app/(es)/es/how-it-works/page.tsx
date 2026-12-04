@@ -10,7 +10,7 @@ import { ogImage } from "@/lib/seo/og";
 export const metadata: Metadata = {
   title: "Cómo funciona Sealmetrics — Sin cookies y UE",
   description:
-    "Pixel first-party de 846 bytes, conteo agregado de eventos en servidor y almacenamiento en Dublín. Diseñado para el RGPD desde la arquitectura.",
+    "Pixel first-party de 2,2 KB, conteo agregado de eventos en servidor y almacenamiento en Dublín. Diseñado para el RGPD desde la arquitectura.",
   openGraph: {
     title: "Cómo funciona Sealmetrics — Sin cookies y UE",
     description:

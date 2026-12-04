@@ -6,6 +6,8 @@ description: "How to add, manage, and remove the domains authorized to send trac
 
 Domains define which websites are authorized to send tracking data to your Sealmetrics site. You need at least one domain configured for tracking to work.
 
+Each site tracks **one registrable domain and its subdomains**: `example.com` covers `www.example.com`, `shop.example.com` and `staging.example.com`. A different domain, such as `example.fr`, is a separate site in the same organization. Sealmetrics does not track across different domains.
+
 Sealmetrics counts a new **entrance** when the referrer is empty or comes from a different domain than your own (e.g., facebook.com → yoursite.com).
 
 ---
@@ -19,7 +21,7 @@ When you create a new site, you can add one or more domains in the creation form
 3. Enter the **Site Name** and the **Primary Domain** (e.g., `example.com`).
 4. Set the **Timezone** and **Currency**, then click **Create Site**.
 
-You can add additional domains later from the site's **Domains** tab (see below).
+You can add subdomains or replace the domain later from the site's **Domains** tab (see below).
 
 ---
 
@@ -31,7 +33,7 @@ You can add additional domains later from the site's **Domains** tab (see below)
 4. Type the domain (e.g., `example.com` or `sub.example.com`) in the input field.
 5. Press **Enter** or click **Add**.
 
-The domain will appear in the list and tracking will be authorized immediately.
+The domain will appear in the list. Allow up to 5 minutes for the change to reach the collection servers before hits from it are accepted.
 
 ---
 
@@ -45,6 +47,7 @@ The domain will appear in the list and tracking will be authorized immediately.
 ## Important Notes
 
 - Domains must be in a valid format (e.g., `example.com`, `shop.example.com`).
-- Subdomains are supported.
-- Only one domain or its subdomains can be tracked per site (no cross-site tracking).
+- Subdomains are covered by their domain: listing `example.com` is enough for `shop.example.com`.
+- One registrable domain per site, with its subdomains. There is no cross-domain tracking: for `example.fr`, [add a new site](/docs/platform/account-setup/how-to-add-new-account/) in the same organization.
+- The dashboard lets you add a second, different domain after a warning ("Enable cross-domain tracking?"). Do not: both domains' traffic would be mixed in the same reports. The only exception is a domain migration, where you add the new domain shortly before the switch and remove the old one afterwards.
 - If no domains are configured, you'll see a message: "No domains configured. Add your first domain to start tracking."

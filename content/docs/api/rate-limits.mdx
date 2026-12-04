@@ -170,9 +170,9 @@ Consider:
 stats = get_stats_batch(site_ids)  # If batch endpoint available
 ```
 
-### 5. Use Webhooks for Real-Time Data
+### 5. Don't Poll for Live Data
 
-For real-time updates, use webhooks instead of polling:
+There is no real-time feed, so polling a metric every second only spends your rate limit. Query at the cadence your report needs, and use the `export.completed` [webhook](/docs/api/webhooks/) instead of polling an export's status:
 
 ```python
 # Bad: Polling every second (60 req/min just for one metric)
@@ -180,8 +180,8 @@ while True:
     stats = get_stats(site_id)
     time.sleep(1)
 
-# Better: Configure webhook for real-time updates
-# (No API calls needed - data pushed to you)
+# Better: query on a schedule that matches the report (e.g. hourly or daily),
+# and let the export.completed webhook tell you when an export is ready
 ```
 
 ## Enterprise Custom Limits

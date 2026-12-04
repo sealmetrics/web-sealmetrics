@@ -185,7 +185,7 @@ Create a **Custom HTML** tag with the following content:
 
 Trigger: **Initialization — All Pages** (event `gtm.init`).
 
-### Step 2 — GTM Tag "Sealmetrics — Pageview" (trigger: `All Pages` or your dataLayer-ready event)
+### Step 2 — GTM Tag "Sealmetrics — Pageview" (trigger: your dataLayer-ready event)
 
 ```javascript
 sealmetrics({ group: {{dlv.content_grouping}} });
@@ -337,7 +337,7 @@ Verify the integration end to end before you publish the container:
 2. **Browser DevTools → Network tab.** Filter by `sealmetrics`. You should see:
    - One request to `t.js?id=...&auto=0` (the library).
    - One pixel request per pageview, carrying your `group` value as a query parameter.
-3. **Sealmetrics Real-time dashboard.** Open [my.sealmetrics.com](https://my.sealmetrics.com), check Real-time, and confirm that pageviews arrive with the expected `content_grouping`. Click through several pages and verify there are no duplicates.
+3. **Sealmetrics dashboard.** Open [my.sealmetrics.com](https://my.sealmetrics.com) and check the **Last hit** timestamp on the **Overview** report: it updates within about a minute of a tracked visit. Then confirm in the **Pages** report (date range: today) that pageviews arrive with the expected content group, and click through several pages to verify there are no duplicates. There is no separate real-time report.
 
 If you see **two pageviews per load**, you are hitting the [anti-pattern](#anti-pattern-stub-without-auto0) — your script URL is missing `?auto=0`.
 

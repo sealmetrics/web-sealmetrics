@@ -73,7 +73,7 @@ sealmetrics.conv('signup', 0, {
 ### Subscription Purchase
 
 ```javascript
-sealmetrics.conv('purchase', 49, {
+sealmetrics.conv('subscription', 49, {
   plan: 'pro_monthly',
   currency: 'USD',
   billing_cycle: 'monthly'
@@ -150,28 +150,7 @@ add_action('woocommerce_thankyou', function($order_id) {
 
 ### Shopify
 
-In your `checkout.liquid` or via Shopify Additional Scripts:
-
-```html
-<script>
-  window.addEventListener('load', function() {
-    sealmetrics.conv('purchase', {{ checkout.total_price | money_without_currency | remove: ',' }}, {
-      currency: '{{ checkout.currency }}',
-      items: [
-        {% for item in checkout.line_items %}
-        {
-          product_name: '{{ item.title | escape }}',
-          product_id: '{{ item.product_id }}',
-          sku: '{{ item.sku | escape }}',
-          price: {{ item.final_price | money_without_currency | remove: ',' }},
-          quantity: {{ item.quantity }}
-        }{% unless forloop.last %},{% endunless %}
-        {% endfor %}
-      ]
-    });
-  });
-</script>
-```
+No code. The Sealmetrics app records purchases server-side from Shopify's `orders/create` webhook, with revenue, currency and line items, so do not add a purchase snippet to `checkout.liquid` or to Additional Scripts: it would count each order twice. See [Shopify](/docs/integrations/ecommerce/shopify/).
 
 ## SaaS Implementation
 
@@ -190,7 +169,7 @@ document.querySelector('#signup-form').addEventListener('submit', function(e) {
 
 ```javascript
 // After successful payment
-sealmetrics.conv('purchase', 49, {
+sealmetrics.conv('subscription', 49, {
   plan: 'pro',
   billing_cycle: 'monthly',
   currency: 'USD'

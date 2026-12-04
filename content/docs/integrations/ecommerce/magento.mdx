@@ -8,7 +8,7 @@ Privacy-first, cookieless analytics for Magento 2.4+ (Adobe Commerce).
 
 <QuickAnswer>
 
-Download the module from Settings → Integrations, copy it into `app/code/SealMetrics/Analytics`, run `bin/magento module:enable SealMetrics_Analytics` and `setup:upgrade`, then enter your Account ID under Stores > Configuration > Sealmetrics > Analytics.
+Download the module from Site Config → Integrations, copy it into `app/code/SealMetrics/Analytics`, run `bin/magento module:enable SealMetrics_Analytics` and `setup:upgrade`, then enter your Account ID under Stores > Configuration > Sealmetrics > Analytics.
 
 </QuickAnswer>
 
@@ -19,7 +19,7 @@ Download the module from Settings → Integrations, copy it into `app/code/SealM
 
 ## Installation
 
-Download the module from your Sealmetrics dashboard, under **Settings → Integrations**, then install it by copying its files into `app/code`:
+Download the module from your Sealmetrics dashboard, under **Site Config → Integrations**, then install it by copying its files into `app/code`:
 
 1. Create directory: `app/code/SealMetrics/Analytics`
 2. Copy the module files into that directory
@@ -35,7 +35,7 @@ In production mode, also run `bin/magento setup:di:compile` and `bin/magento set
 
 ### Upgrading from 1.0.x [#upgrading]
 
-Download the module again from **Settings → Integrations**. Delete `app/code/SealMetrics/Analytics` before copying the new files (version 1.1.0 removes `Observer/InjectTracker.php`), then run the same commands. Your settings are kept.
+Download the module again from **Site Config → Integrations**. Delete `app/code/SealMetrics/Analytics` before copying the new files (version 1.1.0 removes `Observer/InjectTracker.php`), then run the same commands. Your settings are kept.
 
 ## Configuration
 

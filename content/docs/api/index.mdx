@@ -1,6 +1,6 @@
 ---
 title: API Overview
-description: REST API reference for Sealmetrics — query analytics stats and manage sites, exports, and alerts with API key or JWT authentication
+description: REST API reference for Sealmetrics — query analytics stats and manage sites and exports with API key or JWT authentication
 heading: "API"
 ---
 
@@ -209,6 +209,8 @@ See [Provisioning](/docs/api/provision/).
 
 ### Alerts
 
+Not active: rules are stored but not evaluated, so no alert is sent ([details](/docs/api/alerts/)).
+
 | Endpoint | Method | Description |
 |----------|--------|-------------|
 | `/alerts/rules` | GET, POST | List and create alert rules |
@@ -392,7 +394,7 @@ Full list, including which codes are retryable: **[Error codes](/docs/api/errors
 - [Users](/docs/api/users/) - The current user's profile and password
 - [Organization Invitations](/docs/api/invitations/) - Accept an invitation with its token
 - [Saved Pixels](/docs/api/saved-pixels/) - Reusable pixel configurations and install code
-- [LLM Settings (BYOK)](/docs/api/llm-settings/) - Bring-your-own-key LLM configs for LENS AI
+- [LLM Settings (BYOK)](/docs/api/llm-settings/) - Bring-your-own-key LLM configs for LENS AI (deprecated)
 - [Segments](/docs/api/segments/) - Saved segments
 - [Exports](/docs/api/exports/) - Asynchronous bulk data exports
 - [Webhooks](/docs/api/webhooks/) - Webhook subscriptions

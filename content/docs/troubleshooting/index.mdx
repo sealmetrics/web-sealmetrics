@@ -64,10 +64,10 @@ You should see:
 
 2. **Verify Site ID**
    - Confirm your Site ID matches the one in your tracker script
-   - Find your Site ID in Settings → Sites → [your site] → General tab
+   - Find your Site ID in Site Config → Settings → General tab
 
 3. **Check domain authorization**
-   - Go to Settings → Sites → [your site] → Domains
+   - Go to Site Config → Settings → Domains
    - Ensure your website domain is listed — see [Unauthorized domain](/docs/troubleshooting/unauthorized-domain/)
 
 4. **Check for JavaScript errors**
@@ -142,7 +142,7 @@ This is expected. Sealmetrics differs because:
 
 1. **No cookies** — Sealmetrics uses cookieless session identification, GA uses cookies
 2. **Bot filtering** — Sealmetrics has different bot detection
-3. **Session definition** — Different session timeout rules
+3. **Session definition** — Sealmetrics counts Entrances and groups a visit's hits within a 2-hour inactivity window; GA4 sessions end after 30 minutes of inactivity by default
 4. **Ad blocker immunity** — Sealmetrics tracks users blocked by ad blockers
 
 See [Numbers lower than another tool](/docs/troubleshooting/lower-numbers-than-other-tools/) for the diagnosis guide and [GA4 vs Sealmetrics](/docs/faq/ga4-vs-sealmetrics/) for the detailed comparison.

@@ -22,13 +22,13 @@ Document the following from your current GA4 property:
 
 | GA4 | Sealmetrics |
 |---|---|
-| Session | Session (cookieless, ~2-hour inactivity window) |
+| Session | Entrance / session (cookieless, 2-hour inactivity window) |
 | Engaged session | Engaged session (configurable engagement threshold) |
-| User | Visitor (first-party, consent-free identifier) |
+| User | No equivalent: no unique visitors, the session identifier rotates daily |
 | Event | Event (typed: pageview, conversion, micro-conversion, custom) |
 | Conversion | Conversion (native) + Micro-conversion |
 | Audience | Segment |
-| Data streams | Sites |
+| Data streams | Sites (one registrable domain per site) |
 | Custom dimensions / metrics | Custom properties on events |
 | BigQuery export | [Exports API](/docs/api/exports/) |
 
@@ -60,10 +60,10 @@ The steps in order, from the pre-migration inventory to switching GA4 off:
 ## What's different
 
 - **No cookies, no consent banner for its own analytics.** Sealmetrics stores nothing on the device and no data that identifies anyone; its session identifier rotates daily and cannot be reconstructed afterwards. On that basis Sealmetrics self-assesses that it fits the ePrivacy audience-measurement exemption. In Germany this is an open question — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/).
-- **Google Ads tracking, no audience sync.** Sealmetrics tracks Google Ads campaigns via UTM parameters end-to-end (source, medium, campaign, term, content) and provides ROAS reporting. What it does **not** do is push audience segments back to Google Ads for automated bidding — that requires GA4 with consented users. Teams commonly run both: GA4 for Ads audience/bidding, Sealmetrics as the source of truth for total traffic and conversions.
+- **Google Ads tracking, no audience sync.** Sealmetrics tracks Google Ads campaigns via UTM parameters end-to-end (source, medium, campaign, term, content) and attributes conversions and revenue to them. It does not import ad costs, so it has no ROAS report. What it does **not** do is push audience segments back to Google Ads for automated bidding — that requires GA4 with consented users. Teams commonly run both: GA4 for Ads audience/bidding, Sealmetrics as the source of truth for total traffic and conversions.
 - **No predictive metrics** (purchase probability, churn probability). Sealmetrics reports observed behavior.
 - **Simpler attribution model.** Session-scoped last click: each conversion is credited to the source of the session in which it fires, with no lookback window across sessions and no alternative model to switch to. See [How Sealmetrics attributes conversions](/docs/reports/insights/attribution-model/).
-- **Reporting in the account's timezone, not UTC.** Every preset ("today", "7d", "this month") is resolved with "today in the account's timezone" — matching how GA4 calls it the "reporting timezone". Set it correctly in **Site settings → General** before you start validating side-by-side; a mismatch between GA4's reporting timezone and Sealmetrics's will shift daily rollups by up to a day at the seam.
+- **Reporting in the site's timezone, not UTC.** Every preset ("today", "7d", "this month") is resolved with "today in the site's timezone" — matching how GA4 calls it the "reporting timezone". Set it correctly in **Site Config → Settings → General** before you start validating side-by-side; a mismatch between GA4's reporting timezone and Sealmetrics's will shift daily rollups by up to a day at the seam.
 
 ## Related
 

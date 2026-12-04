@@ -1,23 +1,21 @@
 ---
 title: Webhooks API
-description: Receive real-time HTTP callbacks for alerts and export events, signed with HMAC-SHA256 and retried up to 5 attempts on failure
+description: Receive HTTP callbacks for export events (alert events are not active), signed with HMAC-SHA256 and retried up to 5 attempts on failure
 ---
 
-Receive real-time notifications when events occur in your Sealmetrics account.
+Receive notifications when events occur in your Sealmetrics account.
 
 <QuickAnswer>
 
-The `/webhooks` endpoints register URLs that receive HTTP callbacks for `alert.triggered` and `export.completed` events. Every delivery is signed with HMAC-SHA256 and retried up to 5 times on failure, and deliveries are logged so they can be replayed.
+The `/webhooks` endpoints register URLs that receive HTTP callbacks for `alert.triggered` and `export.completed` events. Every delivery is signed with HMAC-SHA256 and retried up to 5 times on failure, and deliveries are logged so they can be replayed. `alert.triggered` does not fire today, because [alert rules are not evaluated](/docs/api/alerts/).
 
 </QuickAnswer>
 
 ## Overview
 
 Webhooks allow you to:
-- Receive instant notifications when alerts trigger
 - Get notified when exports complete
 - Integrate with external systems (Slack, custom apps)
-- Build real-time dashboards and alerting systems
 
 All webhooks are:
 - Signed with HMAC-SHA256 for security

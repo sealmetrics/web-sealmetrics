@@ -26,7 +26,7 @@ Rejection is deliberate and silent by design — the tracker never breaks the pa
 
 - `t.js` loads with `200` and the `/event` beacon returns `204` in the Network tab, but the **Last hit** timestamp on the **Overview** report never updates.
 - Data flows from your main website but not from a **staging/preview environment** (`staging.example.com` works if `example.com` is listed — but `example-staging.com` or `preview.vercel.app` will not).
-- No data from a **second production domain**: a country-specific domain (`example.fr`), a landing page builder domain, or a checkout hosted on a different registrable domain.
+- No data from a **second production domain**: a country-specific domain (`example.fr`), a landing page builder domain, or a checkout hosted on a different registrable domain. Each of these is a separate site (see below).
 - Tracking stopped after a **domain migration or rebrand** (the site still lists only the old domain).
 
 ---
@@ -39,17 +39,21 @@ Rejection is deliberate and silent by design — the tracker never breaks the pa
 
 ---
 
-## Solution: add the domain
+## Solution
 
-1. Open the site in the dashboard.
+**If the hostname is your site's domain or one of its subdomains**, add the domain to the site:
+
+1. In the left sidebar, open **Site Config → Settings**.
 2. Go to the **Domains** tab.
-3. Type the domain (e.g. `example.com` or `sub.example.com`) in the input field and add it.
+3. Type the domain (e.g. `example.com`) in the input field and add it.
 
-The domain appears in the list and tracking is authorized immediately — reload the affected page and confirm that the **Last hit** timestamp updates. Full walkthrough: [How to Add Domains to Your Site](/docs/platform/account-setup/how-to-add-domains/).
+Allow up to 5 minutes for the change to reach the collection servers, then reload the affected page and confirm that the **Last hit** timestamp updates. Full walkthrough: [How to Add Domains to Your Site](/docs/platform/account-setup/how-to-add-domains/).
+
+**If the hostname is a different registrable domain** (`example.fr`, `example-landing.com`, `checkout-partner.com`), create a separate site for it in the same organization and install that site's snippet there. Each site tracks one registrable domain and its subdomains; Sealmetrics does not track across different domains, so do not add a second domain to the same site.
 
 :::tip[Registrable domain vs subdomain]
 
-You rarely need to list subdomains: adding `example.com` covers all its subdomains. You **do** need a separate entry for every distinct registrable domain — `example.fr`, `example-landing.com`, `checkout-partner.com` — that hosts pages with your tracker.
+You rarely need to list subdomains: adding `example.com` covers `www.example.com`, `shop.example.com` and every other subdomain. `example.fr` is not a subdomain of `example.com`: it is another registrable domain, and so another site.
 
 :::
 
@@ -57,9 +61,9 @@ You rarely need to list subdomains: adding `example.com` covers all its subdomai
 
 ## Prevention
 
-- When creating a site, add **every domain that will carry the tracker**: production domains, country domains, landing page builder domains, and any externally hosted checkout or confirmation pages.
-- One Sealmetrics site is meant to track one domain (plus its subdomains) or one coherent set of your own domains — not arbitrary third-party sites. If a partner site needs measurement, give it its own site.
-- After a domain migration, update the Domains tab **before** the DNS switch so no traffic is dropped during the transition.
+- Plan one site per registrable domain before you install: the main domain with all its subdomains (staging, shop, checkout) in one site, and each country domain, landing page builder domain or partner site in a site of its own.
+- Put staging and preview environments on a subdomain of your domain (`staging.example.com`) so they are covered by the site's domain; `example-staging.com` or `*.vercel.app` would each need a site of their own.
+- For a domain migration, add the new domain to the site at least 5 minutes **before** the DNS switch so no traffic is dropped, and remove the old domain once traffic has moved.
 
 ---
 

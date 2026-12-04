@@ -50,7 +50,7 @@ Your organization is where your team and websites are managed.
 2. Enter your website's name and domain (e.g., `example.com`)
 3. Configure your timezone
 
-Your site is now ready for tracking code installation.
+Your site is now ready for tracking code installation. A site tracks one domain and its subdomains (`www.example.com`, `shop.example.com`); a different domain such as `example.fr` is a separate site in the same organization. The site's ID is the value the snippet calls `YOUR_ACCOUNT_ID`: Site ID and Account ID are the same identifier.
 
 :::tip
 
@@ -64,8 +64,8 @@ You can add more sites later from the **Sites** page. To learn more about organi
 
 ### Getting Your Tracking Code
 
-1. Go to **Settings → Sites → [your site] → Pixel Code** — the tab generates your install snippet
-2. Alternatively, run the **Setup Wizard** (**Settings → Setup Wizard**, `/settings/wizard`) for a guided installation
+1. In the left sidebar, open **Site Config → Settings** and go to the **Pixel Code** tab — it generates your install snippet. (The same page opens from **Organization → Sites → Configure**.)
+2. Alternatively, run the **Setup Wizard** (`/settings/wizard`) for a guided installation
 3. Copy your unique tracking code and choose your preferred installation method
 
 ### Installation Methods
@@ -88,9 +88,9 @@ The tracker fires the initial pageview automatically as soon as it loads, and ex
 
 #### Google Tag Manager
 
-1. Create a new [Custom HTML tag](https://support.google.com/tagmanager/answer/6107167)
+1. Create a new [Custom HTML tag](https://support.google.com/tagmanager/answer/6107167), or use the [Sealmetrics GTM template](/docs/integrations/google-tag-manager/)
 2. Paste your Sealmetrics tracking code
-3. Set trigger to All Pages
+3. Set the trigger to **Initialization** (event `gtm.init`), not All Pages / Page View: it fires before any other tag, so visitors who leave within a second are still counted
 4. Publish your container
 
 ## Step 4: Verify Installation
@@ -111,7 +111,7 @@ The tracker fires the initial pageview automatically as soon as it loads, and ex
 
 ## Step 5: Instrument Conversion Tracking
 
-Conversions are not configured in the dashboard — you instrument them on your website with a single JavaScript call. Once the tracker is installed, the global `sealmetrics` object is available:
+Conversions are not configured in the dashboard — you instrument them on your website with a single JavaScript call. (The [Pixel Builder](/docs/platform/settings/tracking/pixel-builder/) in the dashboard only writes that call for you; it does not define conversions on its own.) Once the tracker is installed, the global `sealmetrics` object is available:
 
 ```javascript
 // Track a purchase (amount is optional)

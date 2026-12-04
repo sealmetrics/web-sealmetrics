@@ -39,7 +39,7 @@ In GTM:
 1. Open the Sealmetrics tag (Custom HTML or template tag).
 2. Go to **Advanced Settings → Consent Settings**.
 3. Select **No additional consent required**.
-4. Make sure the tag's **trigger** is `Initialization - All Pages` (or `All Pages`) — not a custom "consent granted" event pushed by your CMP.
+4. Make sure the tag's **trigger** is `Initialization - All Pages` (event `gtm.init`) — not `All Pages` / Page View, and not a custom "consent granted" event pushed by your CMP.
 5. If your CMP has its own "auto-blocking" feature that rewrites or blocks scripts by domain, add `t.sealmetrics.com` (or your [first-party tracker domain](/docs/implementation/tracker/first-party/)) to its allowlist of non-consent-required vendors.
 6. Publish the container.
 

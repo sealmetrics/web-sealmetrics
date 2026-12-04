@@ -9,6 +9,8 @@ The Settings area lets you configure every aspect of your Sealmetrics account. S
 - **Organization** (owners and admins only) -- Settings, Members, Billing, Sites, Pixels, and Audit Logs.
 - **Site Config** (per selected site) -- Settings, Integrations, and Properties.
 
+An **organization** holds your team, billing and one or more **sites**. A site tracks one registrable domain and its subdomains, and has its own Site ID, timezone, currency, domains and tracking settings. Plugins, the API and some screens call a site an **account** and its Site ID the **Account ID**: they are the same thing.
+
 ## Settings Categories
 
 ### Account Settings
@@ -17,7 +19,7 @@ Configure your account and organization.
 
 | Setting | Description |
 |---------|-------------|
-| [General](/docs/platform/settings/account/general/) | Account name, timezone, default date range |
+| [Site Settings](/docs/platform/settings/account/general/) | Site name, Site ID, timezone and currency (per site, under **Site Config → Settings → General**) |
 | [Users & Teams](/docs/platform/settings/account/users/) | Manage team members and permissions |
 | [Security](/docs/platform/settings/account/security/) | Two-factor authentication (2FA), backup codes, active sessions |
 | [Connected Apps](/docs/platform/settings/account/connected-apps/) | AI assistants authorized via OAuth (remote MCP server) |
@@ -75,7 +77,7 @@ Access to settings depends on your organization role and site-level role:
 
 ### Set Up Tracking
 
-1. Go to **Settings → Sites → [your site]** (`/settings/sites/{siteId}`)
+1. Go to **Site Config → Settings** (`/settings/sites/{siteId}`)
 2. Open the **Pixel Code** tab, which holds the base tracking snippet for that site
 3. Copy the generated code
 4. Install on your website

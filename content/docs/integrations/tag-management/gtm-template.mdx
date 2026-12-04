@@ -179,27 +179,37 @@ dataLayer.push({
 });
 ```
 
-## Using with Existing GA4 Setup
+## Using with an Existing eCommerce Data Layer
 
-If you already have GA4 eCommerce tracking configured, the template will automatically capture purchase events. Your existing dataLayer pushes will work without modification:
+The `Sealmetrics - E-commerce Purchase` tag fires on the `purchase` event and reads the Universal Analytics enhanced eCommerce format: revenue and currency from `ecommerce.purchase.actionField`, products from `ecommerce.purchase.products`, and the coupon if there is one. It never reads `transaction_id` or any other order identifier; order IDs are not sent to Sealmetrics.
 
 ```javascript
-// This existing GA4 purchase event will be captured
+// Read by the Sealmetrics - E-commerce Purchase tag (Universal Analytics format)
 dataLayer.push({
   event: 'purchase',
   ecommerce: {
-    transaction_id: 'T_12345',
-    value: 99.99,
-    currency: 'EUR',
-    items: [{
-      item_id: 'SKU_12345',
-      item_name: 'Product Name',
-      price: 99.99,
-      quantity: 1
-    }]
+    purchase: {
+      actionField: { revenue: '99.99', currency: 'EUR', coupon: 'SAVE10' },
+      products: [{ id: 'SKU_12345', name: 'Product Name', price: '99.99', quantity: 1 }]
+    }
   }
 });
 ```
+
+:::warning[GA4-format purchases]
+
+A GA4-format push (`ecommerce.value`, `ecommerce.items`) also fires the tag, but the tag does not read those fields: the purchase would be recorded with revenue `0`, currency `EUR` and no items. If your data layer uses the GA4 format, pause the `Sealmetrics - E-commerce Purchase` tag and send the purchase through the **Sealmetrics - Conversion** tag instead, mapping GA4's value and currency into `conversionValue` and `conversionProperties` (leave `transaction_id` out):
+
+```javascript
+dataLayer.push({
+  event: 'sealmetrics_conversion',
+  conversionType: 'purchase',
+  conversionValue: 99.99,
+  conversionProperties: { currency: 'EUR' }
+});
+```
+
+:::
 
 ## Privacy
 

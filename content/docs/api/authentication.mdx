@@ -1,13 +1,13 @@
 ---
 title: Authentication
-description: How to authenticate with the Sealmetrics API using read-only API keys (X-API-Key header) or JWT bearer tokens from login
+description: "How to authenticate with the Sealmetrics API using API keys (X-API-Key header, read-only apart from channel rules) or JWT bearer tokens from login"
 ---
 
-The Sealmetrics API supports two authentication methods. **API keys** (prefixed `sm_`, sent in the `X-API-Key` header) are read-only and intended for server-to-server integrations; **JWT bearer tokens** (obtained by logging in, sent in the `Authorization: Bearer` header) carry a user's role-based scopes and are used for authenticated sessions like the dashboard and mobile apps.
+The Sealmetrics API supports two authentication methods. **API keys** (prefixed `sm_`, sent in the `X-API-Key` header) are read-only apart from two optional channel-rule scopes and are intended for server-to-server integrations; **JWT bearer tokens** (obtained by logging in, sent in the `Authorization: Bearer` header) carry a user's role-based scopes and are used for authenticated sessions like the dashboard and mobile apps.
 
 <QuickAnswer>
 
-The Sealmetrics API accepts two methods: read-only API keys prefixed `sm_`, sent in the `X-API-Key` header for server-to-server integrations, and JWT bearer tokens obtained by logging in, sent as `Authorization: Bearer`, which carry the user's role-based scopes.
+The Sealmetrics API accepts two methods: API keys prefixed `sm_` (read-only apart from two optional channel-rule scopes), sent in the `X-API-Key` header for server-to-server integrations, and JWT bearer tokens obtained by logging in, sent as `Authorization: Bearer`, which carry the user's role-based scopes.
 
 </QuickAnswer>
 
@@ -60,7 +60,7 @@ Keys are 64 characters long and contain only alphanumeric characters after the p
 - Keys can be revoked at any time from the dashboard
 - Set expiration dates for temporary access
 - Each key is scoped to specific sites
-- API keys are **read-only**: they can only hold the `stats:read`, `sites:read`, and `accounts:read` scopes. Write operations require a JWT session. See [API Tokens](/docs/api/api-tokens/) for details.
+- API keys are **read-only apart from channel rules**: by default they hold `stats:read`, `sites:read` and `accounts:read`, and the only write scopes they can carry are the optional `channel_rules:write` (drafts) and `channel_rules:publish` (live rules). Every other write operation requires a JWT session. See [API Tokens](/docs/api/api-tokens/) for details.
 
 ## Registration
 

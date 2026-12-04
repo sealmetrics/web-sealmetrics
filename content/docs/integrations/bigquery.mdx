@@ -202,7 +202,7 @@ The initial sync may take several hours if you enabled historical backfill. Subs
 
 ## Data Available in BigQuery
 
-Sealmetrics exports a **star schema**: pre-aggregated daily fact tables plus dimension tables for context and JOINs. There are no raw-hit or session tables — data is aggregated by day across UTM, geo, and device dimensions. Every fact table is partitioned by `date` and carries `sync_id`/`synced_at` columns for auditing.
+Sealmetrics exports a **star schema**: fact tables plus dimension tables for context and JOINs. Traffic, pages and landing pages are pre-aggregated by day (and by hour in the optional hourly table) across UTM, geo, and device dimensions. Conversions and microconversions are exported **one row per event**, with its time (`timestamp_utc`, `hour`) and custom properties. There are no pageview-level or session tables. Every fact table is partitioned by `date` and carries `sync_id`/`synced_at` columns for auditing.
 
 ### Traffic (`fact_traffic_daily`)
 
@@ -271,7 +271,7 @@ Landing-page performance by source and geo.
 
 ### Conversions (`fact_conversions`)
 
-Conversion events with full attribution and revenue data.
+Conversion events with full attribution and revenue data — one row per conversion (`count` is always 1).
 
 | Column | Type | Description |
 |--------|------|-------------|

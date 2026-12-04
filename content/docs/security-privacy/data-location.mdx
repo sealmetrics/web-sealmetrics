@@ -11,13 +11,15 @@ Sealmetrics is committed to data sovereignty and transparent retention policies.
 
 ### Customer Analytics Data: Dublin, Ireland
 
-All customer analytics data — every hit, report, and backup — is stored and processed in **Dublin, Ireland (EU)**:
+All customer analytics data — every hit and every report — is stored and processed in **Dublin, Ireland (EU)**:
 
 | Component | Location | Provider |
 |-----------|----------|----------|
 | Application servers | Dublin, Ireland | EU data center |
 | Analytics database | Dublin, Ireland | EU data center |
-| Backups | Dublin, Ireland | EU data center |
+| Backups | EU (see note) | See Annex 3 of the DPA |
+
+**Backups.** Sealmetrics' own encrypted backups are being implemented: daily, encrypted before they leave the server, without the event-level log or the daily salt, kept for at most 30 days and stored in the EU. Where they are stored and who stores them is listed in Annexes 2 and 3 of the [DPA](https://sealmetrics.com/dpa/), which prevails over this page.
 
 ### Why EU?
 
@@ -108,11 +110,13 @@ You can request early deletion:
 
 ### Account Closure
 
-When you close your account:
+When the contract ends, the [Terms of Service](https://sealmetrics.com/terms/) (§16.5) and clause 4.8 of the [DPA](https://sealmetrics.com/dpa/) apply:
 
-- All data deleted within 30 days
-- Backups purged within 90 days
-- No data retained after that
+- You have 30 days to export your data
+- After that window, Service Data is deleted within 30–60 days (Terms §16.5), unless a legal retention obligation requires it to be blocked instead
+- Backups expire on their own rotation, at most 30 days after they are taken
+
+Deleting a site or an organization in the dashboard deactivates it; it does not by itself erase the stored analytics data. To have the data erased, ask support (see [How to delete a site](/docs/platform/account-setup/how-to-delete-account/)).
 
 ---
 
@@ -151,7 +155,7 @@ When you close your account:
 |-------|------------|
 | In transit | TLS 1.2+ on all external communications, with mandatory HTTP-to-HTTPS redirection. Databases, queues and cache are not exposed to the internet |
 | At rest | Application secrets (API keys, integration credentials) encrypted at application level; customer BYOK keys with AES-256-GCM. Storage encryption follows the hosting provider's measures |
-| Backups | Being implemented: own daily backups encrypted with an asymmetric key before leaving the server, kept in the EU for at most 30 days |
+| Backups | Being implemented: own daily backups encrypted with an asymmetric key before leaving the server, kept in the EU for at most 30 days (DPA Annex 2) |
 
 ### Access Control
 
@@ -177,7 +181,7 @@ Sealmetrics does not hold third-party security certifications (such as SOC 2 or 
 
 Sealmetrics keeps its subprocessor list deliberately short. The authoritative, always-current list is **Annex 3 of the [Data Processing Agreement](https://sealmetrics.com/dpa/)**.
 
-As of this review it names Noraina Limited (Ireland — infrastructure and database hosting), Scaleway SAS (Paris — managed LLM inference for Seal AI Private) and Resend (US, under SCCs — service emails). All subprocessors sign data processing agreements that bind them to GDPR obligations. **Visitor analytics data is processed and stored exclusively in the EU.**
+As of DPA v2.4 it names four: Noraina Limited (Ireland — infrastructure and database hosting), Hetzner Online GmbH (Germany or Finland — storage of Sealmetrics' own backups, encrypted before they leave our servers; Hetzner does not hold the key), Scaleway SAS (Paris — managed LLM inference for Seal AI) and Resend (US, under SCCs and the EU-US Data Privacy Framework — service emails to account users, never visitor data). All subprocessors sign data processing agreements that bind them to GDPR obligations. **Visitor analytics data is processed and stored exclusively in the EU.**
 
 Full details: [Subprocessors](/docs/compliance/subprocessors/)
 
@@ -195,7 +199,7 @@ Export your data anytime:
 
 ## Questions?
 
-- **DPO contact** — privacy@sealmetrics.com
+- **DPO contact** — dpo@sealmetrics.com
 - **Data requests** — support@sealmetrics.com
 - **Legal inquiries** — legal@sealmetrics.com
 

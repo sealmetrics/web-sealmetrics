@@ -51,8 +51,8 @@ No `t.js` request appears in the Network tab. Most common causes, in order:
 
 The beacon request appears in the Network tab, but **Last hit** never updates. The hit is being rejected server-side:
 
-1. **Unauthorized domain** — the most common cause. Hits from domains not listed for the site are silently dropped. Go to Settings → Sites → [your site] → Domains and check the exact hostname (including `www.` vs apex). Full guide: [Unauthorized domain](/docs/troubleshooting/unauthorized-domain/).
-2. **Wrong Site ID.** The `id=` in your snippet must match the Site ID in Settings → Sites → [your site] → General tab (the same value the **Pixel Code** tab embeds in the generated snippet). See [How to find your Site ID](/docs/platform/account-setup/find-account-id/).
+1. **Unauthorized domain** — the most common cause. Hits from domains not listed for the site are silently dropped. Go to Site Config → Settings → Domains and check the exact hostname (including `www.` vs apex). Full guide: [Unauthorized domain](/docs/troubleshooting/unauthorized-domain/).
+2. **Wrong Site ID.** The `id=` in your snippet must match the Site ID in Site Config → Settings → General tab (the same value the **Pixel Code** tab embeds in the generated snippet). See [How to find your Site ID](/docs/platform/account-setup/find-account-id/).
 3. **Your IP is excluded.** If your office or VPN IP is listed under [IP exclusions](/docs/platform/settings/tracking/ip-exclusions/), your own visits will never appear — test from another network or a mobile connection.
 4. **Your test visits look like a bot.** Automated visits (Selenium, Playwright, curl, headless Chrome) are filtered. See [Test traffic blocked as bot](/docs/troubleshooting/test-traffic-blocked-as-bot/).
 
@@ -64,7 +64,7 @@ The beacon request appears in the Network tab, but **Last hit** never updates. T
 
 1. **Date range and timezone.** "Today" is defined by the site's timezone, not yours. See [Dates & timezone mismatch](/docs/troubleshooting/dates-timezone-mismatch/).
 2. **Brief processing delay.** Hits normally land in seconds; during traffic spikes a short queue delay is normal. Decision tree: [Data delay](/docs/troubleshooting/data-delay/).
-3. **Wrong site selected.** With multiple sites in the account, confirm the site picker at the top matches the domain you're testing.
+3. **Wrong site selected.** With several sites in your organization, confirm the site picker at the top matches the domain you're testing.
 
 ---
 

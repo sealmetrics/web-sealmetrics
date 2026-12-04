@@ -117,7 +117,7 @@ export default function TrustEsPage() {
               href="/es/dpa/"
               altHref="/dpa/"
               altLabel="English version (/dpa)"
-              version="v2.0 · jul 2026"
+              version="v2.4 · 4 dic 2026"
             />
             <DocCard
               title="Términos del Servicio"
@@ -125,7 +125,7 @@ export default function TrustEsPage() {
               href="/es/terms/"
               altHref="/terms/"
               altLabel="English version (/terms)"
-              version="v2.0 · jul 2026"
+              version="v2.2 · 4 dic 2026"
             />
             <DocCard
               title="Seguridad"
@@ -133,13 +133,13 @@ export default function TrustEsPage() {
               href="/es/security/"
               altHref="/security/"
               altLabel="English version (/security)"
-              version="v2.0 · jul 2026"
+              version="v1.2 · 3 dic 2026"
             />
             <DocCard
               title="Política de Privacidad"
               desc="Cómo trata Sealmetrics los datos personales como responsable (web, cuenta, facturación). Disponible en inglés."
               href="/privacy/"
-              version="v2.0 · jul 2026"
+              version="Actualizada el 2 dic 2026"
             />
             <DocCard
               title="Documentación de cumplimiento"
