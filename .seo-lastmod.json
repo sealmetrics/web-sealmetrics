@@ -2722,5 +2722,13 @@
   "/blog/sealmetrics-vs-plausible/": {
     "hash": "85d40343d6b1bf3a",
     "date": "2026-12-03"
+  },
+  "/es/privacy-template/": {
+    "hash": "be2daaa8d2175505",
+    "date": "2026-12-04"
+  },
+  "/privacy-template/": {
+    "hash": "212368e30f455e53",
+    "date": "2026-12-04"
   }
 }
