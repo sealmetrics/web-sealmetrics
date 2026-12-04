@@ -72,7 +72,7 @@ Your official invoices are issued through **Quaderno**, which Sealmetrics uses f
 
 ### Accessing Payment Settings
 
-Sealmetrics uses **Stripe** for secure payment processing (cards). Official invoices are issued through **Quaderno** for VAT compliance — see [Invoice issuer & VAT](#invoice-issuer--vat). To manage your payment methods:
+Sealmetrics uses **Stripe** for secure payment processing. Official invoices are issued through **Quaderno** for VAT compliance — see [Invoice issuer & VAT](#invoice-issuer--vat). To manage your payment methods:
 
 1. Go to **Organization → Billing**
 2. Click **Manage** next to your current plan
@@ -124,16 +124,16 @@ Backup:
 
 ### Supported Payment Methods
 
-Sealmetrics accepts credit and debit cards through Stripe:
-
 | Method | Availability |
 |--------|--------------|
 | Visa | All plans |
 | Mastercard | All plans |
 | American Express | All plans |
 | Other Stripe-supported cards | All plans |
+| SEPA Direct Debit | All plans |
+| Bank transfer | Enterprise, subject to prior approval |
 
-Bank transfer, SEPA Direct Debit, and PayPal are not currently supported.
+The self-service checkout takes cards. To pay by SEPA Direct Debit, write to **billing@sealmetrics.com**. PayPal is not supported.
 
 ### Update Expiring Card
 
@@ -202,10 +202,9 @@ Contact billing@sealmetrics.com for custom invoice requirements.
 ### Changing Billing Cycle
 
 **Monthly to Annual:**
-1. Go to **Settings → Billing → Plan**
-2. Click **Switch to Annual**
-3. Pay prorated annual amount (minus current month credit)
-4. Save ~17% going forward
+- There is no self-service button yet: write to **billing@sealmetrics.com**
+- The change starts on your next billing cycle: the current month runs to its end, then the annual price is charged upfront
+- There is no proration
 
 **Annual to Monthly:**
 - Automatic at renewal if you choose not to renew annually
@@ -221,7 +220,7 @@ When a payment fails, Stripe automatically retries it over the following days (S
 
 To retry immediately:
 
-1. Go to **Settings → Billing**
+1. Go to **Organization → Billing**
 2. See payment failure banner
 3. Click **Retry Payment**
 4. Or update payment method and retry
@@ -249,36 +248,17 @@ Next automatic retry: Jan 18
 
 ## Refunds & Credits
 
-### Cancellation Refunds
+### No Refunds
 
-Refund eligibility depends on your plan and circumstances. As a general guideline, monthly plans run until the end of the current period without a refund, while annual plans may qualify for a prorated refund depending on your case. Contact billing@sealmetrics.com to review your situation.
+Amounts paid are non-refundable, on monthly and annual plans alike. When you cancel, the plan runs to the end of the period already paid, and an annual plan to the end of its year; there is no refund of the remaining months. Unused Seal AI Private tokens, including token packs, are not refunded.
 
 ### Service Credits
 
-Credits may be issued for:
-- SLA violations
-- Extended outages
-- Billing errors
+A billing error, or a service credit due under the [SLA](https://sealmetrics.com/sla/), is settled as a credit on a future invoice, never as a cash refund.
 
-Credits appear on next invoice:
+### Disputing a Charge
 
-```
-Invoice INV-2026-02
-───────────────────────────────────────────
-Sealmetrics Growth (Monthly)       €599.00
-Credit: January SLA compensation   -€59.90
-───────────────────────────────────────────
-Total                              €539.10
-```
-
-### Requesting Refund
-
-For refund requests:
-
-1. Email billing@sealmetrics.com
-2. Include invoice number
-3. Explain circumstances
-4. Response within 2 business days
+If you believe a charge is wrong, email **billing@sealmetrics.com** within 30 days with the invoice number and what you think is wrong.
 
 ## Receipts & Tax Documents
 

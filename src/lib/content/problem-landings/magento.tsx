@@ -141,7 +141,7 @@ export const magentoEn: ProblemLandingContent = {
     howToDescription:
       "Five steps to install cookieless analytics on a Magento 2.4+ store and check it against Magento's own orders.",
     steps: [
-      { name: "Download and copy the module", text: "In the Sealmetrics dashboard, open Settings → Integrations and download the Magento module. Create app/code/SealMetrics/Analytics in your Magento installation and copy the module files into it. It needs Magento 2.4.0+ and PHP 7.4+ or 8.0+." },
+      { name: "Download and copy the module", text: "In the Sealmetrics dashboard, open Site Config → Integrations and download the Magento module. Create app/code/SealMetrics/Analytics in your Magento installation and copy the module files into it. It needs Magento 2.4.0+ and PHP 7.4+ or 8.0+." },
       { name: "Enable it", text: "Run bin/magento module:enable SealMetrics_Analytics, then bin/magento setup:upgrade and bin/magento cache:clean. Check with bin/magento module:status that the module is enabled." },
       { name: "Configure it in the admin", text: "Go to Stores → Configuration → Sealmetrics → Analytics, enable the module, enter your Account ID and choose which events to track. Optionally set a custom pixel domain, then save and clear the cache. Configure per store view if you need to." },
       { name: "Test the funnel and a purchase", text: "Open a product, add it to the cart and start checkout, and check the events arrive. Place a test order and confirm the purchase appears once the success page loads." },
@@ -195,7 +195,7 @@ export const magentoEn: ProblemLandingContent = {
   faqTag: "Common Magento questions",
   faqTitle: <>Before you install<br /><em>the module.</em></>,
   faq: [
-    { question: "How do I install Sealmetrics on Magento 2?", answer: "Download the Magento module from the Sealmetrics dashboard under Settings → Integrations, copy it into app/code/SealMetrics/Analytics, run bin/magento module:enable SealMetrics_Analytics, setup:upgrade and cache:clean, then enter your Account ID under Stores → Configuration → Sealmetrics → Analytics. It needs Magento 2.4.0+ and PHP 7.4+ or 8.0+." },
+    { question: "How do I install Sealmetrics on Magento 2?", answer: "Download the Magento module from the Sealmetrics dashboard under Site Config → Integrations, copy it into app/code/SealMetrics/Analytics, run bin/magento module:enable SealMetrics_Analytics, setup:upgrade and cache:clean, then enter your Account ID under Stores → Configuration → Sealmetrics → Analytics. It needs Magento 2.4.0+ and PHP 7.4+ or 8.0+." },
     { question: "Does the Sealmetrics module work with Adobe Commerce?", answer: "The module is documented for Magento 2.4+, including Adobe Commerce. It is installed as a standard module in app/code and configured in the Magento admin, so check it through your usual deployment process for your hosting setup." },
     { question: "Does it support multiple store views and currencies?", answer: "Yes. The module works with multiple store views, can be configured per store if needed, and respects each store's currency. Compare each store view with its own orders, in the same timezone and currency." },
     { question: "Does it track configurable products?", answer: "Yes. The options selected on a configurable product, such as size or colour, are captured with add-to-cart and with the items of the purchase, together with product name, SKU, price, category and brand." },
@@ -326,7 +326,7 @@ export const magentoEs: ProblemLandingContent = {
     howToDescription:
       "Cinco pasos para instalar analítica sin cookies en una tienda Magento 2.4+ y contrastarla con los pedidos de la propia Magento.",
     steps: [
-      { name: "Descarga y copia el módulo", text: "En el dashboard de Sealmetrics, abre Settings → Integrations y descarga el módulo de Magento. Crea app/code/SealMetrics/Analytics en tu instalación de Magento y copia ahí los archivos del módulo. Necesita Magento 2.4.0+ y PHP 7.4+ u 8.0+." },
+      { name: "Descarga y copia el módulo", text: "En el dashboard de Sealmetrics, abre Site Config → Integrations y descarga el módulo de Magento. Crea app/code/SealMetrics/Analytics en tu instalación de Magento y copia ahí los archivos del módulo. Necesita Magento 2.4.0+ y PHP 7.4+ u 8.0+." },
       { name: "Actívalo", text: "Ejecuta bin/magento module:enable SealMetrics_Analytics, después bin/magento setup:upgrade y bin/magento cache:clean. Comprueba con bin/magento module:status que el módulo está activo." },
       { name: "Configúralo en el panel", text: "Ve a Tiendas → Configuración → Sealmetrics → Analytics, activa el módulo, introduce tu Account ID y elige qué eventos medir. Si quieres, define un dominio de píxel propio; guarda y vacía la caché. Configúralo por vista de tienda si lo necesitas." },
       { name: "Prueba el funnel y una compra", text: "Abre un producto, añádelo al carrito, empieza el checkout y comprueba que llegan los eventos. Haz un pedido de prueba y confirma que la compra aparece cuando carga la página de pedido completado." },
@@ -380,7 +380,7 @@ export const magentoEs: ProblemLandingContent = {
   faqTag: "Preguntas frecuentes sobre Magento",
   faqTitle: <>Antes de instalar<br /><em>el módulo.</em></>,
   faq: [
-    { question: "¿Cómo instalo Sealmetrics en Magento 2?", answer: "Descarga el módulo de Magento desde el dashboard de Sealmetrics en Settings → Integrations, cópialo en app/code/SealMetrics/Analytics, ejecuta bin/magento module:enable SealMetrics_Analytics, setup:upgrade y cache:clean, e introduce tu Account ID en Tiendas → Configuración → Sealmetrics → Analytics. Necesita Magento 2.4.0+ y PHP 7.4+ u 8.0+." },
+    { question: "¿Cómo instalo Sealmetrics en Magento 2?", answer: "Descarga el módulo de Magento desde el dashboard de Sealmetrics en Site Config → Integrations, cópialo en app/code/SealMetrics/Analytics, ejecuta bin/magento module:enable SealMetrics_Analytics, setup:upgrade y cache:clean, e introduce tu Account ID en Tiendas → Configuración → Sealmetrics → Analytics. Necesita Magento 2.4.0+ y PHP 7.4+ u 8.0+." },
     { question: "¿El módulo de Sealmetrics funciona con Adobe Commerce?", answer: "El módulo está documentado para Magento 2.4+, Adobe Commerce incluido. Se instala como un módulo estándar en app/code y se configura en el panel de Magento, así que revísalo con tu proceso habitual de despliegue para tu tipo de alojamiento." },
     { question: "¿Admite varias vistas de tienda y monedas?", answer: "Sí. El módulo funciona con varias vistas de tienda, se puede configurar por tienda si hace falta y respeta la moneda de cada una. Compara cada vista de tienda con sus propios pedidos, en la misma zona horaria y moneda." },
     { question: "¿Mide los productos configurables?", answer: "Sí. Las opciones elegidas en un producto configurable, como la talla o el color, se recogen con el añadido al carrito y con los artículos de la compra, junto con el nombre, el SKU, el precio, la categoría y la marca del producto." },

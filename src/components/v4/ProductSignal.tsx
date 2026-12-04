@@ -48,7 +48,7 @@ const copy = {
     boardLayers: [
       ["01 / Capture", "Eligible aggregate events", "Observed"],
       ["02 / Attribute", "Revenue under a declared model", "Reconciled"],
-      ["03 / Understand", "Nine reports + LENS AI", "Grounded"],
+      ["03 / Understand", "Nine reports + MCP", "Grounded"],
       ["04 / Activate", "API · MCP · BigQuery", "Portable"],
     ],
     boardFoot: "One evidence chain · from event to decision",
@@ -86,7 +86,7 @@ const copy = {
     layers: [
       ["01", "Capture", "Cookieless aggregate measurement", "Observe eligible events without analytics cookies, persistent visitor IDs or stored fingerprints."],
       ["02", "Attribute", "Revenue under a declared model", "Connect recorded outcomes to channel, campaign and creative using last-click on data without consent gaps."],
-      ["03", "Understand", "Reports plus LENS AI", "Inspect nine reporting surfaces or ask defined metrics a plain-language question."],
+      ["03", "Understand", "Reports plus your AI assistant", "Inspect nine reports, or ask your own AI assistant a plain-language question through the read-only MCP server."],
       ["04", "Activate", "API, MCP and BigQuery", "Move the same evidence into your warehouse, BI layer and supervised AI workflows."],
     ],
     featureTag: "The product, for real",
@@ -96,16 +96,16 @@ const copy = {
     attributionTitle: "Revenue attribution that names its assumptions.",
     attributionBody:
       "Channel, campaign, ad set and creative totals use last-click on observed aggregate events. No per-user profile is needed to rank recorded outcomes.",
-    lensTitle: "LENS answers against defined metrics.",
+    lensTitle: "Your AI assistant answers against defined metrics.",
     lensBody:
-      "Ask why revenue moved, which products leak value or what changed yesterday. Inspect the metric and source before the answer changes spend.",
+      "Connect Claude, ChatGPT or another MCP client to the read-only MCP server and ask why revenue moved or which products leak value. Inspect the metric and source before the answer changes spend.",
     apiTitle: "Your data leaves through documented doors.",
     apiBody:
-      "Use the REST API, native BigQuery export, webhooks or the MCP server. LENS can run with your own model key; managed Private AI is available by plan.",
+      "Use the REST API, the native BigQuery export or the read-only MCP server. Each one reads the same metric definitions as the reports.",
     reportsTag: "Nine core reports",
     reportsTitle: <>Every report uses<br /><em>the same inputs.</em></>,
     reportsBody:
-      "Sources, pages, funnels and revenue do not live in separate products. LENS sits above these reporting surfaces as an assistant, not as an invented tenth source of truth.",
+      "Sources, pages, funnels and revenue do not live in separate products. The API, the BigQuery export and the MCP server read these same reports, not an invented tenth source of truth.",
     proofTag: "Published customer evidence",
     proofTitle: <>The product has to survive<br /><em>a real comparison.</em></>,
     proofBody:
@@ -153,7 +153,7 @@ const copy = {
     boardLayers: [
       ["01 / Captura", "Eventos agregados elegibles", "Observado"],
       ["02 / Atribuye", "Ingresos bajo un modelo declarado", "Conciliado"],
-      ["03 / Entiende", "Nueve informes + LENS AI", "Anclado"],
+      ["03 / Entiende", "Nueve informes + MCP", "Anclado"],
       ["04 / Activa", "API · MCP · BigQuery", "Portable"],
     ],
     boardFoot: "Una cadena de evidencia · del evento a la decisión",
@@ -188,7 +188,7 @@ const copy = {
     layers: [
       ["01", "Captura", "Medición agregada sin cookies", "Observa eventos elegibles sin cookies analíticas, identificadores persistentes ni huellas guardadas."],
       ["02", "Atribuye", "Ingresos bajo un modelo declarado", "Conecta resultados registrados con canal, campaña y creatividad mediante last-click sobre datos sin huecos de consentimiento."],
-      ["03", "Entiende", "Informes y LENS AI", "Revisa nueve superficies de reporting o pregunta a métricas definidas en lenguaje natural."],
+      ["03", "Entiende", "Informes y tu asistente de IA", "Revisa nueve informes o pregunta en lenguaje natural a tu propio asistente de IA a través del servidor MCP de solo lectura."],
       ["04", "Activa", "API, MCP y BigQuery", "Lleva la misma evidencia a tu warehouse, BI y flujos de IA supervisados."],
     ],
     featureTag: "El producto, de verdad",
@@ -198,16 +198,16 @@ const copy = {
     attributionTitle: "Atribución de ingresos que declara sus supuestos.",
     attributionBody:
       "Los totales por canal, campaña, ad set y creatividad usan last-click sobre eventos agregados observados. No hace falta un perfil individual para ordenar resultados registrados.",
-    lensTitle: "LENS responde contra métricas definidas.",
+    lensTitle: "Tu asistente de IA responde contra métricas definidas.",
     lensBody:
-      "Pregunta por qué se movieron los ingresos, qué productos pierden valor o qué cambió ayer. Revisa la métrica y la fuente antes de que la respuesta mueva inversión.",
+      "Conecta Claude, ChatGPT u otro cliente MCP al servidor MCP de solo lectura y pregunta por qué se movieron los ingresos o qué productos pierden valor. Revisa la métrica y la fuente antes de que la respuesta mueva inversión.",
     apiTitle: "Tus datos salen por puertas documentadas.",
     apiBody:
-      "Usa la API REST, export nativo a BigQuery, webhooks o el servidor MCP. LENS puede funcionar con tu propia clave de modelo; Private AI gestionada está disponible según plan.",
+      "Usa la API REST, el export nativo a BigQuery o el servidor MCP de solo lectura. Todos leen las mismas definiciones de métrica que los informes.",
     reportsTag: "Nueve informes core",
     reportsTitle: <>Cada informe utiliza<br /><em>los mismos inputs.</em></>,
     reportsBody:
-      "Fuentes, páginas, embudos e ingresos no viven en productos separados. LENS se sitúa sobre esas superficies como asistente, no como una décima fuente de verdad inventada.",
+      "Fuentes, páginas, embudos e ingresos no viven en productos separados. La API, el export a BigQuery y el servidor MCP leen esos mismos informes, no una décima fuente de verdad inventada.",
     proofTag: "Evidencia publicada por clientes",
     proofTitle: <>El producto debe superar<br /><em>una comparación real.</em></>,
     proofBody:
@@ -350,7 +350,7 @@ export function ProductSignal({ locale }: { locale: Locale }) {
 
         <div className="sig-product-feature-grid">
           <article className="sig-product-feature-card sig-product-lens-card">
-            <div className="sig-product-module-top"><span>02 / LENS AI</span><span>DEFINED METRICS</span></div>
+            <div className="sig-product-module-top"><span>02 / MCP · AI</span><span>DEFINED METRICS</span></div>
             <h3>{t.lensTitle}</h3><p>{t.lensBody}</p>
             <div className="sig-product-question"><span>GROWTH</span><b>{locale === "es" ? "¿Qué productos pierden ingresos?" : "Which products are leaking revenue?"}</b><p>{locale === "es" ? "El 77% de los carritos de e-bike premium no convierte. Revisa financiación en producto." : "77% of premium e-bike carts do not convert. Review product-level financing."}</p></div>
             <div className="sig-product-question"><span>COST</span><b>{locale === "es" ? "¿Dónde se quema presupuesto?" : "Where is budget being burned?"}</b><p>{locale === "es" ? "DemandGen: 9.230 clics, 2 ventas. Contrasta el gasto con PMax_Catalog." : "DemandGen: 9,230 clicks, 2 sales. Compare the spend with PMax_Catalog."}</p></div>

@@ -37,7 +37,7 @@ Most endpoints take the target organization as an `org_id` query parameter (GET/
 
 Public — no authentication. Lists the available pricing plans.
 
-**Response** (array of plans; prices are in **cents**):
+**Response** (array of plans; prices are in **cents**; `-1` in `seats` and `accounts` means unlimited — every plan has unlimited users and websites):
 
 ```json
 [
@@ -47,8 +47,8 @@ Public — no authentication. Lists the available pricing plans.
     "description": "For growing businesses",
     "price_monthly": 59900,
     "price_yearly": 598800,
-    "seats": 5,
-    "accounts": 10,
+    "seats": -1,
+    "accounts": -1,
     "data_retention_days": 730,
     "api_requests_per_minute": 240,
     "features": ["Consentless analytics", "Unlimited reports"],
@@ -60,8 +60,8 @@ Public — no authentication. Lists the available pricing plans.
     "description": "For scaling teams",
     "price_monthly": 107900,
     "price_yearly": 1078800,
-    "seats": 15,
-    "accounts": 30,
+    "seats": -1,
+    "accounts": -1,
     "data_retention_days": 730,
     "api_requests_per_minute": 480,
     "features": ["Consentless analytics", "Unlimited reports"],

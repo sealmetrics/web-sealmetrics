@@ -50,8 +50,8 @@ Sealmetrics uses a **fixed-price billing model** with no surprise overage charge
 
 - **Your price is fixed** — you always pay the same amount per month
 - **Tracking never stops** — if you exceed your limit, data collection continues uninterrupted
-- **Free overage month** — one month per year of exceeding your limit is absorbed at no extra cost
-- **Annual protection** — Growth and Scale annual plans absorb mid-year overages until renewal
+- **Free overage month** — one month per calendar year of exceeding your limit is absorbed at no extra cost
+- **No mid-year invoice on annual plans** — if an annual Growth plan moves to Scale, the Scale price is charged from the renewal
 
 ### Auto-Upgrade Policy
 
@@ -59,17 +59,17 @@ If you **exceed your event limit (over 100%) for two consecutive months** that a
 
 | Current Plan | Behavior when over limit for 2 consecutive months |
 |--------------|----------------------------------------------------|
-| Growth (5M) | Automatically upgraded to Scale (15M) |
+| Growth (5M) | Automatically upgraded to Scale (15M), monthly or annual. No proration: the Scale price applies from your next invoice, which on an annual plan is the renewal |
 | Scale (15M) | **Not** auto-upgraded — you receive an email to discuss an Enterprise plan |
 
-A single month over your limit triggers a warning email (or uses your free overage month for the year), not an upgrade. Auto-upgrade only applies to Stripe-billed accounts; if you subscribed through the Shopify App Store, you'll receive an email to upgrade manually from your Shopify Admin instead (see [Billing channels](#billing-channels)).
+A single month over your limit triggers a warning email (or uses your free overage month for the year), not an upgrade. Auto-upgrade only applies to Stripe-billed accounts; if you subscribed through the Shopify App Store, you'll receive an email to approve Scale from your Shopify Admin instead (see [Billing channels](#billing-channels)).
 
 ## Billing channels
 
 Sealmetrics can be billed through one of two channels (never both at once):
 
 - **Stripe** — for accounts that sign up directly on sealmetrics.com. Prices are in EUR. This is the only channel where the auto-upgrade described above applies.
-- **Shopify App Store** — for merchants who installed Sealmetrics from Shopify. Billing is managed from your **Shopify Admin** and prices are shown in USD. Sealmetrics cannot upgrade your plan automatically here; if you stay over your limit, you'll receive an email asking you to approve the new plan in Shopify Admin.
+- **Shopify App Store** — for merchants who installed Sealmetrics from Shopify. Billing is managed from your **Shopify Admin** and charged in USD (Growth $599/month or $5,988/year, Scale $1,079/month or $10,788/year). Sealmetrics cannot upgrade your plan automatically here: after two consecutive non-forgiven months over the Growth limit, you'll receive an email asking you to approve Scale in Shopify Admin, and the dashboard and API stay blocked until you do.
 
 Accounts on the **free tier** (the first 1M events, in total over the life of the account) are not subject to the monthly limits or the auto-upgrade above. Once that million is used, measurement pauses until you choose a plan, and nothing is charged automatically — see the [Billing FAQ](/docs/billing/faq/#is-there-a-free-tier).
 
@@ -77,7 +77,7 @@ Accounts on the **free tier** (the first 1M events, in total over the life of th
 
 ### Dashboard View
 
-1. Go to **Settings > Billing**
+1. Go to **Organization → Billing**
 2. View the **Event Usage** card showing current period usage
 3. See the breakdown of human events
 
@@ -125,7 +125,7 @@ If you're approaching limits, consider:
 
 Identify high-usage websites:
 
-1. Go to **Settings > Billing**
+1. Go to **Organization → Billing**
 2. View the **Event Usage** card
 3. Consider if all websites need full tracking
 

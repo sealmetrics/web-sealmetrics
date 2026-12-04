@@ -24,7 +24,7 @@ Add the tracker script tag with your Site ID to your website's `<head>`, then ca
 
 | Requirement | Where to Find It |
 |-------------|------------------|
-| Sealmetrics Site ID | Organization → Sites → [your site] → General tab |
+| Sealmetrics Site ID (also called Account ID) | **Site Config → Settings → General** tab, or **Organization → Sites → Configure** |
 | Access to your website's HTML | Theme editor, CMS, or code repository |
 | 15 minutes | That's all it takes! |
 
@@ -239,17 +239,7 @@ The most common pattern is tracking on your order confirmation page.
 
 **Shopify:**
 
-In **Settings → Checkout → Additional scripts**:
-
-```html
-<script>
-  window.addEventListener('load', function() {
-    sealmetrics.conv('purchase', {{ checkout.total_price | money_without_currency | remove: ',' }}, {
-      currency: '{{ checkout.currency }}'
-    });
-  });
-</script>
-```
+No code. The Sealmetrics app records purchases server-side from Shopify's `orders/create` webhook, so do not add a purchase snippet to the checkout or to Additional Scripts — it would count each order twice. See [Shopify](/docs/integrations/ecommerce/shopify/).
 
 ### 4.4 Common Conversion Types
 
@@ -260,7 +250,8 @@ In **Settings → Checkout → Additional scripts**:
 | `signup` | `0` | Account created |
 | `subscription` | Monthly price | SaaS subscription started |
 | `booking` | Booking value | Reservation confirmed |
-| `download` | `0` | Lead magnet downloaded |
+
+A file download is usually an engagement step, not a conversion: track it with `sealmetrics.micro('file_download', { file_name: '…' })`. If a gated download is your lead, send it as `lead`.
 
 ### 4.5 Prevent Duplicate Conversions
 

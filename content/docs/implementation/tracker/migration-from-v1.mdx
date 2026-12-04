@@ -84,9 +84,9 @@ sm('event', 'purchase', { amount: 99.99, properties: { currency: 'EUR' } });
 sealmetrics.conv('purchase', 99.99, { currency: 'EUR' });
 ```
 
-:::note[Do not send `order_id` by default]
+:::note[Do not send `order_id` or `transaction_id`]
 
-Sealmetrics's privacy-first model recommends **not** sending the store's internal order identifier as a conversion property. It's an internal ID that provides no analytical value in aggregate reports and would enrich the hit with a per-transaction identifier — send only aggregation-friendly attributes (currency, coupon code, item category, etc.) instead.
+Do not send the store's order identifier (`order_id`, `transaction_id`, invoice number) as a conversion property. It provides no analytical value in aggregate reports and would attach a per-transaction identifier to the hit. Send only aggregation-friendly attributes (currency, coupon code, item category, etc.). The official integrations follow the same rule: the GTM template does not forward `transaction_id`, and the Shopify app does not store the order ID.
 
 :::
 
@@ -155,15 +155,13 @@ Explicit UTM parameters in the URL always take precedence over the source/medium
 sm('event', 'purchase', {...});
 ```
 
-**v2 (all three are equivalent):**
+**v2:**
 
 ```javascript
 sealmetrics.conv('purchase', 99.99);
-sm.conv('purchase', 99.99);
-_sm.conv('purchase', 99.99);
 ```
 
-The `sm` variable still works but now refers to the same function as `sealmetrics`.
+Use `sealmetrics`, the canonical global. The v2 tracker also sets `window.sm` and `window._sm` as aliases, but only when those names are free: while the v1 tracker is still on the page, `window.sm` is the v1 tracker, so `sm.conv()` would not reach v2. Once v1 is removed, `sm` and `_sm` point to the same function as `sealmetrics`; new code should still use `sealmetrics`.
 
 ## Migration Steps
 
@@ -352,7 +350,7 @@ After migration:
 3. Navigate your site and perform actions
 4. Verify POST requests to `/event` return 204
 
-Check the Sealmetrics dashboard after 5 minutes to confirm data is flowing.
+Then check the **Last hit** timestamp on the **Overview** report: it updates within about a minute of a tracked visit. If you have just created the site or added the domain, allow up to 5 minutes for the change to reach the collection servers first.
 
 ## Rollback
 

@@ -111,13 +111,12 @@ With the standard tracker, screen resolution and browser languages are read only
 
 ### 8. Geographic Data
 - **Country — primary source: browser timezone.** Every visit's country comes from [`Intl.DateTimeFormat().resolvedOptions().timeZone`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/resolvedOptions), mapped to the country most represented by that [IANA zone](https://www.iana.org/time-zones). No IP lookup involved.
-- GeoIP country — **not collected**. No IP-based country lookup runs on any account.
+- GeoIP country — **not collected**. No IP-based country lookup runs on any account: the optional automated-traffic detection that the DPA describes as Purpose C, the only feature that could add one, is not enabled on any account.
 - Region / City — **not collected**.
 
 ### 9. Business Intelligence Metrics
 - Conversion rate  
 - Average order value  
-- ROAS  
 - Funnel performance  
 
 ---
@@ -205,7 +204,7 @@ Web analytics that answers business questions does not require identifying anyon
 
 - every hit, with no loss from consent rejection
 - channel and campaign attribution
-- conversions, revenue and ROAS
+- conversions and revenue
 - aggregate engagement and funnel performance
 
 What it does not report is anything tied to an individual — that is the deliberate trade-off that removes the consent requirement.

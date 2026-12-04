@@ -10,7 +10,7 @@ Two analytics tools measuring the same site **never report identical numbers** �
 
 ## 1. Entrances are not GA4 sessions
 
-Sealmetrics' primary traffic metric is the **Entrance**: it counts a new entrance when a visitor arrives with an empty referrer or from a different domain than yours. There is no session timeout, no session re-opening after 30 minutes of inactivity, and no session splitting at midnight — because all of those require persistent identifiers Sealmetrics deliberately does not use.
+Sealmetrics' primary traffic metric is the **Entrance**: it counts a new entrance when a visitor arrives with an empty referrer or from a different domain than yours. Hits are grouped into a visit by a cookieless session identifier with a 2-hour inactivity window (GA4 uses 30 minutes by default). The identifier rotates once a day, at 04:00 in the site's timezone, and nothing links one day to the next, so there are no unique visitors and no cross-day user counts — those require persistent identifiers Sealmetrics deliberately does not use.
 
 GA4's *session* is a different construct (timeout-based, identifier-based), so comparing Entrances to Sessions is comparing two different definitions — a stable percentage difference between them is expected and not a bug.
 

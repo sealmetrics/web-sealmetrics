@@ -4,6 +4,12 @@ description: "Write better LENS AI questions: be specific about time ranges, met
 heading: "Best Practices for LENS AI"
 ---
 
+:::caution[LENS is deprecated]
+
+LENS is deprecated and will be removed from Sealmetrics. This page describes LENS while it is still in the dashboard; anything described here as planned or on the roadmap will not ship. To ask an AI assistant about your data, connect it to the read-only [MCP server](/docs/integrations/mcp-server/).
+
+:::
+
 Follow these best practices to get more accurate results from LENS AI.
 
 ## Writing Better Questions
@@ -64,7 +70,7 @@ Examples:
 "Compare [metric] for [segment A] vs [segment B] during [time period]"
 
 Examples:
-• "Compare conversion rate for new vs returning visitors during January"
+• "Compare conversion rate for mobile vs desktop during January"
 • "Compare revenue from Google vs Facebook campaigns last month"
 • "Compare mobile vs desktop bounce rate this week"
 ```
@@ -117,14 +123,16 @@ LENS: [Investigates organic specifically]
 ```
 You: Which campaigns should I scale based on last month's performance?
 
-LENS: Based on ROAS and volume, I recommend:
+LENS: Based on revenue and conversion rate, I recommend:
 
-1. Scale: "Winter Sale - Retargeting" (ROAS 4.2, €12k spend)
-2. Scale: "Brand Search" (ROAS 6.8, €5k spend)
-3. Test increase: "Lookalike Audiences" (ROAS 2.8, €3k spend)
+1. Scale: "Winter Sale - Retargeting" (€48k revenue, 3.9% conv. rate)
+2. Scale: "Brand Search" (€34k revenue, 5.1% conv. rate)
+3. Test increase: "Lookalike Audiences" (€8k revenue, 2.2% conv. rate)
 
-Campaigns to reduce:
-• "Cold Audiences - Interest" (ROAS 0.8)
+Campaigns to review:
+• "Cold Audiences - Interest" (€1k revenue, 0.4% conv. rate)
+
+Sealmetrics has no ad-spend data: check these against the spend in your ad platform before moving budget.
 ```
 
 ### Request Specific Formats
@@ -215,7 +223,7 @@ LENS does not store saved questions for you, but you can keep your most useful p
 
 ```
 1. "Summary of traffic, conversions, revenue for last week vs previous week"
-2. "Top 5 performing and bottom 5 performing campaigns by ROAS"
+2. "Top 5 performing and bottom 5 performing campaigns by revenue"
 3. "Any anomalies or issues I should know about?"
 ```
 

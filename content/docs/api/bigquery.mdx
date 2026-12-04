@@ -399,7 +399,7 @@ Returns detailed information for a single sync operation, including per-table re
 
 ## Schema Information
 
-Sealmetrics is a **cookieless, aggregated** analytics platform. The BigQuery export is a **star schema** of pre-aggregated daily (and optionally hourly) facts — there is **no session-, visitor-, or event-level data**. Every fact table is aggregated by `date` and a set of dimensions (UTM, geo, device, channel).
+Sealmetrics is a **cookieless, aggregated** analytics platform. The BigQuery export is a **star schema**. Traffic, page and landing-page facts are pre-aggregated by `date` (and optionally by hour) and a set of dimensions (UTM, geo, device, channel); conversions and microconversions are exported **one row per event**. There is **no pageview-, session- or visitor-level data**.
 
 The tables created depend on the integration's `data_types`:
 
@@ -409,7 +409,7 @@ The tables created depend on the integration's `data_types`:
 | `fact_traffic_hourly` | `traffic_hourly` | Hourly traffic for intraday analysis (opt-in, 90-day TTL) |
 | `fact_pages` | `pages` | Page performance metrics |
 | `fact_landing_pages` | `landing_pages` | Landing page performance with attribution |
-| `fact_conversions` | `conversions` | Conversion events with full attribution (aggregated by day + dimensions) |
+| `fact_conversions` | `conversions` | Conversion events with full attribution, one row per conversion |
 | `fact_microconversions` | `microconversions` | Microconversion events (form fills, clicks, etc.) |
 | `dim_accounts` | `accounts` | Account metadata for context and JOINs (synced from PostgreSQL) |
 | `dim_countries` | — | ISO 3166-1 country code lookup table (always created, static data) |
@@ -528,7 +528,7 @@ Aggregated traffic. `fact_traffic_hourly` adds an `hour` (0-23) column and omits
 
 #### `fact_conversions`
 
-Conversion events aggregated by day and attribution dimensions.
+Conversion events, one row per conversion, with attribution dimensions (`count` is always 1).
 
 | Field | Type | Description |
 |-------|------|-------------|

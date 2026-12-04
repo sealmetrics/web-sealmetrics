@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 };
 
 const platforms = [
-  { name: "Shopify", time: "5 min", desc: "App Pixel más app embed del tema, en cualquier plan de Shopify. Compras confirmadas en servidor por webhook.", href: "/es/platforms/shopify" },
+  { name: "Shopify", time: "5 min", desc: "App de la Shopify App Store: un Web Pixel sin código en el tema. Compras confirmadas en servidor por webhook.", href: "/es/platforms/shopify" },
   { name: "Magento", time: "15 min", desc: "Módulo para Magento 2.4+ instalado en app/code, Adobe Commerce incluido. Todo el funnel por vista de tienda y moneda.", href: "/es/platforms/magento" },
   { name: "WooCommerce", time: "10 min", desc: "Plugin de WooCommerce que se descarga desde tu dashboard. Mide el funnel desde la ficha de producto hasta la compra, sin cookies.", href: "/es/platforms/woocommerce" },
   { name: "PrestaShop", time: "15 min", desc: "Módulo para PrestaShop 1.7+ y 8.x, que se sube en el Gestor de módulos. Eventos de producto, carrito, checkout y compra, con combinaciones.", href: "/es/platforms/prestashop" },

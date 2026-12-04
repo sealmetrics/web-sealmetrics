@@ -41,7 +41,7 @@ Every v1 endpoint and its current replacement. All require code changes:
 | `GET /api/report/pages` | `GET /api/v1/stats/pages` (paginated 1–1,000), plus `GET /api/v1/stats/pages/top` (ranking) and `GET /api/v1/stats/pages/content-groups` | v1 was traffic-only. Three views now: full list, top-N, and grouped by content group. |
 | `GET /api/report/conversions` | `GET /api/v1/stats/conversions` (aggregated) **+ new** `GET /api/v1/stats/conversions/raw` (event-level, ≤31 days, 10,000 rows/page) | Raw is the biggest analytics upgrade: one row per conversion with timestamp, UTMs, country, device, channel group and custom `properties`. |
 | `GET /api/report/microconversions` | `GET /api/v1/stats/microconversions` (+ detail `/microconversions/{type}`) **+ new** `GET /api/v1/stats/microconversions/raw` + `GET /api/v1/stats/microconversions-types` | Same aggregated + raw pattern. `microconversions-types` replaces the implicit filter. |
-| `GET /api/report/roas-evolution?time_unit=daily` | **No dedicated endpoint.** Reproduce with `POST /api/v1/stats/query` requesting dimensions `date` + `utm_source`/`campaign` and metrics `revenue`, `cost`, `roas` with `time_unit=daily\|weekly\|monthly` | Most disruptive change. Consumers plotting ROAS curves must rewrite as a multi-dim query. |
+| `GET /api/report/roas-evolution?time_unit=daily` | **Removed.** v2 does not import ad costs and has no ROAS metric. Request revenue with `POST /api/v1/stats/query` (dimensions `date` + `utm_source`/`campaign`, metric `revenue`, `time_unit=daily\|weekly\|monthly`) and divide by the spend from your ad platform. | Most disruptive change. Consumers plotting ROAS curves must bring their own spend data. |
 | `GET /api/report/funnel?exclude_countries=pt,es` | `GET /api/v1/stats/funnel` (predefined UTM funnel) **and new** `POST /api/v1/stats/funnel` (custom funnel with 2–10 steps: page paths, microconversion types, or conversion types) | The new `POST` is far more powerful. `exclude_countries` becomes the standard filter `filters=country:not_in:pt,es`. |
 | `POST /api/auth/v1.0/set-click` (offline ingestion, `offline-leads` scope) | **No public REST equivalent.** Event ingestion (offline and online) now goes through the tracking pixel (`GET /api/v1/sites/{site_id}/pixel` to fetch the snippet) or dedicated pipelines. | **Blocking** for clients pushing offline conversions via API. Open a ticket with product before deprecating; see [Tracker installation](/docs/implementation/tracker/installation/). |
 
@@ -119,7 +119,7 @@ Endpoints without any v1 equivalent — the upside of switching:
 3. **Replace pagination**: `skip` / `limit` → `page` / `page_size` (per-endpoint max varies).
 4. **Replace date filters**: `date_range=YYYYMMDD,YYYYMMDD` → `date_from` + `date_to` in ISO (`YYYY-MM-DD`). Aliases (`this_month`, `7d`, …) still work.
 5. **Rewrite `acquisition?report_type=X`** → dedicated endpoint per dimension, or `/stats/query`.
-6. **Rewrite `roas-evolution`** → `/stats/query` with `time_unit` + `revenue`/`cost`/`roas` metrics.
+6. **Rewrite `roas-evolution`** → `/stats/query` with `time_unit` + `revenue`, then divide by your ad-platform spend (v2 has no `cost` or `roas` metric).
 7. **Consolidate multiple reports** → a single `POST /batch`.
 8. **Adopt `*/raw` endpoints** for event-level analytics (retire in-house CSV exports).
 9. **Blocker to raise with product**: if you use `set-click` for offline ingestion, open a ticket before shutting down v1 — there is no public REST equivalent today.

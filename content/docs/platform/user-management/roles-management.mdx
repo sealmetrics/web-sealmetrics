@@ -7,9 +7,9 @@ description: Understand the role system in Sealmetrics — organization roles, s
 Sealmetrics uses a two-tier role system to give you fine-grained control over who can access what:
 
 1. **Organization roles** (Owner, Admin, Member) determine what a user can do across the organization — manage members, billing, settings, and which sites they can see.
-2. **Site access roles** (Editor, Viewer) determine the access level a Member is granted when they are added to a specific site.
+2. **Site access roles** (Editor, Viewer) are recorded when a Member is added to a specific site.
 
-The user's effective management permissions are driven by their **organization role**. Site access roles control whether a Member has edit or view-only access to the sites assigned to them.
+What a user can do is decided by their **organization role**. Today the site access role does not change it: a Member is view-only on the sites assigned to them, whether the site role is Editor or Viewer. Only Owners and Admins can edit a site.
 
 ---
 
@@ -58,10 +58,10 @@ Members have restricted access. They can only see the specific sites that an Own
 
 When an Owner or Admin grants a Member access to a site, they assign a **site access role**:
 
-| Role | Access |
+| Role | Access today |
 |------|--------|
-| **Editor** | View reports and modify the site's configuration and settings |
-| **Viewer** | Read-only access to reports and analytics |
+| **Editor** | View reports on the assigned site. Editing the site's configuration still requires the Owner or Admin role |
+| **Viewer** | View reports on the assigned site |
 
 Site access itself is granted from **Organization → Members**: click the site access (globe) button next to a member and toggle the sites they should see. Choosing between the Editor and Viewer levels is currently done through the [Site Users API](/docs/api/sites/#site-user-endpoints), not from a dashboard screen.
 
@@ -81,7 +81,7 @@ A user's effective permissions are the combination of their organization role an
 |----------|-------------|------------------|
 | **Owner** | All sites | Full access to everything — all sites, billing, members, org settings, LLM providers |
 | **Admin** | All sites | All sites, member management, integrations, pixels, properties, API tokens — no billing, no org/site deletion, no LLM providers |
-| **Member** | **Editor** | Only assigned sites; can view reports and edit configuration on those sites |
+| **Member** | **Editor** | Only assigned sites; read-only access (the Editor level does not grant edit rights today) |
 | **Member** | **Viewer** | Only assigned sites; read-only access |
 
 :::tip
@@ -98,13 +98,13 @@ Owners and Admins do not need individual site assignments — they see every sit
 |----------|---------------------|-------------|
 | Business owner or account manager | Owner | -- (all sites) |
 | Team lead managing the analytics setup | Admin | -- (all sites) |
-| Marketing analyst on your team | Member | Editor |
+| Marketing analyst on your team | Member | Viewer |
 | External client reviewing reports | Member | Viewer |
-| Agency partner managing tracking | Member | Editor |
+| Agency partner managing tracking | Admin | -- (all sites) |
 
 :::info[Best Practice]
 
-Keep the number of Owners to a minimum. Most team members work well as Admins, or as Members with the appropriate site access.
+Keep the number of Owners to a minimum. Anyone who needs to change a site's configuration (domains, channels, pixel, IP exclusions) needs the Admin role; everyone who only reads reports works well as a Member.
 
 :::
 

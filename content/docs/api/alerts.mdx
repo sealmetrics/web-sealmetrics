@@ -1,14 +1,20 @@
 ---
 title: Alerts
-description: Create alert rules for traffic anomaly detection with email, Slack, or webhook notifications, plus alert history and statistics
+description: "Alert rule endpoints (email, Slack, webhook). Not active: rules can be stored, but nothing evaluates them yet, so no alert is sent automatically."
 heading: "Alerts API"
 ---
 
 Create alert rules to get notified when traffic anomalies occur.
 
+:::caution[Alerts are not active]
+
+The `/alerts` endpoints store rules, history and statistics, but no scheduled job evaluates the rules today, so **no alert is triggered or sent automatically** — by email, Slack or webhook. There is no dashboard screen for alerts either. Do not rely on these endpoints for monitoring.
+
+:::
+
 <QuickAnswer>
 
-The `/alerts` endpoints create rules that detect traffic anomalies and notify by email, Slack or webhook, and expose alert history and statistics. Reads need the `read` scope; creating or changing rules needs a user session with `write`, because API keys are read-only.
+The `/alerts` endpoints store rules meant to detect traffic anomalies and notify by email, Slack or webhook, and expose alert history and statistics. Rules are not evaluated today, so no alert is sent automatically. Reads need the `read` scope; creating or changing rules needs a user session with `write`, because API keys cannot hold the `write` scope.
 
 </QuickAnswer>
 
@@ -26,7 +32,7 @@ The Alerts API allows you to:
 
 Read endpoints (`GET /alerts/rules`, `/alerts/history`, `/alerts/stats`)
 require the `read` scope. Endpoints that create, update, delete, test, or
-acknowledge alerts require the `write` scope. API keys are **read-only**, so
+acknowledge alerts require the `write` scope. API keys cannot hold the `write` scope, so
 those write operations must be performed with a user session that holds the
 `write` scope — an API key alone cannot create or modify alert rules.
 

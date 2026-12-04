@@ -62,8 +62,8 @@ export const productAnswer: Record<Locale, ReactNode> = {
 export const pricingAnswer: Record<Locale, ReactNode> = {
   en: (
     <p>
-      Sealmetrics pricing is a fixed allowance, not a metered event bill. Four
-      plans share one measurement architecture: the price moves with sustained
+      Sealmetrics pricing is a fixed allowance, not a metered event bill. A free
+      start and three paid plans share one measurement architecture: the price moves with sustained
       human-event volume, governance and support, never with access to the
       underlying evidence. The Agentic tier is €0 for up to 1M human events in
       total and takes no card — an MCP-capable assistant can provision it from a
@@ -80,9 +80,9 @@ export const pricingAnswer: Record<Locale, ReactNode> = {
   es: (
     <p>
       El precio de Sealmetrics es una asignación fija, no una factura por
-      evento. Cuatro planes comparten una sola arquitectura de medición: el
+      evento. Un inicio gratis y tres planes de pago comparten una sola arquitectura de medición: el
       precio se mueve con el volumen sostenido de eventos humanos, la gobernanza
-      y el soporte, nunca con el acceso a la evidencia. El plan Agentic cuesta
+      y el soporte, nunca con el acceso a la evidencia. El inicio Agentic cuesta
       €0 hasta 1M de eventos humanos en total y no pide tarjeta — un asistente
       compatible con MCP puede darlo de alta desde el chat. Growth son €499/mes
       facturados anualmente, €599 mensual, para 5M de eventos; Scale son

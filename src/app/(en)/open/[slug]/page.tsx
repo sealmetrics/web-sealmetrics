@@ -1410,7 +1410,7 @@ function ChapterSixBody() {
   const comparison = [
     { req: "Cookie consent banner", ga4: "Required", us: "Not required" },
     { req: "Cookie / localStorage", ga4: "Required", us: "Never set" },
-    { req: "Personal-data DPA", ga4: "Self-service", us: "Signed by default" },
+    { req: "Personal-data DPA", ga4: "Self-service", us: "Included in the Terms" },
     { req: "US transfer SCCs", ga4: "Required", us: "N/A — no visitor-data transfer" },
     { req: "Transfer Impact Assessment", ga4: "Required", us: "N/A — no visitor-data transfer" },
     { req: "ePrivacy Art. 5(3) basis", ga4: "Through consent", us: "By architecture" },
@@ -1666,8 +1666,9 @@ function ChapterSixBody() {
       </div>
 
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
-        Every Scale plan ships with a Data Processing Agreement (DPA),
-        signed before any data flows. We are the data processor; you are the
+        Every plan includes the Data Processing Agreement (DPA): the Terms
+        of Service incorporate it, so it applies from the moment you accept
+        them, before any data flows. We are the data processor; you are the
         controller. The DPA covers scope of processing, the lawful basis
         (legitimate interest, where applicable), categories of data, the
         sub-processor list (zero outside the EEA on visitor data), technical and
@@ -1675,7 +1676,7 @@ function ChapterSixBody() {
         notification timelines.
       </p>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
-        Alongside, we ship a Third-Party Security Review (TPSR) package —
+        Alongside, we ship a Transfer, Privacy and Security Review (TPSR) package —
         the document set procurement and security teams typically request.
         It is bundled, not bespoke per customer:
       </p>
@@ -1684,7 +1685,6 @@ function ChapterSixBody() {
           "Information security policy summary",
           "Technical and organisational measures (TOMs)",
           "Sub-processor list, with separate disclosure for EEA-only processors",
-          "Penetration test report (current cadence: annual)",
           "Incident response plan",
           "Business continuity and disaster recovery summary",
           "Records of Processing Activities (ROPA) excerpt",
@@ -2678,6 +2678,7 @@ function ChapterSevenBody() {
     "Designed for GDPR · DPA signed by default",
     "MCP server + BigQuery export + full API",
     "Unlimited sites and users",
+    "99.9% uptime SLA",
   ];
 
   const neverExtra = [
@@ -2724,7 +2725,7 @@ function ChapterSevenBody() {
       highlights: [
         "Unlimited human events",
         "SSO / SAML + RBAC",
-        "Isolated processing · 99.9% SLA",
+        "Isolated processing",
         "Dedicated account manager",
       ],
       featured: false,
@@ -3058,7 +3059,11 @@ function ChapterSevenBody() {
           },
           {
             name: "Two consecutive overage months → auto-upgrade.",
-            note: "If the underlying volume has changed, the plan should change with it. We do this at the next billing cycle, not retroactively, and we notify you before it happens.",
+            note: "If the underlying volume has changed, the plan should change with it. Growth moves to Scale, on monthly and annual plans alike, and we notify you before it happens. Nothing is charged retroactively and nothing is prorated: the new price applies from the next invoice, which on an annual plan is the renewal.",
+          },
+          {
+            name: "No refunds, no proration.",
+            note: "Amounts paid are not refunded, monthly or annual: a cancelled plan runs to the end of the period already paid. Plan changes are not prorated in either direction, and a subscription can be cancelled but not paused.",
           },
           {
             name: "No usage-based surprises.",

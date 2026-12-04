@@ -9,7 +9,7 @@ import type { ProblemLandingContent } from "./types";
  * - Compatibility: OpenCart 4.x (primary support), OpenCart 3.x (with
  *   modifications), PHP 7.4+
  * - Installation on 4.x: extension package downloaded from the dashboard under
- *   Settings → Integrations; Extensions > Installer, upload sealmetrics.ocmod.zip;
+ *   Site Config → Integrations; Extensions > Installer, upload sealmetrics.ocmod.zip;
  *   Extensions > Extensions > Analytics, install Sealmetrics Analytics; Edit,
  *   Account ID; enable and save
  * - Installation on 3.x: upload the `upload` folder contents to the OpenCart root;
@@ -164,7 +164,7 @@ export const opencartEn: ProblemLandingContent = {
     howToDescription:
       "Five steps to install cookieless analytics on an OpenCart 4.x store, with the OpenCart 3.x route, and check it against OpenCart's own orders.",
     steps: [
-      { name: "Download the extension", text: "In the Sealmetrics dashboard, open Settings → Integrations and download the OpenCart extension package, sealmetrics.ocmod.zip. It needs PHP 7.4 or later." },
+      { name: "Download the extension", text: "In the Sealmetrics dashboard, open Site Config → Integrations and download the OpenCart extension package, sealmetrics.ocmod.zip. It needs PHP 7.4 or later." },
       { name: "Upload it", text: "On OpenCart 4.x, go to Extensions → Installer and upload sealmetrics.ocmod.zip. On OpenCart 3.x, upload the contents of the upload folder to your OpenCart root instead, then go to Extensions → Modifications and click Refresh." },
       { name: "Install and configure it", text: "Go to Extensions → Extensions → Analytics (Extensions → Analytics on 3.x), install Sealmetrics Analytics and open its settings (Edit, on 4.x). Enter your Account ID, choose which of product views, add to cart, checkout and purchases to track, optionally set a custom pixel domain and contact forms as leads, then enable the extension and save." },
       { name: "Test the funnel and a purchase", text: "Open a product, add it to the cart and go to checkout, and check the events arrive. Place a test order and confirm the purchase appears once the order confirmation page loads. If nothing arrives, check the extension is enabled with the right Account ID and clear the OpenCart cache under System → Maintenance." },
@@ -218,7 +218,7 @@ export const opencartEn: ProblemLandingContent = {
   faqTag: "Common OpenCart questions",
   faqTitle: <>Before you install<br /><em>the extension.</em></>,
   faq: [
-    { question: "How do I install Sealmetrics on OpenCart 4?", answer: "Download sealmetrics.ocmod.zip from the Sealmetrics dashboard under Settings → Integrations and upload it in Extensions → Installer. Then go to Extensions → Extensions → Analytics, install Sealmetrics Analytics, click Edit, enter your Account ID, enable the extension and save." },
+    { question: "How do I install Sealmetrics on OpenCart 4?", answer: "Download sealmetrics.ocmod.zip from the Sealmetrics dashboard under Site Config → Integrations and upload it in Extensions → Installer. Then go to Extensions → Extensions → Analytics, install Sealmetrics Analytics, click Edit, enter your Account ID, enable the extension and save." },
     { question: "Does the extension work on OpenCart 3?", answer: "OpenCart 4.x has primary support; OpenCart 3.x is supported with modifications. On 3.x you upload the contents of the upload folder to your OpenCart root, refresh Extensions → Modifications, install Sealmetrics Analytics under Extensions → Analytics, and enter your Account ID. It needs PHP 7.4 or later." },
     { question: "Can I choose which events are tracked?", answer: "Yes. The settings have separate switches for product views, add to cart, checkout and purchases, plus an option to track contact form submissions as lead conversions. Page views are tracked automatically, each with a content group taken from the OpenCart route." },
     { question: "Does it support OpenCart multi-store?", answer: "Yes. In a multi-store installation you configure Sealmetrics separately for each store, with different Account IDs if you need them, and each store is tracked independently." },
@@ -352,7 +352,7 @@ export const opencartEs: ProblemLandingContent = {
     howToDescription:
       "Cinco pasos para instalar analítica sin cookies en una tienda OpenCart 4.x, con la vía para OpenCart 3.x, y contrastarla con los pedidos de la propia OpenCart.",
     steps: [
-      { name: "Descarga la extensión", text: "En el dashboard de Sealmetrics, abre Settings → Integrations y descarga el paquete de la extensión para OpenCart, sealmetrics.ocmod.zip. Necesita PHP 7.4 o posterior." },
+      { name: "Descarga la extensión", text: "En el dashboard de Sealmetrics, abre Site Config → Integrations y descarga el paquete de la extensión para OpenCart, sealmetrics.ocmod.zip. Necesita PHP 7.4 o posterior." },
       { name: "Súbela", text: "En OpenCart 4.x, ve a Extensions → Installer y sube sealmetrics.ocmod.zip. En OpenCart 3.x, sube en su lugar el contenido de la carpeta upload a la raíz de tu OpenCart, ve a Extensions → Modifications y pulsa Refresh." },
       { name: "Instálala y configúrala", text: "Ve a Extensions → Extensions → Analytics (Extensions → Analytics en 3.x), instala Sealmetrics Analytics y abre sus ajustes (Edit, en 4.x). Introduce tu Account ID, elige si quieres medir vistas de producto, añadidos al carrito, checkout y compras, define si quieres un dominio de píxel propio y los formularios de contacto como leads, y activa la extensión y guarda." },
       { name: "Prueba el funnel y una compra", text: "Abre un producto, añádelo al carrito, ve al checkout y comprueba que llegan los eventos. Haz un pedido de prueba y confirma que la compra aparece cuando carga la página de confirmación del pedido. Si no llega nada, comprueba que la extensión está activa con el Account ID correcto y vacía la caché de OpenCart en System → Maintenance." },
@@ -406,7 +406,7 @@ export const opencartEs: ProblemLandingContent = {
   faqTag: "Preguntas frecuentes sobre OpenCart",
   faqTitle: <>Antes de instalar<br /><em>la extensión.</em></>,
   faq: [
-    { question: "¿Cómo instalo Sealmetrics en OpenCart 4?", answer: "Descarga sealmetrics.ocmod.zip desde el dashboard de Sealmetrics en Settings → Integrations y súbelo en Extensions → Installer. Después ve a Extensions → Extensions → Analytics, instala Sealmetrics Analytics, pulsa Edit, introduce tu Account ID, activa la extensión y guarda." },
+    { question: "¿Cómo instalo Sealmetrics en OpenCart 4?", answer: "Descarga sealmetrics.ocmod.zip desde el dashboard de Sealmetrics en Site Config → Integrations y súbelo en Extensions → Installer. Después ve a Extensions → Extensions → Analytics, instala Sealmetrics Analytics, pulsa Edit, introduce tu Account ID, activa la extensión y guarda." },
     { question: "¿La extensión funciona en OpenCart 3?", answer: "OpenCart 4.x tiene soporte principal; OpenCart 3.x está soportado con modificaciones. En 3.x subes el contenido de la carpeta upload a la raíz de tu OpenCart, refrescas Extensions → Modifications, instalas Sealmetrics Analytics en Extensions → Analytics e introduces tu Account ID. Necesita PHP 7.4 o posterior." },
     { question: "¿Puedo elegir qué eventos se miden?", answer: "Sí. Los ajustes tienen interruptores separados para vistas de producto, añadidos al carrito, checkout y compras, y una opción para medir los envíos de formularios de contacto como conversiones de lead. Las páginas vistas se miden automáticamente, cada una con un grupo de contenido tomado de la ruta de OpenCart." },
     { question: "¿Admite el modo multitienda de OpenCart?", answer: "Sí. En una instalación multitienda configuras Sealmetrics por separado para cada tienda, con Account IDs distintos si los necesitas, y cada tienda se mide de forma independiente." },

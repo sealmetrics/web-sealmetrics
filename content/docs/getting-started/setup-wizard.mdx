@@ -7,12 +7,7 @@ The Setup Wizard guides you through installing your tracking pixel and optionall
 
 ## Accessing the Wizard
 
-The wizard opens automatically for new accounts. You can also access it anytime:
-
-1. Go to **Settings**
-2. Click **Setup Wizard**
-
-Or navigate directly to: `my.sealmetrics.com/settings/wizard`
+The wizard opens automatically for new sign-ups. You can open it again at any time at `my.sealmetrics.com/settings/wizard`.
 
 ## Step 1: Install the Tracking Pixel
 
@@ -24,8 +19,8 @@ Choose your platform for tailored instructions:
 |----------|--------------|
 | **HTML** | Add script to `<head>` section |
 | **WordPress** | Use Theme Editor or header plugin |
-| **Shopify** | Edit theme.liquid in Layout folder |
-| **Google Tag Manager** | Create Custom HTML tag |
+| **Shopify** | Install the Sealmetrics app from the Shopify App Store (no theme code) |
+| **Google Tag Manager** | Create a Custom HTML tag with the **Initialization** trigger |
 | **Next.js** | Use `next/script` component |
 | **Webflow** | Add to Project Settings > Custom Code |
 
@@ -65,16 +60,19 @@ Add the script tag before the closing `</head>` tag:
 4. Save changes
 
 #### Shopify
-1. Go to **Online Store > Themes > Actions > Edit code**
-2. Find `theme.liquid` in the Layout folder
-3. Paste the tracking code before `</head>`
-4. Save changes
+Do not paste the tracking code into `theme.liquid`. Install the Sealmetrics app from the Shopify App Store: it activates a Shopify Web Pixel and registers the purchase webhook during the install, with no theme edit. See [Shopify](/docs/integrations/ecommerce/shopify/).
 
 #### Google Tag Manager
 1. Create a new **Custom HTML** tag
 2. Paste the tracking code
-3. Set trigger: **All Pages**
+3. Set the trigger to **Initialization** (event `gtm.init`), not All Pages
 4. Publish the container
+
+:::note
+
+The wizard's in-app tips for Shopify (`theme.liquid`) and Google Tag Manager (All Pages) predate the Shopify app and the Initialization trigger. Follow the instructions on this page.
+
+:::
 
 #### Next.js
 Use the `next/script` component:
@@ -143,7 +141,7 @@ Configure tracking for important actions on your website. This step is optional 
 |------|------|-------------|
 | **Purchase** | `sealmetrics.conv('purchase', orderValue)` | Track completed purchases with order value |
 | **Add to Cart** | `sealmetrics.micro('add_to_cart')` | Track products added to cart |
-| **Checkout Started** | `sealmetrics.micro('checkout_start')` | Track checkout initiation |
+| **Checkout Started** | `sealmetrics.micro('begin_checkout')` | Track checkout initiation |
 | **Checkout Completed** | `sealmetrics.micro('checkout_complete')` | Track successful checkout |
 
 #### Lead Generation
@@ -157,7 +155,7 @@ Configure tracking for important actions on your website. This step is optional 
 |------|------|-------------|
 | **CTA Click** | `sealmetrics.micro('cta_click')` | Track call-to-action clicks |
 | **Video Play** | `sealmetrics.micro('video_play')` | Track video plays |
-| **File Download** | `sealmetrics.micro('download')` | Track file downloads |
+| **File Download** | `sealmetrics.micro('file_download')` | Track file downloads |
 
 #### Cookie Consent Tracking
 | Type | Code | Description |
@@ -166,6 +164,12 @@ Configure tracking for important actions on your website. This step is optional 
 | **Consent Accepted** | `sealmetrics.micro('consent_accept')` | Track accept clicks |
 | **Consent Rejected** | `sealmetrics.micro('consent_reject')` | Track reject clicks |
 | **Consent Customized** | `sealmetrics.micro('consent_customize')` | Track preference opens |
+
+:::note[Event names]
+
+The wizard currently suggests `checkout_start` and `download`. Use the standard names `begin_checkout` and `file_download` instead: they are the names the preset checkout funnel, the eCommerce plugins and the [AI-assisted install](/docs/getting-started/install-with-ai/) use. Event names are free text, so the tracker accepts either, but a funnel only matches the name it expects.
+
+:::
 
 ### Implementing Conversions
 
@@ -214,14 +218,14 @@ Click **Skip & Finish** to complete without setting up conversions.
 Once complete:
 
 1. **View your data** - Go to the Overview report to see incoming traffic
-2. **Set up more conversions** - Go to Settings > Pixels for the Pixel Builder
+2. **Write more conversion snippets** - Open **Organization → Pixels** for the Pixel Builder. It generates the `sealmetrics.conv()` / `sealmetrics.micro()` code; conversions are still defined by the code you place on your site, not by a dashboard setting
 3. **Configure content groups** - Organize your pages into groups
-4. **Invite team members** - Add your team in Settings > Team
+4. **Invite team members** - Add your team in **Organization → Members**
 
 ## Re-running the Wizard
 
-You can access the wizard anytime from **Settings > Setup Wizard**. This is useful for:
-- Setting up additional accounts
+You can open the wizard anytime at `my.sealmetrics.com/settings/wizard`. This is useful for:
+- Setting up additional sites
 - Getting fresh installation instructions
 - Reviewing conversion code snippets
 

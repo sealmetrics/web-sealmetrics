@@ -158,10 +158,10 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
             con: "El canal \u201Cdirect\u201D deja de tapar a las campañas que en silencio sostenían el trimestre. La atribución se vuelve defendible en una review de presupuesto.",
           },
           {
-            scenario: "Datos en tiempo real durante picos (Black Friday)",
+            scenario: "Datos durante picos de tráfico (Black Friday)",
             ga: "Retraso, muestreo por encima del umbral, reconciliaciones modeladas que llegan horas después.",
-            seal: "Stream de eventos en tiempo real con cero muestreo, da igual el pico de tráfico.",
-            con: "La llamada de las 2 AM en Black Friday se hace sobre datos reales — no sobre una estimación que reconcilia tres horas después de cerrar la ventana de decisión.",
+            seal: "Sin muestreo ni umbrales, da igual el pico de tráfico. No hay vista en tiempo real: los informes se leen sobre los eventos observados.",
+            con: "El análisis de Black Friday se hace sobre totales observados, no sobre una estimación que se reconcilia horas después.",
           },
           {
             scenario: "Atribución de reservas (hoteles y travel)",
@@ -199,10 +199,10 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
             con: "Direct stops masking the campaigns that were secretly carrying the quarter. Attribution becomes defensible in a budget review.",
           },
           {
-            scenario: "Real-time data during peak events (Black Friday)",
+            scenario: "Data during peak events (Black Friday)",
             ga: "Delayed, sampled above threshold, modelled reconciliations that land hours later.",
-            seal: "Real-time event stream with zero sampling, regardless of traffic peak.",
-            con: "The 2 AM call on Black Friday gets made on real data, not an estimate that reconciles three hours after the decision window closed.",
+            seal: "No sampling and no thresholds, regardless of the traffic peak. There is no real-time view: reports read the observed events.",
+            con: "The Black Friday review runs on observed totals, not an estimate that reconciles hours later.",
           },
           {
             scenario: "Booking attribution (hotels & travel)",
@@ -322,8 +322,8 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       rows: [
         { feature: "Google Ads native", ga4: "Yes", seal: "Via BigQuery export" },
         { feature: "Meta / TikTok Ads", ga4: "Via external sync", seal: "Native + BigQuery" },
-        { feature: "BigQuery export", ga4: "Yes · daily export cap on the free tier", seal: "Yes · full resolution" },
-        { feature: "MCP / AI agents", ga4: "Official server · experimental, read-only", seal: "Native · managed · read and act" },
+        { feature: "BigQuery export", ga4: "Yes · daily export cap on the free tier", seal: "Yes · daily and hourly aggregates, one row per conversion" },
+        { feature: "MCP / AI agents", ga4: "Official server · experimental, read-only", seal: "Native · managed · read-only" },
         { feature: "What the agent can read", ga4: "Post-consent subset, modelled where consent is missing", seal: "Every recorded event, no consent gap" },
       ],
     },
@@ -348,7 +348,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       category: "Reporting parity",
       block: "reporting",
       rows: [
-        { feature: "Standard reports", ga4: "Reports + Explorations · 24–48 h processing lag", seal: "Decision-ready defaults · real-time" },
+        { feature: "Standard reports", ga4: "Reports + Explorations · 24–48 h processing lag", seal: "Decision-ready defaults · no sampling" },
         { feature: "Custom analysis", ga4: "Explorations · sampled at scale", seal: "Segments + property breakdowns · unsampled" },
         { feature: "Data thresholding", ga4: "Rows hidden by privacy thresholds", seal: "None · aggregate by design" },
         { feature: "Audiences & remarketing", ga4: "Yes · its real strength", seal: "Not a remarketing tool — no personal identifiers by design" },
@@ -400,8 +400,8 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       rows: [
         { feature: "Google Ads nativo", ga4: "Sí", seal: "Vía export BigQuery" },
         { feature: "Meta / TikTok Ads", ga4: "Vía sync externo", seal: "Nativo + BigQuery" },
-        { feature: "Export BigQuery", ga4: "Sí · tope diario de export en el tier gratuito", seal: "Sí · resolución completa" },
-        { feature: "MCP / agentes IA", ga4: "Servidor oficial · experimental, solo lectura", seal: "Nativo · gestionado · lee y actúa" },
+        { feature: "Export BigQuery", ga4: "Sí · tope diario de export en el tier gratuito", seal: "Sí · agregados diarios y horarios, una fila por conversión" },
+        { feature: "MCP / agentes IA", ga4: "Servidor oficial · experimental, solo lectura", seal: "Nativo · gestionado · solo lectura" },
         { feature: "Qué puede leer el agente", ga4: "Subconjunto post-consentimiento, modelado donde falta consentimiento", seal: "Todos los eventos registrados, sin hueco de consent" },
       ],
     },
@@ -426,7 +426,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       category: "Paridad de reporting",
       block: "reporting",
       rows: [
-        { feature: "Informes estándar", ga4: "Reports + Explorations · 24–48 h de retraso de procesado", seal: "Listos por defecto · tiempo real" },
+        { feature: "Informes estándar", ga4: "Reports + Explorations · 24–48 h de retraso de procesado", seal: "Listos por defecto · sin muestreo" },
         { feature: "Análisis custom", ga4: "Explorations · muestreado a escala", seal: "Segmentos + breakdowns por propiedad · sin muestreo" },
         { feature: "Thresholding de datos", ga4: "Filas ocultas por umbrales de privacidad", seal: "Ninguno · agregado por diseño" },
         { feature: "Audiencias y remarketing", ga4: "Sí · su verdadera fortaleza", seal: "No es una herramienta de remarketing — sin identificadores personales por diseño" },

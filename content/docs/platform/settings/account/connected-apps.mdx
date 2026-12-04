@@ -21,7 +21,7 @@ An entry appears here when you connect the Sealmetrics remote MCP server from an
 
 1. In claude.ai, ChatGPT, or another MCP-capable client, add the connector URL `https://mcp.sealmetrics.com/mcp`.
 2. The client redirects you to the Sealmetrics **consent screen**, which shows the app's name and the domain it will return to.
-3. You approve access for **one specific site** — each connection is scoped to a single site. Connecting the same client to another site creates a separate entry.
+3. You choose which sites the connection can read — **one site, several sites, or all the sites you can access** (the last option also covers sites added later) — and approve. Each tool call still queries one site at a time; when the connection covers more than one, the assistant names the site in each question.
 
 The full setup flow (per client) is described in the [MCP Server guide](/docs/integrations/mcp-server/).
 

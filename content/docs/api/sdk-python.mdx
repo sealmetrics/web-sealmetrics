@@ -76,7 +76,7 @@ pip install sealmetrics[all]
 
 The SDK authenticates with a Sealmetrics **API key**. Generate one in **Settings → API Keys** (it starts with the `sm_` prefix and is shown only once).
 
-API keys are **read-only**: they hold the `stats:read`, `sites:read`, and `accounts:read` scopes, which is exactly what the analytics methods below require. Write operations (such as creating or updating segments) need a JWT session instead. See [Authentication](/docs/api/authentication/) and [API Tokens](/docs/api/api-tokens/) for details.
+API keys are **read-only** by default: they hold the `stats:read`, `sites:read`, and `accounts:read` scopes, which is exactly what the analytics methods below require. Write operations (such as creating or updating segments) need a JWT session instead. See [Authentication](/docs/api/authentication/) and [API Tokens](/docs/api/api-tokens/) for details.
 
 ```python
 from sealmetrics import Sealmetrics
@@ -158,7 +158,6 @@ Query methods return a `QueryResult` (see below) unless noted otherwise. They ac
 | `pages()` | Page-level metrics | `QueryResult[PageMetrics]` |
 | `landing_pages()` | Entry page metrics | `QueryResult[LandingPageMetrics]` |
 | `time_series()` | Daily time series | `QueryResult[TimeSeriesPoint]` |
-| `realtime()` | Real-time visitors (last 5 min) | `dict` |
 
 ### Traffic sources (UTM)
 
@@ -216,10 +215,6 @@ print([(d.device_type, d.entrances) for d in devices.devices])
 # Funnel analysis
 funnel = client.funnel("30d")
 print(f"Overall conversion rate: {funnel.overall_conversion_rate}%")
-
-# Real-time visitors
-realtime = client.realtime()
-print(f"Active visitors (5 min): {realtime['active_visitors']}")
 
 # Type-safe period and comparison enums
 overview_typed = client.overview(Period.MONTH_TO_DATE, compare=CompareMode.PREVIOUS)

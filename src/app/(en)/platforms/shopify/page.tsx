@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 const URL = "/platforms/shopify";
 const TITLE = "Shopify Analytics Without Cookies — Sealmetrics";
 const DESCRIPTION =
-  "Cookieless Shopify analytics: a Pixel app and theme embed, purchases confirmed by webhook, and a 48-day test that recorded 96% of real orders.";
+  "Cookieless Shopify analytics: an App Store app with a Web Pixel, purchases confirmed by webhook, and a 48-day test that recorded 96% of real orders.";
 const SOCIAL =
   "On Incapto's Shopify store, GA4 missed 29% of visits. Install Sealmetrics on any plan and see the channels behind every Shopify order.";
 

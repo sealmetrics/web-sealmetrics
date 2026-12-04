@@ -77,7 +77,7 @@ const faqs = [
   },
   {
     q: "What is the DSK orientation paper?",
-    a: "The Datenschutzkonferenz — the conference of all German federal and state data protection authorities — publishes joint guidance. The 2022 orientation paper on telemedia consent specifies when §25 TDDDG requires consent and when it does not. Unlike the CNIL, the DSK does not extend the §25(2) exemption to audience measurement.",
+    a: "The Datenschutzkonferenz — the conference of all German federal and state data protection authorities — publishes joint guidance. Its current guidance for digital services (OH Digitale Dienste, version 1.2, November 2024, which replaced the telemedia guidance of December 2021 and its November 2022 revision) specifies when §25 TDDDG requires consent and when it does not. Unlike the CNIL, the DSK does not extend the §25(2) exemption to audience measurement.",
   },
   {
     q: "Does the BfDI agree with the state authorities?",
@@ -168,8 +168,8 @@ export default function GdprAnalyticsGermanyPage() {
           </>
         }
         bullets={[
-          <><strong>§25 TDDDG</strong> — Germany&rsquo;s ePrivacy implementation, in force since December 2021.</>,
-          <><strong>DSK orientation paper</strong> on telemedia consent does not extend the §25(2) exemption to audience measurement.</>,
+          <><strong>§25 TDDDG</strong> — Germany&rsquo;s ePrivacy implementation, in force since December 2021 (as the TTDSG; renamed TDDDG in May 2024).</>,
+          <><strong>DSK guidance for digital services</strong> (November 2024) does not extend the §25(2) exemption to audience measurement.</>,
           <><strong>60–70% rejection rate</strong> on standard banners — the highest in Europe.</>,
           <><strong>State authorities harmonised</strong> — BfDI federal, LDI NRW / LfD Bayern at state level.</>,
         ]}
@@ -258,8 +258,8 @@ export default function GdprAnalyticsGermanyPage() {
             </li>
             <li className="flex gap-3">
               <span className="text-brand" aria-hidden>—</span>
-              <a href="https://www.datenschutzkonferenz-online.de/" target="_blank" rel="noopener noreferrer" className="text-brand underline decoration-1 underline-offset-2">
-                Datenschutzkonferenz (DSK) — orientation papers
+              <a href="https://www.datenschutzkonferenz-online.de/media/oh/OH_Digitale_Dienste.pdf" target="_blank" rel="noopener noreferrer" className="text-brand underline decoration-1 underline-offset-2">
+                Datenschutzkonferenz (DSK) — OH Digitale Dienste, version 1.2 (November 2024)
               </a>
             </li>
             <li className="flex gap-3">

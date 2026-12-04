@@ -1,51 +1,54 @@
 ---
 title: Product Features
-description: "Sealmetrics product FAQ: the 6 reports included (Dashboard, Acquisition, ROAS, Funnels, Pages, micro-conversions and conversions), customizable funnels, ROAS and API access."
+description: "Sealmetrics product FAQ: the nine dashboard reports, how the funnel works, why there is no ROAS report or cost import, and what the API exports."
 heading: "Product FAQ"
 ---
 
 {/* AUTO-FAQ-SCHEMA:START */}
 {/* AUTO-FAQ-SCHEMA:END */}
 
-The Sealmetrics product includes 6 reports — Dashboard, Acquisition, ROAS Evolution, Funnel Analysis, Page Performance and micro-conversions/conversions — plus fully customizable funnels with drop-off detection, ROAS from a cost calculator combined with revenue tracking, and full API access for exporting metrics, revenue, conversions and traffic.
+The Sealmetrics dashboard has nine reports — Overview, Evolution, Pages, Sources, Geography, Devices, Conversions, Properties and Funnel. The dashboard funnel uses fixed eCommerce steps; a funnel with your own steps is available through the API. Sealmetrics does not import ad costs, so it has no ROAS report: it gives you revenue by channel and campaign, and you divide by the spend your ad platform reports. The API exports metrics, revenue, conversions and traffic.
 
 ## What reports are included?
 
-- Dashboard  
-- Acquisition  
-- ROAS Evolution  
-- Funnel Analysis  
-- Page Performance  
-- Micro-conversions and conversions  
+Nine reports, described in [Reports](/docs/reports/):
+
+- Overview
+- Evolution
+- Pages
+- Sources
+- Geography
+- Devices
+- Conversions
+- Properties
+- Funnel
 
 ---
 
 ## Does Sealmetrics include funnels?
 
-Yes.  
-Full customizable funnels with percentages and drop-off detection.
+Yes. The [Funnel report](/docs/reports/funnel/) in the dashboard shows up to five fixed steps — Entrances, View Product, Add to Cart, Begin Checkout and Purchase — with the percentage that continues and drops off at each one. A step appears only when your site sends that event. You cannot define your own steps in the dashboard; to analyse a funnel with your own steps (2 to 10 page paths, microconversions or conversions), use [`POST /api/v1/stats/funnel`](/docs/api/stats/).
 
 ---
 
 ## Can I track ROAS?
 
-Yes.  
-Sealmetrics uses a cost calculator plus revenue tracking for accurate ROAS.
+Not inside Sealmetrics. Sealmetrics does not import ad costs and has no ROAS report. It records revenue by channel, campaign and creative under last-click attribution; to get ROAS, divide that revenue by the spend reported by Google Ads, Meta or your other ad platforms.
 
 ---
 
 ## Is there an API?
 
-Yes.  
+Yes.
 Full API access for exporting metrics, revenue, conversions, and traffic.
 
 ---
 
 :::note[In short]
 
-- 6 reports: Dashboard, Acquisition, ROAS Evolution, Funnel Analysis, Page Performance, and micro-conversions and conversions.
-- Funnels are fully customizable with percentages and drop-off detection; ROAS combines a cost calculator with revenue tracking.
+- Nine reports: Overview, Evolution, Pages, Sources, Geography, Devices, Conversions, Properties and Funnel.
+- The dashboard funnel has fixed eCommerce steps; custom steps are available through the API.
+- No cost import and no ROAS report: combine Sealmetrics revenue with the spend from your ad platform.
 - Full API access exports metrics, revenue, conversions and traffic.
 
 :::
-

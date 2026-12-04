@@ -78,7 +78,7 @@ The provision is technology-neutral: it covers cookies, localStorage, sessionSto
 
 **The nuance, stated honestly:** the tracker does evaluate runtime browser parameters via standard JavaScript APIs — the browser timezone (`Intl.DateTimeFormat().resolvedOptions().timeZone`, used for country detection and as a hash input) and, as inputs to the session-identifier hash only, languages, screen resolution, colour depth, dark-mode and reduced-motion preferences, CPU core count and device memory. Whether reading such runtime environment parameters constitutes "access to information stored in the terminal equipment" under §25(1) is a debated question in German commentary. The EDPB's [Guidelines 2/2023](https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-22023-technical-scope-art-53-eprivacy-directive_en) on the technical scope of Art. 5(3) read "access" broadly, and on that reading a script retrieving these properties can count as access; a DPO who follows them may conclude that §25(1) is engaged.
 
-The DSK's *Orientierungshilfe für Anbieter von Telemedien* takes the position that information the browser transmits anyway as part of the communication (e.g., the User-Agent header in every HTTP request) is not "access" within the meaning of the provision, whereas *active* retrieval of stored information is. Sealmetrics' position, criterion by criterion:
+The DSK's current guidance, the *OH Digitale Dienste* (version 1.2, November 2024), goes further than the debate above: it treats as access to the terminal equipment the case where device properties are read *actively* — for example with JavaScript — and sent to a server to build a fingerprint (para. 25). The Sealmetrics tracker reads the properties listed below with JavaScript and sends their hash, so on the DSK's reading §25(1) may well be engaged. Information the browser sends anyway with every request (such as the User-Agent header) is a different case. Sealmetrics' position, parameter by parameter:
 
 | Parameter | How obtained | §25 analysis |
 |-----------|--------------|--------------|
@@ -89,7 +89,7 @@ The DSK's *Orientierungshilfe für Anbieter von Telemedien* takes the position t
 
 Stated plainly: **the hash computed in the browser is a device fingerprint**, so Sealmetrics does not claim that no identifier is built on the device. What limits it is that it is never written to the device and never stored as sent: before storage the server re-keys it with a server secret and a daily salt that is destroyed on rotation, so the stored identifier changes every day and nothing stored can recognize a device across days — not even for Sealmetrics. See [What We Track](/docs/security-privacy/what-we-track/#6-session-identifier).
 
-**Assessment:** Sealmetrics' position is that no information *stored* in the terminal equipment is accessed in the sense of §25(1). The runtime properties read and the in-browser hash built from them are disclosed above so that publishers and their DPOs can weigh the interpretive question themselves.
+**Assessment:** Sealmetrics' position is that no information *stored* in the terminal equipment is accessed in the sense of §25(1). The DSK's guidance reads "access" more broadly (para. 25 above), which is why Germany remains an open question rather than a settled yes. The runtime properties read and the in-browser hash built from them are disclosed above so that publishers and their DPOs can weigh the question themselves.
 
 ---
 
@@ -217,7 +217,7 @@ Publishers **cannot** claim Sealmetrics is "certified" or "approved" by the DSK,
 ## References
 
 - [TDDDG (formerly TTDSG) — full text (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/ttdsg/)
-- [DSK — Orientierungshilfe für Anbieter von Telemedien](https://www.datenschutzkonferenz-online.de/orientierungshilfen.html)
+- [DSK — Orientierungshilfe für Anbieter:innen von digitalen Diensten (OH Digitale Dienste), version 1.2, November 2024](https://www.datenschutzkonferenz-online.de/media/oh/OH_Digitale_Dienste.pdf) — replaces the telemedia guidance of 20 December 2021 and its version 1.1 of 30 November 2022; audience measurement is discussed in paras. 87–90
 - [Sealmetrics Privacy Policy](https://sealmetrics.com/privacy/)
 - [Sealmetrics DPA](https://sealmetrics.com/dpa/)
 

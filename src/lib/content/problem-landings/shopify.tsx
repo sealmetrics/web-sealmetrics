@@ -8,20 +8,23 @@ import type { ProblemLandingContent } from "./types";
  * sequence: what goes wrong on this platform, what the integration captures,
  * how to install it, and what it does not do.
  *
- * Integration facts come from sealmetrics.com/docs/integrations/ecommerce/shopify
- * (checked 14 Sep 2026): Pixel app + "Sealmetrics Analytics" app embed, the five
- * events and their sources (the checkout event is `begin_checkout`, not
- * `initiate_checkout` as the old page said), purchase from the orders/create
- * webhook, order IDs not stored, orders not backfilled while the webhook is
- * unregistered, themes bypassing /cart/add may not be detected, Shopify Managed
- * Pricing for public-app stores, mandatory GDPR webhooks. The old page's claim
+ * Integration facts checked against the product code (sealmetrics2 origin/main,
+ * 4 Dec 2026, PRD-074 validated in production 14 Oct 2026): the app is installed
+ * from the Shopify App Store and creates a Shopify Web Pixel at install
+ * (api/services/shopify.py _register_web_pixel), with no app embed or theme
+ * edit; the Web Pixel emits view_product, add_to_cart and initiate_checkout
+ * (extensions/sealmetrics-web-pixel/src/core.js; the checkout event is
+ * `initiate_checkout`, not `begin_checkout` as the 14 Sep version said); purchase
+ * from the orders/create webhook, order IDs not stored, orders not backfilled
+ * while the webhook is unregistered, Shopify Managed Pricing for public-app
+ * stores, mandatory GDPR webhooks. The old page's claim
  * about daily ECB currency conversion has no source in the docs and is gone.
  *
  * Figures: Incapto, the one named Shopify case (src/lib/content/case-studies.tsx).
  */
 
 export const SHOPIFY_PUBLISHED = "2026-05-29";
-export const SHOPIFY_MODIFIED = "2026-09-14";
+export const SHOPIFY_MODIFIED = "2026-12-04";
 
 const link = "sig-problem-inline";
 
@@ -35,17 +38,17 @@ export const shopifyEn: ProblemLandingContent = {
   eyebrow: "Platform · Shopify",
   h1: <>Shopify knows every order.<br />GA4 misses<br /><em>the traffic behind them.</em></>,
   heroBody:
-    "On Incapto's Shopify store, GA4 did not record 29% of visits over 48 days, and the visitors it missed browsed twice as deep. Sealmetrics installs as a Shopify app and a theme app embed on any plan, confirms every purchase server-side through Shopify's webhook, and recorded 96% of Incapto's real online-store orders.",
+    "On Incapto's Shopify store, GA4 did not record 29% of visits over 48 days, and the visitors it missed browsed twice as deep. Sealmetrics installs from the Shopify App Store with no theme code, confirms every purchase server-side through Shopify's webhook, and recorded 96% of Incapto's real online-store orders.",
   heroPrimary: { label: "See the install", href: "#method" },
   heroSecondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
-  heroMicro: "Any plan with app embeds · no cookies · purchases by webhook · EU-hosted in Dublin",
+  heroMicro: "Shopify App Store · no theme code · no cookies · purchases by webhook · EU-hosted in Dublin",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
     authorHref: "/authors/rafa-jimenez/",
     updatedLabel: "Updated",
     date: SHOPIFY_MODIFIED,
-    dateDisplay: "14 September 2026",
+    dateDisplay: "4 December 2026",
   },
   module: {
     title: "Incapto · Shopify · 48 days",
@@ -62,11 +65,11 @@ export const shopifyEn: ProblemLandingContent = {
   answerLabel: "Quick answer",
   answer: (
     <p>
-      Sealmetrics for Shopify is a cookieless analytics integration in two
-      parts: the Sealmetrics Pixel app, which connects the store by OAuth and
-      registers Shopify&apos;s orders/create webhook, and a theme app embed that
-      loads the tracker and fires product, cart and checkout events. It works on
-      any Shopify plan that allows app embeds. Because purchases arrive
+      Sealmetrics for Shopify is a cookieless analytics app installed from the
+      Shopify App Store. During the install it connects the store by OAuth,
+      registers Shopify&apos;s orders/create webhook and activates a Shopify Web
+      Pixel that sends product, cart and checkout events, so there is no theme
+      code to edit and nothing to paste. Because purchases arrive
       server-side from the webhook, they do not depend on a thank-you page
       loading or on the shopper accepting cookies, and nothing is stored on the
       shopper&apos;s device. On Incapto&apos;s Shopify store, measured side by
@@ -80,13 +83,13 @@ export const shopifyEn: ProblemLandingContent = {
   divergence: {
     tag: "What it captures",
     title: <>Five events.<br /><em>No event configuration.</em></>,
-    body: "Once the app embed is active and the webhook is registered, the funnel flows on its own. The purchase is the one event that never depends on the browser.",
+    body: "Once the app is installed, the Web Pixel and the webhook are active and the funnel flows on its own. The purchase is the one event that never depends on the browser.",
     headers: ["Event", "Source", "What it carries", "Note"],
     rows: [
-      ["pageview", "Tracker (t.js)", "The page, its channel and landing page", "Every page load"],
-      ["view_product", "App embed, on /products/ pages", "Product name, SKU, price, currency, product ID", "Read from the product's structured data; re-fires on SPA navigation"],
-      ["add_to_cart", "App embed, intercepting /cart/add", "Product, SKU, price, quantity, currency", "One event per line item"],
-      ["begin_checkout", "App embed, on checkout submit, checkout links or Buy Now", "Cart URL", "Once per checkout attempt"],
+      ["pageview", "Web Pixel, Shopify page_viewed", "The page, its channel and landing page", "Every page load outside checkout"],
+      ["view_product", "Web Pixel, Shopify product_viewed", "Product name, SKU, price, currency, product ID", "The variant being viewed"],
+      ["add_to_cart", "Web Pixel, Shopify product_added_to_cart", "Product, SKU, price, quantity, currency", "Shopify's own event, so custom themes do not hide it"],
+      ["initiate_checkout", "Web Pixel, Shopify checkout_started", "Links the checkout to the visit", "Lets the webhook attribute the order"],
       ["purchase", "Shopify orders/create webhook, server-side", "Revenue, currency, line items", "Nothing has to load on Shopify's hosted checkout"],
     ],
     note: (
@@ -116,11 +119,11 @@ export const shopifyEn: ProblemLandingContent = {
   method: {
     id: "method",
     tag: "Install on Shopify",
-    title: <>Connect the app.<br /><em>Enable the embed.</em></>,
+    title: <>Install the app.<br /><em>Nothing to paste.</em></>,
     body: (
       <>
-        One install path for every Shopify plan that allows app embeds, with no
-        Plus or Standard distinction. The last two steps are what make the
+        One install path from the Shopify App Store, with no Plus or Standard
+        distinction and no theme edit. The last two steps are what make the
         comparison with Shopify fair; the reasoning is the same as in{" "}
         <Link className={link} href="/use-cases/single-source-of-truth/">one number for marketing and finance</Link>.
       </>
@@ -129,9 +132,9 @@ export const shopifyEn: ProblemLandingContent = {
     howToDescription:
       "Five steps to install cookieless analytics on a Shopify store and check it against Shopify's own orders.",
     steps: [
-      { name: "Connect the store", text: "In the Sealmetrics dashboard, open Settings → Integrations → Shopify, select the site, enter your Shopify domain and click Connect Shopify. Authorise the Sealmetrics Pixel app; the conversion webhook is registered automatically." },
-      { name: "Enable the app embed", text: "Copy your Account ID from the connected Shopify card. In Shopify, open the theme editor, go to App embeds, enable Sealmetrics Analytics, paste the Account ID and save. The embed does nothing while the field is empty." },
-      { name: "Check the tracker and a test order", text: "Load the store and confirm the Last hit timestamp moves in the Overview report. Then place a real test order, note its time and amount, and confirm the purchase appears as a conversion." },
+      { name: "Install the app", text: "Open the Sealmetrics app in the Shopify App Store, install it and approve its plan in Shopify Admin. The install activates the Shopify Web Pixel and registers the orders/create webhook; there is no theme code to edit." },
+      { name: "Wait five minutes", text: "Tracking becomes active within about five minutes of the install. The store owner receives an email to access the Sealmetrics dashboard, where the Shopify card shows the Web Pixel and the webhook as active." },
+      { name: "Check the tracker and a test order", text: "Browse the store and confirm the Last hit timestamp moves in the Overview report. Then place a real test order, note its time and amount, and confirm the purchase appears as a conversion." },
       { name: "Compare like with like", text: "Compare Sealmetrics with Shopify's Online Store orders only, in the same timezone and currency. Leave out point-of-sale, draft and marketplace orders, and orders that were cancelled, refunded or never paid." },
       { name: "Run it next to GA4", text: "Leave GA4 and the ad pixels in place and compare over a full commercial cycle. Incapto's comparison covered 48 days before looking at the channel mix." },
     ],
@@ -178,8 +181,8 @@ export const shopifyEn: ProblemLandingContent = {
     ),
     items: [
       ["Reconciliation is on totals", "Order IDs are not stored, so you compare totals and channels with Shopify, never row by row."],
-      ["Custom carts can hide add-to-cart", "The embed listens to Shopify's standard /cart/add requests. Heavily customised themes that bypass them may not report add_to_cart."],
-      ["Webhook gaps are not backfilled", "Orders placed while the webhook was not registered — after a reinstall or a scope change — are not recovered. Reconnect from the dashboard."],
+      ["Shopify's own event names", "The app sends view_product and initiate_checkout, the names fixed by the integration. Use them when you build a funnel on a Shopify site."],
+      ["Webhook gaps are not backfilled", "Orders placed while the app was uninstalled, and so the webhook was not registered, are not recovered."],
       ["Online Store orders only", "Point-of-sale, draft and marketplace orders have no web session, so they have no channel to attribute."],
       ["Last click per session", "No multi-touch model and no view-through; a returning visit through another channel takes the credit."],
       ["It does not replace Shopify Analytics", "Product, collection and discount reporting stay in Shopify, where the merchandising team already works."],
@@ -189,10 +192,10 @@ export const shopifyEn: ProblemLandingContent = {
   faqTag: "Common Shopify questions",
   faqTitle: <>Before you install<br /><em>on your store.</em></>,
   faq: [
-    { question: "Does Sealmetrics work on Shopify Basic or only on Shopify Plus?", answer: "On any Shopify plan that allows app embeds, with no Plus or Standard distinction. You connect the Sealmetrics Pixel app from the Sealmetrics dashboard, enable the Sealmetrics Analytics app embed in your theme and paste your Account ID. The install and the events are the same on every plan." },
+    { question: "Does Sealmetrics work on Shopify Basic or only on Shopify Plus?", answer: "The install is the same on every plan, with no Plus or Standard distinction. You install the Sealmetrics app from the Shopify App Store; it activates a Shopify Web Pixel and registers the purchase webhook, with no theme edit and nothing to paste. The events are the same on every plan." },
     { question: "How does Sealmetrics reconcile with Shopify?", answer: "At the aggregate level, against Shopify's own Online Store orders for the same period. In Incapto's 48-day parallel run, Sealmetrics recorded 96% of real orders and 97% of revenue. Order IDs are not stored, by design, so the comparison is on totals and channels rather than a row-by-row join." },
     { question: "Why don't my Sealmetrics orders match Shopify's reports?", answer: "On Shopify, purchases come from the orders/create webhook, so a thank-you page that fails to load is not the cause. Check that the store shows Connected, that the Shopify figure only includes Online Store orders that were paid and not cancelled or refunded, that both tools use the same timezone and currency, and place a test order to follow it end to end." },
-    { question: "Does Sealmetrics track purchases on Shopify's hosted checkout?", answer: "Yes. The purchase is confirmed server-side: when an order is placed, Shopify sends the orders/create webhook to Sealmetrics with revenue, currency and line items. Nothing has to load on the checkout pages, and the embed only needs to see the funnel up to begin_checkout." },
+    { question: "Does Sealmetrics track purchases on Shopify's hosted checkout?", answer: "Yes. The purchase is confirmed server-side: when an order is placed, Shopify sends the orders/create webhook to Sealmetrics with revenue, currency and line items. Nothing has to load on the checkout pages; the Web Pixel only needs to see the funnel up to initiate_checkout." },
     { question: "Does Sealmetrics replace Shopify Analytics?", answer: "No. Shopify Analytics stays as the merchandising view: which products, collections and discount codes are selling. Sealmetrics answers a different question on overlapping data, which channels and campaigns produced the revenue." },
     { question: "What happens with GA4 on my Shopify store?", answer: "Nothing has to change. GA4 keeps running, including for Google Ads, and Sealmetrics installs alongside it. Run both over a full commercial cycle; Incapto's comparison covered 48 days. Most teams then move budget decisions to Sealmetrics and keep GA4 as the Google Ads conduit." },
     { question: "How is Sealmetrics billed on Shopify?", answer: "Stores that install the public app are billed through Shopify Managed Pricing, and the plan is approved and managed in Shopify Admin; uninstalling the app stops billing. Stores on a custom app are billed by Sealmetrics directly. Check the current plans in Shopify Admin or on the pricing page." },
@@ -218,18 +221,17 @@ export const shopifyEs: ProblemLandingContent = {
   eyebrow: "Plataforma · Shopify",
   h1: <>Shopify conoce cada pedido.<br />GA4 pierde<br /><em>el tráfico que hay detrás.</em></>,
   heroBody:
-    "En la tienda Shopify de Incapto, GA4 no registró el 29% de las visitas en 48 días, y quienes se le escaparon navegaban el doble. Sealmetrics se instala como app de Shopify y app embed del tema en cualquier plan, confirma cada compra en servidor con el webhook de Shopify y registró el 96% de los pedidos reales de la tienda online de Incapto.",
+    "En la tienda Shopify de Incapto, GA4 no registró el 29% de las visitas en 48 días, y quienes se le escaparon navegaban el doble. Sealmetrics se instala desde la Shopify App Store sin tocar el código del tema, confirma cada compra en servidor con el webhook de Shopify y registró el 96% de los pedidos reales de la tienda online de Incapto.",
   heroPrimary: { label: "Ver la instalación", href: "#method" },
   heroSecondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
-  heroMicro: "Cualquier plan con app embeds · sin cookies · compras por webhook · alojado en Dublín",
+  heroMicro: "Shopify App Store · sin código en el tema · sin cookies · compras por webhook · alojado en Dublín",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
     authorHref: "/es/authors/rafa-jimenez/",
-    // The Spanish page is new: this date is its publication, not a revision.
-    updatedLabel: "Publicado",
+    updatedLabel: "Actualizado",
     date: SHOPIFY_MODIFIED,
-    dateDisplay: "14 de septiembre de 2026",
+    dateDisplay: "4 de diciembre de 2026",
   },
   module: {
     title: "Incapto · Shopify · 48 días",
@@ -246,11 +248,11 @@ export const shopifyEs: ProblemLandingContent = {
   answerLabel: "Respuesta rápida",
   answer: (
     <p>
-      Sealmetrics para Shopify es una integración de analítica sin cookies en dos
-      partes: la app Sealmetrics Pixel, que conecta la tienda por OAuth y registra
-      el webhook orders/create de Shopify, y un app embed del tema que carga el
-      tracker y dispara los eventos de producto, carrito y checkout. Funciona en
-      cualquier plan de Shopify que admita app embeds. Como las compras llegan en
+      Sealmetrics para Shopify es una app de analítica sin cookies que se
+      instala desde la Shopify App Store. Durante la instalación conecta la tienda
+      por OAuth, registra el webhook orders/create de Shopify y activa un Web
+      Pixel de Shopify que envía los eventos de producto, carrito y checkout, así
+      que no hay código del tema que editar ni nada que pegar. Como las compras llegan en
       servidor desde el webhook, no dependen de que cargue la página de gracias ni
       de que el comprador acepte las cookies, y no se guarda nada en su
       dispositivo. En la tienda Shopify de Incapto, medida en paralelo con GA4
@@ -264,13 +266,13 @@ export const shopifyEs: ProblemLandingContent = {
   divergence: {
     tag: "Qué captura",
     title: <>Cinco eventos.<br /><em>Sin configurar eventos.</em></>,
-    body: "Con el app embed activo y el webhook registrado, el funnel fluye solo. La compra es el único evento que nunca depende del navegador.",
+    body: "Con la app instalada, el Web Pixel y el webhook quedan activos y el funnel fluye solo. La compra es el único evento que nunca depende del navegador.",
     headers: ["Evento", "Origen", "Qué lleva", "Nota"],
     rows: [
-      ["pageview", "Tracker (t.js)", "La página, su canal y la landing", "En cada carga de página"],
-      ["view_product", "App embed, en páginas /products/", "Nombre, SKU, precio, moneda e ID del producto", "Se lee de los datos estructurados del producto; se repite en navegación SPA"],
-      ["add_to_cart", "App embed, interceptando /cart/add", "Producto, SKU, precio, cantidad y moneda", "Un evento por línea de pedido"],
-      ["begin_checkout", "App embed, al enviar el carrito, en enlaces de checkout o Comprar ya", "URL del carrito", "Una vez por intento de checkout"],
+      ["pageview", "Web Pixel, evento page_viewed de Shopify", "La página, su canal y la landing", "En cada carga de página fuera del checkout"],
+      ["view_product", "Web Pixel, evento product_viewed de Shopify", "Nombre, SKU, precio, moneda e ID del producto", "La variante que se está viendo"],
+      ["add_to_cart", "Web Pixel, evento product_added_to_cart de Shopify", "Producto, SKU, precio, cantidad y moneda", "Es el evento propio de Shopify, así que los temas a medida no lo ocultan"],
+      ["initiate_checkout", "Web Pixel, evento checkout_started de Shopify", "Vincula el checkout con la visita", "Permite que el webhook atribuya el pedido"],
       ["purchase", "Webhook orders/create de Shopify, en servidor", "Ingresos, moneda y líneas de pedido", "No hace falta cargar nada en el checkout alojado de Shopify"],
     ],
     note: (
@@ -298,11 +300,11 @@ export const shopifyEs: ProblemLandingContent = {
   method: {
     id: "method",
     tag: "Instalación en Shopify",
-    title: <>Conecta la app.<br /><em>Activa el embed.</em></>,
+    title: <>Instala la app.<br /><em>Nada que pegar.</em></>,
     body: (
       <>
-        Un único camino de instalación para cualquier plan de Shopify que admita
-        app embeds, sin distinción entre Plus y Standard. Los dos últimos pasos son
+        Un único camino de instalación desde la Shopify App Store, sin distinción
+        entre Plus y Standard y sin editar el tema. Los dos últimos pasos son
         los que hacen justa la comparación con Shopify; el razonamiento es el mismo
         que en{" "}
         <Link className={link} href="/es/use-cases/single-source-of-truth/">una sola cifra para marketing y finanzas</Link>.
@@ -312,9 +314,9 @@ export const shopifyEs: ProblemLandingContent = {
     howToDescription:
       "Cinco pasos para instalar analítica sin cookies en una tienda Shopify y contrastarla con los pedidos de la propia Shopify.",
     steps: [
-      { name: "Conecta la tienda", text: "En el dashboard de Sealmetrics, abre Settings → Integrations → Shopify, selecciona el sitio, escribe tu dominio de Shopify y pulsa Connect Shopify. Autoriza la app Sealmetrics Pixel; el webhook de conversión se registra automáticamente." },
-      { name: "Activa el app embed", text: "Copia tu Account ID desde la tarjeta de Shopify conectada. En Shopify, abre el editor del tema, ve a App embeds, activa Sealmetrics Analytics, pega el Account ID y guarda. Mientras el campo esté vacío, el embed no hace nada." },
-      { name: "Comprueba el tracker y un pedido de prueba", text: "Carga la tienda y confirma que la marca Last hit se mueve en el informe Overview. Después haz un pedido de prueba real, apunta la hora y el importe, y confirma que la compra aparece como conversión." },
+      { name: "Instala la app", text: "Abre la app de Sealmetrics en la Shopify App Store, instálala y aprueba su plan en el Admin de Shopify. La instalación activa el Web Pixel de Shopify y registra el webhook orders/create; no hay código del tema que editar." },
+      { name: "Espera cinco minutos", text: "El seguimiento se activa unos cinco minutos después de instalar. El propietario de la tienda recibe un email para entrar en el dashboard de Sealmetrics, donde la tarjeta de Shopify muestra el Web Pixel y el webhook activos." },
+      { name: "Comprueba el tracker y un pedido de prueba", text: "Navega por la tienda y confirma que la marca Last hit se mueve en el informe Overview. Después haz un pedido de prueba real, apunta la hora y el importe, y confirma que la compra aparece como conversión." },
       { name: "Compara lo que es comparable", text: "Compara Sealmetrics solo con los pedidos de la tienda online de Shopify, en la misma zona horaria y la misma moneda. Deja fuera los pedidos de TPV, borradores y marketplaces, y los cancelados, reembolsados o no pagados." },
       { name: "Ejecútalo junto a GA4", text: "Deja GA4 y los píxeles publicitarios como están y compara durante un ciclo comercial completo. La comparación de Incapto cubrió 48 días antes de mirar el mix de canales." },
     ],
@@ -361,8 +363,8 @@ export const shopifyEs: ProblemLandingContent = {
     ),
     items: [
       ["La conciliación es sobre totales", "No se guardan los ID de pedido, así que comparas totales y canales con Shopify, nunca fila a fila."],
-      ["Los carritos a medida pueden ocultar el add-to-cart", "El embed escucha las peticiones estándar /cart/add de Shopify. Los temas muy personalizados que las esquivan pueden no reportar add_to_cart."],
-      ["Los huecos del webhook no se recuperan", "Los pedidos hechos mientras el webhook no estaba registrado —tras una reinstalación o un cambio de permisos— no se recuperan. Vuelve a conectar desde el dashboard."],
+      ["Los nombres de evento de Shopify", "La app envía view_product e initiate_checkout, los nombres fijados por la integración. Úsalos cuando montes un funnel en un sitio de Shopify."],
+      ["Los huecos del webhook no se recuperan", "Los pedidos hechos mientras la app estaba desinstalada, y por tanto sin webhook registrado, no se recuperan."],
       ["Solo pedidos de la tienda online", "Los pedidos de TPV, borradores y marketplaces no tienen sesión web, así que no tienen canal que atribuir."],
       ["Último clic por sesión", "Sin modelo multi-touch ni view-through; una visita posterior por otro canal se lleva el mérito."],
       ["No sustituye a Shopify Analytics", "Los informes de productos, colecciones y descuentos se quedan en Shopify, donde ya trabaja el equipo de merchandising."],
@@ -372,10 +374,10 @@ export const shopifyEs: ProblemLandingContent = {
   faqTag: "Preguntas frecuentes sobre Shopify",
   faqTitle: <>Antes de instalarlo<br /><em>en tu tienda.</em></>,
   faq: [
-    { question: "¿Sealmetrics funciona en Shopify Basic o solo en Shopify Plus?", answer: "En cualquier plan de Shopify que admita app embeds, sin distinción entre Plus y Standard. Conectas la app Sealmetrics Pixel desde el dashboard de Sealmetrics, activas el app embed Sealmetrics Analytics en tu tema y pegas tu Account ID. La instalación y los eventos son los mismos en todos los planes." },
+    { question: "¿Sealmetrics funciona en Shopify Basic o solo en Shopify Plus?", answer: "La instalación es la misma en todos los planes, sin distinción entre Plus y Standard. Instalas la app de Sealmetrics desde la Shopify App Store; activa un Web Pixel de Shopify y registra el webhook de compras, sin editar el tema ni pegar nada. Los eventos son los mismos en todos los planes." },
     { question: "¿Cómo se concilia Sealmetrics con Shopify?", answer: "A nivel agregado, contra los pedidos de la tienda online de Shopify del mismo periodo. En la medición en paralelo de Incapto, 48 días, Sealmetrics registró el 96% de los pedidos reales y el 97% de la facturación. Por diseño no se guardan los ID de pedido, así que la comparación se hace sobre totales y canales, no uniendo fila a fila." },
     { question: "¿Por qué no cuadran mis pedidos de Sealmetrics con los informes de Shopify?", answer: "En Shopify las compras llegan por el webhook orders/create, así que una página de gracias que no carga no es la causa. Comprueba que la tienda aparece como Connected, que la cifra de Shopify solo incluye pedidos de la tienda online pagados y no cancelados ni reembolsados, que las dos herramientas usan la misma zona horaria y moneda, y haz un pedido de prueba para seguirlo de principio a fin." },
-    { question: "¿Sealmetrics registra las compras del checkout alojado de Shopify?", answer: "Sí. La compra se confirma en servidor: cuando se hace un pedido, Shopify envía el webhook orders/create a Sealmetrics con los ingresos, la moneda y las líneas de pedido. No hace falta cargar nada en las páginas de checkout, y el embed solo necesita ver el funnel hasta begin_checkout." },
+    { question: "¿Sealmetrics registra las compras del checkout alojado de Shopify?", answer: "Sí. La compra se confirma en servidor: cuando se hace un pedido, Shopify envía el webhook orders/create a Sealmetrics con los ingresos, la moneda y las líneas de pedido. No hace falta cargar nada en las páginas de checkout; el Web Pixel solo necesita ver el funnel hasta initiate_checkout." },
     { question: "¿Sealmetrics sustituye a Shopify Analytics?", answer: "No. Shopify Analytics se queda como visión de merchandising: qué productos, colecciones y códigos de descuento venden. Sealmetrics responde a otra pregunta sobre datos que se solapan: qué canales y campañas produjeron los ingresos." },
     { question: "¿Qué pasa con GA4 en mi tienda Shopify?", answer: "No hace falta cambiar nada. GA4 sigue funcionando, también para Google Ads, y Sealmetrics se instala a su lado. Ejecuta los dos durante un ciclo comercial completo; la comparación de Incapto cubrió 48 días. La mayoría de equipos pasa después las decisiones de presupuesto a Sealmetrics y mantiene GA4 como vía hacia Google Ads." },
     { question: "¿Cómo se factura Sealmetrics en Shopify?", answer: "Las tiendas que instalan la app pública pagan a través de Shopify Managed Pricing, y el plan se aprueba y gestiona en el Admin de Shopify; desinstalar la app detiene la facturación. Las tiendas con app personalizada pagan directamente a Sealmetrics. Consulta los planes vigentes en el Admin de Shopify o en la página de precios." },

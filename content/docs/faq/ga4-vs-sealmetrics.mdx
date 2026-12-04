@@ -49,7 +49,7 @@ How many visitors reject or ignore the banner varies by country, industry, banne
 | Device & browser reports | Yes | Yes |
 | Custom events | Yes | Yes |
 | Content grouping | Yes | Yes |
-| AI insights | Limited | LENS AI (ask your data in plain language) |
+| AI insights | Limited | Read-only MCP server: ask your data in plain language from Claude, ChatGPT or another MCP client |
 | Unique visitors | Yes | No (requires individual tracking) |
 | Bounce rate | Yes | Yes (aggregate-only, no individual tracking) |
 | Session duration | Yes | No (requires individual tracking) |
@@ -131,7 +131,7 @@ Sealmetrics is the better choice if you:
 - Want to **measure with minimal, pseudonymised data** — nothing stored on the device, no IP, an identifier that rotates daily — so GDPR, CNIL and AEPD questions about analytics have a short answer
 - Want **conversion attribution that includes visitors who reject consent** for budget decisions
 - Need a **lightweight tracker** that does not slow down your site
-- Want an **AI assistant on your own data** (LENS) out of the box
+- Want to **ask your own AI assistant about your data** through a read-only MCP server
 - Require **analytics data hosted and processed only in the EU** (Dublin)
 
 ---
@@ -178,7 +178,7 @@ Yes. Many customers run both during a transition period. Sealmetrics does not in
 
 ### Does Sealmetrics integrate with Google Ads?
 
-Sealmetrics tracks Google Ads campaigns via UTM parameters and provides ROAS reporting. However, it does not sync audiences back to Google Ads for automated bidding — that requires GA4 with consented user data.
+Sealmetrics tracks Google Ads campaigns via UTM parameters and reports their revenue under last-click attribution. It does not import ad costs, so ROAS is calculated by dividing that revenue by the spend Google Ads reports. However, it does not sync audiences back to Google Ads for automated bidding — that requires GA4 with consented user data.
 
 ### Is Sealmetrics data less detailed than GA4?
 
