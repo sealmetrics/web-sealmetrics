@@ -115,14 +115,29 @@ export default function SearchmetricsVsSealmetricsPage() {
                 searchmetrics.com now returns a 301 permanent redirect to
                 conductor.com
               </a>
-              , which is the technical signal a company uses when a brand is
-              retired rather than paused.
+              . The transition page above confirms the brand is being retired in
+              favour of Conductor's name.
             </p>
             <p>
-              This matters for anyone still searching for the product: there is no
-              standalone Searchmetrics subscription, no separate pricing page, and
-              no independent product roadmap. If you were evaluating it or looking
-              for what it used to cost, Conductor is the only place that question
+              This matters for anyone still searching for the product. Conductor's
+              own transition page says that Searchmetrics features have been
+              integrated into Conductor, and that customers with an active
+              Searchmetrics subscription get their updated Conductor credentials
+              through their account manager. The Searchmetrics subscription now runs
+              on Conductor's access.{" "}
+              <a
+                href="https://www.conductor.com/lp/searchmetrics-conductor/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors"
+              >
+                Conductor's Searchmetrics transition page
+              </a>{" "}
+              (checked 4 December 2026) offers Conductor's free trial, and the
+              product releases it lists are Conductor's.
+              searchmetrics.com has no pricing or product page of its own: pricing
+              and product paths all redirect to conductor.com. If you were evaluating
+              it or looking for what it used to cost, Conductor is where that question
               resolves. We have no commercial relationship with either company and
               no interest in your answer.
             </p>
