@@ -5,13 +5,17 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
+// Full text of DPA-2026-v2.3, generated from docs/legal/DPA_CLIENTES.md in
+// sealmetrics2. To update, edit the Markdown there and regenerate this body;
+// do not paraphrase the contract here.
+
 export const metadata: Metadata = {
   title: "Acuerdo de Encargo de Tratamiento (DPA) — Sealmetrics",
   description:
-    "DPA de Sealmetrics (DPA-2026-v2.1): art. 28 RGPD, garantías AEPD, analítica tratada solo en la UE, subencargados y medidas de seguridad.",
+    "DPA de Sealmetrics (DPA-2026-v2.3): art. 28 RGPD, garantías AEPD, analítica tratada solo en la UE, subencargados y medidas de seguridad.",
   openGraph: {
     title: "Acuerdo de Encargo de Tratamiento (DPA)",
-    description: "Art. 28 RGPD: garantías AEPD de medición de audiencia, analítica tratada solo en la UE, subencargados y medidas de seguridad.",
+    description: "Art. 28 RGPD (v2.3): garantías AEPD de medición de audiencia, analítica tratada solo en la UE, subencargados y medidas de seguridad.",
     url: "https://sealmetrics.com/es/dpa/",
     siteName: "Sealmetrics",
     type: "website",
@@ -22,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Acuerdo de Encargo de Tratamiento (DPA)",
-    description: "Art. 28 RGPD: garantías AEPD de medición de audiencia, analítica tratada solo en la UE, subencargados y medidas de seguridad.",
+    description: "Art. 28 RGPD (v2.3): garantías AEPD de medición de audiencia, analítica tratada solo en la UE, subencargados y medidas de seguridad.",
     images: [ogImage("/es/dpa/")],
   },
   alternates: {
@@ -38,30 +42,18 @@ function H({ children }: { children: React.ReactNode }) {
     </h2>
   );
 }
-function Tbl({ rows }: { rows: string[][] }) {
+function H3({ children }: { children: React.ReactNode }) {
   return (
-    <div className="overflow-x-auto my-4">
-      <table className="w-full text-[0.88rem] border border-warm-100">
-        <tbody>
-          {rows.map((r, i) => (
-            <tr
-              key={i}
-              className={
-                i === 0
-                  ? "bg-paper-white font-medium text-text-primary"
-                  : "border-t border-warm-100"
-              }
-            >
-              {r.map((c, j) => (
-                <td key={j} className="px-3 py-2 align-top">
-                  {c}
-                </td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <h3 className="text-[1.08rem] font-semibold text-text-primary mt-8 mb-2">
+      {children}
+    </h3>
+  );
+}
+function H4({ children }: { children: React.ReactNode }) {
+  return (
+    <h4 className="text-[1rem] font-semibold text-text-primary mt-6 mb-2">
+      {children}
+    </h4>
   );
 }
 
@@ -70,286 +62,147 @@ export default function DpaEsPage() {
     <V5Page>
       <Breadcrumbs items={[{ label: "DPA" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "DPA", url: "/es/dpa" }], "es")} />
-    <section className="pt-12 pb-28 bg-white">
-      <div className="max-w-[800px] mx-auto px-5 sm:px-8">
-        <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
-          Legal
-        </span>
-        <h1 className="headline-hero mb-4">
-          Acuerdo de Encargo de Tratamiento (DPA)
-        </h1>
-        <p className="text-[0.9rem] text-text-tertiary mb-10">
-          Referencia DPA-2026-v2.0 · Última actualización: 24 de agosto de 2026 ·{" "}
-          <a href="/dpa/" className="underline">English version</a> · La versión
-          española es la auténtica.
-        </p>
-
-        <div className="space-y-4 text-[0.95rem] leading-[1.75] text-text-secondary">
-          <p>
-            Acuerdo entre <strong className="text-text-primary">el Cliente</strong>{" "}
-            (el &laquo;Responsable del Tratamiento&raquo;), identificado según
-            los datos de registro de su cuenta, y{" "}
-            <strong className="text-text-primary">Sealmetrics S.L.</strong> (el
-            &laquo;Encargado&raquo; o &laquo;Sealmetrics&raquo;), CIF
-            ESB70933239, Carrer de Tirso de Molina 36, 08940 Cornellà de
-            Llobregat, Barcelona. Entra en vigor con la aceptación de los
-            Términos del Servicio, que lo incorporan por referencia, y prevalece
-            sobre cualquier disposición contradictoria en materia de protección
-            de datos. El servicio aplica protección de datos desde el diseño y
-            por defecto (Art. 25 RGPD): sin cookies ni almacenamiento en el
-            terminal, sin persistencia de IPs y sin identificadores aptos para
-            seguimiento entre sitios. Las partes se rigen por el Art. 28 RGPD,
-            la LOPDGDD y los criterios de la Guía AEPD de medición de audiencia
-            (enero 2024).
+      <section className="pt-12 pb-28 bg-white">
+        <div className="max-w-[800px] mx-auto px-5 sm:px-8">
+          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
+            Legal
+          </span>
+          <h1 className="headline-hero mb-4">Acuerdo de Encargo de Tratamiento (DPA)</h1>
+          <p className="text-[0.9rem] text-text-tertiary mb-10">
+            Referencia DPA-2026-v2.3 · Última actualización: 3 de diciembre de 2026 ·{" "}
+            <a href="/dpa/" className="underline">English version</a> · La versión
+            española es la auténtica.
           </p>
 
-          <H>1-2. Objeto e instrucciones documentadas</H>
-          <p>
-            Sealmetrics trata los Datos del Servicio (Anexo 1) exclusivamente
-            por cuenta y bajo las instrucciones documentadas del Cliente: este
-            DPA y su Anexo 1, los Términos del Servicio y la configuración que
-            el Cliente aplique (eventos de conversión, propiedades,
-            integraciones, exportaciones). No los tratará para ninguna otra
-            finalidad, e informará sin dilación si considera que una
-            instrucción infringe la normativa.
-          </p>
-
-          <H>3. Garantías específicas de medición de audiencia (AEPD)</H>
-          <ul className="list-disc pl-5 space-y-2">
-            <li>
-              <strong className="text-text-primary">No reutilización:</strong>{" "}
-              sin entrenamiento de modelos, sin mejora de algoritmos con datos
-              identificables, sin benchmarking entre clientes, sin cesión ni
-              venta.
-            </li>
-            <li>
-              <strong className="text-text-primary">
-                Restricción de finalidad:
-              </strong>{" "}
-              (a) las mediciones estrictamente necesarias enumeradas por la
-              AEPD; (b) la atribución de marketing (conversiones, importes,
-              tipo de red publicitaria del clic, propiedades) expresamente instruida por
-              el Cliente, cuya base jurídica documenta él como responsable.
-            </li>
-            <li>
-              <strong className="text-text-primary">
-                Independencia multi-editor:
-              </strong>{" "}
-              datos e identificadores técnicos independientes por cliente, no
-              aptos para referencias cruzadas ni medición de alcance unificado
-              entre sitios de distintos responsables.
-            </li>
-            <li>
-              <strong className="text-text-primary">Localización UE</strong>{" "}
-              (cláusula 7) y{" "}
-              <strong className="text-text-primary">
-                evaluación documentada
-              </strong>{" "}
-              conforme a la sección III.C.2 de la guía, actualizada al menos
-              anualmente y disponible a petición.
-            </li>
-          </ul>
-
-          <H>4. Obligaciones del Encargado</H>
-          <p>
-            <strong className="text-text-primary">Confidencialidad</strong> del
-            personal con mínimo privilegio y acceso registrado.{" "}
-            <strong className="text-text-primary">Seguridad</strong> (Art. 32,
-            Anexo 2): cifrado en tránsito y reposo, minimización estructural,
-            retención automática, aislamiento por cuenta.{" "}
-            <strong className="text-text-primary">Subencargados</strong>:
-            autorización general (Anexo 3), notificación con antelación
-            razonable que permita la oposición, obligaciones equivalentes por
-            contrato y responsabilidad plena; los proveedores conectados por el
-            Cliente (BYOK, exportaciones) no son subencargados de Sealmetrics.{" "}
-            <strong className="text-text-primary">Derechos</strong>: aplica el
-            Art. 11 RGPD — Sealmetrics no puede identificar a los visitantes;
-            asiste documentando el tratamiento y reenvía sin dilación las
-            solicitudes recibidas.{" "}
-            <strong className="text-text-primary">Brechas</strong>: notificación
-            sin dilación indebida con el contenido del Art. 33.3, por fases si
-            es preciso, y registro interno (Art. 33.5).{" "}
-            <strong className="text-text-primary">DPIA</strong>: asistencia y
-            documentación técnica a disposición.{" "}
-            <strong className="text-text-primary">Auditorías</strong>: máximo
-            una por período de 12 meses, preaviso de 30 días, en horario
-            laboral, cada parte con sus costes salvo incumplimiento material.{" "}
-            <strong className="text-text-primary">Fin del tratamiento</strong>:
-            30 días para exportar (API/BigQuery) y, a elección del Cliente,
-            supresión o devolución en plazo razonable, salvo obligación legal
-            de conservación.
-          </p>
-
-          <H>5. Obligaciones del Responsable</H>
-          <p>
-            Garantizar la licitud y el deber de información (Arts. 13-14, con
-            texto sugerido por Sealmetrics);{" "}
-            <strong className="text-text-primary">
-              no instrumentar datos personales en campos libres
-            </strong>{" "}
-            (properties, parámetros de URL, nombres de campaña — emails,
-            teléfonos, documentos), pudiendo Sealmetrics aplicar filtros de
-            detección y redacción como salvaguarda adicional; configurar el
-            Servicio conforme a sus obligaciones; documentar la base jurídica
-            de la capa de atribución cuando la active; y atender los derechos
-            de los interesados.
-          </p>
-
-          <H>6. Servicios dirigidos por el Cliente</H>
-          <p>
-            Bajo BYOK, los prompts van al proveedor de IA elegido por el
-            Cliente, por su cuenta y responsabilidad; Sealmetrics es mero
-            transmisor. El proveedor por defecto (&laquo;Seal AI&raquo;) opera
-            íntegramente en la UE. Los datos exportados a infraestructura del
-            Cliente (API, BigQuery, webhooks, informes) son, desde su
-            recepción, tratamiento propio del Cliente, incluida cualquier
-            transferencia internacional.
-          </p>
-
-          <H>7. Localización y transferencias</H>
-          <p>
-            Los datos de visitantes se tratan y almacenan{" "}
-            <strong className="text-text-primary">
-              exclusivamente en la Unión Europea
-            </strong>
-            , incluida la inferencia de IA por defecto (Scaleway, París, zero
-            data retention), sin depender del Data Privacy Framework ni de
-            SCCs. Única excepción (Anexo 3): los emails del servicio a usuarios
-            de la cuenta vía Resend, Inc. (EE.UU., SCCs/DPF), sin afectar a
-            ningún dato de visitantes. Cualquier futuro subencargado extra-EEE
-            exigiría preaviso, instrumento válido del Capítulo V y evaluación
-            de impacto de la transferencia documentada.
-          </p>
-
-          <H>8. Responsabilidad</H>
-          <p>
-            Cada parte responde conforme al Art. 82 RGPD: Sealmetrics solo por
-            incumplir obligaciones propias de encargado o actuar fuera de las
-            instrucciones lícitas; el Cliente en los demás casos. Sin
-            indemnizaciones convencionales; excluidos daños indirectos y lucro
-            cesante en la máxima medida permitida. El{" "}
-            <strong className="text-text-primary">remedio único</strong> del
-            Cliente consiste en créditos o condonación de cuotas futuras, hasta
-            el equivalente a las cuotas de los 12 meses anteriores; en ningún
-            caso devolución de importes ya abonados ni pago dinerario. Estos
-            límites no aplican donde la ley no lo permite (dolo o culpa grave,
-            reclamaciones de interesados vía Art. 82, sanciones de autoridad
-            por incumplimiento propio).
-          </p>
-
-          <H>9. Duración, ley y jurisdicción</H>
-          <p>
-            Vigente mientras Sealmetrics trate Datos del Servicio; sobreviven
-            las cláusulas de confidencialidad y fin del tratamiento.
-            Modificaciones con antelación razonable. Ley española; juzgados y
-            tribunales de Barcelona; autoridad de referencia: AEPD.
-            Notificaciones: privacy@sealmetrics.com.
-          </p>
-
-          <H>Anexo 1 — Descripción del tratamiento</H>
-          <p>
-            Analítica web sin consentimiento. Finalidad A: medición de
-            audiencia agregada. Finalidad B (opcional, por configuración del
-            Cliente): atribución de marketing. Interesados: visitantes de los
-            sitios del Cliente. Datos: navegación (URLs, referente, engagement),
-            técnicos (dispositivo/navegador/SO derivados del user agent, zona
-            horaria),{" "}
-            <strong className="text-text-primary">
-              país derivado de la zona horaria del navegador — no de la IP
-            </strong>{" "}
-            (en cuentas con detección de agentes, país por IP transitorio como
-            señal antifraude, sin persistir la IP), identificador de sesión
-            efímero calculado en el navegador sin almacenamiento en el
-            dispositivo, independiente por cliente y seudonimizado en servidor
-            con clave secreta y salt diario destruido en la rotación, UTMs y —
-            en la Finalidad B — el tipo de red publicitaria del clic (el valor
-            del identificador de clic no se almacena), conversiones, importes y
-            propiedades. No se almacenan: IPs, user agent en bruto, valores de
-            identificadores de clic, cookies o storage, nombres o emails de
-            visitantes, categorías especiales, identificadores aptos para
-            enlace entre sitios o entre días.
-          </p>
-          <Tbl
-            rows={[
-              ["Datos", "Conservación (TTL automático)"],
-              ["Registro técnico a nivel de evento (URLs completas; sin user agent en bruto)", "1 día"],
-              ["Agregados horarios", "90 días"],
-              ["Agregados diarios, conversiones y propiedades", "24 meses"],
-              ["Estado de sesión (memoria operativa)", "2 horas"],
-              ["Salt diario de seudonimización de sesión", "24 horas (destruido en la rotación; excluido de backups)"],
-              ["Tras la terminación del contrato", "30 días de exportación + supresión"],
-            ]}
-          />
-
-          <H>Anexo 2 — Medidas de seguridad</H>
-          <p>
-            TLS 1.2+ en tránsito (incluida la inferencia de IA); AES-256 en
-            reposo; seudonimización efímera server-side del identificador de
-            sesión (HMAC con clave secreta sobre un salt diario destruido en la
-            rotación y excluido de backups); minimización estructural (sin persistencia de IP, sin
-            storage en el terminal); aislamiento lógico por cliente; retención
-            por TTL a nivel de base de datos; RBAC, MFA y mínimo privilegio con
-            accesos registrados; claves solo en gestores de secretos y
-            prohibición de registrar contenido en la cadena de IA;
-            endurecimiento de la cadena de suministro de dependencias; backups
-            cifrados (30 días); monitorización de seguridad. Organizativas:
-            formación, confidencialidad, procedimientos documentados de brechas
-            y derechos, contratos Art. 28 con todos los subencargados,
-            auditoría interna periódica.
-          </p>
-
-          <H>Anexo 3 — Subencargados autorizados</H>
-          <Tbl
-            rows={[
-              ["Subencargado", "Ubicación", "Servicio"],
-              [
-                "Noraina Limited",
-                "Irlanda (UE)",
-                "Alojamiento de infraestructura y bases de datos — todos los Datos del Servicio",
-              ],
-              [
-                "Scaleway SAS (grupo Iliad)",
-                "París, Francia (UE)",
-                "Inferencia LLM gestionada del proveedor de IA por defecto «Seal AI» (modelo abierto, zero data retention; solo contadores de tokens)",
-              ],
-              [
-                "Resend (Plus Five Five, Inc.)",
-                "EE.UU. — SCCs + certificación EU-US DPF",
-                "Emails del servicio a usuarios de la cuenta (verificaciones, alertas, informes); sin datos de visitantes",
-              ],
-            ]}
-          />
-          <p>
-            Los proveedores de IA conectados por el Cliente (BYOK) no son
-            subencargados de Sealmetrics. Los proveedores de facturación y
-            anti-abuso tratan datos de los que Sealmetrics es responsable y se
-            documentan en la{" "}
-            <a href="/privacy/" className="underline">
-              Política de Privacidad
-            </a>
-            . Suscripción a cambios: privacy@sealmetrics.com.
-          </p>
-
-          <H>Anexo 4 — Marco de transferencias (condicional)</H>
-          <p>
-            En el flujo estándar no hay transferencias de datos de visitantes
-            fuera del EEE. Si en el futuro se incorporase un subencargado
-            extra-EEE: SCCs de la Decisión 2021/914 (módulo aplicable), ley
-            española, AEPD como autoridad de referencia, Anexos I/II de las
-            SCCs por referencia a los Anexos 1 y 2, y evaluación de impacto de
-            la transferencia previa y documentada.
-          </p>
-
-          <p className="pt-6 border-t border-warm-100 text-[0.85rem] text-text-tertiary">
-            Este Acuerdo se entiende aceptado con la aceptación de los{" "}
-            <a href="/terms/" className="underline">
-              Términos del Servicio
-            </a>
-            . Para copias firmadas individualmente: privacy@sealmetrics.com.
-          </p>
+          <div className="space-y-4 text-[0.95rem] leading-[1.75] text-text-secondary">
+            <H>Data Processing Agreement — Artículo 28 RGPD</H>
+            <p><strong className="text-text-primary">Entre:</strong></p>
+            <p><strong className="text-text-primary">El Cliente</strong> (en adelante, el &quot;<strong className="text-text-primary">Responsable del Tratamiento</strong>&quot; o &quot;Cliente&quot;), identificado según los datos de registro de su cuenta,</p>
+            <p><strong className="text-text-primary">Y:</strong></p>
+            <p><strong className="text-text-primary">Sealmetrics S.L.</strong>, con CIF ESB70933239 y domicilio en Carrer de Tirso de Molina 36, 08940 Cornellà de Llobregat, Barcelona, España (en adelante, el &quot;<strong className="text-text-primary">Encargado del Tratamiento</strong>&quot; o &quot;Sealmetrics&quot;).</p>
+            <p><strong className="text-text-primary">Fecha de entrada en vigor:</strong> la fecha de aceptación de los Términos del Servicio de Sealmetrics, que incorporan este DPA por referencia.</p>
+            <p><strong className="text-text-primary">Referencia:</strong> DPA-2026-v2.3</p>
+            <hr className="my-8 border-warm-100" />
+            <H>EXPONEN</H>
+            <p>I. El Cliente ha contratado el servicio de medición de audiencia y analítica web de Sealmetrics conforme a los Términos del Servicio.</p>
+            <p>II. En la prestación del servicio, Sealmetrics trata por cuenta del Cliente datos relativos a los visitantes de sus sitios web, que tienen la consideración de <strong className="text-text-primary">datos personales seudonimizados</strong> (no anónimos). El servicio está diseñado conforme a los principios de protección de datos desde el diseño y por defecto (Art. 25 RGPD): sin cookies ni almacenamiento en el equipo terminal, sin persistencia de direcciones IP en la base de datos analítica y con un identificador de sesión seudonimizado y efímero, no apto para seguimiento entre sitios ni entre días.</p>
+            <p>III. Las partes formalizan las condiciones de dicho encargo conforme al Art. 28 del Reglamento (UE) 2016/679 (&quot;RGPD&quot;), la LOPDGDD (LO 3/2018) y los criterios de la Guía de la AEPD sobre el uso de cookies para herramientas de medición de audiencia (enero 2024).</p>
+            <p>IV. Este DPA forma parte integrante de los Términos del Servicio y <strong className="text-text-primary">prevalece</strong> sobre cualquier disposición contradictoria de estos en materia de protección de datos.</p>
+            <hr className="my-8 border-warm-100" />
+            <H>CLÁUSULAS</H>
+            <H3>1. DEFINICIONES</H3>
+            <p>Los términos &quot;datos personales&quot;, &quot;tratamiento&quot;, &quot;responsable&quot;, &quot;encargado&quot;, &quot;violación de la seguridad de los datos personales&quot; y &quot;autoridad de control&quot; tienen el significado del Art. 4 RGPD. Además:</p>
+            <div className="overflow-x-auto my-4"><table className="w-full text-[0.88rem] border border-warm-100"><thead><tr className="bg-paper-white text-text-primary"><th scope="col" className="px-3 py-2 text-left align-top font-medium">Término</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Definición</th></tr></thead><tbody><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Servicio</strong></td><td className="px-3 py-2 align-top">La plataforma de analítica web de Sealmetrics descrita en los Términos del Servicio</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Datos del Servicio</strong></td><td className="px-3 py-2 align-top">Los datos tratados por cuenta del Cliente descritos en el Anexo 1</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Subencargado</strong></td><td className="px-3 py-2 align-top">Tercero contratado por Sealmetrics que trate Datos del Servicio</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Interesados</strong></td><td className="px-3 py-2 align-top">Los visitantes de los sitios web del Cliente que integran el Servicio</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">BYOK</strong></td><td className="px-3 py-2 align-top">&quot;Bring Your Own Key&quot;: configuración opcional por la que el Cliente conecta su propia clave de un proveedor de IA externo</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">SCCs</strong></td><td className="px-3 py-2 align-top">Cláusulas Contractuales Estándar de la Decisión de Ejecución (UE) 2021/914</td></tr></tbody></table></div>
+            <H3>2. OBJETO, NATURALEZA Y ALCANCE</H3>
+            <p>2.1. Este Acuerdo regula el tratamiento de Datos del Servicio que Sealmetrics realiza <strong className="text-text-primary">por cuenta y bajo las instrucciones documentadas del Cliente</strong>, con el objeto, duración, naturaleza, finalidad, tipos de datos y categorías de interesados descritos en el <strong className="text-text-primary">Anexo 1</strong>.</p>
+            <p>2.2. <strong className="text-text-primary">Instrucciones documentadas.</strong> Constituyen la instrucción completa y documentada del Cliente: (i) este DPA y su Anexo 1; (ii) los Términos del Servicio; y (iii) la configuración que el Cliente aplique en la plataforma (eventos de conversión, propiedades, integraciones, exportaciones). Sealmetrics no tratará los Datos del Servicio para ninguna otra finalidad.</p>
+            <p>2.3. Sealmetrics informará sin dilación al Cliente si, a su juicio, una instrucción infringe el RGPD u otra normativa de protección de datos aplicable, quedando facultada para suspender su ejecución hasta que se aclare.</p>
+            <H3>3. GARANTÍAS ESPECÍFICAS DE MEDICIÓN DE AUDIENCIA (criterios AEPD)</H3>
+            <p>En cumplimiento de las garantías contractuales que la Guía AEPD de medición de audiencia (enero 2024, sección III.C) exige al proveedor, Sealmetrics se obliga frente al Cliente a:</p>
+            <p>3.1. <strong className="text-text-primary">No reutilización.</strong> No reutilizar los Datos del Servicio para ninguna finalidad propia ni de terceros: ni entrenamiento de modelos, ni mejora de algoritmos con datos identificables, ni benchmarking entre clientes, ni cesión o venta. Los Datos del Servicio se tratan en nombre exclusivo del Cliente.</p>
+            <p>3.2. <strong className="text-text-primary">Restricción de finalidad.</strong> Limitar el tratamiento a: (a) las mediciones de audiencia estrictamente necesarias enumeradas por la AEPD (audiencia página a página; referentes; tipo de dispositivo, navegador y pantalla; tiempos y tasas de interacción; acciones del usuario; zona geográfica a nivel de país); y (b) las funcionalidades de atribución de marketing (conversiones, importes, tipo de red publicitaria del clic y propiedades de conversión) <strong className="text-text-primary">expresamente instruidas por el Cliente</strong> mediante su configuración, cuya base jurídica como responsable corresponde documentar al Cliente (cláusula 5.4).</p>
+            <p>3.3. <strong className="text-text-primary">Independencia multi-editor.</strong> Recopilar, tratar y almacenar los Datos del Servicio de forma <strong className="text-text-primary">independiente para cada cliente</strong>, con aislamiento lógico por cuenta en todas las capas de almacenamiento, y emplear identificadores técnicos independientes por cliente, no aptos para referencias cruzadas, duplicación de perfiles ni medición de alcance unificado entre sitios de distintos responsables.</p>
+            <p>3.4. <strong className="text-text-primary">Localización.</strong> Tratar los Datos del Servicio íntegramente en la Unión Europea (cláusula 7).</p>
+            <p>3.5. <strong className="text-text-primary">Evaluación documentada.</strong> Mantener a disposición del Cliente una evaluación documentada de la configuración del Servicio frente a los requisitos de la citada guía (sección III.C.2), actualizada al menos anualmente, que el Cliente puede solicitar para su propia documentación de cumplimiento.</p>
+            <p>3.6. <strong className="text-text-primary">Transparencia: texto modelo y cambios del tratamiento</strong> (Art. 28.3.f RGPD). Para asistir al Cliente en su deber de información (Arts. 12-14 RGPD), Sealmetrics se obliga a:</p>
+            <p>a) <strong className="text-text-primary">Texto modelo exacto.</strong> Mantener publicado y en el dashboard un texto modelo de información a los Interesados, versionado, que describa con exactitud el tratamiento que realiza el Servicio según la configuración de cada sitio (bloques por funcionalidad activada). Sealmetrics responde de la <strong className="text-text-primary">exactitud técnica</strong> de esa descripción. La adaptación jurídica, la elección de base jurídica y su publicación corresponden al Cliente (cláusula 5.1).</p>
+            <p>b) <strong className="text-text-primary">Aviso de cambios.</strong> Notificar al Cliente, por email a la cuenta y en el dashboard, cualquier cambio en el tratamiento que afecte a la información que debe facilitarse a los Interesados, junto con la nueva versión del texto modelo:</p>
+            <ul className="list-disc pl-10 space-y-2"><li>con al menos <strong className="text-text-primary">30 días de antelación</strong> a su aplicación;</li><li>salvo que el cambio reduzca el tratamiento o sea necesario por motivos legales o de seguridad, en cuyo caso se notificará sin dilación.</li></ul>
+            <p>c) <strong className="text-text-primary">Información contextual.</strong> Mostrar el bloque de información correspondiente cuando el Cliente active una funcionalidad que lo requiera (atribución de conversiones, integraciones de comercio electrónico, detección de tráfico automatizado, IA, exportaciones).</p>
+            <p>d) <strong className="text-text-primary">Registro de confirmaciones.</strong> Conservar un registro de las confirmaciones del Cliente previstas en la cláusula 5.1.c: usuario, fecha, sitio, versión del texto y funcionalidades activas en ese momento. El registro se facilitará al Cliente a su solicitud.</p>
+            <H3>4. OBLIGACIONES DEL ENCARGADO</H3>
+            <H4>4.1. Confidencialidad</H4>
+            <p>Las personas autorizadas a tratar Datos del Servicio están sujetas a compromiso contractual de confidencialidad, subsistente tras la finalización de su relación con Sealmetrics. El acceso se rige por el principio de mínimo privilegio y queda registrado.</p>
+            <H4>4.2. Seguridad (Art. 32)</H4>
+            <p>Sealmetrics implementa y mantiene las medidas técnicas y organizativas del <strong className="text-text-primary">Anexo 2</strong>, apropiadas al riesgo del tratamiento, incluyendo cifrado en tránsito y de los secretos de aplicación en reposo, minimización estructural (sin persistencia de IP en la base analítica, sin almacenamiento en el terminal), plazos de conservación aplicados de forma automática, aislamiento por cuenta y gestión de incidentes. Podrá actualizarlas siempre que no reduzcan el nivel de protección.</p>
+            <H4>4.3. Subencargados</H4>
+            <p>a) El Cliente otorga <strong className="text-text-primary">autorización general</strong> para los subencargados del <strong className="text-text-primary">Anexo 3</strong>, publicados y mantenidos en la lista de subencargados de Sealmetrics.</p>
+            <p>b) Sealmetrics notificará las altas o sustituciones <strong className="text-text-primary">con antelación razonable que permita al Cliente ejercer su derecho de oposición</strong> (vía la lista pública y/o email a la cuenta). El Cliente podrá oponerse por motivos razonables de protección de datos; de no alcanzarse solución, podrá resolver el Servicio afectado sin penalización.</p>
+            <p>c) Sealmetrics impondrá a cada subencargado, por contrato, obligaciones equivalentes a las de este DPA, y responderá ante el Cliente del cumplimiento de sus subencargados.</p>
+            <p>d) <strong className="text-text-primary">Los proveedores conectados por el Cliente no son subencargados de Sealmetrics</strong>: los proveedores de IA configurados en modalidad BYOK y los destinos de exportación elegidos por el Cliente (cláusula 6) actúan por designación directa del Cliente.</p>
+            <H4>4.4. Asistencia en derechos de los interesados (Arts. 11 y 12-22)</H4>
+            <p>a) Por la naturaleza del Servicio, Sealmetrics <strong className="text-text-primary">no dispone de medios para identificar a los Interesados</strong> a partir de los Datos del Servicio: no existen identificadores directos, la IP no se persiste en la base analítica y el identificador de sesión es un seudónimo efímero. Resulta de aplicación el <strong className="text-text-primary">Art. 11 RGPD</strong>. Si el Cliente recibe una solicitud de derechos de un visitante, Sealmetrics le asistirá:</p>
+            <ul className="list-disc pl-10 space-y-2"><li>facilitando la descripción del tratamiento;</li><li>confirmando la imposibilidad de identificación con carácter general;</li><li>si el interesado aporta información adicional que figure en los Datos del Servicio (por ejemplo, un valor enviado por el Cliente como propiedad de conversión), buscando y, en su caso, suprimiendo los registros correspondientes.</li></ul>
+            <p>b) Sealmetrics remitirá al Cliente <strong className="text-text-primary">sin dilación indebida</strong> cualquier solicitud recibida directamente de un Interesado, sin responderla salvo instrucción del Cliente.</p>
+            <p>c) Sealmetrics atenderá la supresión de los Datos del Servicio de una cuenta a instrucción del Cliente (cláusula 4.8).</p>
+            <H4>4.5. Violaciones de seguridad (Arts. 33-34)</H4>
+            <p>a) Sealmetrics notificará al Cliente <strong className="text-text-primary">sin dilación indebida</strong> desde que tenga conocimiento de una violación de seguridad que afecte a Datos del Servicio (redacción del Art. 33.2 RGPD), teniendo en cuenta el plazo de 72 horas del que dispone el Cliente frente a la autoridad de control.</p>
+            <p>b) La notificación incluirá, en la medida disponible: naturaleza de la violación, categorías y volumen aproximado de interesados y registros afectados, consecuencias probables, medidas adoptadas o propuestas, y punto de contacto. La información podrá facilitarse por fases.</p>
+            <p>c) Sealmetrics colaborará con el Cliente en sus obligaciones de notificación a la autoridad de control y comunicación a los interesados, y documentará internamente toda violación conforme al Art. 33.5.</p>
+            <H4>4.6. Asistencia en DPIA y consultas previas (Arts. 35-36)</H4>
+            <p>Sealmetrics asistirá al Cliente, teniendo en cuenta la información de que dispone, en la realización de evaluaciones de impacto y consultas previas relativas al Servicio, y mantiene a disposición del Cliente documentación técnica del tratamiento (arquitectura, inventario de datos, plazos de conservación, evaluación AEPD de la cláusula 3.5).</p>
+            <H4>4.7. Información y auditorías (Art. 28.3.h)</H4>
+            <p>a) Sealmetrics pondrá a disposición del Cliente la información necesaria para demostrar el cumplimiento de este DPA, incluida la documentación de la cláusula 4.6.</p>
+            <p>b) El Cliente (o un auditor independiente no competidor de Sealmetrics, sujeto a confidencialidad) podrá realizar auditorías, incluidas inspecciones, con preaviso mínimo de <strong className="text-text-primary">30 días</strong>, máximo una vez por período de 12 meses salvo violación de seguridad o requerimiento de autoridad, en horario laboral y sin interferir de forma desproporcionada en las operaciones. Cada parte asumirá sus costes; si la auditoría revela un incumplimiento material, los costes razonables serán de cuenta de Sealmetrics.</p>
+            <H4>4.8. Finalización del tratamiento (Art. 28.3.g)</H4>
+            <p>a) A la terminación del Servicio, el Cliente dispondrá de <strong className="text-text-primary">30 días</strong> para exportar sus datos (API y/o integración BigQuery).</p>
+            <p>b) A elección del Cliente, Sealmetrics suprimirá o devolverá los Datos del Servicio y suprimirá las copias existentes <strong className="text-text-primary">en un plazo razonable</strong> tras el vencimiento del período de exportación, salvo obligación legal de conservación, en cuyo caso los datos quedarán bloqueados.</p>
+            <p>c) Con independencia de lo anterior, los plazos de conservación automáticos del Anexo 1 siguen aplicando durante la vigencia del Servicio.</p>
+            <H3>5. OBLIGACIONES DEL RESPONSABLE</H3>
+            <p>5.1. <strong className="text-text-primary">Licitud e información a los Interesados.</strong> Garantizar la licitud del tratamiento encomendado, disponer de la base jurídica aplicable y cumplir su deber de información a los Interesados (Arts. 12-14 RGPD). En particular, el Cliente se obliga a:</p>
+            <p>a) Incorporar a la política de privacidad de cada sitio en que instale el Servicio una información que refleje fielmente el tratamiento descrito en el Anexo 1 y en el texto modelo de la cláusula 3.6, incluidos los bloques de las funcionalidades que tenga activadas. Debe hacerlo antes de instalar el Servicio o, en los sitios ya instalados, en el plazo de 30 días desde la entrada en vigor de esta versión del DPA. En particular, no describirá como &quot;anónimos&quot; los datos tratados por el Servicio.</p>
+            <p>b) Actualizar esa información en un plazo de <strong className="text-text-primary">30 días</strong> desde que Sealmetrics le notifique un cambio conforme a la cláusula 3.6.b, o antes de activar una funcionalidad que requiera un bloque adicional.</p>
+            <p>c) Confirmar en el dashboard, a través de un usuario con facultades para ello, que ha realizado las actuaciones de las letras a) y b). La confirmación es una <strong className="text-text-primary">declaración del Cliente</strong> y queda registrada conforme a la cláusula 3.6.d. La falta de confirmación no exime al Cliente de su obligación ni traslada a Sealmetrics la responsabilidad por el deber de información.</p>
+            <p>5.2. <strong className="text-text-primary">No instrumentar datos personales</strong>: el Cliente se obliga a no enviar al Servicio datos personales directos a través de campos de libre configuración — propiedades de conversión, parámetros de URL, nombres de campaña o similares (p. ej. emails, teléfonos, documentos de identidad). Sealmetrics podrá aplicar filtros técnicos de detección y redacción de tales datos como salvaguarda adicional, sin que ello exima al Cliente de esta obligación. Los datos así introducidos en contravención de esta cláusula se tratarán como Datos del Servicio a efectos de seguridad, pero la responsabilidad de su licitud corresponde al Cliente.</p>
+            <p>5.3. Configurar el Servicio conforme a sus propias obligaciones, incluida la decisión de activar conversiones, propiedades, integraciones de comercio electrónico, exportaciones, BYOK o funcionalidades de detección de tráfico automatizado. La detección de tráfico automatizado (Finalidad C del Anexo 1) <strong className="text-text-primary">solo se activará por instrucción expresa y documentada del Cliente</strong>, dada en la plataforma o por escrito. Sealmetrics no la activará por iniciativa propia.</p>
+            <p>5.4. Documentar, como responsable, la base jurídica de la capa de atribución de marketing cuando la active (cláusula 3.2.b), para lo que Sealmetrics facilita documentación de apoyo.</p>
+            <p>5.5. Atender las solicitudes de derechos de los Interesados y notificar a Sealmetrics los cambios que afecten al tratamiento.</p>
+            <H3>6. SERVICIOS DIRIGIDOS POR EL CLIENTE (BYOK, exportaciones, webhooks)</H3>
+            <p>6.1. <strong className="text-text-primary">BYOK.</strong> Si el Cliente configura una clave propia de un proveedor de IA externo, los prompts correspondientes se remiten a dicho proveedor <strong className="text-text-primary">por cuenta y bajo la responsabilidad del Cliente</strong>, conforme a los términos y garantías de transferencia que el Cliente tenga con ese proveedor. Sealmetrics actúa como mero transmisor y no responde de dicho proveedor. El proveedor por defecto (&quot;Seal AI&quot;) no requiere configuración y se presta íntegramente en la UE (Anexo 3).</p>
+            <p>6.2. <strong className="text-text-primary">Exportaciones y webhooks.</strong> Los datos exportados a infraestructura del Cliente (API, BigQuery, webhooks, informes) quedan, desde su recepción, bajo responsabilidad exclusiva del Cliente como tratamiento propio, incluida cualquier transferencia internacional que el destino implique.</p>
+            <H3>7. LOCALIZACIÓN Y TRANSFERENCIAS INTERNACIONALES</H3>
+            <p>7.1. <strong className="text-text-primary">Regla general: sin transferencias en el flujo de analítica.</strong> Los datos de los visitantes de los sitios del Cliente se tratan y almacenan <strong className="text-text-primary">exclusivamente en la Unión Europea</strong>, incluida la inferencia de IA del proveedor por defecto (Scaleway, París, con zero data retention). Ese flujo no depende del EU-US Data Privacy Framework ni de SCCs. Única excepción del Anexo 3: el envío de emails del servicio (verificaciones, alertas, informes con métricas agregadas) a los usuarios de la cuenta del Cliente a través de Resend, Inc. (EE.UU.), amparado en SCCs/DPF — sin que ello afecte a ningún dato de visitantes.</p>
+            <p>7.2. Si en el futuro un subencargado requiriese tratar Datos del Servicio fuera del EEE, Sealmetrics: (i) lo notificará conforme a la cláusula 4.3.b; (ii) garantizará un instrumento válido del Capítulo V (decisión de adecuación o SCCs con medidas suplementarias, según el <strong className="text-text-primary">Anexo 4</strong>); y (iii) realizará y documentará la correspondiente evaluación de impacto de la transferencia.</p>
+            <p>7.3. Las transferencias derivadas de servicios dirigidos por el Cliente (cláusula 6) son responsabilidad del Cliente.</p>
+            <H3>8. RESPONSABILIDAD</H3>
+            <p>8.1. <strong className="text-text-primary">Reparto legal.</strong> Cada parte responde conforme al Art. 82 RGPD: Sealmetrics, únicamente cuando incumpla obligaciones del RGPD dirigidas específicamente a los encargados o actúe al margen de las instrucciones lícitas del Cliente; el Cliente, en los demás casos (incluida la licitud de la base jurídica, el deber de información y los datos que instrumente en contravención de la cláusula 5.2).</p>
+            <p>8.2. <strong className="text-text-primary">Sin indemnizaciones adicionales.</strong> Ninguna de las partes asume frente a la otra obligaciones de indemnización distintas de las que resulten imperativamente de la ley. Quedan excluidos, en la máxima medida permitida, el lucro cesante, la pérdida de negocio o de datos del propio Cliente y cualesquiera daños indirectos o consecuenciales.</p>
+            <p>8.3. <strong className="text-text-primary">Remedio único.</strong> En la máxima medida permitida por la ley, el <strong className="text-text-primary">único remedio</strong> del Cliente frente a Sealmetrics por incumplimientos de este DPA consiste en <strong className="text-text-primary">créditos o condonación de cuotas futuras del Servicio</strong>, hasta un máximo agregado equivalente a las cuotas de los 12 meses anteriores al hecho causante. <strong className="text-text-primary">En ningún caso procederá la devolución de importes ya abonados ni pago dinerario alguno</strong> por parte de Sealmetrics.</p>
+            <p>8.4. <strong className="text-text-primary">Límites imperativos.</strong> Las limitaciones anteriores no aplican donde la ley no lo permite: responsabilidad por dolo o culpa grave (Art. 1102 CC), reclamaciones de los interesados al amparo del Art. 82 RGPD y sanciones que una autoridad de control imponga a cada parte por su propio incumplimiento — riesgos que ningún contrato entre las partes puede excluir.</p>
+            <H3>9. DURACIÓN, MODIFICACIÓN, LEY Y JURISDICCIÓN</H3>
+            <p>9.1. Este DPA rige desde la aceptación de los Términos y mientras Sealmetrics trate Datos del Servicio; las cláusulas 4.1 y 4.8 sobreviven a su terminación.</p>
+            <p>9.2. Las modificaciones de este DPA se comunicarán con antelación razonable; los Anexos 2 y 3 podrán actualizarse conforme a sus propios mecanismos (4.2 y 4.3).</p>
+            <p>9.3. Este Acuerdo se rige por la <strong className="text-text-primary">legislación española</strong>. Las partes se someten a los juzgados y tribunales de <strong className="text-text-primary">Barcelona</strong>, salvo norma imperativa en contrario. Autoridad de control de referencia del Encargado: <strong className="text-text-primary">Agencia Española de Protección de Datos (AEPD)</strong>.</p>
+            <H3>10. COMUNICACIONES</H3>
+            <ul className="list-disc pl-5 space-y-2"><li><strong className="text-text-primary">Sealmetrics</strong> — privacy@sealmetrics.com · Carrer de Tirso de Molina 36, 08940 Cornellà de Llobregat, Barcelona.</li><li><strong className="text-text-primary">Cliente</strong> — el email y dirección registrados en su cuenta.</li></ul>
+            <hr className="my-8 border-warm-100" />
+            <H>ANEXO 1 — DESCRIPCIÓN DEL TRATAMIENTO (Art. 28.3 RGPD)</H>
+            <H3>A1.1 Objeto, naturaleza y finalidad</H3>
+            <div className="overflow-x-auto my-4"><table className="w-full text-[0.88rem] border border-warm-100"><thead><tr className="bg-paper-white text-text-primary"><th scope="col" className="px-3 py-2 text-left align-top font-medium">Aspecto</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Descripción</th></tr></thead><tbody><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Objeto</strong></td><td className="px-3 py-2 align-top">Medición de audiencia y analítica web de los sitios del Cliente</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Naturaleza</strong></td><td className="px-3 py-2 align-top">Recogida vía píxel JavaScript, transporte, agregación estadística, almacenamiento con plazos automáticos, visualización, generación de insights con IA sobre datos agregados, exportación</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Finalidad A — Medición de audiencia</strong></td><td className="px-3 py-2 align-top">Estadísticas agregadas de audiencia y rendimiento (las mediciones estrictamente necesarias de la guía AEPD)</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Finalidad B — Atribución (opcional, por configuración del Cliente)</strong></td><td className="px-3 py-2 align-top">Conversiones, importes, tipo de red publicitaria del clic de campaña (el valor del identificador de clic no se almacena) y propiedades de conversión definidas por el Cliente. En la integración con Shopify, incluye la asociación del identificador de sesión al carrito y al pedido para atribuir la compra</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Finalidad C — Detección de tráfico automatizado (opcional, solo por instrucción expresa del Cliente)</strong></td><td className="px-3 py-2 align-top">Clasificación de cada visita como humana o automatizada (bots y navegadores automatizados) para preservar la integridad de las estadísticas, a partir de señales técnicas adicionales del navegador, patrones de interacción y datos de red derivados de la IP de forma transitoria</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Duración</strong></td><td className="px-3 py-2 align-top">La vigencia del Servicio, con los plazos de conservación de A1.4</td></tr></tbody></table></div>
+            <H3>A1.2 Categorías de interesados y de datos</H3>
+            <p><strong className="text-text-primary">Interesados</strong>: visitantes de los sitios web del Cliente.</p>
+            <div className="overflow-x-auto my-4"><table className="w-full text-[0.88rem] border border-warm-100"><thead><tr className="bg-paper-white text-text-primary"><th scope="col" className="px-3 py-2 text-left align-top font-medium">Categoría</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Datos</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Detalle relevante</th></tr></thead><tbody><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Navegación</td><td className="px-3 py-2 align-top">URL visitada, referente, página de entrada, eventos, duración/engagement</td><td className="px-3 py-2 align-top">Las URL pueden contener parámetros definidos por el Cliente (ver cláusula 5.2)</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Técnicos</td><td className="px-3 py-2 align-top">Tipo de dispositivo, navegador, sistema operativo (derivados del user agent), zona horaria del navegador</td><td className="px-3 py-2 align-top"><strong className="text-text-primary">El user agent en bruto no se conserva</strong> (solo los derivados); el registro técnico de evento se conserva 1 día</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Dirección IP</td><td className="px-3 py-2 align-top">Recibida en cada petición</td><td className="px-3 py-2 align-top">Uso transitorio para filtrado de abuso (y, en Finalidad C, para derivar país y red). <strong className="text-text-primary">No se almacena en la base de datos analítica.</strong> Puede permanecer en las colas internas de procesamiento hasta su consumo y, si el procesamiento falla, en colas de reintento hasta 7 días. La eliminación de la IP de este transporte está en curso</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Ubicación</td><td className="px-3 py-2 align-top"><strong className="text-text-primary">País derivado de la zona horaria del navegador</strong> (no de la IP). En cuentas con detección de tráfico automatizado activada, país adicional derivado de la IP de forma transitoria como señal antifraude, sin persistir la IP</td><td className="px-3 py-2 align-top"></td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Identificador técnico</td><td className="px-3 py-2 align-top">Identificador de sesión efímero, calculado en el navegador a partir de características técnicas <strong className="text-text-primary">leídas del equipo terminal</strong> (p. ej. navegador, idiomas, zona horaria, pantalla, capacidades del dispositivo), <strong className="text-text-primary">sin almacenamiento en el dispositivo</strong> (sin cookies ni storage) e independiente por cliente. Se <strong className="text-text-primary">seudonimiza en servidor</strong> (HMAC con clave secreta y salt diario que se destruye en la rotación) antes de cualquier uso o almacenamiento</td><td className="px-3 py-2 align-top">Es un dato personal seudonimizado. Vida efectiva máxima: 2 h en sesión activa y 1 día en registro técnico; no vinculable entre días ni entre sitios. <strong className="text-text-primary">Excepción de la integración con Shopify:</strong> para atribuir la compra, el identificador calculado en el navegador se añade a los atributos del carrito y queda asociado al pedido en la tienda del Cliente</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Detección de tráfico automatizado (solo Finalidad C)</td><td className="px-3 py-2 align-top">Señales técnicas adicionales del navegador (p. ej. WebGL, canvas, complementos, dimensiones de ventana, presencia de herramientas de automatización), patrones de interacción (movimiento del ratón, desplazamiento, clics), país y proveedor de red derivados de la IP</td><td className="px-3 py-2 align-top">Solo en sitios con la funcionalidad activada por el Cliente; uso exclusivo para la clasificación humano/automatizado</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Origen</td><td className="px-3 py-2 align-top">Fuente/medio/campaña (UTM), <strong className="text-text-primary">tipo de red publicitaria del clic</strong> (solo Finalidad B)</td><td className="px-3 py-2 align-top"><strong className="text-text-primary">El valor del identificador de clic no se almacena en ningún soporte</strong>: se usa al vuelo para deduplicación (huella efímera ≤2 h) y se conserva únicamente el tipo de red a efectos de atribución</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Conversión (Finalidad B)</td><td className="px-3 py-2 align-top">Tipo, importe, propiedades definidas por el Cliente</td><td className="px-3 py-2 align-top"></td></tr></tbody></table></div>
+            <p><strong className="text-text-primary">Datos que el Servicio NO almacena</strong>: direcciones IP en la base analítica (ver fila &quot;Dirección IP&quot;); user agent en bruto; <strong className="text-text-primary">valores de identificadores de clic</strong> (gclid, fbclid y análogos — solo el tipo de red); cookies o cualquier almacenamiento en el equipo terminal; nombres, emails u otros identificadores directos de visitantes; categorías especiales (Art. 9); identificadores aptos para seguimiento entre sitios de distintos responsables o entre días distintos.</p>
+            <H3>A1.3 Operaciones</H3>
+            <p>Recogida (píxel) → validación y enriquecimiento en servidor (UE) → cola de mensajería → agregación e inserción → almacenamiento con TTL automático → consulta en dashboard/API → opcionalmente: insights de IA sobre agregados (Seal AI, UE) y exportaciones dirigidas por el Cliente.</p>
+            <H3>A1.4 Plazos de conservación (aplicados por TTL automático)</H3>
+            <div className="overflow-x-auto my-4"><table className="w-full text-[0.88rem] border border-warm-100"><thead><tr className="bg-paper-white text-text-primary"><th scope="col" className="px-3 py-2 text-left align-top font-medium">Datos</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Plazo</th></tr></thead><tbody><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Registro técnico a nivel de evento (URLs completas; sin user agent en bruto)</td><td className="px-3 py-2 align-top"><strong className="text-text-primary">1 día</strong></td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Agregados horarios</td><td className="px-3 py-2 align-top">90 días</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Agregados diarios, conversiones y sus propiedades</td><td className="px-3 py-2 align-top"><strong className="text-text-primary">24 meses</strong></td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Estado de sesión (memoria operativa)</td><td className="px-3 py-2 align-top">2 horas</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Salt diario de seudonimización del identificador de sesión</td><td className="px-3 py-2 align-top"><strong className="text-text-primary">24 horas</strong> (destruido en la rotación; excluido de copias de seguridad)</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Colas de reintento de procesamiento (mensajes fallidos)</td><td className="px-3 py-2 align-top">Hasta 7 días</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Copias de seguridad</td><td className="px-3 py-2 align-top"><strong className="text-text-primary">Copias propias</strong> (en implementación): diarias, cifradas, sin el registro técnico de evento ni el salt diario, conservadas <strong className="text-text-primary">como máximo 30 días</strong> (7 diarias y 3 semanales). Las copias de infraestructura que mantiene el proveedor de alojamiento se rigen por su contrato de encargo (Anexo 3)</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Datos tras terminación del contrato</td><td className="px-3 py-2 align-top">Cláusula 4.8 (30 + 60 días)</td></tr></tbody></table></div>
+            <p>Cumple el máximo de 25 meses de la guía AEPD de medición de audiencia.</p>
+            <hr className="my-8 border-warm-100" />
+            <H>ANEXO 2 — MEDIDAS TÉCNICAS Y ORGANIZATIVAS (Art. 32)</H>
+            <H3>Técnicas</H3>
+            <div className="overflow-x-auto my-4"><table className="w-full text-[0.88rem] border border-warm-100"><thead><tr className="bg-paper-white text-text-primary"><th scope="col" className="px-3 py-2 text-left align-top font-medium">Medida</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Implementación</th></tr></thead><tbody><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Cifrado en tránsito</td><td className="px-3 py-2 align-top">TLS 1.2+ en todas las comunicaciones con el exterior (dashboard, API, píxel, integraciones y llamadas a proveedores, incluida la inferencia de IA), con redirección obligatoria de HTTP a HTTPS y certificados renovados automáticamente. Las bases de datos, colas y caché no están expuestas a internet: solo son accesibles desde el propio servidor</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Cifrado en reposo</td><td className="px-3 py-2 align-top">Secretos de aplicación (claves de API y credenciales de integraciones) cifrados a nivel de aplicación; claves de IA aportadas por el Cliente (BYOK) cifradas con AES-256-GCM, de las que solo se muestran los 4 últimos caracteres; cifrado de almacenamiento conforme a las medidas del proveedor de alojamiento</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Minimización estructural</td><td className="px-3 py-2 align-top">Sin persistencia de IP en la base analítica; sin user agent en bruto; sin valores de identificadores de clic; URLs persistidas limpias de identificadores de clic; sin cookies ni almacenamiento en el terminal; parámetros de URL no extraídos en el dispositivo</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Seudonimización efímera</td><td className="px-3 py-2 align-top">Identificador de sesión seudonimizado en servidor (HMAC con clave secreta + salt diario aleatorio destruido en la rotación y excluido de backups): no recomputable por terceros y no vinculable entre días ni entre sitios</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Agregación con umbral</td><td className="px-3 py-2 align-top">Umbral mínimo de agregación (k≥10) en los informes, con categoría &quot;Aggregated&quot; consistente con los totales — <em>planificado; hasta su implementación, los informes no se califican de anónimos</em></td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Aislamiento</td><td className="px-3 py-2 align-top">Separación lógica por cuenta de cliente en todas las tablas y claves</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Conservación automática</td><td className="px-3 py-2 align-top">TTL a nivel de base de datos (A1.4), no dependiente de procesos manuales</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Control de acceso</td><td className="px-3 py-2 align-top">RBAC, MFA para personal, principio de mínimo privilegio, accesos registrados</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Gestión de secretos</td><td className="px-3 py-2 align-top">Claves de plataforma fuera del repositorio de código, en configuración de entorno de acceso restringido; prohibición verificada de registro de contenido en la cadena de IA</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Endurecimiento de cadena de suministro</td><td className="px-3 py-2 align-top">Bloqueo de scripts de instalación de dependencias con lista de permitidos</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Copias de seguridad</td><td className="px-3 py-2 align-top">En implementación: cifrado asimétrico antes de escribir cada copia (la clave privada no está en los servidores de Sealmetrics); copia fuera del servidor principal en un almacenamiento dedicado en la UE (Anexo 3); acceso restringido; prueba de restauración trimestral; tras una restauración se vuelven a aplicar las supresiones ya ejecutadas</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">Monitorización</td><td className="px-3 py-2 align-top">Métricas y alertas de seguridad; registro de administración</td></tr></tbody></table></div>
+            <H3>Organizativas</H3>
+            <p>Formación en privacidad; acuerdos de confidencialidad; procedimiento documentado de gestión de violaciones (con los plazos de la cláusula 4.5); procedimiento de derechos; due diligence y contrato Art. 28 con todos los subencargados; auditoría interna periódica del cumplimiento técnico-legal (evaluación de la cláusula 3.5).</p>
+            <hr className="my-8 border-warm-100" />
+            <H>ANEXO 3 — SUBENCARGADOS AUTORIZADOS</H>
+            <p>Lista pública y actualizada: <strong className="text-text-primary"><a href="/es/dpa/" className="underline">https://sealmetrics.com/dpa</a></strong> (mecanismo de notificación de cambios conforme a la cláusula 4.3).</p>
+            <div className="overflow-x-auto my-4"><table className="w-full text-[0.88rem] border border-warm-100"><thead><tr className="bg-paper-white text-text-primary"><th scope="col" className="px-3 py-2 text-left align-top font-medium">Subencargado</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Ubicación del tratamiento</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Servicio</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Datos del Servicio tratados</th></tr></thead><tbody><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Noraina Ltd</strong></td><td className="px-3 py-2 align-top">Irlanda (UE)</td><td className="px-3 py-2 align-top">Alojamiento de infraestructura y bases de datos</td><td className="px-3 py-2 align-top">Todos los Datos del Servicio</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Hetzner Online GmbH</strong></td><td className="px-3 py-2 align-top">Alemania o Finlandia (UE)</td><td className="px-3 py-2 align-top">Almacenamiento de las copias de seguridad propias, cifradas antes de salir de los servidores de Sealmetrics (Hetzner no dispone de la clave)</td><td className="px-3 py-2 align-top">Todos los Datos del Servicio, cifrados</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Scaleway SAS</strong> (grupo Iliad)</td><td className="px-3 py-2 align-top">París, Francia (UE)</td><td className="px-3 py-2 align-top">Inferencia LLM gestionada (Generative APIs) del proveedor de IA por defecto &quot;Seal AI&quot;, modelo abierto, con política de zero data retention</td><td className="px-3 py-2 align-top">Métricas agregadas y preguntas del usuario del dashboard. Sin retención de contenido por Scaleway; Sealmetrics solo persiste contadores de tokens</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Resend (Plus Five Five, Inc.)</strong></td><td className="px-3 py-2 align-top">EE.UU. (SCCs + certificación EU-US DPF)</td><td className="px-3 py-2 align-top">Envío de emails del servicio a usuarios del Cliente (verificaciones, alertas, informes)</td><td className="px-3 py-2 align-top">Email de usuarios de la cuenta (no de visitantes) y contenido agregado de informes</td></tr></tbody></table></div>
+            <p><strong className="text-text-primary">Notas:</strong></p>
+            <ul className="list-disc pl-5 space-y-2"><li><strong className="text-text-primary">BYOK</strong>: los proveedores de IA que el Cliente conecte con su propia clave (p. ej. OpenAI, Anthropic, Google, DeepSeek) <strong className="text-text-primary">no son subencargados de Sealmetrics</strong> (cláusula 6.1).</li><li>Los proveedores del lado de facturación y anti-abuso del registro (p. ej. pasarela de pago, verificación anti-bot) tratan datos de los que Sealmetrics es responsable, no encargado, y se documentan en la Política de Privacidad de Sealmetrics.</li></ul>
+            <hr className="my-8 border-warm-100" />
+            <H>ANEXO 4 — MARCO DE TRANSFERENCIAS (condicional)</H>
+            <p>En el flujo estándar del Servicio <strong className="text-text-primary">no existen transferencias fuera del EEE</strong> (cláusula 7.1), por lo que este anexo solo operará si en el futuro se incorporase un subencargado extra-EEE, en cuyo caso: SCCs de la Decisión 2021/914, Módulo 3 (encargado→subencargado) o el que corresponda; Cláusula 9 en opción de autorización general con lista; ley aplicable española; autoridad de referencia AEPD; los Anexos I y II de las SCCs se cumplimentarán por referencia a los Anexos 1 y 2 de este DPA; evaluación de impacto de la transferencia documentada antes de la incorporación.</p>
+            <hr className="my-8 border-warm-100" />
+            <H>ACEPTACIÓN</H>
+            <p>Este Acuerdo se entiende aceptado con la aceptación de los Términos del Servicio. Para firma individualizada:</p>
+            <div className="overflow-x-auto my-4"><table className="w-full text-[0.88rem] border border-warm-100"><thead><tr className="bg-paper-white text-text-primary"><th scope="col" className="px-3 py-2 text-left align-top font-medium"></th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Responsable (Cliente)</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Encargado (Sealmetrics S.L.)</th></tr></thead><tbody><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Nombre y cargo</strong></td><td className="px-3 py-2 align-top"></td><td className="px-3 py-2 align-top"></td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top"><strong className="text-text-primary">Fecha y firma</strong></td><td className="px-3 py-2 align-top"></td><td className="px-3 py-2 align-top"></td></tr></tbody></table></div>
+            <H>HISTORIAL DE VERSIONES</H>
+            <div className="overflow-x-auto my-4"><table className="w-full text-[0.88rem] border border-warm-100"><thead><tr className="bg-paper-white text-text-primary"><th scope="col" className="px-3 py-2 text-left align-top font-medium">Versión</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Fecha</th><th scope="col" className="px-3 py-2 text-left align-top font-medium">Cambios</th></tr></thead><tbody><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">2.3</td><td className="px-3 py-2 align-top">2026-12-03</td><td className="px-3 py-2 align-top">Anexo 2 — cifrado en tránsito precisado (TLS 1.2+ en las comunicaciones con el exterior, redirección HTTP→HTTPS, bases de datos y colas no expuestas a internet); cifrado en reposo con el detalle de las claves BYOK (AES-256-GCM)</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">2.2</td><td className="px-3 py-2 align-top">2026-09-24</td><td className="px-3 py-2 align-top">Transparencia (Guidelines 04/2026 del CEPD, Ejemplo 9, y Art. 28.3.f): nueva cláusula 3.6 (texto modelo exacto por configuración, aviso de cambios con 30 días, bloques contextuales, registro de confirmaciones); cláusula 5.1 con obligaciones concretas del Cliente (incorporar el texto, actualizar en 30 días tras notificación, confirmar en el dashboard, no describir los datos como &quot;anónimos&quot;); 5.3 — detección de tráfico automatizado solo por instrucción expresa; 4.4.a — asistencia a derechos con búsqueda por información aportada; Anexo 1 — datos calificados de seudonimizados, lectura de características del terminal, Finalidad C (detección de tráfico automatizado), integración Shopify, IP en colas internas, colas de reintento y copias de seguridad; Anexo 2 — cifrado en reposo, gestión de secretos, copias de seguridad y umbral k≥10 descritos según su estado real. Copias de seguridad descritas según su estado real (copias propias cifradas fuera del servidor principal, máximo 30 días, en implementación) y alta de <strong className="text-text-primary">Hetzner Online GmbH</strong> como subencargado para su almacenamiento (Anexo 3). Ajustes del 30-sep-2026, antes de publicar: la Finalidad C ya no menciona agentes de IA, que no se detectan</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">2.1</td><td className="px-3 py-2 align-top">2026-08-24</td><td className="px-3 py-2 align-top">Adaptación a ePrivacy y a las Guidelines 02/2026 del CEPD: A1.2/A1.4 — registro técnico a 1 día y sin user agent en bruto; valores de identificadores de clic no almacenados (solo tipo de red); identificador de sesión seudonimizado en servidor con salt diario destruido; Anexo 2 — nuevas medidas de seudonimización efímera y umbral de agregación k≥10 (en implementación).</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">1.0</td><td className="px-3 py-2 align-top">2025</td><td className="px-3 py-2 align-top">Versión inicial</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">2.0.3</td><td className="px-3 py-2 align-top">2026-07-30</td><td className="px-3 py-2 align-top">Anexo 3 completado con subencargados reales (Noraina, Scaleway autoalojado, Resend); cláusula 7.1 matizada: flujo de visitantes 100% UE, excepción declarada de emails de cuenta vía Resend (EE.UU., SCCs/DPF)</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">2.0.2</td><td className="px-3 py-2 align-top">2026-07-30</td><td className="px-3 py-2 align-top">Cláusula 8.3: remedio único en créditos/condonación de cuotas futuras (tope equivalente a 12 meses); sin devoluciones ni pagos dinerarios</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">2.0.1</td><td className="px-3 py-2 align-top">2026-07-30</td><td className="px-3 py-2 align-top">Plazos propios sustituidos por &quot;sin dilación indebida&quot;/&quot;antelación razonable&quot; (se mantienen los que obligan al Cliente: exportación 30d, preaviso de auditoría 30d); cláusula 8 sin indemnizaciones convencionales, con límite a cuotas de 12 meses y remedio preferente en créditos de servicio, más límites imperativos (8.4)</td></tr><tr className="border-t border-warm-100"><td className="px-3 py-2 align-top">2.0</td><td className="px-3 py-2 align-top">2026-07-30</td><td className="px-3 py-2 align-top">Reescritura completa tras una auditoría interna: cláusula 3 (garantías AEPD III.C: no reutilización, restricción de finalidad, independencia multi-editor, evaluación documentada); Anexo 1 conforme a la arquitectura real (país por zona horaria, sin IP persistida, identificador sin storage, TTLs 14d/90d/24m); régimen EU-only sin transferencias (cláusula 7) con Anexo 4 condicional; frontera BYOK/exportaciones (cláusula 6); obligación del Cliente de no instrumentar PII (5.2); asistencia a derechos vía Art. 11 (4.4); subencargados reales (Anexo 3, retirado Anthropic del flujo por defecto); datos societarios completados; ley española y foro Barcelona</td></tr></tbody></table></div>
+            <hr className="my-8 border-warm-100" />
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
     </V5Page>
   );
 }

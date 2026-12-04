@@ -104,7 +104,7 @@ export const securityAnswer: Record<Locale, ReactNode> = {
       is the one never created. No cookie is set, no identifier is stored on the
       device and no IP address is retained, so there is no data that identifies anyone
       to secure, to breach or to hand over. What remains is aggregate
-      event data — encrypted in transit and at rest, isolated per account and
+      event data — encrypted in transit (TLS 1.2+), isolated per account and
       deleted on a fixed retention schedule. Visitor data is processed and stored in
       Dublin, Ireland only, so no visitor-data transfer leaves the EU, GDPR
       Chapter V is never triggered for it, and there are no Standard Contractual
@@ -121,7 +121,7 @@ export const securityAnswer: Record<Locale, ReactNode> = {
       cookie, no se guarda ningún identificador en el dispositivo y no se
       retiene ninguna IP, así que no hay ningún dato que identifique a nadie que
       proteger, que filtrar ni que entregar. Lo que queda es dato de evento agregado —
-      cifrado en tránsito y en reposo, aislado por cuenta y borrado según un
+      cifrado en tránsito (TLS 1.2+), aislado por cuenta y borrado según un
       calendario de retención fijo. El dato de visitante se trata y almacena
       solo en Dublín, Irlanda, así que ninguna transferencia de ese dato sale de
       la UE, el Capítulo V del RGPD nunca se activa para él y no hay Cláusulas
