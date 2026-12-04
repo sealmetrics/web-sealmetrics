@@ -6,6 +6,12 @@ heading: "Channel Groups API"
 
 Manage the rules that classify traffic into channels (GA4-style channel grouping). Each rule matches against `utm_source`, `utm_medium`, and `utm_campaign` via regex; the rule with the highest priority that matches wins.
 
+<QuickAnswer>
+
+The `/channel-groups` endpoints manage the regex rules that classify traffic into channels by `utm_source`, `utm_medium` and `utm_campaign`; the highest-priority matching rule wins. Live rules apply to new traffic within about 5 minutes and never reclassify history.
+
+</QuickAnswer>
+
 **Base path:** `/channel-groups`
 
 ## Scopes

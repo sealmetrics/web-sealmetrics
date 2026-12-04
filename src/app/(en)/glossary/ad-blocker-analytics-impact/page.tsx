@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Ad Blocker Impact on Analytics — Sealmetrics",
   description:
-    "Ad blockers stop third-party analytics scripts like GA4 before they run, so those visits never reach the report. First-party collection avoids the lists they rely on.",
+    "Ad blockers stop third-party analytics scripts like GA4 before they run, so those visits never reach the report. First-party collection avoids their lists.",
   openGraph: {
     title: "What Is Ad Blocker Impact on Analytics?",
     description: "Ad blockers stop third-party analytics scripts before they run. First-party collection avoids the lists they rely on.",

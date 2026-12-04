@@ -5,6 +5,12 @@ description: Per-plan API rate limits, X-RateLimit response headers, and 429 han
 
 Rate limits protect the API from abuse and ensure fair usage across all clients.
 
+<QuickAnswer>
+
+API limits are per minute by plan: 240 requests on Free and Growth, 480 on Scale and custom on Enterprise; unauthenticated requests get 60 per IP. Every response carries `X-RateLimit-*` headers, and a `429` response includes `Retry-After`.
+
+</QuickAnswer>
+
 ## Rate Limit Headers
 
 Every API response includes these headers:

@@ -6,6 +6,12 @@ heading: "Users API"
 
 Manage the current user's profile and password. Most CRUD endpoints under `/users` are **superadmin-only** — for adding people to an organization use the [Organizations API](/docs/api/organizations/) (`/organizations/{slug}/invitations`); for granting them access to a specific site use [`/sites/{site_id}/users`](/docs/api/sites/#site-user-endpoints).
 
+<QuickAnswer>
+
+The `/users/me` endpoints let the current user read and update their profile and change their password. Most other `/users` endpoints are superadmin-only: add people through the Organizations API and grant site access through `/sites/{site_id}/users`.
+
+</QuickAnswer>
+
 **Base path:** `/users`
 
 Required scope: `read` for GETs, `write` for mutations.

@@ -13,7 +13,7 @@ import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "¿Qué es la recolección first-party? — Glosario",
-  description: "La recolección first-party captura analítica a través de tu propio dominio, evitando las listas de bloqueo de terceros y las restricciones de cookies de terceros.",
+  description: "La recolección first-party captura la analítica desde tu propio dominio y evita las listas de bloqueo y las restricciones a las cookies de terceros.",
   openGraph: {
     title: "¿Qué es la recolección de datos first-party?",
     description: "Captura analítica a través de tu propio dominio, con muchas menos probabilidades de bloqueo.",

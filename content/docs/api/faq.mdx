@@ -5,6 +5,12 @@ description: Answers to common API integration questions — account_id vs site_
 
 Quick answers to the questions integrators ask most. Each entry is self-contained and links to the canonical reference.
 
+<QuickAnswer>
+
+Use `GET /api/v1/stats/conversions/raw` for one row per conversion (31-day maximum range, `page_size` up to 10,000) and `/stats/microconversions/raw` for microconversions with their properties. This page also covers `account_id` vs `site_id`, JWT scopes and `/exports/stream`.
+
+</QuickAnswer>
+
 ---
 
 ## How do I get event-level conversions (one row per conversion)?

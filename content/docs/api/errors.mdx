@@ -5,6 +5,12 @@ description: Every error code the Sealmetrics API can return, with its HTTP stat
 
 Every non-2xx response from the Sealmetrics API uses the same envelope. Branch on `error.code`, which is stable — never on `error.message`, which is written for humans and may change.
 
+<QuickAnswer>
+
+Every non-2xx response from the Sealmetrics API uses one envelope with a stable `error.code`, a human-readable `error.message` and a `request_id`. Branch on `error.code`, never on the message; the `/oauth/*` endpoints are the exception and use the RFC 6749 shape.
+
+</QuickAnswer>
+
 ```json
 {
   "error": {

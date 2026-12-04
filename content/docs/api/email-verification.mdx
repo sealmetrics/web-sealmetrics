@@ -6,6 +6,12 @@ heading: "Email Verification API"
 
 Endpoints that drive the post-registration email-confirmation flow. New users land here after clicking the verification link in their welcome email; the `/verify` endpoint also performs an auto-login so the user is signed in immediately after confirming.
 
+<QuickAnswer>
+
+The `/email` endpoints drive the post-registration confirmation flow: check the verification status, resend the verification email, and verify the address, which also signs the user in. `GET /email/verification-status` needs a user session; API keys are rejected.
+
+</QuickAnswer>
+
 **Base path:** `/email`
 
 ---

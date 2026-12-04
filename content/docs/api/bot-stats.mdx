@@ -6,6 +6,12 @@ heading: "Bot Stats API"
 
 Inspect the bot detection signals emitted by the tracker. The scoring engine assigns each hit a suspicion score (0-100) based on header fingerprinting, JavaScript challenges, and behavioral flags. These endpoints expose the score distribution, top flag reasons, daily trend, and let you drill into high-score sessions.
 
+<QuickAnswer>
+
+The `/bot-stats` endpoints expose the tracker's bot detection signals: the distribution of suspicion scores (0–100), top flag reasons, the daily trend and suspicious sessions. The hits log is retained for 1 day, and suspicious-session queries are limited to the last 7 days.
+
+</QuickAnswer>
+
 **Base path:** `/bot-stats`
 
 Required scope: `read`.

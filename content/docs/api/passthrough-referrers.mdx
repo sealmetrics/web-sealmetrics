@@ -5,6 +5,12 @@ description: Register booking engines, payment gateways, and other domains that 
 
 Register external domains (booking engines, payment processors, sandboxed iframes) that should **preserve the visitor's session attribution** instead of becoming a new referral. When the tracker sees a passthrough referrer, it keeps the existing UTMs; if no session exists, it falls back to the UTMs declared on the rule.
 
+<QuickAnswer>
+
+The `/passthrough-referrers` endpoints register domains such as booking engines and payment processors that keep the visitor's existing session attribution instead of becoming a new referral. If no session exists, the UTMs declared on the rule apply.
+
+</QuickAnswer>
+
 **Base path:** `/passthrough-referrers`
 
 Default scope: `read`. Mutations require `write` (editor or higher).

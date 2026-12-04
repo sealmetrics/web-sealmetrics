@@ -6,6 +6,12 @@ heading: "Organization Invitations API"
 
 Public endpoints for **accepting** invitations sent via the [Organizations API](/docs/api/organizations/#send-invitation). The invitation token itself is the authentication for `GET /invitations/{token}` and `POST /invitations/accept` — no other credentials needed. `POST /invitations/accept-existing` is for users who already have a Sealmetrics account and just need to join the new org.
 
+<QuickAnswer>
+
+The `/invitations` endpoints accept invitations sent through the Organizations API. The invitation token is the credential for `GET /invitations/{token}` and `POST /invitations/accept`; users who already have an account join with `POST /invitations/accept-existing`.
+
+</QuickAnswer>
+
 **Base path:** `/invitations`
 
 ---

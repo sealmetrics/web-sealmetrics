@@ -5,6 +5,12 @@ description: Create a free-tier Sealmetrics account from code with POST /provisi
 
 `POST /provision` creates a **free-tier Sealmetrics account without a browser** — no card, no dashboard login, no OAuth round trip. It exists so an AI agent or an installer can go from "this site has no analytics" to "the tracker is live" inside a single conversation.
 
+<QuickAnswer>
+
+`POST /provision` creates a free-tier Sealmetrics account from code, with no card, no dashboard login and no browser. It is gated by a publishable provision key in the `X-Provision-Key` header; the `sealmetrics` CLI and the Agentic Package call it for you.
+
+</QuickAnswer>
+
 This is the endpoint behind the [`sealmetrics` CLI](https://www.npmjs.com/package/sealmetrics) and the `provision_site` tool in the [AI Agentic Package](/docs/integrations/agentic-package/).
 
 :::info[Most people don't call this directly]

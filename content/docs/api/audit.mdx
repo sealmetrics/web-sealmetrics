@@ -5,6 +5,12 @@ description: Query the audit trail of mutating actions across your organization,
 
 Query the audit trail of mutating actions across your organization. Superadmins see every entry; regular users see only entries authored by members of organizations they belong to.
 
+<QuickAnswer>
+
+`GET /audit/logs` returns the audit trail of mutating actions, filterable by action, resource type, author and date range, with the `read` scope. Superadmins see every entry; other users see only entries authored by members of organizations they belong to.
+
+</QuickAnswer>
+
 **Base path:** `/audit`
 
 Required scope: `read`.
