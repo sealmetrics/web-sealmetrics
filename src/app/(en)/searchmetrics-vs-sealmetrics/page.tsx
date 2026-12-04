@@ -67,10 +67,9 @@ export default function SearchmetricsVsSealmetricsPage() {
           <QuickAnswer>
             Sealmetrics and Searchmetrics are two unrelated companies with similar
             names. Searchmetrics was an enterprise SEO and search-visibility
-            platform based in Berlin. Conductor acquired it in February 2023 and
-            folded it into its own platform; searchmetrics.com now returns a
-            permanent redirect to conductor.com, and the product is no longer sold
-            under its original name. Sealmetrics is a cookieless web analytics
+            platform based in Berlin. Conductor announced its acquisition in
+            February 2023; searchmetrics.com now returns a permanent redirect to
+            conductor.com. Sealmetrics is a cookieless web analytics
             platform for eCommerce, founded in 2024 and hosted in Dublin, Ireland.
             It measures what visitors do on a site and attributes revenue using
             last-click on traffic without consent gaps. It does not measure keyword rankings,
@@ -93,18 +92,20 @@ export default function SearchmetricsVsSealmetricsPage() {
             </p>
             <p>
               On 7 February 2023, Conductor announced it had acquired the company.
-              The stated plan at the time was to merge both products into a single
-              platform within about eighteen months, according to{" "}
+              The announcement said Searchmetrics customers would keep their current
+              support teams in the short term, and that the long-term aim was to bring
+              the Searchmetrics product and support onto Conductor's platform, according
+              to{" "}
               <a
-                href="https://www.conductor.com/newsroom/conductor-acquires-searchmetrics/"
+                href="https://www.conductor.com/blog/conductor-acquires-searchmetrics/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors"
               >
                 Conductor's acquisition announcement
               </a>{" "}
-              (checked March 2025). That consolidation has since
-              happened —{" "}
+              (checked 4 December 2026). The redirect shows the brand has been
+              retired —{" "}
               <a
                 href="https://www.conductor.com/"
                 target="_blank"
@@ -114,14 +115,29 @@ export default function SearchmetricsVsSealmetricsPage() {
                 searchmetrics.com now returns a 301 permanent redirect to
                 conductor.com
               </a>
-              , which is the technical signal a company uses when a brand is
-              retired rather than paused.
+              . The transition page above confirms the brand is being retired in
+              favour of Conductor's name.
             </p>
             <p>
-              This matters for anyone still searching for the product: there is no
-              standalone Searchmetrics subscription, no separate pricing page, and
-              no independent product roadmap. If you were evaluating it or looking
-              for what it used to cost, Conductor is the only place that question
+              This matters for anyone still searching for the product. Conductor's
+              own transition page says that Searchmetrics features have been
+              integrated into Conductor, and that customers with an active
+              Searchmetrics subscription get their updated Conductor credentials
+              through their account manager. The Searchmetrics subscription now runs
+              on Conductor's access.{" "}
+              <a
+                href="https://www.conductor.com/lp/searchmetrics-conductor/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors"
+              >
+                Conductor's Searchmetrics transition page
+              </a>{" "}
+              (checked 4 December 2026) offers Conductor's free trial, and the
+              product releases it lists are Conductor's.
+              searchmetrics.com has no pricing or product page of its own: pricing
+              and product paths all redirect to conductor.com. If you were evaluating
+              it or looking for what it used to cost, Conductor is where that question
               resolves. We have no commercial relationship with either company and
               no interest in your answer.
             </p>
