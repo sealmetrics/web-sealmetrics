@@ -136,7 +136,7 @@ function items(l: Locale): Item[] {
       human: es ? (
         <><b>Tu propio agente o tu BI, por BigQuery:</b> Sealmetrics exporta los datos agregados a tu proyecto cada día o cada hora. Se configura en Ajustes → Integraciones → BigQuery.</>
       ) : (
-        <><b>Your own agent or BI, through BigQuery:</b> Sealmetrics exports the aggregated data to your project daily or hourly. Set it up in Settings → Integrations → BigQuery.</>
+        <><b>Your own agent or BI, through BigQuery:</b> Sealmetrics exports the aggregated data to your project daily or hourly. Set it up in Site Config → Integrations → BigQuery.</>
       ),
       code: (
         <>

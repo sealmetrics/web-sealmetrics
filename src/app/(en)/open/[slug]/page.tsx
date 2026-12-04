@@ -2724,7 +2724,7 @@ function ChapterSevenBody() {
       desc: "For portfolio brands and regulated industries where governance is non-negotiable.",
       highlights: [
         "Unlimited human events",
-        "SSO / SAML + RBAC",
+        "Exclusive Private AI instance",
         "Isolated processing",
         "Dedicated account manager",
       ],

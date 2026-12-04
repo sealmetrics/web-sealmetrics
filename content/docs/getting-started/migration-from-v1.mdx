@@ -47,7 +47,7 @@ You don't have to babysit the wizard. Once you complete step 2, the job is queue
 
 ## Step 1 — Connect to v1
 
-1. Go to **Settings → Migration**.
+1. Open the **Migration** page: go to [my.sealmetrics.com/settings/migration](https://my.sealmetrics.com/settings/migration), or open the command palette and search for “Migration”.
 2. Click **Start New Migration**.
 3. Enter your Sealmetrics v1 credentials:
    - **Email** — the address you use to log into Sealmetrics v1.
@@ -101,7 +101,7 @@ Status values you may see:
 | `completed` | Done — data is available in your reports. |
 | `failed` | Something went wrong; the worker will **auto-retry the next night**. |
 
-You can close the tab safely — the worker runs server-side and doesn't need your browser open. Come back to **Settings → Migration** anytime to check progress.
+You can close the tab safely — the worker runs server-side and doesn't need your browser open. Come back to the **Migration** page anytime to check progress.
 
 ### Cancelling
 
@@ -132,7 +132,7 @@ Once the job reaches `completed`, imported data is available immediately in your
 
 **"A completed migration already exists for this account."** This account has already been migrated. If you genuinely need to re-run it, contact support.
 
-**Job stuck in `pending` past the next 01:00 CET window.** Check `Settings → Migration` — a longer queue at your migration cohort can delay the start. If a job is still `pending` more than 24 h after being scheduled, ping support with the job ID.
+**Job stuck in `pending` past the next 01:00 CET window.** Check the **Migration** page — a longer queue at your migration cohort can delay the start. If a job is still `pending` more than 24 h after being scheduled, ping support with the job ID.
 
 **Job in `failed` state.** Failed jobs auto-retry the next night. Check back the morning after; if it fails twice in a row, contact support with the job ID and the error message from the status card.
 

@@ -160,7 +160,7 @@ export const googleAdsEn: ProblemLandingContent = {
       { name: "Use the Shopping variant", text: "For Shopping campaigns, use the same template with utm_term={_term}, where _term is a custom parameter you define in Google Ads. Keep utm_medium=cpc and utm_source=google fixed on every template." },
       { name: "Test the resolved URL", text: "Click Test next to the tracking template. Google shows the final URL a click would produce; check that the UTM parameters are present and filled in, not left as literal {keyword} text." },
       { name: "Confirm the hit in Sealmetrics", text: "Load the resolved URL on your site. The Last hit timestamp in Overview should read seconds ago, and the Sources report should show cpc under Mediums, google under Sources, the campaign ID under Campaigns and the keyword under Terms." },
-      { name: "Check redirects and parameter names", text: "Load a live ad URL and look at the address bar after every redirect: the parameters must still be there. If your team uses other names, such as campaign_id, map them in Settings → Sites → UTM Mappings instead of editing the template. If the URL already arrives with UTMs you did not set, as Shopping feed links do, enable Override on those mappings." },
+      { name: "Check redirects and parameter names", text: "Load a live ad URL and look at the address bar after every redirect: the parameters must still be there. If your team uses other names, such as campaign_id, map them in Site Config → Settings → UTM Mappings instead of editing the template. If the URL already arrives with UTMs you did not set, as Shopping feed links do, enable Override on those mappings." },
     ],
   },
 
@@ -365,7 +365,7 @@ export const googleAdsEs: ProblemLandingContent = {
       { name: "Usa la variante de Shopping", text: "En las campañas de Shopping, usa la misma plantilla con utm_term={_term}, donde _term es un parámetro personalizado que defines en Google Ads. Mantén fijos utm_medium=cpc y utm_source=google en todas las plantillas." },
       { name: "Prueba la URL resuelta", text: "Pulsa Probar junto a la plantilla de seguimiento. Google muestra la URL final que produciría un clic; comprueba que los parámetros UTM están presentes y rellenos, no como texto literal {keyword}." },
       { name: "Confirma el hit en Sealmetrics", text: "Carga la URL resuelta en tu web. La marca Last hit de Overview debe decir hace unos segundos, y el informe Sources debe mostrar cpc en Mediums, google en Sources, el ID de la campaña en Campaigns y la palabra clave en Terms." },
-      { name: "Revisa redirecciones y nombres de parámetros", text: "Carga la URL de un anuncio real y mira la barra de direcciones tras cada redirección: los parámetros tienen que seguir ahí. Si tu equipo usa otros nombres, como campaign_id, asígnalos en Settings → Sites → UTM Mappings en lugar de editar la plantilla. Si la URL ya llega con UTMs que no has puesto tú, como los enlaces de un feed de Shopping, activa Override en esos mappings." },
+      { name: "Revisa redirecciones y nombres de parámetros", text: "Carga la URL de un anuncio real y mira la barra de direcciones tras cada redirección: los parámetros tienen que seguir ahí. Si tu equipo usa otros nombres, como campaign_id, asígnalos en Site Config → Settings → UTM Mappings en lugar de editar la plantilla. Si la URL ya llega con UTMs que no has puesto tú, como los enlaces de un feed de Shopping, activa Override en esos mappings." },
     ],
   },
 

@@ -176,7 +176,7 @@
     "date": "2026-04-25"
   },
   "/pricing/": {
-    "hash": "18d8908fa1c0182b",
+    "hash": "403083585e50b8e9",
     "date": "2026-12-04"
   },
   "/open/": {
@@ -220,7 +220,7 @@
     "date": "2026-09-21"
   },
   "/open/how-we-price/": {
-    "hash": "c899dbb1bb105b53",
+    "hash": "82f37cc05f966076",
     "date": "2026-12-04"
   },
   "/open/why-we-exist/": {
@@ -344,7 +344,7 @@
     "date": "2026-10-08"
   },
   "/es/pricing/": {
-    "hash": "52a4cf25b705d928",
+    "hash": "930ae3d30eb271b5",
     "date": "2026-12-04"
   },
   "/es/diagnostic-result/": {
@@ -460,8 +460,8 @@
     "date": "2026-09-15"
   },
   "/es/for/media/": {
-    "hash": "a83fd3932b015621",
-    "date": "2026-09-15"
+    "hash": "8ad149b0f20d84bd",
+    "date": "2026-12-04"
   },
   "/es/case-studies/european-hotel-group/": {
     "hash": "eb4448ef5b0c47e7",
@@ -760,8 +760,8 @@
     "date": "2026-09-15"
   },
   "/for/media/": {
-    "hash": "ed6cb99ce88e238e",
-    "date": "2026-09-15"
+    "hash": "7959c1f0c454fb96",
+    "date": "2026-12-04"
   },
   "/use-cases/ga4-migration/": {
     "hash": "0a6b8ea321a04156",
@@ -1196,12 +1196,12 @@
     "date": "2026-09-15"
   },
   "/es/integrations/google-ads/": {
-    "hash": "0ed9af6419a7b328",
-    "date": "2026-09-21"
+    "hash": "f11f0c7d54c70c18",
+    "date": "2026-12-04"
   },
   "/es/integrations/meta-ads/": {
-    "hash": "3e6dee0e61e30704",
-    "date": "2026-09-15"
+    "hash": "a2e66792add32ebc",
+    "date": "2026-12-04"
   },
   "/es/platforms/magento/": {
     "hash": "272488b8d0676e07",
@@ -1228,12 +1228,12 @@
     "date": "2026-09-15"
   },
   "/integrations/google-ads/": {
-    "hash": "e348301805e2e983",
-    "date": "2026-09-21"
+    "hash": "85340f92ae0c8dc6",
+    "date": "2026-12-04"
   },
   "/integrations/meta-ads/": {
-    "hash": "3fae6f571e622785",
-    "date": "2026-09-15"
+    "hash": "5f717d73c388e1f8",
+    "date": "2026-12-04"
   },
   "/platforms/magento/": {
     "hash": "07213745f75a3156",
@@ -1488,7 +1488,7 @@
     "date": "2026-12-03"
   },
   "/docs/api/quick-start/": {
-    "hash": "2bdda76fa6c5e720",
+    "hash": "e799db2f17ca396a",
     "date": "2026-12-04"
   },
   "/docs/implementation/tracker/installation/": {
@@ -1916,11 +1916,11 @@
     "date": "2026-12-04"
   },
   "/docs/getting-started/migration-from-v1/": {
-    "hash": "d27a43bab71c63ff",
+    "hash": "e0b979200659e209",
     "date": "2026-12-04"
   },
   "/docs/getting-started/quick-start/": {
-    "hash": "497c5425472f9070",
+    "hash": "066246585ecf9052",
     "date": "2026-12-04"
   },
   "/docs/getting-started/see-your-data-flow/": {
@@ -1932,7 +1932,7 @@
     "date": "2026-12-04"
   },
   "/docs/guides/complete-guide-cookieless-analytics/": {
-    "hash": "dc56457ebbff58fb",
+    "hash": "93cefda7211311c2",
     "date": "2026-12-04"
   },
   "/docs/guides/ga4-migration-checklist/": {
@@ -2012,7 +2012,7 @@
     "date": "2026-12-04"
   },
   "/docs/implementation/tracker/first-party/": {
-    "hash": "bc01161836be9be6",
+    "hash": "54c839c261e91c19",
     "date": "2026-12-04"
   },
   "/docs/implementation/tracker/": {
@@ -2032,7 +2032,7 @@
     "date": "2026-12-04"
   },
   "/docs/implementation/tracker/step-by-step-guide/": {
-    "hash": "3a71151f6109284c",
+    "hash": "1d7e1308bc3e29bb",
     "date": "2026-12-04"
   },
   "/docs/implementation/tracking-methods/how-to-track-ajax-forms/": {
@@ -2056,7 +2056,7 @@
     "date": "2026-12-04"
   },
   "/docs/integrations/bigquery/": {
-    "hash": "2d53125326dd24b1",
+    "hash": "d63ea6bed9a6e579",
     "date": "2026-12-04"
   },
   "/docs/integrations/cms/drupal/": {
@@ -2124,7 +2124,7 @@
     "date": "2026-12-04"
   },
   "/docs/integrations/mcp-server/": {
-    "hash": "c609d250d6d3c3e7",
+    "hash": "6a178e1f5dba753b",
     "date": "2026-12-04"
   },
   "/docs/integrations/microsoft-copilot/": {
@@ -2248,7 +2248,7 @@
     "date": "2026-12-04"
   },
   "/docs/platform/settings/account/users/": {
-    "hash": "6dfeadcb0ef0a888",
+    "hash": "d5b69e3d35f46d1b",
     "date": "2026-12-04"
   },
   "/docs/platform/settings/advanced/audit-log/": {
@@ -2404,11 +2404,11 @@
     "date": "2026-12-04"
   },
   "/docs/reports/insights/how-to-change-utm-parameters/": {
-    "hash": "a0a4c36df30740da",
+    "hash": "2f4c5847bbb06911",
     "date": "2026-12-04"
   },
   "/docs/reports/insights/how-to-track-google-ads-campaigns/": {
-    "hash": "998d433ca74eafd6",
+    "hash": "2cb38eba37384b2a",
     "date": "2026-12-04"
   },
   "/docs/reports/insights/how-to-track-social-ads-campaigns/": {
@@ -2484,7 +2484,7 @@
     "date": "2026-12-04"
   },
   "/docs/security-privacy/consentless-analytics/": {
-    "hash": "adff13f467cf3c51",
+    "hash": "e82e2ec02be61019",
     "date": "2026-12-04"
   },
   "/docs/security-privacy/consentless-benefits/": {

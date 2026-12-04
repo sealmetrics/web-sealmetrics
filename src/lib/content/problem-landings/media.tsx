@@ -14,7 +14,7 @@ import type { ProblemLandingContent } from "./types";
  *
  * Product facts from sealmetrics.com/docs (checked 15 Sep 2026):
  * - tracker/first-party: tracker served from a subdomain of the customer's own
- *   domain; Settings → Pixels shows the subdomain; A record in DNS; the team
+ *   domain; Organization → Pixels shows the subdomain; A record in DNS; the team
  *   completes the server side after an email; replace the t.sealmetrics.com
  *   snippet, never run both (pageviews counted twice); tracker options such as
  *   group work the same
@@ -197,7 +197,7 @@ export const mediaEn: ProblemLandingContent = {
     howToDescription:
       "Six steps for a media company or publisher to serve the Sealmetrics tracker from its own subdomain, group pages into sections, record newsletter and subscription sign-ups and read them by channel.",
     steps: [
-      { name: "Serve the tracker from your own subdomain", text: "In Settings → Pixels, copy the subdomain to create, add an A record for it in your DNS and tell Sealmetrics, which completes the server side. Then replace the t.sealmetrics.com snippet with the one served from your subdomain. Do not run both, or pageviews are counted twice." },
+      { name: "Serve the tracker from your own subdomain", text: "In Organization → Pixels, copy the subdomain to create, add an A record for it in your DNS and tell Sealmetrics, which completes the server side. Then replace the t.sealmetrics.com snippet with the one served from your subdomain. Do not run both, or pageviews are counted twice." },
       { name: "Add a content group to every template", text: "Add the group parameter to the tracker in each template, for example group=home, group=article, group=category, group=author or group=video. On single-page sites, set it with sealmetrics({ group }) on each route. The Pages report then shows the group next to each page and filters by it." },
       { name: "Tag newsletter and social links with UTMs", text: "Put utm_source, utm_medium and utm_campaign on every newsletter link and on the links you publish on social platforms and partner sites, so those visits are classified by the campaign rather than by whatever referrer arrives with them." },
       { name: "Record newsletter and subscription sign-ups as conversions", text: "Fire a newsletter_signup conversion with amount 0 when the sign-up succeeds, and a subscription conversion with the plan price when a reader subscribes. Track the paywall being shown and the plan being selected as microconversions." },
@@ -397,7 +397,7 @@ export const mediaEs: ProblemLandingContent = {
     howToDescription:
       "Seis pasos para que un medio o editor sirva el tracker de Sealmetrics desde su propio subdominio, agrupe las páginas en secciones, registre las altas en la newsletter y las suscripciones, y las lea por canal.",
     steps: [
-      { name: "Sirve el tracker desde tu propio subdominio", text: "En Settings → Pixels, copia el subdominio que hay que crear, añade un registro A en tu DNS y avisa a Sealmetrics, que completa la parte de servidor. Después sustituye el snippet de t.sealmetrics.com por el que se sirve desde tu subdominio. No dejes los dos, o las páginas vistas se contarán dos veces." },
+      { name: "Sirve el tracker desde tu propio subdominio", text: "En Organization → Pixels, copia el subdominio que hay que crear, añade un registro A en tu DNS y avisa a Sealmetrics, que completa la parte de servidor. Después sustituye el snippet de t.sealmetrics.com por el que se sirve desde tu subdominio. No dejes los dos, o las páginas vistas se contarán dos veces." },
       { name: "Añade un grupo de contenido a cada plantilla", text: "Añade el parámetro group al tracker en cada plantilla, por ejemplo group=home, group=article, group=category, group=author o group=video. En webs de una sola página, fíjalo con sealmetrics({ group }) en cada ruta. El informe de páginas muestra entonces el grupo junto a cada página y permite filtrar por él." },
       { name: "Etiqueta con UTM los enlaces de newsletter y redes", text: "Pon utm_source, utm_medium y utm_campaign en todos los enlaces de la newsletter y en los que publicas en redes sociales y webs de socios, para que esas visitas se clasifiquen por la campaña y no por el referrer que llegue con ellas." },
       { name: "Registra las altas y las suscripciones como conversiones", text: "Lanza una conversión newsletter_signup con importe 0 cuando el alta se completa, y una conversión de suscripción con el precio del plan cuando un lector se suscribe. Mide como microconversiones que se muestre el muro de pago y que se elija un plan." },
