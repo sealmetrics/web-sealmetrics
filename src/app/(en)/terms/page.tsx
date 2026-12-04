@@ -471,8 +471,9 @@ export default function TermsPage() {
             <H3>10.7 Security and breaches</H3>
             <p>
               We implement technical and organizational security measures,
-              including encryption in transit (TLS 1.2+) and at rest
-              (AES-256), role-based access control, security monitoring and
+              including encryption in transit (TLS 1.2+) and encryption of
+              application secrets at rest, role-based access control, security
+              monitoring and
               logging, and regular backups (see also our{" "}
               <a href="/security/" className="underline">
                 security architecture
