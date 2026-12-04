@@ -26,7 +26,7 @@ Sealmetrics is **cookieless and consentless by design**: it sets no cookies and 
 3. Load a page and **do not interact with the consent banner**.
    - If no request to `t.js` appears until you click "Accept", the tag is consent-gated.
 4. Confirm in **GTM Preview mode**: select the pageview event and check the Sealmetrics tag's status. A tag held back by Consent Mode does not appear under **Tags Fired** on page load.
-5. Cross-check the dashboard: the **Last hit** timestamp on the **Overview** report updates within seconds of an unblocked hit. If it only moves after you grant consent, you have confirmed the cause.
+5. Cross-check the dashboard: the **Last hit** timestamp on the **Overview** report updates within about a minute of an unblocked hit. If it only moves after you grant consent, you have confirmed the cause.
 
 ---
 
