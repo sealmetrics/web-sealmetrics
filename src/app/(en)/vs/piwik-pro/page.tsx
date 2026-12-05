@@ -65,6 +65,7 @@ export default function Page() {
         titleEn="See every Sealmetrics comparison"
         titleEs="Ver cada comparativa de Sealmetrics"
         pages={[
+        { href: "/alternatives/piwik-pro", title: "Piwik PRO alternatives", desc: "Seven options, and when Piwik PRO is still the right choice." },
         { href: "/vs-ga4", title: "vs Google Analytics 4", desc: "The free default — and its EU blind spot." },
         { href: "/vs/ga360", title: "vs Google Analytics 360", desc: "Enterprise data without the six-figure invoice." },
         { href: "/vs/adobe-analytics", title: "vs Adobe Analytics", desc: "Enterprise power, zero overhead." }

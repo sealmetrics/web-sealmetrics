@@ -365,6 +365,8 @@ export default function Page() {
                 <Link href="/es/vs/piwik-pro" className={link}>Sealmetrics vs Piwik PRO</Link>{" "}
                 y en{" "}
                 <Link href="/es/blog/ga4-vs-piwik-pro-vs-sealmetrics" className={link}>GA4 vs Piwik PRO vs Sealmetrics</Link>.
+                Si ya usas Piwik PRO, mira las{" "}
+                <Link href="/es/alternatives/piwik-pro" className={link}>alternativas a Piwik PRO</Link>.
               </p>
             </Tool>
 

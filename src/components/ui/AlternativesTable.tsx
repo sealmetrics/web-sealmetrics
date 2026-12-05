@@ -6,7 +6,7 @@ import {
 } from "@/lib/content/analytics-alternatives";
 
 type Locale = "en" | "es";
-type Column = "consent" | "location" | "sampling" | "retention" | "attribution" | "export" | "price";
+type Column = "consent" | "location" | "sampling" | "retention" | "attribution" | "export" | "price" | "scope";
 
 const HEADINGS: Record<Locale, Record<Column, string>> = {
   en: {
@@ -17,6 +17,7 @@ const HEADINGS: Record<Locale, Record<Column, string>> = {
     attribution: "Revenue attribution",
     export: "Export",
     price: "Price",
+    scope: "Scope",
   },
   es: {
     consent: "Visitante que rechaza el banner",
@@ -26,6 +27,7 @@ const HEADINGS: Record<Locale, Record<Column, string>> = {
     attribution: "Atribución de ingresos",
     export: "Exportación",
     price: "Precio",
+    scope: "Alcance",
   },
 };
 
@@ -93,7 +95,7 @@ export function AlternativesTable({
                   </th>
                   {columns.map((col) => (
                     <td key={col} className="px-4 py-3">
-                      {t[col][locale]}
+                      {t[col]?.[locale] ?? "—"}
                     </td>
                   ))}
                 </tr>

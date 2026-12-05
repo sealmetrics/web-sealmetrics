@@ -47,6 +47,7 @@ const translatedPaths = new Set([
   "/vs/piwik-pro",
   "/vs/matomo",
   "/alternatives/google-analytics",
+  "/alternatives/piwik-pro",
   "/for",
   "/blog",
   "/blog/gdpr-analytics-spain-faq",
