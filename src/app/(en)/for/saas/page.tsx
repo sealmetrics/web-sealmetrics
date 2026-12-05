@@ -14,7 +14,7 @@ const TITLE = "Analytics for SaaS: Sign-ups by Channel — Sealmetrics";
 const DESCRIPTION =
   "Cookieless analytics for self-serve SaaS: sign-ups, form steps and plans by channel and campaign. Last click per session, no user-level tracking.";
 const SOCIAL =
-  "The trial started; its channel was not recorded. Measure sign-ups, form steps and plans by campaign without consent loss, and see where the account begins.";
+  "The trial started; its channel was not recorded. Measure sign-ups, form steps and plans by campaign without cookies, and see where the account begins.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

@@ -39,7 +39,7 @@ const roles = [
 const industries = [
   { slug: "ecommerce", name: "eCommerce", tagline: "Your store knows what sold. See which channels and products sold it." },
   { slug: "hotels", name: "Hotels & travel", tagline: "Palladium found 35% of GA4 bookings with no channel. See yours." },
-  { slug: "saas", name: "SaaS", tagline: "Sign-ups and trials by channel, measured without consent loss." },
+  { slug: "saas", name: "SaaS", tagline: "Sign-ups and trials by channel, measured without cookies." },
   { slug: "multi-brand-retailers", name: "Multi-brand retailers", tagline: "Every brand measured on one method, so the group can compare them." },
   { slug: "agencies", name: "Agencies", tagline: "One measured layer the client owns and your whole team can work in." },
   { slug: "media", name: "Media & publishers", tagline: "Readers counted without cookies, from a subdomain of your own." },

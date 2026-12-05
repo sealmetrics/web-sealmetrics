@@ -69,13 +69,13 @@ const alternatives = [
     name: "Sealmetrics",
     url: "https://sealmetrics.com",
     pricing: "From \u20ac499/mo billed annually (\u20ac5,988/yr)",
-    dataCompleteness: "Not reduced by consent",
+    dataCompleteness: "Cookieless; nothing stored on the device",
     euCompliance:
-      "Designed for GDPR (self-assessed) — no data that identifies anyone, no cookies, no consent banner for its own analytics under the CNIL and AEPD criteria (self-assessed; Germany not settled), EU-only visitor data residency",
+      "Designed with GDPR in mind (self-assessed, not certified) — no cookies, no persistent identifier, visitor data hosted and processed in the EU",
     ecommerceFeatures:
-      "Last-click revenue attribution on complete data, LENS AI natural-language querying, zero data sampling",
+      "Last-click revenue attribution per session, LENS AI natural-language querying, zero data sampling",
     chooseIf:
-      "You need no consent-driven data loss in the EU, accurate last-click revenue attribution, and enterprise analytics without six-figure pricing.",
+      "You want cookieless measurement with EU-hosted visitor data, accurate last-click revenue attribution, and enterprise analytics without six-figure pricing.",
   },
   {
     name: "Piwik PRO",
@@ -180,7 +180,7 @@ export default function GA4AlternativesEnterprisePage() {
               7 GA4 Alternatives for eCommerce Teams in 2026
             </h1>
             <QuickAnswer>
-              {`Sealmetrics is a GA4 alternative for eCommerce in Europe that measures site traffic without cookies or consent banners and is designed for GDPR from the architecture up (self-assessed), not by configuration. Unlike GA4, which does not see visitors who reject consent (in our experience with clients, between 40% and 60% of traffic doesn't accept cookies), Sealmetrics measures events whether or not the banner is accepted and attributes the revenue on last click, giving mid-market online stores and agencies accurate conversion data for reporting and ad optimization. Matomo still relies on cookies in its default setup, triggering the same consent-banner drop-off, while Plausible offers privacy-friendly pageview tracking but no attribution or revenue reporting—leaving eCommerce teams unable to connect traffic to sales. Sealmetrics closes that gap: no cookies, no banners, no sampling, and funnel visibility without consent gaps from first click to purchase. For EU-based online retailers facing stricter enforcement of consent requirements and shrinking analytics accuracy in GA4, Sealmetrics provides a revenue-focused alternative that is designed for GDPR (self-assessed), not reduced by consent, and built specifically for the European regulatory environment.`}
+              {`Sealmetrics is a GA4 alternative for eCommerce in Europe that measures site traffic without cookies and without storing anything on the device, and is designed with GDPR in mind from the architecture up (self-assessed, not certified), not by configuration. GA4 does not see visitors who reject consent (in our experience with clients, between 40% and 60% of traffic doesn't accept cookies). Sealmetrics measures in aggregate, with no persistent identifier, and attributes the revenue on last click, giving mid-market online stores and agencies conversion data for reporting and ad optimization. Matomo still relies on cookies in its default setup, triggering the same consent-banner drop-off, while Plausible offers privacy-friendly pageview tracking but no attribution or revenue reporting—leaving eCommerce teams unable to connect traffic to sales. Sealmetrics closes that gap: no cookies, no sampling, and revenue attribution by channel and campaign. Visitor data is hosted and processed in the EU. Whether consent is required depends on your authority and on what you measure; see sealmetrics.com/gdpr-analytics.`}
             </QuickAnswer>
             <PostByline
               {...dates}
@@ -208,8 +208,7 @@ export default function GA4AlternativesEnterprisePage() {
                 Enterprise alternatives split into two categories:
                 cookie-dependent platforms (GA360, Adobe, Piwik PRO) that
                 improve on GA4 but still miss visitors who reject consent, and
-                cookieless platforms (Sealmetrics) that do not lose traffic to consent
-                rejection.
+                cookieless platforms (Sealmetrics) that do not rely on cookies.
               </li>
               <li>
                 Amplitude and Mixpanel are product analytics tools, not web
@@ -220,7 +219,7 @@ export default function GA4AlternativesEnterprisePage() {
               <li>
                 The total cost gap between platforms spans 25x or more. GA360
                 costs six figures a year and still depends on consent. Sealmetrics costs
-                {"€"}5,988/yr with no consent-driven data loss. The relevant comparison
+                {"€"}5,988/yr and does not rely on cookies. The relevant comparison
                 is cost per accurate data point.
               </li>
             </ul>
@@ -476,16 +475,15 @@ export default function GA4AlternativesEnterprisePage() {
                 Sealmetrics
               </Link>{" "}
               takes a fundamentally different architectural approach. Instead of
-              collecting data through browser-side cookies and then mitigating
-              consent loss, Sealmetrics uses{" "}
+              collecting data through browser-side cookies, Sealmetrics uses{" "}
               <Link
                 href="/glossary/cookieless-analytics"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 cookieless analytics
               </Link>{" "}
-              to measure traffic without depending on consent. No cookies are set. No data that identifies anyone is
-              collected. In our self-assessment its own analytics needs no consent banner: it meets the CNIL and AEPD criteria for consent-exempt audience measurement (in Germany, our reading, not settled).
+              to measure traffic in aggregate. No cookies are set and nothing is stored on the device. There is no
+              persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt, so the data is pseudonymised, not anonymous.
             </p>
 
             <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
@@ -502,14 +500,14 @@ export default function GA4AlternativesEnterprisePage() {
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
                     EU Data Capture:
                   </span>{" "}
-                  <span className="text-text-primary">Not reduced by consent</span>
+                  <span className="text-text-primary">Cookieless; nothing stored on the device</span>
                 </div>
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
                     EU Compliance:
                   </span>{" "}
                   <span className="text-text-primary">
-                    Designed for GDPR (self-assessed) — nothing that identifies anyone, EU-only
+                    Designed with GDPR in mind (self-assessed) — no persistent identifier, visitor data in the EU
                   </span>
                 </div>
                 <div>
@@ -527,8 +525,8 @@ export default function GA4AlternativesEnterprisePage() {
               For EU eCommerce companies prioritizing data completeness,
               Sealmetrics offers enterprise-grade capabilities at a fraction of
               legacy enterprise pricing. Last-click revenue attribution is built
-              on complete data — not estimates from a consented fraction. LENS AI answers
-              analytics questions in plain language, grounded in your complete data. Visitor data is processed and
+              on cookieless, aggregate data, not modeled estimates. LENS AI answers
+              analytics questions in plain language, grounded in your own data. Visitor data is processed and
               stored exclusively in the EU.
             </p>
 
@@ -536,7 +534,7 @@ export default function GA4AlternativesEnterprisePage() {
               The platform is newer than Google or Adobe, with a smaller
               ecosystem and no native Google Ads integration (data export
               available). For teams whose primary need is accurate measurement of
-              EU eCommerce performance, the trade-off favors completeness.
+              EU eCommerce performance, the trade-off favors cookieless measurement.
             </p>
 
             <p>
@@ -862,7 +860,7 @@ export default function GA4AlternativesEnterprisePage() {
               If the majority of your customers are European, cookie-dependent
               platforms will structurally misattribute the revenue behind the visits they lose to consent rejection. This
               affects campaign ROI calculations, budget allocation, and executive
-              reporting. Only cookieless platforms avoid this gap entirely.
+              reporting.
             </p>
 
             <p>
@@ -892,7 +890,7 @@ export default function GA4AlternativesEnterprisePage() {
             </p>
 
             <p>
-              The market has changed. Complete data, EU compliance, and
+              The market has changed. Cookieless measurement, EU hosting and
               AI-powered analysis no longer require six-figure annual budgets.
               The question is whether your analytics investment produces complete,
               reliable data — or pays a premium for estimates.

@@ -14,7 +14,7 @@ const TITLE = "Analytics for Marketing Agencies — Sealmetrics";
 const DESCRIPTION =
   "Neutral analytics for agencies: one measured layer the client owns, one login across client organizations, revenue checked against the client's orders.";
 const SOCIAL =
-  "You run the campaigns and write the report, so the client discounts it. Give agency and client one measured layer, without consent loss, that neither produced.";
+  "You run the campaigns and write the report, so the client discounts it. Give agency and client one cookieless measured layer that neither produced.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

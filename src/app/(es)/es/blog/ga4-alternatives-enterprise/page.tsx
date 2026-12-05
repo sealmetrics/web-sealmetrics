@@ -62,9 +62,9 @@ const alternatives = [
     name: "Sealmetrics",
     url: "https://sealmetrics.com",
     pricing: "Desde 499 €/mes con facturación anual (5.988 €/año)",
-    dataCompleteness: "Sin pérdida por consentimiento",
+    dataCompleteness: "Sin cookies; nada guardado en el dispositivo",
     chooseIf:
-      "Necesitas dato UE sin huecos de consentimiento, atribución de revenue a último clic precisa y analítica enterprise sin precios de seis cifras.",
+      "Quieres medir sin cookies con los datos de visitantes alojados en la UE, atribución de revenue a último clic precisa y analítica enterprise sin precios de seis cifras.",
   },
   {
     name: "Piwik PRO",
@@ -183,7 +183,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                 Las alternativas enterprise se dividen en dos categorías: las
                 plataformas dependientes de cookies (GA360, Adobe, Piwik PRO) que
                 mejoran a GA4 pero siguen sin ver a quien rechaza el consentimiento, y las
-                plataformas cookieless (Sealmetrics) que no pierden tráfico por el consentimiento.
+                plataformas cookieless (Sealmetrics), que no dependen de cookies.
               </li>
               <li>
                 Amplitude y Mixpanel son herramientas de analítica de producto, no
@@ -194,7 +194,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               <li>
                 La brecha de coste total entre plataformas es de 25x o más. GA360
                 cuesta seis cifras al año y sigue dependiendo del consentimiento. Sealmetrics
-                cuesta {"€"}5.988/año y no pierde dato por consentimiento. La comparación
+                cuesta {"€"}5.988/año y no depende de cookies. La comparación
                 relevante es el coste por dato preciso.
               </li>
             </ul>
@@ -457,16 +457,15 @@ export default function GA4AlternativesEnterpriseEsPage() {
                 Sealmetrics
               </Link>{" "}
               toma un enfoque de arquitectura fundamentalmente distinto. En lugar de
-              recoger dato con cookies de navegador y luego mitigar la pérdida por
-              consentimiento, Sealmetrics usa{" "}
+              recoger dato con cookies de navegador, Sealmetrics usa{" "}
               <Link
                 href="/es/glossary/cookieless-analytics"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 analítica cookieless
               </Link>{" "}
-              para medir el tráfico sin depender del consentimiento. No se colocan cookies. No se recoge
-              dato personal. No se requiere banner de consentimiento.
+              para medir el tráfico de forma agregada. No se colocan cookies ni se guarda nada en el dispositivo. No hay
+              identificador persistente: el identificador de sesión cambia de clave cada día y no se puede reconstruir, así que el dato está seudonimizado, no es anónimo.
             </p>
 
             <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
@@ -483,14 +482,14 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
                     Captura UE:
                   </span>{" "}
-                  <span className="font-mono text-text-primary">Sin pérdida por consentimiento</span>
+                  <span className="font-mono text-text-primary">Sin cookies; nada guardado en el dispositivo</span>
                 </div>
                 <div>
                   <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
                     Cumplimiento UE:
                   </span>{" "}
                   <span className="text-text-primary">
-                    Por diseño — sin PII, solo UE
+                    Diseñado para cumplir el RGPD (autoevaluado, no certificado) — sin identificador persistente, datos de visitantes en la UE
                   </span>
                 </div>
                 <div>
@@ -508,9 +507,9 @@ export default function GA4AlternativesEnterpriseEsPage() {
               Para empresas de eCommerce UE que priorizan la completitud del dato,
               Sealmetrics ofrece capacidades enterprise a una fracción del precio
               enterprise heredado. La atribución de revenue a último clic se
-              construye sobre dato completo — no sobre estimaciones de una fracción
-              consentida. LENS AI responde preguntas sobre tu analítica en
-              lenguaje natural, ancladas en tu dato completo. La analítica de agentes, en desarrollo, separará el
+              construye sobre dato agregado y sin cookies, no sobre estimaciones
+              modeladas. LENS AI responde preguntas sobre tu analítica en
+              lenguaje natural, ancladas en tu propio dato. La analítica de agentes, en desarrollo, separará el
               tráfico de bots de IA de los visitantes humanos. El dato se procesa y
               almacena exclusivamente en la UE.
             </p>
@@ -520,7 +519,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               pequeño y sin integración nativa con Google Ads (hay export de dato
               disponible). Para equipos cuya necesidad principal es la medición
               precisa del rendimiento de eCommerce UE, la contrapartida favorece la
-              completitud.
+              medición sin cookies.
             </p>
 
             <p>
@@ -845,8 +844,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               Si la mayoría de tus clientes son europeos, las plataformas
               dependientes de cookies atribuirán mal de forma estructural
               el revenue de las visitas que pierden por rechazo del consentimiento. Esto afecta al cálculo del ROI de campañas, a la
-              asignación de presupuesto y al reporting de dirección. Solo las
-              plataformas cookieless evitan esta brecha por completo.
+              asignación de presupuesto y al reporting de dirección.
             </p>
 
             <p>
@@ -877,7 +875,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
             </p>
 
             <p>
-              El mercado ha cambiado. Dato completo, cumplimiento UE y análisis con
+              El mercado ha cambiado. Medición sin cookies, alojamiento en la UE y análisis con
               IA ya no requieren presupuestos anuales de seis cifras. La pregunta es
               si tu inversión en analítica produce dato completo y fiable — o paga
               una prima por estimaciones.
@@ -886,7 +884,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
 
           <CommercialModule
             locale="es"
-            hook="¿Migrando de GA4 este trimestre? Compara tus números de GA4 con Sealmetrics, sin pérdida por consentimiento, sobre tu propio tráfico en una demo — 499 €/mes frente a los seis dígitos de GA360 o Adobe."
+            hook="¿Migrando de GA4 este trimestre? Compara tus números de GA4 con Sealmetrics sobre tu propio tráfico en una demo — 499 €/mes frente a los seis dígitos de GA360 o Adobe."
           />
 
           {/* Relacionados */}

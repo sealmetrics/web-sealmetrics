@@ -1,12 +1,12 @@
 ---
-description: "The mechanics of consentless tracking: a small set of non-identifying fields, isolated hits, a daily re-keyed session identifier and EU-only aggregate storage."
-sidebar_label: How Consentless Tracking Works
-title: How Consentless Tracking Works
+description: "The mechanics of cookieless tracking: a small set of fields, isolated hits, a daily re-keyed session identifier and EU-only aggregate storage."
+sidebar_label: How Cookieless Tracking Works
+title: How Cookieless Tracking Works
 ---
 
-Sealmetrics is a consentless analytics platform built on the aggregate, cookie-free tracking mechanics described below. It records events without a persistent visitor identifier and without writing anything to the visitor's device, which is why, on our self-assessment, measurement can run without a consent banner (in Germany an open question — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/)).
+Sealmetrics is a cookieless analytics platform built on the aggregate tracking mechanics described below. It records events without a persistent visitor identifier and without writing anything to the visitor's device.
 
-Consentless tracking measures **events in aggregate instead of following people**. The tracker records a small set of non-identifying fields per hit — timestamp, user agent, current URL, referral URL, browser timezone and a session identifier (see [What We Track](/docs/security-privacy/what-we-track/)) — sends them to EU infrastructure, and never writes anything to the visitor's device. Nothing stored can identify a person or link a device across days.
+Cookieless tracking measures **events in aggregate instead of following people**. The tracker records a small set of fields per hit — timestamp, user agent, current URL, referral URL, browser timezone and a session identifier (see [What We Track](/docs/security-privacy/what-we-track/)) — sends them to EU infrastructure, and never writes anything to the visitor's device. Nothing stored can identify a person or link a device across days.
 
 ## The mechanics, in four steps
 
@@ -23,15 +23,15 @@ All customer analytics data is stored and processed in **Dublin, Ireland (EU)**.
 
 **Session-marked hits** — a session identifier groups the hits of one visit (a two-hour inactivity window). The tracker computes it in the browser as a hash of standard device characteristics (a device fingerprint) combined with the publisher's account ID; it is never written to the device. On the server it is re-keyed with a daily salt that is destroyed on rotation, so the stored identifier changes every day, the raw hash is never stored, and a returning visitor cannot be recognised on another day. Because the account ID is part of the hash, the same browser produces different identifiers on different sites and no cross-site correlation is possible. This is what makes within-session metrics such as bounce rate and pages per session possible without a persistent identifier.
 
-## Why this needs no consent
+## How the consent rules apply
 
-Nothing is stored on the visitor's terminal equipment, and no data that identifies anyone is kept: during the day the session identifier is pseudonymised data processed under legitimate interest ([GDPR Art. 6(1)(f)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679)), and once the salt rotates it cannot be reconstructed, not even by Sealmetrics. Reports are always aggregated. The tracker does read standard browser properties to compute the session identifier, which engages the ePrivacy Directive's [Article 5(3)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058); see [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/) for how the audience-measurement exemption criteria apply. Cookie-based tools face the opposite situation, which is why they typically lose a significant share of visitor data in EU markets when visitors decline, depending on sector, brand strength and traffic mix.
+Nothing is stored on the visitor's terminal equipment and no persistent identifier is kept: during the day the session identifier is pseudonymised data processed under legitimate interest ([GDPR Art. 6(1)(f)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679)), and once the salt rotates it cannot be reconstructed, not even by Sealmetrics. Reports are always aggregated. The tracker does read standard browser properties to compute the session identifier, which engages the ePrivacy Directive's [Article 5(3)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058); see [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/) for the audience-measurement exemption criteria. Whether consent is required depends on your authority and on what you measure; see [/gdpr-analytics](/gdpr-analytics/). Germany is an open question — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/).
 
 Sealmetrics holds no third-party security certification, and no supervisory authority certifies analytics tools — the [compliance pages](/docs/compliance/) are self-assessments against published criteria.
 
 ## Where to read the detail
 
-- [What is Consentless Analytics?](/docs/security-privacy/consentless-analytics/) — the full concept, the GDPR and ePrivacy reasoning, the comparison with cookie-based tools, and what the model can and cannot measure
+- [What is Cookieless Analytics?](/docs/security-privacy/consentless-analytics/) — the full concept, the GDPR and ePrivacy reasoning, the comparison with cookie-based tools, and what the model can and cannot measure
 - [What We Track vs What We Don't](/docs/security-privacy/what-we-track/) — every field recorded, with its retention
 - [Data Location & Retention](/docs/security-privacy/data-location/) — EU hosting, complete retention schedule, encryption
 - [How Attribution Works Without a User-ID](/docs/security-privacy/attribution-without-userid/) — last-click attribution mechanics

@@ -58,8 +58,8 @@ const stack = [
   },
   {
     n: "01",
-    label: "Dato completo (los cimientos)",
-    body: "Cookieless, first-party, sin pérdida por consentimiento, nunca muestreado. El input que hereda cada respuesta.",
+    label: "Dato sin cookies (los cimientos)",
+    body: "Sin cookies, first-party, agregado, nunca muestreado. El input que hereda cada respuesta.",
     accent: "brand",
   },
 ];
@@ -88,7 +88,7 @@ const comparison = [
   {
     aspect: "Atribución",
     naive: "Lo que el esquema codifique por casualidad",
-    mcp: "Último clic, agregada, sin huecos de consentimiento",
+    mcp: "Último clic por sesión, agregada",
   },
   {
     aspect: "Dónde corre la IA",
@@ -106,7 +106,7 @@ const faqs = [
   {
     question: "¿Por qué apuntar un LLM a GA4 suele dar respuestas equivocadas?",
     answer:
-      "Por dos motivos. Primero, el dato es incompleto: las herramientas basadas en cookies pierden la mayoría del tráfico UE tras el rechazo de consentimiento, los ad blockers y las restricciones de navegador, así que el modelo razona con seguridad sobre una fracción de la realidad. Segundo, un warehouse abierto obliga al modelo a adivinar cuál de cientos de campos representa un concepto de negocio como «revenue» o «conversiones», lo que produce números plausibles pero falsos. El dato completo más una superficie de herramientas acotada y con nombre eliminan ambos fallos.",
+      "Por dos motivos. Primero, el dato es incompleto: las herramientas basadas en cookies pierden la mayoría del tráfico UE tras el rechazo de consentimiento, los ad blockers y las restricciones de navegador, así que el modelo razona con seguridad sobre una fracción de la realidad. Segundo, un warehouse abierto obliga al modelo a adivinar cuál de cientos de campos representa un concepto de negocio como «revenue» o «conversiones», lo que produce números plausibles pero falsos. El dato agregado y sin cookies, más una superficie de herramientas acotada y con nombre, atajan ambos fallos.",
   },
   {
     question: "¿LENS AI reconstruye customer journeys o hace atribución multi-touch?",
@@ -207,13 +207,13 @@ export default function Page() {
             </figure>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
-              Capa 01 — Dato completo, o el resto no importa
+              Capa 01 — Un dato fiable, o el resto no importa
             </h2>
             <p>
               La analítica self-service es un problema de calidad del dato antes que un problema de IA. Si tu capa de medición solo captura a los visitantes que aceptaron un banner, cada respuesta construida encima hereda ese sesgo — y ningún prompt arregla un dataset que nunca se recogió. Un modelo que razona sobre dato parcial no se equivoca por ser mal modelo; se equivoca porque razona sobre una fracción de la realidad y no tiene forma de saberlo.
             </p>
             <p>
-              Sealmetrics empieza aquí. La <Link href="/es/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">medición cookieless y first-party</Link> cuenta eventos de forma agregada en tu propio dominio: no hay cookies que rechazar, no hay endpoint de terceros que los ad blockers puedan atacar, no hay nada en el dispositivo que expire, y no hay muestreo por volumen. Cuando el modelo pregunta «¿cuántas conversiones de búsqueda de pago la semana pasada?», el número cuenta a quien acepta y a quien rechaza el banner — no solo al resto que consintió. Si quieres ver cómo se erosiona la alternativa, repasamos por qué <Link href="/es/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 no ve parte de tu tráfico</Link>.
+              Sealmetrics empieza aquí. La <Link href="/es/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">medición cookieless y first-party</Link> cuenta eventos de forma agregada en tu propio dominio: sin cookies, sin endpoint de terceros que los ad blockers puedan atacar, sin guardar nada en el dispositivo y sin muestreo por volumen. Cuando el modelo pregunta «¿cuántas conversiones de búsqueda de pago la semana pasada?», el número sale siempre de los mismos eventos agregados, no de una estimación modelada. Si quieres ver cómo se erosiona la alternativa, repasamos por qué <Link href="/es/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 no ve parte de tu tráfico</Link>.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">

@@ -27,7 +27,7 @@ export function Hero() {
     <section className="bg-paper-white pt-14 md:pt-20 pb-20">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
         <p className="font-mono text-[11.5px] uppercase tracking-[0.16em] text-ink-soft">
-          Privacy-by-design analytics · No cookies, no persistent identifiers · Designed for GDPR from the architecture up
+          Privacy-by-design analytics · No cookies, no persistent identifiers · Designed with GDPR in mind (self-assessed)
         </p>
 
         <h1 className="h-display mt-5 max-w-[16ch]">
@@ -134,7 +134,7 @@ export function RoasMath() {
             <span className="text-[17px] leading-[1.3] text-ink">
               Your real ROAS
               <small className="block mt-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
-                No consent loss on sales
+                Cookieless, aggregate measurement
               </small>
             </span>
             <RevealBar pct={100} tone="us" delay={170} />
@@ -151,8 +151,8 @@ export function RoasMath() {
               The budget you were about to cut was your best-converting channel.
             </p>
             <p className="mt-3 text-[15px] text-dark-text-secondary leading-[1.55] max-w-[60ch]">
-              Counting conversions without consent loss means the channels that work stop hiding inside &ldquo;direct&rdquo; and
-              inside traffic that never consented.
+              Reading the source of each sale without relying on cookies means the channels that work stop hiding
+              inside &ldquo;direct&rdquo;.
             </p>
           </div>
         </div>
@@ -221,20 +221,24 @@ export function WhatWeDo() {
         <div>
           <Eyebrow>04 · What we do differently</Eyebrow>
           <h2 className="h-section mt-5">
-            We do not ask permission because <em>we do not track anyone.</em>
+            We do not track people. <em>We measure campaigns.</em>
           </h2>
         </div>
         <div>
           <p className="text-ink leading-[1.5] max-w-[58ch]" style={{ fontSize: "clamp(17px,1.6vw,20px)" }}>
             Sealmetrics does not reconstruct journeys. It records aggregate hits, grouped at most within a visit
             by an ephemeral identifier that rotates daily, with no user identifier, no cookies and no profiling.
-            Visits cannot be linked across days or sites, which keeps measurement within the audience-measurement
-            exemption from consent.
+            Visits cannot be linked across days or sites. Whether consent is required depends on your authority
+            and on what you measure; see{" "}
+            <Link href="/gdpr-analytics/" className="underline underline-offset-2">
+              /gdpr-analytics
+            </Link>
+            .
           </p>
           <p className="mt-5 text-[16px] leading-[1.6] text-ink-soft">
-            The pixel fires before the banner and measures{" "}
-            <strong className="text-ink font-semibold">your sessions, sales and events without depending on consent</strong>. Real
-            data: we do not model and we do not sample, because consent rejection leaves no gap to fill with statistics.
+            The pixel measures{" "}
+            <strong className="text-ink font-semibold">your sessions, sales and events</strong> in aggregate. Real
+            data: we do not model and we do not sample.
           </p>
           <p className="mt-5 text-[16px] leading-[1.6] text-ink-soft">
             The shift in mindset is this: you stop analysing{" "}
@@ -431,7 +435,7 @@ const TRADE_NO = [
 ];
 
 const TRADE_YES = [
-  "Sessions, events and sales with no consent loss.",
+  "Sessions, events and sales, measured without cookies.",
   "Channel, campaign, medium, keyword, content and referrer across that same data.",
   "The complete aggregate funnel: visit → product viewed → cart → checkout → purchase.",
   "Product-level data: size, colour, brand, category, price range, SKU.",
@@ -527,8 +531,7 @@ const GAUGES: { title: string; rows: GaugeRow[]; note: React.ReactNode }[] = [
     ],
     note: (
       <>
-        And these are their best figures:{" "}
-        <b className="text-white font-mono font-semibold">they exclude waiting for the banner</b>. That window
+        And these are best-case figures, measured on fibre. That window
         between load and hit is exactly where a visitor who leaves becomes invisible traffic.
       </>
     ),
@@ -553,7 +556,7 @@ const SPECS = [
   {
     h: "Data truth",
     items: [
-      { v: "No consent loss", l: "No cookies, no persistent identifiers: nothing for the visitor to reject." },
+      { v: "No cookies", l: "No cookies, no persistent identifiers: nothing stored on the visitor's device." },
       { v: "Zero modelling", l: "No modelling. No sampling. No estimates. If it is in the report, it happened." },
       { v: "+25% vs Adobe or GA4", l: "Measured in the field, 30 days dual-tagged on the same site." },
     ],
@@ -804,8 +807,8 @@ export function Implementation() {
 /* ---------- 10 · USE CASES ---------- */
 const USES = [
   {
-    t: "You split spend on complete data",
-    d: "One client saw TikTok Ads as almost flat in GA4. With data free of consent gaps, the real sales appeared along with a discovery weighting far above what was reported. Spend moved accordingly.",
+    t: "You split spend on cookieless data",
+    d: "One client saw TikTok Ads as almost flat in GA4. Measured with Sealmetrics, the sales appeared along with a discovery weighting far above what was reported. Spend moved accordingly.",
   },
   {
     t: "You optimise campaigns by product",

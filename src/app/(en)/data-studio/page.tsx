@@ -17,7 +17,7 @@ const TITLE = "Data Studio Report Template and Connector — Sealmetrics";
 const DESCRIPTION =
   "A ready Data Studio report on Sealmetrics data: seven report types, one-click copy, connector setup with a read-only API key, and its limits.";
 const SOCIAL =
-  "A Data Studio report on GA4 shows only the visitors who accepted the banner. Copy the Sealmetrics template and report on data without consent loss.";
+  "A Data Studio report on GA4 shows only the visitors who accepted the banner. Copy the Sealmetrics template and report on cookieless, aggregate data.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

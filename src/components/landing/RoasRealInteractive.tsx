@@ -70,13 +70,13 @@ const COPY = {
     groupLabel: "Comparar herramienta de medición",
     readout: "de tus sesiones atribuidas",
     footGa: ["1.000 sesiones reales. ", "450 sin consentimiento", ": sin origen, sin campaña, sin canal."],
-    footSeal: ["1.000 sesiones reales. ", "1.000 medidas", ": canal, campaña, keyword, landing y venta."],
+    footSeal: ["Sealmetrics: ", "sin cookies", ", con canal, campaña, keyword, landing y venta por sesión."],
   },
   en: {
     groupLabel: "Compare measurement tool",
     readout: "of your sessions attributed",
     footGa: ["1,000 real sessions. ", "450 without consent", ": no source, no campaign, no channel."],
-    footSeal: ["1,000 real sessions. ", "1,000 measured", ": channel, campaign, keyword, landing page and sale."],
+    footSeal: ["Sealmetrics: ", "cookieless", ", with channel, campaign, keyword, landing page and sale per session."],
   },
 } as const;
 

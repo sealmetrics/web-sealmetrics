@@ -249,8 +249,8 @@ export default function MeetSealAiPageEs() {
               </li>
               <li>
                 <strong>El prompt nace limpio.</strong> Sealmetrics es analítica
-                sin consentimiento: no guardamos IPs, no instalamos cookies ni
-                conservamos identificadores persistentes de visitante. De modo que no hay ningún
+                sin cookies: no guardamos IPs ni conservamos identificadores
+                persistentes de visitante. De modo que no hay ningún
                 identificador personal que enviar a la IA, ni siquiera antes de
                 aplicar controles de privacidad.
               </li>

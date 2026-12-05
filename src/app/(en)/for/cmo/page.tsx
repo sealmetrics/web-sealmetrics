@@ -12,9 +12,9 @@ import { V5Page } from "@/components/v5";
 const URL = "/for/cmo";
 const TITLE = "Analytics for CMOs: A Budget You Can Defend — Sealmetrics";
 const DESCRIPTION =
-  "Analytics for CMOs: one revenue total reconciled with finance, a channel split without consent loss, and a budget case the board does not dispute.";
+  "Analytics for CMOs: one revenue total reconciled with finance, a cookieless channel split, and a budget case the board does not dispute.";
 const SOCIAL =
-  "Ad platforms, GA4 and finance bring three totals to the budget review. Measure marketing without consent loss and reconcile it with booked orders.";
+  "Ad platforms, GA4 and finance bring three totals to the budget review. Measure marketing without cookies and reconcile it with booked orders.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

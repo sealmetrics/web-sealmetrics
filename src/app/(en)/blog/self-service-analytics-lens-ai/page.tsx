@@ -59,8 +59,8 @@ const stack = [
   },
   {
     n: "01",
-    label: "Complete data (the foundation)",
-    body: "Cookieless, first-party, no consent loss, never sampled. The input every answer inherits.",
+    label: "Cookieless data (the foundation)",
+    body: "Cookieless, first-party, aggregate, never sampled. The input every answer inherits.",
     accent: "brand",
   },
 ];
@@ -89,7 +89,7 @@ const comparison = [
   {
     aspect: "Attribution",
     naive: "Whatever the schema happens to encode",
-    mcp: "Last-click, aggregate, without consent gaps",
+    mcp: "Last-click per session, aggregate",
   },
   {
     aspect: "Where the AI runs",
@@ -107,7 +107,7 @@ const faqs = [
   {
     question: "Why does pointing an LLM at GA4 usually produce wrong answers?",
     answer:
-      "Two reasons. First, the data is incomplete — cookie-based tools miss most EU traffic after consent rejection, ad blockers and browser restrictions, so the model reasons confidently over a fraction of reality. Second, an open warehouse forces the model to guess which of hundreds of fields represents a business concept like 'revenue' or 'conversions,' which produces plausible but wrong numbers. Complete data plus a constrained, named tool surface removes both failure modes.",
+      "Two reasons. First, the data is incomplete — cookie-based tools miss most EU traffic after consent rejection, ad blockers and browser restrictions, so the model reasons confidently over a fraction of reality. Second, an open warehouse forces the model to guess which of hundreds of fields represents a business concept like 'revenue' or 'conversions,' which produces plausible but wrong numbers. Cookieless, aggregate data plus a constrained, named tool surface addresses both failure modes.",
   },
   {
     question: "Does LENS AI reconstruct customer journeys or do multi-touch attribution?",
@@ -207,13 +207,13 @@ export default function Page() {
             </figure>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
-              Layer 01 — Complete data, or none of the rest matters
+              Layer 01 — Data you can trust, or none of the rest matters
             </h2>
             <p>
               Self-service analytics is a data-quality problem before it is an AI problem. If your measurement layer only captures the visitors who accepted a cookie banner, every answer built on top of it inherits that bias — and no amount of prompting fixes a dataset that was never collected. A model reasoning over partial data isn&apos;t wrong because it&apos;s a bad model; it&apos;s wrong because it&apos;s reasoning over a fraction of reality and has no way to know it.
             </p>
             <p>
-              Sealmetrics starts here. <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless, first-party measurement</Link> counts events in aggregate on your own domain: no cookies to reject, no third-party endpoint for ad blockers to target, nothing on the device to expire, and no sampling at volume. When the model asks &ldquo;how many conversions from paid search last week,&rdquo; the number counts visitors who accept and reject the banner alike — not just the consenting remainder. If you want to see how the alternative erodes, we walked through why <Link href="/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 doesn&rsquo;t see part of your traffic</Link>.
+              Sealmetrics starts here. <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless, first-party measurement</Link> counts events in aggregate on your own domain: no cookies, no third-party endpoint for ad blockers to target, nothing stored on the device, and no sampling at volume. When the model asks &ldquo;how many conversions from paid search last week,&rdquo; the number comes from the same aggregate events every time, not from a modeled estimate. If you want to see how the alternative erodes, we walked through why <Link href="/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 doesn&rsquo;t see part of your traffic</Link>.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -249,7 +249,7 @@ export default function Page() {
             </div>
 
             <CommercialModule
-              hook="Layers 01 and 02 are the foundation: consent-independent events in a schema the model cannot misread. See LENS read your own traffic that way in a demo."
+              hook="Layers 01 and 02 are the foundation: cookieless, aggregate events in a schema the model cannot misread. See LENS read your own traffic that way in a demo."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
