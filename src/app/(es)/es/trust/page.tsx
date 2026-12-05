@@ -133,7 +133,7 @@ export default function TrustEsPage() {
               href="/es/security/"
               altHref="/security/"
               altLabel="English version (/security)"
-              version="v1.2 · 3 dic 2026"
+              version="v1.3 · 5 dic 2026"
             />
             <DocCard
               title="Política de Privacidad"
