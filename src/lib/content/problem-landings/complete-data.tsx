@@ -26,7 +26,7 @@ export const completeDataEn: ProblemLandingContent = {
   eyebrow: "Pillar · Complete data",
   h1: <>GA4 is not showing you<br /><em>what really happened.</em></>,
   heroBody:
-    "In Europe, consent banners, ad blockers and browser restrictions remove a large and uneven share of your traffic before GA4 records it. On one Shopify store measured side by side for 48 days, GA4 did not record 29% of visits. Sealmetrics measures without cookies, so the traffic your budget depends on is in the report — and the total can be checked against real orders.",
+    "In Europe, consent banners, ad blockers and browser restrictions remove a large and uneven share of your traffic before GA4 records it. On one Shopify store measured side by side for 48 days, GA4 did not record 29% of visits. Sealmetrics measures without cookies and stores nothing on the device, and its total can be checked against real orders.",
   heroPrimary: { label: "See what the store showed", href: "#method" },
   heroSecondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
   heroMicro: "Measured, not modelled · no cookies · last click per session · EU-hosted in Dublin",
@@ -63,7 +63,7 @@ export const completeDataEn: ProblemLandingContent = {
       Incapto&apos;s Shopify site for 48 days, GA4 did not record 29% of visits
       or 45% of pageviews, while Sealmetrics recorded 96% of the real orders.
       How much GA4 misses depends on the store and the channel, so it has to
-      be measured on each site. Sealmetrics measures without cookies or personal data and
+      be measured on each site. Sealmetrics measures without cookies or a persistent identifier and
       attributes revenue to the last click of each session. It does not
       identify people or reconstruct journeys across visits.
     </p>
@@ -75,7 +75,7 @@ export const completeDataEn: ProblemLandingContent = {
     body: "GA4 is accurate about the visitors it can see. The problem is who it cannot see, and that nothing on the dashboard says how many they were.",
     headers: ["Loss", "What happens", "What GA4 does about it", "What changes without cookies"],
     rows: [
-      ["Consent rejection", "Visitors who decline the banner are not recorded. Rejection ranges widely by sector, brand and banner design.", "Consent Mode estimates part of the missing activity", "Nothing is stored on the device, so the analytics can run where the regulator's exemption criteria are met"],
+      ["Consent rejection", "Visitors who decline the banner are not recorded. Rejection ranges widely by sector, brand and banner design.", "Consent Mode estimates part of the missing activity", "Nothing is stored on the device; whether consent is required depends on your authority and on what you measure"],
       ["Ad blockers", "Requests to known tracking domains are blocked, more often on desktop and in tech-literate audiences", "The visit is lost", "Served from your own subdomain, the tracker is far less likely to match a blocklist"],
       ["Browser restrictions (Safari ITP)", "Script-set cookies expire in days, so returning visitors lose their original source", "Later visits land in direct or unassigned", "No cookie to expire; each session keeps the source it arrived with"],
       ["Sampling and thresholds", "Large explorations are sampled and small rows can be withheld", "Estimates or hides the row", "Every recorded event is counted, with no sampling"],
@@ -99,7 +99,7 @@ export const completeDataEn: ProblemLandingContent = {
     title: <>The missing traffic<br /><em>is not random.</em></>,
     body: "If the loss were even, GA4 would simply be smaller. It is not even, so it is wrong — in the direction that moves budget.",
     items: [
-      ["01", "Budget drifts to the channels that lose least", "At Incapto, GA4 put paid campaigns at 50% of traffic; measured without consent loss they were 62%. Direct lost least, so in GA4 it looked more important than it was."],
+      ["01", "Budget drifts to the channels that lose least", "At Incapto, GA4 put paid campaigns at 50% of traffic; measured by Sealmetrics they were 62%. Direct lost least, so in GA4 it looked more important than it was."],
       ["02", "The no-origin bucket grows", "At Palladium Hotel Group, 40% of inbound traffic had no source or medium and 35% of GA4 bookings had no channel. At Incapto, 14 of every 100 GA4 visits had no usable origin, against 0.3% in Sealmetrics."],
       ["03", "The numbers stop reconciling", (
         <>
@@ -141,10 +141,10 @@ export const completeDataEn: ProblemLandingContent = {
     title: <>Same data,<br /><em>four different wins.</em></>,
     body: "Complete data is not a dashboard feature. It changes the argument each role can make.",
     items: [
-      { role: "CMO", need: "Allocate budget on the real channel mix.", how: "Channel revenue on every recorded session, not only the visitors who consented, so paid and organic are judged on the same base.", link: { label: "Analytics for CMOs", href: "/for/cmo/" } },
+      { role: "CMO", need: "Allocate budget on the real channel mix.", how: "Channel revenue on every recorded session, counted without cookies, so paid and organic are judged on the same base.", link: { label: "Analytics for CMOs", href: "/for/cmo/" } },
       { role: "eCommerce manager", need: "Attribution that matches what the store recorded.", how: "Revenue per channel checked against the order total, with the purchase confirmed server-side on Shopify.", link: { label: "Analytics for eCommerce", href: "/for/ecommerce/" } },
       { role: "CTO / Analytics", need: "Data you can audit, without sampling or modelling.", how: "A 2.2 KB tracker, full-resolution BigQuery export, REST API and MCP server over the same dataset.", link: { label: "Analytics for CTOs", href: "/for/cto/" } },
-      { role: "DPO", need: "Measurement that does not start with a consent problem.", how: "No cookies, no data that identifies anyone in the dataset and processing in Dublin. Whether consent is needed still depends on your configuration.", link: { label: "Consentless analytics", href: "/consentless-analytics/" } },
+      { role: "DPO", need: "Measurement whose privacy design can be reviewed.", how: "No cookies, nothing stored on the device, a session identifier re-keyed daily and processing in Dublin. The data is pseudonymised, not anonymous.", link: { label: "Cookieless analytics", href: "/consentless-analytics/" } },
     ],
   },
 
@@ -192,10 +192,10 @@ export const completeDataEn: ProblemLandingContent = {
   faq: [
     { question: "Why does GA4 show less traffic than reality?", answer: "Because GA4 only records visitors who accept the consent banner, do not block its script and keep their cookies. Consent Mode estimates part of the rest, but estimates are not measurement. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 did not record 29% of visits and 45% of pageviews." },
     { question: "How much traffic does GA4 miss in Europe?", answer: "It depends on the site, and it is uneven by channel. On one measured Shopify store the gap was 29% of visits; Dreamplace Hotels measures roughly 30% more traffic with Sealmetrics than with Google Analytics. In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview. There is no universal figure for the rest: measure it on your own site." },
-    { question: "Isn't GA4's Consent Mode v2 already solving this?", answer: "Consent Mode is a modelling layer. When visitors reject cookies, Google estimates what they probably did based on the visitors who did consent. That is useful for a ballpark, but it is not a measurement, and it cannot tell you which channels the missing visitors came from. Complete data measures the traffic that actually arrived." },
-    { question: "What does complete data actually mean?", answer: "Analytics whose totals can be checked against something that really happened. Operationally: no consent gate on the analytics, no cookie to expire, no sampling and no statistical gap-filling, with revenue attributed to the last click of each session. At Incapto that check was against Shopify's orders, where Sealmetrics recorded 96% of them and 97% of revenue." },
+    { question: "Isn't GA4's Consent Mode v2 already solving this?", answer: "Consent Mode is a modelling layer. When visitors reject cookies, Google estimates what they probably did based on the visitors who did consent. That is useful for a ballpark, but it is not a measurement, and it cannot tell you which channels the missing visitors came from. Sealmetrics counts the hits its tracker actually receives, without cookies." },
+    { question: "What does complete data actually mean?", answer: "Analytics whose totals can be checked against something that really happened. Operationally: no cookie to expire, no sampling and no statistical gap-filling, with revenue attributed to the last click of each session. At Incapto that check was against Shopify's orders, where Sealmetrics recorded 96% of them and 97% of revenue." },
     { question: "How do I know my data is incomplete?", answer: "Run the data loss calculator for an estimate, then measure: keep GA4, add Sealmetrics for at least 30 days and compare both against the orders your store recorded. There is no benchmark to compare against: the gap depends on the store and the channel. If your measured gap is below 10%, you probably do not need to switch." },
-    { question: "Does complete data mean Sealmetrics ignores privacy?", answer: "The opposite. Complete capture is possible because the architecture stores nothing on the device and keeps no data that identifies anyone: no cookies, no persistent identifiers, no stored IP addresses. Privacy is the constraint that forces the measurement to be aggregate, and aggregate measurement is what lets it run without a consent dialog where the regulator's criteria are met." },
+    { question: "Does complete data mean Sealmetrics ignores privacy?", answer: "No. The architecture stores nothing on the device and keeps no persistent identifier: no cookies, a session identifier re-keyed daily that cannot be rebuilt, and no stored IP addresses. The data is pseudonymised, not anonymous, and the measurement is aggregate. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics." },
     { question: "Where is this data stored?", answer: "Exclusively in Dublin, Ireland. The dashboard, the BigQuery export, the API and the MCP server all read the same EU-resident dataset." },
   ],
 
@@ -214,7 +214,7 @@ export const completeDataEs: ProblemLandingContent = {
   eyebrow: "Pilar · Datos completos",
   h1: <>GA4 no te enseña<br /><em>lo que pasó de verdad.</em></>,
   heroBody:
-    "En Europa, los banners de consentimiento, los ad-blockers y las restricciones del navegador eliminan una parte grande y desigual de tu tráfico antes de que GA4 la registre. En una tienda Shopify medida en paralelo durante 48 días, GA4 no registró el 29% de las visitas. Sealmetrics mide sin cookies, así que el tráfico del que depende tu presupuesto está en el informe, y el total se puede contrastar con los pedidos reales.",
+    "En Europa, los banners de consentimiento, los ad-blockers y las restricciones del navegador eliminan una parte grande y desigual de tu tráfico antes de que GA4 la registre. En una tienda Shopify medida en paralelo durante 48 días, GA4 no registró el 29% de las visitas. Sealmetrics mide sin cookies y sin guardar nada en el dispositivo, y su total se puede contrastar con los pedidos reales.",
   heroPrimary: { label: "Ver lo que mostró la tienda", href: "#method" },
   heroSecondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
   heroMicro: "Medido, no modelado · sin cookies · último clic por sesión · alojado en Dublín",
@@ -252,7 +252,7 @@ export const completeDataEs: ProblemLandingContent = {
       ni el 45% de las páginas vistas, mientras Sealmetrics registraba el 96% de
       los pedidos reales. Cuánto se pierde depende de la tienda y del canal, así
       que hay que medirlo en cada web. Sealmetrics mide sin
-      cookies ni datos personales y atribuye los ingresos al último clic de cada
+      cookies ni identificador persistente y atribuye los ingresos al último clic de cada
       sesión. No identifica personas ni reconstruye recorridos entre visitas.
     </p>
   ),
@@ -263,7 +263,7 @@ export const completeDataEs: ProblemLandingContent = {
     body: "GA4 es preciso con los visitantes que puede ver. El problema es a quién no ve, y que nada en el dashboard dice cuántos eran.",
     headers: ["Pérdida", "Qué ocurre", "Qué hace GA4", "Qué cambia sin cookies"],
     rows: [
-      ["Rechazo del consentimiento", "Quien rechaza el banner no queda registrado. El rechazo varía mucho según sector, marca y diseño del banner.", "Consent Mode estima parte de la actividad que falta", "Nada se guarda en el dispositivo, así que la analítica puede funcionar donde se cumplen los criterios de exención de la autoridad"],
+      ["Rechazo del consentimiento", "Quien rechaza el banner no queda registrado. El rechazo varía mucho según sector, marca y diseño del banner.", "Consent Mode estima parte de la actividad que falta", "Nada se guarda en el dispositivo; si hace falta consentimiento depende de tu autoridad y de lo que midas"],
       ["Ad-blockers", "Se bloquean las peticiones a dominios de tracking conocidos, más en escritorio y en audiencias técnicas", "La visita se pierde", "Servido desde tu propio subdominio, el tracker tiene muchas menos probabilidades de coincidir con una lista de bloqueo"],
       ["Restricciones del navegador (ITP de Safari)", "Las cookies creadas por script caducan en días y quien vuelve pierde su origen", "Las visitas posteriores acaban en directo o sin asignar", "No hay cookie que caduque; cada sesión conserva el origen con el que llegó"],
       ["Muestreo y umbrales", "Las exploraciones grandes se muestrean y las filas pequeñas pueden ocultarse", "Estima u oculta la fila", "Cada evento registrado se cuenta, sin muestreo"],
@@ -287,7 +287,7 @@ export const completeDataEs: ProblemLandingContent = {
     title: <>El tráfico que falta<br /><em>no es aleatorio.</em></>,
     body: "Si la pérdida fuera uniforme, GA4 simplemente sería más pequeño. No lo es, así que se equivoca, y en la dirección que mueve el presupuesto.",
     items: [
-      ["01", "El presupuesto se va a los canales que menos pierden", "En Incapto, GA4 situaba las campañas de pago en el 50% del tráfico; medidas sobre todas las visitas eran el 62%. Directo era el que menos perdía, así que en GA4 parecía más importante de lo que era."],
+      ["01", "El presupuesto se va a los canales que menos pierden", "En Incapto, GA4 situaba las campañas de pago en el 50% del tráfico; medidas por Sealmetrics eran el 62%. Directo era el que menos perdía, así que en GA4 parecía más importante de lo que era."],
       ["02", "Crece el cajón sin origen", "En Palladium Hotel Group, el 40% del tráfico entrante no tenía source ni medium y el 35% de las reservas de GA4 no tenía canal. En Incapto, 14 de cada 100 visitas de GA4 no tenían un origen utilizable, frente al 0,3% en Sealmetrics."],
       ["03", "Las cifras dejan de cuadrar", (
         <>
@@ -330,10 +330,10 @@ export const completeDataEs: ProblemLandingContent = {
     title: <>El mismo dato,<br /><em>cuatro victorias distintas.</em></>,
     body: "Los datos completos no son una función del dashboard. Cambian el argumento que puede sostener cada rol.",
     items: [
-      { role: "CMO", need: "Repartir el presupuesto sobre el mix real de canales.", how: "Ingresos por canal sobre cada sesión registrada, no solo sobre quien dio su consentimiento, para juzgar pago y orgánico sobre la misma base.", link: { label: "Analítica para CMOs", href: "/es/for/cmo/" } },
+      { role: "CMO", need: "Repartir el presupuesto sobre el mix real de canales.", how: "Ingresos por canal sobre cada sesión registrada, contada sin cookies, para juzgar pago y orgánico sobre la misma base.", link: { label: "Analítica para CMOs", href: "/es/for/cmo/" } },
       { role: "Responsable de eCommerce", need: "Una atribución que cuadre con lo que registró la tienda.", how: "Ingresos por canal contrastados con el total de pedidos, con la compra confirmada en servidor en Shopify.", link: { label: "Analítica para eCommerce", href: "/es/for/ecommerce/" } },
       { role: "CTO / Analítica", need: "Dato auditable, sin muestreo ni modelado.", how: "Un tracker de 2,2 KB, export a BigQuery a resolución completa, API REST y servidor MCP sobre el mismo dataset.", link: { label: "Analítica para CTOs", href: "/es/for/cto/" } },
-      { role: "DPO", need: "Una medición que no empiece con un problema de consentimiento.", how: "Sin cookies, sin datos que identifiquen a nadie en el dataset y con procesamiento en Dublín. Si hace falta consentimiento sigue dependiendo de tu configuración.", link: { label: "Analítica sin consentimiento", href: "/es/consentless-analytics/" } },
+      { role: "DPO", need: "Una medición cuyo diseño de privacidad se pueda revisar.", how: "Sin cookies, sin guardar nada en el dispositivo, con un identificador de sesión que cambia de clave cada día y con procesamiento en Dublín. El dato está seudonimizado, no es anónimo.", link: { label: "Analítica sin cookies", href: "/es/consentless-analytics/" } },
     ],
   },
 
@@ -380,10 +380,10 @@ export const completeDataEs: ProblemLandingContent = {
   faq: [
     { question: "¿Por qué GA4 muestra menos tráfico del real?", answer: "Porque GA4 solo registra a quien acepta el banner de consentimiento, no bloquea su script y conserva sus cookies. Consent Mode estima parte del resto, pero una estimación no es una medición. Cuando Incapto midió GA4 y Sealmetrics en paralelo sobre su tienda Shopify durante 48 días, GA4 no registró el 29% de las visitas ni el 45% de las páginas vistas." },
     { question: "¿Cuánto tráfico pierde GA4 en Europa?", answer: "Depende de la web, y es desigual por canal. En una tienda Shopify medida la brecha fue del 29% de las visitas; Dreamplace Hotels mide aproximadamente un 30% más de tráfico con Sealmetrics que con Google Analytics. En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y de quienes las aceptan, el 40% no lo hace en la primera página vista. Para el resto no hay una cifra universal: mídelo en tu propia web." },
-    { question: "¿No lo resuelve ya el Consent Mode v2 de GA4?", answer: "Consent Mode es una capa de modelado. Cuando los visitantes rechazan las cookies, Google estima lo que probablemente hicieron a partir de quienes sí dieron su consentimiento. Sirve para un orden de magnitud, pero no es una medición y no te dice de qué canales venía el tráfico que falta. Los datos completos miden el tráfico que llegó de verdad." },
-    { question: "¿Qué significa exactamente «datos completos»?", answer: "Analítica cuyos totales se pueden contrastar con algo que ocurrió de verdad. En la práctica: sin barrera de consentimiento en la analítica, sin cookie que caduque, sin muestreo y sin relleno estadístico, con los ingresos atribuidos al último clic de cada sesión. En Incapto ese contraste se hizo con los pedidos de Shopify, donde Sealmetrics registró el 96% de los pedidos y el 97% de la facturación." },
+    { question: "¿No lo resuelve ya el Consent Mode v2 de GA4?", answer: "Consent Mode es una capa de modelado. Cuando los visitantes rechazan las cookies, Google estima lo que probablemente hicieron a partir de quienes sí dieron su consentimiento. Sirve para un orden de magnitud, pero no es una medición y no te dice de qué canales venía el tráfico que falta. Sealmetrics cuenta, sin cookies, los hits que recibe de verdad su tracker." },
+    { question: "¿Qué significa exactamente «datos completos»?", answer: "Analítica cuyos totales se pueden contrastar con algo que ocurrió de verdad. En la práctica: sin cookie que caduque, sin muestreo y sin relleno estadístico, con los ingresos atribuidos al último clic de cada sesión. En Incapto ese contraste se hizo con los pedidos de Shopify, donde Sealmetrics registró el 96% de los pedidos y el 97% de la facturación." },
     { question: "¿Cómo sé si mi dato está incompleto?", answer: "Usa la calculadora de pérdida de datos para una estimación y después mide: mantén GA4, añade Sealmetrics durante al menos 30 días y compara ambos con los pedidos que registró tu tienda. No hay un valor de referencia con el que compararte: la brecha depende de la tienda y del canal. Si tu brecha medida está por debajo del 10%, probablemente no necesitas cambiar." },
-    { question: "¿«Datos completos» significa que Sealmetrics ignora la privacidad?", answer: "Lo contrario. Medir sin pérdida por consentimiento es posible porque la arquitectura no guarda nada en el dispositivo ni datos que identifiquen a nadie: sin cookies, sin identificadores persistentes y sin guardar direcciones IP. La privacidad es la restricción que obliga a medir en agregado, y la medición agregada es lo que permite funcionar sin diálogo de consentimiento cuando se cumplen los criterios de la autoridad." },
+    { question: "¿«Datos completos» significa que Sealmetrics ignora la privacidad?", answer: "No. La arquitectura no guarda nada en el dispositivo ni conserva un identificador persistente: sin cookies, con un identificador de sesión que cambia de clave cada día y no se puede reconstruir, y sin guardar direcciones IP. El dato está seudonimizado, no es anónimo, y la medición es agregada. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics." },
     { question: "¿Dónde se almacenan estos datos?", answer: "Exclusivamente en Dublín, Irlanda. El dashboard, el export a BigQuery, la API y el servidor MCP leen el mismo dataset residente en la UE." },
   ],
 

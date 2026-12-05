@@ -153,7 +153,7 @@ const t: SectorCopy = {
     </>
   ),
   finalBody:
-    "Sealmetrics mide las visitas y las reservas que llegan desde ChatGPT, Perplexity y otros asistentes, sin depender del consentimiento de cookies. Si la IA ya te manda viajeros, conviene saber cuántos y qué reservan.",
+    "Sealmetrics mide las visitas y las reservas que llegan desde ChatGPT, Perplexity y otros asistentes, sin cookies y sin guardar nada en el dispositivo. Si la IA ya te manda viajeros, conviene saber cuántos y qué reservan.",
   finalCta: "Pide una demo",
   finalSecondary: "Cómo medimos el tráfico que llega desde la IA",
 };

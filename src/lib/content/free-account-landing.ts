@@ -142,13 +142,13 @@ const en: FreeAccountCopy = {
   },
   attribution: {
     tag: "02 / THE SALES YOU ALREADY MADE", start: "Every sale you record,", end: "filed under the channel that closed it.",
-    body: "Sealmetrics attributes each conversion to the traffic source of the session in which it fires, last click, on the complete dataset rather than on the visitors who accepted a banner. No Cross-network bucket that hides part of your paid spend, and no unknown-origin line you cannot decide on: at Incapto that line was 14% of visits in GA4 and 0.3% in Sealmetrics.",
+    body: "Sealmetrics attributes each conversion to the traffic source of the session in which it fires, last click, on unsampled, unmodelled data. No Cross-network bucket that hides part of your paid spend, and no unknown-origin line you cannot decide on: at Incapto that line was 14% of visits in GA4 and 0.3% in Sealmetrics.",
     items: [
       ["Revenue by channel, campaign and landing page", "The report that decides your media budget, calculated on the traffic that actually arrived."],
       ["The whole funnel, in aggregate counts", "Visit, product, cart, checkout, purchase: step counts by channel, so you see where each channel's buyers drop."],
       ["Fresh data, Black Friday included", "Hits usually reach your reports in under two minutes, with no sampling, and each day is complete before 6 AM. You adjust during the campaign, not the week after."],
     ],
-    boundary: "Measurement is aggregate: no persistent visitor identifiers, no cross-device journeys, no multi-touch model. Last click on complete data, and a number you can reconcile against your orders.",
+    boundary: "Measurement is aggregate: no persistent visitor identifiers, no cross-device journeys, no multi-touch model. Last click on unsampled data, and a number you can reconcile against your orders.",
   },
   promo: {
     tag: "04 / THE DATES THAT MATTER", start: "Sign now.", end: "Run peak season on the Enterprise SLA.",
@@ -176,14 +176,14 @@ const en: FreeAccountCopy = {
   offer: {
     tag: "03 / THE OFFER", start: "The first million events", end: "are on us.",
     body: "You have one million events to see the reality of your business. What you were looking at until now was something else. Open the Agentic account: the full measurement architecture, no card, nothing to cancel. Run it next to GA4 or Matomo, reconcile both against your orders, and see which channels you have been under-crediting.",
-    included: ["Complete aggregate analytics, cookieless", "Revenue attribution by channel, campaign and landing page", "MCP, API and BigQuery connector", "Unlimited sites and users", "EU-hosted in Dublin, DPA included"],
+    included: ["The full aggregate analytics product, cookieless", "Revenue attribution by channel, campaign and landing page", "MCP, API and BigQuery connector", "Unlimited sites and users", "EU-hosted in Dublin, DPA included"],
     price: "€0", allowance: "THE FIRST 1,000,000 EVENTS, ON US", priceLabel: "NO CREDIT CARD · NOTHING TO CANCEL", package: "AGENTIC ACCOUNT",
     eventNote: "An event is a recorded interaction: a pageview, a click, a purchase. One visit generates several. A million events is enough to run a real comparison.",
     note: "Self-service, documentation support. Requires an MCP-capable assistant; its subscription is not included.",
     stackTag: "WHAT YOU GET, LINE BY LINE",
     stack: [
-      { item: "Cookieless measurement, 1,000,000 events in total", detail: "The same measurement engine as the paid plans, with one million events over the life of the account instead of Growth's five million a month. Visits, conversions and revenue, including the visitors who reject a banner.", value: "€0" },
-      { item: "Revenue attribution by channel, campaign and landing page", detail: "Last click on the complete dataset. The report that decides your media budget.", value: "Included" },
+      { item: "Cookieless measurement, 1,000,000 events in total", detail: "The same measurement engine as the paid plans, with one million events over the life of the account instead of Growth's five million a month. Visits, conversions and revenue.", value: "€0" },
+      { item: "Revenue attribution by channel, campaign and landing page", detail: "Last click on unsampled data. The report that decides your media budget.", value: "Included" },
       { item: "Installation done by your AI assistant", detail: "Claude creates the account, generates the pixels and can push them to GitHub or GTM. A developer's afternoon you do not spend.", value: "Included" },
       { item: "Bonus 1 · The Incapto reconciliation method", detail: "The four steps Incapto used to check both tools against the till. On this page, below.", value: "Bonus" },
       { item: "Bonus 2 · 15 ready-made analyses in your assistant", detail: "Weekly health check, drop diagnosis, opportunity scan, funnel analysis and setup audit, with the free plugin.", value: "Bonus" },
@@ -263,7 +263,7 @@ const en: FreeAccountCopy = {
     tag: "A NOTE FROM THE FOUNDER",
     paragraphs: [
       "If you have read this far and still have not opened the account, I know you are not going to buy Sealmetrics today. Fine. But I have to tell you: Sealmetrics is a cannon.",
-      "Our pixel is about 202 times smaller than GA4's and about 330 times smaller than Adobe's (uncompressed script size). That is why it records visits the heavy scripts drop before they fire (on a European media site, 25% more pageviews than Adobe, with Adobe firing without a consent gate), why it records the sales that happen with no banner in the way, and why it assigns each one to the channel that closed it.",
+      "Our pixel is about 202 times smaller than GA4's and about 330 times smaller than Adobe's (uncompressed script size). That is why it records visits the heavy scripts drop before they fire (on a European media site, 25% more pageviews than Adobe, with Adobe firing without a consent gate), and why it assigns each sale to the channel that closed it.",
       "There is a free package. Try it. You lose nothing. Compare. One: tell Claude to install the MCP. Two: tell it to create your account. Three: tell it to generate your pixels. From there it is up to you: have it push them to your site through GitHub, have it add them to GTM if you run a GTM MCP, or copy and paste them into GTM yourself and decide with your privacy lead whether the tag waits for the banner.",
     ],
     sign: "Rafa Jiménez", role: "Founder, Sealmetrics",
@@ -273,18 +273,18 @@ const en: FreeAccountCopy = {
     { question: "Is it really free, with no card?", answer: "Yes. We gift you the first million events: the Agentic account is free up to one million events in total over the life of the account, with no credit card and nothing to cancel. You need an MCP-capable assistant such as Claude; its subscription is separate." },
     { question: "What is an event?", answer: "A recorded interaction on your site: a pageview, a click on something you track, an add-to-cart, a purchase. One visit generates several events. The allowance is counted in human events, the same unit as the paid plans. For a mid-sized store that is weeks of measurement, enough to reconcile against your orders and read the difference by channel." },
     { question: "Do I have to remove GA4 or Matomo?", answer: "No. Keep it and run Sealmetrics in parallel on the same site for the same days. Then reconcile both against the orders in your store or CRM. That reconciliation, not our word, is the comparison." },
-    { question: "Does the pixel need consent?", answer: "It writes nothing to the device: no cookies, no local storage. To group the hits of a visit it uses an ephemeral identifier that rotates daily and cannot be linked across days or across sites. ePrivacy Article 5(3) covers storing or accessing information on the device, and regulators exempt audience measurement limited to the site's own statistics, which is why many deployments can run without a consent banner; whether yours can depends on its configuration and on your national authority's criteria. Sealmetrics is designed for GDPR from the architecture up, self-assessed, not certified, with visitor data processed in Dublin and a DPA on every plan." },
+    { question: "Does the pixel need consent?", answer: "It writes nothing to the device: no cookies, no local storage. To group the hits of a visit it uses an ephemeral identifier that rotates daily and cannot be linked across days or across sites. ePrivacy Article 5(3) covers storing or accessing information on the device, and regulators such as the CNIL and the AEPD exempt audience measurement only under conditions, which each authority applies its own way. Reading browser properties for the session identifier is itself an access, and attribution with order values is a separate purpose. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics. Sealmetrics is designed with GDPR in mind, self-assessed, not certified, with visitor data processed in Dublin and a DPA on every plan." },
     { question: "What exactly is the Black Friday offer?", answer: "Contract a Growth or Scale plan before 27 November 2026 and your account carries the Enterprise SLA, 99.9% availability with service credits and priority support, until 6 January 2027, at your plan's price. Fresh, unsampled reports are part of the product on every plan; the offer is the contractual guarantee on top." },
     { question: "What happens when I reach one million events?", answer: "You choose a plan. Growth starts at €499 a month billed annually with 5 million events a month. Nothing is charged without you choosing a plan, because there is no card on file." },
     { question: "Does it work with Shopify, WooCommerce, Magento or GTM?", answer: "Yes. Shopify and WordPress take about 5 minutes, custom or headless builds up to 30. Through GTM, a Custom HTML tag on All Pages; whether it fires without your consent trigger depends on your configuration and your national authority's criteria. Claude can generate the code for your platform." },
-    { question: "Is this multi-touch attribution?", answer: "No, and it never will be. Sealmetrics is aggregate measurement: it attributes each conversion last click to the source of the session in which it fires, on the complete dataset. No visitor identifiers, no cross-device journeys." },
+    { question: "Is this multi-touch attribution?", answer: "No, and it never will be. Sealmetrics is aggregate measurement: it attributes each conversion last click to the source of the session in which it fires, on unsampled data. No persistent visitor identifiers, no cross-device journeys." },
   ],
   final: {
     tag: "THE NEXT COMPARISON IS YOURS", start: "Measure in parallel.", end: "One number to reconcile.",
     body: "Incapto, Dreamplace and Palladium ran the test. Open the free account today and you will have the comparison before Black Friday, and the Enterprise SLA through Christmas if you sign.",
     line: "Investing on the visitors who clicked Accept has a cost too.", demo: "Prefer to talk first? Book a demo",
   },
-  footer: "Cookieless analytics. Complete data. Decisions you can reconcile.", privacy: "Privacy", terms: "Terms", company: "Sealmetrics · Esfera Marketing SL · Barcelona",
+  footer: "Cookieless analytics. Unsampled data. Decisions you can reconcile.", privacy: "Privacy", terms: "Terms", company: "Sealmetrics · Esfera Marketing SL · Barcelona",
 };
 
 const es: FreeAccountCopy = {
@@ -338,13 +338,13 @@ const es: FreeAccountCopy = {
   },
   attribution: {
     tag: "02 / LAS VENTAS QUE YA HACES", start: "Cada venta que registras,", end: "asignada al canal que la cerró.",
-    body: "Sealmetrics atribuye cada conversión a la fuente de tráfico de la sesión en la que ocurre, último clic, sobre el conjunto completo de datos y no sobre los visitantes que aceptaron un banner. Sin cajón Cross-network que esconda parte de tu inversión de pago y sin una línea de origen desconocido sobre la que no puedes decidir: en Incapto esa línea era el 14% de las visitas en GA4 y el 0,3% en Sealmetrics.",
+    body: "Sealmetrics atribuye cada conversión a la fuente de tráfico de la sesión en la que ocurre, último clic, sobre datos sin muestreo ni modelado. Sin cajón Cross-network que esconda parte de tu inversión de pago y sin una línea de origen desconocido sobre la que no puedes decidir: en Incapto esa línea era el 14% de las visitas en GA4 y el 0,3% en Sealmetrics.",
     items: [
       ["Ingresos por canal, campaña y landing", "El informe que decide tu presupuesto de medios, calculado sobre el tráfico que de verdad llegó."],
       ["Todo el embudo, en recuentos agregados", "Visita, producto, carrito, checkout, compra: recuentos por paso y por canal, para ver dónde se caen los compradores de cada canal."],
       ["Dato fresco, Black Friday incluido", "Los hits suelen llegar a tus informes en menos de dos minutos, sin muestreo, y cada día está completo antes de las 6 de la mañana. Ajustas durante la campaña, no a la semana siguiente."],
     ],
-    boundary: "La medición es agregada: sin identificadores persistentes de visitante, sin recorridos entre dispositivos, sin modelo multi-touch. Último clic sobre datos completos, y un número que puedes conciliar contra tus pedidos.",
+    boundary: "La medición es agregada: sin identificadores persistentes de visitante, sin recorridos entre dispositivos, sin modelo multi-touch. Último clic sobre datos sin muestreo, y un número que puedes conciliar contra tus pedidos.",
   },
   promo: {
     tag: "04 / LAS FECHAS QUE MANDAN", start: "Contrata ahora.", end: "Pasa la campaña con el SLA de Enterprise.",
@@ -372,14 +372,14 @@ const es: FreeAccountCopy = {
   offer: {
     tag: "03 / LA OFERTA", start: "Te regalamos", end: "el primer millón de eventos.",
     body: "Tienes un millón de eventos para ver la realidad de tu negocio. Lo que veías hasta ahora era otra cosa. Abre la cuenta Agentic: la arquitectura de medición completa, sin tarjeta y sin nada que cancelar. Mídela junto a GA4 o Matomo, concilia las dos contra tus pedidos y mira qué canales llevas tiempo infravalorando.",
-    included: ["Analítica agregada completa, sin cookies", "Atribución de ingresos por canal, campaña y landing", "MCP, API y conector BigQuery", "Webs y usuarios ilimitados", "Alojado en la UE, en Dublín, con DPA incluido"],
+    included: ["Toda la analítica agregada del producto, sin cookies", "Atribución de ingresos por canal, campaña y landing", "MCP, API y conector BigQuery", "Webs y usuarios ilimitados", "Alojado en la UE, en Dublín, con DPA incluido"],
     price: "0 €", allowance: "EL PRIMER 1.000.000 DE EVENTOS, REGALADO", priceLabel: "SIN TARJETA · NADA QUE CANCELAR", package: "CUENTA AGENTIC",
     eventNote: "Un evento es una interacción registrada: una página vista, un clic, una compra. Una visita genera varios. Un millón de eventos da para una comparación real.",
     note: "Uso autónomo, soporte por documentación. Requiere un asistente compatible con MCP; su suscripción no está incluida.",
     stackTag: "LO QUE TE LLEVAS, LÍNEA A LÍNEA",
     stack: [
-      { item: "Medición sin cookies, 1.000.000 de eventos en total", detail: "El mismo motor de medición que los planes de pago, con un millón de eventos para toda la vida de la cuenta en lugar de los cinco millones al mes de Growth. Visitas, conversiones e ingresos, también de quien rechaza el banner.", value: "0 €" },
-      { item: "Atribución de ingresos por canal, campaña y landing", detail: "Último clic sobre el conjunto completo de datos. El informe que decide tu presupuesto de medios.", value: "Incluido" },
+      { item: "Medición sin cookies, 1.000.000 de eventos en total", detail: "El mismo motor de medición que los planes de pago, con un millón de eventos para toda la vida de la cuenta en lugar de los cinco millones al mes de Growth. Visitas, conversiones e ingresos.", value: "0 €" },
+      { item: "Atribución de ingresos por canal, campaña y landing", detail: "Último clic sobre datos sin muestreo. El informe que decide tu presupuesto de medios.", value: "Incluido" },
       { item: "Instalación hecha por tu asistente de IA", detail: "Claude crea la cuenta, genera los píxeles y puede subirlos a GitHub o a GTM. Una tarde de tu desarrollador que no gastas.", value: "Incluido" },
       { item: "Bonus 1 · El método de conciliación de Incapto", detail: "Los cuatro pasos que siguió Incapto para contrastar las dos herramientas con la caja. En esta misma página, más abajo.", value: "Bonus" },
       { item: "Bonus 2 · 15 análisis listos en tu asistente", detail: "Chequeo semanal, diagnóstico de caídas, búsqueda de oportunidades, análisis de embudo y auditoría de instalación, con el plugin gratuito.", value: "Bonus" },
@@ -459,7 +459,7 @@ const es: FreeAccountCopy = {
     tag: "UNA NOTA DEL FUNDADOR",
     paragraphs: [
       "Mira, sé que si has llegado hasta aquí leyendo y aún no has abierto la cuenta, no me vas a contratar Sealmetrics hoy. Vale. Pero he de decirte que Sealmetrics es un cañón.",
-      "Nuestro píxel pesa unas 202 veces menos que el de GA4 y unas 330 veces menos que el de Adobe (tamaño del script sin comprimir). Por eso recoge visitas que los scripts pesados pierden antes de dispararse (en un medio europeo registró un 25% más de páginas vistas que Adobe, con Adobe disparando sin puerta de consentimiento), registra las ventas que ocurren sin un banner por medio y asigna cada una al canal que la cerró.",
+      "Nuestro píxel pesa unas 202 veces menos que el de GA4 y unas 330 veces menos que el de Adobe (tamaño del script sin comprimir). Por eso recoge visitas que los scripts pesados pierden antes de dispararse (en un medio europeo registró un 25% más de páginas vistas que Adobe, con Adobe disparando sin puerta de consentimiento), y por eso asigna cada venta al canal que la cerró.",
       "Tienes un paquete gratis. Pruébalo, no pierdes nada, compara. Uno: dile a Claude que te instale el MCP. Dos: dile que te cree la cuenta. Tres: que te genere los píxeles. Desde aquí depende de ti: que te los suba a tu web por GitHub, que te los añada en GTM si tienes un MCP de GTM, o copia y pega en tu GTM y decide con quien lleve la privacidad si la etiqueta espera al banner.",
     ],
     sign: "Rafa Jiménez", role: "Fundador de Sealmetrics",
@@ -469,18 +469,18 @@ const es: FreeAccountCopy = {
     { question: "¿Es gratis de verdad y sin tarjeta?", answer: "Sí. Te regalamos el primer millón de eventos: la cuenta Agentic es gratuita hasta un millón de eventos en total durante toda la vida de la cuenta, sin tarjeta y sin nada que cancelar. Necesitas un asistente compatible con MCP, como Claude; su suscripción va aparte." },
     { question: "¿Qué es un evento?", answer: "Una interacción registrada en tu web: una página vista, un clic en algo que midas, un añadir al carrito, una compra. Una visita genera varios eventos. El cupo se cuenta en eventos humanos, la misma unidad que los planes de pago. Para una tienda mediana son semanas de medición, suficiente para conciliar contra tus pedidos y leer la diferencia por canal." },
     { question: "¿Tengo que quitar GA4 o Matomo?", answer: "No. Mantenlo y mide con Sealmetrics en paralelo en la misma web y los mismos días. Después concilia las dos contra los pedidos de tu tienda o tu CRM. Esa conciliación, y no nuestra palabra, es la comparación." },
-    { question: "¿El píxel necesita consentimiento?", answer: "No escribe nada en el dispositivo: ni cookies, ni almacenamiento local. Para agrupar los hits de una visita usa un identificador efímero que rota cada día y no se puede enlazar entre días ni entre webs. El artículo 5.3 de la ePrivacy se refiere a guardar o acceder a información en el dispositivo, y las autoridades eximen la medición de audiencia limitada a las estadísticas de la propia web; por eso muchos despliegues pueden funcionar sin banner; que el tuyo pueda depende de su configuración y del criterio de tu autoridad nacional. Sealmetrics está diseñado para el RGPD desde la arquitectura, autoevaluado y no certificado, con los datos de visitantes procesados en Dublín y un DPA en todos los planes." },
+    { question: "¿El píxel necesita consentimiento?", answer: "No escribe nada en el dispositivo: ni cookies, ni almacenamiento local. Para agrupar los hits de una visita usa un identificador efímero que rota cada día y no se puede enlazar entre días ni entre webs. El artículo 5.3 de la ePrivacy se refiere a guardar o acceder a información en el dispositivo, y autoridades como la CNIL y la AEPD eximen la medición de audiencia solo con condiciones, que cada una aplica a su manera. Leer propiedades del navegador para el identificador de sesión ya es un acceso, y la atribución con importes es otra finalidad. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics. Sealmetrics está diseñado para cumplir el RGPD, autoevaluado y no certificado, con los datos de visitantes procesados en Dublín y un DPA en todos los planes." },
     { question: "¿En qué consiste exactamente la oferta de Black Friday?", answer: "Contrata un plan Growth o Scale antes del 27 de noviembre de 2026 y tu cuenta lleva el SLA de Enterprise, disponibilidad del 99,9% con créditos de servicio y soporte prioritario, hasta el 6 de enero de 2027, al precio de tu plan. Los informes frescos y sin muestreo forman parte del producto en todos los planes; la oferta es la garantía contractual que va encima." },
     { question: "¿Qué pasa cuando llego al millón de eventos?", answer: "Eliges un plan. Growth empieza en 499 € al mes con facturación anual y 5 millones de eventos al mes. No se te cobra nada sin que elijas un plan, porque no hay ninguna tarjeta registrada." },
     { question: "¿Funciona con Shopify, WooCommerce, Magento o GTM?", answer: "Sí. Shopify y WordPress llevan unos 5 minutos; un desarrollo a medida o headless, hasta 30. En GTM, una etiqueta HTML personalizado en All Pages; que se dispare sin tu disparador de consentimiento depende de la configuración y del criterio de tu autoridad nacional. Claude puede generar el código para tu plataforma." },
-    { question: "¿Esto es atribución multi-touch?", answer: "No, y nunca lo será. Sealmetrics es medición agregada: atribuye cada conversión por último clic a la fuente de la sesión en la que ocurre, sobre el conjunto completo de datos. Sin identificadores de visitante ni recorridos entre dispositivos." },
+    { question: "¿Esto es atribución multi-touch?", answer: "No, y nunca lo será. Sealmetrics es medición agregada: atribuye cada conversión por último clic a la fuente de la sesión en la que ocurre, sobre datos sin muestreo. Sin identificadores persistentes de visitante ni recorridos entre dispositivos." },
   ],
   final: {
     tag: "LA SIGUIENTE COMPARACIÓN ES LA TUYA", start: "Mide en paralelo.", end: "Un número que conciliar.",
     body: "Incapto, Dreamplace y Palladium ya hicieron la prueba. Abre la cuenta gratis hoy y tendrás la comparación antes del Black Friday, y el SLA de Enterprise durante la Navidad si contratas.",
     line: "Invertir sobre los visitantes que pulsaron Aceptar también tiene un coste.", demo: "¿Prefieres hablarlo antes? Reserva una demo",
   },
-  footer: "Analítica sin cookies. Datos completos. Decisiones que puedes conciliar.", privacy: "Privacidad", terms: "Términos", company: "Sealmetrics · Esfera Marketing SL · Barcelona",
+  footer: "Analítica sin cookies. Datos sin muestreo. Decisiones que puedes conciliar.", privacy: "Privacidad", terms: "Términos", company: "Sealmetrics · Esfera Marketing SL · Barcelona",
 };
 
 export const freeAccountLanding: Record<FreeAccountLocale, FreeAccountCopy> = { en, es };

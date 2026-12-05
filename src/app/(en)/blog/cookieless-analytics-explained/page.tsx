@@ -13,11 +13,11 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Cookieless Analytics: How to Measure Without Cookies",
   description:
-    "Cookies are disappearing. Learn how cookieless analytics works, why it captures more data, and what it means for GDPR compliance.",
+    "Cookies are disappearing. Learn how cookieless analytics works, what it changes in your data, and what it leaves for your DPO to assess under the GDPR.",
   openGraph: {
     title: "Cookieless Analytics Explained",
     description:
-      "How cookieless analytics works, why it captures more data, and what it means for compliance.",
+      "How cookieless analytics works, what it changes in your data, and what it leaves for your DPO to assess.",
     type: "article",
     url: "https://sealmetrics.com/blog/cookieless-analytics-explained/",
     siteName: "Sealmetrics",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Cookieless Analytics Explained",
-    description: "How cookieless analytics works, why it captures more data, and what it means for compliance.",
+    description: "How cookieless analytics works, what it changes in your data, and what it leaves for your DPO to assess.",
     images: ["https://sealmetrics.com/og/blog/cookieless-analytics-explained.png"],
   },
   alternates: {
@@ -53,7 +53,7 @@ export default function CookielessAnalyticsExplainedPage() {
             Technology
           </span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-            How Web Analytics Works Without Cookies, Consent or Per-User Tracking
+            How Web Analytics Works Without Cookies or Persistent Identifiers
           </h1>
           <PostByline
               {...dates}
@@ -69,9 +69,9 @@ export default function CookielessAnalyticsExplainedPage() {
           </h2>
           <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Cookie-based analytics fails at three structural levels: browsers block third-party cookies by default, GDPR consent means that, in our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies, and ad blockers strip scripts from part of what is left.</li>
-            <li>Cookieless analytics replaces cookies with first-party data collection through your own infrastructure — no third-party server, no blocked scripts, no consent dependency.</li>
-            <li>Cookie-based tracking doesn&apos;t see part of your traffic, and how much depends on the store: at Incapto, measured on Shopify over 48 days, GA4 did not record 29% of visits; cookieless tracking does not depend on consent because there is no cookie to block, reject, or expire.</li>
-            <li>Consent exemption is architectural, not a workaround — nothing that identifies anyone is kept and no cookies are stored, built around CNIL guidance (in Germany, where the DSK does not extend the exemption to audience measurement, this is our reading, not settled).</li>
+            <li>Cookieless analytics replaces cookies with first-party data collection through your own infrastructure — no third-party server, no blocked scripts, nothing stored on the device.</li>
+            <li>Cookie-based tracking doesn&apos;t see part of your traffic, and how much depends on the store: at Incapto, measured on Shopify over 48 days, GA4 did not record 29% of visits; cookieless tracking does not rely on cookies, so cookie expiry and browser cookie limits do not apply.</li>
+            <li>Cookieless is not a consent workaround. The CNIL and the AEPD exempt audience measurement only under conditions; in Germany the DSK does not extend the exemption to audience measurement. Whether consent is required depends on your authority and on what you measure.</li>
           </ul>
         </div>
 
@@ -189,17 +189,12 @@ export default function CookielessAnalyticsExplainedPage() {
                   {
                     aspect: "Affected by consent",
                     cookie: "Yes (40–60% don't accept, in our experience with clients)",
-                    cookieless: "No (no cookies or PII)",
+                    cookieless: "No cookies; consent depends on your authority",
                   },
                   {
                     aspect: "Browser restrictions",
                     cookie: "ITP, ETP limit cookie life",
                     cookieless: "Not applicable",
-                  },
-                  {
-                    aspect: "Traffic captured",
-                    cookie: "Consent-dependent",
-                    cookieless: "Not reduced by consent",
                   },
                 ].map((row) => (
                   <tr
@@ -222,29 +217,33 @@ export default function CookielessAnalyticsExplainedPage() {
           <CommercialModule hook="See cookieless measurement running on a real store — your own, in a 30-minute walkthrough." />
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
-            Privacy compliance without compromise
+            Cookieless is not a consent workaround
           </h2>
 
           <p>
             A common misconception is that cookieless analytics is a workaround
-            to avoid consent requirements. It is not. The reason consent is not
-            required is architectural: nothing that identifies anyone is kept,
-            no cookies are stored on the visitor&rsquo;s device, and reports
-            are always aggregated.
+            to avoid consent requirements. It is not, and on its own it does not
+            settle the question. Sealmetrics stores no cookies and nothing on the
+            visitor&rsquo;s device, keeps no persistent identifier (the session
+            identifier is re-keyed daily and cannot be rebuilt) and reports in
+            aggregate. While it exists, that session identifier is pseudonymised
+            data, not anonymous.
           </p>
 
           <p>
-            This is consistent with the <a href="https://www.cnil.fr/en/cookies-and-other-tracking-devices-cnil-publishes-new-guidelines" target="_blank" rel="noopener noreferrer">CNIL</a> (French DPA) exemption criteria for
-            audience measurement tools. In Germany the DSK does not extend
-            the exemption to audience measurement, so there it is our
-            reading, not a settled position. The{" "}
+            These are the properties the <a href="https://www.cnil.fr/en/cookies-and-other-tracking-devices-cnil-publishes-new-guidelines" target="_blank" rel="noopener noreferrer">CNIL</a> (French DPA) looks at in its exemption criteria for
+            audience measurement tools, but the exemption has conditions and
+            each authority applies it its own way; in Germany the DSK does not
+            extend it to audience measurement. Whether consent is required
+            depends on your authority and on what you measure; see{" "}
+            <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>. The{" "}
             <Link
               href="/security"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
               security and privacy architecture
             </Link>{" "}
-            page covers the regulatory alignment in detail.
+            page covers how visitor data is handled.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -254,9 +253,8 @@ export default function CookielessAnalyticsExplainedPage() {
           <p>
             The transition from cookie-based to cookieless analytics is not a
             minor upgrade. It is a fundamental change in what you can measure.
-            Attribution models that were unreliable on the consenting fraction
-            of traffic become useful without consent gaps. Campaign optimization that was based on the
-            cookie-accepting segment can now reflect actual visitor behavior.
+            Attribution no longer depends on a cookie surviving in the browser,
+            and reports are counts, not models.
           </p>
 
           <p>

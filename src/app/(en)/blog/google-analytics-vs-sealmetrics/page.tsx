@@ -54,8 +54,8 @@ export const metadata: Metadata = {
 
 const FAQ = [
   {
-    "question": "Does Sealmetrics comply with the GDPR without consent?",
-    "answer": "Sealmetrics is designed to comply with the GDPR without consent; that is our self-assessment, not a certification. Two rules apply. ePrivacy Article 5(3) — the rule that actually mandates cookie banners — governs storing or accessing information on a device: Sealmetrics stores nothing, and the browser properties it reads for the session identifier rely on the audience-measurement exemption. The GDPR governs personal data: no cookies, no cross-site tracking, no IP stored, and the session identifier is pseudonymised data that rotates daily and then cannot be reconstructed, not even by Sealmetrics. For that short-lived data Sealmetrics relies on legitimate interest, Article 6(1)(f); reports are always aggregated. That reasoning is documented against five regulators in the compliance centre. Your DPO should still review it — no vendor can grant you compliance — but it's a documented position rather than an assertion."
+    "question": "What is Sealmetrics' position on the GDPR and ePrivacy?",
+    "answer": "Sealmetrics is designed to comply with the GDPR (self-assessed, not certified). Two rules apply. ePrivacy Article 5(3) — the rule behind cookie banners — governs storing or accessing information on a device: Sealmetrics stores nothing, but reading browser properties for the session identifier is an access, and our self-assessment relies on the audience-measurement exemption for it. That exemption has conditions, each authority applies it its own way, and in Germany it is an open question. The GDPR governs personal data: no cookies, no cross-site tracking, no IP stored, and the session identifier is pseudonymised data that rotates daily and then cannot be reconstructed, not even by Sealmetrics. For that short-lived data Sealmetrics relies on legitimate interest, Article 6(1)(f); reports are always aggregated. That reasoning is documented against five regulators in the compliance centre. Whether consent is required for your site depends on your authority and on what you measure, so your DPO should review it — no vendor can grant you compliance."
   },
   {
     "question": "Why isn't Sealmetrics blocked by ad blockers as often as GA4?",
@@ -63,15 +63,15 @@ const FAQ = [
   },
   {
     "question": "How accurate is Sealmetrics compared to GA4?",
-    "answer": "Sealmetrics isn't more accurate — it's seeing visitors GA4 never had the chance to record, plus attributing visits GA4 files as Direct. For a real number rather than a claim: in the Incapto case (one store, not a benchmark), GA4 did not record 29% of real visits, while Sealmetrics recorded 95.7% of real online orders. That is a meaningful gap and a modest one — considerably smaller than the multipliers this category tends to advertise. Don't take a figure from any article, ours included. Run both for 30 days, then check each against Search Console clicks or your ad platform's click counts. Your own gap is the only one that means anything."
+    "answer": "Sealmetrics isn't more accurate — it counts differently: without cookies, reading the campaign from the URL on every pageview, so visits GA4 files as Direct keep their source. For a real number rather than a claim: in the Incapto case (one store, not a benchmark), GA4 did not record 29% of real visits, while Sealmetrics recorded 95.7% of real online orders. That is a meaningful gap and a modest one — considerably smaller than the multipliers this category tends to advertise. Don't take a figure from any article, ours included. Run both for 30 days, then check each against Search Console clicks or your ad platform's click counts. Your own gap is the only one that means anything."
   },
   {
     "question": "Can I run both at the same time?",
-    "answer": "Yes, and during migration you should. Sealmetrics measures the traffic you lose today to the cookie banner; GA4 measures those who consented and aren't blocking it. You keep Google Ads integration while gaining that measurement. The catch: you still need the consent banner for GA4, so the UX benefit doesn't arrive until GA4 comes out."
+    "answer": "Yes, and during migration you should: comparing both against a source neither controls is how you find your own gap. GA4 measures the visitors who consented and aren't blocking it, and you keep its Google Ads integration. GA4 still needs its consent banner for as long as it runs."
   },
   {
     "question": "What about Google Consent Mode v2?",
-    "answer": "Consent Mode v2 fills the gap left by rejections with modelled estimates — statistical reconstructions, not observations. Modelling is better than a blank, but it's inference from the consenting subset projected onto a population that behaves differently, and it needs traffic volume thresholds before Google will model at all. Sealmetrics measures the traffic the banner loses directly, so there's nothing to model."
+    "answer": "Consent Mode v2 fills the gap left by rejections with modelled estimates — statistical reconstructions, not observations. Modelling is better than a blank, but it's inference from the consenting subset projected onto a population that behaves differently, and it needs traffic volume thresholds before Google will model at all. Sealmetrics does not model: its reports are counts of the hits it receives."
   },
   {
     "question": "Does Sealmetrics work with Google Tag Manager?",
@@ -95,7 +95,7 @@ const FAQ = [
   },
   {
     "question": "What's the data retention policy?",
-    "answer": "24 months, fixed on every plan. That sits inside the CNIL's 25-month limit for consent-exempt audience measurement — part of what makes the consentless basis hold, rather than a limitation we'd like to lift. Export before deletion if you need a longer archive."
+    "answer": "24 months, fixed on every plan. That sits inside the 25-month limit the CNIL sets as one of its conditions for exempting audience measurement. Export before deletion if you need a longer archive."
   },
   {
     "question": "Can I self-host Sealmetrics?",
@@ -153,17 +153,17 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
           </header>
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
-            GA4 measures the EU visitors who accept its cookies; Sealmetrics measures without a banner for its own analytics. Data capture, IP handling, retention, AI, pricing and what you give up, with GA4 facts linked to Google.
+            GA4 measures the EU visitors who accept its cookies; Sealmetrics measures without cookies. Data capture, IP handling, retention, AI, pricing and what you give up, with GA4 facts linked to Google.
           </p>
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
             <p>Google Analytics has been the default in web analytics for two decades, but in EU markets it measures only the visitors who accept its cookies. Every visitor who rejects a cookie banner — or simply ignores it — leaves no trace in GA4.</p>
-            <p>Sealmetrics takes a different approach: <Link href="/docs/intro" className={link}>cookieless analytics that requires no consent banner for its own analytics</Link> on our own assessment (in Germany an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>), storing nothing on the device and no data that identifies anyone. The session identifier rotates daily and, once rotated, not even Sealmetrics can reconstruct it; reports are always aggregated (<Link href="/docs/compliance" className={link}>compliance</Link>).</p>
+            <p>Sealmetrics takes a different approach: <Link href="/docs/intro" className={link}>cookieless analytics</Link> that stores nothing on the device and keeps no persistent identifier. The session identifier rotates daily and, once rotated, not even Sealmetrics can reconstruct it; while it exists it is pseudonymised data, not anonymous, and reports are always aggregated (<Link href="/docs/compliance" className={link}>compliance</Link>).</p>
             <p>This comparison covers data capture, the GDPR and Schrems II as a topic, the full feature set including AI, pricing, and what a migration actually involves — including an honest account of what you give up. Every statement about GA4 links to Google&apos;s own documentation and was checked on <strong>3 December 2026</strong>. Built to be useful even if you don&apos;t choose us.</p>
             <p><strong>Key takeaways</strong>:</p>
             <ul className={dashList}>
-              <li><strong>GA4 captures only the EU visitors who consent</strong> — how much it loses depends on sector, brand strength and traffic sources; Sealmetrics measures all the traffic you lose today to the cookie banner, because no consent gate stands in front of measurement</li>
-              <li><strong>GA4 requires a consent banner</strong> in the EU; Sealmetrics operates consentless on our own assessment, storing nothing on the device and no data that identifies anyone</li>
+              <li><strong>GA4 captures only the EU visitors who consent</strong> — how much it loses depends on sector, brand strength and traffic sources; Sealmetrics does not rely on cookies, and what it counts depends on your implementation</li>
+              <li><strong>GA4 requires a consent banner</strong> in the EU; Sealmetrics stores nothing on the device and keeps no persistent identifier, and publishes its self-assessment of the consent question regulator by regulator</li>
               <li><strong>GA4 uses the IP address for geolocation</strong> before discarding it; Sealmetrics doesn&apos;t store IPs and doesn&apos;t use them for geolocation</li>
               <li><strong>Both can be queried from an AI assistant</strong> through MCP; Sealmetrics adds natural-language chat and reports inside the product (LENS) and EU-hosted inference</li>
               <li><strong>GA4 keeps Google Ads integration, predictive metrics and user-level analysis</strong> — real advantages Sealmetrics does not match</li>
@@ -176,8 +176,6 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
                 </thead>
                 <tbody>
                     <tr><td className={td}><strong>Tracking method</strong></td><td className={td}>Cookies + client ID</td><td className={td}>Cookieless session + isolated hits</td></tr>
-                    <tr><td className={td}><strong>Data capture (EU)</strong></td><td className={td}>Only visitors who consent</td><td className={td}>No consent-driven loss</td></tr>
-                    <tr><td className={td}><strong>Consent banner</strong></td><td className={td}>Yes, in the EU (cookies on the device)</td><td className={td}>No for its own analytics (self-assessed; Germany: open question)</td></tr>
                     <tr><td className={td}><strong>IP address</strong></td><td className={td}>Used for geolocation, then discarded; not logged or stored (<a href="https://support.google.com/analytics/answer/2763052" className={link} target="_blank" rel="noopener noreferrer">Google</a>)</td><td className={td}>Not stored, never used for geo</td></tr>
                     <tr><td className={td}><strong>Data location</strong></td><td className={td}>EU traffic collected and IP lookups done on EU servers, then forwarded to Analytics servers for processing (<a href="https://support.google.com/analytics/answer/12017362" className={link} target="_blank" rel="noopener noreferrer">Google</a>)</td><td className={td}>Analytics data hosted and processed only in the EU (Dublin, Ireland)</td></tr>
                     <tr><td className={td}><strong>Event data retention</strong></td><td className={td}>2 or 14 months; up to 50 on Analytics 360 (<a href="https://support.google.com/analytics/answer/7667196" className={link} target="_blank" rel="noopener noreferrer">Google</a>)</td><td className={td}>24 months</td></tr>
@@ -204,7 +202,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
               <li>No returning-visitor recognition: visits cannot be linked across days — not even by Sealmetrics — or to a person</li>
               <li>Enables no cross-site tracking (the account ID is part of the hash)</li>
             </ul>
-            <p>Nothing is stored on the device. The tracker does read standard browser properties to compute the session identifier, which engages ePrivacy Article 5(3); Sealmetrics relies on the audience-measurement exemption for that read (the first-party, no-cross-site-tracking criteria above) rather than on consent, so, on our own assessment, no consent banner is required for its analytics. See <Link href="/docs/security-privacy/what-we-track#6-session-identifier" className={link}>what we track</Link> and <Link href="/docs/security-privacy/how-consentless-works" className={link}>how consentless works</Link>.</p>
+            <p>Nothing is stored on the device. The tracker does read standard browser properties to compute the session identifier, which engages ePrivacy Article 5(3); our self-assessment relies on the audience-measurement exemption for that read (the first-party, no-cross-site-tracking criteria above). That exemption has conditions and each authority applies it its own way; in Germany it is an open question (see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>). Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>GDPR analytics</Link>. See also <Link href="/docs/security-privacy/what-we-track#6-session-identifier" className={link}>what we track</Link> and <Link href="/docs/security-privacy/how-consentless-works" className={link}>how the tracker works without cookies</Link>.</p>
             <h2 className={h2}>Data Capture: Where GA4 Loses Traffic</h2>
             <p>GA4 has three distinct loss vectors, and they compound.</p>
             <p><strong>1. Consent rejection.</strong> When a visitor rejects the banner, GA4 records nothing. They browse, they may convert, and they leave no row in your data.</p>
@@ -213,9 +211,9 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             <h3 className={h3}>The bias problem is worse than the volume problem</h3>
             <p>The volume gap is not the only problem. Visitors who accept cookie banners are not a random sample. They skew toward users who are less privacy-conscious, often less technical, and frequently more engaged. GA4&apos;s data doesn&apos;t just have fewer rows; it describes a <strong>different population</strong> from your actual audience.</p>
             <p>This is why the consequences show up as bad decisions rather than as obviously missing data. A channel that converts well among banner-accepters may perform quite differently across your real traffic, and GA4 cannot tell you that.</p>
-            <p><strong>A related symptom: inflated Direct traffic.</strong> A visitor arrives from a Google Ads campaign, rejects the banner, and GA4 — unable to set attribution cookies — files the visit under <code className={code}>Direct / (none)</code>. Sealmetrics reads UTM parameters from the URL on every pageview without any cookie, so attribution survives regardless of consent. If your GA4 Direct bucket looks implausibly large, this is usually why. See <Link href="/docs/reports/insights/direct-traffic" className={link}>understanding Direct traffic</Link>.</p>
+            <p><strong>A related symptom: inflated Direct traffic.</strong> A visitor arrives from a Google Ads campaign, rejects the banner, and GA4 — unable to set attribution cookies — files the visit under <code className={code}>Direct / (none)</code>. Sealmetrics reads UTM parameters from the URL on every pageview without any cookie, so attribution does not depend on a cookie surviving. If your GA4 Direct bucket looks implausibly large, this is usually why. See <Link href="/docs/reports/insights/direct-traffic" className={link}>understanding Direct traffic</Link>.</p>
             <h3 className={h3}>What Sealmetrics captures</h3>
-            <p>No consent gate means no consent-driven loss, and first-party delivery means ad blockers have little to match on. Sealmetrics is not &quot;unblockable&quot; — no analytics tool is, and any vendor claiming otherwise is overselling — but it is not an advertising product, doesn&apos;t track across sites, and can be served from your own domain. See <Link href="/docs/security-privacy/adblocker-bypass" className={link}>ad blocker bypass</Link>.</p>
+            <p>First-party delivery means ad blockers have little to match on. Sealmetrics is not &quot;unblockable&quot; — no analytics tool is, and any vendor claiming otherwise is overselling — but it is not an advertising product, doesn&apos;t track across sites, and can be served from your own domain. See <Link href="/docs/security-privacy/adblocker-bypass" className={link}>ad blocker bypass</Link>.</p>
             <h3 className={h3}>What this looks like in practice</h3>
             <p>Published customer results from companies running Sealmetrics alongside their existing stack.</p>
             <p><strong><Link href="/case-studies/dreamplace-hotels" className={link}>Dreamplace Hotels</Link></strong> — around two years on Sealmetrics, focused on channel attribution across Meta and Google, where pixel-reported numbers diverged most.</p>
@@ -242,7 +240,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             <p><strong>1. Minimal data under legitimate interest.</strong> No cookies, no cross-site tracking, no IP stored, and collection minimised to what analytics actually requires. The session identifier is pseudonymised data that rotates daily and, once rotated, not even Sealmetrics can reconstruct; the per-hit log is purged after one day and reports are always aggregated. That short-lived operational data relies on legitimate interest, GDPR Article 6(1)(f). IPs are covered in point 2.</p>
             <p><strong>2. No IP-derived anything.</strong> We don&apos;t store IPs. To filter bots we check the IP in flight against a public list of automated-traffic IPs, and against customer-configured exclusions, and don&apos;t keep it. It is never hashed into an identifier and <strong>never used for geolocation</strong>. Visitor country comes from the <Link href="/docs/security-privacy/country-detection" className={link}>browser timezone</Link>, read via <code className={code}>Intl.DateTimeFormat().resolvedOptions().timeZone</code>. This is why Sealmetrics reports country and not city: there is no IP lookup to derive a city from.</p>
             <p><strong>3. EU-only processing.</strong> Analytics data is hosted and processed only in the EU (Dublin) — every hit, report and backup. Service emails go through Resend (US) under SCCs. See <Link href="/docs/security-privacy/data-location" className={link}>data location</Link> and the <Link href="/docs/compliance/subprocessors" className={link}>subprocessor list</Link>.</p>
-            <p><strong>4. 24-month retention with no consent</strong> — within the CNIL&apos;s 25-month limit for consent-exempt audience measurement, so retention doesn&apos;t undermine the exemption the whole arrangement rests on.</p>
+            <p><strong>4. 24-month retention</strong> — within the 25-month limit the CNIL sets as one of its conditions for exempting audience measurement.</p>
             <p>Published self-assessments against each regulator: <Link href="/docs/compliance/cnil-self-assessment" className={link}>CNIL</Link> (France), <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>TDDDG</Link> (Germany), <Link href="/docs/compliance/italy-garante-self-assessment" className={link}>Garante</Link> (Italy), <Link href="/docs/compliance/uk-pecr-self-assessment" className={link}>UK PECR</Link>, <Link href="/docs/compliance/switzerland-fadp-self-assessment" className={link}>Swiss FADP</Link>, plus a full analysis of the <Link href="/docs/compliance/omnibus" className={link}>EU Digital Omnibus</Link>.</p>
             <h2 className={h2}>Feature Comparison</h2>
             <h3 className={h3}>Privacy &amp; compliance</h3>
@@ -253,7 +251,6 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
                 </thead>
                 <tbody>
                     <tr><td className={td}>Requires cookies</td><td className={td}>Yes (<a href="https://support.google.com/analytics/answer/11397207" className={link} target="_blank" rel="noopener noreferrer">cookie usage</a>)</td><td className={td}>No</td></tr>
-                    <tr><td className={td}>Requires consent banner</td><td className={td}>Yes (EU)</td><td className={td}>No (self-assessed; Germany: open question)</td></tr>
                     <tr><td className={td}>Stores IP addresses</td><td className={td}>No: used for geolocation, then discarded (<a href="https://support.google.com/analytics/answer/2763052" className={link} target="_blank" rel="noopener noreferrer">Google</a>)</td><td className={td}>No</td></tr>
                     <tr><td className={td}>IP used for geolocation</td><td className={td}>Yes</td><td className={td}><strong>No — browser timezone</strong></td></tr>
                     <tr><td className={td}>GDPR legal basis</td><td className={td}>Consent, in the EU</td><td className={td}><strong>Legitimate interest 6(1)(f) — minimal pseudonymised data, unrecoverable after daily rotation</strong></td></tr>
@@ -283,7 +280,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
                 </tbody>
               </table>
             </div>
-            <p><strong>Why some metrics are missing.</strong> Unique visitors and session duration require an identifier that follows one person across page loads and sessions. Any such identifier is personal data under GDPR, and Sealmetrics&apos; consentless basis depends on not carrying one. These are deliberate omissions, not gaps.</p>
+            <p><strong>Why some metrics are missing.</strong> Unique visitors and session duration require an identifier that follows one person across page loads and sessions. Any such identifier is personal data under GDPR, and Sealmetrics is designed not to carry one. These are deliberate omissions, not gaps.</p>
             <p>Bounce rate is <strong>not</strong> in that category, and an earlier version of this article got it wrong in both directions. Sealmetrics computes it in aggregate as <code className={code}>(Entrances − Engaged Entrances) / Entrances × 100</code>, where engaged means more than one pageview. No identifier needed. Full definitions in the <Link href="/docs/reports/definitions" className={link}>Metrics Reference</Link>.</p>
             <p>Use <strong>entrances</strong> where you would have used unique visitors — it measures distinct sessions, which is what most decisions actually need.</p>
             <h3 className={h3}>Analysis &amp; attribution</h3>
@@ -380,7 +377,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             <h3 className={h3}>Sealmetrics setup</h3>
             <p>One tag before <code className={code}>&lt;/head&gt;</code>:</p>
             <pre className={pre}><code>{"<script src=\"https://t.sealmetrics.com/t.js?id=YOUR_SITE_ID\" defer></script>"}</code></pre>
-            <p>No consent mode, no CMP integration for Sealmetrics itself. Pageviews start immediately. Conversions are the only real work, and they are one call:</p>
+            <p>No Consent Mode configuration, because Sealmetrics sets no cookies. Whether the tag waits for the banner is a decision for your privacy lead. Conversions are the only real work, and they are one call:</p>
             <pre className={pre}><code>{"sealmetrics.conv('purchase', 149.99, {\n  currency: 'EUR',\n  payment_method: 'credit_card',\n  items: [\n    { product_name: 'Camiseta', price: 19.95, quantity: 2, category: 'Ropa' },\n    { product_name: 'Pantalón', price: 49.99, quantity: 1, category: 'Ropa' }\n  ]\n});"}</code></pre>
             <p>Intent signals short of a conversion use <code className={code}>sealmetrics.micro(&apos;add_to_cart&apos;)</code>, which is what fills the <Link href="/docs/reports/funnel" className={link}>funnel report</Link>. Full reference: <Link href="/docs/implementation/tracker/api-reference" className={link}>tracker API</Link> and <Link href="/docs/implementation/tracker/conversions" className={link}>conversions</Link>.</p>
             <p>If you&apos;d rather not do it by hand, the <Link href="/docs/integrations/agentic-package" className={link}>agentic package</Link> has an AI assistant create the account, generate the snippet and verify instrumentation from chat.</p>
@@ -393,9 +390,8 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             <p><strong>You operate primarily outside the EU.</strong> Where consent is not required or rejection rates are low, GA4&apos;s consent-driven loss is much smaller — though ad blockers remain a global factor.</p>
             <p><strong>You have deep existing GA infrastructure.</strong> Years of history, BigQuery pipelines, trained analysts and custom dashboards are real switching costs.</p>
             <h2 className={h2}>When to Choose Sealmetrics</h2>
-            <p><strong>Your traffic is substantially EU.</strong> In our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies, and of those who do, 40% don&apos;t accept on the first pageview. Measuring the traffic the banner hides changes what your reports mean, not just how big the numbers are — and you can measure it on your own site.</p>
-            <p><strong>You want to drop the consent banner for your analytics.</strong> Not just for the data — for the UX. That only works if analytics is the sole reason for the banner, so audit what else the CMP gates first.</p>
-            <p><strong>Marketing attribution drives budget decisions.</strong> Conversions, revenue, micro-conversions and custom channel rules are standard on every plan, and campaign attribution survives regardless of consent.</p>
+            <p><strong>Your traffic is substantially EU.</strong> In our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies, and of those who do, 40% don&apos;t accept on the first pageview. Cookie-based reports describe the visitors who accepted, which changes what they mean, not just how big the numbers are — and you can measure the gap on your own site.</p>
+            <p><strong>Marketing attribution drives budget decisions.</strong> Conversions, revenue, micro-conversions and custom channel rules are standard on every plan, and campaign attribution is read from the URL, with no cookie to lose.</p>
             <p><strong>You want AI over your analytics.</strong> LENS for natural-language questions and reports, the MCP server so your existing assistant reads live data, and EU-hosted inference if US LLM providers are unacceptable to your DPO.</p>
             <p><strong>Your DPO won&apos;t sign off on GA4.</strong> Transfers, IP processing and consent complexity are common objections. Sealmetrics was designed for the legitimate-interest route and documents it regulator by regulator.</p>
             <p><strong>You run many sites or a large team.</strong> Unlimited sites and users on every plan.</p>
@@ -408,7 +404,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             <h3 className={h3}>Step 3 — Map your events</h3>
             <p>This is the substance of the migration. Each GA4 conversion event becomes a <code className={code}>sealmetrics.conv()</code> call; each intent signal becomes <code className={code}>sealmetrics.micro()</code>. The <Link href="/docs/guides/ga4-migration-checklist" className={link}>GA4 migration checklist</Link> walks through the mapping event by event.</p>
             <h3 className={h3}>Step 4 — Run in parallel and reconcile</h3>
-            <p>Expect Sealmetrics to report more traffic in EU markets, by an amount specific to your site. Before concluding anything, check the differences you should expect:</p>
+            <p>Expect the numbers to differ, by an amount specific to your site and your implementation. Before concluding anything, check the differences you should expect:</p>
             <ul className={dashList}>
               <li><strong>Entrances ≠ GA4 sessions.</strong> Different session-window definitions produce different counts even with identical traffic.</li>
               <li><strong>No unique visitors</strong> to compare against GA4&apos;s.</li>
@@ -417,13 +413,13 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             </ul>
             <p>Triangulate against something neither tool controls — Search Console clicks, ad platform click counts, or your order table. <Link href="/docs/troubleshooting/lower-numbers-than-other-tools" className={link}>Why your numbers differ</Link> covers the common cases.</p>
             <h3 className={h3}>Step 5 — Cut over</h3>
-            <p>Remove the GA4 tag, take GA4 out of the CMP configuration, and simplify or remove the banner if analytics was its only purpose. Update the privacy policy. Keep the GA4 property archived and read-only for historical reference rather than deleting it.</p>
+            <p>Remove the GA4 tag, take GA4 out of the CMP configuration, and review the banner with your DPO: what it still has to cover depends on the tools left on the site and on your authority. Update the privacy policy. Keep the GA4 property archived and read-only for historical reference rather than deleting it.</p>
             <h2 className={h2}>Conclusion</h2>
-            <p>The choice isn&apos;t really about features. GA4 has more of them, and some — Google Ads integration, predictive metrics, user-level analysis — Sealmetrics will never have, because they depend on the persistent identifier that consentless operation rules out.</p>
+            <p>The choice isn&apos;t really about features. GA4 has more of them, and some — Google Ads integration, predictive metrics, user-level analysis — Sealmetrics will never have, because they depend on a persistent identifier Sealmetrics is designed not to carry.</p>
             <p>The choice is about <strong>what your data represents</strong>. In EU markets GA4 shows you a subset of visitors selected by their willingness to accept a cookie banner, and that subset doesn&apos;t behave like your actual audience. Every conclusion drawn from it inherits that bias.</p>
             <p><strong>Choose GA4</strong> if Google Ads drives your revenue, if you need predictive or user-level analysis, if you need city-level geography, or if your traffic is mostly outside the EU.</p>
-            <p><strong>Choose Sealmetrics</strong> if your traffic is substantially EU, if marketing attribution drives budget decisions, if you want to drop the banner, if you want AI and MCP access over your analytics, or if your DPO won&apos;t approve US transfers.</p>
-            <p><strong>Or run both</strong> — GA4 for Google Ads optimisation on consented users, Sealmetrics for the traffic and conversions the banner hides. It&apos;s a legitimate answer rather than a fence-sit.</p>
+            <p><strong>Choose Sealmetrics</strong> if your traffic is substantially EU, if marketing attribution drives budget decisions, if you want AI and MCP access over your analytics, or if your DPO won&apos;t approve US transfers.</p>
+            <p><strong>Or run both</strong> — GA4 for Google Ads optimisation on consented users, Sealmetrics for cookieless, aggregate traffic and conversion reporting. It&apos;s a legitimate answer rather than a fence-sit.</p>
           </div>
 
           <CommercialModule hook="Want to see how much of your traffic GA4 isn't recording? Run Sealmetrics alongside it for 30 days and measure the gap on your own site." />

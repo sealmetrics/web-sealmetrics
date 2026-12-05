@@ -134,7 +134,7 @@ export const dpoEn: ProblemLandingContent = {
           A banner-dependent tool records only visitors who accept. On a Shopify
           store measured side by side for 48 days, GA4 did not record 29% of visits.
           The trade-off between compliance and data is argued in{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">what GA4 does not record</Link>.
         </>
       )],
     ],
@@ -327,7 +327,7 @@ export const dpoEs: ProblemLandingContent = {
           Una herramienta que depende del banner solo registra a quien acepta. En
           una tienda Shopify medida en paralelo durante 48 días, GA4 no registró el
           29% de las visitas. El equilibrio entre cumplimiento y dato se explica en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">lo que GA4 no registra</Link>.
         </>
       )],
     ],

@@ -83,8 +83,8 @@ export const openChapters: OpenChapter[] = [
   {
     number: 3,
     slug: "what-complete-data-means",
-    title: "What complete data means",
-    titleHtml: "What <em>complete data</em> means",
+    title: "What measured data means",
+    titleHtml: "What <em>measured data</em> means",
     part: 2,
     eyebrow: "Definition",
     summary:
@@ -95,7 +95,7 @@ export const openChapters: OpenChapter[] = [
     dateModified: "2026-09-21",
     toc: [
       { id: "the-cascade", label: "Where the gap comes from" },
-      { id: "sampling-vs-complete", label: "Sampling vs complete measurement" },
+      { id: "sampling-vs-complete", label: "Sampling vs counting every hit received" },
       { id: "modeling-vs-measuring", label: "Modeling vs measuring" },
       { id: "where-we-sit", label: "Where Sealmetrics sits" },
     ],
@@ -107,7 +107,7 @@ export const openChapters: OpenChapter[] = [
     part: 2,
     eyebrow: "Method",
     summary:
-      "No cookies, no localStorage, no persistent identifier. 60+ server-side validation rules and last-click attribution over events without consent gaps.",
+      "No cookies, no localStorage, no persistent identifier. 60+ server-side validation rules and session-scoped last-click attribution.",
     readMinutes: 10,
     status: "draft",
     datePublished: "2026-05-27",
@@ -115,7 +115,7 @@ export const openChapters: OpenChapter[] = [
     toc: [
       { id: "what-it-captures", label: "What the pixel captures" },
       { id: "server-validation", label: "Server-side validation · 60+ rules" },
-      { id: "last-click-attribution", label: "Last-click attribution without consent gaps" },
+      { id: "last-click-attribution", label: "Session-scoped last-click attribution" },
       { id: "what-it-doesnt-capture", label: "What it doesn't capture by design" },
     ],
   },
@@ -143,18 +143,18 @@ export const openChapters: OpenChapter[] = [
   {
     number: 6,
     slug: "gdpr-by-architecture",
-    title: "Designed for GDPR from the architecture up",
-    titleHtml: "Designed for GDPR <em>from the architecture up</em>",
+    title: "Designed with GDPR in mind",
+    titleHtml: "Designed with <em>GDPR in mind</em>",
     part: 3,
     eyebrow: "Compliance",
     summary:
-      "How we design for GDPR, ePrivacy, and Schrems II without resorting to creative legal interpretations — a self-assessment, not a certification, and what we explicitly do not claim.",
+      "How we approach GDPR, ePrivacy and Schrems II, what is left to your DPO and your authority — a self-assessment, not a certification, and what we explicitly do not claim.",
     readMinutes: 10,
     status: "ready",
     datePublished: "2026-05-28",
     dateModified: "2026-09-21",
     toc: [
-      { id: "gdpr-architecture", label: "Designed for GDPR from the architecture up, not by permission" },
+      { id: "gdpr-architecture", label: "Designed with GDPR in mind" },
       { id: "eprivacy", label: "ePrivacy and the cookie question" },
       { id: "schrems-ii", label: "Schrems II and data transfers" },
       { id: "dpa-tpsr", label: "DPA and TPSR package" },

@@ -13,7 +13,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "GA360 is quote-based and scales with event volume — entry contracts around $50K/yr, mid-market typically $100–175K. Whatever you pay, the cookie and consent architecture is the same as free GA4.",
         eyebrow: "vs Google Analytics 360",
         h1: <>Enterprise data <em>without the six-figure invoice.</em></>,
-        lede: "GA360 costs tens to hundreds of thousands per year and still misses the same visitors free GA4 misses — the ones who reject consent, which in our experience with clients is between 40% and 60% of traffic — because the collection architecture is identical. Sealmetrics is complete data, EU-hosted, from €499/mo.",
+        lede: "GA360 costs tens to hundreds of thousands per year and still misses the same visitors free GA4 misses — the ones who reject consent, which in our experience with clients is between 40% and 60% of traffic — because the collection architecture is identical. Sealmetrics is cookieless, unsampled and EU-hosted, from €499/mo.",
         tldr: {
           answer: (
             <>
@@ -33,13 +33,13 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               premium incomplete data. Sealmetrics replaces the
               measurement layer for a published{" "}
               <strong>€10,788/year</strong> at Scale — a fraction of
-              any GA360 contract — measures in aggregate without depending on consent and
+              any GA360 contract — measures in aggregate without cookies and
               keeps visitor data in Dublin.
             </>
           ),
           bullets: [
             <>GA360: premium support &amp; sampling relief, same collection layer as free GA4.</>,
-            <>Sealmetrics: consent-independent capture, EU-only processing, published pricing against a quote-only contract.</>,
+            <>Sealmetrics: cookieless capture, visitor data processed only in the EU, published pricing against a quote-only contract.</>,
             <>Most teams keep GA360 only for Google Ads conversion import, run Sealmetrics for revenue decisions.</>,
           ],
         },
@@ -66,7 +66,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Data capture", block: "technical", rows: [
             { feature: "Cookie-dependent", them: "Yes", us: "No · cookieless by design" },
-            { feature: "Consent required", them: "Yes · 40–60% of traffic doesn't accept cookies (our client experience)", us: "No · not reduced by consent" },
+            { feature: "Consent required", them: "Yes · 40–60% of traffic doesn't accept cookies (our client experience)", us: "No cookies · whether consent applies depends on your authority" },
             { feature: "Sampling", them: "Above thresholds", us: "Zero sampling" },
           ]},
           { category: "Infrastructure", block: "technical", rows: [
@@ -76,7 +76,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "AI & modern stack", block: "reporting", rows: [
             { feature: "MCP server", them: "Official server · experimental, read-only", us: "Native · managed · read-only" },
-            { feature: "What the agent can read", them: "Post-consent subset", us: "Events without consent gaps" },
+            { feature: "What the agent can read", them: "Post-consent subset", us: "Unsampled, unmodelled events" },
             { feature: "Report latency", them: "Realtime report is core · standard reports lag 24–48 h", us: "< 2 minutes · all plans" },
           ]},
           { category: "Tracker performance (measured)", block: "technical", rows: [
@@ -93,7 +93,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Support", them: "Enterprise SLAs · via resellers", us: "Email from Growth · chat and priority from Scale · account manager on Enterprise" },
           ]},
           { category: "Reporting parity", block: "reporting", rows: [
-            { feature: "Standard reports", them: "Same GA4 interface · 24–48 h processing lag", us: "Decision-ready defaults · real-time" },
+            { feature: "Standard reports", them: "Same GA4 interface · 24–48 h processing lag", us: "Decision-ready defaults · data typically within 2 min" },
             { feature: "Custom analysis", them: "Explorations · sampling relief only in BigQuery", us: "Segments + property breakdowns · unsampled" },
             { feature: "Audiences & remarketing", them: "Yes · its real strength", us: "Not a remarketing tool — no personal identifiers by design" },
           ]},
@@ -113,7 +113,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "GA360 va por presupuesto y escala con el volumen de eventos — contratos de entrada sobre 50.000$/año, mid-market normalmente 100–175K$. Pagues lo que pagues, la arquitectura de cookies y consentimiento es la de GA4 gratis.",
         eyebrow: "vs Google Analytics 360",
         h1: <>Datos enterprise <em>sin la factura de seis cifras.</em></>,
-        lede: "GA360 cuesta entre decenas y cientos de miles al año y sigue sin ver a los mismos visitantes que GA4 gratis — quienes rechazan el consentimiento, que en nuestra experiencia con clientes son entre el 40% y el 60% del tráfico — porque la capa de recolección es idéntica. Sealmetrics es dato completo, alojado en UE, desde €499/mes.",
+        lede: "GA360 cuesta entre decenas y cientos de miles al año y sigue sin ver a los mismos visitantes que GA4 gratis — quienes rechazan el consentimiento, que en nuestra experiencia con clientes son entre el 40% y el 60% del tráfico — porque la capa de recolección es idéntica. Sealmetrics mide sin cookies y sin muestreo, con el dato alojado en la UE, desde €499/mes.",
         tldr: {
           answer: (
             <>
@@ -134,13 +134,13 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               datos premium incompletos. Sealmetrics reemplaza la capa
               de medición por <strong>10.788€/año</strong> publicados
               en Scale — una fracción de cualquier contrato GA360 —,
-              mide en agregado sin depender del consentimiento y mantiene el dato de visitante en
+              mide en agregado sin cookies y mantiene el dato de visitante en
               Dublín.
             </>
           ),
           bullets: [
             <>GA360: soporte premium y alivio de muestreo, misma capa de recolección que GA4 gratis.</>,
-            <>Sealmetrics: captura sin pérdida por consentimiento, procesamiento solo en UE, precio publicado frente a un contrato solo por presupuesto.</>,
+            <>Sealmetrics: captura sin cookies, dato de visitantes tratado solo en la UE, precio publicado frente a un contrato solo por presupuesto.</>,
             <>La mayoría de equipos mantienen GA360 solo para el import de conversiones de Google Ads y deciden sobre Sealmetrics.</>,
           ],
         },
@@ -167,7 +167,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Captura de datos", block: "technical", rows: [
             { feature: "Depende de cookies", them: "Sí", us: "No · sin cookies por diseño" },
-            { feature: "Consentimiento", them: "Sí · el 40–60% del tráfico no acepta cookies (nuestra experiencia con clientes)", us: "No · sin pérdida por consentimiento" },
+            { feature: "Consentimiento", them: "Sí · el 40–60% del tráfico no acepta cookies (nuestra experiencia con clientes)", us: "Sin cookies · si aplica el consentimiento depende de tu autoridad" },
             { feature: "Muestreo", them: "Sobre umbrales", us: "Cero muestreo" },
           ]},
           { category: "Infraestructura", block: "technical", rows: [
@@ -177,7 +177,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "IA y stack moderno", block: "reporting", rows: [
             { feature: "MCP server", them: "Servidor oficial · experimental, solo lectura", us: "Nativo · gestionado · solo lectura" },
-            { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento", us: "Eventos sin huecos de consentimiento" },
+            { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento", us: "Eventos sin muestreo ni modelado" },
             { feature: "Latencia de informes", them: "El informe Realtime es core · los estándar tardan 24–48 h", us: "< 2 minutos · todos los planes" },
           ]},
           { category: "Rendimiento del tracker (medido)", block: "technical", rows: [
@@ -194,7 +194,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Soporte", them: "SLAs enterprise · vía resellers", us: "Email desde Growth · chat y prioritario desde Scale · account manager en Enterprise" },
           ]},
           { category: "Paridad de reporting", block: "reporting", rows: [
-            { feature: "Informes estándar", them: "Misma interfaz GA4 · 24–48 h de retraso", us: "Listos por defecto · tiempo real" },
+            { feature: "Informes estándar", them: "Misma interfaz GA4 · 24–48 h de retraso", us: "Listos por defecto · datos en unos 2 minutos" },
             { feature: "Análisis custom", them: "Explorations · alivio de muestreo solo en BigQuery", us: "Segmentos + breakdowns por propiedad · sin muestreo" },
             { feature: "Audiencias y remarketing", them: "Sí · su verdadera fortaleza", us: "No es una herramienta de remarketing — sin identificadores personales por diseño" },
           ]},
@@ -216,7 +216,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "Adobe Analytics is powerful for enterprise reporting but requires specialists, enterprise contracts and the same consent-dependent data capture. In 2026, power tools working on incomplete data are a liability.",
         eyebrow: "vs Adobe Analytics",
         h1: <>Enterprise power. <em>Zero enterprise overhead.</em></>,
-        lede: "Adobe Analytics delivers depth at the cost of complexity: dedicated analysts, implementation consultants and unpublished annual contracts that run from around $50K to $200K+. Sealmetrics delivers complete data with no specialists required — from €499/mo.",
+        lede: "Adobe Analytics delivers depth at the cost of complexity: dedicated analysts, implementation consultants and unpublished annual contracts that run from around $50K to $200K+. Sealmetrics delivers unsampled, cookieless data with no specialists required — from €499/mo.",
         tldr: {
           answer: (
             <>
@@ -231,14 +231,14 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               Adobe-certified analyst on staff. Under all of it, the
               AppMeasurement collection layer is still cookie-based and
               consent-gated — the EU traffic gap is unchanged. Sealmetrics
-              replaces the measurement layer (consent-independent capture, EU-only,
-              from €499/mo) and lets Adobe do what it does best on
-              complete data instead of incomplete.
+              replaces the measurement layer (cookieless capture, visitor
+              data in the EU, from €499/mo) and lets Adobe do what it does
+              best.
             </>
           ),
           bullets: [
             <>Adobe: deep segmentation and CJA stitching for enterprise reporting.</>,
-            <>Sealmetrics: consent-independent EU data capture, no consultants, decision-ready in week one.</>,
+            <>Sealmetrics: cookieless capture with visitor data in the EU, no consultants, decision-ready in week one.</>,
             <>Run both — Adobe for analyst-driven deep dives, Sealmetrics for the board number that reconciles.</>,
           ],
         },
@@ -265,7 +265,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Data capture", block: "technical", rows: [
             { feature: "Cookie-dependent", them: "Yes · AppMeasurement library", us: "No · first-party server-side" },
-            { feature: "EU consent rejection handling", them: "Banner-dependent", us: "Not applicable (no cookies)" },
+            { feature: "EU consent rejection handling", them: "Banner-dependent", us: "No cookies · whether consent applies depends on your authority" },
             { feature: "Sampling", them: "No sampling on standard reporting · large Workspace queries can be estimated", us: "Zero sampling" },
           ]},
           { category: "Tracker performance (measured)", block: "technical", rows: [
@@ -279,7 +279,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Modern stack", block: "reporting", rows: [
             { feature: "MCP / AI-native", them: "Official MCP servers for Adobe Analytics and CJA", us: "Native · managed · all plans" },
-            { feature: "What the agent can read", them: "Post-consent subset", us: "Events without consent gaps" },
+            { feature: "What the agent can read", them: "Post-consent subset", us: "Unsampled, unmodelled events" },
             { feature: "Warehouse export", them: "Data Feeds / Data Warehouse · CJA for cross-channel", us: "Native BigQuery export · included in all plans" },
           ]},
           { category: "Where Adobe is the better choice", block: "commercial", rows: [
@@ -296,15 +296,15 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Prebuilt marketing reports", them: "Analysis Workspace — you build everything", us: "Channels, campaigns, funnels, pages — ready by default" },
             { feature: "Deep segmentation", them: "Its real strength · analyst-driven", us: "Segments + property breakdowns · deep dives via BigQuery" },
             { feature: "Calculated metrics", them: "Yes · in Workspace", us: "Via BigQuery export + MCP" },
-            { feature: "Report freshness", them: "Minutes to hours depending on report type", us: "Real-time · under 2 minutes" },
+            { feature: "Report freshness", them: "Minutes to hours depending on report type", us: "Typically under 2 minutes" },
             { feature: "Audience activation / remarketing", them: "Experience Cloud integration", us: "Not a remarketing tool — no personal identifiers by design" },
           ]},
         ],
         faqs: [
-          { q: "Adobe has far more features. Are you comparing apples to apples?", a: "For most eCommerce teams, Adobe Analytics' depth is unused. The 80% of features you need — channel attribution, funnel analysis, campaign reporting, BigQuery export — Sealmetrics covers with complete data and no specialists. If you genuinely need Adobe's segmentation depth, Customer Journey Analytics is where it happens; we'd recommend keeping it and adding Sealmetrics for complete data capture." },
-          { q: "Can Sealmetrics coexist with Adobe Experience Cloud?", a: "Yes. Sealmetrics operates independently. Many enterprise customers run both — Adobe for deep segmentation, Sealmetrics for consent-independent data capture and the truth number shared across agencies and finance." },
-          { q: "What about Customer Journey Analytics?", a: "CJA is Adobe's newer tool for cross-channel stitching. It still depends on the same AppMeasurement collection layer — same consent rejection loss. Sealmetrics provides consent-independent capture; your CJA does more interesting analytics on complete data instead of incomplete." },
-          { q: "How much more traffic does Sealmetrics actually measure vs Adobe?", a: "In a 30-day parallel run on a European media site (June 2026), Sealmetrics measured +25% pageviews over Adobe Analytics — a stable ratio across the whole month, with Adobe firing without a consent gate. The gap comes from losses beyond consent: privacy filter lists blocking Adobe's collection endpoints, a pageview that fires ~3 seconds into the load (field-measured — any visit that bounces earlier never existed for Adobe), and an image-GET transport that is canceled when the visitor leaves. Where Adobe sits behind a consent banner, the gap grows further." },
+          { q: "Adobe has far more features. Are you comparing apples to apples?", a: "For most eCommerce teams, Adobe Analytics' depth is unused. The 80% of features you need — channel attribution, funnel analysis, campaign reporting, BigQuery export — Sealmetrics covers with unsampled data and no specialists. If you genuinely need Adobe's segmentation depth, Customer Journey Analytics is where it happens; we'd recommend keeping it and adding Sealmetrics for cookieless, unsampled capture." },
+          { q: "Can Sealmetrics coexist with Adobe Experience Cloud?", a: "Yes. Sealmetrics operates independently. Many enterprise customers run both — Adobe for deep segmentation, Sealmetrics for cookieless data capture and the truth number shared across agencies and finance." },
+          { q: "What about Customer Journey Analytics?", a: "CJA is Adobe's newer tool for cross-channel stitching. It still depends on the same AppMeasurement collection layer — same consent rejection loss. Sealmetrics provides cookieless, unsampled capture alongside it." },
+          { q: "How much more traffic does Sealmetrics actually measure vs Adobe?", a: "In a 30-day parallel run on a European media site (June 2026), Sealmetrics measured +25% pageviews over Adobe Analytics — a stable ratio across the whole month, with Adobe firing without a consent gate. The gap comes from losses beyond consent: privacy filter lists blocking Adobe's collection endpoints, a pageview that fires ~3 seconds into the load (field-measured — any visit that bounces earlier never existed for Adobe), and an image-GET transport that is canceled when the visitor leaves." },
           { q: "How hard is migration?", a: "No migration. Both tools run in parallel. Decide per use case where each serves best. Most teams move acquisition + attribution reporting to Sealmetrics and keep Adobe for enterprise segmentation and email orchestration." },
         ],
         ctaTitle: <>Skip the <em className="italic-accent">6-month implementation.</em></>,
@@ -316,7 +316,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "Adobe Analytics es potente para reporting enterprise pero requiere especialistas, contratos enterprise y la misma captura de datos dependiente del consentimiento. En 2026, herramientas potentes sobre datos incompletos son una liability.",
         eyebrow: "vs Adobe Analytics",
         h1: <>Potencia enterprise. <em>Cero overhead enterprise.</em></>,
-        lede: "Adobe Analytics da profundidad a coste de complejidad: analistas dedicados, consultores de implementación y contratos anuales no publicados que van de unos 50K$ a 200K$+. Sealmetrics da dato completo sin especialistas — desde €499/mes.",
+        lede: "Adobe Analytics da profundidad a coste de complejidad: analistas dedicados, consultores de implementación y contratos anuales no publicados que van de unos 50K$ a 200K$+. Sealmetrics da dato sin muestreo y sin cookies, sin especialistas — desde €499/mes.",
         tldr: {
           answer: (
             <>
@@ -332,14 +332,13 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               de recolección AppMeasurement sigue siendo basada en
               cookies y dependiente de consentimiento — el gap UE no
               cambia. Sealmetrics reemplaza la capa de medición (captura
-              sin pérdida por consentimiento, sólo UE, desde €499/mes) y deja que Adobe haga
-              lo que mejor hace sobre dato completo en lugar de
-              incompleto.
+              sin cookies, dato de visitantes en la UE, desde €499/mes) y
+              deja que Adobe haga lo que mejor hace.
             </>
           ),
           bullets: [
             <>Adobe: segmentación profunda y stitching CJA para reporting enterprise.</>,
-            <>Sealmetrics: captura UE sin pérdida por consentimiento, sin consultores, listo para decidir en semana uno.</>,
+            <>Sealmetrics: captura sin cookies con el dato de visitantes en la UE, sin consultores, listo para decidir en semana uno.</>,
             <>Corre ambos — Adobe para deep dives liderados por analista, Sealmetrics para el número del board que cuadra.</>,
           ],
         },
@@ -366,7 +365,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Captura de datos", block: "technical", rows: [
             { feature: "Depende de cookies", them: "Sí · librería AppMeasurement", us: "No · first-party server-side" },
-            { feature: "Manejo rechazo UE", them: "Dependiente de banner", us: "No aplica (sin cookies)" },
+            { feature: "Manejo rechazo UE", them: "Dependiente de banner", us: "Sin cookies · si aplica el consentimiento depende de tu autoridad" },
             { feature: "Muestreo", them: "Sin muestreo en reporting estándar · consultas grandes en Workspace pueden estimarse", us: "Cero muestreo" },
           ]},
           { category: "Rendimiento del tracker (medido)", block: "technical", rows: [
@@ -380,7 +379,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Stack moderno", block: "reporting", rows: [
             { feature: "MCP / IA nativa", them: "Servidores MCP oficiales para Adobe Analytics y CJA", us: "Nativo · gestionado · todos los planes" },
-            { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento", us: "Eventos sin huecos de consentimiento" },
+            { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento", us: "Eventos sin muestreo ni modelado" },
             { feature: "Export a warehouse", them: "Data Feeds / Data Warehouse · CJA para cross-canal", us: "Export BigQuery nativo · incluido en todos los planes" },
           ]},
           { category: "Dónde Adobe es la mejor opción", block: "commercial", rows: [
@@ -397,15 +396,15 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Informes de marketing listos", them: "Analysis Workspace — lo construyes todo tú", us: "Canales, campañas, funnels, páginas — listos por defecto" },
             { feature: "Segmentación profunda", them: "Su verdadera fortaleza · liderada por analista", us: "Segmentos + breakdowns por propiedad · deep dives vía BigQuery" },
             { feature: "Métricas calculadas", them: "Sí · en Workspace", us: "Vía export BigQuery + MCP" },
-            { feature: "Frescura del informe", them: "De minutos a horas según el tipo de informe", us: "Tiempo real · menos de 2 minutos" },
+            { feature: "Frescura del informe", them: "De minutos a horas según el tipo de informe", us: "Normalmente menos de 2 minutos" },
             { feature: "Activación de audiencias / remarketing", them: "Integración Experience Cloud", us: "No es una herramienta de remarketing — sin identificadores personales por diseño" },
           ]},
         ],
         faqs: [
-          { q: "Adobe tiene muchas más features. ¿Comparación justa?", a: "Para la mayoría de equipos eCommerce, la profundidad de Adobe no se usa. El 80% de lo que necesitas — atribución canal, análisis funnel, reporting campaña, export BigQuery — Sealmetrics lo cubre con datos completos y sin especialistas. Si realmente necesitas la profundidad de segmentación de Adobe, Customer Journey Analytics es donde ocurre; recomendamos mantenerlo y añadir Sealmetrics para la captura completa." },
-          { q: "¿Puede coexistir con Adobe Experience Cloud?", a: "Sí. Sealmetrics opera independientemente. Muchos clientes enterprise corren ambos — Adobe para segmentación profunda, Sealmetrics para captura sin pérdida por consentimiento y el número verdad compartido con agencias y finanzas." },
-          { q: "¿Y Customer Journey Analytics?", a: "CJA es la herramienta más reciente de Adobe para stitching cross-canal. Sigue dependiendo de la misma capa AppMeasurement — misma pérdida por consentimiento. Sealmetrics aporta captura sin pérdida por consentimiento; tu CJA hace analítica más interesante sobre datos completos en lugar de incompletos." },
-          { q: "¿Cuánto tráfico más mide realmente Sealmetrics vs Adobe?", a: "En 30 días corriendo en paralelo en un medio europeo (junio 2026), Sealmetrics midió un +25% de pageviews sobre Adobe Analytics — con ratio estable todo el mes y con Adobe disparando sin consent-gate. El gap viene de pérdidas más allá del consentimiento: listas de privacidad que bloquean los endpoints de recogida de Adobe, un pageview que dispara a ~3 segundos de la carga (medido en campo — toda visita que rebota antes nunca existió para Adobe) y un transporte image-GET que se cancela cuando el visitante se va. Donde Adobe va detrás de un banner de consentimiento, el gap crece aún más." },
+          { q: "Adobe tiene muchas más features. ¿Comparación justa?", a: "Para la mayoría de equipos eCommerce, la profundidad de Adobe no se usa. El 80% de lo que necesitas — atribución canal, análisis funnel, reporting campaña, export BigQuery — Sealmetrics lo cubre con datos sin muestreo y sin especialistas. Si realmente necesitas la profundidad de segmentación de Adobe, Customer Journey Analytics es donde ocurre; recomendamos mantenerlo y añadir Sealmetrics para una captura sin cookies y sin muestreo." },
+          { q: "¿Puede coexistir con Adobe Experience Cloud?", a: "Sí. Sealmetrics opera independientemente. Muchos clientes enterprise corren ambos — Adobe para segmentación profunda, Sealmetrics para captura sin cookies y el número verdad compartido con agencias y finanzas." },
+          { q: "¿Y Customer Journey Analytics?", a: "CJA es la herramienta más reciente de Adobe para stitching cross-canal. Sigue dependiendo de la misma capa AppMeasurement — misma pérdida por consentimiento. Sealmetrics aporta, a su lado, una captura sin cookies y sin muestreo." },
+          { q: "¿Cuánto tráfico más mide realmente Sealmetrics vs Adobe?", a: "En 30 días corriendo en paralelo en un medio europeo (junio 2026), Sealmetrics midió un +25% de pageviews sobre Adobe Analytics — con ratio estable todo el mes y con Adobe disparando sin consent-gate. El gap viene de pérdidas más allá del consentimiento: listas de privacidad que bloquean los endpoints de recogida de Adobe, un pageview que dispara a ~3 segundos de la carga (medido en campo — toda visita que rebota antes nunca existió para Adobe) y un transporte image-GET que se cancela cuando el visitante se va." },
           { q: "¿Qué tan difícil es migrar?", a: "Sin migración. Ambas corren en paralelo. Decides caso a caso dónde encaja cada una. La mayoría mueve reporting de adquisición + atribución a Sealmetrics y mantienen Adobe para segmentación enterprise y orquestación email." },
         ],
         ctaTitle: <>Sáltate la <em className="italic-accent">implementación de 6 meses.</em></>,
@@ -420,7 +419,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "Piwik PRO offers a configurable privacy spectrum: visitor cookies, a 30-minute session hash, or neither. Sealmetrics uses a fixed aggregate model with no persistent identifier, only a session hash re-keyed daily. The useful comparison is what each configuration can report.",
         eyebrow: "vs Piwik PRO",
         h1: <>Two privacy architectures. <em>Different trade-offs.</em></>,
-        lede: "Piwik PRO is a broad suite that lets teams configure identifiers, consent and anonymous collection. Sealmetrics takes a narrower aggregate path: no browser identifiers and last-click campaign and revenue reporting. Compare configuration, reporting depth and governance — not hosting alone.",
+        lede: "Piwik PRO is a broad suite that lets teams configure identifiers, consent and anonymous collection. Sealmetrics takes a narrower aggregate path: no persistent identifiers and last-click campaign and revenue reporting. Compare configuration, reporting depth and governance — not hosting alone.",
         tldr: {
           answer: (
             <>
@@ -430,7 +429,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               Piwik PRO documents a clear trade-off: with both identifiers
               disabled, each event becomes a new session and traffic-source
               and channel-attribution reports are unavailable. Sealmetrics
-              uses an aggregate, identifier-free model and focuses on
+              uses an aggregate model with no persistent identifier and focuses on
               last-click campaign and revenue reporting. The choice is
               between a configurable suite and a narrower operating model,
               not compliant versus non-compliant analytics.
@@ -460,13 +459,13 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         comparison: [
           { category: "Operating model", block: "commercial", rows: [
             { feature: "Product scope", them: "Analytics + consent management + Tag Manager + activation", us: "Aggregate analytics focused on campaign and revenue decisions" },
-            { feature: "Privacy posture", them: "Configurable per site and jurisdiction", us: "Fixed identifier-free collection model" },
+            { feature: "Privacy posture", them: "Configurable per site and jurisdiction", us: "Fixed collection model · no persistent identifier" },
             { feature: "Implementation decision", them: "Choose identifiers, consent behavior and hosting", us: "Define observed events and reporting needs" },
           ]},
           { category: "Data capture", block: "technical", rows: [
             { feature: "Visitor cookies", them: "Optional", us: "Not used" },
             { feature: "Session hash", them: "Optional · 30-minute lifetime", us: "Always on · re-keyed daily, never linked across days" },
-            { feature: "Consent handling", them: "Built-in or third-party; behavior depends on configuration", us: "No browser identifiers; legal assessment still depends on purpose and implementation" },
+            { feature: "Consent handling", them: "Built-in or third-party; behavior depends on configuration", us: "No persistent identifier; legal assessment still depends on purpose and implementation" },
           ]},
           { category: "Infrastructure", block: "technical", rows: [
             { feature: "Data residency", them: "Multiple public and private cloud locations, including EU options", us: "Dublin, Ireland" },
@@ -604,7 +603,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "Matomo is open-source, EU-friendly, and it can run banner-free in France under the CNIL criteria. Read what that configuration costs: UTM and campaign parameters stripped, eCommerce tracking recommended off, visit-level reports disabled — and it does not travel to Germany.",
         eyebrow: "vs Matomo",
         h1: <>Open-source is great. <em>The exemption costs you the UTMs.</em></>,
-        lede: "Matomo (Cloud or self-hosted) is the most credible open-source analytics in Europe, and unlike most privacy tools it can drop the banner in France under the CNIL exemption criteria. The configuration that earns it strips campaign parameters, disables visit-level reporting and recommends turning eCommerce tracking off — and Germany's TDDDG §25 does not recognise it. Sealmetrics keeps campaign and revenue data intact in every EU market — from €499/mo, no devops required.",
+        lede: "Matomo (Cloud or self-hosted) is the most credible open-source analytics in Europe, and unlike most privacy tools it can drop the banner in France under the CNIL exemption criteria. The configuration that earns it strips campaign parameters, disables visit-level reporting and recommends turning eCommerce tracking off — and Germany's TDDDG §25 does not recognise it. Sealmetrics is cookieless by default and keeps campaign and revenue reporting — from €499/mo, no devops required.",
         tldr: {
           answer: (
             <>
@@ -641,7 +640,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           bullets: [
             <>Cookies on by default; no banner only under a consent-exempt configuration that strips UTMs and visit-level data.</>,
             <>The exemption is national: CNIL criteria in France, not Germany&rsquo;s TDDDG §25.</>,
-            <>Sealmetrics: cookieless across the whole product, campaigns intact everywhere, zero ops.</>,
+            <>Sealmetrics: cookieless across the whole product, campaign reporting kept, zero ops.</>,
           ],
         },
         caseStudy: {
@@ -661,21 +660,20 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         ],
         comparison: [
           { category: "Consent & exemption", block: "technical", rows: [
-            { feature: "Runs without a consent banner", them: "Yes in France · consent-exempt configuration (CNIL criteria)", us: "Yes, in our self-assessment · no configuration required · Germany: our reading, not settled" },
-            { feature: "Geographic scope", them: "France. Not under Germany's TDDDG §25", us: "All EU markets (Germany: our reading, not settled)" },
+            { feature: "Runs without a consent banner", them: "Yes in France · consent-exempt configuration (CNIL criteria)", us: "Depends on your authority and on what you measure · self-assessments published per regulator · Germany: open question" },
+            { feature: "Geographic scope", them: "France. Not under Germany's TDDDG §25", us: "Assessed per authority · revenue attribution assessed separately" },
             { feature: "UTM / campaign parameters in exempt mode", them: "Stripped", us: "Retained · full channel attribution" },
-            { feature: "eCommerce tracking in exempt mode", them: "Recommended off · order IDs anonymised if kept", us: "Full revenue measurement" },
+            { feature: "eCommerce tracking in exempt mode", them: "Recommended off · order IDs anonymised if kept", us: "Revenue measurement included" },
             { feature: "Visit-level reports & raw export", them: "Disabled in exempt mode", us: "Aggregate by design · BigQuery export included" },
           ]},
           { category: "Data capture", block: "technical", rows: [
             { feature: "Default mode", them: "Cookies on · no banner only under a consent-exempt configuration (CNIL criteria); banner required in Germany", us: "Cookieless · nothing written to the device · session identifier rotates daily" },
             { feature: "Cookieless mode available", them: "Yes — config_id recognises a visitor for ~30 min (24h max) by design", us: "Full functionality, always cookieless" },
             { feature: "ePrivacy Art. 5(3) exposure", them: "config_id derives from device and network characteristics · EDPB 2/2023 covers non-cookie techniques", us: "No storage on the device · standard browser characteristics are read to compute a daily-rotating session hash; whether that read is exempt under 5(3) is assessed per country" },
-            { feature: "EU traffic captured (typical)", them: "~60% running a consent banner (default setup)", us: "Not reduced by consent" },
             { feature: "Report archiving at scale", them: "No sampling — but cron-driven archiving bottlenecks on self-host", us: "No archiving step · unsampled" },
           ]},
           { category: "Compliance", block: "technical", rows: [
-            { feature: "GDPR posture", them: "Compliant by configuration · must be maintained and evidenced", us: "Designed for GDPR (self-assessed) · no configuration to audit" },
+            { feature: "GDPR posture", them: "Compliant by configuration · must be maintained and evidenced", us: "Designed with GDPR in mind (self-assessed, not certified) · one fixed configuration" },
             { feature: "Data residency (Cloud)", them: "EU options · paid plans", us: "EU-only · Dublin · all plans" },
             { feature: "EU–US transfers", them: "Cloud stored in Frankfurt (Matomo, checked Nov 2026)", us: "Analytics data stays in the EU (Dublin)" },
           ]},
@@ -687,7 +685,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Modern stack", block: "reporting", rows: [
             { feature: "Native MCP / AI agents", them: "Plugin (Cloud + On-Premise, since 2026)", us: "Native · no plugin · all plans" },
-            { feature: "What the agent can read", them: "Post-consent subset, or exempt data with UTMs stripped", us: "Events without consent gaps · campaigns intact" },
+            { feature: "What the agent can read", them: "Post-consent subset, or exempt data with UTMs stripped", us: "Unsampled events · campaigns intact" },
             { feature: "BigQuery / warehouse export", them: "Data Warehouse Connector · additional cost per tier", us: "Native · all plans · full resolution" },
             { feature: "Real-time latency", them: "Live visitor log is real-time · reports wait on cron archiving", us: "< 2 minutes · default" },
             { feature: "Ask-your-data AI assistant", them: "MCP plugin or premium add-on", us: "LENS AI on all plans (BYOK) · managed Private AI from Scale" },
@@ -711,16 +709,16 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
         ],
         faqs: [
-          { q: "Doesn't Matomo have a CNIL exemption? Why would I need Sealmetrics?", a: "It does, and it deserves to be taken seriously — the CNIL republished its audience-measurement criteria in July 2025 with a self-assessment tool, and Matomo publishes a configuration guide for it. Both Cloud and On-Premise can qualify, with cookies still on. Two things decide whether it solves your problem. Scope: the criteria are French. Germany's TDDDG §25 does not recognise them, and most EU markets run no equivalent named-solution list, so a multi-market eCommerce is still showing a banner outside France. Cost: the exempt configuration strips UTM and campaign parameters, cuts referrers to the domain, disables visit-level reports and APIs, turns off cross-domain tracking, and recommends disabling eCommerce tracking. If you run paid media, that removes the attribution you bought analytics for. Sealmetrics writes nothing to the visitor's device and is built to the audience-measurement exemption by design — own-site statistics only, no cross-site tracking, a session identifier that rotates daily — without stripping campaigns, channels or revenue." },
-          { q: "Isn't Matomo's cookieless mode equivalent to Sealmetrics?", a: "Not really. Without cookies Matomo falls back to config_id, a short-lived environment hash — a window of roughly 30 minutes, 24 hours at most — deliberately built not to recognise returning visitors. Pageviews, events, downloads, outlinks and site search survive intact; returning-visitor counts, visit frequency, multi-session campaign attribution and cohorts degrade. Sealmetrics is cookieless across the entire product with no toggle and no feature loss. Configuration also differs: Matomo without a banner depends on holding a consent-exempt configuration — permitted under the CNIL criteria in France, not under Germany's TDDDG §25 — while in Sealmetrics that configuration is fixed: it writes nothing to the visitor's device, and its session identifier is re-keyed with a salt that rotates daily, so it cannot be linked across days or across sites." },
+          { q: "Doesn't Matomo have a CNIL exemption? Why would I need Sealmetrics?", a: "It does, and it deserves to be taken seriously — the CNIL republished its audience-measurement criteria in July 2025 with a self-assessment tool, and Matomo publishes a configuration guide for it. Both Cloud and On-Premise can qualify, with cookies still on. Two things decide whether it solves your problem. Scope: the criteria are French. Germany's TDDDG §25 does not recognise them, and most EU markets run no equivalent named-solution list, so a multi-market eCommerce is still showing a banner outside France. Cost: the exempt configuration strips UTM and campaign parameters, cuts referrers to the domain, disables visit-level reports and APIs, turns off cross-domain tracking, and recommends disabling eCommerce tracking. If you run paid media, that removes the attribution you bought analytics for. Sealmetrics writes nothing to the visitor's device and was designed around the audience-measurement conditions — own-site statistics only, no cross-site tracking, a session identifier that rotates daily — without stripping campaigns, channels or revenue. That does not settle the question for it either: whether consent is required depends on your authority and on what you measure, and revenue attribution is a separate purpose to assess (see /gdpr-analytics)." },
+          { q: "Isn't Matomo's cookieless mode equivalent to Sealmetrics?", a: "Not really. Without cookies Matomo falls back to config_id, a short-lived environment hash — a window of roughly 30 minutes, 24 hours at most — deliberately built not to recognise returning visitors. Pageviews, events, downloads, outlinks and site search survive intact; returning-visitor counts, visit frequency, multi-session campaign attribution and cohorts degrade. Sealmetrics is cookieless across the entire product with no toggle and no feature loss. Configuration also differs: Matomo without a banner depends on holding a consent-exempt configuration — permitted under the CNIL criteria in France, not under Germany's TDDDG §25 — while Sealmetrics has one fixed configuration: it writes nothing to the visitor's device, and its session identifier is re-keyed with a salt that rotates daily, so it cannot be linked across days or across sites." },
           { q: "Self-hosted Matomo is free. Sealmetrics costs €499/mo. Why pay?", a: "Self-hosting is free on the licence. It is not free in operations: you need a server, security patches, backups, plugin maintenance, upgrade cycles and someone responsible when archiving breaks at 3 AM. For a serious eCommerce, that's typically 0.2–0.5 FTE — €15K–€40K/yr in real cost. Sealmetrics replaces all of that for €6K/yr, with cookieless data and a modern stack on top. If you would rather compare like for like, use Matomo Cloud: $23 / ~€29 a month covers 50,000 hits, and above 10 million hits a month it is quote-based, so at eCommerce volume you are negotiating a price rather than reading one." },
-          { q: "How does Matomo compare to Piwik PRO?", a: "Piwik PRO is a commercial fork of Matomo, with enterprise features and EU hosting layered on top. Both share the cookie-based architecture origin, and both offer a consentless configuration that trades data for compliance. Piwik PRO sells Business from €35/mo and quotes Enterprise privately, and is retiring its free Core plan on 31 March 2026; Matomo Cloud publishes its tiers. Sealmetrics differs from both at the architecture level: not a privacy-friendly configuration of cookie tracking, but cookieless capture by design — nothing to configure and nothing to keep configured." },
-          { q: "What about Matomo's ecosystem and open-source model?", a: "Both are real, and for some teams they decide the choice: source code you can audit, a database you own with direct SQL access, and a suite that includes Tag Manager, heatmaps, session recording and A/B testing. Sealmetrics does none of those things and is not trying to — it is analytics only, aggregate by design, with no session recording and no individual-level data. Where the two genuinely diverge is the paid-media case: if consent rejection or the exempt configuration is costing you campaign-level attribution on a €10M+ eCommerce, no amount of ecosystem replaces the missing data." },
+          { q: "How does Matomo compare to Piwik PRO?", a: "Piwik PRO is a commercial fork of Matomo, with enterprise features and EU hosting layered on top. Both share the cookie-based architecture origin, and both offer a consent-exempt configuration that trades data for compliance. Piwik PRO sells Business from €35/mo and quotes Enterprise privately, and is retiring its free Core plan on 31 March 2026; Matomo Cloud publishes its tiers. Sealmetrics differs from both at the architecture level: not a privacy-friendly configuration of cookie tracking, but cookieless capture by design — nothing to configure and nothing to keep configured." },
+          { q: "What about Matomo's ecosystem and open-source model?", a: "Both are real, and for some teams they decide the choice: source code you can audit, a database you own with direct SQL access, and a suite that includes Tag Manager, heatmaps, session recording and A/B testing. Sealmetrics does none of those things and is not trying to — it is analytics only, aggregate by design, with no session recording and no individual-level data. Where the two genuinely diverge is the paid-media case: if the exempt configuration is costing you campaign-level attribution on a large eCommerce, no amount of ecosystem replaces the missing campaign data." },
           { q: "What happens to this comparison if the EU Digital Omnibus passes?", a: "It narrows the gap, and it is worth saying so plainly. The Commission's proposal of 19 November 2025 (COM(2025) 837) would move cookie rules into the GDPR through a new Article 88a and exempt first-party, aggregated audience measurement for the controller's own use from consent. Adopted broadly as drafted — ordinary legislative procedure, realistically 2027–2028, substantive amendments likely — a Matomo in exempt configuration would qualify across the EU rather than only in France. What does not change: that configuration still strips your campaign parameters and visit-level data, it still costs you returning-visitor recognition and multi-session attribution, a first-party endpoint still survives ad blockers that a third-party script does not, and you still run the servers. Our position has never depended on the banner alone." },
-          { q: "Can I migrate gradually from Matomo?", a: "Yes. Run both in parallel 30 days. If your Matomo runs a consent banner, compare traffic counts first — the gap is your consent rejection rate, and Sealmetrics typically captures 30–70% more EU traffic. If it runs the consent-exempt configuration, traffic counts will be much closer, so compare campaign and channel attribution instead, because that is where the exempt configuration is blank. Then compare revenue alignment against your backend. Most teams decide within the first 14 days." },
+          { q: "Can I migrate gradually from Matomo?", a: "Yes. Run both in parallel 30 days. If your Matomo runs a consent banner, compare both tools' traffic counts against a source neither controls, such as your backend orders. If it runs the consent-exempt configuration, compare campaign and channel attribution instead, because that is where the exempt configuration is blank. Then compare revenue alignment against your backend. Most teams decide within the first 14 days." },
         ],
         ctaTitle: <>Cookieless by design. <em className="italic-accent">No devops required.</em></>,
-        ctaLede: "30 minutes with the founder. We run your site through Sealmetrics and Matomo simultaneously — you see the traffic a Matomo consent banner still loses, what the exempt configuration costs you in campaign attribution, and what your real-data dashboards look like.",
+        ctaLede: "30 minutes with the founder. We run your site through Sealmetrics and Matomo simultaneously — you see what the exempt configuration costs you in campaign attribution and how both tools' numbers compare on your own traffic.",
       },
       es: {
         competitor: "Matomo",
@@ -729,7 +727,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "Matomo es open-source, amigable con UE, y puede funcionar sin banner en Francia bajo los criterios de la CNIL. Lee lo que cuesta esa configuración: parámetros UTM y de campaña eliminados, eCommerce recomendado off, informes a nivel de visita deshabilitados. Y no viaja a Alemania.",
         eyebrow: "vs Matomo",
         h1: <>Open-source está bien. <em>La exención te cuesta los UTMs.</em></>,
-        lede: "Matomo (Cloud o self-hosted) es la analítica open-source más creíble de Europa y, a diferencia de la mayoría de herramientas privacy, puede quitar el banner en Francia bajo los criterios de exención de la CNIL. La configuración que se la gana elimina los parámetros de campaña, deshabilita el reporting a nivel de visita y recomienda apagar el tracking de eCommerce — y el §25 de la TDDDG alemana no la reconoce. Sealmetrics mantiene campañas e ingresos intactos en todos los mercados UE — desde €499/mes, sin devops.",
+        lede: "Matomo (Cloud o self-hosted) es la analítica open-source más creíble de Europa y, a diferencia de la mayoría de herramientas privacy, puede quitar el banner en Francia bajo los criterios de exención de la CNIL. La configuración que se la gana elimina los parámetros de campaña, deshabilita el reporting a nivel de visita y recomienda apagar el tracking de eCommerce — y el §25 de la TDDDG alemana no la reconoce. Sealmetrics es cookieless por defecto y conserva el reporting de campañas e ingresos — desde €499/mes, sin devops.",
         tldr: {
           answer: (
             <>
@@ -762,7 +760,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           bullets: [
             <>Cookies por defecto; sin banner solo bajo una configuración de exención que elimina UTMs y dato a nivel de visita.</>,
             <>La exención es nacional: criterios CNIL en Francia, no el §25 de la TDDDG alemana.</>,
-            <>Sealmetrics: sin cookies en todo el producto, campañas intactas en todas partes, cero operaciones.</>,
+            <>Sealmetrics: sin cookies en todo el producto, reporting de campañas conservado, cero operaciones.</>,
           ],
         },
         caseStudy: {
@@ -782,21 +780,20 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         ],
         comparison: [
           { category: "Consentimiento y exención", block: "technical", rows: [
-            { feature: "Funciona sin banner de consentimiento", them: "Sí en Francia · configuración de exención (criterios CNIL)", us: "Sí · todos los mercados · sin configurar nada" },
-            { feature: "Alcance geográfico", them: "Francia. No bajo el §25 de la TDDDG alemana", us: "Todos los mercados UE (Alemania: nuestra lectura, no resuelta)" },
+            { feature: "Funciona sin banner de consentimiento", them: "Sí en Francia · configuración de exención (criterios CNIL)", us: "Depende de tu autoridad y de lo que midas · autoevaluaciones publicadas por autoridad · Alemania: pregunta abierta" },
+            { feature: "Alcance geográfico", them: "Francia. No bajo el §25 de la TDDDG alemana", us: "Se evalúa por autoridad · la atribución de ingresos, por separado" },
             { feature: "Parámetros UTM / campaña en modo exento", them: "Eliminados", us: "Conservados · atribución de canal completa" },
-            { feature: "Tracking de eCommerce en modo exento", them: "Recomendado off · order IDs anonimizados si se mantiene", us: "Medición de ingresos completa" },
+            { feature: "Tracking de eCommerce en modo exento", them: "Recomendado off · order IDs anonimizados si se mantiene", us: "Medición de ingresos incluida" },
             { feature: "Informes a nivel de visita y export crudo", them: "Deshabilitados en modo exento", us: "Agregado por diseño · export BigQuery incluido" },
           ]},
           { category: "Captura de datos", block: "technical", rows: [
             { feature: "Modo por defecto", them: "Cookies on · sin banner solo bajo configuración de exención (criterios CNIL); banner requerido en Alemania", us: "Sin cookies · no escribe nada en el dispositivo · identificador de sesión que rota cada día" },
             { feature: "Modo cookieless disponible", them: "Sí — config_id reconoce al visitante ~30 min (24h máx) por diseño", us: "Funcionalidad completa, siempre sin cookies" },
             { feature: "Exposición al art. 5(3) de ePrivacy", them: "config_id deriva de características del dispositivo y la red · EDPB 2/2023 cubre técnicas sin cookie", us: "Sin almacenamiento en el dispositivo · se leen características estándar del navegador para calcular un hash de sesión que rota cada día; si esa lectura está exenta bajo el 5(3) se evalúa por país" },
-            { feature: "Tráfico UE capturado (típico)", them: "~60% con banner de consentimiento (configuración por defecto)", us: "Sin pérdida por consentimiento" },
             { feature: "Archivado de informes a escala", them: "Sin muestreo — pero el archivado por cron hace cuello de botella en self-host", us: "Sin paso de archivado · sin muestreo" },
           ]},
           { category: "Compliance", block: "technical", rows: [
-            { feature: "Postura RGPD", them: "Cumplimiento por configuración · hay que mantenerlo y demostrarlo", us: "Diseñada para el RGPD (autoevaluación) · sin configuración que auditar" },
+            { feature: "Postura RGPD", them: "Cumplimiento por configuración · hay que mantenerlo y demostrarlo", us: "Diseñada para cumplir el RGPD (autoevaluado, no certificado) · una sola configuración fija" },
             { feature: "Residencia (Cloud)", them: "Opciones UE · planes de pago", us: "Solo UE · Dublín · todos los planes" },
             { feature: "Transferencias UE–EE. UU.", them: "Cloud alojado en Fráncfort (Matomo, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE (Dublín)" },
           ]},
@@ -808,7 +805,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Stack moderno", block: "reporting", rows: [
             { feature: "MCP / agentes IA nativos", them: "Plugin (Cloud + On-Premise, desde 2026)", us: "Nativo · sin plugin · todos los planes" },
-            { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento, o dato exento sin UTMs", us: "Eventos sin huecos de consentimiento · campañas intactas" },
+            { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento, o dato exento sin UTMs", us: "Eventos sin muestreo · campañas intactas" },
             { feature: "Export BigQuery / warehouse", them: "Data Warehouse Connector · coste adicional por tier", us: "Nativo · todos los planes · resolución completa" },
             { feature: "Latencia tiempo real", them: "El log de visitas es en tiempo real · los informes esperan al archivado por cron", us: "< 2 minutos · por defecto" },
             { feature: "Asistente IA sobre tus datos", them: "Plugin MCP o add-on premium", us: "LENS AI en todos los planes (BYOK) · Private AI gestionada desde Scale" },
@@ -832,26 +829,26 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
         ],
         faqs: [
-          { q: "¿Matomo no tiene exención de la CNIL? ¿Para qué necesito Sealmetrics?", a: "La tiene, y merece tomarse en serio: la CNIL republicó sus criterios de medición de audiencia en julio de 2025 con una herramienta de autoevaluación, y Matomo publica su guía de configuración para ella. Cloud y On-Premise pueden calificar, con las cookies aún activas. Dos cosas deciden si eso resuelve tu problema. Alcance: los criterios son franceses. El §25 de la TDDDG alemana no los reconoce, y la mayoría de mercados UE no tiene una lista equivalente de soluciones nominadas, así que un eCommerce multimercado sigue enseñando banner fuera de Francia. Coste: la configuración exenta elimina los parámetros UTM y de campaña, reduce el referrer al dominio, deshabilita informes y APIs a nivel de visita, apaga el cross-domain y recomienda desactivar el tracking de eCommerce. Si inviertes en paid media, eso te quita la atribución por la que compraste la analítica. Sealmetrics no escribe nada en el dispositivo del visitante y está construido por diseño para la exención de medición de audiencia — solo estadísticas de la propia web, sin seguimiento entre webs, con un identificador de sesión que rota cada día — sin recortar campañas, canales ni ingresos." },
-          { q: "¿No es el modo cookieless de Matomo equivalente a Sealmetrics?", a: "No del todo. Sin cookies, Matomo cae a config_id, un hash de entorno efímero — una ventana de unos 30 minutos, 24 horas como máximo — diseñado deliberadamente para no reconocer visitantes recurrentes. Páginas vistas, eventos, descargas, outlinks y búsqueda interna sobreviven intactos; se degradan los visitantes recurrentes, la frecuencia de visita, la atribución de campaña multi-sesión y las cohortes. Sealmetrics es cookieless en todo el producto, sin toggle y sin pérdida de funcionalidad. La configuración también difiere: Matomo sin banner depende de sostener una configuración de exención — permitida por los criterios de la CNIL en Francia, no por el §25 de la TDDDG alemana — mientras que en Sealmetrics esa configuración es fija: no escribe nada en el dispositivo del visitante y su identificador de sesión se recalcula con una sal que rota cada día, así que no se puede enlazar entre días ni entre webs." },
+          { q: "¿Matomo no tiene exención de la CNIL? ¿Para qué necesito Sealmetrics?", a: "La tiene, y merece tomarse en serio: la CNIL republicó sus criterios de medición de audiencia en julio de 2025 con una herramienta de autoevaluación, y Matomo publica su guía de configuración para ella. Cloud y On-Premise pueden calificar, con las cookies aún activas. Dos cosas deciden si eso resuelve tu problema. Alcance: los criterios son franceses. El §25 de la TDDDG alemana no los reconoce, y la mayoría de mercados UE no tiene una lista equivalente de soluciones nominadas, así que un eCommerce multimercado sigue enseñando banner fuera de Francia. Coste: la configuración exenta elimina los parámetros UTM y de campaña, reduce el referrer al dominio, deshabilita informes y APIs a nivel de visita, apaga el cross-domain y recomienda desactivar el tracking de eCommerce. Si inviertes en paid media, eso te quita la atribución por la que compraste la analítica. Sealmetrics no escribe nada en el dispositivo del visitante y se diseñó en torno a las condiciones de la medición de audiencia — solo estadísticas de la propia web, sin seguimiento entre webs, con un identificador de sesión que rota cada día — sin recortar campañas, canales ni ingresos. Eso tampoco resuelve la cuestión para Sealmetrics: si hace falta consentimiento depende de tu autoridad y de lo que midas, y la atribución de ingresos es otra finalidad que se evalúa por separado (ver /es/gdpr-analytics)." },
+          { q: "¿No es el modo cookieless de Matomo equivalente a Sealmetrics?", a: "No del todo. Sin cookies, Matomo cae a config_id, un hash de entorno efímero — una ventana de unos 30 minutos, 24 horas como máximo — diseñado deliberadamente para no reconocer visitantes recurrentes. Páginas vistas, eventos, descargas, outlinks y búsqueda interna sobreviven intactos; se degradan los visitantes recurrentes, la frecuencia de visita, la atribución de campaña multi-sesión y las cohortes. Sealmetrics es cookieless en todo el producto, sin toggle y sin pérdida de funcionalidad. La configuración también difiere: Matomo sin banner depende de sostener una configuración de exención — permitida por los criterios de la CNIL en Francia, no por el §25 de la TDDDG alemana — mientras que Sealmetrics tiene una única configuración fija: no escribe nada en el dispositivo del visitante y su identificador de sesión se recalcula con una sal que rota cada día, así que no se puede enlazar entre días ni entre webs." },
           { q: "Matomo self-hosted es gratis. Sealmetrics cuesta €499/mes. ¿Por qué pagar?", a: "Self-hosting es gratis en licencia. No es gratis en operación: necesitas servidor, parches de seguridad, backups, mantenimiento de plugins, ciclos de upgrade y alguien responsable cuando el archivado se rompe a las 3 AM. Para un eCommerce serio, suele ser 0,2–0,5 FTE — 15K€–40K€/año de coste real. Sealmetrics reemplaza todo eso por 6K€/año, con dato cookieless y stack moderno encima. Y si prefieres comparar peras con peras, mira Matomo Cloud: $23 / ~29€ al mes cubren 50.000 hits, y por encima de 10 millones de hits al mes pasa a presupuesto, así que a volumen de eCommerce estás negociando un precio, no leyéndolo." },
-          { q: "¿Cómo se compara Matomo con Piwik PRO?", a: "Piwik PRO es un fork comercial de Matomo, con features enterprise y hosting UE encima. Ambos comparten el origen de arquitectura basada en cookies y ambos ofrecen una configuración sin consentimiento que cambia dato por compliance. Piwik PRO vende Business desde 35€/mes y cotiza Enterprise en privado, y retira su plan Core gratuito el 31 de marzo de 2026; Matomo Cloud publica sus tiers. Sealmetrics se diferencia de ambos en arquitectura: no es una configuración privacy-friendly sobre tracking con cookies, sino captura sin cookies por diseño — sin nada que configurar y sin nada que mantener configurado." },
-          { q: "¿Y el ecosistema de Matomo y su modelo open-source?", a: "Ambos son reales y para algunos equipos deciden la elección: código que puedes auditar, una base de datos que es tuya con acceso SQL directo, y una suite que incluye Tag Manager, mapas de calor, grabación de sesión y tests A/B. Sealmetrics no hace nada de eso ni pretende hacerlo — es solo analítica, agregada por diseño, sin grabación de sesión y sin dato a nivel individual. Donde los dos divergen de verdad es en el caso de paid media: si el rechazo de consentimiento o la configuración exenta te está costando la atribución a nivel de campaña en un eCommerce de 10M€+, ningún ecosistema sustituye al dato que falta." },
+          { q: "¿Cómo se compara Matomo con Piwik PRO?", a: "Piwik PRO es un fork comercial de Matomo, con features enterprise y hosting UE encima. Ambos comparten el origen de arquitectura basada en cookies y ambos ofrecen una configuración de exención que cambia dato por compliance. Piwik PRO vende Business desde 35€/mes y cotiza Enterprise en privado, y retira su plan Core gratuito el 31 de marzo de 2026; Matomo Cloud publica sus tiers. Sealmetrics se diferencia de ambos en arquitectura: no es una configuración privacy-friendly sobre tracking con cookies, sino captura sin cookies por diseño — sin nada que configurar y sin nada que mantener configurado." },
+          { q: "¿Y el ecosistema de Matomo y su modelo open-source?", a: "Ambos son reales y para algunos equipos deciden la elección: código que puedes auditar, una base de datos que es tuya con acceso SQL directo, y una suite que incluye Tag Manager, mapas de calor, grabación de sesión y tests A/B. Sealmetrics no hace nada de eso ni pretende hacerlo — es solo analítica, agregada por diseño, sin grabación de sesión y sin dato a nivel individual. Donde los dos divergen de verdad es en el caso de paid media: si la configuración exenta te está costando la atribución a nivel de campaña en un eCommerce grande, ningún ecosistema sustituye al dato de campaña que falta." },
           { q: "¿Qué pasa con esta comparativa si sale adelante el Digital Omnibus europeo?", a: "Estrecha la diferencia, y conviene decirlo sin rodeos. La propuesta de la Comisión de 19 de noviembre de 2025 (COM(2025) 837) trasladaría las reglas de cookies al RGPD mediante un nuevo artículo 88a y eximiría de consentimiento la medición de audiencia agregada, first-party y de uso propio del responsable. Si se adopta en algo parecido a su forma actual — procedimiento legislativo ordinario, realistamente 2027–2028, con enmiendas sustantivas probables — un Matomo en configuración de exención encajaría en toda la UE y no solo en Francia. Lo que no cambia: esa configuración te sigue eliminando los parámetros de campaña y el dato a nivel de visita, te sigue costando el reconocimiento de visitante recurrente y la atribución multi-sesión, un endpoint first-party sigue sobreviviendo a bloqueadores que tumban un script de tercera parte, y los servidores los sigues llevando tú. Nuestra posición nunca ha dependido solo del banner." },
-          { q: "¿Puedo migrar gradualmente desde Matomo?", a: "Sí. Corre ambos en paralelo 30 días. Si tu Matomo lleva banner de consentimiento, compara primero los conteos de tráfico — la diferencia es tu tasa de rechazo, y Sealmetrics típicamente captura 30–70% más tráfico UE. Si va en la configuración de exención, los conteos estarán mucho más cerca, así que compara atribución de campaña y canal, porque ahí es donde la configuración exenta está en blanco. Después compara la alineación de ingresos con tu backend. La mayoría de equipos decide en los primeros 14 días." },
+          { q: "¿Puedo migrar gradualmente desde Matomo?", a: "Sí. Corre ambos en paralelo 30 días. Si tu Matomo lleva banner de consentimiento, compara los conteos de tráfico de ambas herramientas con una fuente que no controle ninguna, como los pedidos de tu backend. Si va en la configuración de exención, compara atribución de campaña y canal, porque ahí es donde la configuración exenta está en blanco. Después compara la alineación de ingresos con tu backend. La mayoría de equipos decide en los primeros 14 días." },
         ],
         ctaTitle: <>Cookieless por diseño. <em className="italic-accent">Sin devops.</em></>,
-        ctaLede: "30 min con el founder. Pasamos tu sitio por Sealmetrics y Matomo a la vez — ves el tráfico que un banner de Matomo sigue perdiendo, lo que te cuesta en atribución de campaña la configuración de exención, y cómo se ven tus dashboards con datos reales.",
+        ctaLede: "30 min con el founder. Pasamos tu sitio por Sealmetrics y Matomo a la vez — ves lo que te cuesta en atribución de campaña la configuración de exención y cómo se comparan los números de las dos herramientas sobre tu propio tráfico.",
       },
     },
     "google-analytics": {
       en: {
         competitor: "Google Analytics",
         techReportHref: "/docs/guides/tracker-performance-report/",
-        hook: "Google Analytics remains the default, but the default does not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn't accept cookies. The honest alternative isn't 'another free tool' — it's complete data at enterprise reliability.",
+        hook: "Google Analytics remains the default, but the default does not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn't accept cookies. The honest alternative isn't 'another free tool' — it's unsampled, unmodelled data at enterprise reliability.",
         eyebrow: "Google Analytics alternatives",
         h1: <>Looking for a <em>GA alternative</em> that doesn't commoditize your data?</>,
-        lede: "Most alternatives are cheaper or simpler GA clones. Sealmetrics is a different category: complete data, EU-hosted, zero consent scope, enterprise reliability. The serious replacement for teams past the hobbyist tier.",
+        lede: "Most alternatives are cheaper or simpler GA clones. Sealmetrics is a different category: cookieless, unsampled, EU-hosted, enterprise reliability. The serious replacement for teams past the hobbyist tier.",
         tldr: {
           answer: (
             <>
@@ -863,16 +860,16 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               cookie-light tracking that still misses the visitors who
               reject consent — in our experience with clients,{" "}
               <strong>between 40% and 60% of traffic doesn&apos;t accept cookies</strong>{" "}
-              — with ad blockers taking more. The serious alternative for an eCommerce
-              over €10M revenue is a different category — consent-independent
-              capture, EU-hosted, zero consent scope, last-click
-              attribution on data without consent gaps.
+              — with ad blockers taking more. The serious alternative for a
+              large eCommerce is a different category — cookieless capture,
+              visitor data hosted in the EU, unsampled reports and last-click
+              attribution reconciled with real orders.
             </>
           ),
           bullets: [
             <>Plausible, Fathom, Umami: lightweight; fine for blogs and content sites.</>,
             <>Matomo, Piwik PRO: open-source / EU-hosted; cookie-based architecture, same gap.</>,
-            <>Sealmetrics: consent-independent EU data capture, enterprise reliability, modern AI-native stack.</>,
+            <>Sealmetrics: cookieless capture with visitor data in the EU, enterprise reliability, modern AI-native stack.</>,
           ],
         },
         caseStudy: {
@@ -891,19 +888,19 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { n: "14 mo", label: "Max data retention", detail: "Free GA4 caps at 14 months. 50 months is a GA360 feature." },
         ],
         comparison: [
-          { category: "Data completeness", block: "technical", rows: [
+          { category: "Data capture", block: "technical", rows: [
             { feature: "Cookie-free capture", them: "Consent Mode v2 (modelled)", us: "Native · no modelling" },
             { feature: "Ad blocker resilience", them: "Blocked (third-party script)", us: "First-party option · passed 5/5 blockers in our test" },
             { feature: "Sampling at scale", them: "Yes", us: "Never" },
           ]},
           { category: "Compliance", block: "technical", rows: [
-            { feature: "GDPR posture", them: "Consent banner required", us: "Designed for GDPR" },
+            { feature: "GDPR posture", them: "Consent banner required", us: "Designed with GDPR in mind (self-assessed, not certified)" },
             { feature: "EU–US transfers", them: "Yes · SCCs + EU-US DPF (Google, checked Nov 2026)", us: "Analytics data stays in the EU (Dublin)" },
             { feature: "Data residency", them: "US", us: "EU · Dublin" },
           ]},
           { category: "Modern stack", block: "reporting", rows: [
             { feature: "MCP for AI agents", them: "Official server · experimental, read-only", us: "Native · managed · read-only" },
-            { feature: "What the agent can read", them: "Post-consent subset, modelled where consent is missing", us: "Events without consent gaps" },
+            { feature: "What the agent can read", them: "Post-consent subset, modelled where consent is missing", us: "Unsampled, unmodelled events" },
             { feature: "BigQuery export", them: "Yes · daily export cap on the free tier", us: "Full resolution · all plans" },
             { feature: "Report latency", them: "Realtime report is core · standard reports lag 24–48 h", us: "< 2 minutes" },
           ]},
@@ -920,7 +917,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Human support", them: "Community forums on the free tier", us: "Email from Growth · chat and priority from Scale · account manager on Enterprise" },
           ]},
           { category: "Reporting parity", block: "reporting", rows: [
-            { feature: "Standard reports", them: "Reports + Explorations · 24–48 h processing lag", us: "Decision-ready defaults · real-time" },
+            { feature: "Standard reports", them: "Reports + Explorations · 24–48 h processing lag", us: "Decision-ready defaults · data typically within 2 min" },
             { feature: "Custom analysis", them: "Explorations · sampled at scale", us: "Segments + property breakdowns · unsampled" },
             { feature: "Audiences & remarketing", them: "Yes · its real strength", us: "Not a remarketing tool — no personal identifiers by design" },
           ]},
@@ -931,16 +928,16 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { q: "Do I need to migrate existing GA history?", a: "No. Sealmetrics runs from day one on new data. Most teams keep GA running alongside for historical reference and Google Ads integration, and use Sealmetrics for present + future decisions." },
           { q: "Can I use Data Studio with Sealmetrics?", a: "Yes. Full BigQuery export means Data Studio, Power BI, Tableau — any BI tool connects natively. No ETL, no sampling limits." },
         ],
-        ctaTitle: <>Stop deciding with <em className="italic-accent">40% of your data.</em></>,
-        ctaLede: "30-minute walkthrough. We'll show you what your current GA is missing, live on your own traffic. No slides, no abstract numbers — your real data.",
+        ctaTitle: <>Stop deciding on <em className="italic-accent">a consenting sample.</em></>,
+        ctaLede: "30-minute walkthrough. We'll put your current GA numbers next to Sealmetrics, live on your own traffic. No slides, no abstract numbers — your real data.",
       },
       es: {
         competitor: "Google Analytics",
         techReportHref: "/docs/guides/tracker-performance-report/",
-        hook: "Google Analytics sigue siendo el default, pero el default no ve a quien rechaza el consentimiento: en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies. La alternativa honesta no es 'otra herramienta gratis' — es dato completo con fiabilidad enterprise.",
+        hook: "Google Analytics sigue siendo el default, pero el default no ve a quien rechaza el consentimiento: en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies. La alternativa honesta no es 'otra herramienta gratis' — es dato sin muestreo ni modelado con fiabilidad enterprise.",
         eyebrow: "Alternativas a Google Analytics",
         h1: <>¿Buscando una <em>alternativa a GA</em> que no commoditice tus datos?</>,
-        lede: "La mayoría de alternativas son clones más baratos o simples de GA. Sealmetrics es otra categoría: dato completo, alojado en UE, cero scope de consentimiento, fiabilidad enterprise. El reemplazo serio para equipos que pasan el tier hobbyist.",
+        lede: "La mayoría de alternativas son clones más baratos o simples de GA. Sealmetrics es otra categoría: sin cookies, sin muestreo, alojado en UE, fiabilidad enterprise. El reemplazo serio para equipos que pasan el tier hobbyist.",
         tldr: {
           answer: (
             <>
@@ -954,16 +951,16 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               experiencia con clientes,{" "}
               <strong>entre el 40% y el 60% del tráfico no acepta cookies</strong>{" "}
               —, y los ad-blockers restan más. La alternativa
-              seria para un eCommerce con más de 10M€ de ingresos es
-              otra categoría — captura sin pérdida por consentimiento, alojada en UE, cero
-              scope de consentimiento, atribución last-click sobre
-              datos sin huecos de consentimiento.
+              seria para un eCommerce grande es otra categoría — captura
+              sin cookies, dato de visitantes alojado en la UE, informes sin
+              muestreo y atribución last-click conciliada con los pedidos
+              reales.
             </>
           ),
           bullets: [
             <>Plausible, Fathom, Umami: ligeros; bien para blogs y sites de contenido.</>,
             <>Matomo, Piwik PRO: open-source / alojados en UE; arquitectura con cookies, mismo gap.</>,
-            <>Sealmetrics: captura UE sin pérdida por consentimiento, fiabilidad enterprise, stack moderno AI-native.</>,
+            <>Sealmetrics: captura sin cookies con el dato de visitantes en la UE, fiabilidad enterprise, stack moderno AI-native.</>,
           ],
         },
         caseStudy: {
@@ -982,19 +979,19 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { n: "14 meses", label: "Retención máxima", detail: "GA4 gratuito topa en 14 meses. Los 50 meses son una feature de GA360." },
         ],
         comparison: [
-          { category: "Completitud de datos", block: "technical", rows: [
+          { category: "Captura de datos", block: "technical", rows: [
             { feature: "Captura sin cookies", them: "Consent Mode v2 (modelado)", us: "Nativo · sin modelado" },
             { feature: "Resistencia a ad blockers", them: "Bloqueado (script third-party)", us: "Opción first-party · superó 5/5 bloqueadores en nuestro test" },
             { feature: "Muestreo a escala", them: "Sí", us: "Nunca" },
           ]},
           { category: "Compliance", block: "technical", rows: [
-            { feature: "Postura RGPD", them: "Banner de consentimiento requerido", us: "Diseñada para cumplir el RGPD · ningún dato que identifique a nadie" },
+            { feature: "Postura RGPD", them: "Banner de consentimiento requerido", us: "Diseñada para cumplir el RGPD (autoevaluado, no certificado) · sin identificador persistente" },
             { feature: "Transferencias UE–EE. UU.", them: "Sí · CCT + EU-US DPF (Google, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE (Dublín)" },
             { feature: "Residencia de datos", them: "US", us: "UE · Dublín" },
           ]},
           { category: "Stack moderno", block: "reporting", rows: [
             { feature: "MCP para agentes IA", them: "Servidor oficial · experimental, solo lectura", us: "Nativo · gestionado · solo lectura" },
-            { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento, modelado donde falta consentimiento", us: "Eventos sin huecos de consentimiento" },
+            { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento, modelado donde falta consentimiento", us: "Eventos sin muestreo ni modelado" },
             { feature: "Export BigQuery", them: "Sí · tope diario de export en el tier gratuito", us: "Resolución completa · todos los planes" },
             { feature: "Latencia de informes", them: "El informe Realtime es core · los estándar tardan 24–48 h", us: "< 2 minutos" },
           ]},
@@ -1011,7 +1008,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Soporte humano", them: "Foros de comunidad en el tier gratuito", us: "Email desde Growth · chat y prioritario desde Scale · account manager en Enterprise" },
           ]},
           { category: "Paridad de reporting", block: "reporting", rows: [
-            { feature: "Informes estándar", them: "Reports + Explorations · 24–48 h de retraso de procesado", us: "Listos por defecto · tiempo real" },
+            { feature: "Informes estándar", them: "Reports + Explorations · 24–48 h de retraso de procesado", us: "Listos por defecto · datos en unos 2 minutos" },
             { feature: "Análisis custom", them: "Explorations · muestreado a escala", us: "Segmentos + breakdowns por propiedad · sin muestreo" },
             { feature: "Audiencias y remarketing", them: "Sí · su verdadera fortaleza", us: "No es una herramienta de remarketing — sin identificadores personales por diseño" },
           ]},
@@ -1022,8 +1019,8 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { q: "¿Tengo que migrar el histórico de GA?", a: "No. Sealmetrics corre desde el día uno con datos nuevos. La mayoría mantiene GA en paralelo para referencia histórica e integración Google Ads, y usa Sealmetrics para decisiones presente + futuro." },
           { q: "¿Puedo usar Data Studio con Sealmetrics?", a: "Sí. Export completo a BigQuery = Data Studio, Power BI, Tableau — cualquier BI conecta nativamente. Sin ETL, sin límites de muestreo." },
         ],
-        ctaTitle: <>Deja de decidir con <em className="italic-accent">el 40% de tus datos.</em></>,
-        ctaLede: "Walkthrough de 30 min. Te mostramos lo que tu GA actual está perdiendo, en directo, sobre tu propio tráfico. Sin slides, sin números abstractos — tu dato real.",
+        ctaTitle: <>Deja de decidir sobre <em className="italic-accent">una muestra de quien consiente.</em></>,
+        ctaLede: "Walkthrough de 30 min. Ponemos los números de tu GA actual junto a los de Sealmetrics, en directo, sobre tu propio tráfico. Sin slides, sin números abstractos — tu dato real.",
       },
     },
   };

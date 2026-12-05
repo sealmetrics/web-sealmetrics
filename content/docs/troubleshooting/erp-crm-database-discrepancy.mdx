@@ -146,7 +146,7 @@ Once the two primary causes above are confirmed clean, the remaining gap usually
 
 ### Medium likelihood
 
-6. **Ad blockers and script blocking.** Brave Shields, uBlock Origin, Ghostery, AdGuard DNS, Pi-hole, and corporate proxies can still block the `t.js` script by domain or heuristic — even though Sealmetrics is consentless and does not set cookies. Mitigate with [first-party tracking](/docs/implementation/tracker/first-party/).
+6. **Ad blockers and script blocking.** Brave Shields, uBlock Origin, Ghostery, AdGuard DNS, Pi-hole, and corporate proxies can still block the `t.js` script by domain or heuristic — even though Sealmetrics does not set cookies or store anything on the device. Mitigate with [first-party tracking](/docs/implementation/tracker/first-party/).
 7. **Conversion code present but not fired for every variant of the flow.** The `conv()` call exists for credit-card checkout but not for PayPal, only on desktop but not on the mobile theme, only on the first purchase but not on upsells or one-click reorders, only in the default language but not on translated checkouts.
 8. **SPA routing and JavaScript errors.** Next.js / React / Vue checkouts where the route change does not re-run the conversion script, or an unrelated JS error earlier in the page aborts execution before `sealmetrics.conv()` runs.
 

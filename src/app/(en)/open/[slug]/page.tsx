@@ -248,7 +248,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
                   This is why Sealmetrics exists. What that means in practice
                   starts with{" "}
                   <Link href="/complete-data" className="underline">
-                    complete data
+                    measured, unmodelled data
                   </Link>{" "}
                   — and who it&apos;s for is chapter two.
                 </>
@@ -491,13 +491,13 @@ function ChapterOneBody() {
               Premise 01
             </span>
             <h3 className="font-sans text-[1.3rem] font-semibold text-ink leading-snug mb-2">
-              Data should be complete
+              Data should be measured, not modelled
             </h3>
             <p className="text-[1rem] leading-[1.7] text-ink m-0">
-              Captured server-side, before ad blockers see the request and
-              before consent banners are decided. Aggregated, nothing that
-              identifies anyone. Visitors who reject the banner as well as those who
-              accept it, not a sample of the consenting majority.
+              Counted from the hits the pixel sends, without cookies and with
+              nothing stored on the device. Aggregated, never sampled, never
+              modelled. The session identifier is re-keyed daily and cannot
+              be rebuilt: pseudonymised, not anonymous.
             </p>
           </div>
           <div className="p-7">
@@ -508,11 +508,11 @@ function ChapterOneBody() {
               Attribution should be honest
             </h3>
             <p className="text-[1rem] leading-[1.7] text-ink m-0">
-              Last-click on data without consent gaps. Not because last-click is
-              sophisticated — it isn't. Because{" "}
-              <em className="italic-accent">complete</em> last-click
-              outperforms <em>modeled</em> multi-touch every time the budget
-              moves. We're explicit about this in{" "}
+              Session-scoped last-click, reconciled with real orders. Not
+              because last-click is sophisticated — it isn't. Because{" "}
+              <em className="italic-accent">auditable</em> last-click is
+              easier to defend than <em>modeled</em> multi-touch when the
+              budget moves. We're explicit about this in{" "}
               <Link
                 href="/open/what-we-wont-do"
                 className="text-brand hover:text-brand-hover no-underline border-b border-brand/40"
@@ -527,12 +527,14 @@ function ChapterOneBody() {
               Premise 03
             </span>
             <h3 className="font-sans text-[1.3rem] font-semibold text-ink leading-snug mb-2">
-              Compliance should be architectural
+              Privacy should be designed in
             </h3>
             <p className="text-[1rem] leading-[1.7] text-ink m-0">
-              No cookies, no localStorage, no persistent identifier. Hosted in
-              Dublin. Designed for GDPR and ePrivacy from the architecture up
-              (self-assessed) — not by legal interpretation. The legal grounding lives at{" "}
+              No cookies, no localStorage, no persistent identifier. Visitor
+              data hosted and processed in the EU (Dublin). Designed with GDPR
+              and ePrivacy in mind (self-assessed, not certified); whether
+              consent is required depends on your authority and on what you
+              measure. The legal grounding lives at{" "}
               <Link
                 href="/security"
                 className="text-brand hover:text-brand-hover no-underline border-b border-brand/40"
@@ -566,8 +568,8 @@ function ChapterOneBody() {
         <strong className="font-semibold text-ink">
           GA360, Adobe Analytics, and Piwik PRO
         </strong>{" "}
-        — at a fraction of the cost, with complete data, and without leaving
-        the EU.
+        — at a fraction of the cost, with unsampled, unmodelled data, and
+        with visitor data hosted in the EU.
       </p>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
         If your measurement problem is{" "}
@@ -598,7 +600,7 @@ function ChapterFiveBody() {
   return (
     <div className="prose-open">
       <p className="text-[1.2rem] leading-[1.65] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
-        Anyone can promise "complete, real-time measurement at scale." What
+        Anyone can promise "measurement at scale." What
         follows is what it takes to back that sentence with numbers. This
         chapter describes where the Sealmetrics pixel runs, what latency it
         introduces, how it scales, and what we guarantee.
@@ -803,14 +805,14 @@ function ChapterNineBody() {
             algorithm hallucinating about what everyone else did.
           </p>
           <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
-            We do last-click on data without consent gaps. It's an older model. It's a
+            We do session-scoped last-click, reconciled with real orders. It's an older model. It's a
             less impressive demo. It moves budget more correctly because it
             isn't making up the inputs.
           </p>
         </>
       ),
       instead:
-        "Last-click attribution on measured events without consent gaps, with channel-level revenue resolution.",
+        "Session-scoped last-click attribution on measured events, with channel-level revenue resolution.",
     },
     {
       id: "no-sessions",
@@ -863,10 +865,11 @@ function ChapterNineBody() {
           </p>
           <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
             We won't store an identifier that can be resolved back to a
-            person. Not pseudonymously. Not "hashed but reversible". Not
-            "under legitimate interest". This is structural — there is no
-            personal data in our database to expose, to subpoena, to request
-            under GDPR access rights, or to leak.
+            person over time. The session identifier we do handle is
+            pseudonymised data, not anonymous: it lives for one day, is
+            re-keyed with a salt that is then destroyed, and after that not
+            even we can rebuild it. There is no profile, email or user ID in
+            our database to expose, to subpoena, or to leak.
           </p>
           <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
             The trade-off is real: we cannot do retargeting cohorts, CDP
@@ -902,10 +905,14 @@ function ChapterNineBody() {
             the server replaces that hash with a keyed hash salted with a
             random salt that rotates every day, and the previous salt is
             deleted. The raw value is never stored, and the result cannot be
-            linked across days or across sites — not even by us. That narrow
-            use is what the audience-measurement exemption covers; a
-            persistent fingerprint that follows a browser is not. IPs are not
-            stored. Canvas, fonts, and audio context are never collected.
+            linked across days or across sites — not even by us. Our
+            documentation calls that hash what it technically is: a device
+            fingerprint, in a form that is never stored and does not
+            persist. Our self-assessment relies on the audience-measurement
+            exemption for that narrow use; the exemption has conditions, each
+            authority applies it its own way, and in Germany it is an open
+            question. A persistent fingerprint that follows a browser could
+            not rely on it. IPs are not stored. Canvas, fonts, and audio context are never collected.
           </p>
           <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
             This constraint costs us a little — some bot-detection signals
@@ -1078,7 +1085,7 @@ function ChapterThreeBody() {
       label: "Tier 01",
       title: "Enterprise analytics",
       examples: "GA360, Adobe Analytics, Piwik PRO, Sealmetrics",
-      note: "Six- and seven-figure decisions. Complete data, compliance posture, and audit trails are non-negotiable.",
+      note: "Six- and seven-figure decisions. Unsampled data, a documented privacy posture, and audit trails are non-negotiable.",
       active: true,
     },
     {
@@ -1100,9 +1107,9 @@ function ChapterThreeBody() {
   return (
     <div className="prose-open">
       <p className="text-[1.25rem] leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
-        "Complete data" is one of those phrases that sounds obvious until you
+        "Measured data" is one of those phrases that sounds obvious until you
         try to define it. This chapter draws the line — what we mean when we
-        say Sealmetrics doesn't depend on consent, what GA4 means when it shows the
+        say Sealmetrics counts rather than models, what GA4 means when it shows the
         dashboard you've been reading, and why the difference is a budget
         problem, not a vocabulary one.
       </p>
@@ -1224,7 +1231,7 @@ function ChapterThreeBody() {
         id="sampling-vs-complete"
         className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
-        Sampling vs complete measurement
+        Sampling vs counting every hit received
       </h2>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
         What reaches the dashboard is already partial. The dashboard, in
@@ -1296,14 +1303,14 @@ function ChapterThreeBody() {
           Definition
         </span>
         <p className="font-sans text-[1.25rem] leading-[1.5] text-ink m-0 mb-3 font-medium">
-          <em className="italic-accent">Complete</em> means measured.
+          <em className="italic-accent">Measured</em> means counted.
         </p>
         <p className="text-[0.98rem] leading-[1.65] text-ink m-0">
           Sampled is a degradation. Modelled is an inference. Each step away
-          from <em>measured</em> is a step further from a decision being
-          defensible. Wherever the phrase "complete data" appears in Open, it
-          means: measured server-side, before any of the three losses fires,
-          on visitors who accept and reject the banner alike.
+          from <em>counted</em> is a step further from a decision being
+          defensible. Wherever Open talks about measured data, it means: the
+          hits the pixel actually sent, counted in full, not sampled and not
+          modelled. How many hits that is depends on your implementation.
         </p>
       </div>
 
@@ -1359,8 +1366,8 @@ function ChapterThreeBody() {
         Sealmetrics competes in Tier 1. The lightweight tools are not
         competitors — they are the right choice for a different problem. If
         you are evaluating Sealmetrics, you are not choosing between us and
-        Plausible. You are choosing between complete data and the budget
-        consequences of the alternative.
+        Plausible. You are choosing between measured, unmodelled data and the
+        budget consequences of the alternative.
       </p>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
         The rest of Open builds on this definition.{" "}
@@ -1378,7 +1385,7 @@ function ChapterThreeBody() {
           Chapter 09
         </Link>{" "}
         lists what we will not do with the data we collect. The chapter on
-        GDPR compliance — and the one on how the pixel works internally —
+        GDPR — and the one on how the pixel works internally —
         are in progress; in the meantime, the legal grounding lives at{" "}
         <Link
           href="/security"
@@ -1408,13 +1415,12 @@ function ChapterThreeBody() {
    ============================================ */
 function ChapterSixBody() {
   const comparison = [
-    { req: "Cookie consent banner", ga4: "Required", us: "Not required" },
     { req: "Cookie / localStorage", ga4: "Required", us: "Never set" },
     { req: "Personal-data DPA", ga4: "Self-service", us: "Included in the Terms" },
     { req: "US transfer SCCs", ga4: "Required", us: "N/A — no visitor-data transfer" },
     { req: "Transfer Impact Assessment", ga4: "Required", us: "N/A — no visitor-data transfer" },
-    { req: "ePrivacy Art. 5(3) basis", ga4: "Through consent", us: "By architecture" },
-    { req: "AEPD self-assessment", ga4: "Fails", us: "Passes" },
+    { req: "ePrivacy Art. 5(3) basis", ga4: "Through consent", us: "Audience-measurement exemption, self-assessed (conditions apply; Germany open)" },
+    { req: "AEPD self-assessment", ga4: "Not applicable — relies on consent", us: "Published (self-assessed, not certified)" },
   ];
 
   return (
@@ -1427,13 +1433,15 @@ function ChapterSixBody() {
       </p>
 
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
-        We took the opposite route. The product was designed for GDPR from
-        the architecture up, so the approach is{" "}
-        <span className="italic-accent">structural</span> — there is no
-        personal data to disclose, no cookie to consent to, no cross-border
-        transfer of visitor data to justify. The compliance work lives in the
-        architecture, not in an overlay on top of it. That is our own
-        assessment, not a certification.
+        We took the opposite route and designed the product with GDPR in
+        mind: no cookies, nothing stored on the device, no persistent
+        identifier, and no cross-border transfer of visitor data to justify.
+        That narrows what a DPO has to assess; it does not remove the
+        assessment. The session identifier is still{" "}
+        <span className="italic-accent">pseudonymised personal data</span>,
+        whether consent is required depends on your authority and on what you
+        measure, and attribution with order values is a separate purpose to
+        assess on its own. That is our own assessment, not a certification.
       </p>
 
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-14">
@@ -1454,7 +1462,7 @@ function ChapterSixBody() {
         id="gdpr-architecture"
         className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
-        Designed for GDPR from the architecture up, not by permission
+        Designed with GDPR in mind
       </h2>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
         GDPR distinguishes six lawful bases for processing personal data:
@@ -1477,8 +1485,8 @@ function ChapterSixBody() {
         the store.
       </p>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
-        Sealmetrics stores nothing on the device and no data that
-        identifies anyone. What we report is aggregate event data — a
+        Sealmetrics stores nothing on the device and keeps no profile, email
+        or user ID. What we report is aggregate event data — a
         request hit /product-X, originated from a referrer, on a device
         for which we keep{" "}
         <em className="italic-accent">no persistent identifier</em>. The
@@ -1499,12 +1507,13 @@ function ChapterSixBody() {
           External framework reference
         </span>
         <p className="text-[1rem] leading-[1.7] text-ink m-0">
-          The Spanish AEPD has published a framework specifically for
-          cookieless analytics under legitimate interest. The French CNIL
-          maintains an equivalent self-assessment for measurement tools that
-          operate without consent (the &ldquo;exempted measurement&rdquo;
-          framework). Sealmetrics is built to satisfy both. Where you have a
-          DPO, these are the documents they will ask about.
+          The Spanish AEPD and the French CNIL both describe the conditions
+          under which audience measurement can be exempt from consent.
+          Sealmetrics was designed with those conditions in mind, and our
+          self-assessments against them are published; they are not
+          certifications, and the exemption does not automatically cover
+          revenue attribution. Where you have a DPO, these are the documents
+          they will ask about.
         </p>
       </div>
 
@@ -1544,9 +1553,12 @@ function ChapterSixBody() {
         with a keyed hash salted daily, and the previous salt is deleted,
         so the value cannot be linked across days or across sites. IPs are
         not stored. Canvas, audio context, font lists and plugin lists are
-        never collected. That reading is limited to the site's own audience
-        statistics, with no cross-site tracking and no reuse: the case the
-        audience-measurement exemption from Article 5(3) covers.
+        never collected. That reading is still an access to the terminal. It
+        is limited to the site's own audience statistics, with no cross-site
+        tracking and no reuse — the conditions the audience-measurement
+        exemption from Article 5(3) sets. Our self-assessment relies on that
+        exemption, but each authority applies it its own way and in Germany
+        it is an open question.
       </p>
 
       <blockquote
@@ -1555,14 +1567,15 @@ function ChapterSixBody() {
       >
         "Nothing is stored on the terminal, and what is read serves only
         the site's own audience statistics, with an identifier that rotates
-        daily. No consent banner is required for measurement."
+        daily. Whether that is enough to measure without consent is for your
+        authority's criteria and your DPO to decide."
         <footer className="not-italic text-[0.85rem] text-text-tertiary mt-3 font-normal">
           — The one-line summary of this section
         </footer>
       </blockquote>
 
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
-        The legal-and-product boundary that produces this conclusion is the
+        The legal-and-product boundary that produces this design is the
         same one{" "}
         <Link
           href="/open/what-we-wont-do"
@@ -1759,7 +1772,7 @@ function ChapterTwoBody() {
     {
       role: "Head of Growth / Performance Marketing",
       owns: "The day-to-day decisions GA4 informs.",
-      yes: "On the difference between last-click on complete data and modelled multi-touch on the visible fraction.",
+      yes: "On the difference between last-click reconciled with real orders and modelled multi-touch on the visible fraction.",
     },
     {
       role: "Head of Analytics / Head of Data",
@@ -2121,7 +2134,7 @@ function ChapterTwoBody() {
           href="/open/what-complete-data-means"
           className="text-brand hover:text-brand-hover no-underline border-b border-brand/40"
         >
-          chapter 03 — What complete data means
+          chapter 03 — What measured data means
         </Link>
         .
       </p>
@@ -2145,14 +2158,14 @@ function ChapterElevenBody() {
   const method: GlossaryTerm[] = [
     {
       id: "complete-data",
-      term: "Complete data",
+      term: "Measured data",
       plain:
-        "Events measured server-side before consent rejection, ad blockers, or browser restrictions can remove them. Not sampled. Not modelled. Not estimated.",
+        "Events counted from the hits the pixel actually sends. Not sampled. Not modelled. Not estimated.",
       body: (
         <>
-          Measured. Not sampled, not modelled, not filled in by a regression
-          when consent is rejected. Visitors who reject the banner counted
-          alongside those who accept it, captured before the cascade fires.
+          Measured. Not sampled, not modelled, not filled in by a regression.
+          Counted without cookies and with nothing stored on the device; how
+          many hits arrive depends on the implementation.
         </>
       ),
       chapterHref: "/open/what-complete-data-means",
@@ -2160,15 +2173,14 @@ function ChapterElevenBody() {
     },
     {
       id: "last-click-attribution",
-      term: "Last-click attribution without consent gaps",
+      term: "Session-scoped last-click attribution",
       plain:
-        "Credit assigned to the final measurable channel before conversion, applied to visitors who accept and reject the banner alike — not just the consenting fraction.",
+        "Credit assigned to the last measurable channel of the session in which the conversion happens. No persistent identifier, no cross-session lookback.",
       body: (
         <>
-          Credit assigned to the final measurable channel before conversion,
-          applied to visitors who accept and reject the banner alike — not
-          the consenting fraction. The model is simple by design; what is not simple is
-          feeding it complete data.
+          Credit assigned to the last measurable channel of the session in
+          which the conversion happens. The model is simple by design; it can
+          be audited and reconciled with real orders.
         </>
       ),
       chapterHref: "/open/what-we-wont-do",
@@ -2225,12 +2237,12 @@ function ChapterElevenBody() {
       id: "server-side",
       term: "Server-side measurement",
       plain:
-        "Event ingestion that happens on a server you control, not in the browser. Holds up against ad blockers, ITP and consent rejection far better, because the request never has to leave the first-party domain.",
+        "Event ingestion that happens on a server you control, not in the browser. Holds up against ad blockers and ITP far better, because the request never has to leave the first-party domain.",
       body: (
         <>
           Event ingestion that happens on a server the customer controls,
-          not in the browser. Holds up far better against ad blockers, ITP, and consent
-          rejection because the request never has to leave the first-party
+          not in the browser. Holds up far better against ad blockers and
+          ITP because the request never has to leave the first-party
           domain.
         </>
       ),
@@ -2242,15 +2254,15 @@ function ChapterElevenBody() {
   const compliance: GlossaryTerm[] = [
     {
       id: "gdpr-by-architecture",
-      term: "GDPR by architecture",
+      term: "Designed with GDPR in mind",
       plain:
-        "An approach to GDPR designed into what the data model never collects, rather than into what a consent UX manages to obtain. The product cannot be configured to handle personal data because no field for it exists. Self-assessed, not certified.",
+        "Our approach to GDPR: keep what the data model collects to a minimum, rather than rely on what a consent UX manages to obtain. The session identifier is still pseudonymised personal data. Self-assessed, not certified.",
       body: (
         <>
-          An approach to GDPR designed into what the data model never
-          collects, rather than into what a consent UX manages to obtain.
-          The product cannot be configured to handle personal data because
-          no field for it exists. Self-assessed, not certified.
+          Our approach to GDPR: keep what the data model collects to a
+          minimum, rather than rely on what a consent UX manages to obtain.
+          The session identifier is still pseudonymised personal data.
+          Self-assessed, not certified.
         </>
       ),
       chapterHref: "/open/gdpr-by-architecture",
@@ -2265,8 +2277,9 @@ function ChapterElevenBody() {
         <>
           European rule that governs access to terminal equipment. Cookies,
           localStorage, fingerprinting all trigger it. We store nothing on
-          the terminal, and our measurement stays within the
-          audience-measurement exemption.
+          the terminal; reading browser properties for the session
+          identifier is still an access, for which our self-assessment relies
+          on the audience-measurement exemption.
         </>
       ),
       chapterHref: "/open/gdpr-by-architecture",
@@ -2375,13 +2388,14 @@ function ChapterElevenBody() {
       id: "fingerprinting",
       term: "Fingerprinting",
       plain:
-        "Combining terminal signals — user agent, canvas hash, fonts, audio context, screen, plugins, IP — into a near-unique browser identifier. Functionally equivalent to setting a cookie under ePrivacy Article 5(3). Sealmetrics keeps no persistent fingerprint: its session hash is re-keyed with a salt that rotates daily and is never stored raw.",
+        "Combining terminal signals — user agent, canvas hash, fonts, audio context, screen, plugins, IP — into a near-unique browser identifier. Functionally equivalent to setting a cookie under ePrivacy Article 5(3). Sealmetrics' session hash is technically a device fingerprint too, but it is never stored raw: it is re-keyed with a salt that rotates daily and cannot be linked across days.",
       body: (
         <>
           Combining terminal signals — UA, canvas, fonts, audio context, IP
           — into a near-unique browser identifier. Functionally equivalent
-          to a cookie under ePrivacy Article 5(3). We keep none: our session
-          hash is re-keyed daily and never stored raw.
+          to a cookie under ePrivacy Article 5(3). Our session hash is,
+          technically, a device fingerprint; it is never stored raw, is
+          re-keyed daily and cannot be linked across days.
         </>
       ),
       chapterHref: "/open/what-we-wont-do",
@@ -2514,7 +2528,7 @@ function ChapterElevenBody() {
       id: "method",
       label: "Method and measurement",
       intro:
-        "How we describe what we do and what we refuse to do. The vocabulary that defines complete data, last-click without consent gaps, and the things we say no to.",
+        "How we describe what we do and what we refuse to do. The vocabulary that defines measured data, session-scoped last-click, and the things we say no to.",
       terms: method,
     },
     {
@@ -2672,10 +2686,10 @@ function ChapterElevenBody() {
    ============================================ */
 function ChapterSevenBody() {
   const includedAlways = [
-    "No consent-driven data loss · no sampling, ever",
-    "Last-click revenue attribution without consent gaps",
+    "No cookies · no sampling, ever",
+    "Session-scoped last-click revenue attribution",
     "EU-hosted in Dublin · no US sub-processors on visitor data",
-    "Designed for GDPR · DPA signed by default",
+    "Designed with GDPR in mind · DPA included",
     "MCP server + BigQuery export + full API",
     "Unlimited sites and users",
     "99.9% uptime SLA",
@@ -2695,7 +2709,7 @@ function ChapterSevenBody() {
       annual: "€499",
       monthly: "€599",
       events: "5M",
-      desc: "The starting point for teams replacing GA4 with consent-independent data.",
+      desc: "The starting point for teams replacing GA4 with cookieless, unsampled data.",
       highlights: [
         "5M human events / month",
         "LENS AI · bring your own key",
@@ -2742,7 +2756,7 @@ function ChapterSevenBody() {
     },
     {
       label: "Data captured",
-      us: "Not reduced by consent",
+      us: "Hits the pixel sends, without cookies",
       ga360: "Consenting, unblocked visitors only",
       adobe: "Consenting, unblocked visitors only",
       piwik: "100% of consenting users",
@@ -2767,13 +2781,6 @@ function ChapterSevenBody() {
       ga360: "Self-service template",
       adobe: "Self-service template",
       piwik: "Available",
-    },
-    {
-      label: "Consent required for measurement",
-      us: "No (by architecture)",
-      ga360: "Yes",
-      adobe: "Yes",
-      piwik: "Yes",
     },
   ];
 
