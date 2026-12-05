@@ -51,8 +51,8 @@ const CONTENT: Record<
       {
         href: "/alternatives/google-analytics/",
         label: "Google Analytics alternatives",
-        blurb: "The full category, scored on the same criteria.",
-        tag: "All 12 requirements",
+        blurb: "Nine options compared on consent, EU hosting, sampling, revenue attribution and price.",
+        tag: "The whole category",
       },
     ],
   },
@@ -94,8 +94,8 @@ const CONTENT: Record<
       {
         href: "/es/alternatives/google-analytics/",
         label: "Alternativas a Google Analytics",
-        blurb: "La categoría completa, puntuada con los mismos criterios.",
-        tag: "Los 12 requisitos",
+        blurb: "Nueve opciones comparadas en consentimiento, alojamiento UE, muestreo, atribución de ingresos y precio.",
+        tag: "Toda la categoría",
       },
     ],
   },

@@ -336,6 +336,7 @@ Run each prompt monthly on Perplexity, ChatGPT (search on), Claude and Gemini (G
 | 25 | 6 | analytics for multi-brand retail groups to compare brands / analítica para comparar marcas de un grupo retail | `/for/multi-brand-retailers` (EN+ES) | shipped 15 Sep |
 | 26 | 6 | how to attribute eCommerce revenue to channels without cookies / cómo atribuir ingresos de un eCommerce a canales sin cookies | `/for/ecommerce` (EN+ES) | shipped 15 Sep |
 | 27 | 7 | MCP prompts for web analytics in Claude or ChatGPT / prompts MCP para analítica web en Claude o ChatGPT | `/ai-analytics/prompts` (EN+ES) | shipped 15 Sep |
+| 28 | 1 | google analytics alternatives / alternativas a Google Analytics | `/alternatives/google-analytics` (EN+ES, rebuilt as a 9-tool listicle) + `/blog/ga4-alternatives-enterprise` | PR Dec 2026 |
 
 ### Method (monthly, first week)
 

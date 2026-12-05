@@ -61,6 +61,28 @@ export const COMPETITORS = {
     url: "https://piwik.pro/",
     // No Wikidata item. See the note above.
   },
+  // Added 5 Dec 2026 for the /alternatives/* listicles. Wikidata not checked
+  // for these five, so the field is left out rather than guessed.
+  "piano-analytics": {
+    name: "Piano Analytics",
+    url: "https://lp.piano.io/analytics",
+  },
+  etracker: {
+    name: "etracker Analytics",
+    url: "https://www.etracker.com/en/",
+  },
+  plausible: {
+    name: "Plausible Analytics",
+    url: "https://plausible.io/",
+  },
+  fathom: {
+    name: "Fathom Analytics",
+    url: "https://usefathom.com/",
+  },
+  "simple-analytics": {
+    name: "Simple Analytics",
+    url: "https://www.simpleanalytics.com/",
+  },
 } as const satisfies Record<string, Competitor>;
 
 export type CompetitorKey = keyof typeof COMPETITORS;
