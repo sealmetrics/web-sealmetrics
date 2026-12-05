@@ -7,11 +7,11 @@ Sealmetrics is a cookieless analytics platform built for EU eCommerce and hotel 
 
 <QuickAnswer>
 
-Cookieless analytics is a method of measuring website traffic without cookies and without storing anything on the visitor's device: no cookies, no persistent identifiers and no individual user tracking. Sealmetrics has no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt, not even by Sealmetrics. Data is pseudonymised, not anonymous, and reports are always aggregated.
+Cookieless analytics is a method of measuring website traffic without cookies and without storing anything on the visitor's device: no cookies, no persistent identifiers and no individual user tracking. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Data is pseudonymised, not anonymous, and reports are always aggregated.
 
 Cookie-based tools such as Google Analytics 4 depend on consent before they activate. When a visitor declines, nothing is recorded — which is why they typically lose the visitors who reject or ignore the cookie banner, depending on sector, brand strength and traffic mix. Decisions then rest on a fraction of real traffic.
 
-Sealmetrics measures aggregate behaviour instead of individuals, recording a small set of fields: timestamp, user agent, current URL, referral URL, browser timezone and a session identifier that is re-keyed every day. Page views and conversions are attributed to their source, last-click. The deliberate trade-off: returning visitors cannot be identified, because doing so would require a persistent identifier.
+Sealmetrics measures aggregate behaviour instead of individuals, recording a small set of fields: timestamp, user agent, current URL, referral URL, browser timezone and a session identifier re-keyed daily on our servers. Page views and conversions are attributed to their source, last-click. The deliberate trade-off: returning visitors cannot be identified, because doing so would require a persistent identifier.
 
 </QuickAnswer>
 
@@ -19,11 +19,11 @@ Sealmetrics measures aggregate behaviour instead of individuals, recording a sma
 
 Traditional analytics tools like Google Analytics 4, Adobe Analytics, and Mixpanel rely on cookies and client-side identifiers to track individual users. Under GDPR, these tools require explicit consent before activation. When a visitor rejects consent, the tool records nothing — which is why cookie-based analytics lose the visitors who reject consent. The result: businesses make decisions based on a fraction of their actual traffic.
 
-Sealmetrics takes a different approach: aggregate measurement rather than tracking individuals, with conversions attributed to their source. Nothing is stored on the device, and the session identifier is re-keyed daily and cannot be reconstructed afterwards.
+Sealmetrics takes a different approach: aggregate measurement rather than tracking individuals, with conversions attributed to their source. Nothing is stored on the device, and there is no stored persistent identifier (re-keyed daily).
 
 ---
 
-## How It Works: A Minimal Set of Non-Identifying Fields [#how-it-works-the-four-variable-system]
+## How It Works: A Minimal Set of Fields with No Direct Identifier [#how-it-works-the-four-variable-system]
 Sealmetrics uses a cookieless tracking approach built on a small set of fields per event:
 
 1. **Timestamp** — when the event occurred
@@ -35,7 +35,7 @@ Sealmetrics uses a cookieless tracking approach built on a small set of fields p
 
 That is all. No cookies, no localStorage, no sessionStorage, no IP addresses stored, no stored or persistent fingerprint, no cross-session linking. The full field-by-field list, with retention, is in [What We Track](/docs/security-privacy/what-we-track/).
 
-Reports built from this minimal dataset are aggregated, and the session identifier cannot be reconstructed after its daily rotation — not even by Sealmetrics. For a deeper technical explanation, see [How Cookieless Tracking Works](/docs/security-privacy/how-consentless-works/).
+Reports built from this minimal dataset are aggregated, and the daily key used on our servers is destroyed after use, so visits cannot be linked across days. For a deeper technical explanation, see [How Cookieless Tracking Works](/docs/security-privacy/how-consentless-works/).
 
 ---
 
@@ -48,7 +48,7 @@ Two separate rules apply to analytics: the GDPR, which governs personal data, an
 GDPR applies to the processing of **personal data** — information that relates to an identified or identifiable natural person ([Article 4(1)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679)). Sealmetrics keeps that processing to a minimum:
 
 - No IP addresses are stored
-- No persistent user identifier is stored — the session identifier is re-keyed daily and cannot link a device across days
+- No persistent user identifier is stored — the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days
 - No behavioral profiles are built
 - No cross-session tracking occurs
 

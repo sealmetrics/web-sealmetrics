@@ -482,20 +482,16 @@ function FiveOutcomes() {
                 <span className="text-muted-light uppercase tracking-[0.05em] text-[10.5px]">Unattributed traffic</span>
                 <span className="tabular-nums font-semibold">
                   <span className="text-negative-light">40%</span>
-                  <span className="text-muted-light font-normal"> → </span>
-                  <span className="text-brand">0%</span>
                 </span>
               </div>
               <div className="flex items-center justify-between bg-paper border border-line-light rounded-chip px-4 py-2.5">
                 <span className="text-muted-light uppercase tracking-[0.05em] text-[10.5px]">Attributed last-click</span>
                 <span className="tabular-nums font-semibold">
                   <span className="text-negative-light">60%</span>
-                  <span className="text-muted-light font-normal"> → </span>
-                  <span className="text-brand">100%</span>
                 </span>
               </div>
               <div className="font-mono text-[10px] uppercase tracking-[0.08em] text-muted-light mt-0.5">
-                Palladium Hotel Group audit · April 2026
+                Previous stack · Palladium Hotel Group audit · April 2026
               </div>
             </div>
             <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
@@ -703,7 +699,7 @@ function Mechanism() {
 
         <div className="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-line-light">
           <div className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
-            {["Designed with GDPR in mind", "EU-only analytics data", "EU-hosted in Dublin", "DPA included", "TPSR package"].map((b) => (
+            {["Designed with GDPR in mind", "EU-only analytics data", "EU-hosted in Dublin", "DPA included", "Security Overview published"].map((b) => (
               <span key={b} className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
                 {b}

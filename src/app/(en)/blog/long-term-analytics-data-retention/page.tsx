@@ -197,7 +197,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
             <ul className={dashList}>
               <li>Each pageview = independent data point</li>
               <li>No IP address storage (not even hashed)</li>
-              <li>No stored device fingerprint (the session hash is re-keyed daily and never stored as sent)</li>
+              <li>No stored device fingerprint (the session hash is re-keyed daily on the server and never stored as sent)</li>
               <li>Aggregate patterns only</li>
             </ul>
             <p>This architecture means the data we retain for 24 months contains <strong>no personal identifiers</strong>: it is aggregated reports, not visitor records.</p>
@@ -222,7 +222,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
                     <tr><td className={td}><strong>Hourly aggregates</strong></td><td className={td}>90 days</td></tr>
                     <tr><td className={td}><strong>Per-hit log</strong></td><td className={td}>1 day</td></tr>
                     <tr><td className={td}><strong>IP addresses stored</strong></td><td className={td}>None</td></tr>
-                    <tr><td className={td}><strong>Cross-session tracking</strong></td><td className={td}>None: the session identifier rotates daily</td></tr>
+                    <tr><td className={td}><strong>Cross-session tracking</strong></td><td className={td}>None: no stored persistent identifier (re-keyed daily)</td></tr>
                 </tbody>
               </table>
             </div>
@@ -239,7 +239,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
             <pre className={pre}><code>{"curl \"https://my.sealmetrics.com/api/v1/stats/overview?site_id=YOUR_SITE_ID&start_date=2024-12-01&end_date=2026-11-30\" \\\n  -H \"X-API-Key: sm_your_api_key_here\""}</code></pre>
             <h3 className={h3}>Step 4: Update Your Privacy Policy</h3>
             <p>Check your privacy policy includes:</p>
-            <pre className={pre}><code>{"We use Sealmetrics, a cookieless analytics platform, to understand \nhow visitors use our website. Sealmetrics:\n- Does not use cookies or store anything on your device\n- Does not store IP addresses\n- Retains aggregated analytics data for 24 months\n- Keeps no persistent identifier: the session identifier\n  rotates daily and cannot be reconstructed\n\nThis minimal pseudonymised data is processed on the basis of our\nlegitimate interest (GDPR Art. 6(1)(f)). For more: https://sealmetrics.com/privacy"}</code></pre>
+            <pre className={pre}><code>{"We use Sealmetrics, a cookieless analytics platform, to understand \nhow visitors use our website. Sealmetrics:\n- Does not use cookies or store anything on your device\n- Does not store IP addresses\n- Retains aggregated analytics data for 24 months\n- Keeps no stored persistent identifier: the device hash is\n  re-keyed on Sealmetrics' servers with a daily key that is\n  then destroyed, so visits cannot be linked across days\n\nThis minimal pseudonymised data is processed on the basis of our\nlegitimate interest (GDPR Art. 6(1)(f)). For more: https://sealmetrics.com/privacy"}</code></pre>
             <h2 className={h2}>Use Cases: When Long-Term Analytics Matter</h2>
             <h3 className={h3}>Seasonal Business Analysis</h3>
             <p>eCommerce sites with strong seasonal patterns need multi-year data:</p>
@@ -284,7 +284,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
             </ol>
             <h3 className={h3}>The Assessment a DPO Will Actually Ask For</h3>
             <p>Three questions:</p>
-            <p><strong>Is any of it personal data?</strong><br />Only briefly. The session identifier is pseudonymised data while its daily salt exists; it changes daily, cannot be linked across days, is never written to the device, and once rotated not even Sealmetrics can reconstruct it. The per-hit log is purged after one day. No IP is stored, hashed or otherwise. The 24-month reports are aggregated and non-identifying.</p>
+            <p><strong>Is any of it personal data?</strong><br />Only briefly. The session identifier is pseudonymised data while its daily salt exists; it is never written to the device, and no persistent identifier is stored: the device hash is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The per-hit log is purged after one day. No IP is stored, hashed or otherwise. The 24-month reports are aggregated and non-identifying.</p>
             <p><strong>Is anything stored on or read from the user&apos;s device?</strong><br />Nothing is stored on it. The tracker does read standard browser properties to compute the session identifier, which engages ePrivacy Article 5(3), the rule behind cookie banners. Whether that read can rely on the audience-measurement exemption is assessed against your authority&apos;s criteria (the CNIL&apos;s, for example) with your DPO.</p>
             <p><strong>So which Article 6 basis applies?</strong><br />Legitimate interest, Article 6(1)(f), for the short-lived pseudonymised operational data. The balance is easy because the data is minimal and unrecoverable after one day.</p>
             <p>The CNIL&apos;s 2020 guidelines set the criteria for consent-exempt audience measurement; whether a deployment meets them is for you and your DPO to assess.</p>

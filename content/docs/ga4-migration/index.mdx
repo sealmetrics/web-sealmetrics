@@ -24,7 +24,7 @@ Document the following from your current GA4 property:
 |---|---|
 | Session | Entrance / session (cookieless, 2-hour inactivity window) |
 | Engaged session | Engaged session (configurable engagement threshold) |
-| User | No equivalent: no unique visitors, the session identifier rotates daily |
+| User | No equivalent: no unique visitors, no stored persistent identifier (re-keyed daily) |
 | Event | Event (typed: pageview, conversion, micro-conversion, custom) |
 | Conversion | Conversion (native) + Micro-conversion |
 | Audience | Segment |
@@ -59,7 +59,7 @@ The steps in order, from the pre-migration inventory to switching GA4 off:
 
 ## What's different
 
-- **No cookies and nothing stored on the device.** Sealmetrics keeps no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt. The data is pseudonymised, not anonymous, and measurement is aggregate. Whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/).
+- **No cookies and nothing stored on the device.** No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous, and measurement is aggregate. Whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/).
 - **Google Ads tracking, no audience sync.** Sealmetrics tracks Google Ads campaigns via UTM parameters end-to-end (source, medium, campaign, term, content) and attributes conversions and revenue to them. It does not import ad costs, so it has no ROAS report. What it does **not** do is push audience segments back to Google Ads for automated bidding — that requires GA4 with consented users. Teams commonly run both: GA4 for Ads audience/bidding, Sealmetrics as the source of truth for total traffic and conversions.
 - **No predictive metrics** (purchase probability, churn probability). Sealmetrics reports observed behavior.
 - **Simpler attribution model.** Session-scoped last click: each conversion is credited to the source of the session in which it fires, with no lookback window across sessions and no alternative model to switch to. See [How Sealmetrics attributes conversions](/docs/reports/insights/attribution-model/).

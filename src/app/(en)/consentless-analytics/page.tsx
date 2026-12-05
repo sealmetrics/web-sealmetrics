@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "What about Schrems II and US transfers?",
-    a: "Review the hosting location, sub-processors, remote access and actual data flows in the current DPA and TPSR package. Assess transfer requirements against that deployment; an EU hosting address alone does not settle every transfer question.",
+    a: "Review the hosting location, sub-processors, remote access and actual data flows in the current DPA and Security Overview. Assess transfer requirements against that deployment; an EU hosting address alone does not settle every transfer question.",
   },
   {
     q: "Can the legal basis change if I add CRM or marketing tools later?",
@@ -521,9 +521,9 @@ export default function ConsentlessAnalyticsPillar() {
                   "Data Processing Agreement under GDPR Art. 28, signed by Sealmetrics S.L. as processor. Pre-filled, ready to counter-sign.",
               },
               {
-                name: "TPSR package",
+                name: "Security Overview",
                 detail:
-                  "Transfer, Privacy and Security Review document. Covers data flows, sub-processors (none outside the EU on visitor data), retention, encryption at rest and in transit, access controls, breach procedure.",
+                  "Published: data minimisation, encryption, isolation, retention and access controls. DPA and Security Overview published; further documentation on request.",
               },
               {
                 name: "Sub-processor list",
@@ -680,8 +680,8 @@ export default function ConsentlessAnalyticsPillar() {
             </em>, con los documentos sobre la mesa.
           </>
         }
-        ledeEn="Book a 30-minute walkthrough with the founder. Bring your DPO. We answer the architecture questions and hand over the DPA + TPSR package on the call."
-        ledeEs="Reserva 30 min con el founder. Trae a tu DPO. Resolvemos las preguntas de arquitectura y te entregamos el DPA + TPSR en la llamada."
+        ledeEn="Book a 30-minute walkthrough with the founder. Bring your DPO. We answer the architecture questions and go through the DPA and Security Overview on the call."
+        ledeEs="Reserva 30 min con el founder. Trae a tu DPO. Resolvemos las preguntas de arquitectura y repasamos contigo el DPA y el Security Overview en la llamada."
       />
     </V5Page>
   );

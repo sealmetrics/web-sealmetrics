@@ -14,7 +14,7 @@ const TITLE = "La norma de consentimiento y cómo está hecho Sealmetrics";
 const DESCRIPTION =
   "Sin cookies, nada en el dispositivo e informes agregados. Si hace falta consentimiento depende de tu autoridad y de lo que midas.";
 const SOCIAL =
-  "La ley no prohíbe medir. Prohíbe guardar o leer en el dispositivo sin permiso, salvo que sea medición de audiencia del propio sitio. Aquí está la diferencia, dibujada.";
+  "La ley no prohíbe medir. Condiciona a tu permiso guardar o leer en el dispositivo, con una excepción sujeta a condiciones para la audiencia del propio sitio.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

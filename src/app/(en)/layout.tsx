@@ -14,11 +14,11 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://sealmetrics.com"),
-  title: "Sealmetrics — Complete Analytics for eCommerce",
+  title: "Sealmetrics — Cookieless Analytics for eCommerce",
   description:
     "Cookieless web analytics for eCommerce. No cookies, nothing stored on the device, no persistent identifier, visitor data in the EU. From €499/mo.",
   openGraph: {
-    title: "Sealmetrics — Complete Analytics for eCommerce",
+    title: "Sealmetrics — Cookieless Analytics for eCommerce",
     description:
       "GA4 did not record 29% of visits on a measured Shopify store. Sealmetrics measures without cookies or sampling. From €499/mo.",
     url: "https://sealmetrics.com",
@@ -30,14 +30,14 @@ export const metadata: Metadata = {
         url: ogImage("/"),
         width: 1200,
         height: 630,
-        alt: "Sealmetrics — Complete Analytics for eCommerce",
+        alt: "Sealmetrics — Cookieless Analytics for eCommerce",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Sealmetrics — Complete Analytics for eCommerce",
+    title: "Sealmetrics — Cookieless Analytics for eCommerce",
     description:
       "GA4 did not record 29% of visits on a measured Shopify store. Sealmetrics measures without cookies or sampling.",
     images: [ogImage("/")],

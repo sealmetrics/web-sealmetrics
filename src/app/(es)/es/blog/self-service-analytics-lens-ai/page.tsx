@@ -13,11 +13,11 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Analítica self-service con LENS AI",
   description:
-    "Apuntar un LLM a tu dato es lo fácil. La infraestructura que hace fiables sus respuestas: dato cookieless completo más el MCP de Sealmetrics, como LENS AI.",
+    "Apuntar un LLM a tu dato es lo fácil. La infraestructura que hace fiables sus respuestas: dato medido sin cookies más el MCP de Sealmetrics, como LENS AI.",
   openGraph: {
     title: "Qué hace falta para que la analítica self-service funcione de verdad",
     description:
-      "Dato cookieless completo, un MCP semántico que el modelo no puede malinterpretar, un playbook de analista codificado y guardarraíles arquitectónicos. Cómo Sealmetrics lo integra como LENS AI.",
+      "Dato medido sin cookies, un MCP semántico que el modelo no puede malinterpretar, un playbook de analista codificado y guardarraíles arquitectónicos. Cómo Sealmetrics lo integra como LENS AI.",
     type: "article",
     images: [ogImage("/es/blog/self-service-analytics-lens-ai/")],
     url: "https://sealmetrics.com/es/blog/self-service-analytics-lens-ai/",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Qué hace falta para que la analítica self-service funcione de verdad",
-    description: "Dato cookieless completo, un MCP semántico que el modelo no puede malinterpretar, un playbook de analista codificado y guardarraíles arquitectónicos. Cómo Sealmetrics lo integra como LENS AI.",
+    description: "Dato medido sin cookies, un MCP semántico que el modelo no puede malinterpretar, un playbook de analista codificado y guardarraíles arquitectónicos. Cómo Sealmetrics lo integra como LENS AI.",
     images: [ogImage("/es/blog/self-service-analytics-lens-ai/")],
   },
   alternates: {
@@ -83,7 +83,7 @@ const comparison = [
   {
     aspect: "Exposición de dato personal",
     naive: "Posible — las filas en bruto pueden llevar PII",
-    mcp: "Imposible — nada que identifique a nadie por construcción, rechazado en la herramienta",
+    mcp: "Bloqueado — no se guardan identificadores directos; la herramienta rechaza el dato personal",
   },
   {
     aspect: "Atribución",
@@ -101,7 +101,7 @@ const faqs = [
   {
     question: "¿Qué es la analítica self-service con LENS AI?",
     answer:
-      "Es la capacidad de que una persona no técnica —un CMO, un responsable de growth, un eCommerce manager— haga una pregunta en lenguaje natural y obtenga la respuesta directamente de su propia analítica, sin escribir SQL, sin rebuscar en dashboards y sin abrir un ticket a un analista. LENS AI es la marca paraguas de la IA de Sealmetrics; el MCP de Sealmetrics expone varias decenas de herramientas de solo lectura que un modelo como Claude, ChatGPT o Cursor llama en nombre del usuario para traer dato real y completo.",
+      "Es la capacidad de que una persona no técnica —un CMO, un responsable de growth, un eCommerce manager— haga una pregunta en lenguaje natural y obtenga la respuesta directamente de su propia analítica, sin escribir SQL, sin rebuscar en dashboards y sin abrir un ticket a un analista. LENS AI es la marca paraguas de la IA de Sealmetrics; el MCP de Sealmetrics expone varias decenas de herramientas de solo lectura que un modelo como Claude, ChatGPT o Cursor llama en nombre del usuario para traer dato real y medido.",
   },
   {
     question: "¿Por qué apuntar un LLM a GA4 suele dar respuestas equivocadas?",
@@ -141,7 +141,7 @@ export default function Page() {
         data={articleSchema({
           headline: "Qué hace falta para que la analítica self-service funcione de verdad",
           description:
-            "El dato cookieless completo más un MCP semántico permiten que cualquiera consulte su propia analítica en lenguaje natural, sin un analista en medio.",
+            "El dato medido sin cookies más un MCP semántico permiten que cualquiera consulte su propia analítica en lenguaje natural, sin un analista en medio.",
           ...dates,
           url: "/es/blog/self-service-analytics-lens-ai",
           category: "IA y Analítica",
@@ -345,7 +345,7 @@ export default function Page() {
               El self-service es peligroso cuando deja que la gente genere números de aspecto autoritario que nadie puede defender. Cuatro cosas lo mantienen con los pies en la tierra, y las cuatro son estructurales, no una promesa:
             </p>
             <ul className="space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
-              <li><strong>Nada que identifique a nadie, por construcción.</strong> Las herramientas a nivel de evento validan contra el dato personal y lo rechazan. El modelo no puede sacar a una persona porque nunca se almacenó una persona.</li>
+              <li><strong>Nada que identifique directamente a una persona, por construcción.</strong> Las herramientas a nivel de evento validan contra el dato personal y lo rechazan. El modelo no puede sacar a una persona porque nunca se almacenó una persona.</li>
               <li><strong>Medición solo agregada.</strong> No hay journeys por usuario, no hay identificadores entre sesiones, no hay modelos multi-touch — así que el modelo no puede fabricar uno. Solo responde lo que las cuentas agregadas pueden responder.</li>
               <li><strong>Una definición por concepto.</strong> Como cada herramienta lleva una única métrica canónica, dos personas que preguntan lo mismo con palabras distintas obtienen el mismo número. La consistencia la impone la superficie, no la disciplina.</li>
               <li><strong>Procedencia que puedes rastrear.</strong> Cada respuesta se resuelve a una herramienta con nombre sobre un periodo explícito en la zona horaria de tu cuenta — así que siempre puedes ver qué métrica la produjo, y la atribución es a <Link href="/es/glossary/revenue-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">último clic, a nivel de evento</Link>.</li>
@@ -371,7 +371,7 @@ export default function Page() {
               El arranque más ligero posible es la demo abierta de LENS en <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">lens-lite.sealmetrics.com</code>, que ejecuta todo el bucle self-service sobre datos de ejemplo — pídele mejorar el ROAS, encontrar crecimiento o recortar desperdicio, y observa cómo recorre el método. Cuando tengas dato real, conecta el MCP en <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">mcp.sealmetrics.com</code> desde Claude, ChatGPT, Cursor o Claude Code; el mismo servidor puede incluso dar de alta un sitio nuevo desde el chat, de modo que la herramienta que responde tus preguntas es también la que te configura. La base de medición está cubierta de principio a fin en la página de <Link href="/es/how-it-works" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cómo funciona</Link>.
             </p>
             <p>
-              La conclusión es simple, y es el hilo conductor de las cuatro capas: la analítica self-service no empieza por el modelo. Empieza por un dato lo bastante completo para confiar en él y una superficie lo bastante acotada para que el modelo no pueda malinterpretarla. Acierta en eso — como hace Sealmetrics — y la cola del analista se responde casi sola.
+              La conclusión es simple, y es el hilo conductor de las cuatro capas: la analítica self-service no empieza por el modelo. Empieza por un dato medido, no modelado, en el que se pueda confiar, y una superficie lo bastante acotada para que el modelo no pueda malinterpretarla. Acierta en eso — como hace Sealmetrics — y la cola del analista se responde casi sola.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">

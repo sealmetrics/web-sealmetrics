@@ -299,7 +299,7 @@ export default function Page() {
                 /es/gdpr-analytics
               </Link>
               . En la parte del RGPD queda un identificador seudonimizado que
-              rota cada día, con su base legal.
+              se vuelve a cifrar cada día en nuestros servidores, con su base legal.
             </p>
             <p>
               Así se plantea{" "}

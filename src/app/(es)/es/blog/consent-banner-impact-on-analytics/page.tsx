@@ -209,9 +209,11 @@ export default function ConsentBannerImpactPageEs() {
             >
               analítica cookieless
             </Link>{" "}
-            no guarda nada en el dispositivo ni usa un identificador persistente:
-            el identificador de sesión cambia de clave cada día y no se puede
-            reconstruir, y los informes son agregados. Si hace falta consentimiento
+            no guarda nada en el dispositivo ni ningún identificador persistente:
+            el hash del dispositivo que calcula el navegador se vuelve a cifrar en
+            nuestros servidores con una clave diaria que después se destruye, así
+            que no se pueden enlazar visitas de días distintos. Los informes son
+            agregados. Si hace falta consentimiento
             depende de tu autoridad y de lo que midas; lo explicamos país por país en{" "}
             <Link
               href="/es/gdpr-analytics"

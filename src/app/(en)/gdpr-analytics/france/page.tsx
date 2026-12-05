@@ -99,7 +99,7 @@ const faqs = [
   },
   {
     q: "What does the privacy policy still need to say?",
-    a: "Transparency is required even when consent is not. The privacy policy must describe the analytics tool, its purpose, the data categories processed (channel, landing page, aggregate counts), the retention period, and the lawful basis (Art. 6(1)(f) legitimate interest, paired with the ePrivacy Art. 5(3) exemption). A privacy policy template is included in our TPSR package.",
+    a: "Transparency is required even when consent is not. The privacy policy must describe the analytics tool, its purpose, the data categories processed (channel, landing page, aggregate counts), the retention period, and the lawful basis (Art. 6(1)(f) legitimate interest, paired with the ePrivacy Art. 5(3) exemption). We publish a privacy policy template you can adapt.",
   },
 ];
 
@@ -175,9 +175,7 @@ export default function GdprAnalyticsFrancePage() {
             aggregate-only reporting. Sealmetrics is designed around
             these criteria — no persistent identifier is kept, no cookie is set,
             no IP is stored, no cross-site data path exists — and our
-            self-assessment against them is public. Whether consent is
-            required depends on your authority and on what you measure;
-            see the GDPR analytics overview.
+            self-assessment against them is public. According to our self-assessment, Sealmetrics&apos; audience measurement meets the CNIL criteria and can be used without consent when correctly configured. Attribution features are assessed separately. Not a certification.
           </>
         }
         bullets={[
@@ -250,7 +248,7 @@ export default function GdprAnalyticsFrancePage() {
               a public blog post
             </Link>{" "}
             — copy patterns directly into your DPO review, or send the
-            link with our DPA and the TPSR package. Two examples of the
+            link with our DPA and Security Overview. Two examples of the
             shape:
           </p>
 
@@ -343,7 +341,7 @@ export default function GdprAnalyticsFrancePage() {
                 Transparency obligations apply regardless of consent.
                 The privacy policy must mention the analytics tool, its
                 purpose, data categories, retention, and lawful basis.
-                A template is included in our TPSR package.
+                We publish a privacy policy template you can adapt.
               </p>
             </div>
           </div>
@@ -476,8 +474,8 @@ export default function GdprAnalyticsFrancePage() {
             </em>. Resuelta.
           </>
         }
-        ledeEn="Book a walkthrough with the founder. Bring your DPO. We answer the 14 self-assessment points live and ship the DPA + TPSR package on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos los 14 puntos en directo y enviamos DPA + TPSR en la llamada."
+        ledeEn="Book a walkthrough with the founder. Bring your DPO. We answer the 14 self-assessment points live and walk you through the DPA and Security Overview on the call."
+        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos los 14 puntos en directo y repasamos contigo el DPA y el Security Overview en la llamada."
       />
     </V5Page>
   );

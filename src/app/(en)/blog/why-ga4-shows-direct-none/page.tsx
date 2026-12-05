@@ -176,7 +176,7 @@ export default function WhyGa4ShowsDirectNonePage() {
               40% of inbound traffic had no source or medium in the previous stack,
               and 35% of the bookings GA4 recorded had no channel. That is the gap
               the{" "}
-              <Link href="/complete-data" className={link}>complete data</Link>{" "}
+              <Link href="/complete-data" className={link}>measured, not modelled</Link>{" "}
               argument starts from; this piece is about where it comes from.
             </p>
 

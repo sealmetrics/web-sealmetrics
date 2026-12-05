@@ -151,7 +151,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             <ul className={dashList}>
               <li>Consent-based analytics loses the visitors who reject or ignore the cookie banner; minimising the data strengthens your legal position, whatever the answer to the consent question</li>
               <li>Two rules apply: ePrivacy Article 5(3) for what is stored on or read from the device, and the GDPR for personal data</li>
-              <li>Sealmetrics stores nothing on the device and keeps no persistent identifier: its session identifier is re-keyed daily and cannot be rebuilt, the data is pseudonymised, not anonymous, and reports are always aggregated</li>
+              <li>Sealmetrics stores nothing on the device and keeps no stored persistent identifier (re-keyed daily); the data is pseudonymised, not anonymous, and reports are always aggregated</li>
               <li>Country-specific rules (TDDDG in Germany, the CNIL&apos;s criteria in France) add requirements beyond the baseline</li>
             </ul>
             <h2 className={h2}>What the GDPR Asks of Analytics</h2>
@@ -216,7 +216,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             <p>For Sealmetrics: analytics data is hosted and processed only in the EU (Dublin). Service emails go through Resend (US) under SCCs; the full list of sub-processors is Annex 3 of the <Link href="/dpa" className={link}>DPA</Link>.</p>
             <h2 className={h2}>How Sealmetrics Handles the GDPR</h2>
             <h3 className={h3}>Device Access and Personal Data</h3>
-            <p>The reasoning has two parts. Nothing is stored on the user&apos;s device, but the tracker reads standard browser properties to compute a session identifier, which engages ePrivacy Article 5(3); Sealmetrics assesses that read against the audience-measurement criteria, and whether it is exempt from consent depends on your authority. And there is no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt, and reports are aggregated; that short-lived pseudonymised data, which is not anonymous, is processed under legitimate interest, Article 6(1)(f). This is our self-assessment; in Germany it is an open question.</p>
+            <p>The reasoning has two parts. Nothing is stored on the user&apos;s device, but the tracker reads standard browser properties to compute a session identifier, which engages ePrivacy Article 5(3); Sealmetrics assesses that read against the audience-measurement criteria, and whether it is exempt from consent depends on your authority. And no persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are aggregated; that short-lived pseudonymised data, which is not anonymous, is processed under legitimate interest, Article 6(1)(f). This is our self-assessment; in Germany it is an open question.</p>
             <p><strong>The technical foundation</strong>: the tracker computes, in the browser, a hash of standard device characteristics and never writes it to the device. Before anything is stored, the server re-keys it with a secret and a daily salt that is destroyed on rotation, so the stored identifier changes every day and two days of the same device cannot be linked. A session ends after 2 hours of inactivity. The site&apos;s account ID in the hash prevents correlation across sites. See <Link href="/docs/security-privacy/what-we-track#6-session-identifier" className={link}>what we track</Link>.</p>
             <h3 className={h3}>No IP Storage</h3>
             <p>We don&apos;t store IP addresses — not full, not truncated, not hashed. When a pageview arrives, the IP is checked in flight against a public list of automated-traffic IPs, and not kept. Country comes from the browser timezone, not the IP.</p>
@@ -269,7 +269,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             </ul>
             <h3 className={h3}>Step 3: Legal Documentation</h3>
             <p><strong>Privacy policy</strong> — add or update your analytics section, for example:</p>
-            <pre className={pre}><code>{"We use Sealmetrics for web analytics. Sealmetrics collects minimal\nusage data (pages viewed, referral sources, aggregate engagement)\nwithout cookies and without storing IP addresses. Nothing is stored\non your device; standard browser properties are read only to compute\na session identifier that changes daily and cannot link your visits\nacross days; once rotated, it cannot be reconstructed. This\npseudonymised data is processed on the basis of our legitimate\ninterest (GDPR Art. 6(1)(f)), the per-hit log is kept for one day,\nand reports are aggregated. Analytics data\nis retained for 24 months for trend analysis and hosted and\nprocessed only in the EU (Dublin, Ireland). You can object at\n[link to your objection page]; we will then stop loading the\nanalytics script for you."}</code></pre>
+            <pre className={pre}><code>{"We use Sealmetrics for web analytics. Sealmetrics collects minimal\nusage data (pages viewed, referral sources, aggregate engagement)\nwithout cookies and without storing IP addresses. Nothing is stored\non your device; standard browser properties are read only to compute\na device hash. No persistent identifier is stored: that hash is\nre-keyed on Sealmetrics' servers with a daily key that is then\ndestroyed, so visits cannot be linked across days. This\npseudonymised data is processed on the basis of our legitimate\ninterest (GDPR Art. 6(1)(f)), the per-hit log is kept for one day,\nand reports are aggregated. Analytics data\nis retained for 24 months for trend analysis and hosted and\nprocessed only in the EU (Dublin, Ireland). You can object at\n[link to your objection page]; we will then stop loading the\nanalytics script for you."}</code></pre>
             <p><strong>Internal records</strong>:</p>
             <ul className={dashList}>
               <li>What is stored, field by field, and how long (per-hit log one day, aggregated reports 24 months)</li>
@@ -322,7 +322,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             <ol className="list-decimal pl-5 space-y-2">
               <li><strong>Cookieless</strong>: nothing stored on the device; the browser properties read for the session identifier are assessed against the audience-measurement criteria</li>
               <li><strong>No IP storage</strong>: IPs are checked in flight for bots and not kept</li>
-              <li><strong>Session-based</strong>: an identifier that rotates daily, with no cross-day or cross-site tracking</li>
+              <li><strong>Session-based</strong>: no stored persistent identifier (re-keyed daily), with no cross-day or cross-site tracking</li>
               <li><strong>EU location</strong>: analytics data hosted and processed only in the EU (Dublin)</li>
               <li><strong>Purpose limitation</strong>: audience measurement only — no advertising integrations, no data selling</li>
               <li><strong>Documented retention</strong>: 24 months, purged automatically</li>
@@ -338,7 +338,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
               <li><strong>Update your privacy policy</strong> with specific disclosures</li>
               <li><strong>Sign a DPA</strong> with your analytics provider</li>
             </ol>
-            <p>Sealmetrics is designed for that position: nothing stored on the device, a session identifier that rotates daily, no IP storage, analytics data hosted and processed only in the EU (Dublin), and 24-month retention with automatic purging.</p>
+            <p>Sealmetrics is designed for that position: nothing stored on the device, no stored persistent identifier (re-keyed daily), no IP storage, analytics data hosted and processed only in the EU (Dublin), and 24-month retention with automatic purging.</p>
           </div>
 
           <CommercialModule hook="Preparing the analytics file for your DPO? Start with a setup that stores nothing on the device and no IP addresses." />

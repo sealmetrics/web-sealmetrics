@@ -62,7 +62,7 @@ const FAQ = [
   },
   {
     "question": "Can cookieless analytics help with GDPR compliance?",
-    "answer": "It can make the assessment simpler, but it does not settle it. Sealmetrics keeps no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt, and reports are always aggregated. That data is pseudonymised, not anonymous, and Sealmetrics processes it under legitimate interest, Article 6(1)(f). Separately, nothing is written to the device, but the tracker reads standard browser properties to compute its session identifier, which engages ePrivacy Article 5(3); whether that read is exempt from consent depends on your authority's audience-measurement criteria. Sealmetrics is designed against the CNIL's published criteria (self-assessed; the CNIL does not certify or approve individual tools)."
+    "answer": "It can make the assessment simpler, but it does not settle it. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are always aggregated. That data is pseudonymised, not anonymous, and Sealmetrics processes it under legitimate interest, Article 6(1)(f). Separately, nothing is written to the device, but the tracker reads standard browser properties to compute its session identifier, which engages ePrivacy Article 5(3); whether that read is exempt from consent depends on your authority's audience-measurement criteria. Sealmetrics is designed against the CNIL's published criteria (self-assessed; the CNIL does not certify or approve individual tools)."
   },
   {
     "question": "What's the difference between cookieless and cookie-free analytics?",
@@ -90,7 +90,7 @@ const FAQ = [
   },
   {
     "question": "How do I explain cookieless analytics to my DPO?",
-    "answer": "Tell your Data Protection Officer: Nothing stored on the device: no cookies; the session identifier is re-keyed daily and cannot be rebuilt, and computing it reads standard browser properties, which engages ePrivacy Article 5(3). No IP storage: IP addresses are never stored, not even hashed. Legal basis: legitimate interest, Article 6(1)(f), for minimal pseudonymised (not anonymous) data; reports are aggregated. CNIL exemption criteria: architecture designed against the CNIL's published criteria (self-assessed — the CNIL does not certify tools). Whether consent is required depends on your authority and on what you measure. Give your DPO the CNIL's guidelines on audience measurement and Sealmetrics' data processing documentation, including the DPA."
+    "answer": "Tell your Data Protection Officer: Nothing stored on the device: no cookies, and no stored persistent identifier (the device hash is re-keyed daily on our servers); computing that hash reads standard browser properties, which engages ePrivacy Article 5(3). No IP storage: IP addresses are never stored, not even hashed. Legal basis: legitimate interest, Article 6(1)(f), for minimal pseudonymised (not anonymous) data; reports are aggregated. CNIL exemption criteria: architecture designed against the CNIL's published criteria (self-assessed — the CNIL does not certify tools). Whether consent is required depends on your authority and on what you measure. Give your DPO the CNIL's guidelines on audience measurement and Sealmetrics' data processing documentation, including the DPA."
   },
   {
     "question": "Can cookieless analytics replace Google Analytics completely?",
@@ -184,7 +184,7 @@ export default function CookielessAnalyticsVsCookieBasedPage() {
               <li><strong>Server-side processing</strong>: data processed on the backend, not in client-side cookies</li>
               <li><strong>No IP storage</strong>: IP addresses are never stored, not even hashed</li>
               <li><strong>Isolated hits</strong>: individual pageviews measured without cross-session linking</li>
-              <li><strong>Ephemeral identifier</strong>: the session identifier rotates daily and, once rotated, not even Sealmetrics can reconstruct it; reports are always aggregated</li>
+              <li><strong>Ephemeral identifier</strong>: no stored persistent identifier (re-keyed daily on our servers with a key that is then destroyed); reports are always aggregated</li>
             </ul>
             <p>Sealmetrics uses a dual approach:</p>
             <ol className="list-decimal pl-5 space-y-2">
@@ -260,7 +260,7 @@ export default function CookielessAnalyticsVsCookieBasedPage() {
               <li>No cross-session identifiers = no profile can be assembled</li>
               <li>Aggregate output only = non-identifying reports</li>
             </ul>
-            <p>Sealmetrics relies on legitimate interest, Article 6(1)(f), for the short-lived pseudonymised operational data: the identifier rotates daily and, once rotated, not even Sealmetrics can reconstruct it, and the per-hit log is purged after one day. We don&apos;t store IPs: to filter bots we check the IP in flight against a public list of automated-traffic IPs, and don&apos;t keep it (Recital 49).</p>
+            <p>Sealmetrics relies on legitimate interest, Article 6(1)(f), for the short-lived pseudonymised operational data: no persistent identifier is stored, because the device hash is re-keyed on our servers with a daily key that is then destroyed, and the per-hit log is purged after one day. We don&apos;t store IPs: to filter bots we check the IP in flight against a public list of automated-traffic IPs, and don&apos;t keep it (Recital 49).</p>
             <p>The CNIL&apos;s 2020 guidelines set the criteria under which audience measurement can be exempt from consent. Sealmetrics&apos; architecture is designed to meet those published criteria. Note that the CNIL does not certify, approve, or validate individual analytics tools, and no supervisory authority operates such a scheme — see our <Link href="/docs/compliance/cnil-self-assessment" className={link}>CNIL self-assessment</Link> for a criterion-by-criterion analysis.</p>
             <p>The legal distinction: cookie-based analytics <strong>requires consent</strong>; cookieless analytics can be <strong>designed to fall within the exemption</strong>. Whether a deployment does is for you and your DPO to assess, and in Germany it is an open question.</p>
             <h2 className={h2}>Data Loss Analysis: The Consent Gap</h2>

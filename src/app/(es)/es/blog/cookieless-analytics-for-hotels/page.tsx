@@ -49,7 +49,7 @@ const FAQ = [
   {
     question: "¿Qué es la analítica sin cookies para hoteles?",
     answer:
-      "Es una forma de medir la web de venta directa de un hotel —llegadas, búsquedas de disponibilidad y reservas confirmadas— sin cookies, sin almacenamiento en el dispositivo del huésped y sin identificadores personales. Cada reserva se atribuye a último clic al origen de la sesión en la que ocurre, y los totales agregados por canal se contrastan con el PMS o el CRM.",
+      "Es una forma de medir la web de venta directa de un hotel —llegadas, búsquedas de disponibilidad y reservas confirmadas— sin cookies, sin almacenamiento en el dispositivo del huésped y sin identificadores directos de la persona. Cada reserva se atribuye a último clic al origen de la sesión en la que ocurre, y los totales agregados por canal se contrastan con el PMS o el CRM.",
   },
   {
     question: "¿La analítica sin cookies sigue a cada huésped entre visitas?",

@@ -14,13 +14,13 @@ import { mcpSetupSteps } from "@/lib/content/mcp-setup";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "AI Analytics — Private AI on Complete, EU-Hosted Data",
+  title: "AI Analytics — Private AI on Measured, EU-Hosted Data",
   description:
-    "AI analytics you can trust: complete cookieless data, a semantic MCP and private EU-hosted AI. Ask Claude or ChatGPT about revenue — no one identifiable.",
+    "AI analytics you can trust: measured cookieless data, a semantic MCP and private EU-hosted AI. Ask Claude or ChatGPT about revenue, no cookies.",
   openGraph: {
-    title: "AI Analytics — Private AI on Complete, EU-Hosted Data",
+    title: "AI Analytics — Private AI on Measured, EU-Hosted Data",
     description:
-      "Point an LLM at incomplete GA4 data and it invents answers. Sealmetrics is AI analytics done right: complete data, a semantic MCP, and private AI in the EU.",
+      "Point an LLM at incomplete GA4 data and it invents answers. Sealmetrics is AI analytics done right: measured data, a semantic MCP, and private AI in the EU.",
     type: "website",
     images: [ogImage("/ai-analytics/")],
     url: "https://sealmetrics.com/ai-analytics/",
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "AI Analytics — Private AI on Complete, EU-Hosted Data",
-    description: "Complete data. A semantic MCP. Private AI in the EU. Ask your analytics in plain language.",
+    title: "AI Analytics — Private AI on Measured, EU-Hosted Data",
+    description: "Measured, not modelled, data. A semantic MCP. Private AI in the EU. Ask your analytics in plain language.",
     images: [ogImage("/ai-analytics/")],
   },
   alternates: {
@@ -74,7 +74,7 @@ const faqs = [
   },
   {
     q: "Does AI analytics require cookies or personal data?",
-    a: "It does not have to. Sealmetrics measures aggregate events with no cookies, no localStorage, no persistent identifier (the session identifier is re-keyed daily and cannot be rebuilt), and attributes revenue last-click at the event level. Because there is no persistent identifier by construction, the AI layer cannot reconstruct an individual journey or run multi-touch models — it answers only what aggregate data can answer, which is what keeps the answers honest.",
+    a: "It does not have to. Sealmetrics measures aggregate events with no cookies, no localStorage, no stored persistent identifier (re-keyed daily), and attributes revenue last-click at the event level. Because there is no persistent identifier by construction, the AI layer cannot reconstruct an individual journey or run multi-touch models — it answers only what aggregate data can answer, which is what keeps the answers honest.",
   },
 ];
 
@@ -103,16 +103,16 @@ const pillars = [
   {
     eyebrow: "Your choice",
     title: "Choose the algorithm",
-    body: "Use Sealmetrics private AI, or bring your own Anthropic, OpenAI, Gemini or DeepSeek key, or connect the hosted MCP from your own client. Same complete data underneath — you only pick the model.",
+    body: "Use Sealmetrics private AI, or bring your own Anthropic, OpenAI, Gemini or DeepSeek key, or connect the hosted MCP from your own client. Same measured data underneath — you only pick the model.",
     metric: "BYOK",
     metricLabel: "or private AI, or MCP",
   },
   {
     eyebrow: "The guardrail",
-    title: "No one identifiable, honest answers",
+    title: "No direct identifiers, honest answers",
     body: "Aggregate-only measurement: no per-user journeys, no cross-session identifiers, no multi-touch models. The model cannot fabricate a person because none was ever stored.",
-    metric: "0 PII",
-    metricLabel: "by construction",
+    metric: "0 direct IDs",
+    metricLabel: "stored, by construction",
   },
   {
     eyebrow: "The receipt",
@@ -127,7 +127,7 @@ const comparisonRows: Array<{ feature: string; generic: string; native: string }
   { feature: "Data foundation", generic: "Cookie-based, consent-gated (partial)", native: "Cookieless, aggregate, never sampled" },
   { feature: "How the AI reads it", generic: "Raw SQL against unseen tables", native: "Semantic MCP — named tools" },
   { feature: "Wrong-but-plausible answers", generic: "High — a staging column looks real", native: "Structurally constrained" },
-  { feature: "Personal data exposure", generic: "Possible — raw rows carry PII", native: "None — 0 PII by construction" },
+  { feature: "Personal data exposure", generic: "Possible — raw rows carry PII", native: "No direct identifiers stored; the session identifier is pseudonymised and short-lived" },
   { feature: "Where inference runs", generic: "Warehouse creds to a US model", native: "Private AI in the EU, or your key" },
   { feature: "Data residency", generic: "Mostly US", native: "EU — Dublin + Paris" },
   { feature: "Attribution", generic: "Whatever the schema encodes", native: "Last-click per session" },
@@ -138,7 +138,7 @@ const useCases = [
   {
     role: "CMO",
     headline: "Ask why ROAS moved, get an answer",
-    body: "“Why were sales soft this week?” returns a diagnosis — traffic vs conversion, which channel, which landing page — grounded in complete data, not a modeled estimate.",
+    body: "“Why were sales soft this week?” returns a diagnosis — traffic vs conversion, which channel, which landing page — grounded in measured data, not a modeled estimate.",
   },
   {
     role: "eCommerce Manager",
@@ -148,7 +148,7 @@ const useCases = [
   {
     role: "CTO / DPO",
     headline: "An AI layer compliance signs off on",
-    body: "Private AI hosted in the EU, no data that identifies anyone, no third-party model training, a DPA included. The AI never sees a person because none was ever stored.",
+    body: "Private AI hosted in the EU, nothing that identifies a person directly, no third-party model training, a DPA included. The AI never sees a person because none was ever stored.",
   },
   {
     role: "AI builder",
@@ -191,7 +191,7 @@ export default function AiAnalyticsPage() {
             </h1>
             <p className="mt-8 text-[19px] leading-[1.6] text-ink-soft max-w-[68ch]">
               Point an LLM at incomplete, cookie-based analytics and it invents confident, wrong answers.
-              Sealmetrics is AI analytics built the other way round — complete cookieless data, a semantic
+              Sealmetrics is AI analytics built the other way round — measured cookieless data, a semantic
               MCP the model can&apos;t misread, and private AI hosted in the EU. Ask Claude or ChatGPT your
               revenue questions and get a number you can defend.
             </p>
@@ -210,7 +210,7 @@ export default function AiAnalyticsPage() {
               </Link>
             </div>
             <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.12em] mt-8">
-              Private AI · EU-hosted · 0 PII
+              Private AI · EU-hosted · No direct identifiers
             </p>
           </div>
         </div>
@@ -227,7 +227,7 @@ export default function AiAnalyticsPage() {
         }
         bullets={[
           <>Generic AI on GA4: partial data, PII risk, US inference, plausible-but-wrong answers.</>,
-          <>Sealmetrics: cookieless data, 0 PII, EU private AI, last-click attribution.</>,
+          <>Sealmetrics: cookieless data, no direct identifiers stored, EU private AI, last-click attribution.</>,
           <>Connect Claude, ChatGPT, Cursor or Claude Code via MCP — or bring your own model key.</>,
         ]}
       />
@@ -447,10 +447,10 @@ export default function AiAnalyticsPage() {
               Four steps, about two minutes. What makes this different from every other analytics MCP
               is what sits behind it: the visitor data path is EU-only, hosted in Dublin; the model
               runs on Scaleway in Paris or on your own key; and the measurement is aggregated and
-              keeps no data that identifies anyone, so there is no personal identifier to hand a model in the first place.
-              Attribution is last-click on the complete dataset — see{" "}
+              stores no direct identifier; the session identifier is pseudonymised and short-lived, so there is no persistent personal identifier to hand a model in the first place.
+              Attribution is last-click on measured, unmodelled data — see{" "}
               <Link href="/complete-data" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-                complete data
+                measured, not modelled
               </Link>{" "}
               for why that matters more than the model you pick.
             </p>
@@ -496,7 +496,7 @@ export default function AiAnalyticsPage() {
         locale="en"
         titleEn={
           <>
-            Give your AI complete data.{" "}
+            Give your AI measured data.{" "}
             <em className="not-italic font-medium text-acid">
               Then trust what it tells you.
             </em>
@@ -504,7 +504,7 @@ export default function AiAnalyticsPage() {
         }
         titleEs={
           <>
-            Dale a tu IA datos completos.{" "}
+            Dale a tu IA datos medidos.{" "}
             <em className="not-italic font-medium text-acid">
               Y fíate de lo que te diga.
             </em>

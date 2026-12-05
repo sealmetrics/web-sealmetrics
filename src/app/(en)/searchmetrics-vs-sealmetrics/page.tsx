@@ -212,8 +212,10 @@ export default function SearchmetricsVsSealmetricsPage() {
                 cookieless analytics
               </Link>{" "}
               built for eCommerce. It sets no cookies and stores nothing on the
-              device, and it keeps no persistent identifier: the session
-              identifier is re-keyed daily and cannot be rebuilt.
+              device. No persistent identifier is stored: the device hash
+              computed in the browser is re-keyed on our servers with a daily
+              key that is then destroyed, so visits cannot be linked across
+              days.
             </p>
             <p>
               A cookie-based tool reports only the share of traffic that accepted
@@ -282,7 +284,7 @@ export default function SearchmetricsVsSealmetricsPage() {
           <p className="text-[0.9rem] leading-[1.7] text-muted-light mt-6">
             Not sure yet? Start with{" "}
             <Link href="/complete-data" className="underline">
-              what complete data means
+              what measured, not modelled, means
             </Link>{" "}
             or the{" "}
             <Link href="/vs-ga4" className="underline">

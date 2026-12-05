@@ -285,7 +285,7 @@ export default function ConsentModeMeasuredVsModelledPage() {
               conversion is observed with its channel rather than estimated. Nothing is
               modelled, and the same numbers are in the dashboard, the API and the export.
               The architecture is explained in{" "}
-              <Link href="/complete-data" className={link}>complete data</Link>, and the{" "}
+              <Link href="/complete-data" className={link}>measured, not modelled</Link>, and the{" "}
               <Link href="/pricing" className={link}>plans</Link> are built around traffic
               volume rather than per-session sampling.
             </p>

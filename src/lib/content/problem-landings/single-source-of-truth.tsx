@@ -124,7 +124,7 @@ export const singleSourceOfTruthEn: ProblemLandingContent = {
         tool to a number none of them produces — the orders the business actually
         took — and only then compare. Why decisions skew on incomplete data is the
         argument behind{" "}
-        <Link className={link} href="/complete-data/">complete data</Link>.
+        <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
       </>
     ),
     howToName: "How to reconcile marketing data with the order total",
@@ -310,8 +310,8 @@ export const singleSourceOfTruthEs: ProblemLandingContent = {
         Nada de esto depende de fiarse más de un proveedor que de otro. Anclas
         todas las herramientas a una cifra que ninguna produce —los pedidos que el
         negocio cobró de verdad— y solo entonces comparas. Por qué las decisiones se
-        tuercen con dato incompleto es el argumento de{" "}
-        <Link className={link} href="/es/complete-data/">datos completos</Link>.
+        tuercen con dato incompleto es el argumento del{" "}
+        <Link className={link} href="/es/complete-data/">pilar de dato medido</Link>.
       </>
     ),
     howToName: "Cómo conciliar el dato de marketing con el total de pedidos",

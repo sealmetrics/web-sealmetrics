@@ -245,7 +245,7 @@ export const saasEn: ProblemLandingContent = {
     title: <>It measures acquisition.<br /><em>Not the account.</em></>,
     body: (
       <>
-        These limits come from measuring without identifying anyone. Attribution is{" "}
+        These limits come from measuring without a persistent identifier. Attribution is{" "}
         <Link className={link} href="/glossary/last-click-attribution/">last click</Link>{" "}
         within each session, by design, and what happens after login belongs to
         tools that know the user.
@@ -268,7 +268,7 @@ export const saasEn: ProblemLandingContent = {
     { question: "Can Sealmetrics measure trial-to-paid conversion?", answer: "Not per account. It does not identify visitors across sessions, so it cannot link a payment to the trial that preceded it. A ratio of subscriptions to sign-ups over a period can be read, but it is not a cohort: payments in one month come partly from trials started earlier, and each payment is credited to the session in which it happens. Account-level trial-to-paid belongs in the billing system or product analytics." },
     { question: "Does it keep the source when sign-up happens in the app?", answer: "Yes, when the marketing site and the app use the same tracker account and share a root domain: moving from www to app is internal navigation, so the session keeps its source. If the flow passes through a login or payment page on another domain, register that domain as a passthrough referrer through the Sealmetrics API." },
     { question: "Can I see which campaigns bring which plans?", answer: "Yes. Add a property such as plan or billing cycle to the sign-up or subscription conversion. The Properties report breaks each property value down by source, medium and campaign, and the BigQuery connector exports conversions with their properties. Do not put emails, names or account IDs in properties." },
-    { question: "Does Sealmetrics replace product analytics tools?", answer: "No. Product analytics tools identify users after login to measure activation, feature adoption and retention; Sealmetrics identifies no one. It covers the marketing site and the sign-up flow, where visitors have not logged in, and it can sit next to a product analytics tool without overlap." },
+    { question: "Does Sealmetrics replace product analytics tools?", answer: "No. Product analytics tools identify users after login to measure activation, feature adoption and retention; Sealmetrics stores nothing that identifies a person directly. It covers the marketing site and the sign-up flow, where visitors have not logged in, and it can sit next to a product analytics tool without overlap." },
     { question: "Which Sealmetrics plans include the API, the MCP server and BigQuery?", answer: "All of them. The REST API, the MCP server and the BigQuery connector are included on every plan, from the free Agentic tier, which covers 1 million events over the life of the account with no card, to Growth, Scale and Enterprise." },
     { question: "Does a SaaS marketing site still need a consent banner?", answer: "Sealmetrics sets no cookies and stores nothing on the visitor's device. Ad tags, chat widgets, session replay and product analytics that identify users usually do, and still need consent. Whether consent is required for Sealmetrics depends on your authority and on what you measure; see /gdpr-analytics." },
   ],
@@ -444,7 +444,7 @@ export const saasEs: ProblemLandingContent = {
     title: <>Mide la captación.<br /><em>No la cuenta.</em></>,
     body: (
       <>
-        Estos límites vienen de medir sin identificar a nadie. La atribución es a
+        Estos límites vienen de medir sin identificador persistente. La atribución es a
         último clic dentro de cada sesión, por diseño; los{" "}
         <Link className={link} href="/es/glossary/attribution-model/">modelos de atribución</Link>{" "}
         explican la diferencia, y lo que pasa después del login corresponde a
@@ -468,7 +468,7 @@ export const saasEs: ProblemLandingContent = {
     { question: "¿Puede Sealmetrics medir la conversión de prueba a pago?", answer: "No por cuenta. No identifica visitantes entre sesiones, así que no puede unir un pago con la prueba que lo precedió. Se puede leer la proporción entre suscripciones y altas en un periodo, pero no es una cohorte: los pagos de un mes vienen en parte de pruebas iniciadas antes, y cada pago se atribuye a la sesión en la que ocurre. La conversión de prueba a pago por cuenta corresponde a la facturación o a la analítica de producto." },
     { question: "¿Conserva el origen si el alta se hace dentro de la app?", answer: "Sí, cuando la web comercial y la app usan la misma cuenta del tracker y comparten dominio raíz: pasar de www a app es navegación interna, así que la sesión conserva su origen. Si el flujo pasa por una página de login o de pago en otro dominio, registra ese dominio como passthrough referrer con la API de Sealmetrics." },
     { question: "¿Puedo ver qué campañas traen qué planes?", answer: "Sí. Añade una propiedad como el plan o el ciclo de facturación a la conversión de alta o de suscripción. El informe de propiedades desglosa cada valor por source, medium y campaign, y el conector de BigQuery exporta las conversiones con sus propiedades. No pongas emails, nombres ni IDs de cuenta en las propiedades." },
-    { question: "¿Sealmetrics sustituye a las herramientas de analítica de producto?", answer: "No. Las herramientas de analítica de producto identifican al usuario tras el login para medir activación, adopción de funcionalidades y retención; Sealmetrics no identifica a nadie. Cubre la web comercial y el flujo de alta, donde los visitantes aún no han iniciado sesión, y puede convivir con una herramienta de producto sin solaparse." },
+    { question: "¿Sealmetrics sustituye a las herramientas de analítica de producto?", answer: "No. Las herramientas de analítica de producto identifican al usuario tras el login para medir activación, adopción de funcionalidades y retención; Sealmetrics no guarda nada que identifique directamente a una persona. Cubre la web comercial y el flujo de alta, donde los visitantes aún no han iniciado sesión, y puede convivir con una herramienta de producto sin solaparse." },
     { question: "¿Qué planes de Sealmetrics incluyen la API, el servidor MCP y BigQuery?", answer: "Todos. La API REST, el servidor MCP y el conector de BigQuery están incluidos en todos los planes, desde el nivel gratuito Agentic, que cubre 1 millón de eventos en toda la vida de la cuenta y no pide tarjeta, hasta Growth, Scale y Enterprise." },
     { question: "¿La web comercial de un SaaS sigue necesitando banner de consentimiento?", answer: "Sealmetrics no instala cookies ni guarda nada en el dispositivo del visitante. Las etiquetas publicitarias, los chats, la grabación de sesiones y la analítica de producto que identifica usuarios normalmente sí lo hacen, y siguen necesitando consentimiento. Si hace falta consentimiento para Sealmetrics depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics." },
   ],

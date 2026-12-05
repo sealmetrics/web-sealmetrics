@@ -72,20 +72,20 @@ export function ComparisonReveal({ answers }: ComparisonRevealProps) {
             <span className="font-medium text-text-primary">
               The bottom line:
             </span>{" "}
-            Sealmetrics would make fully visible and attributable{" "}
+            by this estimate, up to{" "}
             <span className="font-mono font-medium text-green-muted">
               {formatNumber(recovered)}
             </span>{" "}
-            sessions per month that are currently invisible to your analytics.
-            That is not a marginal improvement — it is the difference between
-            optimizing on a fraction of your traffic and scaling on all of it.
+            sessions per month that are currently invisible to your analytics
+            could be measured without cookies. How many depends on your
+            implementation — the way to know is to measure in parallel.
           </p>
         </div>
 
         {/* Social proof */}
         <p className="text-[0.8rem] text-text-secondary text-center mt-6">
-          On average, Sealmetrics customers discover 42% more sessions than
-          their previous analytics tool reported.
+          Measured case: over 48 days at Incapto, GA4 missed 29% of visits.
+          Your figure will be different: measure it.
         </p>
       </div>
     </section>

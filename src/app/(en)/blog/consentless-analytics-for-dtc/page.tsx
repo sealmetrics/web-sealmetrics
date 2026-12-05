@@ -48,12 +48,12 @@ const faqs = [
   {
     question: "Is \u201cconsentless\u201d the same as cookieless?",
     answer:
-      "No. Cookieless is a technical fact: no cookies. Whether consent is needed is a legal conclusion that depends on the deployment: what is stored on or read from the device, whether an identifier persists and what the data is used for. Sealmetrics is cookieless: no cookies, no localStorage and nothing stored on the device, and the session identifier is re-keyed daily and cannot be rebuilt. Whether that settles the consent question for your site is for your DPO to assess against your authority's criteria.",
+      "No. Cookieless is a technical fact: no cookies. Whether consent is needed is a legal conclusion that depends on the deployment: what is stored on or read from the device, whether an identifier persists and what the data is used for. Sealmetrics is cookieless: no cookies, no localStorage and nothing stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Whether that settles the consent question for your site is for your DPO to assess against your authority's criteria.",
   },
   {
     question: "Does cookieless analytics track individual visitors?",
     answer:
-      "Sealmetrics reports in aggregate — by channel, campaign, landing page, country. Within a visit, hits are grouped by a session identifier derived from browser properties; it is re-keyed daily and cannot be linked across days, so there is no per-visitor profile and no returning-user recognition. While it exists, that identifier is pseudonymised data, not anonymous.",
+      "Sealmetrics reports in aggregate — by channel, campaign, landing page, country. Within a visit, hits are grouped by a session identifier derived from browser properties. No persistent identifier is stored: that device hash is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days and there is no per-visitor profile and no returning-user recognition. While it exists, that identifier is pseudonymised data, not anonymous.",
   },
   {
     question: "Why does cookieless analytics matter for DTC brands in Europe?",
@@ -132,7 +132,7 @@ export default function Page() {
               Aggregate, not anonymous
             </h2>
             <p>
-              This is the part most marketers get wrong, in both directions. Sealmetrics does not build visitor profiles: there is no cookie, no localStorage key and no identifier that persists across days. Within a visit, hits are grouped by a session identifier computed from browser properties; it is re-keyed daily and cannot be rebuilt, so not even Sealmetrics can link two days. But while it exists, that identifier is pseudonymised data, not anonymous. Pageviews are counted. Conversions are counted. Channel metadata (referrer, UTM, landing page) is logged against each event. That is the entire data model.
+              This is the part most marketers get wrong, in both directions. Sealmetrics does not build visitor profiles: there is no cookie, no localStorage key and no identifier that persists across days. Within a visit, hits are grouped by a session identifier computed from browser properties. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. But while it exists, that identifier is pseudonymised data, not anonymous. Pageviews are counted. Conversions are counted. Channel metadata (referrer, UTM, landing page) is logged against each event. That is the entire data model.
             </p>
             <p>
               The implication matters: with this model, you will never see a report that says &ldquo;this customer visited three times before buying.&rdquo; The system does not know. It knows: &ldquo;Channel A drove X visits, Y conversions, €Z revenue this week.&rdquo; That is what rolls up to a CFO.
@@ -177,7 +177,7 @@ export default function Page() {
               <li>What is the data used for? (Audience statistics and revenue attribution are separate purposes; assess each one.)</li>
               <li>Where is data processed and stored? (Should be EU for European DTC brands.)</li>
               <li>Is there a DPA signed with the vendor? (Should be yes — Sealmetrics ships one by default.)</li>
-              <li>Is a TPSR (Third-Party Security Review) package available? (Should be yes for enterprise procurement.)</li>
+              <li>Is security documentation published (a DPA and a security overview), with more available on request? (Should be yes for enterprise procurement.)</li>
             </ol>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">

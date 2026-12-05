@@ -230,8 +230,10 @@ export default function ConsentBannerImpactPage() {
             >
               Cookieless analytics
             </Link>{" "}
-            stores nothing on the device and uses no persistent identifier:
-            the session identifier is re-keyed daily and cannot be rebuilt.
+            stores nothing on the device. No persistent identifier is stored:
+            the device hash computed in the browser is re-keyed on our servers
+            with a daily key that is then destroyed, so visits cannot be linked
+            across days.
             Whether consent is required depends on your authority and on what
             you measure; see the{" "}
             <Link

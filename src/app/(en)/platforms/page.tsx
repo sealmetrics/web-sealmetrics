@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     question: "Does Sealmetrics require changes to my existing cookie banner?",
-    answer: "Sealmetrics sets no cookies, so it adds no cookies to declare in your banner. It stores nothing on the device (no cookies, no localStorage) and has no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt. Whether consent is required depends on your national authority and on what you measure.",
+    answer: "Sealmetrics sets no cookies, so it adds no cookies to declare in your banner. It stores nothing on the device (no cookies, no localStorage). No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Whether consent is required depends on your national authority and on what you measure.",
   },
 ];
 import { getAlternates } from "@/lib/i18n/navigation";

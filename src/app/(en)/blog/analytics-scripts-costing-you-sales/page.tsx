@@ -91,8 +91,8 @@ export default function AnalyticsScriptsPage() {
             , and traffic erased by tracker blocking. Each one is damaging on
             its own. Together, the compound effect is devastating. The
             architectural alternative — measurement on{" "}
-            <Link href="/complete-data" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">complete data</Link>
-            , not on the surviving fraction — sits on the pillar.
+            <Link href="/complete-data" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">measured, unmodelled data</Link>
+            , not only on the consented fraction — sits on the pillar.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -237,7 +237,7 @@ export default function AnalyticsScriptsPage() {
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Persistent identifier</td>
                   <td className="py-2.5 text-right pr-6 font-mono text-negative-light">Yes · 2 years</td>
-                  <td className="py-2.5 text-right font-mono text-[#267A5E]">No · re-keyed daily</td>
+                  <td className="py-2.5 text-right font-mono text-[#267A5E]">No stored persistent identifier (re-keyed daily)</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Ad blocker resistant</td>

@@ -93,7 +93,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             estructural de cómo funciona la analítica con cookies en la Unión
             Europea en 2026. El argumento completo, por qué un dato incompleto
             lleva a decisiones equivocadas y qué cambia con{" "}
-            <Link href="/es/complete-data" className={link}>datos completos</Link>,
+            <Link href="/es/complete-data" className={link}>datos medidos, no modelados</Link>,
             está en el pilar; este artículo explica el mecanismo que hay debajo.
           </p>
 
@@ -320,7 +320,7 @@ export default function WhyGA4MissesTrafficPageEs() {
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
-            Cómo se ve el dato completo
+            Cómo es la medición sin cookies
           </h2>
 
           <p>
@@ -336,8 +336,9 @@ export default function WhyGA4MissesTrafficPageEs() {
             </Link>
             , server-side. Un script ligero (unos 2,2 KB sin comprimir), que puede servirse
             desde un subdominio de tu propio dominio, recoge los eventos. No se
-            instalan cookies ni se guarda nada en el dispositivo del visitante; el
-            identificador de sesión rota cada día y solo sirve para las
+            instalan cookies ni se guarda nada en el dispositivo del visitante; no hay
+            identificador persistente guardado (se vuelve a cifrar cada día en
+            nuestros servidores) y el de sesión solo sirve para las
             estadísticas de audiencia de la propia web, así que la medición puede
             apoyarse en la exención de medición de audiencia y no se pierde
             ninguna visita por rechazo del banner. Lo completa que

@@ -157,7 +157,7 @@ Only after Phase 3 sign-off and Phase 4 exports:
 
 - [ ] **Remove the GA4 tag** (gtag snippet or the GTM tag) from your site — unless you decided in Phase 0 to keep GA4 alive for Google Ads audience sync, in which case scope it to that and stop using it for reporting.
 - [ ] **Archive, don't delete, the GA4 property** — it costs nothing to keep and preserves whatever history remains accessible.
-- [ ] **Revisit your consent banner.** With GA4 gone, review what the banner still covers. Sealmetrics sets no cookies, stores nothing on the device and keeps no persistent identifier (the session identifier is re-keyed daily and cannot be rebuilt); whether consent is required for it depends on your authority and on what you measure — see [GDPR analytics](/gdpr-analytics/) and check with your DPO. Other cookie-setting tools (ad pixels, etc.) still need consent for *those*. See the [compliance overview](/docs/compliance/).
+- [ ] **Revisit your consent banner.** With GA4 gone, review what the banner still covers. Sealmetrics sets no cookies, stores nothing on the device and keeps no stored persistent identifier (re-keyed daily); whether consent is required for it depends on your authority and on what you measure — see [GDPR analytics](/gdpr-analytics/) and check with your DPO. Other cookie-setting tools (ad pixels, etc.) still need consent for *those*. See the [compliance overview](/docs/compliance/).
 - [ ] **Announce the cutover date** internally: from this date, Sealmetrics is the source of truth and GA4 numbers are historical reference only. Comparing across the boundary without the equivalence table above is banned in polite company.
 
 ## What are the common migration pitfalls?

@@ -131,7 +131,7 @@ const faqs = [
   },
   {
     q: "How does Sealmetrics address the common analytics compliance gaps?",
-    a: "Through how it is built. Sealmetrics is cookieless and stores nothing on the device, keeps no persistent identifier (the session identifier is pseudonymised, not anonymous, and re-keyed daily), reports only aggregate events, and hosts and processes visitor data in the EU (Dublin, Ireland). A DPA is included, and attribution is last-click. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics. Sealmetrics does not claim ISO 27001 or SOC 2 certification, and its GDPR position is a self-assessment, not a certification.",
+    a: "Through how it is built. Sealmetrics is cookieless and stores nothing on the device, keeps no stored persistent identifier (the device hash is re-keyed daily on our servers with a key that is then destroyed; pseudonymised, not anonymous), reports only aggregate events, and hosts and processes visitor data in the EU (Dublin, Ireland). A DPA is included, and attribution is last-click. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics. Sealmetrics does not claim ISO 27001 or SOC 2 certification, and its GDPR position is a self-assessment, not a certification.",
   },
   {
     q: "Can analytics run without a consent banner after a gap analysis?",
@@ -325,7 +325,7 @@ export default function RegGapAnalysisPage() {
               <Link href="/security" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 security &amp; compliance
               </Link>{" "}
-              posture (EU hosting in Dublin, Schrems II, the TPSR package), the DPA included as standard, and
+              posture (EU hosting in Dublin, Schrems II, the published Security Overview), the DPA included as standard, and
               the underlying{" "}
               <Link href="/cookieless-analytics" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 cookieless architecture

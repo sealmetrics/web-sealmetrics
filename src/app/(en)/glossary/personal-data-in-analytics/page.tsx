@@ -262,7 +262,7 @@ export default function PersonalDataInAnalyticsPage() {
             </p>
           </div>
 
-          <CommercialModule hook="Sealmetrics stores nothing on the device and keeps no persistent identifier; its session identifier rotates daily and cannot be reconstructed. See what that looks like." />
+          <CommercialModule hook="Sealmetrics stores nothing on the device and keeps no stored persistent identifier (re-keyed daily). See what that looks like." />
 
           <RelatedGlossaryTerms slug="personal-data-in-analytics" />
         </div>

@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     q: "How does this approach handle GDPR and ePrivacy?",
-    a: "It is designed with GDPR in mind; this is our self-assessment, not a certification. No cookie, no localStorage, nothing stored on the device and no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt. The data is pseudonymised, not anonymous, and events are aggregated into channel-level totals server-side. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics.",
+    a: "It is designed with GDPR in mind; this is our self-assessment, not a certification. No cookie, no localStorage, nothing stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous, and events are aggregated into channel-level totals server-side. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics.",
   },
   {
     q: "How do I switch from legacy analytics?",

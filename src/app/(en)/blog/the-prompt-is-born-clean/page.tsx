@@ -67,7 +67,7 @@ const FAQ = [
   {
     question: "Does an AI assistant see individual visitors in my analytics?",
     answer:
-      "In Sealmetrics it cannot, because individual visitors are not identified anywhere in the system. There are no cookies, no IP addresses and no persistent visitor identifiers to query — the session identifier rotates daily and cannot be linked across days — so no report and no AI answer can be resolved down to a person. That is a property of the data model, not a permission setting.",
+      "In Sealmetrics it cannot, because the system has no user-level identity: nothing stored identifies a person directly. There are no cookies, no IP addresses and no persistent visitor identifiers to query — the session identifier rotates daily and cannot be linked across days — so no report and no AI answer can be resolved down to a person. That is a property of the data model, not a permission setting.",
   },
   {
     question: "What is the difference between privacy-by-design and privacy-by-policy for AI?",
@@ -368,7 +368,7 @@ export default function ThePromptIsBornCleanPage() {
           </div>
 
           <CommercialModule
-            hook="Privacy by architecture beats privacy by promise: nothing that identifies anyone in, nothing out, inference on Scaleway Paris. Audit the whole path in 30 minutes."
+            hook="Privacy by architecture beats privacy by promise: nothing that identifies a person directly in, nothing out, inference on Scaleway Paris. Audit the whole path in 30 minutes."
           />
 
           <FaqSection items={FAQ} locale="en" />

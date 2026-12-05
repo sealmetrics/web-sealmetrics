@@ -157,8 +157,8 @@ export default function WhyGa4ShowsDirectNonePageEs() {
               <Link href="/es/case-studies/palladium-hotel-group" className={link}>Palladium Hotel Group</Link>,
               el 40% del tráfico entrante no tenía source ni medium en el stack
               anterior, y el 35% de las reservas que registraba GA4 no tenía canal. De
-              ese hueco parte el argumento de los{" "}
-              <Link href="/es/complete-data" className={link}>datos completos</Link>;
+              ese hueco parte el argumento del{" "}
+              <Link href="/es/complete-data" className={link}>dato medido, no modelado</Link>;
               este artículo explica de dónde sale.
             </p>
 

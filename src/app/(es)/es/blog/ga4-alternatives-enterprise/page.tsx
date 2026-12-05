@@ -344,7 +344,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               La limitación de fondo persiste: GA360 depende de cookies. En el
               eCommerce europeo, eso significa que el hueco por consentimiento se
               mantiene sin importar el gasto. A seis cifras al año, la pregunta es
-              si tu presupuesto produce dato completo o mejores estimaciones.
+              si tu presupuesto produce dato medido o mejores estimaciones.
             </p>
 
             <p>
@@ -464,8 +464,8 @@ export default function GA4AlternativesEnterpriseEsPage() {
               >
                 analítica cookieless
               </Link>{" "}
-              para medir el tráfico de forma agregada. No se colocan cookies ni se guarda nada en el dispositivo. No hay
-              identificador persistente: el identificador de sesión cambia de clave cada día y no se puede reconstruir, así que el dato está seudonimizado, no es anónimo.
+              para medir el tráfico de forma agregada. No se colocan cookies ni se guarda nada en el dispositivo. Tampoco se
+              guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos. El dato está seudonimizado, no es anónimo.
             </p>
 
             <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
@@ -504,7 +504,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
             </div>
 
             <p>
-              Para empresas de eCommerce UE que priorizan la completitud del dato,
+              Para empresas de eCommerce UE que priorizan un dato medido y no modelado,
               Sealmetrics ofrece capacidades enterprise a una fracción del precio
               enterprise heredado. La atribución de revenue a último clic se
               construye sobre dato agregado y sin cookies, no sobre estimaciones
@@ -877,7 +877,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
             <p>
               El mercado ha cambiado. Medición sin cookies, alojamiento en la UE y análisis con
               IA ya no requieren presupuestos anuales de seis cifras. La pregunta es
-              si tu inversión en analítica produce dato completo y fiable — o paga
+              si tu inversión en analítica produce dato medido y fiable — o paga
               una prima por estimaciones.
             </p>
           </div>

@@ -539,8 +539,8 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
             >
               cookieless first-party data collection
             </Link>
-            : nothing stored on the device and no persistent identifier, since
-            the session identifier is re-keyed daily and cannot be rebuilt —
+            : nothing stored on the device and no stored persistent identifier
+            (re-keyed daily) —
             with the depth that marketing teams at enterprise companies actually
             need.
           </p>

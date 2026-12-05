@@ -52,7 +52,7 @@ const criteria = [
   },
   {
     n: "02",
-    title: "No data that identifies anyone",
+    title: "Nothing that identifies a person directly",
     requirement: "DSK orientation paper: if no personal data is processed, GDPR's material scope does not apply.",
     us: "Reports are always aggregated. No IP address stored, no persistent identifier, no per-visitor profile. The session identifier is a pseudonym that rotates daily; once rotated, not even we can reconstruct it.",
   },
@@ -89,7 +89,7 @@ const faqs = [
   },
   {
     q: "Do I still need a Datenschutzerklärung?",
-    a: "Yes. The privacy policy (Datenschutzerklärung) is required under GDPR Art. 13/14 regardless of consent mechanism. It must mention the analytics tool, its purpose, data categories (aggregated reports and a pseudonymised session identifier that rotates daily), retention period (24 months for Sealmetrics, fixed and non-configurable), and the lawful basis (Art. 6(1)(f) legitimate interest). A template ships with the TPSR package.",
+    a: "Yes. The privacy policy (Datenschutzerklärung) is required under GDPR Art. 13/14 regardless of consent mechanism. It must mention the analytics tool, its purpose, data categories (aggregated reports and a pseudonymised session identifier that rotates daily), retention period (24 months for Sealmetrics, fixed and non-configurable), and the lawful basis (Art. 6(1)(f) legitimate interest). We publish a privacy policy template you can adapt.",
   },
   {
     q: "What's the position on the proposed Digital Omnibus?",
@@ -347,8 +347,8 @@ export default function GdprAnalyticsGermanyPage() {
         locale="en"
         titleEn={<>One <em className="italic-accent">DSK review</em>. With your DPO.</>}
         titleEs={<>Una <em className="italic-accent">revisión DSK</em>. Con tu DPO.</>}
-        ledeEn="Book with the founder. Bring your DPO. We walk through the §25 TDDDG criteria live and ship the DPA + TPSR on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Repasamos §25 TDDDG en directo y enviamos DPA + TPSR en la llamada."
+        ledeEn="Book with the founder. Bring your DPO. We walk through the §25 TDDDG criteria live and go through the DPA and Security Overview on the call."
+        ledeEs="Reserva con el founder. Trae a tu DPO. Repasamos §25 TDDDG en directo, y también el DPA y el Security Overview."
       />
     </V5Page>
   );

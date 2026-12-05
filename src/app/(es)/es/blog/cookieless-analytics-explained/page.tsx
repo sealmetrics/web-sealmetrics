@@ -221,9 +221,9 @@ export default function CookielessAnalyticsExplainedPageEs() {
             Una idea común equivocada es que la analítica cookieless es un workaround
             para evitar requisitos de consentimiento. No lo es, y por sí sola no
             resuelve la cuestión. Sealmetrics no usa cookies ni guarda nada en el
-            dispositivo del visitante, no conserva identificadores persistentes (el
-            identificador de sesión cambia de clave cada día y no se puede
-            reconstruir) y los informes son agregados. Mientras existe, ese
+            dispositivo del visitante, no guarda identificadores persistentes (el
+            hash del dispositivo se vuelve a cifrar cada día en nuestros servidores
+            con una clave que después se destruye) y los informes son agregados. Mientras existe, ese
             identificador de sesión es un dato seudonimizado, no anónimo.
           </p>
 

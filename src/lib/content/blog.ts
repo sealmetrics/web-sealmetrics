@@ -644,7 +644,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "gdpr-analytics-without-consent",
     title:
-      "Analytics and Consent Banners: When the Exemption Applies",
+      "When Analytics Needs a Consent Banner: What GDPR and ePrivacy Say",
     description:
       "Consent banners are not always required for analytics. Learn the legal basis, technical requirements, and which analytics tools qualify under GDPR and ePrivacy.",
     date: "2026-03-02",

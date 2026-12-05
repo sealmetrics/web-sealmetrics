@@ -314,8 +314,8 @@ export default function McpDocsPage() {
           <p className="mt-6 text-[17px] leading-[1.65] text-muted-light max-w-[70ch]">
             Sealmetrics is{" "}
             <Link href="/glossary/cookieless-analytics">cookieless analytics</Link>: no cookie and no
-            persistent visitor identifier — the session identifier is re-keyed daily and cannot be
-            rebuilt. Visitor data is{" "}
+            stored persistent visitor identifier — the device hash is re-keyed daily on our servers
+            with a key that is then destroyed. Visitor data is{" "}
             <Link href="/glossary/personal-data-in-analytics">pseudonymised, not anonymous</Link>, and
             the store the connector reads holds aggregates, not user-level records. That is what makes
             an AI assistant safer to point at it — the model cannot leak a persistent identifier that
@@ -325,7 +325,7 @@ export default function McpDocsPage() {
             {[
               "Data is collected and stored in the European Union, in Dublin, Ireland.",
               "Designed to comply with the GDPR (self-assessed, not certified) and with the ePrivacy Directive in mind; visitor data is hosted and processed in the EU and not transferred outside it, so no Schrems II transfer arises for it.",
-              "A DPA is included with every account, and the TPSR package is available for procurement review.",
+              "A DPA is included with every account. DPA and Security Overview published; further documentation on request.",
               "The connector inherits those terms. It adds a reader, not a new collection.",
             ].map((line) => (
               <li key={line} className="pl-6 relative">

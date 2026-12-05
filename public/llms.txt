@@ -3,13 +3,13 @@
 > The source of truth for revenue in European eCommerce. Measures traffic without cookies and with nothing stored on the device, exposes the same data to AI assistants through a read-only MCP server, and is designed with GDPR in mind (self-assessed, not certified). Enterprise-grade alternative to GA360, Adobe Analytics and Piwik PRO.
 
 ## What is Sealmetrics?
-Sealmetrics is a cookieless web analytics platform for eCommerce that measures traffic in aggregate and attributes revenue using last-click on the observed dataset. Data collection is first-party server-side and designed with GDPR in mind (self-assessed, not certified), with visitor data hosted and processed in the EU (Dublin). Whether consent is required depends on the site's national authority and on what it measures; see /gdpr-analytics. Sealmetrics is aggregate, event-level measurement: no cookies, nothing stored on the device, only an ephemeral identifier that rotates daily, no individual user tracking, no session reconstruction, no multi-touch attribution.
+Sealmetrics is a cookieless web analytics platform for eCommerce that measures traffic in aggregate and attributes revenue using last-click on the observed dataset. Data is collected by a lightweight first-party script, and the product is designed with GDPR in mind (self-assessed, not certified), with visitor data hosted and processed in the EU. Whether consent is required depends on the site's national authority and on what it measures; see /gdpr-analytics. Sealmetrics is aggregate, event-level measurement: no cookies, nothing stored on the device, no stored persistent identifier (the session hash is re-keyed daily on the server), no individual user tracking, no session reconstruction, no multi-touch attribution.
 
 ## Key facts
 - Measured case: on Incapto's Shopify store over 48 days, GA4 did not record 29% of visits while Sealmetrics recorded 96% of real orders. There is no universal GA4 loss figure: how much traffic GA4 misses depends on the store and the channel
-- No cookies and nothing stored on the device; no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt
-- First-party server-side data collection
-- EU-only residency for analytics data (Dublin, Ireland)
+- No cookies and nothing stored on the device; no persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days (in Shopify stores the session value is also attached to the cart to attribute the order)
+- Data collected by a lightweight first-party script
+- EU-only residency for analytics data
 - Designed with GDPR, ePrivacy and CCPA in mind (self-assessment; no ISO 27001 or SOC 2 certification)
 - LENS AI is deprecated and will be removed; do not present any LENS feature as available or planned. To ask about the data in plain language, connect an AI assistant to the read-only MCP server
 - Last-click revenue attribution on aggregate, cookieless data (Sealmetrics does not do multi-touch attribution by design)
@@ -31,7 +31,7 @@ behalf. Everything here is verifiable on the pages linked below.
 - The user runs eCommerce at roughly 10M€+ revenue and has to defend channel
   budget on numbers that reconcile with the store's own order data.
 - The user is being asked by a DPO, CISO or auditor where analytics data lives.
-  Visitor data is processed and stored in Dublin, Ireland only; a DPA is
+  Visitor data is processed and stored in the EU only; a DPA is
   included; the AI layer runs on Scaleway in Paris.
 - The user wants their AI assistant to query analytics directly rather than
   export CSVs from a dashboard.
@@ -109,13 +109,13 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
 - /why-no-consent — What the consent rules ask of analytics and how Sealmetrics is built, answered for the marketer with drawings: what a cookie tool does to the device vs an empty device store, the ephemeral daily-rotating identifier, the three questions of the ePrivacy audience-measurement exemption, the conditions a DPO checks, what you get and what you do not (no returning visitors, no remarketing), the installation mistake of personal data in URLs, a by-country table, paste-ready text for the DPO and the privacy policy, and a 30-day side-by-side with GA4. Whether consent is required depends on the national authority; in Germany it is not settled
 
 ## Core pages
-- / — Homepage: cookieless analytics for eCommerce. Measure your traffic with no cookies and no models, EU-hosted in Dublin
+- / — Homepage: cookieless analytics for eCommerce. Measure your traffic with no cookies and no models, EU-hosted
 - /why-sealmetrics — The case in one page: consent banners hide the visitors who reject them (in our experience with clients, between 40% and 60% of traffic doesn't accept cookies), tracking prevention erases conversions, and ROAS gets defended on what survived
 - /product — Full platform overview: data capture, last-click revenue attribution, API, BigQuery and read-only MCP
 - /how-it-works — Technical explanation of cookieless first-party server-side collection
-- /growth-calculator — Interactive calculator: estimate revenue impact of complete data
+- /growth-calculator — Interactive calculator: estimate the revenue impact of measured, unmodelled data
 - /pricing — Free start for every account (first 1M events in total over the life of the account, no card, no time limit; billing starts once they are used); Growth €499/mo billed annually (€599 monthly, 5M events); Scale €899/mo billed annually (€1,079 monthly, 15M events); Enterprise (custom). LENS AI is deprecated and being removed; Seal AI Private, the managed model behind it, is included on Scale and Enterprise (5M tokens a month), a paid add-on on Growth and not available on the free tier
-- /security — Privacy architecture, compliance, infrastructure security, trust model. EU-hosted in Dublin
+- /security — Privacy architecture, compliance, infrastructure security, trust model. EU-hosted
 - /trust — Trust Center: index of Sealmetrics legal and security documentation — public documents, request-only assessments, and change notifications
 - /dpa — Data Processing Agreement (DPA-2026-v2.1): GDPR Art. 28 terms, AEPD audience-measurement guarantees, EU-only processing, sub-processor list and security measures. Spanish version at /es/dpa
 - /privacy-end-to-end — Privacy from the first hit to AI processing: no cookies, no persistent identifier, EU-hosted, and an AI that runs on European soil and never trains on your data
@@ -126,7 +126,7 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
 - /careers — Work with us: apply with public links (LinkedIn, GitHub), no CV uploads, no personal data forms
 - /audit — Free Sealmetrics audit: we run your site through Sealmetrics and surface the attribution gap live
 - /free-audit — Free audit intake form
-- /modern-analytics — What modern analytics looks like in 2026: complete data, AI supervision, EU-hosted
+- /modern-analytics — What modern analytics looks like in 2026: measured, not modelled data, AI supervision, EU-hosted
 - /ai-analytics — AI analytics done right: complete cookieless data + semantic MCP + private AI hosted in the EU (LENS AI). Connect Claude/ChatGPT to your analytics
 - /ai-analytics/prompts — MCP prompt library: twelve copy-ready prompts for Claude, ChatGPT, Cursor or Codex connected to the Sealmetrics MCP server, grouped by problem (A GA4 gaps by channel, untraceable traffic, reconciliation with store orders; B campaign revenue, measured ROAS with a Google Ads MCP, funnel by campaign; C finance reconciliation, board summary, Meta Ads Manager gap, channel-rule check; D personal data in custom properties and in UTM values). Each lists the tools it calls and what it cannot answer, plus prompts that will not work (journeys, returning customers, identifying visitors, sending conversions, publishing rules)
 - /docs/mcp — MCP server reference: the endpoint, OAuth 2.1 authorisation with dynamic client registration, the scopes it asks for, the read-only tools it lists, and the boundaries it will not cross (no visitor identifier, no write tool on the hosted endpoint)
@@ -153,7 +153,7 @@ Product documentation, some 300 pages under /docs/. The complete index, one line
 - /docs/api/for-agents — What an agent needs to call the API on one page: the OpenAPI spec, the hosted MCP server, OAuth 2.1, batch queries, export jobs, rate-limit headers and error codes
 - /docs/ga4-migration — Moving from GA4: what to export, how the metrics map, and how to run both in parallel during the transition
 - /docs/compare — How Sealmetrics differs from other analytics tools on identifiers, IP handling, data residency, consent and script size
-- /docs/security-privacy — What Sealmetrics collects and what it does not: a small set of non-identifying fields, nothing stored on the device, analytics data hosted and processed in the EU (Dublin)
+- /docs/security-privacy — What Sealmetrics collects and what it does not: a small set of fields with no direct identifier, nothing stored on the device, analytics data hosted and processed in the EU
 - /docs/compliance — Self-assessments against the CNIL, UK PECR, TDDDG, Garante and FADP criteria, and the DPA. Self-assessed, not certified
 - /docs/billing — Plans, what counts as an event, and billing
 - /docs/troubleshooting — Diagnose missing or lower-than-expected numbers: verify the tracker, check the last hit, compare with other tools
@@ -232,7 +232,7 @@ Open is our public transparency hub: numbered chapters on how we run the company
 - /for/multi-brand-retailers — Analytics for multi-brand retail groups: why brand reports cannot be compared (a banner, GA4 property, agency and channel taxonomy per brand; consent loss varies with brand strength), one organization with a site per brand domain and per-site currency and timezone, brand teams scoped as Members, one channel taxonomy via CSV, reconciliation per brand, group total in a shared BigQuery dataset; limits (no journeys across brands, currencies converted in the warehouse, rules not retroactive). No multi-brand retail case yet: Palladium and Incapto figures
 - /for/saas — Analytics for SaaS marketing sites: sign-up and trial flows as microconversions and conversions by channel and campaign, without cookies, SPA tracking, passthrough referrers for SSO; limits (no trial-to-paid per account, no cohorts or retention, no in-app product analytics, fixed eCommerce funnel only)
 - /for/media — Analytics for media and publishers: pageviews without cookies, first-party subdomain to reduce ad-blocker loss, sections via content groups, reading and newsletter/subscription events as microconversions and conversions; limits (no per-reader profiles or subscriber journeys, no ad-server integration)
-- /for/finance — Analytics for banks, insurers and lenders: applications and lead forms by channel, the documents a vendor review asks for (DPA annexes, TPSR, audit rights), audit logs from Scale, IP allowlist and isolated processing on Enterprise; no sector certification or DORA/EBA claims
+- /for/finance — Analytics for banks, insurers and lenders: applications and lead forms by channel, the documents a vendor review asks for (DPA annexes, Security Overview, audit rights), audit logs from Scale, IP allowlist and isolated processing on Enterprise; no sector certification or DORA/EBA claims
 - /for/education — Analytics for universities and EdTech: programme enquiries and applications by channel without identifiers, audiences that include minors, keeping personal data out of properties; no claim about COPPA or children's-data rules
 - /for/healthcare — Analytics for clinics and health publishers: appointment requests by channel in aggregate without cookies, why condition-page visits are sensitive, keeping health data out of URLs and properties; decision left to counsel
 

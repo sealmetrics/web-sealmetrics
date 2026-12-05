@@ -247,7 +247,7 @@ export default function ConversionTrackingPage() {
                 <code className="font-mono text-[13px]">form_submitted</code>{" "}
                 event with the form ID and the channel metadata of
                 the page. For a typical lead-gen site this covers
-                contact, demo, newsletter, callback. No PII captured
+                contact, demo, newsletter, callback. No direct identifiers captured
                 from the form itself (name, email, phone stay on
                 your form processor).
               </p>

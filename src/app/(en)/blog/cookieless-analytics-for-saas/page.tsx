@@ -60,7 +60,7 @@ const faqs = [
   {
     question: "What does a DPO review for cookieless analytics on a SaaS marketing site?",
     answer:
-      "Cookieless does not settle it on its own. The review looks at what the tool stores on or reads from the device, whether an identifier persists and what the data is used for. Sealmetrics stores nothing on the device, and its session identifier is re-keyed daily and cannot be rebuilt — pseudonymised data, not anonymous. Most European SaaS companies also need a DPA from the analytics provider; Sealmetrics includes one in every plan.",
+      "Cookieless does not settle it on its own. The review looks at what the tool stores on or reads from the device, whether an identifier persists and what the data is used for. Sealmetrics stores nothing on the device, and no persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days — pseudonymised data, not anonymous. Most European SaaS companies also need a DPA from the analytics provider; Sealmetrics includes one in every plan.",
   },
 ];
 

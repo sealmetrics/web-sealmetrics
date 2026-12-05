@@ -89,7 +89,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             browsers, privacy regulations, and user behavior. Understanding
             it &mdash; and quantifying it &mdash; is the first step toward
             making decisions based on{" "}
-            <Link href="/complete-data" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">complete data</Link>
+            <Link href="/complete-data" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">measured, not modelled, data</Link>
             .
           </p>
 

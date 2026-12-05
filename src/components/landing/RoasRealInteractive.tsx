@@ -68,15 +68,17 @@ function useCountTo(target: number) {
 const COPY = {
   es: {
     groupLabel: "Comparar herramienta de medición",
+    illustrative: "Ejemplo ilustrativo",
     readout: "de tus sesiones atribuidas",
-    footGa: ["1.000 sesiones reales. ", "450 sin consentimiento", ": sin origen, sin campaña, sin canal."],
-    footSeal: ["Sealmetrics: ", "sin cookies", ", con canal, campaña, keyword, landing y venta por sesión."],
+    footGa: ["Ejemplo ilustrativo: 1.000 sesiones. ", "450 sin consentimiento", ": sin origen, sin campaña, sin canal."],
+    footSeal: ["Caso medido — ", "Incapto, 48 días", ": Sealmetrics registró el 96 % de los pedidos reales; GA4 no registró el 29 % de las visitas."],
   },
   en: {
     groupLabel: "Compare measurement tool",
+    illustrative: "Illustrative example",
     readout: "of your sessions attributed",
-    footGa: ["1,000 real sessions. ", "450 without consent", ": no source, no campaign, no channel."],
-    footSeal: ["Sealmetrics: ", "cookieless", ", with channel, campaign, keyword, landing page and sale per session."],
+    footGa: ["Illustrative example: 1,000 sessions. ", "450 without consent", ": no source, no campaign, no channel."],
+    footSeal: ["Measured case — ", "Incapto, 48 days", ": Sealmetrics recorded 96% of real orders; GA4 missed 29% of visits."],
   },
 } as const;
 
@@ -85,7 +87,9 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
   const t = COPY[locale];
   const [mode, setMode] = useState<"seal" | "ga">("seal");
   const [touched, setTouched] = useState(false);
-  const pct = useCountTo(mode === "ga" ? 55 : 100);
+  /* Sin cifra para Sealmetrics: el widget es ilustrativo y no promete un 100 %.
+     El caso medido (Incapto) va en el pie. */
+  const pct = useCountTo(mode === "ga" ? 55 : 0);
   const gridRef = useRef<HTMLDivElement>(null);
   const played = useRef(false);
 
@@ -171,16 +175,19 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
           </button>
         </div>
 
-        <div className="flex items-baseline gap-2.5">
-          <span
-            className={`font-mono font-semibold text-[34px] leading-none tracking-[-0.03em] tabular-nums transition-colors ${
-              isGa ? "text-negative-light" : "text-brand"
-            }`}
-          >
-            {pct}%
-          </span>
+        <div className="flex flex-wrap items-baseline gap-2.5">
+          {isGa ? (
+            <>
+              <span className="font-mono font-semibold text-[34px] leading-none tracking-[-0.03em] tabular-nums transition-colors text-negative-light">
+                {pct}%
+              </span>
+              <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft">
+                {t.readout}
+              </span>
+            </>
+          ) : null}
           <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft">
-            {t.readout}
+            {t.illustrative}
           </span>
         </div>
       </div>

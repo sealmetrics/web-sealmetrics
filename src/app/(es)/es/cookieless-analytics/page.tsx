@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "¿La analítica sin cookies es legal bajo RGPD?",
-    a: "Puede diseñarse para ello, pero nada lo hace automático. Cuando nada se guarda en el dispositivo, no se conserva un identificador persistente y la medición solo sirve para las estadísticas de audiencia de la propia web, el RGPD se aplica a un identificador de sesión seudonimizado, no anónimo, tratado con base jurídica. ePrivacy es otra cuestión: leer propiedades estándar del navegador es un acceso, y que una implantación concreta necesite consentimiento depende de su configuración y de los criterios de cada autoridad: la CNIL, la DSK alemana y el ICO británico publican los suyos, y no son idénticos. Sealmetrics incluye DPA, procesamiento exclusivo en la UE (Dublín) y un paquete TPSR para revisión legal.",
+    a: "Puede diseñarse para ello, pero nada lo hace automático. Cuando nada se guarda en el dispositivo, no se conserva un identificador persistente y la medición solo sirve para las estadísticas de audiencia de la propia web, el RGPD se aplica a un identificador de sesión seudonimizado, no anónimo, tratado con base jurídica. ePrivacy es otra cuestión: leer propiedades estándar del navegador es un acceso, y que una implantación concreta necesite consentimiento depende de su configuración y de los criterios de cada autoridad: la CNIL, la DSK alemana y el ICO británico publican los suyos, y no son idénticos. Sealmetrics incluye DPA, procesamiento exclusivo en la UE (Dublín) y un Security Overview publicado para la revisión legal; más documentación a petición.",
   },
   {
     q: "¿Qué precisión tiene comparada con GA4?",
@@ -408,8 +408,8 @@ export default function CookielessAnalyticsPillarEs() {
 
       <FinalCtaSharedV3
         locale="es"
-        titleEn={<>See your <em className="italic-accent">complete data</em> in 30 minutes.</>}
-        titleEs={<>Ve tus <em className="italic-accent">datos completos</em> en 30 minutos.</>}
+        titleEn={<>See your <em className="italic-accent">measured data</em> in 30 minutes.</>}
+        titleEs={<>Ve tus <em className="italic-accent">datos medidos</em> en 30 minutos.</>}
         ledeEn="Book a walkthrough with the founder. We run the gap calculator on your real traffic."
         ledeEs="Reserva 30 min con el founder. Pasamos tu tráfico real por la calculadora y te enseñamos lo que GA4 no ve este mes."
       />

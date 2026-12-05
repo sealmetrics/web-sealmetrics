@@ -137,7 +137,7 @@ export const mcpPromptsEn: PromptLibraryContent = {
         <>
           Size the gap, find where untraceable traffic comes from and check the
           measured total against the store. The argument behind these prompts is on{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
         </>
       ),
       items: [
@@ -458,7 +458,7 @@ export const mcpPromptsEs: PromptLibraryContent = {
         <>
           Mide el hueco, encuentra de dónde viene el tráfico sin origen y contrasta el
           total medido con la tienda. El razonamiento detrás de estos prompts está en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">el pilar de dato medido</Link>.
         </>
       ),
       items: [

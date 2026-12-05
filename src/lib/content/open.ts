@@ -157,7 +157,7 @@ export const openChapters: OpenChapter[] = [
       { id: "gdpr-architecture", label: "Designed with GDPR in mind" },
       { id: "eprivacy", label: "ePrivacy and the cookie question" },
       { id: "schrems-ii", label: "Schrems II and data transfers" },
-      { id: "dpa-tpsr", label: "DPA and TPSR package" },
+      { id: "dpa-tpsr", label: "DPA and Security Overview" },
     ],
   },
   {

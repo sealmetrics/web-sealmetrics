@@ -52,7 +52,7 @@ const criteria = [
   },
   {
     n: "02",
-    title: "No data that identifies anyone",
+    title: "Nothing that identifies a person directly",
     requirement: "AEPD aligns with the EDPB Opinion 5/2019: if the processing does not relate to an identified or identifiable person, GDPR material scope does not apply.",
     us: "No IP address stored: to filter bots we check it in flight against a public list of automated-traffic IPs, and don't keep it. No User-Agent fingerprint stored. No persistent identifier: the session identifier rotates daily and cannot be linked across days. The events are channel-level aggregates from the moment they hit the server. The session identifier is a pseudonym processed under legitimate interest; once rotated, not even we can reconstruct it.",
   },
@@ -89,7 +89,7 @@ const faqs = [
   },
   {
     q: "What does the privacy policy still need to say?",
-    a: "The privacy policy must mention the analytics tool, its purpose, the data categories processed (channel-level aggregates), the retention period, and the lawful basis (Art. 6(1)(f) legitimate interest and, where it applies, the LSSI-CE 22.2 exemption). The transparency obligation under GDPR Art. 13/14 applies regardless of whether consent is collected. A template is included in our TPSR package.",
+    a: "The privacy policy must mention the analytics tool, its purpose, the data categories processed (channel-level aggregates), the retention period, and the lawful basis (Art. 6(1)(f) legitimate interest and, where it applies, the LSSI-CE 22.2 exemption). The transparency obligation under GDPR Art. 13/14 applies regardless of whether consent is collected. We publish a privacy policy template you can adapt.",
   },
   {
     q: "Does the AEPD position align with the CNIL?",
@@ -159,9 +159,7 @@ export default function GdprAnalyticsSpainPage() {
             data, first-party context with no cross-site tracking,
             and EU residency. Sealmetrics is designed around these
             conditions — the same architectural pattern we assess
-            against the CNIL criteria in France — but whether consent is
-            required depends on your authority and on what you measure;
-            see the GDPR analytics overview. In Germany the DSK does not
+            against the CNIL criteria in France. According to our self-assessment, Sealmetrics&apos; audience measurement meets the CNIL criteria and can be used without consent when correctly configured. Attribution features are assessed separately. Not a certification. In Germany the DSK does not
             extend the exemption to audience measurement.
           </>
         }
@@ -219,7 +217,7 @@ export default function GdprAnalyticsSpainPage() {
             {[
               "Analytics data hosted and processed only in the EU (Dublin); the only US sub-processor, Resend, sends account emails under SCCs + DPF.",
               "Signed DPA under GDPR Art. 28, available pre-filled for counter-signature.",
-              "TPSR package covering data flows, retention, encryption and access control.",
+              "DPA and Security Overview published; further documentation on request.",
               "ENS / ISO posture documented (we are not currently ISO 27001 or SOC 2 certified — the roadmap and controls operated today are documented in full).",
               "Lawful basis under Art. 6(1)(f) legitimate interest for the pseudonymised session identifier; whether the LSSI-CE 22.2 exemption applies is assessed for each deployment.",
             ].map((s) => (
@@ -321,8 +319,8 @@ export default function GdprAnalyticsSpainPage() {
         locale="en"
         titleEn={<>One <em className="italic-accent">AEPD review</em>. Resuelta.</>}
         titleEs={<>Una <em className="italic-accent">revisión AEPD</em>. Resuelta.</>}
-        ledeEn="Book with the founder. Bring your DPO. We walk through the AEPD conditions live and ship the DPA + TPSR on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos las condiciones AEPD en directo y enviamos DPA + TPSR en la llamada."
+        ledeEn="Book with the founder. Bring your DPO. We walk through the AEPD conditions live and go through the DPA and Security Overview on the call."
+        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos las condiciones AEPD en directo y repasamos contigo el DPA y el Security Overview en la llamada."
       />
     </V5Page>
   );

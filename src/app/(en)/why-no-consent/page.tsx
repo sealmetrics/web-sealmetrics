@@ -12,9 +12,9 @@ import { V5Page } from "@/components/v5";
 const URL = "/why-no-consent";
 const TITLE = "Consent Rules and Analytics: How Sealmetrics Is Built";
 const DESCRIPTION =
-  "How Sealmetrics measures: cookieless, nothing stored on the device, a session identifier re-keyed daily, aggregate reports. Consent rules vary by country.";
+  "How Sealmetrics measures: cookieless, nothing stored on the device, no stored persistent identifier, aggregate reports. Consent rules vary by country.";
 const SOCIAL =
-  "Cookieless, nothing stored on the device, a session identifier re-keyed daily. What the CNIL and the AEPD say about audience measurement, and what changes by country.";
+  "Cookieless, nothing stored on the device, no stored persistent identifier (re-keyed daily). What the CNIL and the AEPD say about audience measurement, and what changes by country.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

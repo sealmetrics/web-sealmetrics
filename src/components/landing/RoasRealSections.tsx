@@ -113,7 +113,7 @@ export function RoasMath() {
 
         <div className="mt-12 border border-warm-100 rounded-2xl bg-paper-white overflow-hidden">
           <p className="px-8 py-4 border-b border-warm-100 font-mono text-[11.5px] uppercase tracking-[0.14em] text-ink-soft">
-            Misma campaña · mismo gasto · mismo mes
+            Ejemplo ilustrativo · misma campaña · mismo gasto · mismo mes
           </p>
 
           <div className="grid md:grid-cols-[240px_1fr_130px] gap-4 md:gap-7 items-center px-8 py-8 border-b border-warm-100">
@@ -131,7 +131,7 @@ export function RoasMath() {
 
           <div className="grid md:grid-cols-[240px_1fr_130px] gap-4 md:gap-7 items-center px-8 py-8 border-b border-warm-100">
             <span className="text-[17px] leading-[1.3] text-ink">
-              Tu ROAS real
+              Tu ROAS medido
               <small className="block mt-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
                 Ventas medidas sin cookies
               </small>
@@ -226,7 +226,7 @@ export function WhatWeDo() {
         <div>
           <p className="text-ink leading-[1.5] max-w-[58ch]" style={{ fontSize: "clamp(17px,1.6vw,20px)" }}>
             Sealmetrics no reconstruye recorridos. Registra hits agregados, agrupados como mucho dentro de
-            una visita con un identificador efímero que rota cada día, sin identificador de usuario, sin cookies,
+            una visita con un hash que se vuelve a cifrar cada día en nuestros servidores, sin identificador de usuario, sin cookies,
             sin perfilado. Las visitas no se pueden enlazar entre días ni entre webs. Si hace falta consentimiento
             depende de tu autoridad y de lo que midas; ver{" "}
             <Link href="/es/gdpr-analytics/" className="underline underline-offset-2">
@@ -336,7 +336,7 @@ const PBD = [
     k: "Identificadores persistentes",
     v: "0",
     t: "No existe la columna usuario",
-    d: "No hay user ID ni client ID. Los hits de una visita comparten un identificador efímero que rota cada día; dos visitas del mismo navegador en días distintos no se pueden enlazar, ni ahora ni dentro de dos años.",
+    d: "No hay user ID ni client ID. Los hits de una visita comparten un hash del dispositivo que se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye; dos visitas del mismo navegador en días distintos no se pueden enlazar, ni ahora ni dentro de dos años.",
   },
   {
     k: "Huellas guardadas",
@@ -436,7 +436,7 @@ const TRADE_NO = [
 const TRADE_YES = [
   "Sesiones, eventos y ventas medidos sin cookies.",
   "Canal, campaña, medium, keyword, content y referrer sobre ese mismo dato.",
-  "Embudo agregado completo: visita → producto visto → carrito → checkout → compra.",
+  "Embudo agregado, paso a paso: visita → producto visto → carrito → checkout → compra.",
   "Dato a nivel de producto: talla, color, marca, categoría, rango de precio, SKU.",
   "Todo con dato fresco: los hits suelen llegar a los informes en menos de dos minutos, sin muestreo.",
 ];
@@ -817,7 +817,7 @@ const USES = [
   },
   {
     t: "Encuentras el dinero atascado",
-    d: "Productos que se ven mucho, se añaden al carrito y no se compran: eso es un problema de precio o de ficha. Sale solo cuando el embudo está completo.",
+    d: "Productos que se ven mucho, se añaden al carrito y no se compran: eso es un problema de precio o de ficha. Solo aflora cuando mides cada paso del embudo.",
   },
   {
     t: "Se lo preguntas a LENS",

@@ -8,11 +8,11 @@ import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
 
 export const metadata: Metadata = {
-  title: "Product — Sealmetrics · Complete analytics, no compromises",
+  title: "Product — Sealmetrics · Measured analytics, no compromises",
   description:
     "Cookieless tracking, last-click revenue attribution, SuperAPI, BigQuery export and a read-only MCP server — on observed data. No sampling, no modelling.",
   openGraph: {
-    title: "Product — Sealmetrics · Complete analytics, no compromises",
+    title: "Product — Sealmetrics · Measured analytics, no compromises",
     description:
       "A full analytics stack for eCommerce teams. Cookieless, observed server-side, EU-hosted. SuperAPI, BigQuery and read-only MCP.",
     type: "website",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Product — Sealmetrics · Complete analytics, no compromises",
+    title: "Product — Sealmetrics · Measured analytics, no compromises",
     description: "A full analytics stack for eCommerce teams. Cookieless, observed server-side, EU-hosted. SuperAPI, BigQuery and read-only MCP.",
     images: [ogImage("/product/")],
   },

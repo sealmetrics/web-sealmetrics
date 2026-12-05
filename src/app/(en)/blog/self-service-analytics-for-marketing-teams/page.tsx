@@ -118,7 +118,7 @@ const FAQ = [
   {
     question: "What is self-service analytics?",
     answer:
-      "Self-service analytics is when a business user gets a correct answer to a data question without a data analyst in the loop. It requires three things: complete data, one definition per metric, and a constrained interface the user can query in plain language.",
+      "Self-service analytics is when a business user gets a correct answer to a data question without a data analyst in the loop. It requires three things: measured, unmodelled data, one definition per metric, and a constrained interface the user can query in plain language.",
   },
   {
     question: "Can ChatGPT or Claude read my analytics data?",

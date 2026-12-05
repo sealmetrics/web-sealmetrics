@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "Is cookieless analytics legal under GDPR?",
-    a: "It can be designed for it, but nothing makes it automatic. When nothing is stored on the device, no persistent identifier is kept and measurement serves only the site's own audience statistics, GDPR applies to a session identifier that is pseudonymised, not anonymous, processed with a lawful basis. ePrivacy is a separate question: reading standard browser properties is an access, and whether a given deployment needs consent depends on its configuration and on the national regulator's criteria — the CNIL, the German DSK and the UK ICO each publish their own, and they are not identical. Sealmetrics ships with a DPA, EU-only processing in Dublin, and a TPSR (Transfer, Privacy and Security Review) package for legal review.",
+    a: "It can be designed for it, but nothing makes it automatic. When nothing is stored on the device, no persistent identifier is kept and measurement serves only the site's own audience statistics, GDPR applies to a session identifier that is pseudonymised, not anonymous, processed with a lawful basis. ePrivacy is a separate question: reading standard browser properties is an access, and whether a given deployment needs consent depends on its configuration and on the national regulator's criteria — the CNIL, the German DSK and the UK ICO each publish their own, and they are not identical. Sealmetrics ships with a DPA, EU-only processing in Dublin, and a published Security Overview for legal review; further documentation on request.",
   },
   {
     q: "How accurate is cookieless tracking compared with GA4?",
@@ -624,14 +624,14 @@ export default function CookielessAnalyticsPillar() {
         titleEn={
           <>
             See your <em className="italic-accent">
-              complete data
+              measured data
             </em> in 30 minutes.
           </>
         }
         titleEs={
           <>
             Ve tus <em className="italic-accent">
-              datos completos
+              datos medidos
             </em> en 30 minutos.
           </>
         }

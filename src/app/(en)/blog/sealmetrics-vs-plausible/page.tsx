@@ -215,7 +215,7 @@ export default function SealmetricsVsPlausiblePage() {
             <ul className={dashList}>
               <li>No identifier derived from the IP means there is no IP-hashing argument to have</li>
               <li>Sessions cannot be linked across days</li>
-              <li>The session identifier cannot be reconstructed once rotated, not even by Sealmetrics</li>
+              <li>No stored persistent identifier: the daily key used on our servers is destroyed after rotation</li>
             </ul>
             <p><strong>Cons</strong>:</p>
             <ul className={dashList}>
@@ -228,7 +228,7 @@ export default function SealmetricsVsPlausiblePage() {
             <p><strong>Plausible</strong> (from its <a href="https://plausible.io/data-policy" className={link} target="_blank" rel="noopener noreferrer">data policy</a>):</p>
             <pre className={pre}><code>{"1. Receive request with IP address and User-Agent\n2. Hash(daily salt + domain + IP + User-Agent) → daily visitor identifier\n3. Derive approximate location (country, region, city) from the IP;\n   raw IP and User-Agent are not stored\n4. Rotate and delete the salt every 24 hours"}</code></pre>
             <p><strong>Sealmetrics</strong>:</p>
-            <pre className={pre}><code>{"1. Receive request with IP address\n2. Check the IP against the bot-IP list and account IP exclusions, in memory\n3. Discard the IP — it is never written anywhere, never hashed into an identifier,\n   and never used for geolocation\n4. Session identifier is a device-characteristics hash, re-keyed daily; country comes from timezone"}</code></pre>
+            <pre className={pre}><code>{"1. Receive request with IP address\n2. Check the IP against the bot-IP list and account IP exclusions, in memory\n3. Discard the IP — it is never written anywhere, never hashed into an identifier,\n   and never used for geolocation\n4. Session identifier is a device-characteristics hash, re-keyed daily on the server; country comes from timezone"}</code></pre>
             <p><strong>What this means in practice</strong>: Plausible&apos;s design is privacy-preserving and documented. Sealmetrics&apos; design removes the need to defend an IP-derived identifier. If your DPO&apos;s position is &quot;no identifier may be derived from an IP address&quot;, Plausible&apos;s published design does not meet that requirement and Sealmetrics&apos; does. If your DPO accepts the daily-salted-hash reasoning, this difference will not decide your purchase, and you should choose on features and price instead.</p>
             <h2 className={h2}>Privacy &amp; GDPR Comparison</h2>
             <h3 className={h3}>Consent Requirements</h3>
@@ -236,7 +236,7 @@ export default function SealmetricsVsPlausiblePage() {
             <p><strong>Sealmetrics&apos; position</strong>: whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>/gdpr-analytics</Link>. What our self-assessments rest on:</p>
             <ol className="list-decimal pl-5 space-y-2">
               <li><strong>No IP-derived identifier</strong>: nothing in the pipeline is derived from an IP address</li>
-              <li><strong>Ephemeral identifier</strong>: the session identifier rotates daily and, once rotated, not even Sealmetrics can reconstruct it; that short-lived pseudonymised data relies on legitimate interest, GDPR Article 6(1)(f)</li>
+              <li><strong>Ephemeral identifier</strong>: no stored persistent identifier (re-keyed daily on our servers with a key that is then destroyed); that short-lived pseudonymised data relies on legitimate interest, GDPR Article 6(1)(f)</li>
               <li><strong>Purpose limitation</strong>: analytics only, never advertising, never data sales</li>
               <li><strong>Data minimisation</strong>: per-hit log purged after one day; reports are always aggregated</li>
               <li><strong>Published self-assessments</strong> against <Link href="/docs/compliance/cnil-self-assessment" className={link}>CNIL</Link> (France), <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>TDDDG</Link> (Germany), <Link href="/docs/compliance/italy-garante-self-assessment" className={link}>Garante</Link> (Italy), <Link href="/docs/compliance/uk-pecr-self-assessment" className={link}>UK PECR</Link> and <Link href="/docs/compliance/switzerland-fadp-self-assessment" className={link}>Swiss FADP</Link></li>

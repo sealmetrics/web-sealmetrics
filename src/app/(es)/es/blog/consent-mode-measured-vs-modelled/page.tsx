@@ -263,7 +263,7 @@ export default function ConsentModeMeasuredVsModelledPageEs() {
               cada visita y cada conversión se observa con su canal en lugar de estimarse. No
               se modela nada, y las mismas cifras están en el dashboard, la API y la
               exportación. La arquitectura se explica en{" "}
-              <Link href="/es/complete-data" className={link}>datos completos</Link>.
+              <Link href="/es/complete-data" className={link}>medido, no modelado</Link>.
             </p>
             <p>
               Tiene sus propios límites, y son los inversos de los de Consent Mode.

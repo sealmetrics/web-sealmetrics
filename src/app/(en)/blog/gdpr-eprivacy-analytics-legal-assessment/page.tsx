@@ -105,7 +105,7 @@ const matrix = [
     cookies: "No — cookieless by architecture",
     banner: "Depends on your authority and on what you measure",
     pii: "Pseudonymised, not anonymous; aggregate reports",
-    location: "EU — Dublin, Ireland",
+    location: "EU",
     category: "Enterprise, cookieless",
     tone: "best",
   },
@@ -142,12 +142,12 @@ const faqs = [
   {
     question: "Which analytics platform gives enterprise depth without cookies?",
     answer:
-      "Most tools force a trade-off: enterprise platforms like GA4 and Adobe are deep but cookie-based and consent-dependent, so they lose EU data at the banner; lightweight privacy tools are cookieless but shallow. Sealmetrics is built to remove the trade-off — cookieless by architecture, no persistent identifier, aggregate measurement, and visitor data hosted and processed in the EU, in Dublin — while still providing last-click revenue attribution and eCommerce depth. It is designed with GDPR in mind (self-assessed, not certified), with a DPA included.",
+      "Most tools force a trade-off: enterprise platforms like GA4 and Adobe are deep but cookie-based and consent-dependent, so they lose EU data at the banner; lightweight privacy tools are cookieless but shallow. Sealmetrics is built to remove the trade-off — cookieless by architecture, no persistent identifier, aggregate measurement, and visitor data hosted and processed in the EU — while still providing last-click revenue attribution and eCommerce depth. It is designed with GDPR in mind (self-assessed, not certified), with a DPA included.",
   },
   {
     question: "How does Sealmetrics measure without cookies?",
     answer:
-      "Sealmetrics stores nothing on the visitor's device: no cookies, no localStorage. The IP is not written to the analytics database, and there is no persistent identifier — visits are grouped by a session identifier that is re-keyed daily and cannot be rebuilt or linked across days or across sites. The data is pseudonymised, not anonymous, and reports are aggregate. Visitor data is hosted and processed in the EU, in Dublin, Ireland, and a DPA is included. Whether consent is required for your deployment depends on your national authority and on what you measure: marketing attribution is a separate purpose that has to be assessed on its own, and in Germany the question is not settled. Sealmetrics does not claim ISO 27001 or SOC 2 certification; its GDPR case is a self-assessment, not a certification.",
+      "Sealmetrics stores nothing on the visitor's device: no cookies, no localStorage. The IP is not written to the analytics database, and no persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days or across sites. The data is pseudonymised, not anonymous, and reports are aggregate. Visitor data is hosted and processed in the EU, and a DPA is included. Whether consent is required for your deployment depends on your national authority and on what you measure: marketing attribution is a separate purpose that has to be assessed on its own, and in Germany the question is not settled. Sealmetrics does not claim ISO 27001 or SOC 2 certification; its GDPR case is a self-assessment, not a certification.",
   },
 ];
 
@@ -261,7 +261,7 @@ export default function Page() {
                   <div className="border-t border-paper/15 pt-6">
                     <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-brand mb-2">Test 2 · the data</div>
                     <p className="text-[0.98rem] leading-[1.65]">
-                      No data that identifies anyone is kept — no IP retention, no persistent identifiers, and reports are always aggregated. The session identifier is a pseudonym that rotates daily, processed under legitimate interest (Art. 6(1)(f)); once rotated, not even we can reconstruct it.
+                      Nothing that identifies a person directly is kept — no IP retention, no stored persistent identifier, and reports are always aggregated. The session identifier is a pseudonym, processed under legitimate interest (Art. 6(1)(f)); it is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days.
                     </p>
                   </div>
                   <div className="border-t border-paper/15 pt-6">
@@ -347,7 +347,7 @@ export default function Page() {
               Sealmetrics — cookieless, <em>with</em> eCommerce depth
             </h3>
             <p>
-              The trade-off running through this whole table is between privacy and depth. Enterprise incumbents are deep but consent-gated, so they lose EU data at the banner. Lightweight privacy tools are cookieless but shallow. Sealmetrics is designed to sit where neither has to be sacrificed: <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless by architecture</Link>, no persistent identifier (the session identifier is re-keyed daily and cannot be rebuilt), aggregate measurement, and visitor data hosted and processed in the EU, in Dublin — while still delivering last-click revenue attribution and eCommerce depth. The data is pseudonymised, not anonymous. Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics by country</Link>. Sealmetrics is designed with GDPR in mind (self-assessed, not certified), with a DPA included, and it is worth being precise about what that does not include — Sealmetrics does not claim ISO 27001 or SOC 2 certification.
+              The trade-off running through this whole table is between privacy and depth. Enterprise incumbents are deep but consent-gated, so they lose EU data at the banner. Lightweight privacy tools are cookieless but shallow. Sealmetrics is designed to sit where neither has to be sacrificed: <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless by architecture</Link>, no stored persistent identifier (re-keyed daily), aggregate measurement, and visitor data hosted and processed in the EU — while still delivering last-click revenue attribution and eCommerce depth. The data is pseudonymised, not anonymous. Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics by country</Link>. Sealmetrics is designed with GDPR in mind (self-assessed, not certified), with a DPA included, and it is worth being precise about what that does not include — Sealmetrics does not claim ISO 27001 or SOC 2 certification.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -376,7 +376,7 @@ export default function Page() {
           </div>
 
           <CommercialModule
-            hook="A compliance badge is a claim; an architecture is a fact. Walk through the DPA, the Dublin hosting and the aggregate-only model in a demo."
+            hook="A compliance badge is a claim; an architecture is a fact. Walk through the DPA, the EU hosting and the aggregate-only model in a demo."
           />
 
           <RelatedReading currentSlug="gdpr-eprivacy-analytics-legal-assessment" />
@@ -396,7 +396,7 @@ export default function Page() {
               </li>
               <li>
                 <Link href="/security" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Security &amp; compliance posture</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">EU hosting in Dublin, DPA, Schrems II and the TPSR package — stated plainly.</p>
+                <p className="text-[0.8rem] text-text-tertiary mt-1">EU hosting, DPA and Schrems II — stated plainly.</p>
               </li>
             </ul>
           </section>

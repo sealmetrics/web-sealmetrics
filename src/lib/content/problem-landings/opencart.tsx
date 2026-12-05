@@ -140,7 +140,7 @@ export const opencartEn: ProblemLandingContent = {
           did not record 29% of visits. The mechanism does not depend on the
           platform: a tag that waits for consent never sees the visitor who says
           no. The argument in full is on{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
         </>
       )],
       ["02", "The loss is uneven by channel", "On that store, Sealmetrics recorded 11% more direct traffic than GA4 but 37–52% more from paid campaigns, so a consent-based channel report tilts toward traffic you already had."],
@@ -180,7 +180,7 @@ export const opencartEn: ProblemLandingContent = {
       { role: "OpenCart admin", need: "Stays: the order and catalogue view.", how: "Orders, products, customers and coupons stay in OpenCart, and Sealmetrics is checked against its order totals.", link: { label: "One number for marketing and finance", href: "/use-cases/single-source-of-truth/" } },
       { role: "GA4", need: "Can stay, for Google Ads.", how: "Many teams keep it as the Google Ads conduit while budget decisions move to the measured base.", link: { label: "GA4 migration plan", href: "/use-cases/ga4-migration/" } },
       { role: "Meta and Google pixels", need: "Stay for bidding, behind consent.", how: "Sealmetrics does not send conversions to ad platforms, so the platforms keep their own consent-gated setup.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
-      { role: "Sealmetrics", need: "Becomes the channel view.", how: "Revenue by channel, campaign and creative on every recorded session, per store, checked against OpenCart's orders.", link: { label: "Complete data", href: "/complete-data/" } },
+      { role: "Sealmetrics", need: "Becomes the channel view.", how: "Revenue by channel, campaign and creative on every recorded session, per store, checked against OpenCart's orders.", link: { label: "Measured data", href: "/complete-data/" } },
     ],
   },
 
@@ -327,7 +327,7 @@ export const opencartEs: ProblemLandingContent = {
           registró el 29% de las visitas. El mecanismo no depende de la plataforma:
           una etiqueta que espera al consentimiento nunca ve al visitante que dice que
           no. El argumento completo está en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">el pilar de dato medido</Link>.
         </>
       )],
       ["02", "La pérdida es desigual por canal", "En esa tienda, Sealmetrics registró un 11% más de tráfico directo que GA4, pero entre un 37% y un 52% más desde campañas de pago, así que un informe por canal con consentimiento se inclina hacia el tráfico que ya tenías."],
@@ -368,7 +368,7 @@ export const opencartEs: ProblemLandingContent = {
       { role: "Panel de OpenCart", need: "Se queda: la visión de pedidos y catálogo.", how: "Pedidos, productos, clientes y cupones siguen en OpenCart, y Sealmetrics se contrasta con sus totales de pedidos.", link: { label: "Una cifra para marketing y finanzas", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "GA4", need: "Puede quedarse, para Google Ads.", how: "Muchos equipos lo mantienen como vía hacia Google Ads mientras las decisiones de presupuesto pasan a la base medida.", link: { label: "Sealmetrics frente a GA4", href: "/es/vs-ga4/" } },
       { role: "Píxeles de Meta y Google", need: "Se quedan para las pujas, con consentimiento.", how: "Sealmetrics no envía conversiones a las plataformas, así que estas mantienen su propia configuración sujeta a consentimiento.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
-      { role: "Sealmetrics", need: "Pasa a ser la visión por canal.", how: "Ingresos por canal, campaña y creatividad en cada sesión registrada, por tienda, contrastados con los pedidos de OpenCart.", link: { label: "Datos completos", href: "/es/complete-data/" } },
+      { role: "Sealmetrics", need: "Pasa a ser la visión por canal.", how: "Ingresos por canal, campaña y creatividad en cada sesión registrada, por tienda, contrastados con los pedidos de OpenCart.", link: { label: "Datos medidos", href: "/es/complete-data/" } },
     ],
   },
 

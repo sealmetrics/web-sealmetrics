@@ -220,8 +220,10 @@ export default function Page() {
               <Link href="/glossary/cookieless-analytics" className={linkCls}>
                 cookieless analytics
               </Link>{" "}
-              that sets nothing on the device and keeps no persistent identifier:
-              the session identifier is re-keyed daily and cannot be rebuilt.
+              that sets nothing on the device. No persistent identifier is
+              stored: the device hash computed in the browser is re-keyed on our
+              servers with a daily key that is then destroyed, so visits cannot
+              be linked across days.
               Whether consent is required depends on your authority and on what
               you measure; see{" "}
               <Link href="/gdpr-analytics" className={linkCls}>

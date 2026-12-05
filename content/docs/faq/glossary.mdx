@@ -47,7 +47,7 @@ The web browser used to access your site (e.g., Chrome, Safari, Firefox, Edge). 
 
 ### CCPA
 
-California Consumer Privacy Act -- regulates collection of personal data in California. Sealmetrics stores nothing on the device and nothing that identifies a person directly, and its session identifier — pseudonymised data — rotates daily and cannot be reconstructed afterwards; see the compliance self-assessments.
+California Consumer Privacy Act -- regulates collection of personal data in California. Sealmetrics stores nothing on the device and nothing that identifies a person directly, and its session identifier — pseudonymised data — is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days; see the compliance self-assessments.
 
 ### Channel
 
@@ -79,7 +79,7 @@ The percentage of sessions that resulted in at least one conversion. Calculated 
 
 ### Cookieless Tracking
 
-Analytics without cookies, stored fingerprints, or persistent identifiers. Sealmetrics measures hits, grouped only within a session by an identifier re-keyed every day, and nothing it stores can link a device across days. See [Cookieless Analytics FAQ](/docs/faq/consentless-analytics/).
+Analytics without cookies, stored fingerprints, or persistent identifiers. Sealmetrics measures hits, grouped only within a session by a device hash re-keyed on our servers with a daily key that is then destroyed, so nothing it stores can link a device across days. See [Cookieless Analytics FAQ](/docs/faq/consentless-analytics/).
 
 ### Cookies
 
@@ -163,7 +163,7 @@ The percentage of users who completed all steps in a funnel, from first step to 
 
 ### GDPR
 
-General Data Protection Regulation -- the EU regulation governing the processing of personal data. Sealmetrics processes only minimal, pseudonymised data — a session identifier that rotates daily and is unrecoverable after rotation — under legitimate interest (Article 6(1)(f)); reports are aggregated. This is Sealmetrics' self-assessment.
+General Data Protection Regulation -- the EU regulation governing the processing of personal data. Sealmetrics processes only minimal, pseudonymised data — a session identifier re-keyed daily on our servers with a key that is then destroyed — under legitimate interest (Article 6(1)(f)); reports are aggregated. This is Sealmetrics' self-assessment.
 
 ---
 
@@ -179,7 +179,7 @@ A single interaction recorded by Sealmetrics: a pageview, event, or conversion. 
 
 ### Isolated Hits Tracking
 
-An event recorded on its own, with no session identifier and no link to any other hit. In Sealmetrics this applies to server-side events such as Shopify order webhooks; hits from the JavaScript tracker carry an ephemeral session identifier that rotates daily. Nothing links hits across sessions or days. See [How the tracking works](/docs/security-privacy/how-consentless-works/).
+An event recorded on its own, with no session identifier and no link to any other hit. In Sealmetrics this applies to server-side events such as Shopify order webhooks; hits from the JavaScript tracker carry an ephemeral session identifier, re-keyed daily on our servers with a key that is then destroyed, so visits cannot be linked across days. In Shopify stores, the session value is also attached to the cart to attribute the order. See [How the tracking works](/docs/security-privacy/how-consentless-works/).
 
 ---
 
@@ -239,7 +239,7 @@ UK Privacy and Electronic Communications Regulations -- restricts the use of coo
 
 ### Personal Data
 
-Any information that can identify an individual, directly or indirectly; pseudonymised data still counts. Sealmetrics stores no IP and nothing on the device; its only per-visitor value is a session pseudonym that rotates daily and cannot be reconstructed afterwards.
+Any information that can identify an individual, directly or indirectly; pseudonymised data still counts. Sealmetrics stores no IP and nothing on the device; its only per-visitor value is a session pseudonym, re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days.
 
 ### Privacy by Design
 

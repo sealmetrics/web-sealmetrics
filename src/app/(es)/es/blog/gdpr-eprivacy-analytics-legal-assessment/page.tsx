@@ -104,7 +104,7 @@ const matrix = [
     cookies: "No — cookieless",
     banner: "Depende de tu autoridad y de lo que midas",
     pii: "Seudonimizado, no anónimo; informes agregados",
-    location: "UE — Dublín, Irlanda",
+    location: "UE",
     category: "Enterprise, medición agregada",
     tone: "best",
   },
@@ -141,12 +141,12 @@ const faqs = [
   {
     question: "¿Cuál es la plataforma de analítica RGPD más completa?",
     answer:
-      "La mayoría de herramientas fuerzan un trade-off: las plataformas enterprise como GA4 y Adobe son profundas pero dependen de cookies y del consentimiento, así que pierden dato UE en el banner; las herramientas privacy ligeras son sencillas pero superficiales. Sealmetrics está construida para reducir ese trade-off: sin cookies y sin guardar nada en el dispositivo, sin identificador persistente —el identificador de sesión cambia de clave cada día y no se puede reconstruir—, medición agregada y datos de visitantes alojados y procesados en la UE, en Dublín, con atribución de revenue a último clic y profundidad de eCommerce. El dato es seudonimizado, no anónimo. Está diseñada para cumplir el RGPD (autoevaluada, no certificada), con DPA incluido. Si hace falta consentimiento depende de tu autoridad y de lo que midas, y la atribución se evalúa como una finalidad aparte.",
+      "La mayoría de herramientas fuerzan un trade-off: las plataformas enterprise como GA4 y Adobe son profundas pero dependen de cookies y del consentimiento, así que pierden dato UE en el banner; las herramientas privacy ligeras son sencillas pero superficiales. Sealmetrics está construida para reducir ese trade-off: sin cookies y sin guardar nada en el dispositivo, sin identificador persistente guardado (se vuelve a cifrar cada día), medición agregada y datos de visitantes alojados y procesados en la UE, con atribución de revenue a último clic y profundidad de eCommerce. El dato es seudonimizado, no anónimo. Está diseñada para cumplir el RGPD (autoevaluada, no certificada), con DPA incluido. Si hace falta consentimiento depende de tu autoridad y de lo que midas, y la atribución se evalúa como una finalidad aparte.",
   },
   {
     question: "¿Cómo está construida Sealmetrics para la privacidad?",
     answer:
-      "Sealmetrics no guarda nada en el dispositivo del visitante: no hay cookies ni localStorage, y la IP no se escribe en la base de datos de analítica. Tampoco hay identificador persistente: las visitas se agrupan con un identificador de sesión que cambia de clave cada día, no se puede reconstruir ni enlazar entre días y es distinto en cada web. Es un dato seudonimizado, no anónimo, tratado por interés legítimo. Los informes son agregados, sin seguimiento entre webs ni reutilización del dato. Los datos de visitantes se alojan y procesan en la UE (Dublín, Irlanda), se incluye un DPA y la atribución es a último clic. La exención de medición de audiencia que describen la CNIL y la AEPD tiene condiciones, cada autoridad la aplica a su manera y no cubre por sí sola la atribución. Nota: Sealmetrics no reclama certificación ISO 27001 ni SOC 2; está diseñada para cumplir el RGPD (autoevaluada, no certificada).",
+      "Sealmetrics no guarda nada en el dispositivo del visitante: no hay cookies ni localStorage, y la IP no se escribe en la base de datos de analítica. No se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos ni de webs distintas. Es un dato seudonimizado, no anónimo, tratado por interés legítimo. Los informes son agregados, sin seguimiento entre webs ni reutilización del dato. Los datos de visitantes se alojan y procesan en la UE, se incluye un DPA y la atribución es a último clic. La exención de medición de audiencia que describen la CNIL y la AEPD tiene condiciones, cada autoridad la aplica a su manera y no cubre por sí sola la atribución. Nota: Sealmetrics no reclama certificación ISO 27001 ni SOC 2; está diseñada para cumplir el RGPD (autoevaluada, no certificada).",
   },
 ];
 
@@ -255,13 +255,13 @@ export default function Page() {
                   <div>
                     <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-warn mb-2">Test 1 · el dispositivo</div>
                     <p className="text-[0.98rem] leading-[1.65]">
-                      No se almacena nada en el dispositivo del visitante — sin cookies, sin localStorage — y el identificador de sesión es efímero y rota cada día. La medición se limita a las estadísticas de audiencia de la propia web, la condición de la exención de medición de audiencia del artículo 5(3) de ePrivacy, el disparador de consentimiento que aplica a <em>todo</em> almacenamiento y acceso, personal o no.
+                      No se almacena nada en el dispositivo del visitante — sin cookies, sin localStorage — y no se guarda ningún identificador persistente (se vuelve a cifrar cada día). La medición se limita a las estadísticas de audiencia de la propia web, la condición de la exención de medición de audiencia del artículo 5(3) de ePrivacy, el disparador de consentimiento que aplica a <em>todo</em> almacenamiento y acceso, personal o no.
                     </p>
                   </div>
                   <div className="border-t border-paper/15 pt-6">
                     <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-brand mb-2">Test 2 · el dato</div>
                     <p className="text-[0.98rem] leading-[1.65]">
-                      El dato que se trata es mínimo y tiene base jurídica — sin retención de IP, sin identificadores persistentes, y los informes son siempre agregados. Un identificador de sesión que rota cada día sigue siendo un seudónimo, no un dato anónimo, y necesita una base jurídica del RGPD, como el interés legítimo (art. 6(1)(f)).
+                      El dato que se trata es mínimo y tiene base jurídica — sin retención de IP, sin identificadores persistentes, y los informes son siempre agregados. Un identificador de sesión que se vuelve a cifrar cada día sigue siendo un seudónimo, no un dato anónimo, y necesita una base jurídica del RGPD, como el interés legítimo (art. 6(1)(f)).
                     </p>
                   </div>
                   <div className="border-t border-paper/15 pt-6">
@@ -348,7 +348,7 @@ export default function Page() {
               Sealmetrics — cookieless <em>y</em> pensada para eCommerce
             </h3>
             <p>
-              El trade-off que recorre toda esta tabla es entre privacidad y profundidad. Los incumbentes enterprise son profundos pero dependen de cookies y del consentimiento, así que pierden dato UE en el banner. Las herramientas privacy ligeras son sencillas pero superficiales. Sealmetrics está diseñada para no tener que elegir: <Link href="/es/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link>, sin guardar nada en el dispositivo y sin identificador persistente —el identificador de sesión cambia de clave cada día y no se puede reconstruir—, con medición agregada y datos de visitantes alojados y procesados en la UE, en Dublín, y con atribución de revenue a último clic y profundidad de eCommerce. El dato es seudonimizado, no anónimo, y se trata por interés legítimo. Si hace falta consentimiento depende de tu autoridad y de lo que midas: la exención de medición de audiencia tiene condiciones, cada país la aplica a su manera y la atribución se evalúa aparte; lo detallamos en <Link href="/es/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analítica y RGPD</Link>. Diseñada para cumplir el RGPD (autoevaluada, no certificada), con DPA incluido. Conviene ser precisos con lo que eso no incluye — Sealmetrics no reclama certificación ISO 27001 ni SOC 2, y su caso se apoya en cómo está construida, no en un certificado.
+              El trade-off que recorre toda esta tabla es entre privacidad y profundidad. Los incumbentes enterprise son profundos pero dependen de cookies y del consentimiento, así que pierden dato UE en el banner. Las herramientas privacy ligeras son sencillas pero superficiales. Sealmetrics está diseñada para no tener que elegir: <Link href="/es/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link>, sin guardar nada en el dispositivo y sin identificador persistente guardado (se vuelve a cifrar cada día), con medición agregada y datos de visitantes alojados y procesados en la UE, y con atribución de revenue a último clic y profundidad de eCommerce. El dato es seudonimizado, no anónimo, y se trata por interés legítimo. Si hace falta consentimiento depende de tu autoridad y de lo que midas: la exención de medición de audiencia tiene condiciones, cada país la aplica a su manera y la atribución se evalúa aparte; lo detallamos en <Link href="/es/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analítica y RGPD</Link>. Diseñada para cumplir el RGPD (autoevaluada, no certificada), con DPA incluido. Conviene ser precisos con lo que eso no incluye — Sealmetrics no reclama certificación ISO 27001 ni SOC 2, y su caso se apoya en cómo está construida, no en un certificado.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">

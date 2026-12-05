@@ -514,8 +514,10 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
                 cookieless analytics
               </Link>{" "}
               to measure traffic. No cookies are set, nothing is stored on the
-              device, and there is no persistent identifier: the session
-              identifier is re-keyed daily and cannot be rebuilt. Whether
+              device. No persistent identifier is stored: the device hash
+              computed in the browser is re-keyed on our servers with a daily
+              key that is then destroyed, so visits cannot be linked across
+              days. Whether
               consent is required depends on your authority and on what you
               measure; see{" "}
               <Link

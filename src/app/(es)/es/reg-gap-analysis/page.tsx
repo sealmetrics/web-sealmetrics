@@ -54,14 +54,14 @@ const requirements = [
     title: "Consentimiento para el almacenamiento en el dispositivo",
     demand: "Cualquier cookie, entrada de localStorage o fingerprint no esencial necesita consentimiento previo antes de colocarse.",
     gap: "GA4 y Adobe dejan cookies, así que el banner es obligatorio — y en torno a un tercio de los visitantes UE lo rechaza.",
-    close: "Sin cookies, sin localStorage — no se almacena nada en el dispositivo. El identificador de sesión es efímero y rota cada día. El tracker sí lee propiedades del navegador, así que si hace falta consentimiento depende de tu autoridad y de lo que midas.",
+    close: "Sin cookies, sin localStorage — no se almacena nada en el dispositivo. Sin identificador persistente guardado (se vuelve a cifrar cada día). El tracker sí lee propiedades del navegador, así que si hace falta consentimiento depende de tu autoridad y de lo que midas.",
   },
   {
     reg: "RGPD · Art. 6",
     title: "Base jurídica para el dato personal",
     demand: "Tratar una IP o un identificador online necesita una base jurídica válida — consentimiento o un interés legítimo defendible.",
     gap: "Las herramientas basadas en cookies se apoyan en un consentimiento que a menudo se retira, o en un interés legítimo cada vez más cuestionado.",
-    close: "Interés legítimo (art. 6(1)(f)) para un identificador de sesión que rota cada día; es un dato seudonimizado, no anónimo.",
+    close: "Interés legítimo (art. 6(1)(f)) para un identificador de sesión que se vuelve a cifrar cada día en nuestros servidores; es un dato seudonimizado, no anónimo.",
   },
   {
     reg: "RGPD · Art. 5(1)(c)",
@@ -82,7 +82,7 @@ const requirements = [
     title: "Derechos del interesado (acceso, supresión)",
     demand: "Las personas pueden solicitar acceso a su dato personal y su supresión.",
     gap: "El dato analítico por usuario crea una obligación permanente de localizarlo, comunicarlo y borrarlo a petición.",
-    close: "No se guarda ningún identificador persistente y, cuando rota el identificador diario, ni nosotros podemos reconstruirlo, así que tras la rotación no hay nada que asociar a una solicitud.",
+    close: "No se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que, pasado ese día, no hay nada que asociar a una solicitud.",
   },
   {
     reg: "AEPD · guía de cookies",
@@ -131,7 +131,7 @@ const faqs = [
   },
   {
     q: "¿Cómo aborda Sealmetrics las brechas de cumplimiento habituales de la analítica?",
-    a: "Por cómo está construido. Sealmetrics es cookieless y no almacena nada en el dispositivo, no guarda ningún identificador persistente (el identificador de sesión es seudonimizado, no anónimo, y cambia de clave cada día), informa solo con eventos agregados y aloja y procesa los datos de visitantes en la UE (Dublín, Irlanda). Se incluye un DPA, y la atribución es a último clic. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics. Sealmetrics no reclama certificación ISO 27001 ni SOC 2, y su posición sobre el RGPD es una autoevaluación, no una certificación.",
+    a: "Por cómo está construido. Sealmetrics es cookieless y no almacena nada en el dispositivo, no guarda ningún identificador persistente (el hash del dispositivo se vuelve a cifrar cada día en nuestros servidores con una clave que después se destruye; es un dato seudonimizado, no anónimo), informa solo con eventos agregados y aloja y procesa los datos de visitantes en la UE (Dublín, Irlanda). Se incluye un DPA, y la atribución es a último clic. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics. Sealmetrics no reclama certificación ISO 27001 ni SOC 2, y su posición sobre el RGPD es una autoevaluación, no una certificación.",
   },
   {
     q: "¿Puede la analítica funcionar sin banner tras un análisis de brechas?",
@@ -322,7 +322,7 @@ export default function RegGapAnalysisEsPage() {
               <Link href="/es/security" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 seguridad y cumplimiento
               </Link>{" "}
-              (alojamiento UE en Dublín, Schrems II, el paquete TPSR), el razonamiento en el{" "}
+              (alojamiento UE en Dublín, Schrems II, el Security Overview publicado), el razonamiento en el{" "}
               <Link href="/es/blog/gdpr-analytics-without-consent" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 análisis de cuándo hace falta banner
               </Link>

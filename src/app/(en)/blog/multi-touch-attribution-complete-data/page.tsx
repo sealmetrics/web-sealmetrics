@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Why Multi-Touch Attribution Fails Without Complete Data",
     description:
-      "Attribution models built on partial data produce misleading results. Here is why complete data changes everything.",
+      "Attribution models built on partial data produce misleading results. Here is why the missing share skews every conclusion.",
     type: "article",
     url: "https://sealmetrics.com/blog/multi-touch-attribution-complete-data/",
     siteName: "Sealmetrics",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Why Multi-Touch Attribution Fails Without Complete Data",
-    description: "Attribution models built on partial data produce misleading results. Here is why complete data changes everything.",
+    description: "Attribution models built on partial data produce misleading results. Here is why the missing share skews every conclusion.",
     images: ["https://sealmetrics.com/og/blog/multi-touch-attribution-complete-data.png"],
   },
   alternates: {

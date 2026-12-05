@@ -251,7 +251,7 @@ export const mediaEn: ProblemLandingContent = {
     title: <>It counts readers.<br /><em>It does not know them.</em></>,
     body: (
       <>
-        These limits come from measuring without identifying anyone, and from how
+        These limits come from measuring without a persistent identifier, and from how
         ad blockers work. Attribution is{" "}
         <Link className={link} href="/glossary/last-click-attribution/">last click</Link>{" "}
         within each session, by design.
@@ -451,7 +451,7 @@ export const mediaEs: ProblemLandingContent = {
     title: <>Cuenta lectores.<br /><em>No los conoce.</em></>,
     body: (
       <>
-        Estos límites vienen de medir sin identificar a nadie y de cómo funcionan
+        Estos límites vienen de medir sin identificador persistente y de cómo funcionan
         los bloqueadores. La atribución es a último clic dentro de cada sesión, por
         diseño; los{" "}
         <Link className={link} href="/es/glossary/attribution-model/">modelos de atribución</Link>{" "}

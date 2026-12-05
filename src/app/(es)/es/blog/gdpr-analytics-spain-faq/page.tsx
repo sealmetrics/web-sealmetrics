@@ -41,7 +41,7 @@ const faqs = [
   {
     question: "¿Necesita mi tienda online un banner de cookies para la analítica?",
     answer:
-      "Depende de la herramienta y de lo que midas. Hace falta consentimiento cuando la medición almacena o lee algo en el dispositivo (una cookie, localStorage) o trata datos personales como la dirección IP, salvo que se aplique una exención. La guía de cookies de la AEPD exime la medición de audiencia con condiciones: agregada y sin seguimiento entre sitios. Sealmetrics no usa cookies ni guarda nada en el dispositivo; su identificador de sesión cambia de clave cada día y no se puede reconstruir, y el dato está seudonimizado, no es anónimo. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver sealmetrics.com/es/gdpr-analytics. Las cookies de marketing siguen necesitando su propio consentimiento.",
+      "Depende de la herramienta y de lo que midas. Hace falta consentimiento cuando la medición almacena o lee algo en el dispositivo (una cookie, localStorage) o trata datos personales como la dirección IP, salvo que se aplique una exención. La guía de cookies de la AEPD exime la medición de audiencia con condiciones: agregada y sin seguimiento entre sitios. Sealmetrics no usa cookies ni guarda nada en el dispositivo; el hash del dispositivo que calcula el navegador se vuelve a cifrar en sus servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos, y el dato está seudonimizado, no es anónimo. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver sealmetrics.com/es/gdpr-analytics. Las cookies de marketing siguen necesitando su propio consentimiento.",
   },
   {
     question: "¿Qué dice la AEPD sobre las cookies de analítica?",

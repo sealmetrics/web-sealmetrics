@@ -19,7 +19,7 @@ GA4 depends on cookies to identify users and track sessions. Under GDPR, visitor
 
 How many visitors reject or ignore the banner varies by country, industry, banner design and implementation, so there is no single figure that holds for every site.
 
-**Result:** rejection is not the same as data loss — some visitors accept, and Consent Mode models part of the rest — but in practice GA4 loses the visitors who reject or ignore the banner, by an amount that depends on sector, brand strength and traffic mix. Branded direct traffic consents at a very different rate from cold paid social. Sealmetrics does not rely on cookies: nothing is stored on the device, and the session identifier is re-keyed daily and cannot be rebuilt. Whether consent is required for it depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/). How much of your traffic it records still depends on a correct implementation.
+**Result:** rejection is not the same as data loss — some visitors accept, and Consent Mode models part of the rest — but in practice GA4 loses the visitors who reject or ignore the banner, by an amount that depends on sector, brand strength and traffic mix. Branded direct traffic consents at a very different rate from cold paid social. Sealmetrics does not rely on cookies: nothing is stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Whether consent is required for it depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/). How much of your traffic it records still depends on a correct implementation.
 
 ---
 
@@ -127,7 +127,7 @@ Many teams use GA4 and Sealmetrics together — GA4 for Google Ads optimization 
 Sealmetrics is the better choice if you:
 
 - Need cookieless, aggregate data across EU markets
-- Want to **measure with minimal, pseudonymised data** — nothing stored on the device, no IP stored, an identifier that rotates daily; pseudonymised, not anonymous
+- Want to **measure with minimal, pseudonymised data** — nothing stored on the device, no IP stored, no stored persistent identifier (re-keyed daily); pseudonymised, not anonymous
 - Need a **lightweight tracker** that does not slow down your site
 - Want to **ask your own AI assistant about your data** through a read-only MCP server
 - Require **analytics data hosted and processed only in the EU** (Dublin)

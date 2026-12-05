@@ -54,10 +54,10 @@ const criteria = [
   },
   {
     n: "02",
-    title: "Ningún dato que identifique a nadie",
+    title: "Nada que identifique directamente a una persona",
     requirement:
       "La AEPD se alinea con el Dictamen 5/2019 del EDPB: si el tratamiento no se refiere a una persona identificada o identificable, no entra en el ámbito material del RGPD.",
-    us: "No guardamos IPs: para filtrar bots comparamos al vuelo la IP con una lista pública de IPs de tráfico automatizado, y no la guardamos. No se guarda huella de User-Agent. Sin identificador persistente: el de sesión rota cada día y no se puede enlazar entre días. Los eventos son agregados a nivel de canal desde que llegan al servidor. El identificador de sesión es un seudónimo tratado por interés legítimo; al rotar, ni nosotros podemos reconstruirlo.",
+    us: "No guardamos IPs: para filtrar bots comparamos al vuelo la IP con una lista pública de IPs de tráfico automatizado, y no la guardamos. No se guarda huella de User-Agent. No se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos. Los eventos son agregados a nivel de canal desde que llegan al servidor. El identificador de sesión es un seudónimo tratado por interés legítimo; una vez destruida la clave diaria, ni nosotros podemos enlazarlo con visitas de otros días.",
   },
   {
     n: "03",
@@ -90,7 +90,7 @@ const faqs = [
   },
   {
     q: "¿Qué tiene que seguir diciendo la política de privacidad?",
-    a: "La política de privacidad debe mencionar la herramienta de analítica, su finalidad, las categorías de datos tratadas (agregados a nivel de canal), el plazo de conservación y la base jurídica (interés legítimo del art. 6(1)(f) y, cuando se aplique, la excepción del art. 22.2 de la LSSI-CE). La obligación de transparencia de los arts. 13 y 14 del RGPD aplica igual, se recoja consentimiento o no. En el paquete TPSR va una plantilla.",
+    a: "La política de privacidad debe mencionar la herramienta de analítica, su finalidad, las categorías de datos tratadas (agregados a nivel de canal), el plazo de conservación y la base jurídica (interés legítimo del art. 6(1)(f) y, cuando se aplique, la excepción del art. 22.2 de la LSSI-CE). La obligación de transparencia de los arts. 13 y 14 del RGPD aplica igual, se recoja consentimiento o no. Publicamos una plantilla de política de privacidad que puedes adaptar.",
   },
   {
     q: "¿La posición de la AEPD coincide con la de la CNIL?",
@@ -181,9 +181,7 @@ export default function Page() {
             contexto de primera parte sin seguimiento entre sitios y
             residencia en la UE. Sealmetrics está diseñado en torno a esas
             condiciones — el mismo patrón de arquitectura que evaluamos
-            frente a los criterios de la CNIL en Francia —, pero si hace
-            falta consentimiento depende de tu autoridad y de lo que midas;
-            ver la página de analítica y RGPD. En Alemania la DSK no extiende
+            frente a los criterios de la CNIL en Francia. Según nuestra autoevaluación, la medición de audiencia de Sealmetrics cumple los criterios de la CNIL y puede usarse sin consentimiento si está bien configurada. Las funciones de atribución se evalúan aparte. No es una certificación. En Alemania la DSK no extiende
             la exención a la medición de audiencia.
           </>
         }
@@ -245,7 +243,7 @@ export default function Page() {
             {[
               "Los datos de analítica de visitante se alojan y procesan solo en la UE (Dublín). El único subencargado en EE. UU., Resend, envía emails de cuenta con CCT + DPF.",
               "DPA firmado bajo el art. 28 del RGPD, disponible precumplimentado para contrafirma.",
-              "Paquete TPSR con flujos de datos, conservación, cifrado y control de accesos.",
+              "DPA y Security Overview publicados; más documentación a petición.",
               "Postura ENS / ISO documentada (no estamos certificados en ISO 27001 ni SOC 2 a día de hoy — la hoja de ruta y los controles que sí operamos están documentados por completo).",
               "Base jurídica de interés legítimo (art. 6(1)(f)) para el identificador de sesión seudonimizado; si se aplica la excepción del art. 22.2 de la LSSI-CE se valora en cada despliegue.",
             ].map((s) => (
@@ -406,8 +404,8 @@ export default function Page() {
             . Resuelta.
           </>
         }
-        ledeEn="Book with the founder. Bring your DPO. We walk through the AEPD conditions live and ship the DPA + TPSR on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos las condiciones de la AEPD en directo y enviamos DPA + TPSR en la llamada."
+        ledeEn="Book with the founder. Bring your DPO. We walk through the AEPD conditions live and go through the DPA and Security Overview on the call."
+        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos las condiciones de la AEPD en directo y repasamos contigo el DPA y el Security Overview en la llamada."
       />
     </V5Page>
   );

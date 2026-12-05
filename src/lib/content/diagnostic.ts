@@ -37,7 +37,7 @@ export const questions: QuizQuestion[] = [
     key: "business",
     number: 1,
     title: "What type of business do you run?",
-    subtitle: "This determines how complete data accelerates your growth.",
+    subtitle: "This determines how measured, not modelled, data accelerates your growth.",
     options: [
       { value: "ecommerce", label: "eCommerce" },
       { value: "leadgen", label: "Lead generation" },
@@ -56,7 +56,7 @@ export const questions: QuizQuestion[] = [
         media:
           "Publishers relying on CPM models undervalue their inventory when consent hides part of their audience — in our experience with clients, between 40% and 60% of traffic doesn't accept cookies.",
         agency:
-          "Agencies with complete data win more trust and budget — the gap between real and reported performance is an opportunity to demonstrate true impact.",
+          "Agencies with measured data win more trust and budget — the gap between real and reported performance is an opportunity to demonstrate true impact.",
       };
       return map[v] ?? "";
     },
@@ -358,10 +358,10 @@ export function getVerdict(answers: QuizAnswers, score: number): string {
   const toolName = getToolName(tool);
 
   const verdicts: Record<ScoreLevel, string> = {
-    critical: `Your growth opportunity is substantial. With ${toolName}, you are optimizing based on less than half of your actual traffic. Every metric in your dashboard — conversions, ROAS, channel performance — reflects a fraction of reality. Complete data would reveal which channels to scale and which to pause.`,
-    high: `Your growth opportunity is significant. ${toolName} is showing you an incomplete picture, and the channels driving your best customers may be underrepresented. Complete data lets you identify and scale what actually works.`,
+    critical: `Your growth opportunity is substantial. With ${toolName}, you are optimizing based on less than half of your actual traffic. Every metric in your dashboard — conversions, ROAS, channel performance — reflects a fraction of reality. Measured, unmodelled data would reveal which channels to scale and which to pause.`,
+    high: `Your growth opportunity is significant. ${toolName} is showing you an incomplete picture, and the channels driving your best customers may be underrepresented. Measured data lets you identify and scale what actually works.`,
     moderate: `You have a meaningful growth opportunity in the data your current analytics cannot capture. While ${toolName} tracks some of your traffic, the sessions you miss are not random — they represent channels and audiences you could be scaling.`,
-    low: `Your data coverage is relatively strong, but even a small blind spot can hide your next growth lever. As privacy regulations tighten and browser restrictions increase, complete data becomes a competitive advantage.`,
+    low: `Your data coverage is relatively strong, but even a small blind spot can hide your next growth lever. As privacy regulations tighten and browser restrictions increase, measured data becomes a competitive advantage.`,
   };
   return verdicts[level];
 }
@@ -398,15 +398,15 @@ export function buildComparison(answers: QuizAnswers): ComparisonRow[] {
 
   return [
     {
-      metric: "Visible sessions / month",
+      metric: "Visible sessions / month (estimate)",
       current: formatNumber(visibleSessions),
-      sealmetrics: formatNumber(traffic),
+      sealmetrics: "Up to " + formatNumber(traffic) + " — depends on implementation",
       highlight: true,
     },
     {
-      metric: "Unmeasured / now visible sessions",
+      metric: "Unmeasured sessions (estimate)",
       current: formatNumber(lostSessions) + " unmeasured",
-      sealmetrics: formatNumber(lostSessions) + " now visible",
+      sealmetrics: "Up to " + formatNumber(lostSessions) + " measurable without cookies",
       highlight: true,
     },
     {

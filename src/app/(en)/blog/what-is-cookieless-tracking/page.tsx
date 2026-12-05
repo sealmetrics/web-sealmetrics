@@ -274,7 +274,7 @@ export default function WhatIsCookielessTrackingPage() {
           <ul className="space-y-2 pl-0 list-none">
             {[
               "No cookies or local storage are written to the visitor\u2019s device",
-              "No persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt",
+              "No stored persistent identifier (re-keyed daily)",
               "No cross-site tracking or user profiling occurs",
               "Visitor data hosted and processed in the EU",
             ].map((item) => (

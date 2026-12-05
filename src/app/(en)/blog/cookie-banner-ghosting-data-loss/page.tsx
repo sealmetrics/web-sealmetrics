@@ -74,7 +74,7 @@ const FAQ = [
   },
   {
     "question": "How does Sealmetrics differ from cookie-based analytics?",
-    "answer": "Sealmetrics doesn't use cookies and stores nothing on the device. There is no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt, and reports are always aggregated. The data is pseudonymised, not anonymous, and visitor data is hosted and processed in the EU."
+    "answer": "Sealmetrics doesn't use cookies and stores nothing on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are always aggregated. The data is pseudonymised, not anonymous, and visitor data is hosted and processed in the EU."
   },
   {
     "question": "Does cookieless analytics need a consent banner?",
@@ -187,7 +187,7 @@ export default function CookieBannerGhostingDataLossPage() {
             </ul>
             <p>In our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies. And of those who do, 40% don&apos;t accept on the first pageview. That is a consent figure, not a loss figure: what cookie-based analytics actually loses is driven by your sector, the strength of your brand and where your traffic comes from. A recognised consumer brand whose visitors mostly arrive direct loses less; a site buying cold traffic in a privacy-sensitive market loses more. The only reliable number is the one you measure on your own site.</p>
             <p>This isn&apos;t a rounding error. Companies running cookie-based analytics make decisions on part of their traffic, and never a random part: the visitors who go missing are systematically different from the ones who stay.</p>
-            <p><strong>Where Sealmetrics fits</strong>: it is cookieless analytics. It uses no cookies and stores nothing on the device, the session identifier is re-keyed daily and cannot be rebuilt, and reports are always aggregated. Whether it still needs consent is a separate question, covered below.</p>
+            <p><strong>Where Sealmetrics fits</strong>: it is cookieless analytics. It uses no cookies and stores nothing on the device, keeps no stored persistent identifier (re-keyed daily) and always reports in aggregate. Whether it still needs consent is a separate question, covered below.</p>
             <h2 className={h2}>The Banner Ghosting Phenomenon</h2>
             <h3 className={h3}>What is Banner Ghosting?</h3>
             <p><strong>Banner ghosting</strong> occurs when a website visitor:</p>
@@ -314,7 +314,7 @@ export default function CookieBannerGhostingDataLossPage() {
             <h3 className={h3}>What Cookieless Analytics Changes</h3>
             <ol className="list-decimal pl-5 space-y-2">
               <li><strong>No cookies</strong> and nothing stored on the device</li>
-              <li><strong>No persistent identifier</strong>: the session identifier is re-keyed daily and cannot be rebuilt</li>
+              <li><strong>No stored persistent identifier</strong>: the device hash is re-keyed daily on our servers with a key that is then destroyed</li>
               <li><strong>Aggregate measurement</strong>: reports never describe individual visitors</li>
             </ol>
             <p>Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>GDPR analytics</Link>.</p>
@@ -340,7 +340,7 @@ export default function CookieBannerGhostingDataLossPage() {
             <p><strong>Cookie-based analytics</strong>:</p>
             <pre className={pre}><code>{"Ghosting + rejection: the missing slice\nConsent Mode:         models part of it back, as estimates\nData capture:         visitors who consent, varying by sector,\n                      brand strength and traffic sources"}</code></pre>
             <p><strong>Cookieless analytics (Sealmetrics)</strong>:</p>
-            <pre className={pre}><code>{"Device storage:       none (no cookies, no localStorage)\nIdentifier:           session only, re-keyed daily, cannot be rebuilt\nConsent:              depends on your authority and on what you measure\nBlockers:             visits where the tracker never runs are not measured"}</code></pre>
+            <pre className={pre}><code>{"Device storage:       none (no cookies, no localStorage)\nIdentifier:           no stored persistent identifier (re-keyed daily)\nConsent:              depends on your authority and on what you measure\nBlockers:             visits where the tracker never runs are not measured"}</code></pre>
             <h2 className={h2}>Migrating to Cookieless Analytics</h2>
             <h3 className={h3}>Step 1: Measure Your Gap</h3>
             <p><strong>Install Sealmetrics alongside your current analytics</strong>:</p>
@@ -357,7 +357,7 @@ export default function CookieBannerGhostingDataLossPage() {
             </ul>
             <p><strong>With your DPO</strong>: share the Sealmetrics privacy documentation and DPA, and review the reasoning above.</p>
             <p><strong>Update your privacy policy</strong>, for example:</p>
-            <pre className={pre}><code>{"We use Sealmetrics, a cookieless analytics service, to understand website\nusage and improve user experience. Sealmetrics does not use cookies, does not\nstore IP addresses, and stores no data that identifies anyone. Nothing is stored\non your device; standard browser properties are read only to compute a session\nidentifier that changes daily and cannot link your visits across days. Once\nrotated, not even Sealmetrics can reconstruct it, and reports are always\naggregated."}</code></pre>
+            <pre className={pre}><code>{"We use Sealmetrics, a cookieless analytics service, to understand website\nusage and improve user experience. Sealmetrics does not use cookies, does not\nstore IP addresses, and stores nothing that identifies a person directly.\nNothing is stored on your device; standard browser properties are read only to compute a device\nhash. No persistent identifier is stored: that hash is re-keyed on\nSealmetrics' servers with a daily key that is then destroyed, so visits\ncannot be linked across days. Reports are always aggregated."}</code></pre>
             <h3 className={h3}>Step 3: Review the Consent Banner</h3>
             <p>Settle with your DPO how Sealmetrics sits in relation to your banner: the answer depends on your national authority and on what you measure, and in Germany it is not settled. Every other tag the consent platform gates (advertising pixels, social embeds, chat widgets) still needs consent.</p>
             <h3 className={h3}>Step 4: Decide on Google Analytics</h3>

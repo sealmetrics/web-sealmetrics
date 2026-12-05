@@ -64,7 +64,7 @@ const copy = {
       [
         "01",
         "Measure without cookies",
-        "Nothing is written to the visitor's device, and there is no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt.",
+        "Nothing is written to the visitor's device, and no persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days.",
       ],
       [
         "02",
@@ -140,7 +140,7 @@ const copy = {
       [
         "01",
         "Mide sin cookies",
-        "No se escribe nada en el dispositivo de quien visita y no hay identificador persistente: el identificador de sesión cambia de clave cada día y no se puede reconstruir.",
+        "No se escribe nada en el dispositivo de quien visita y no se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos.",
       ],
       [
         "02",

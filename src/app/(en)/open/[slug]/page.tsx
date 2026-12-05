@@ -496,8 +496,10 @@ function ChapterOneBody() {
             <p className="text-[1rem] leading-[1.7] text-ink m-0">
               Counted from the hits the pixel sends, without cookies and with
               nothing stored on the device. Aggregated, never sampled, never
-              modelled. The session identifier is re-keyed daily and cannot
-              be rebuilt: pseudonymised, not anonymous.
+              modelled. No persistent identifier is stored: the device hash
+              computed in the browser is re-keyed on our servers with a daily
+              key that is then destroyed, so visits cannot be linked across
+              days. Pseudonymised, not anonymous.
             </p>
           </div>
           <div className="p-7">
@@ -866,9 +868,9 @@ function ChapterNineBody() {
           <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
             We won't store an identifier that can be resolved back to a
             person over time. The session identifier we do handle is
-            pseudonymised data, not anonymous: it lives for one day, is
-            re-keyed with a salt that is then destroyed, and after that not
-            even we can rebuild it. There is no profile, email or user ID in
+            pseudonymised data, not anonymous: the device hash computed in
+            the browser is re-keyed on our servers with a daily key that is
+            then destroyed, so visits cannot be linked across days. There is no profile, email or user ID in
             our database to expose, to subpoena, or to leak.
           </p>
           <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
@@ -923,7 +925,7 @@ function ChapterNineBody() {
         </>
       ),
       instead:
-        "Server-side validation with non-identifying heuristics. Cookieless in name and in fact.",
+        "Server-side validation with heuristics that use no direct identifier. Cookieless in name and in fact.",
     },
   ];
 
@@ -1498,8 +1500,6 @@ function ChapterSixBody() {
         For the session identifier (pseudonymised on the server with a
         salt that rotates daily, used to group the hits of a visit for
         last-click attribution), the lawful basis is Article 6(1)(f) — legitimate interest in measuring a customer's own website.
-        The Legitimate Interest Assessment (LIA) is documented in the DPA
-        package.
       </p>
 
       <div className="my-12 rounded-[14px] border border-warm-100 bg-paper/60 p-7">
@@ -1637,7 +1637,7 @@ function ChapterSixBody() {
         id="dpa-tpsr"
         className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
-        DPA and TPSR package
+        DPA and Security Overview
       </h2>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
         Before the document set, a side-by-side that DPOs tend to ask for
@@ -1689,19 +1689,14 @@ function ChapterSixBody() {
         notification timelines.
       </p>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
-        Alongside, we ship a Transfer, Privacy and Security Review (TPSR) package —
-        the document set procurement and security teams typically request.
-        It is bundled, not bespoke per customer:
+        DPA and Security Overview published; further documentation on request.
+        What procurement and security teams usually ask for first is already
+        in the DPA:
       </p>
       <ul className="text-[1.02rem] leading-[1.7] text-ink mb-10 pl-0 list-none space-y-2">
         {[
-          "Information security policy summary",
-          "Technical and organisational measures (TOMs)",
-          "Sub-processor list, with separate disclosure for EEA-only processors",
-          "Incident response plan",
-          "Business continuity and disaster recovery summary",
-          "Records of Processing Activities (ROPA) excerpt",
-          "Legitimate Interest Assessment (LIA) for the relevant processing",
+          "Technical and organisational measures (TOMs) — DPA Annex 2",
+          "Sub-processor list — DPA Annex 3",
         ].map((item) => (
           <li key={item} className="pl-5 relative">
             <span
@@ -1713,15 +1708,14 @@ function ChapterSixBody() {
         ))}
       </ul>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
-        Sent under NDA at the start of a procurement evaluation. Most of it
-        is already on{" "}
+        The Security Overview is published on{" "}
         <Link
           href="/security"
           className="text-brand hover:text-brand-hover no-underline border-b border-brand/40"
         >
           /security
-        </Link>{" "}
-        if you want a head start before the NDA.
+        </Link>
+        ; anything else your review needs, ask us for it.
       </p>
 
       <p className="mt-14 text-[0.9rem] text-text-tertiary italic">
@@ -2354,12 +2348,12 @@ function ChapterElevenBody() {
       id: "legitimate-interest",
       term: "Legitimate interest (Art. 6(1)(f))",
       plain:
-        "Lawful basis under GDPR for processing personal data without consent when the processing serves a legitimate interest that does not override the data subject's rights. Documented in a Legitimate Interest Assessment (LIA), bundled with the DPA.",
+        "Lawful basis under GDPR for processing personal data without consent when the processing serves a legitimate interest that does not override the data subject's rights. The controller documents it in a Legitimate Interest Assessment (LIA).",
       body: (
         <>
           Lawful basis under GDPR for processing without consent when the
-          interest does not override the data subject's rights. Documented
-          in a Legitimate Interest Assessment (LIA), bundled with the DPA.
+          interest does not override the data subject's rights. The
+          controller documents it in a Legitimate Interest Assessment (LIA).
         </>
       ),
       chapterHref: "/open/gdpr-by-architecture",
@@ -2388,14 +2382,15 @@ function ChapterElevenBody() {
       id: "fingerprinting",
       term: "Fingerprinting",
       plain:
-        "Combining terminal signals — user agent, canvas hash, fonts, audio context, screen, plugins, IP — into a near-unique browser identifier. Functionally equivalent to setting a cookie under ePrivacy Article 5(3). Sealmetrics' session hash is technically a device fingerprint too, but it is never stored raw: it is re-keyed with a salt that rotates daily and cannot be linked across days.",
+        "Combining terminal signals — user agent, canvas hash, fonts, audio context, screen, plugins, IP — into a near-unique browser identifier. Functionally equivalent to setting a cookie under ePrivacy Article 5(3). Sealmetrics' session hash is technically a device fingerprint too, but it is never stored raw: it is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days.",
       body: (
         <>
           Combining terminal signals — UA, canvas, fonts, audio context, IP
           — into a near-unique browser identifier. Functionally equivalent
           to a cookie under ePrivacy Article 5(3). Our session hash is,
           technically, a device fingerprint; it is never stored raw, is
-          re-keyed daily and cannot be linked across days.
+          re-keyed on our servers with a daily key that is then destroyed,
+          so visits cannot be linked across days.
         </>
       ),
       chapterHref: "/open/what-we-wont-do",

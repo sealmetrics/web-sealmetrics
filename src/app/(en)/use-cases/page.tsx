@@ -149,7 +149,7 @@ export default function Page() {
             . Two problems sit upstream of these jobs and have their own pages:
             when GA4 does not reflect what really happened, start with{" "}
             <Link href="/complete-data" className="text-brand">
-              complete data
+              measured, not modelled, data
             </Link>
             ; when you have to prove the setup to a DPO, start with{" "}
             <Link href="/gdpr-analytics" className="text-brand">

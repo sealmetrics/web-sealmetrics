@@ -4,7 +4,7 @@ sidebar_label: What We Track vs What We Don’t
 description: Field-by-field list of what Sealmetrics records on every hit, how long each field is kept, and what it never collects.
 ---
 
-Sealmetrics records a small set of **non-identifying variables** per page view ("hit") — timestamp, user agent (for device classification), current URL, referral URL, browser timezone (for the country), and a session identifier that is re-keyed every day — and never sets cookies. **No IP address, user ID, name or email is stored, and nothing stored can link the same device across days.** During the day the session identifier is pseudonymised data, processed under legitimate interest (GDPR Art. 6(1)(f)); once the daily salt rotates, not even Sealmetrics can reconstruct it, and reports are always aggregated. Nothing is stored on the visitor's device. This page is the authority on what is collected and for how long; for the concept and the legal reasoning, see [What is Cookieless Analytics?](/docs/security-privacy/consentless-analytics/).
+Sealmetrics records a small set of **variables with no direct identifier** per page view ("hit") — timestamp, user agent (for device classification), current URL, referral URL, browser timezone (for the country), and a session identifier re-keyed daily on our servers — and never sets cookies. **No IP address, user ID, name or email is stored, and nothing stored can link the same device across days.** During the day the session identifier is pseudonymised data, processed under legitimate interest (GDPR Art. 6(1)(f)); the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are always aggregated. Nothing is stored on the visitor's device. This page is the authority on what is collected and for how long; for the concept and the legal reasoning, see [What is Cookieless Analytics?](/docs/security-privacy/consentless-analytics/).
 
 ---
 
@@ -20,7 +20,7 @@ Each page view ("hit") carries the following data points. The tracker sends the 
 #### 2. User Agent
 - **Purpose:** device classification (browser family, OS family, mobile/desktop/tablet)
 - **What we keep:** only the derived categories (browser family, OS family, device type). The raw UA string is used in flight to derive them and to classify automated traffic, and is never written to analytics storage; the derived categories persist in aggregated reports for 24 months.
-- **What we never do:** the UA is never linked to an individual, never joined with any personal identifier (we don't have one), and never used to reconstruct a user's history across sessions. It's a **category signal**, not an identifier.
+- **What we never do:** the UA is never linked to an individual, never joined with any direct personal identifier, and never used to reconstruct a user's history across sessions. It's a **category signal**, not an identifier.
 
 #### 3. Current URL
 - Page path
@@ -129,7 +129,7 @@ With the standard tracker, screen resolution and browser languages are read only
 - Emails
 - Phone numbers
 - Names
-- Persistent identifiers (the session identifier is re-keyed daily; no cross-day or cross-device linking)
+- Persistent identifiers (the device hash is re-keyed daily on our servers; no cross-day or cross-device linking)
 
 ### No Individual-Level Tracking
 - User journeys across sessions
@@ -200,7 +200,7 @@ Sealmetrics always chooses the **more restrictive option**.
 
 ## Summary
 
-Web analytics that answers business questions does not require identifying anyone. From the fields above, Sealmetrics reports:
+Web analytics that answers business questions does not require storing anything that identifies a person directly. From the fields above, Sealmetrics reports:
 
 - traffic by page, source and country
 - channel and campaign attribution

@@ -194,7 +194,7 @@ export const ecommerceEn: ProblemLandingContent = {
     title: <>It reads the store.<br /><em>It does not know the customer.</em></>,
     body: (
       <>
-        These limits come from measuring without identifying anyone. Attribution is{" "}
+        These limits come from measuring without a persistent identifier. Attribution is{" "}
         <Link className={link} href="/glossary/last-click-attribution/">last click</Link>{" "}
         within each session, by design.
       </>
@@ -354,7 +354,7 @@ export const ecommerceEs: ProblemLandingContent = {
     items: [
       { role: "Responsable de eCommerce", need: "Saber qué canales y productos generan los ingresos de la tienda.", how: "Ingresos por canal y producto sobre una base conciliada con los pedidos de la propia tienda.", link: { label: "Integración con Shopify", href: "/es/platforms/shopify/" } },
       { role: "Performance marketing", need: "Evaluar campañas fuera de los informes de las propias plataformas.", how: "Ingresos por campaña y creatividad a partir de las UTM de la página de llegada, cruzados con la inversión de cada plataforma.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
-      { role: "CRO y UX", need: "Encontrar el paso del embudo que más compradores pierde, por fuente.", how: "El embudo de compra fijo, con la tasa de cada paso, por campaña y por país.", link: { label: "Datos completos", href: "/es/complete-data/" } },
+      { role: "CRO y UX", need: "Encontrar el paso del embudo que más compradores pierde, por fuente.", how: "El embudo de compra fijo, con la tasa de cada paso, por campaña y por país.", link: { label: "Datos medidos", href: "/es/complete-data/" } },
       { role: "Finanzas", need: "Ligar los ingresos de marketing a los pedidos que registró el negocio.", how: "Totales medidos y conciliados con la tienda antes de leer ningún canal. No sustituye al reconocimiento de ingresos.", link: { label: "Fuente única de verdad", href: "/es/use-cases/single-source-of-truth/" } },
     ],
   },
@@ -381,7 +381,7 @@ export const ecommerceEs: ProblemLandingContent = {
     title: <>Lee la tienda.<br /><em>No conoce al cliente.</em></>,
     body: (
       <>
-        Estos límites vienen de medir sin identificar a nadie. La atribución es a
+        Estos límites vienen de medir sin identificador persistente. La atribución es a
         último clic dentro de cada sesión, por diseño; los{" "}
         <Link className={link} href="/es/glossary/attribution-model/">modelos de atribución</Link>{" "}
         explican la diferencia.

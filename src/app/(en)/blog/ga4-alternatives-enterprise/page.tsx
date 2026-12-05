@@ -368,7 +368,7 @@ export default function GA4AlternativesEnterprisePage() {
               The fundamental limitation remains: GA360 is cookie-dependent. In
               European eCommerce, this means the consent gap persists regardless
               of spend. At six figures per year, the question is whether your budget
-              produces complete data or better estimates.
+              produces measured data or better estimates.
             </p>
 
             <p>
@@ -482,8 +482,8 @@ export default function GA4AlternativesEnterprisePage() {
               >
                 cookieless analytics
               </Link>{" "}
-              to measure traffic in aggregate. No cookies are set and nothing is stored on the device. There is no
-              persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt, so the data is pseudonymised, not anonymous.
+              to measure traffic in aggregate. No cookies are set and nothing is stored on the device. No persistent
+              identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous.
             </p>
 
             <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
@@ -522,7 +522,7 @@ export default function GA4AlternativesEnterprisePage() {
             </div>
 
             <p>
-              For EU eCommerce companies prioritizing data completeness,
+              For EU eCommerce companies prioritizing measured, unmodelled data,
               Sealmetrics offers enterprise-grade capabilities at a fraction of
               legacy enterprise pricing. Last-click revenue attribution is built
               on cookieless, aggregate data, not modeled estimates. LENS AI answers
@@ -892,7 +892,7 @@ export default function GA4AlternativesEnterprisePage() {
             <p>
               The market has changed. Cookieless measurement, EU hosting and
               AI-powered analysis no longer require six-figure annual budgets.
-              The question is whether your analytics investment produces complete,
+              The question is whether your analytics investment produces measured,
               reliable data — or pays a premium for estimates.
             </p>
           </div>

@@ -7,10 +7,10 @@ import type { ReactNode } from "react";
  *
  * Every product fact follows the claims approved by the founder on
  * 2026-10-08: nothing is stored on the device; the session identifier is
- * ephemeral, rotates daily with a key that is destroyed, and cannot be
- * rebuilt; the IP is compared on the fly against a public list of automated
+ * ephemeral: the browser-side hash is re-keyed on our servers with a daily
+ * key that is destroyed, so visits cannot be linked across days; the IP is compared on the fly against a public list of automated
  * traffic and discarded; reports are always aggregated; analytics data is
- * processed in the EU (Dublin). What the page deliberately does NOT say:
+ * processed in the EU. What the page deliberately does NOT say:
  * "anonymous", "no fingerprinting", "100% GDPR compliant", "measures 100%"
  * and "no banner needed" without a jurisdiction caveat.
  *
@@ -141,7 +141,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
   frame: {
     title: "Before you read on: what changes and what does not",
     stays: { tag: "What does not change", title: "The banner stays if you keep GA4, the Meta pixel or remarketing", body: "Those tools write to the device and need consent. Sealmetrics does not replace them in that, and it does not let you remove the banner on their behalf." },
-    changes: { tag: "What changes", title: "Your measurement no longer relies on cookies", body: "Sealmetrics sets no cookies and stores nothing on the device. Reports are aggregate counts with no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt." },
+    changes: { tag: "What changes", title: "Your measurement no longer relies on cookies", body: "Sealmetrics sets no cookies and stores nothing on the device. Reports are aggregate counts. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days." },
   },
 
   answerLabel: "Quick answer",
@@ -153,9 +153,9 @@ export const whyNoConsentEn: WhyNoConsentContent = {
       audience measurement for the site itself. A cookie-based tool such as GA4
       writes a two-year identifier, reuses it across sites and feeds advertising,
       so it falls outside the exemption and needs a banner. Sealmetrics writes
-      nothing to the device; it reads only what the browser sends anyway,
-      computes a session identifier that rotates every day with a key that is
-      destroyed at 04:00, does not store the IP address, and reports only
+      nothing to the device; it reads a few standard browser properties (screen
+      size, languages, time zone, device capabilities) to compute a session
+      identifier, which our servers re-key with a daily key destroyed at 04:00, does not store the IP address, and reports only
       aggregate counts for the site itself. Whether consent is required depends
       on your authority and on what you measure; see{" "}
       <a className={link} href="/gdpr-analytics/">/gdpr-analytics</a>. The
@@ -184,7 +184,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
       storage: "Device storage",
       empty: "empty",
       emptyNote: "no cookie, no localStorage, no ID",
-      remote: ["EU only (Dublin)", "your own domain"],
+      remote: ["EU only", "your own domain"],
       banner: "nothing stored on the device",
       verdict: "Writes nothing to the device. What it reads serves only to count this site's audience, in aggregate.",
     },
@@ -195,8 +195,8 @@ export const whyNoConsentEn: WhyNoConsentContent = {
     title: <>What we do with it, <em>step by step</em></>,
     body: "If nothing is stored in the browser, how do we know two pageviews belong to the same visit? With an ephemeral identifier computed on the fly that expires. We do not keep it and neither does the visitor.",
     steps: [
-      { code: "A · The request arrives", title: "What the browser already sends", lines: ["Page, source (UTM), time,", "time zone, browser."], highlight: ["The IP is not stored: it is compared", "against a public list of automated traffic and discarded."] },
-      { code: "B · Ephemeral ID", title: "A calculation with a daily key", lines: ["Those values plus a secret key", "of the day make the session identifier."], highlight: ["At 04:00 the key is destroyed.", "Not even we can rebuild the ID."] },
+      { code: "A · The request arrives", title: "What the browser sends and the script reads", lines: ["Page, source (UTM), time, time zone,", "browser, screen and device capabilities."], highlight: ["The IP is not stored: it is compared", "against a public list of automated traffic and discarded."] },
+      { code: "B · Ephemeral ID", title: "A calculation with a daily key", lines: ["Those values plus a secret key", "of the day make the session identifier."], highlight: ["At 04:00 the key is destroyed.", "The stored ID cannot be rebuilt."] },
       { code: "C · Session", title: "Two hours, then it ends", lines: ["It joins the pages of one visit.", "Come back tomorrow and you are a", "new visit. There are no returning visitors."] },
       { code: "D · Report", title: "Always a count", lines: ["\"142 visits from Google Ads", "to this landing page.\"", "Never \"visitor A came back", "three times.\""] },
     ],
@@ -214,9 +214,9 @@ export const whyNoConsentEn: WhyNoConsentContent = {
       {
         label: "Question 1",
         question: "Does it touch the visitor's device?",
-        note: "Writing a cookie counts. Reading what the browser sends on its own (language, screen, time zone) also counts as access.",
+        note: "Writing a cookie counts. Reading properties of the browser or device (language, screen, time zone) also counts as access.",
         a: { mark: "no", title: "Yes, it writes", body: "Leaves a cookie with an ID that lasts two years and reads it on every visit." },
-        b: { mark: "mid", title: "It only reads, it writes nothing", body: "It uses what the browser already sends. Reading is also access, so the rule applies and we move to question 2." },
+        b: { mark: "mid", title: "It only reads, it writes nothing", body: "It reads a few standard browser properties with JavaScript and writes nothing. Reading is also access, so the rule applies and we move to question 2." },
       },
       {
         label: "Question 2",
@@ -230,7 +230,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
         question: "Does the identifier expire and stay unrecoverable?",
         note: "The exemption requires that a person cannot be followed over time.",
         a: { mark: "no", title: "No", body: "Same ID for two years. It recognises you every time you return." },
-        b: { mark: "ok", title: "Yes", body: "It rotates daily and the key it is computed with is destroyed. Tomorrow you are a new visit." },
+        b: { mark: "ok", title: "Yes", body: "The stored identifier is re-keyed daily and that key is destroyed. Tomorrow you are a new visit." },
       },
     ],
     resultLabel: "Result",
@@ -245,14 +245,14 @@ export const whyNoConsentEn: WhyNoConsentContent = {
     headers: ["Condition", "Cookie-based analytics (GA4)", "Sealmetrics"],
     rows: [
       { condition: "Writes no cookie and no localStorage on the device", a: "No", b: "Yes", aMark: "no", bMark: "ok" },
-      { condition: "No persistent visitor identifier", note: "Ours rotates every day and cannot be rebuilt", a: "No · _ga, 2 years", b: "Yes", aMark: "no", bMark: "ok" },
+      { condition: "No persistent visitor identifier", note: "No stored persistent identifier (re-keyed daily)", a: "No · _ga, 2 years", b: "Yes", aMark: "no", bMark: "ok" },
       { condition: "Does not store the IP address", note: "Used on the fly to discard automated traffic, then discarded. Country is derived from the time zone.", a: "No", b: "Yes", aMark: "no", bMark: "ok" },
       { condition: "Only the site's own audience, no cross-site matching", a: "No · Google network", b: "Yes", aMark: "no", bMark: "ok" },
       { condition: "No behavioural profiles, no advertising use", a: "No", b: "Yes", aMark: "no", bMark: "ok" },
-      { condition: "Analytics data processed only in the EU", a: "No · US by default", b: "Yes · Dublin", aMark: "no", bMark: "ok" },
+      { condition: "Analytics data processed only in the EU", a: "No · US by default", b: "Yes · EU", aMark: "no", bMark: "ok" },
       { condition: "Fixed, limited retention", a: "Configurable · 2 or 14 months", b: "Yes · 1 d / 90 d / 24 m", aMark: "mid", bMark: "ok" },
       { condition: "Reports are always aggregated", a: "No · user explorer", b: "Yes", aMark: "no", bMark: "ok" },
-      { condition: "First-party: the pixel is served from your own domain", a: "No", b: "Yes · 846 bytes", aMark: "no", bMark: "ok" },
+      { condition: "First-party: the pixel is served from your own domain", a: "No", b: "Yes, with the first-party setup · ~0.85 KB compressed", aMark: "no", bMark: "ok" },
     ],
   },
 
@@ -267,6 +267,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
         <><strong>Conversions and sales</strong> with their value, attributed last-click.</>,
         <><strong>Conversions and revenue by source</strong> for every campaign carrying UTM parameters.</>,
         <><strong>A side-by-side with GA4</strong> from day one.</>,
+        <><strong>Attribution</strong> (conversions with value, revenue by source) is a separate purpose: review it with your DPO.</>,
       ],
     },
     no: {
@@ -299,7 +300,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
       { country: "France", authority: <>CNIL · <a className={link} href={CNIL_GUIDANCE}>Solutions pour les outils de mesure d&apos;audience</a></>, status: "Exemption with conditions", statusMark: "ok", note: <>The reference document: limited purpose, no cross-site matching, bounded retention. <a className={link} href="/gdpr-analytics/france/">Our analysis for France</a>.</> },
       { country: "Italy", authority: <>Garante · <a className={link} href={GARANTE_GUIDELINES}>Linee guida cookie e altri strumenti di tracciamento</a> (10 June 2021)</>, status: "Exemption with conditions", statusMark: "ok", note: "The Garante treats analytics like technical cookies when it cannot single anyone out, the IP is masked, it measures one site only and produces aggregate statistics; a third-party provider may not combine the data with anything else." },
       { country: "Germany", authority: <>DSK · <a className={link} href={DSK_GUIDANCE}>OH Digitale Dienste</a> (version 1.2, November 2024, paras. 87–90) · §25 TDDDG</>, status: "Not settled", statusMark: "mid", note: <>The DSK declines to declare audience measurement exempt and assesses it case by case; its only example without consent is a simple page counter that captures nothing else, and GDPR legitimate interest does not satisfy §25 on its own. It is not settled: review with your adviser. <a className={link} href="/gdpr-analytics/germany/">Our analysis for Germany</a>.</> },
-      { country: "United Kingdom", authority: <>ICO · <a className={link} href={ICO_STORAGE_GUIDANCE}>Guidance on the use of storage and access technologies</a>, &ldquo;What are the exceptions?&rdquo;</>, status: "Exemption with conditions", statusMark: "ok", note: <>Outside the EU the basis is PECR, not ePrivacy. The ICO&apos;s statistical-purposes exception applies when the sole purpose is statistics about the use of the site, the output is aggregate and identifies nobody, there is no advertising or tracking, and the visitor gets clear information and a simple, free way to object. <a className={link} href="/blog/uk-pecr-analytics-exemption/">The UK PECR analytics exemption, explained</a>.</> },
+      { country: "United Kingdom", authority: <>ICO · <a className={link} href={ICO_STORAGE_GUIDANCE}>Guidance on the use of storage and access technologies</a>, &ldquo;What are the exceptions?&rdquo;</>, status: "Exemption with conditions", statusMark: "ok", note: <>Outside the EU the basis is PECR, not ePrivacy. The ICO&apos;s statistical-purposes exception applies when the sole purpose is statistics about the use of the site, the output is aggregate and identifies nobody, there is no advertising or tracking, and the visitor gets clear information and a simple, free way to object. Sealmetrics does not yet provide a built-in opt-out; until it does, the site must offer one. <a className={link} href="/blog/uk-pecr-analytics-exemption/">The UK PECR analytics exemption, explained</a>.</> },
     ],
   },
 
@@ -311,14 +312,14 @@ export const whyNoConsentEn: WhyNoConsentContent = {
     copiedLabel: "Copied",
     dpo: {
       title: "Summary for the DPO",
-      text: "We want to use Sealmetrics to measure the audience of our website. It writes no cookies and nothing else to the visitor's device. It processes the technical data the browser sends in order to compute an ephemeral session identifier that rotates every day with a key that is destroyed, so it cannot be rebuilt or matched across sites. It does not store the IP address. Reports are always aggregated. Analytics data is processed only in the EU (Dublin), with fixed retention: technical log 1 day, hourly aggregates 90 days, daily aggregates and conversions 24 months. The vendor has self-assessed it against the AEPD and CNIL audience-measurement criteria (not a certification); whether it fits the exemption to Art. 5(3) ePrivacy depends on our authority and on what we measure. The session identifier is pseudonymised, not anonymous, with legitimate interest (Art. 6(1)(f) GDPR) as its basis. The vendor provides a DPA, a TPSR review and documentation of EU hosting.",
+      text: "We want to use Sealmetrics to measure the audience of our website. It writes no cookies and nothing else to the visitor's device. It reads standard technical properties of the browser and device (e.g. browser, languages, time zone, screen, device capabilities) in order to compute an ephemeral session identifier. No persistent identifier is stored: that hash is re-keyed on the vendor's servers with a daily key that is then destroyed, so visits cannot be linked across days or matched across sites. In Shopify stores, the session value is also attached to the cart to attribute the order. It does not store the IP address. Reports are always aggregated. Analytics data is processed only in the EU, with fixed retention: technical log 1 day, hourly aggregates 90 days, daily aggregates and conversions 24 months. The vendor has self-assessed it against the AEPD and CNIL audience-measurement criteria (not a certification); whether it fits the exemption to Art. 5(3) ePrivacy depends on our authority and on what we measure. The session identifier is pseudonymised, not anonymous, with legitimate interest (Art. 6(1)(f) GDPR) as its basis. The vendor provides a DPA and a Security Overview; further documentation on request.",
     },
     policy: {
       title: "Paragraph for your privacy policy",
-      text: "Audience measurement. We use Sealmetrics to measure the audience of this website. It installs no cookies and stores nothing on your device. It processes the technical data your browser sends when a page loads in order to compute an ephemeral session identifier that rotates every day and cannot be rebuilt, and it does not store your IP address. The data is processed in the European Union in aggregate form, on the basis of our legitimate interest in knowing the audience of our website. To object to this measurement, see the rights section of this policy.",
+      text: "Audience measurement. We use Sealmetrics to measure the audience of this website. It installs no cookies and stores nothing on your device. When a page loads, it reads technical characteristics of your browser and device (such as browser type, language, time zone and screen size) to compute an ephemeral session identifier, which is re-keyed every day so visits cannot be linked across days, and it does not store your IP address. The data is processed in the European Union in aggregate form, on the basis of our legitimate interest in knowing the audience of our website. You can object by [method provided by the site].",
     },
-    give: <><strong>What we give you:</strong> the <a className={link} href="/dpa/">DPA</a>, the TPSR package (Transfer, Privacy and Security Review) and the documentation of the Dublin hosting.</>,
-    yours: <><strong>What stays yours:</strong> informing in the privacy policy, and deciding with your DPO whether your authority requires consent. The duty to inform stays either way.</>,
+    give: <><strong>What we give you:</strong> the <a className={link} href="/dpa/">DPA</a>, the Security Overview, and further documentation on request.</>,
+    yours: <><strong>What stays yours:</strong> informing in the privacy policy, and deciding with your DPO whether your authority requires consent. The duty to inform stays either way. Sealmetrics does not yet provide a built-in opt-out, so the way to object in the policy paragraph above is yours to provide.</>,
   },
 
   trial: {
@@ -338,12 +339,12 @@ export const whyNoConsentEn: WhyNoConsentContent = {
   faqTitle: <>What customers <em>actually ask</em></>,
   faq: [
     { question: "Can I remove the cookie banner?", answer: "Not on the strength of Sealmetrics alone. If you keep GA4, the Meta pixel, remarketing or a third-party chat, the banner is still needed for them. For Sealmetrics itself, whether consent is required depends on your authority and on what you measure: decide it with your DPO." },
-    { question: "Is this not fingerprinting?", answer: "Technically, the hash computed in the browser is a device fingerprint, but it is never written to the device and never kept in a persistent form. What makes fingerprinting a problem is that it creates an identifier that persists and lets a person be followed over time and across sites. Our session identifier is computed with a key of the day that is destroyed at 04:00: the next day not even we can rebuild it, and it is never matched across sites. While it lasts it is pseudonymised data, which is why it has its own legal basis (legitimate interest)." },
+    { question: "Is this not fingerprinting?", answer: "Technically, the hash computed in the browser is a device fingerprint, but it is never written to the device and never kept in a persistent form. What makes fingerprinting a problem is that it creates an identifier that persists and lets a person be followed over time and across sites. What we store is re-keyed with a key of the day that is destroyed at 04:00: the next day not even we can link it to the previous one, and it is never matched across sites. While it lasts it is pseudonymised data, which is why it has its own legal basis (legitimate interest)." },
     { question: "Do I keep using GA4?", answer: "Yes, if you want to. They run side by side without conflict, and that is what we recommend for the first 30 days. Many customers keep GA4 for what they already had built and use Sealmetrics as the source of the real figure for visits and sales." },
     { question: "What about remarketing?", answer: "Sealmetrics does no remarketing and builds no audiences, because that requires recognising the person. If you need it, it still goes through consent with whichever tool you use. What we give you is the aggregate measurement of what those campaigns bring." },
     { question: "What happens in Germany?", answer: "Germany applies the strictest reading of what counts as accessing the device (§25 TDDDG). The DSK does not extend the exemption to audience measurement, and the tracker reads device properties via JavaScript, which may count as access. It is not settled: review it with your adviser with our legal package in hand." },
     { question: "Why does \"cookieless\" not settle the consent question?", answer: "Because \"no cookies\" is not the same as \"no identifier\". Many tools replace the cookie with a visitor ID in localStorage or a hash that never expires. For the rule that is the same as a cookie. Reading counts too: Sealmetrics writes nothing but reads browser properties, which is why the exemption's conditions matter. What counts is whether you write anything, and whether what you read serves anything beyond counting this site's audience." },
-    { question: "What personal data does Sealmetrics process?", answer: "We store nothing on the device. The session identifier is pseudonymised, not anonymous, and ephemeral: it rotates every day and, once it rotates, not even we can rebuild it. Reports are always aggregated. We do not store the IP: it is compared on the fly against a public list of automated traffic and discarded." },
+    { question: "What personal data does Sealmetrics process?", answer: "We store nothing on the device. The session identifier is pseudonymised, not anonymous. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. In Shopify stores, the session value is also attached to the cart to attribute the order. Reports are always aggregated. We do not store the IP: it is compared on the fly against a public list of automated traffic and discarded." },
   ],
 
   notSaid: {
@@ -354,7 +355,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
   final: {
     tag: "Next step",
     title: <>Run it next to GA4 <em>for 30 days.</em></>,
-    body: "Book a 30-minute walkthrough with the founder. Bring your DPO: the DPA and the TPSR package are on the call.",
+    body: "Book a 30-minute walkthrough with the founder. Bring your DPO: we go through the DPA and the Security Overview on the call.",
     primary: { label: "Book a demo", href: "/demo/" },
     secondary: { label: "Read the DPA", href: "/dpa/" },
   },
@@ -374,7 +375,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
   frame: {
     title: "Antes de seguir: lo que cambia y lo que no",
     stays: { tag: "Lo que no cambia", title: "El banner se queda si sigues usando GA4, el píxel de Meta o remarketing", body: "Esas herramientas escriben en el dispositivo y necesitan consentimiento. Sealmetrics no las sustituye en eso ni te permite quitar el banner por ellas." },
-    changes: { tag: "Lo que sí cambia", title: "Tu medición deja de depender de las cookies", body: "Sealmetrics no instala cookies ni guarda nada en el dispositivo. Los informes son recuentos agregados, sin identificador persistente: el identificador de sesión cambia de clave cada día y no se puede reconstruir." },
+    changes: { tag: "Lo que sí cambia", title: "Tu medición deja de depender de las cookies", body: "Sealmetrics no instala cookies ni guarda nada en el dispositivo. Los informes son recuentos agregados. No se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos." },
   },
 
   answerLabel: "Respuesta rápida",
@@ -387,9 +388,10 @@ export const whyNoConsentEs: WhyNoConsentContent = {
       Una herramienta con cookies como GA4 escribe un identificador de dos años,
       lo reutiliza entre sitios y alimenta publicidad, así que queda fuera de la
       excepción y necesita banner. Sealmetrics no escribe nada en el
-      dispositivo; lee solo lo que el navegador envía de todos modos, calcula un
-      identificador de sesión que rota cada día con una clave que se destruye a
-      las 04:00, no guarda la dirección IP y solo entrega recuentos agregados
+      dispositivo; lee unas pocas propiedades estándar del navegador (tamaño de
+      pantalla, idiomas, zona horaria, capacidades del dispositivo) para calcular
+      un identificador de sesión, que nuestros servidores vuelven a cifrar con una
+      clave diaria que se destruye a las 04:00, no guarda la dirección IP y solo entrega recuentos agregados
       del propio sitio. Si hace falta consentimiento depende de tu autoridad y
       de lo que midas; ver{" "}
       <a className={link} href="/es/gdpr-analytics/">/es/gdpr-analytics</a>. La
@@ -418,7 +420,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
       storage: "Almacenamiento del dispositivo",
       empty: "vacío",
       emptyNote: "ni cookie, ni localStorage, ni ID",
-      remote: ["solo en la UE (Dublín)", "tu propio dominio"],
+      remote: ["solo en la UE", "tu propio dominio"],
       banner: "nada guardado en el dispositivo",
       verdict: "No escribe nada en el dispositivo. Lo que lee sirve solo para contar la audiencia de este sitio, de forma agregada.",
     },
@@ -429,8 +431,8 @@ export const whyNoConsentEs: WhyNoConsentContent = {
     title: <>Qué hacemos con él, <em>paso a paso</em></>,
     body: "Si no guardamos nada en el navegador, ¿cómo sabemos que dos páginas vistas son de la misma visita? Con un identificador efímero que se calcula al vuelo y caduca. No lo guardamos nosotros ni lo guarda el visitante.",
     steps: [
-      { code: "A · Llega la petición", title: "Lo que el navegador ya envía", lines: ["Página, origen (UTM), hora,", "zona horaria, navegador."], highlight: ["La IP no se guarda: se compara con", "una lista pública de tráfico automatizado y se desecha."] },
-      { code: "B · ID efímero", title: "Un cálculo con una clave diaria", lines: ["Esos datos más una clave secreta", "del día forman el identificador de sesión."], highlight: ["A las 04:00 la clave se destruye.", "Ni nosotros podemos rehacer el ID."] },
+      { code: "A · Llega la petición", title: "Lo que envía el navegador y lee el script", lines: ["Página, origen (UTM), hora, zona horaria,", "navegador, pantalla y capacidades del dispositivo."], highlight: ["La IP no se guarda: se compara con", "una lista pública de tráfico automatizado y se desecha."] },
+      { code: "B · ID efímero", title: "Un cálculo con una clave diaria", lines: ["Esos datos más una clave secreta", "del día forman el identificador de sesión."], highlight: ["A las 04:00 la clave se destruye.", "El ID guardado no se puede rehacer."] },
       { code: "C · Sesión", title: "Dura 2 horas y se acaba", lines: ["Une las páginas de una misma visita.", "Si vuelves mañana, eres una visita", "nueva. No hay recurrentes."] },
       { code: "D · Informe", title: "Siempre un recuento", lines: ["«142 visitas desde Google Ads", "a esta landing».", "Nunca «la visitante A volvió", "tres veces»."] },
     ],
@@ -448,9 +450,9 @@ export const whyNoConsentEs: WhyNoConsentContent = {
       {
         label: "Pregunta 1",
         question: "¿Toca el dispositivo del visitante?",
-        note: "Escribir una cookie cuenta. Leer lo que el navegador envía por sí solo (idioma, pantalla, zona horaria) también cuenta como acceso.",
+        note: "Escribir una cookie cuenta. Leer propiedades del navegador o del dispositivo (idioma, pantalla, zona horaria) también cuenta como acceso.",
         a: { mark: "no", title: "Sí: escribe", body: "Deja una cookie con un ID que dura dos años y la lee en cada visita." },
-        b: { mark: "mid", title: "Solo lee, no escribe nada", body: "Usa lo que el navegador ya envía. Como leer también es acceso, la regla se aplica y pasamos a la pregunta 2." },
+        b: { mark: "mid", title: "Solo lee, no escribe nada", body: "Lee con JavaScript unas pocas propiedades estándar del navegador y no escribe nada. Como leer también es acceso, la regla se aplica y pasamos a la pregunta 2." },
       },
       {
         label: "Pregunta 2",
@@ -464,7 +466,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
         question: "¿El identificador caduca y no se puede rehacer?",
         note: "La excepción exige que no se pueda seguir a una persona en el tiempo.",
         a: { mark: "no", title: "No", body: "Mismo ID durante dos años. Te reconoce cada vez que vuelves." },
-        b: { mark: "ok", title: "Sí", body: "Rota cada día y la clave con la que se calcula se destruye. Mañana eres una visita nueva." },
+        b: { mark: "ok", title: "Sí", body: "El identificador guardado se vuelve a cifrar cada día y esa clave se destruye. Mañana eres una visita nueva." },
       },
     ],
     resultLabel: "Resultado",
@@ -479,14 +481,14 @@ export const whyNoConsentEs: WhyNoConsentContent = {
     headers: ["Condición", "Analítica con cookies (GA4)", "Sealmetrics"],
     rows: [
       { condition: "No escribe cookies ni localStorage en el dispositivo", a: "No", b: "Sí", aMark: "no", bMark: "ok" },
-      { condition: "Sin identificador persistente de visitante", note: "El nuestro rota cada día y no se puede reconstruir", a: "No · _ga, 2 años", b: "Sí", aMark: "no", bMark: "ok" },
+      { condition: "Sin identificador persistente de visitante", note: "Sin identificador persistente guardado (se vuelve a cifrar cada día)", a: "No · _ga, 2 años", b: "Sí", aMark: "no", bMark: "ok" },
       { condition: "No guarda la dirección IP", note: "Se usa al vuelo para descartar tráfico automatizado y se desecha. El país sale de la zona horaria.", a: "No", b: "Sí", aMark: "no", bMark: "ok" },
       { condition: "Solo la audiencia del propio sitio, sin cruzar con otros", a: "No · red de Google", b: "Sí", aMark: "no", bMark: "ok" },
       { condition: "Sin perfiles de comportamiento ni uso publicitario", a: "No", b: "Sí", aMark: "no", bMark: "ok" },
-      { condition: "Datos de analítica procesados solo en la UE", a: "No · EE. UU. por defecto", b: "Sí · Dublín", aMark: "no", bMark: "ok" },
+      { condition: "Datos de analítica procesados solo en la UE", a: "No · EE. UU. por defecto", b: "Sí · UE", aMark: "no", bMark: "ok" },
       { condition: "Retención fija y limitada", a: "Configurable · 2 o 14 meses", b: "Sí · 1 d / 90 d / 24 m", aMark: "mid", bMark: "ok" },
       { condition: "Informes siempre agregados", a: "No · explorador por usuario", b: "Sí", aMark: "no", bMark: "ok" },
-      { condition: "Primera parte: el píxel se sirve desde tu propio dominio", a: "No", b: "Sí · 846 bytes", aMark: "no", bMark: "ok" },
+      { condition: "Primera parte: el píxel se sirve desde tu propio dominio", a: "No", b: "Sí, con la configuración de primera parte · ~0,85 KB comprimido", aMark: "no", bMark: "ok" },
     ],
   },
 
@@ -501,6 +503,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
         <><strong>Conversiones y ventas</strong> con su importe, atribuidas a último clic.</>,
         <><strong>Conversiones e ingresos por fuente</strong> de cada campaña con parámetros UTM.</>,
         <><strong>Comparación con GA4</strong> desde el primer día, en paralelo.</>,
+        <><strong>La atribución</strong> (conversiones con importe, ingresos por fuente) es una finalidad distinta: revísala con tu DPO.</>,
       ],
     },
     no: {
@@ -533,7 +536,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
       { country: "Francia", authority: <>CNIL · <a className={link} href={CNIL_GUIDANCE}>Solutions pour les outils de mesure d&apos;audience</a></>, status: "Excepción con condiciones", statusMark: "ok", note: <>El documento de referencia: finalidad limitada, sin cruce entre sitios, retención acotada. <a className={link} href="/gdpr-analytics/france/">Nuestro análisis para Francia</a> (en inglés).</> },
       { country: "Italia", authority: <>Garante · <a className={link} href={GARANTE_GUIDELINES}>Linee guida cookie e altri strumenti di tracciamento</a> (10 de junio de 2021)</>, status: "Excepción con condiciones", statusMark: "ok", note: "El Garante equipara la analítica a las cookies técnicas cuando no puede identificar a nadie, la IP va enmascarada, mide un solo sitio y produce estadísticas agregadas; un proveedor tercero no puede combinar los datos con nada más." },
       { country: "Alemania", authority: <>DSK · <a className={link} href={DSK_GUIDANCE}>OH Digitale Dienste</a> (versión 1.2, noviembre de 2024, apdos. 87–90) · §25 TDDDG</>, status: "No está asentado", statusMark: "mid", note: <>La DSK no declara exenta la medición de audiencia y la evalúa caso por caso; su único ejemplo sin consentimiento es un contador simple de páginas vistas que no capte nada más, y el interés legítimo del RGPD no basta por sí solo para el §25. No está asentado: revísalo con tu asesor. <a className={link} href="/gdpr-analytics/germany/">Nuestro análisis para Alemania</a> (en inglés).</> },
-      { country: "Reino Unido", authority: <>ICO · <a className={link} href={ICO_STORAGE_GUIDANCE}>Guidance on the use of storage and access technologies</a>, «What are the exceptions?»</>, status: "Excepción con condiciones", statusMark: "ok", note: <>Fuera de la UE la base es PECR, no ePrivacy. La excepción de fines estadísticos del ICO aplica cuando el único propósito es la estadística de uso del sitio, el resultado es agregado y no identifica a nadie, no hay publicidad ni seguimiento, y el visitante recibe información clara y un medio simple y gratuito de oponerse. <a className={link} href="/blog/uk-pecr-analytics-exemption/">La excepción de analítica de PECR, explicada</a> (en inglés).</> },
+      { country: "Reino Unido", authority: <>ICO · <a className={link} href={ICO_STORAGE_GUIDANCE}>Guidance on the use of storage and access technologies</a>, «What are the exceptions?»</>, status: "Excepción con condiciones", statusMark: "ok", note: <>Fuera de la UE la base es PECR, no ePrivacy. La excepción de fines estadísticos del ICO aplica cuando el único propósito es la estadística de uso del sitio, el resultado es agregado y no identifica a nadie, no hay publicidad ni seguimiento, y el visitante recibe información clara y un medio simple y gratuito de oponerse. Sealmetrics aún no ofrece un mecanismo de oposición propio; hasta que lo tenga, debe ofrecerlo el sitio. <a className={link} href="/blog/uk-pecr-analytics-exemption/">La excepción de analítica de PECR, explicada</a> (en inglés).</> },
     ],
   },
 
@@ -545,14 +548,14 @@ export const whyNoConsentEs: WhyNoConsentContent = {
     copiedLabel: "Copiado",
     dpo: {
       title: "Resumen para el DPO",
-      text: "Queremos usar Sealmetrics para medir la audiencia de nuestra web. No escribe cookies ni nada en el dispositivo del visitante. Procesa los datos técnicos que el navegador envía para calcular un identificador de sesión efímero que rota cada día con una clave que se destruye, de modo que no puede reconstruirse ni cruzarse entre sitios. No almacena la dirección IP. Los informes son siempre agregados. Los datos de analítica se procesan solo en la UE (Dublín), con retención fija: log técnico 1 día, agregados por hora 90 días, agregados por día y conversiones 24 meses. El proveedor lo ha autoevaluado con los criterios de medición de audiencia de la AEPD y la CNIL (no es una certificación); si encaja en la excepción del art. 5.3 de ePrivacy depende de nuestra autoridad y de lo que midamos. El identificador de sesión es un dato seudonimizado, no anónimo, con base en el interés legítimo (art. 6.1.f RGPD). El proveedor facilita DPA, revisión TPSR y documentación del alojamiento en la UE.",
+      text: "Queremos usar Sealmetrics para medir la audiencia de nuestra web. No escribe cookies ni nada en el dispositivo del visitante. Lee propiedades técnicas estándar del navegador y del dispositivo (por ejemplo, navegador, idiomas, zona horaria, pantalla, capacidades del dispositivo) para calcular un identificador de sesión efímero. No se guarda ningún identificador persistente: ese hash se vuelve a cifrar en los servidores del proveedor con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos ni cruzarlas entre sitios. En las tiendas Shopify, el valor de sesión también se asocia al carrito para atribuir el pedido. No almacena la dirección IP. Los informes son siempre agregados. Los datos de analítica se procesan solo en la UE, con retención fija: log técnico 1 día, agregados por hora 90 días, agregados por día y conversiones 24 meses. El proveedor lo ha autoevaluado con los criterios de medición de audiencia de la AEPD y la CNIL (no es una certificación); si encaja en la excepción del art. 5.3 de ePrivacy depende de nuestra autoridad y de lo que midamos. El identificador de sesión es un dato seudonimizado, no anónimo, con base en el interés legítimo (art. 6.1.f RGPD). El proveedor facilita el DPA y un Security Overview; más documentación a petición.",
     },
     policy: {
       title: "Párrafo para tu política de privacidad",
-      text: "Medición de audiencia. Utilizamos Sealmetrics para medir la audiencia de este sitio. No instala cookies ni guarda información en tu dispositivo. Procesa los datos técnicos que tu navegador envía al cargar la página para calcular un identificador de sesión efímero que rota cada día y no puede reconstruirse, y no almacena tu dirección IP. Los datos se tratan en la Unión Europea en forma agregada, sobre la base de nuestro interés legítimo en conocer la audiencia de nuestro sitio. Para oponerte a esta medición, consulta el apartado de derechos de esta política.",
+      text: "Medición de audiencia. Utilizamos Sealmetrics para medir la audiencia de este sitio. No instala cookies ni guarda información en tu dispositivo. Al cargar la página, lee características técnicas de tu navegador y tu dispositivo (como el tipo de navegador, el idioma, la zona horaria y el tamaño de pantalla) para calcular un identificador de sesión efímero, que se vuelve a cifrar cada día para que no se puedan enlazar visitas de días distintos, y no almacena tu dirección IP. Los datos se tratan en la Unión Europea en forma agregada, sobre la base de nuestro interés legítimo en conocer la audiencia de nuestro sitio. Puedes oponerte mediante [método que ofrezca el sitio].",
     },
-    give: <><strong>Lo que te damos:</strong> el <a className={link} href="/es/dpa/">DPA</a>, el paquete TPSR (Transfer, Privacy and Security Review) y la documentación del alojamiento en Dublín.</>,
-    yours: <><strong>Lo que te toca a ti:</strong> informar en la política de privacidad y decidir con tu DPO si tu autoridad exige consentimiento. La obligación de informar se mantiene en cualquier caso.</>,
+    give: <><strong>Lo que te damos:</strong> el <a className={link} href="/es/dpa/">DPA</a>, el Security Overview y más documentación a petición.</>,
+    yours: <><strong>Lo que te toca a ti:</strong> informar en la política de privacidad y decidir con tu DPO si tu autoridad exige consentimiento. La obligación de informar se mantiene en cualquier caso. Sealmetrics aún no ofrece un mecanismo de oposición propio, así que el medio para oponerse del párrafo de la política lo tienes que poner tú.</>,
   },
 
   trial: {
@@ -572,12 +575,12 @@ export const whyNoConsentEs: WhyNoConsentContent = {
   faqTitle: <>Lo que de verdad <em>nos preguntan</em></>,
   faq: [
     { question: "¿Puedo quitar el banner de cookies?", answer: "No por el hecho de usar Sealmetrics. Si mantienes GA4, el píxel de Meta, remarketing o un chat de terceros, el banner sigue haciendo falta por ellos. Para el propio Sealmetrics, si hace falta consentimiento depende de tu autoridad y de lo que midas: decídelo con tu DPO." },
-    { question: "¿Esto no es fingerprinting?", answer: "Técnicamente, el hash que se calcula en el navegador es una huella del dispositivo, pero nunca se escribe en el dispositivo ni se guarda de forma persistente. Lo que hace problemático al fingerprinting es que crea un identificador que persiste y permite seguir a una persona en el tiempo y entre sitios. Nuestro identificador de sesión se calcula con una clave del día que se destruye a las 04:00: al día siguiente ni nosotros podemos rehacerlo, y nunca se cruza con otros sitios. Mientras dura es un dato seudonimizado, y por eso tiene base legal propia (interés legítimo)." },
+    { question: "¿Esto no es fingerprinting?", answer: "Técnicamente, el hash que se calcula en el navegador es una huella del dispositivo, pero nunca se escribe en el dispositivo ni se guarda de forma persistente. Lo que hace problemático al fingerprinting es que crea un identificador que persiste y permite seguir a una persona en el tiempo y entre sitios. Lo que guardamos se vuelve a cifrar con una clave del día que se destruye a las 04:00: al día siguiente ni nosotros podemos enlazarlo con el anterior, y nunca se cruza con otros sitios. Mientras dura es un dato seudonimizado, y por eso tiene base legal propia (interés legítimo)." },
     { question: "¿Sigo usando GA4?", answer: "Sí, si quieres. Conviven sin problema y es lo que recomendamos los primeros 30 días. Muchos clientes mantienen GA4 para lo que ya tenían montado y usan Sealmetrics como fuente de la cifra real de visitas y ventas." },
     { question: "¿Y el remarketing?", answer: "Sealmetrics no hace remarketing ni crea audiencias, porque eso exige reconocer a la persona. Si lo necesitas, sigue pasando por consentimiento con la herramienta que uses. Lo que te damos es la medición agregada de lo que esas campañas traen." },
     { question: "¿Qué pasa en Alemania?", answer: "Alemania aplica la lectura más estricta de qué es acceder al dispositivo (§25 TDDDG). La DSK no extiende la excepción a la medición de audiencia, y el tracker lee propiedades del dispositivo con JavaScript, lo que puede contar como acceso. No está asentado: revísalo con tu asesor con nuestro paquete legal en la mano." },
     { question: "¿Por qué «sin cookies» no resuelve la cuestión del consentimiento?", answer: "Porque «sin cookies» no es lo mismo que «sin identificador». Muchas herramientas sustituyen la cookie por un ID de visitante en localStorage o por un hash que no caduca. Para la norma es lo mismo que una cookie. Leer también cuenta: Sealmetrics no escribe nada, pero lee propiedades del navegador, y por eso importan las condiciones de la excepción. Lo que cuenta es si escribes algo y si lo que lees sirve para algo más que contar la audiencia de este sitio." },
-    { question: "¿Qué datos personales trata Sealmetrics?", answer: "No guardamos nada en el dispositivo. El identificador de sesión es un dato seudonimizado, no anónimo, y efímero: rota cada día y, al rotar, ni nosotros podemos reconstruirlo. Los informes son siempre agregados. No almacenamos la IP: se compara al instante con una lista pública de tráfico automatizado y se desecha." },
+    { question: "¿Qué datos personales trata Sealmetrics?", answer: "No guardamos nada en el dispositivo. El identificador de sesión es un dato seudonimizado, no anónimo. No se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos. En las tiendas Shopify, el valor de sesión también se asocia al carrito para atribuir el pedido. Los informes son siempre agregados. No almacenamos la IP: se compara al instante con una lista pública de tráfico automatizado y se desecha." },
   ],
 
   notSaid: {
@@ -588,7 +591,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
   final: {
     tag: "Siguiente paso",
     title: <>Pruébalo junto a GA4 <em>durante 30 días.</em></>,
-    body: "Reserva 30 minutos con el founder. Trae a tu DPO: el DPA y el paquete TPSR se entregan en la llamada.",
+    body: "Reserva 30 minutos con el founder. Trae a tu DPO: repasamos el DPA y el Security Overview en la llamada.",
     primary: { label: "Reservar una demo", href: "/es/demo/" },
     secondary: { label: "Leer el DPA", href: "/es/dpa/" },
   },

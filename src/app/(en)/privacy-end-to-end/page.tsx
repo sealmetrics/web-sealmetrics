@@ -38,7 +38,7 @@ const STEPS = [
   {
     n: "01",
     title: "Collection",
-    p: "An 846-byte pixel records events — no cookies and nothing stored on the device. There is no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt. Measurement is aggregate and limited to the site's own audience statistics.",
+    p: "An 846-byte pixel records events — no cookies and nothing stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Measurement is aggregate and limited to the site's own audience statistics.",
     tags: ["No cookies", "No persistent identifier", "Nothing on the device"],
   },
   {

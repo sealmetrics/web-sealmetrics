@@ -124,6 +124,7 @@ Plans and prices are presented through Shopify's Managed Pricing flow in Shopify
 ## Privacy and compliance
 
 - No cookies are used; tracking is cookieless by design. The Web Pixel does not use browser storage either.
+- No stored persistent identifier (re-keyed daily). In Shopify stores, the session value is also attached to the cart to attribute the order.
 - Order IDs are not stored externally.
 - The public app subscribes to Shopify's mandatory GDPR/compliance webhooks:
   - `customers/data_request`

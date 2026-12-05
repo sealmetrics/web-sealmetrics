@@ -224,8 +224,8 @@ export default function CookielessAnalyticsExplainedPage() {
             A common misconception is that cookieless analytics is a workaround
             to avoid consent requirements. It is not, and on its own it does not
             settle the question. Sealmetrics stores no cookies and nothing on the
-            visitor&rsquo;s device, keeps no persistent identifier (the session
-            identifier is re-keyed daily and cannot be rebuilt) and reports in
+            visitor&rsquo;s device, keeps no stored persistent identifier
+            (re-keyed daily) and reports in
             aggregate. While it exists, that session identifier is pseudonymised
             data, not anonymous.
           </p>

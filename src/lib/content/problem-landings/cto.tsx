@@ -153,7 +153,7 @@ export const ctoEn: ProblemLandingContent = {
           often is visitors the tag never recorded. On a Shopify store measured
           side by side for 48 days, GA4 did not record 29% of visits — the case
           set out on{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
         </>
       )],
     ],
@@ -357,7 +357,7 @@ export const ctoEs: ProblemLandingContent = {
           muchas veces la respuesta son visitas que la etiqueta nunca registró. En
           una tienda Shopify medida en paralelo durante 48 días, GA4 no registró el
           29% de las visitas, el caso que se explica en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">el pilar de dato medido</Link>.
         </>
       )],
     ],

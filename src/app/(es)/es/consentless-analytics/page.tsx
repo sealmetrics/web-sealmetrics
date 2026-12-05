@@ -162,9 +162,11 @@ export default function ConsentlessAnalyticsPillarEs() {
             acogerse a una exención según su finalidad y funcionamiento;
             quitar las cookies no basta para saber si un despliegue
             necesita consentimiento. Sealmetrics no guarda nada en el
-            dispositivo y no tiene identificador persistente: el
-            identificador de sesión cambia de clave cada día y no se
-            puede reconstruir, y los informes son siempre agregados; el
+            dispositivo ni guarda ningún identificador persistente: el
+            hash del dispositivo que calcula el navegador se vuelve a
+            cifrar en nuestros servidores con una clave diaria que
+            después se destruye, así que no se pueden enlazar visitas de
+            días distintos. Los informes son siempre agregados; el
             dato está seudonimizado, no es anónimo. Revisa la implantación real, los flujos
             de datos y los criterios de tu autoridad (en Alemania, la DSK
             no extiende la exención a la medición de audiencia) en vez de
@@ -434,7 +436,7 @@ export default function ConsentlessAnalyticsPillarEs() {
           <div className="mt-10 space-y-5">
             {[
               { name: "DPA", detail: "Data Processing Agreement bajo el Art. 28 RGPD, firmado por Sealmetrics S.L. como encargado. Pre-rellenado, listo para contraseñar." },
-              { name: "Paquete TPSR", detail: "Documento de revisión de transferencia, privacidad y seguridad. Cubre flujos de datos, sub-procesadores (ninguno fuera de la UE sobre dato de visitante), retención, cifrado en reposo y en tránsito, control de accesos y procedimiento de brecha." },
+              { name: "Security Overview", detail: "Publicado: minimización de datos, cifrado, aislamiento, conservación y control de accesos. DPA y Security Overview publicados; más documentación a petición." },
               { name: "Lista de sub-procesadores", detail: "La lista de referencia es el Anexo 3 de la DPA. Los datos de visitantes no salen de la UE; Resend (EE. UU., emails de cuenta, con SCC y DPF) es el único subencargado fuera de la UE." },
               { name: "Hosting y residencia", detail: "Datos de visitantes alojados y procesados en la UE, en Dublín (Irlanda). Revisa la documentación vigente de alojamiento y subencargados, con jurisdicciones y accesos, al evaluar la residencia de datos y las transferencias." },
               { name: "Retención", detail: "Fija e idéntica para todos los planes, aplicada por TTL automático de base de datos: log técnico a nivel de evento 1 día, agregados horarios 90 días, agregados diarios y conversiones 24 meses. No se almacenan datos crudos a nivel individual más allá de la ventana de agregación al milisegundo." },
@@ -509,7 +511,7 @@ export default function ConsentlessAnalyticsPillarEs() {
         titleEn={<>One <em className="italic-accent">compliance review</em>, with the documents on the table.</>}
         titleEs={<>Una <em className="italic-accent">revisión legal</em>, con los documentos sobre la mesa.</>}
         ledeEn="Book a 30-minute walkthrough with the founder. Bring your DPO."
-        ledeEs="Reserva 30 min con el founder. Trae a tu DPO. Resolvemos las preguntas de arquitectura y te entregamos el DPA + TPSR en la llamada."
+        ledeEs="Reserva 30 min con el founder. Trae a tu DPO. Resolvemos las preguntas de arquitectura y repasamos contigo el DPA y el Security Overview en la llamada."
       />
     </V5Page>
   );

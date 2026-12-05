@@ -191,7 +191,7 @@ export default function Ga4MigrationPage() {
                   href="/complete-data"
                   className="text-brand underline decoration-1 underline-offset-2"
                 >
-                  complete data
+                  measured, unmodelled data
                 </Link>{" "}
                 begins.
               </p>

@@ -220,10 +220,10 @@ export default function ConsentModeV2Page() {
             <h2 className={h2}>How cookieless measurement differs</h2>
             <p>
               Consent Mode exists because Google&rsquo;s tags depend on cookies and identifiers. <Link href="/glossary/cookieless-analytics" className={link}>Cookieless analytics</Link> removes that dependency instead of modelling around it. Sealmetrics does not use Consent Mode: it sets no cookies and stores nothing on the visitor&rsquo;s device, so there is no storage for a consent type to grant or deny. It reads the source of each landing page from its UTM parameters or referrer, so the visits it records carry their channel rather than an estimate, and the same figures appear in the dashboard, the API and the export. The architecture is explained in{" "}
-              <Link href="/complete-data" className={link}>complete data</Link>.
+              <Link href="/complete-data" className={link}>measured, not modelled</Link>.
             </p>
             <p>
-              The limits run the other way. Sealmetrics identifies no one, so there are no user-level retention reports, cohorts or cross-session journeys. It does not send conversions to Google Ads, so it does not replace Consent Mode for bidding. Ad blockers can still stop the tracker unless it is served from a subdomain of your own domain. And whether a cookieless deployment is exempt from consent depends on its configuration and on your national authority&rsquo;s criteria.
+              The limits run the other way. Sealmetrics stores nothing that identifies a person directly and no persistent identifier, so there are no user-level retention reports, cohorts or cross-session journeys. It does not send conversions to Google Ads, so it does not replace Consent Mode for bidding. Ad blockers can still stop the tracker unless it is served from a subdomain of your own domain. And whether a cookieless deployment is exempt from consent depends on its configuration and on your national authority&rsquo;s criteria.
             </p>
           </div>
 

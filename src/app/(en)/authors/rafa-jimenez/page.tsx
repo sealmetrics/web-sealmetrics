@@ -149,7 +149,7 @@ export default function Page() {
               — <Link href="/glossary" className="text-brand hover:underline">Sealmetrics glossary</Link> — technical definitions curated for EU eCommerce teams
             </li>
             <li>
-              — <Link href="/case-studies" className="text-brand hover:underline">Customer case studies</Link> — how teams replaced or complemented GA4 with complete data
+              — <Link href="/case-studies" className="text-brand hover:underline">Customer case studies</Link> — how teams replaced or complemented GA4 with measured, unmodelled data
             </li>
             <li>
               — <a href="https://www.linkedin.com/in/rafajimenez/" className="text-brand hover:underline">LinkedIn</a> — 20+ years of eCommerce analytics discussion

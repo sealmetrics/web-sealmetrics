@@ -67,7 +67,7 @@ const FAQ = [
   {
     question: "¿Puede un asistente de IA ver visitantes individuales en mi analítica?",
     answer:
-      "En Sealmetrics no puede, porque los visitantes individuales no están identificados en ninguna parte del sistema. No hay cookies, ni direcciones IP almacenadas, ni identificadores persistentes de visitante que consultar — el identificador de sesión rota cada día y no se puede enlazar entre días —, así que ningún informe y ninguna respuesta de la IA puede resolverse hasta una persona. Es una propiedad del modelo de datos, no un ajuste de permisos.",
+      "En Sealmetrics no puede, porque los visitantes individuales no están identificados en ninguna parte del sistema. No hay cookies, ni direcciones IP almacenadas, ni identificadores persistentes de visitante que consultar — el hash del dispositivo se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos —, así que ningún informe y ninguna respuesta de la IA puede resolverse hasta una persona. Es una propiedad del modelo de datos, no un ajuste de permisos.",
   },
   {
     question: "¿Qué diferencia hay entre privacidad desde el diseño y privacidad por política en la IA?",

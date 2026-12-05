@@ -49,7 +49,7 @@ Yes, per each vendor's documentation. Simple Analytics states it does not collec
 
 ### How does Simple Analytics count unique visitors without an identifier?
 
-By the Referer header: if the previous page was on another domain, the pageview starts a new unique visit. Sealmetrics uses a different signal for the same purpose — a session identifier hashed from device characteristics and re-keyed daily — and reports the result as entrances.
+By the Referer header: if the previous page was on another domain, the pageview starts a new unique visit. Sealmetrics uses a different signal for the same purpose — a session identifier hashed from device characteristics and re-keyed daily on the server — and reports the result as entrances.
 
 ### Which one needs a cookie banner?
 
@@ -62,7 +62,7 @@ Time on page, and a per-page unique-visit count. Sealmetrics reports bounce rate
 :::note[In short]
 
 - Both set no cookies, store no IP and derive country from the timezone.
-- Simple Analytics infers unique visits from the Referer; Sealmetrics groups a visit with a device-characteristics hash re-keyed daily and reports entrances.
+- Simple Analytics infers unique visits from the Referer; Sealmetrics groups a visit with a device-characteristics hash re-keyed daily on the server and reports entrances.
 - Simple Analytics is minimal with a free plan; Sealmetrics adds attribution, eCommerce depth, API on every plan and AI.
 
 :::

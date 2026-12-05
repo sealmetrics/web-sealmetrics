@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     q: "¿Cómo encaja este enfoque con el RGPD y ePrivacy?",
-    a: "Está diseñada para cumplir el RGPD; es nuestra autoevaluación, no una certificación. Sin cookies, sin localStorage, sin guardar nada en el dispositivo y sin identificador persistente: el identificador de sesión cambia de clave cada día y no se puede reconstruir. El dato está seudonimizado, no es anónimo, y los eventos se agregan en totales por canal en servidor. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics.",
+    a: "Está diseñada para cumplir el RGPD; es nuestra autoevaluación, no una certificación. Sin cookies, sin localStorage, sin guardar nada en el dispositivo y sin identificador persistente guardado: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos. El dato está seudonimizado, no es anónimo, y los eventos se agregan en totales por canal en servidor. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics.",
   },
   {
     q: "¿Cómo migro desde mi analítica actual?",

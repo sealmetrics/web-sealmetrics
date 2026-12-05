@@ -114,7 +114,7 @@ export function RoasMath() {
 
         <div className="mt-12 border border-warm-100 rounded-2xl bg-paper-white overflow-hidden">
           <p className="px-8 py-4 border-b border-warm-100 font-mono text-[11.5px] uppercase tracking-[0.14em] text-ink-soft">
-            Same campaign · same spend · same month
+            Illustrative example · same campaign · same spend · same month
           </p>
 
           <div className="grid md:grid-cols-[240px_1fr_130px] gap-4 md:gap-7 items-center px-8 py-8 border-b border-warm-100">
@@ -132,7 +132,7 @@ export function RoasMath() {
 
           <div className="grid md:grid-cols-[240px_1fr_130px] gap-4 md:gap-7 items-center px-8 py-8 border-b border-warm-100">
             <span className="text-[17px] leading-[1.3] text-ink">
-              Your real ROAS
+              Your measured ROAS
               <small className="block mt-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
                 Cookieless, aggregate measurement
               </small>
@@ -437,7 +437,7 @@ const TRADE_NO = [
 const TRADE_YES = [
   "Sessions, events and sales, measured without cookies.",
   "Channel, campaign, medium, keyword, content and referrer across that same data.",
-  "The complete aggregate funnel: visit → product viewed → cart → checkout → purchase.",
+  "The aggregate funnel, step by step: visit → product viewed → cart → checkout → purchase.",
   "Product-level data: size, colour, brand, category, price range, SKU.",
   "All on fresh data: hits usually reach your reports in under two minutes, with no sampling.",
 ];
@@ -816,7 +816,7 @@ const USES = [
   },
   {
     t: "You find the money that is stuck",
-    d: "Products viewed a lot, added to cart and never bought: that is a price problem or a product-page problem. It only surfaces when the funnel is complete.",
+    d: "Products viewed a lot, added to cart and never bought: that is a price problem or a product-page problem. It only surfaces when every step of the funnel is measured.",
   },
   {
     t: "You ask LENS",

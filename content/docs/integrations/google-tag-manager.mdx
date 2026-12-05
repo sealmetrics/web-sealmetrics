@@ -343,7 +343,7 @@ See [Recommended Trigger: Initialization](#recommended-trigger-initialization) f
 
 ### A consent banner (Cookiebot, OneTrust, etc.) blocks the tag
 
-The tag follows the Consent Settings configured in GTM and the rules of your CMP. Whether Sealmetrics should wait for consent on your site is a decision for you and your DPO or legal adviser. To change how the tag behaves:
+The tag follows the Consent Settings configured in GTM and the rules of your CMP. Whether Sealmetrics should wait for consent on your site is a decision for you and your DPO or legal adviser. Where to load Sealmetrics relative to your consent manager depends on your assessment: if you rely on the audience-measurement exemption, load it outside the CMP; if you decide to require consent (for example in Germany), place it in the CMP's analytics category. To change how the tag behaves:
 
 1. Open the tag → **Advanced Settings → Consent Settings**
 2. Adjust the consent checks to match your decision

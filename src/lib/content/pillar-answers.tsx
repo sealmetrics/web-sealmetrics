@@ -28,8 +28,9 @@ export const productAnswer: Record<Locale, ReactNode> = {
     <p>
       Sealmetrics is a cookieless web analytics platform for eCommerce. It
       measures visits in aggregate, with no cookies and nothing stored on the
-      device, and with no persistent identifier: the session identifier is
-      re-keyed daily and cannot be rebuilt. On Incapto&apos;s Shopify store,
+      device. No persistent identifier is stored: the device hash computed in
+      the browser is re-keyed on our servers with a daily key that is then
+      destroyed, so visits cannot be linked across days. On Incapto&apos;s Shopify store,
       measured over 48 days, GA4 did not record 29% of visits, and the size of
       that gap depends on the store and the channel. Revenue is attributed on last
       click, under one declared model your team can name and defend.
@@ -44,8 +45,10 @@ export const productAnswer: Record<Locale, ReactNode> = {
     <p>
       Sealmetrics es una plataforma de analítica web sin cookies para
       eCommerce. Mide las visitas de forma agregada, sin cookies y sin guardar
-      nada en el dispositivo, y sin identificador persistente: el identificador
-      de sesión cambia de clave cada día y no se puede reconstruir. En la tienda
+      nada en el dispositivo. No se guarda ningún identificador persistente: el
+      hash del dispositivo que calcula el navegador se vuelve a cifrar en
+      nuestros servidores con una clave diaria que después se destruye, así que
+      no se pueden enlazar visitas de días distintos. En la tienda
       Shopify de Incapto, medida durante 48 días, GA4 no registró el 29% de las
       visitas, y el tamaño de ese hueco depende de la tienda y del canal. Los
       ingresos se atribuyen a último clic, bajo un modelo declarado que tu
@@ -102,14 +105,16 @@ export const securityAnswer: Record<Locale, ReactNode> = {
     <p>
       Sealmetrics security starts before encryption: the safest visitor record
       is the one never created. No cookie is set, no identifier is stored on the
-      device and no IP address is retained; the session identifier is re-keyed
-      daily and cannot be rebuilt, so there is no persistent identifier to
-      secure, to breach or to hand over. What remains is aggregate
+      device and no IP address is retained. No persistent identifier is
+      stored: the device hash computed in the browser is re-keyed on our
+      servers with a daily key that is then destroyed, so visits cannot be
+      linked across days and there is no persistent identifier to secure, to
+      breach or to hand over. What remains is aggregate
       event data — encrypted in transit (TLS 1.2+), isolated per account and
       deleted on a fixed retention schedule. Visitor data is processed and stored in
       Dublin, Ireland only, so no visitor-data transfer leaves the EU, GDPR
       Chapter V is never triggered for it, and there are no Standard Contractual
-      Clauses or Transfer Impact Assessment to maintain on visitor data. A DPA and the TPSR package are included.
+      Clauses or Transfer Impact Assessment to maintain on visitor data. DPA and Security Overview published; further documentation on request.
       The case rests on architecture rather than on a certificate, and that cuts
       both ways: Sealmetrics holds no ISO 27001 or SOC 2 certification today,
       which is worth knowing before a procurement review rather than after.
@@ -120,15 +125,17 @@ export const securityAnswer: Record<Locale, ReactNode> = {
       La seguridad de Sealmetrics empieza antes del cifrado: el registro de
       visitante más seguro es el que nunca se crea. No se escribe ninguna
       cookie, no se guarda ningún identificador en el dispositivo y no se
-      retiene ninguna IP; el identificador de sesión cambia de clave cada día y
-      no se puede reconstruir, así que no hay ningún identificador persistente
-      que proteger, que filtrar ni que entregar. Lo que queda es dato de evento agregado —
+      retiene ninguna IP. El hash del dispositivo que calcula el navegador se
+      vuelve a cifrar en nuestros servidores con una clave diaria que después
+      se destruye, así que no se pueden enlazar visitas de días distintos ni
+      hay ningún identificador persistente que proteger, que filtrar ni que
+      entregar. Lo que queda es dato de evento agregado —
       cifrado en tránsito (TLS 1.2+), aislado por cuenta y borrado según un
       calendario de retención fijo. El dato de visitante se trata y almacena
       solo en Dublín, Irlanda, así que ninguna transferencia de ese dato sale de
       la UE, el Capítulo V del RGPD nunca se activa para él y no hay Cláusulas
-      Contractuales Tipo ni Transfer Impact Assessment que mantener sobre él. El DPA y el paquete TPSR van
-      incluidos. El argumento se sostiene en la arquitectura y no en un
+      Contractuales Tipo ni Transfer Impact Assessment que mantener sobre él. DPA y Security Overview
+      publicados; más documentación a petición. El argumento se sostiene en la arquitectura y no en un
       certificado, y eso corta por los dos lados: Sealmetrics no tiene hoy
       certificación ISO 27001 ni SOC 2, y conviene saberlo antes de una revisión
       de compras y no después.
@@ -190,8 +197,8 @@ export const homeAnswer: ReactNode = (
     Sealmetrics is a cookieless web analytics platform for eCommerce
     companies in the EU and UK. It records pageviews, events and conversions
     in aggregate, without setting a cookie or storing anything on the device,
-    and with no persistent identifier: the session identifier is re-keyed
-    daily and cannot be rebuilt. On Incapto&apos;s Shopify store, measured
+    with no stored persistent identifier (the device hash is re-keyed daily
+    on our servers). On Incapto&apos;s Shopify store, measured
     over 48 days, GA4 did not record 29% of visits, and the size of that gap
     depends on the store and the channel.
     Revenue is attributed on last click, and collection is first-party and server-side, processed and stored in

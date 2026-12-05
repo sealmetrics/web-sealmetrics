@@ -48,7 +48,7 @@ const faqs = [
   {
     question: "Does cookieless analytics track individual customers across sessions?",
     answer:
-      "No. Sealmetrics does not identify individual visitors, does not stitch pageviews into per-user journeys and does not build behavioral profiles. The measurement is strictly aggregate: counts by channel, campaign, landing page and country. The session identifier is pseudonymised, not anonymous, and re-keyed daily, so the review is short — but confirm it against your specific implementation with your DPO; Sealmetrics ships a DPA for this review.",
+      "No. Sealmetrics does not identify individual visitors, does not stitch pageviews into per-user journeys and does not build behavioral profiles. The measurement is strictly aggregate: counts by channel, campaign, landing page and country. The session identifier is pseudonymised, not anonymous, and no persistent identifier is stored (it is re-keyed daily on our servers), so the review is short — but confirm it against your specific implementation with your DPO; Sealmetrics ships a DPA for this review.",
   },
   {
     question: "How does Sealmetrics attribute revenue without journeys?",
@@ -127,7 +127,7 @@ export default function Page() {
             <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>Consent rejection, ad blockers and Safari restrictions compound. How much they remove depends on the store and the channel. Measured on Incapto&apos;s Shopify store over 48 days, GA4 did not record 29% of visits or 45% of pageviews.</li>
               <li>Cookieless analytics counts events in aggregate — no cookies, no persistent identifiers, no per-user tracking — and attributes each conversion last-click at channel level.</li>
-              <li>Nothing is stored on the device and there is no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt. Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>.</li>
+              <li>Nothing is stored on the device and there is no stored persistent identifier (re-keyed daily). Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>.</li>
               <li>The check that matters is against the backend: in Incapto&apos;s parallel run, Sealmetrics recorded 96% of real Shopify orders and 97% of revenue.</li>
               <li>Run side-by-side with GA4 over a full commercial cycle to compare; no migration needed.</li>
             </ul>
@@ -176,7 +176,7 @@ export default function Page() {
               <strong>3. Session-scoped last-click attribution.</strong> A conversion is credited to the source of the session in which it fires; the session closes after about two hours of inactivity. If the visitor came from Google Ads three days earlier, that visit counted towards the Google Ads channel total; it is not stitched onto the later conversion. Sessions stand on their own. Channel totals are what rolls up.
             </p>
             <p>
-              <strong>4. No cookies, nothing stored on the device.</strong> Nothing is written to the visitor&apos;s device, and the session identifier is re-keyed daily and cannot be rebuilt, so there is no persistent identifier. That removes the cookie, not the legal question: whether consent is required still depends on your authority and on what you measure, as the takeaways above note.
+              <strong>4. No cookies, nothing stored on the device.</strong> Nothing is written to the visitor&apos;s device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. In Shopify stores, the session value is also attached to the cart to attribute the order. That removes the cookie, not the legal question: whether consent is required still depends on your authority and on what you measure, as the takeaways above note.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">

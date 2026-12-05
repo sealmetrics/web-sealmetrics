@@ -14,13 +14,13 @@ import { mcpSetupStepsEs } from "@/lib/content/mcp-setup";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "Analítica con IA — IA privada sobre datos completos UE",
+  title: "Analítica con IA — IA privada sobre datos medidos en la UE",
   description:
-    "Analítica con IA fiable: dato cookieless completo, MCP semántico e IA privada en la UE. Pregúntale a Claude o ChatGPT por tu revenue — sin cookies, sin PII.",
+    "Analítica con IA fiable: dato medido sin cookies, MCP semántico e IA privada en la UE. Pregúntale a Claude o ChatGPT por tu revenue, sin cookies.",
   openGraph: {
-    title: "Analítica con IA — IA privada sobre datos completos y en la UE",
+    title: "Analítica con IA — IA privada sobre datos medidos en la UE",
     description:
-      "Apunta un LLM a datos incompletos de GA4 y se inventa las respuestas. Sealmetrics es analítica con IA bien hecha: dato completo, un MCP semántico e IA privada en la UE.",
+      "Apunta un LLM a datos incompletos de GA4 y se inventa las respuestas. Sealmetrics es analítica con IA bien hecha: dato medido, un MCP semántico e IA privada en la UE.",
     type: "website",
     images: [ogImage("/es/ai-analytics/")],
     url: "https://sealmetrics.com/es/ai-analytics/",
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Analítica con IA — IA privada sobre datos completos y en la UE",
-    description: "Dato completo. Un MCP semántico. IA privada en la UE. Pregunta a tu analítica en lenguaje natural.",
+    title: "Analítica con IA — IA privada sobre datos medidos en la UE",
+    description: "Dato medido, no modelado. Un MCP semántico. IA privada en la UE. Pregunta a tu analítica en lenguaje natural.",
     images: [ogImage("/es/ai-analytics/")],
   },
   alternates: {
@@ -74,7 +74,7 @@ const faqs = [
   },
   {
     q: "¿La analítica con IA necesita cookies o dato personal?",
-    a: "No tiene por qué. Sealmetrics mide eventos agregados sin cookies, sin localStorage, sin identificador persistente (el identificador de sesión cambia de clave cada día y no se puede reconstruir), y atribuye el revenue a último clic a nivel de evento. Como no hay identificador persistente por construcción, la capa de IA no puede reconstruir un journey individual ni ejecutar modelos multi-touch — solo responde lo que el dato agregado puede responder, que es justo lo que mantiene las respuestas honestas.",
+    a: "No tiene por qué. Sealmetrics mide eventos agregados sin cookies, sin localStorage, sin identificador persistente guardado (el hash del dispositivo se vuelve a cifrar cada día en nuestros servidores con una clave que después se destruye), y atribuye el revenue a último clic a nivel de evento. Como no hay identificador persistente por construcción, la capa de IA no puede reconstruir un journey individual ni ejecutar modelos multi-touch — solo responde lo que el dato agregado puede responder, que es justo lo que mantiene las respuestas honestas.",
   },
 ];
 
@@ -103,16 +103,16 @@ const pillars = [
   {
     eyebrow: "Tu elección",
     title: "Elige el algoritmo",
-    body: "Usa la IA privada de Sealmetrics, o trae tu propia clave de Anthropic, OpenAI o Gemini, o conecta el MCP alojado desde tu propio cliente. El mismo dato completo debajo — solo eliges el modelo.",
+    body: "Usa la IA privada de Sealmetrics, o trae tu propia clave de Anthropic, OpenAI o Gemini, o conecta el MCP alojado desde tu propio cliente. El mismo dato medido debajo — solo eliges el modelo.",
     metric: "BYOK",
     metricLabel: "o IA privada, o MCP",
   },
   {
     eyebrow: "El guardarraíl",
-    title: "Nadie identificable, respuestas honestas",
+    title: "Sin identificadores directos, respuestas honestas",
     body: "Medición solo agregada: sin journeys por usuario, sin identificadores entre sesiones, sin modelos multi-touch. El modelo no puede fabricar a una persona porque nunca se almacenó ninguna.",
-    metric: "0 PII",
-    metricLabel: "por construcción",
+    metric: "0 ID directos",
+    metricLabel: "guardados, por construcción",
   },
   {
     eyebrow: "El recibo",
@@ -127,7 +127,7 @@ const comparisonRows: Array<{ feature: string; generic: string; native: string }
   { feature: "Base de dato", generic: "Basada en cookies, con consentimiento (parcial)", native: "Sin cookies, agregado, nunca muestreado" },
   { feature: "Cómo lo lee la IA", generic: "SQL en bruto contra tablas no vistas", native: "MCP semántico — herramientas con nombre" },
   { feature: "Respuestas plausibles pero falsas", generic: "Alto — una columna de staging parece real", native: "Acotado por estructura" },
-  { feature: "Exposición de dato personal", generic: "Posible — las filas en bruto llevan PII", native: "Ninguna — 0 PII por construcción" },
+  { feature: "Exposición de dato personal", generic: "Posible — las filas en bruto llevan PII", native: "No se guardan identificadores directos; el identificador de sesión está seudonimizado y es efímero" },
   { feature: "Dónde corre la inferencia", generic: "Credenciales del warehouse a un modelo de EE. UU.", native: "IA privada en la UE, o tu clave" },
   { feature: "Ubicación del dato", generic: "Mayormente EE. UU.", native: "UE — Dublín + París" },
   { feature: "Atribución", generic: "Lo que el esquema codifique", native: "Último clic por sesión" },
@@ -138,7 +138,7 @@ const useCases = [
   {
     role: "CMO",
     headline: "Pregunta por qué se movió el ROAS y obtén respuesta",
-    body: "«¿Por qué flojearon las ventas esta semana?» devuelve un diagnóstico — tráfico vs conversión, qué canal, qué landing page — apoyado en dato completo, no en una estimación modelada.",
+    body: "«¿Por qué flojearon las ventas esta semana?» devuelve un diagnóstico — tráfico vs conversión, qué canal, qué landing page — apoyado en dato medido, no en una estimación modelada.",
   },
   {
     role: "eCommerce Manager",
@@ -148,7 +148,7 @@ const useCases = [
   {
     role: "CTO / DPO",
     headline: "Una capa de IA que compliance aprueba",
-    body: "IA privada alojada en la UE, ningún dato que identifique a nadie, sin entrenamiento de modelos de terceros, un DPA incluido. La IA nunca ve a una persona porque nunca se almacenó ninguna.",
+    body: "IA privada alojada en la UE, nada que identifique directamente a una persona, sin entrenamiento de modelos de terceros, un DPA incluido. La IA nunca ve a una persona porque nunca se almacenó ninguna.",
   },
   {
     role: "Constructor de IA",
@@ -191,8 +191,8 @@ export default function AiAnalyticsEsPage() {
             </h1>
             <p className="mt-8 text-[19px] leading-[1.6] text-ink-soft max-w-[68ch]">
               Apunta un LLM a una analítica incompleta y basada en cookies y se inventará respuestas
-              seguras y falsas. Sealmetrics es analítica con IA construida al revés — dato cookieless
-              completo, un MCP semántico que el modelo no puede malinterpretar e IA privada alojada en la
+              seguras y falsas. Sealmetrics es analítica con IA construida al revés — dato medido
+              sin cookies, un MCP semántico que el modelo no puede malinterpretar e IA privada alojada en la
               UE. Pregúntale a Claude o ChatGPT por tu revenue y obtén un número que puedes defender.
             </p>
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
@@ -210,7 +210,7 @@ export default function AiAnalyticsEsPage() {
               </Link>
             </div>
             <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.12em] mt-8">
-              IA privada · Alojada en la UE · 0 PII
+              IA privada · Alojada en la UE · Sin identificadores directos
             </p>
           </div>
         </div>
@@ -228,7 +228,7 @@ export default function AiAnalyticsEsPage() {
         }
         bullets={[
           <>IA genérica sobre GA4: dato parcial, riesgo de PII, inferencia en EE. UU., respuestas plausibles pero falsas.</>,
-          <>Sealmetrics: dato sin cookies, 0 PII, IA privada UE, atribución a último clic.</>,
+          <>Sealmetrics: dato sin cookies, sin identificadores directos guardados, IA privada UE, atribución a último clic.</>,
           <>Conecta Claude, ChatGPT, Cursor o Claude Code vía MCP — o trae tu propia clave de modelo.</>,
         ]}
       />
@@ -449,10 +449,10 @@ export default function AiAnalyticsEsPage() {
               Cuatro pasos, unos dos minutos. Lo que distingue esto de cualquier otro MCP de analítica
               es lo que hay detrás: el dato de visitante vive solo en la UE, alojado en Dublín; el
               modelo corre en Scaleway en París o con tu propia clave; y la medición es agregada y
-              no guarda datos que identifiquen a nadie, así que no hay identificador personal que entregar a un modelo. La atribución
-              es a último clic sobre el dato completo — mira{" "}
+              no guarda identificadores directos; el identificador de sesión está seudonimizado y es efímero, así que no hay identificador personal persistente que entregar a un modelo. La atribución
+              es a último clic sobre dato medido, no modelado — mira{" "}
               <Link href="/es/complete-data" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-                dato completo
+                medido, no modelado
               </Link>{" "}
               para entender por qué eso pesa más que el modelo que elijas.
             </p>
@@ -494,7 +494,7 @@ export default function AiAnalyticsEsPage() {
         locale="es"
         titleEn={
           <>
-            Give your AI complete data.{" "}
+            Give your AI measured data.{" "}
             <em className="not-italic font-medium text-acid">
               Then trust what it tells you.
             </em>
@@ -502,7 +502,7 @@ export default function AiAnalyticsEsPage() {
         }
         titleEs={
           <>
-            Dale a tu IA datos completos.{" "}
+            Dale a tu IA datos medidos.{" "}
             <em className="not-italic font-medium text-acid">
               Y fíate de lo que te diga.
             </em>

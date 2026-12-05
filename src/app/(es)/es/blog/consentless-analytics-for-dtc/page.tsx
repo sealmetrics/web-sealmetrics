@@ -53,12 +53,12 @@ const FAQ = [
   {
     question: "¿\u201cSin consentimiento\u201d es lo mismo que sin cookies?",
     answer:
-      "No. Sin cookies es un hecho técnico: no se usan cookies. Si hace falta consentimiento es una conclusión jurídica que depende del despliegue: qué se guarda o se lee en el dispositivo, si un identificador perdura y para qué se usan los datos. Sealmetrics es sin cookies: no usa cookies ni localStorage y no guarda nada en el dispositivo, y el identificador de sesión cambia de clave cada día y no se puede reconstruir. Si eso resuelve la cuestión del consentimiento en tu web lo tiene que valorar tu DPO con los criterios de tu autoridad.",
+      "No. Sin cookies es un hecho técnico: no se usan cookies. Si hace falta consentimiento es una conclusión jurídica que depende del despliegue: qué se guarda o se lee en el dispositivo, si un identificador perdura y para qué se usan los datos. Sealmetrics es sin cookies: no usa cookies ni localStorage y no guarda nada en el dispositivo. No se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos. Si eso resuelve la cuestión del consentimiento en tu web lo tiene que valorar tu DPO con los criterios de tu autoridad.",
   },
   {
     question: "¿La analítica sin cookies sigue a visitantes concretos?",
     answer:
-      "Sealmetrics informa de forma agregada: por canal, campaña, página de llegada y país. Dentro de una visita, los hits se agrupan con un identificador de sesión calculado a partir de propiedades del navegador; cambia de clave cada día y no se puede enlazar entre días, así que no hay perfil por visitante ni reconocimiento del que vuelve. Mientras existe, ese identificador es un dato seudonimizado, no anónimo.",
+      "Sealmetrics informa de forma agregada: por canal, campaña, página de llegada y país. Dentro de una visita, los hits se agrupan con un identificador de sesión calculado a partir de propiedades del navegador, que se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye; no se pueden enlazar visitas de días distintos, así que no hay perfil por visitante ni reconocimiento del que vuelve. Mientras existe, ese identificador es un dato seudonimizado, no anónimo.",
   },
   {
     question: "¿Por qué importa a las marcas DTC en Europa?",
@@ -174,9 +174,10 @@ export default function ConsentlessAnalyticsForDtcPageEs() {
               direcciones. Sealmetrics no construye perfiles de visitantes: no hay
               cookie, ni clave en localStorage, ni identificador que dure de un día
               a otro. Dentro de una visita, los hits se agrupan con un identificador
-              de sesión calculado a partir de propiedades del navegador; cambia de
-              clave cada día y no se puede reconstruir, así que ni Sealmetrics puede
-              enlazar dos días. Pero mientras existe es un dato seudonimizado, no
+              de sesión calculado a partir de propiedades del navegador, que se
+              vuelve a cifrar en nuestros servidores con una clave diaria que después
+              se destruye, así que ni Sealmetrics puede enlazar visitas de días
+              distintos. Pero mientras existe es un dato seudonimizado, no
               anónimo. Se cuentan vistas, se cuentan
               conversiones y cada evento lleva los metadatos del canal: referrer, UTM
               y página de llegada. Ese es todo el modelo de datos.
@@ -236,7 +237,7 @@ export default function ConsentlessAnalyticsForDtcPageEs() {
               <li>¿Para qué se usan los datos? Las estadísticas de audiencia y la atribución de ingresos son finalidades distintas; evalúa cada una.</li>
               <li>¿Dónde se tratan y se almacenan los datos? Para una marca europea, en la UE; los datos de visitantes de Sealmetrics se alojan en Dublín.</li>
               <li>¿Hay un DPA firmado con el proveedor? Debe haberlo; Sealmetrics lo incluye.</li>
-              <li>¿Hay un paquete TPSR (Third-Party Security Review) disponible? Debe haberlo para una compra enterprise.</li>
+              <li>¿Publica documentación de seguridad (un DPA y un resumen de seguridad) y ofrece más a petición? Debería, para una compra enterprise.</li>
             </ol>
             <p>
               La documentación que suele pedir un DPO, reunida en un sitio, está en{" "}

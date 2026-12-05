@@ -273,7 +273,7 @@ export default function SealAiVsByokPageEs() {
               Hay una propiedad más que conviene nombrar, porque está aguas arriba de
               todo lo anterior. Sealmetrics es analítica sin cookies: no guarda
               direcciones IP, no usa cookies y no conserva ningún identificador
-              persistente de visitante, solo uno efímero que rota cada día. No hay ningún identificador personal en el conjunto de datos
+              persistente de visitante: el hash del dispositivo se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye. No hay ningún identificador personal en el conjunto de datos
               que enviar a un modelo, para empezar. El prompt nace limpio.
             </p>
 

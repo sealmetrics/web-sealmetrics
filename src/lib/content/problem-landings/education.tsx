@@ -24,7 +24,7 @@ import type { ProblemLandingContent } from "./types";
  *   the controller keeps direct personal data out of properties, URL parameters
  *   and campaign names; clause 4.6 DPIA assistance; clause 7 and Annex 3 visitor
  *   data in the EU, the one non-EU sub-processor receives no visitor data
- * - /security: TPSR package for technical, privacy and security review
+ * - /security: Security Overview (no TPSR document exists yet; do not promise one)
  * - docs how-to-track-ajax-forms (conv 'lead' with form_name); docs api/stats
  *   (no server-side whitelist for properties, readable back with stats:read)
  * - docs external-auth-sso-attribution: external admissions, identity or payment
@@ -220,7 +220,7 @@ export const educationEn: ProblemLandingContent = {
     title: <>It counts enquiries.<br /><em>It does not know who sent them.</em></>,
     body: (
       <>
-        These limits come from measuring without identifying anyone. Attribution is{" "}
+        These limits come from measuring without a persistent identifier. Attribution is{" "}
         <Link className={link} href="/glossary/last-click-attribution/">last click</Link>{" "}
         within each session, by design.
       </>
@@ -243,7 +243,7 @@ export const educationEn: ProblemLandingContent = {
     { question: "How do we measure enquiries and applications?", answer: "Send each completed programme enquiry, open-day registration or application as a conversion with generic properties such as programme or campus. Each one is credited to the last click of its session. If the application continues on an external admissions or payment portal, register that domain as a passthrough referrer through the API so the original channel is kept." },
     { question: "Should Sealmetrics run on student portals or learning platforms?", answer: "Only after your DPO has reviewed that deployment. Logged-in areas are where URLs and events are most likely to carry student information, and Sealmetrics does not analyse individual users in any case. The acquisition questions sit on public programme pages and admissions flows." },
     { question: "What should never be sent in properties or URLs?", answer: "Names, emails, phone numbers, dates of birth, student or applicant numbers, and anything else that identifies a person. The DPA makes keeping direct personal data out of properties, URL parameters and campaign names the controller's obligation, and properties can be read back by anyone with access to the site's reports." },
-    { question: "Where is the data processed, and what documentation is available?", answer: "Visitor data is stored and processed in Dublin, Ireland; the only non-EU sub-processor sends service emails to account users and receives no visitor data. The Article 28 DPA covers the data inventory, retention, security measures and sub-processors. A TPSR package is available for technical, privacy and security review, and Sealmetrics assists with impact assessments under clause 4.6 of the DPA." },
+    { question: "Where is the data processed, and what documentation is available?", answer: "Visitor data is stored and processed in Dublin, Ireland; the only non-EU sub-processor sends service emails to account users and receives no visitor data. The Article 28 DPA covers the data inventory, retention, security measures and sub-processors. DPA and Security Overview published; further documentation on request. Sealmetrics assists with impact assessments under clause 4.6 of the DPA." },
     { question: "How long should we run it next to our current analytics?", answer: "At least one recruitment campaign or open-day period, with your current tools still running. Compare measured enquiries and applications with the totals in your CRM or admissions system by period and channel before moving budget." },
   ],
 
@@ -414,7 +414,7 @@ export const educationEs: ProblemLandingContent = {
     title: <>Cuenta peticiones.<br /><em>No sabe quién las envía.</em></>,
     body: (
       <>
-        Estos límites vienen de medir sin identificar a nadie. La atribución es a
+        Estos límites vienen de medir sin identificador persistente. La atribución es a
         último clic dentro de cada sesión, por diseño; los{" "}
         <Link className={link} href="/es/glossary/attribution-model/">modelos de atribución</Link>{" "}
         explican la diferencia.
@@ -438,7 +438,7 @@ export const educationEs: ProblemLandingContent = {
     { question: "¿Cómo medimos peticiones de información y solicitudes?", answer: "Envía cada petición de información, inscripción a una jornada de puertas abiertas o solicitud completada como una conversión con propiedades genéricas como el programa o el campus. Cada una se atribuye al último clic de su sesión. Si la solicitud continúa en un portal externo de admisiones o de pago, registra ese dominio por API como passthrough referrer para conservar el canal de origen." },
     { question: "¿Debe funcionar Sealmetrics en portales de alumnos o plataformas de aprendizaje?", answer: "Solo después de que tu DPO haya revisado esa implantación. Las áreas con login son donde es más probable que las URLs y los eventos lleven información de alumnos, y Sealmetrics tampoco analiza usuarios individuales. Las preguntas de captación están en las páginas públicas de programas y en los flujos de admisión." },
     { question: "¿Qué no debe enviarse nunca en propiedades o URLs?", answer: "Nombres, emails, teléfonos, fechas de nacimiento, números de alumno o de solicitante y cualquier otra cosa que identifique a una persona. El DPA fija como obligación del responsable mantener los datos personales directos fuera de las propiedades, los parámetros de URL y los nombres de campaña, y cualquiera con acceso a los informes de la web puede leer las propiedades." },
-    { question: "¿Dónde se tratan los datos y qué documentación hay?", answer: "El dato de visitante se almacena y trata en Dublín, Irlanda; el único subencargado fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante. El contrato de encargo del artículo 28 recoge el inventario de datos, la conservación, las medidas de seguridad y los subencargados. Hay un paquete TPSR para la revisión técnica, de privacidad y de seguridad, y Sealmetrics asiste con las evaluaciones de impacto según la cláusula 4.6 del DPA." },
+    { question: "¿Dónde se tratan los datos y qué documentación hay?", answer: "El dato de visitante se almacena y trata en Dublín, Irlanda; el único subencargado fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante. El contrato de encargo del artículo 28 recoge el inventario de datos, la conservación, las medidas de seguridad y los subencargados. DPA y Security Overview publicados; más documentación a petición. Sealmetrics asiste con las evaluaciones de impacto según la cláusula 4.6 del DPA." },
     { question: "¿Cuánto tiempo conviene medir junto a nuestra analítica actual?", answer: "Al menos una campaña de captación o un periodo de jornadas de puertas abiertas, con tus herramientas actuales funcionando. Compara las peticiones y solicitudes medidas con los totales de tu CRM o de tu sistema de admisiones por periodo y canal antes de mover presupuesto." },
   ],
 

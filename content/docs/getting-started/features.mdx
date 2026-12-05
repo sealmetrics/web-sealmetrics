@@ -108,7 +108,7 @@ Enrich events with custom data:
 - Campaign IDs
 - Custom dimensions
 
-All without identifying anyone.
+All without storing anything that identifies a person directly.
 
 ## Attribution & Campaign Tracking
 
@@ -171,7 +171,7 @@ Export any report to CSV or PDF format for offline analysis, custom reporting, o
 No cookies, no local storage, no persistent or stored fingerprint. Zero impact on page speed from privacy scripts.
 
 ### No Persistent Identifier
-The session identifier is re-keyed daily and cannot be rebuilt, so no visitor is recognised from one day to the next. Measurement is aggregate, and the data is pseudonymised, not anonymous. Whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/).
+No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Measurement is aggregate, and the data is pseudonymised, not anonymous. Whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/).
 
 ### Less Exposed to Ad Blockers
 First-party tracking on your own subdomain reduces what ad blockers can hide, though some can still block visits.

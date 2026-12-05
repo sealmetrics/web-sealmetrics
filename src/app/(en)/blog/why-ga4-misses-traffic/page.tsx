@@ -60,7 +60,7 @@ export default function WhyGA4MissesTrafficPage() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
             {TITLE}
           </h1>
-          <QuickAnswer>{`GA4 doesn't see part of your traffic: visitors who reject the consent banner, visitors whose ad blocker stops the tag, and visitors whose browser cuts the cookie short. How much depends on the store and the channel, so it has to be measured on each site. In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview, which is the page that carries the traffic source. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 missed 29% of visits and 45% of pageviews, and the gap was uneven by channel. Sealmetrics measures without cookies and with nothing stored on the device; its session identifier is pseudonymised, not anonymous, and re-keyed daily. Whether consent is required depends on your authority and on what you measure. It attributes revenue on last click, back to the campaign and keyword that earned it.`}</QuickAnswer>
+          <QuickAnswer>{`GA4 doesn't see part of your traffic: visitors who reject the consent banner, visitors whose ad blocker stops the tag, and visitors whose browser cuts the cookie short. How much depends on the store and the channel, so it has to be measured on each site. In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview, which is the page that carries the traffic source. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 missed 29% of visits and 45% of pageviews, and the gap was uneven by channel. Sealmetrics measures without cookies and with nothing stored on the device; its session identifier is pseudonymised, not anonymous, and no persistent identifier is stored (it is re-keyed daily on our servers). In Shopify stores, the session value is also attached to the cart to attribute the order. Whether consent is required depends on your authority and on what you measure. It attributes revenue on last click, back to the campaign and keyword that earned it.`}</QuickAnswer>
           <PostByline
               {...dates}
               readTime="7 min read"
@@ -95,7 +95,7 @@ export default function WhyGA4MissesTrafficPage() {
             structural result of how cookie-based analytics works in the
             European Union in 2026. The wider argument — why incomplete data
             produces wrong decisions and what{" "}
-            <Link href="/complete-data" className={link}>complete data</Link>{" "}
+            <Link href="/complete-data" className={link}>measured, unmodelled data</Link>{" "}
             changes — lives on the pillar; this post is the mechanism underneath it.
           </p>
 
@@ -336,7 +336,8 @@ export default function WhyGA4MissesTrafficPage() {
             , server-side approach. A lightweight script (about 2.2 KB uncompressed), which
             can be served from a subdomain of your own domain, collects
             events. No cookies are set and nothing is stored on the visitor&apos;s
-            device; the session identifier rotates daily and serves only the
+            device; no persistent identifier is stored (the session value is
+            re-keyed daily on our servers), and it serves only the
             site&apos;s own audience statistics, and reports are always
             aggregated.
             How complete the coverage is depends on the

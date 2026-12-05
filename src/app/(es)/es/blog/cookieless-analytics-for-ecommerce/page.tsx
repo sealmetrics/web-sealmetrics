@@ -54,7 +54,7 @@ const FAQ = [
   {
     question: "¿Sigue a cada cliente entre sesiones?",
     answer:
-      "No. Sealmetrics no identifica visitantes, no une páginas vistas en recorridos individuales ni construye perfiles de comportamiento. La medición es agregada: recuentos por canal, campaña, página de llegada y país. El identificador de sesión está seudonimizado, no es anónimo, y cambia de clave cada día, lo que acorta la revisión legal; aun así, conviene confirmarla con tu DPO. Sealmetrics incluye un DPA para esa revisión.",
+      "No. Sealmetrics no identifica visitantes, no une páginas vistas en recorridos individuales ni construye perfiles de comportamiento. La medición es agregada: recuentos por canal, campaña, página de llegada y país. El identificador de sesión está seudonimizado, no es anónimo, y se vuelve a cifrar cada día en nuestros servidores con una clave que después se destruye, lo que acorta la revisión legal; aun así, conviene confirmarla con tu DPO. Sealmetrics incluye un DPA para esa revisión.",
   },
   {
     question: "¿Cómo atribuye ingresos sin recorridos de usuario?",
@@ -137,7 +137,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>El rechazo del consentimiento, los ad-blockers y las restricciones de Safari se suman. Cuánto se llevan depende de la tienda y del canal. Medido en la tienda Shopify de Incapto durante 48 días, GA4 no registró el 29% de las visitas ni el 45% de las páginas vistas.</li>
               <li>La analítica sin cookies cuenta eventos de forma agregada, sin identificadores persistentes ni seguimiento individual, y atribuye cada conversión a último clic por canal.</li>
-              <li>No guarda nada en el dispositivo y no hay identificador persistente: el identificador de sesión cambia de clave cada día y no se puede reconstruir. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver{" "}<Link href="/es/gdpr-analytics" className={link}>analítica y RGPD</Link>.</li>
+              <li>No guarda nada en el dispositivo y no hay identificador persistente guardado (se vuelve a cifrar cada día en nuestros servidores). Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver{" "}<Link href="/es/gdpr-analytics" className={link}>analítica y RGPD</Link>.</li>
               <li>La prueba que importa es el backend: en la medición en paralelo de Incapto, Sealmetrics registró el 96% de los pedidos reales de Shopify y el 97% de la facturación.</li>
               <li>Se instala junto a GA4 y se compara durante un ciclo comercial completo, sin migración.</li>
             </ul>
@@ -241,9 +241,11 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             </p>
             <p>
               <strong>4. Sin cookies y sin guardar nada en el dispositivo.</strong>{" "}
-              No se escribe nada en el dispositivo del visitante, y el identificador
-              de sesión cambia de clave cada día y no se puede reconstruir, así que
-              no hay identificador persistente. Eso quita la cookie, no la pregunta
+              No se escribe nada en el dispositivo del visitante ni se guarda
+              ningún identificador persistente: el hash del dispositivo que calcula
+              el navegador se vuelve a cifrar en nuestros servidores con una clave
+              diaria que después se destruye, así que no se pueden enlazar visitas
+              de días distintos. Eso quita la cookie, no la pregunta
               legal: si hace falta consentimiento sigue dependiendo de tu autoridad
               y de lo que midas, como se dice en las conclusiones clave.
             </p>

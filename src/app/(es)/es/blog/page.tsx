@@ -154,7 +154,7 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
     readTime: "7 min",
   },
   "gdpr-analytics-without-consent": {
-    title: "Analítica y banners de consentimiento: cuándo se aplica la exención",
+    title: "Cuándo necesita banner la analítica: qué dicen el RGPD y la ePrivacy",
     description: "Cuándo puede la analítica quedar exenta del banner: base jurídica RGPD, criterios de la CNIL y requisitos técnicos.",
     category: "Regulación",
     readTime: "7 min",

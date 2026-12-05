@@ -248,7 +248,7 @@ export default function CookielessAnalyticsGuidePage() {
             <ol className="list-decimal pl-5 space-y-2">
               <li><strong>No persistent identifier</strong>: no IPs stored, no cross-session correlation; the data is pseudonymised, not anonymous</li>
               <li><strong>Nothing is written to the device</strong>: the standard browser properties read to compute the session identifier engage ePrivacy Article 5(3), the rule that actually mandates banners; whether its audience-measurement exemption applies depends on your authority&apos;s criteria</li>
-              <li><strong>The session identifier is ephemeral</strong>: it rotates daily and, once rotated, not even Sealmetrics can reconstruct it; the per-hit log is purged after one day and reports are always aggregated. Sealmetrics processes that short-lived pseudonymised data under legitimate interest, Article 6(1)(f)</li>
+              <li><strong>The session identifier is ephemeral</strong>: no persistent identifier is stored, because the device hash is re-keyed on our servers with a daily key that is then destroyed; the per-hit log is purged after one day and reports are always aggregated. Sealmetrics processes that short-lived pseudonymised data under legitimate interest, Article 6(1)(f)</li>
             </ol>
             <p>We don&apos;t store IPs. To filter bots we check the IP in flight against a public list of automated-traffic IPs, and don&apos;t keep it — a use Recital 49 addresses.</p>
             <h3 className={h3}>CNIL Guidance on Audience Measurement</h3>
@@ -294,7 +294,7 @@ export default function CookielessAnalyticsGuidePage() {
             <p>Sealmetrics:</p>
             <ol className="list-decimal pl-5 space-y-2">
               <li>Never stores IP addresses (not even hashed) and never derives an identifier from them</li>
-              <li>Uses only a session identifier that rotates daily (no persistent identifier)</li>
+              <li>Uses only a session identifier: no stored persistent identifier (re-keyed daily)</li>
               <li>Is designed to meet the CNIL&apos;s criteria by default, without configuration changes</li>
             </ol>
             <h2 className={h2}>Benefits of Cookieless Analytics</h2>
@@ -313,13 +313,13 @@ export default function CookielessAnalyticsGuidePage() {
             </ul>
             <p><strong>For your privacy review</strong>:</p>
             <ul className={dashList}>
-              <li>No persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt</li>
+              <li>No stored persistent identifier (re-keyed daily)</li>
               <li>Aggregate reports only</li>
             </ul>
             <h3 className={h3}>3. Designed with the GDPR in Mind (Self-Assessed)</h3>
             <p><strong>Built-in safeguards</strong>:</p>
             <ul className={dashList}>
-              <li>No persistent identifier; the session identifier is re-keyed daily and cannot be rebuilt (pseudonymised, not anonymous; legitimate interest, Article 6(1)(f), for that short-lived data)</li>
+              <li>No stored persistent identifier (re-keyed daily; pseudonymised, not anonymous; legitimate interest, Article 6(1)(f), for that short-lived data)</li>
               <li>ePrivacy Article 5(3): nothing written to the device; reading browser properties for the session identifier is assessed against the audience-measurement criteria</li>
               <li>Designed to meet the CNIL&apos;s exemption criteria (self-assessed)</li>
               <li>Data minimisation as the starting point</li>
@@ -376,7 +376,7 @@ export default function CookielessAnalyticsGuidePage() {
             <h3 className={h3}>Step 5: Update Privacy Policy</h3>
             <p>Replace the analytics part of your cookie section with something like:</p>
             <blockquote className={quote}>
-              <p>&quot;We use Sealmetrics, a cookieless analytics platform, to understand how visitors use our website. Sealmetrics does not use cookies, does not store IP addresses, stores nothing on your device, and cannot track you across different websites or visits. The session identifier rotates daily and, once rotated, cannot be reconstructed, and reports are always aggregated. Analytics data is retained for 24 months and hosted and processed only in the EU (Dublin, Ireland).&quot;</p>
+              <p>&quot;We use Sealmetrics, a cookieless analytics platform, to understand how visitors use our website. Sealmetrics does not use cookies, does not store IP addresses, stores nothing on your device, and cannot track you across different websites or visits. No persistent identifier is stored: the device hash computed in your browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are always aggregated. Analytics data is retained for 24 months and hosted and processed only in the EU (Dublin, Ireland).&quot;</p>
             </blockquote>
             <h2 className={h2}>Common Misconceptions About Cookieless Analytics</h2>
             <h3 className={h3}>Misconception 1: &quot;Cookieless means less accurate data&quot;</h3>
@@ -425,7 +425,7 @@ export default function CookielessAnalyticsGuidePage() {
             <p>Businesses that stay on cookie-based analytics alone face consent-driven data loss from banner ghosting and rejection, legal complexity across regions, an interrupted first visit, and cookies that browsers keep shortening.</p>
             <p>Cookieless analytics takes cookies out of measurement. Sealmetrics adds:</p>
             <ul className={dashList}>
-              <li><strong>No persistent identifier</strong>: the session identifier is re-keyed daily and cannot be rebuilt</li>
+              <li><strong>No stored persistent identifier</strong>: the device hash is re-keyed daily on our servers with a key that is then destroyed</li>
               <li><strong>No IP storage</strong></li>
               <li><strong>Cookieless by default</strong></li>
               <li><strong>EU-hosted</strong>: analytics data is hosted and processed only in the EU (Dublin)</li>

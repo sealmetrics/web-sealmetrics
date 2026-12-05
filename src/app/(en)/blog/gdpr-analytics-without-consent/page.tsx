@@ -11,11 +11,11 @@ import { CommercialModule } from "@/components/ui/CommercialModule";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "Analytics Without Consent Banners: What GDPR Allows",
+  title: "When Analytics Needs a Consent Banner: GDPR and ePrivacy",
   description:
     "When can analytics run without a consent banner under GDPR and ePrivacy? The legal basis, the CNIL criteria and the technical conditions.",
   openGraph: {
-    title: "Analytics Without Consent Banners: What GDPR Allows",
+    title: "When Analytics Needs a Consent Banner: GDPR and ePrivacy",
     description:
       "Under specific conditions, GDPR and ePrivacy allow analytics without consent. Here is how.",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Analytics Without Consent Banners: What GDPR Allows",
+    title: "When Analytics Needs a Consent Banner: GDPR and ePrivacy",
     description: "Under specific conditions, GDPR and ePrivacy allow analytics without consent. Here is how.",
     images: ["https://sealmetrics.com/og/blog/gdpr-analytics-without-consent.png"],
   },
@@ -42,8 +42,8 @@ export default function GDPRAnalyticsWithoutConsentPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "GDPR Analytics Without Consent" }]} />
-      <JsonLd data={articleSchema({ headline: "Analytics Without Consent Banners: What GDPR and ePrivacy Allow", description: "When can analytics run without a consent banner under GDPR and ePrivacy? The legal basis, the CNIL criteria and the technical conditions.", ...dates, url: "/blog/gdpr-analytics-without-consent", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
+      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "When Analytics Needs a Consent Banner" }]} />
+      <JsonLd data={articleSchema({ headline: "When Analytics Needs a Consent Banner: What GDPR and ePrivacy Say", description: "When can analytics run without a consent banner under GDPR and ePrivacy? The legal basis, the CNIL criteria and the technical conditions.", ...dates, url: "/blog/gdpr-analytics-without-consent", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "GDPR Analytics Without Consent", url: "/blog/gdpr-analytics-without-consent" }])} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Sealmetrics", applicationCategory: "Web analytics", operatingSystem: "Web", url: "https://sealmetrics.com", description: "Sealmetrics is a cookieless analytics platform for EU eCommerce and hotel teams, with visitor data hosted and processed in the EU." }} />
       <article className="pt-12 pb-28 bg-paper-white">
@@ -54,7 +54,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             Regulation
           </span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-            Analytics Without Consent Banners: What GDPR and ePrivacy Allow
+            When Analytics Needs a Consent Banner: What GDPR and ePrivacy Say
           </h1>
           <p className="text-[1.05rem] leading-[1.7] text-text-secondary mb-6">
             Some regulators let audience measurement run without a consent
@@ -63,8 +63,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             site&apos;s own audience statistics, and the deployment meets their
             exemption conditions. This piece explains those conditions, and
             where Sealmetrics stands: cookieless, with nothing stored on the
-            device and a session identifier that is re-keyed daily and cannot
-            be rebuilt.
+            device and no stored persistent identifier (re-keyed daily).
           </p>
           <PostByline
               {...dates}
@@ -81,8 +80,8 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Analytics without consent can be possible under conditions: the GDPR offers legitimate interest (Article 6(1)(f)), and under ePrivacy Article 5(3) reading device information is still access, so the outcome depends on the audience-measurement exemption your authority applies.</li>
             <li>The CNIL has published specific criteria for consent-exempt analytics: anonymous statistical output only, no cross-site tracking, no advertising use, and IP anonymization at minimum.</li>
-            <li>Six technical requirements must all be met: no cookies, no localStorage, no persistent identifier, no data that identifies anyone, first-party only, and EU data residency — any single failure invalidates the approach.</li>
-            <li>The EU Digital Omnibus would create a harmonized EU-wide framework explicitly authorizing first-party analytics without consent, replacing the current patchwork of national DPA interpretations.</li>
+            <li>Six technical requirements must all be met: no cookies, no localStorage, no persistent identifier, nothing that identifies a person directly, first-party only, and EU data residency — any single failure invalidates the approach.</li>
+            <li>The Commission&apos;s Digital Omnibus proposal (COM(2025) 837) would add an EU-wide exemption for aggregate audience measurement. It is still being negotiated and it is not law.</li>
             <li>Sealmetrics is cookieless analytics: nothing stored on the device, no persistent identifier, aggregate measurement, and visitor data hosted and processed in the EU. Its data is pseudonymised, not anonymous.</li>
           </ul>
         </div>
@@ -274,7 +273,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             </li>
             <li className="flex items-start gap-3 text-[0.95rem]">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
-              <strong className="font-semibold text-text-primary">No data that identifies anyone</strong> &mdash; no IP addresses stored, no user-level profiles created
+              <strong className="font-semibold text-text-primary">Nothing that identifies a person directly</strong> &mdash; no IP addresses stored, no user-level profiles created
             </li>
             <li className="flex items-start gap-3 text-[0.95rem]">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
@@ -307,21 +306,17 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           </h2>
 
           <p>
-            The proposed EU Digital Omnibus Directive would strengthen
-            the legal foundation for consent-free analytics
-            significantly. The draft regulation explicitly authorizes
-            first-party analytics without consent under GDPR, provided
-            the analytics are limited to audience measurement and do not
-            involve cross-site tracking.
+            The Commission&apos;s Digital Omnibus proposal (COM(2025) 837),
+            a regulation and not a directive, would add an EU-wide
+            exemption for aggregate audience measurement. It is still
+            being negotiated: Council texts during 2026 have changed or
+            deleted this article. It is not law.
           </p>
 
           <p>
-            If adopted as proposed, the Omnibus would create a
-            harmonized EU-wide framework replacing the current patchwork
-            of national DPA interpretations. Analytics tools that meet
-            the technical criteria outlined above would have explicit
-            legal authorization rather than relying on the legitimate
-            interest argument and CNIL-style exemption guidance.
+            Until a final text is adopted, the national rules described
+            above still apply, and each authority reads the exemption its
+            own way.
           </p>
 
           <p>
