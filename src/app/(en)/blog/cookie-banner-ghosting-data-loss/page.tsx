@@ -73,12 +73,12 @@ const FAQ = [
     "answer": "No. Ghosting is caused by the existence of the banner, not by its design. Cookie-based analytics needs consent under ePrivacy Article 5(3), consent needs a banner, and banners trigger decision avoidance."
   },
   {
-    "question": "How does Sealmetrics avoid banner ghosting?",
-    "answer": "Sealmetrics doesn't use cookies and stores nothing on the device, so on our own assessment no consent is required for its analytics (in Germany an open question). With no banner for analytics, there is nothing to ghost. Measurement begins on page load."
+    "question": "How does Sealmetrics differ from cookie-based analytics?",
+    "answer": "Sealmetrics doesn't use cookies and stores nothing on the device. There is no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt, and reports are always aggregated. The data is pseudonymised, not anonymous, and visitor data is hosted and processed in the EU."
   },
   {
-    "question": "Is cookieless analytics legal without a consent banner?",
-    "answer": "On Sealmetrics' own assessment, yes, when it is genuinely cookieless and stores no data that identifies anyone. ePrivacy Article 5(3), the rule that mandates cookie banners, applies to storing or reading information on the device — Sealmetrics stores nothing, and the browser properties it reads for the session identifier rely on the audience-measurement exemption. The GDPR governs personal data: the daily-rotating session identifier is pseudonymised data while its salt exists, so Sealmetrics relies on legitimate interest for that short-lived data, and reports are always aggregated. No supervisory authority certifies or approves individual analytics tools."
+    "question": "Does cookieless analytics need a consent banner?",
+    "answer": "It depends on your authority and on what you measure. ePrivacy Article 5(3), the rule that mandates cookie banners, applies to storing or reading information on the device. Sealmetrics stores nothing, but it reads standard browser properties to compute its session identifier, so Article 5(3) is engaged by that read. Some authorities, such as the CNIL and the AEPD, exempt audience measurement under conditions; in Germany the question is not settled. The GDPR governs personal data: the daily-rotating session identifier is pseudonymised data while its salt exists, so Sealmetrics relies on legitimate interest for that short-lived data, and reports are always aggregated. No supervisory authority certifies or approves individual analytics tools."
   },
   {
     "question": "What happens to my historical Google Analytics data?",
@@ -90,11 +90,11 @@ const FAQ = [
   },
   {
     "question": "Will I lose conversion tracking without cookies?",
-    "answer": "No. Sealmetrics records conversions, goals and custom events without cookies, whatever the visitor's consent choice. Source, medium and campaign come from the referrer and UTM parameters, and each conversion is credited last click."
+    "answer": "No. Sealmetrics records conversions, goals and custom events without cookies. Source, medium and campaign come from the referrer and UTM parameters, and each conversion is credited last click."
   },
   {
     "question": "What about users who block JavaScript?",
-    "answer": "Visitors who block JavaScript, or whose ad blocker stops the tracker, cannot be measured by any JavaScript-based analytics, Sealmetrics included. The difference is what sits on top: cookie-based analytics loses those visitors plus the ghosters and the rejecters."
+    "answer": "Visitors who block JavaScript, or whose ad blocker stops the tracker, cannot be measured by any JavaScript-based analytics, Sealmetrics included. Cookie-based analytics also depends on the answer to the banner, so it loses the ghosters and the rejecters as well."
   },
   {
     "question": "Can I use Sealmetrics with Google Tag Manager?",
@@ -170,7 +170,7 @@ export default function CookieBannerGhostingDataLossPage() {
               <li><strong>Combined with outright rejection, cookie-based analytics loses the visitors who reject or ignore the banner</strong> — how many depends on sector, brand strength and traffic sources</li>
               <li><strong>Banner ghosting is psychological avoidance behaviour</strong>, not technical blocking</li>
               <li><strong>Cookie-based analytics cannot remove it</strong> — the banner itself causes the behaviour</li>
-              <li><strong>Cookieless analytics like Sealmetrics needs no banner for its own analytics</strong>, so there is no consent-driven data loss to begin with</li>
+              <li><strong>Cookieless analytics like Sealmetrics changes what is collected</strong>: no cookies, nothing stored on the device and no persistent identifier</li>
             </ul>
           </div>
 
@@ -187,7 +187,7 @@ export default function CookieBannerGhostingDataLossPage() {
             </ul>
             <p>In our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies. And of those who do, 40% don&apos;t accept on the first pageview. That is a consent figure, not a loss figure: what cookie-based analytics actually loses is driven by your sector, the strength of your brand and where your traffic comes from. A recognised consumer brand whose visitors mostly arrive direct loses less; a site buying cold traffic in a privacy-sensitive market loses more. The only reliable number is the one you measure on your own site.</p>
             <p>This isn&apos;t a rounding error. Companies running cookie-based analytics make decisions on part of their traffic, and never a random part: the visitors who go missing are systematically different from the ones who stay.</p>
-            <p><strong>The answer</strong>: measure with a tool that doesn&apos;t need the banner for its own analytics. On our own assessment Sealmetrics is one (Germany is an open question, see below). No banner for analytics means no ghosting and no rejection of analytics. Nothing that identifies anyone is stored, the session identifier rotates daily and becomes unrecoverable, and reports are always aggregated.</p>
+            <p><strong>Where Sealmetrics fits</strong>: it is cookieless analytics. It uses no cookies and stores nothing on the device, the session identifier is re-keyed daily and cannot be rebuilt, and reports are always aggregated. Whether it still needs consent is a separate question, covered below.</p>
             <h2 className={h2}>The Banner Ghosting Phenomenon</h2>
             <h3 className={h3}>What is Banner Ghosting?</h3>
             <p><strong>Banner ghosting</strong> occurs when a website visitor:</p>
@@ -239,7 +239,7 @@ export default function CookieBannerGhostingDataLossPage() {
               <li>Analytics scripts load but cannot set cookies</li>
               <li>It reflects decision avoidance, not necessarily a privacy preference</li>
             </ul>
-            <p>Both lose data. <strong>Cookieless analytics removes the ghosting loss for its own measurement, but not technical blocking</strong>: a visit where the tracker never runs is not measured by any JavaScript-based tool.</p>
+            <p>Both lose data. <strong>Technical blocking affects every JavaScript-based tool, cookieless or not</strong>: a visit where the tracker never runs is not measured.</p>
             <h2 className={h2}>What Ghosting Actually Costs You</h2>
             <h3 className={h3}>The Real Data Loss Math</h3>
             <p><strong>The usual analysis</strong>: count the people who clicked &quot;Reject All&quot;, call that your data loss, move on. That assumes every visitor makes a decision. Many don&apos;t.</p>
@@ -271,7 +271,6 @@ export default function CookieBannerGhostingDataLossPage() {
             <h3 className={h3}>Sample Bias: Who Accepts Cookies?</h3>
             <p>The visitors who accept cookies are not a random sample of your audience. Visitors who are more privacy-aware, more technical or more sceptical of an unfamiliar site are more likely to ghost or reject. Your cookie-based reports therefore describe a self-selected group.</p>
             <p>Example: you A/B test a checkout change. Among cookie accepters, variant B converts better, so you deploy it. If the visitors you don&apos;t measure react differently — say, more privacy-aware buyers who distrust the new form — the result in production can differ from the test. The test was valid for the sample, not necessarily for your audience.</p>
-            <p>Cookieless analytics reduces that bias for your own measurement: it reports on visitors whatever their consent choice, minus those whose browser blocks the tracker.</p>
             <h3 className={h3}>An Illustration: How Uneven Loss Reorders Channels</h3>
             <p>The capture rates below are <strong>hypothetical, chosen only to show the mechanism</strong> — they are not typical values. Measure your own.</p>
             <p>A team spends €10,000 on search ads and €4,000 on LinkedIn. Cookie-based analytics shows 200 conversions from search (€50 CPA) and 40 from LinkedIn (€100 CPA). LinkedIn looks twice as expensive, so its budget gets cut.</p>
@@ -311,15 +310,14 @@ export default function CookieBannerGhostingDataLossPage() {
               <li><strong>Banners trigger ghosting</strong> through decision avoidance</li>
               <li><strong>Ghosting prevents tracking</strong> because no consent was given</li>
             </ol>
-            <p>This cycle cannot be broken inside a cookie-based architecture. The way out for your own measurement is analytics that doesn&apos;t need the banner.</p>
-            <h3 className={h3}>Why Cookieless Analytics Removes Ghosting</h3>
+            <p>This cycle cannot be broken inside a cookie-based architecture.</p>
+            <h3 className={h3}>What Cookieless Analytics Changes</h3>
             <ol className="list-decimal pl-5 space-y-2">
-              <li><strong>No cookies</strong> used for analytics</li>
-              <li><strong>No consent required for its own analytics</strong>, because nothing is stored on the device, the browser properties read for the session identifier rely on the audience-measurement exemption from ePrivacy Article 5(3), and the session identifier rotates daily and becomes unrecoverable (our self-assessment)</li>
-              <li><strong>No banner needed</strong> for analytics</li>
-              <li><strong>Nothing to ghost</strong> for analytics: we measure all the traffic you lose today to the cookie banner</li>
+              <li><strong>No cookies</strong> and nothing stored on the device</li>
+              <li><strong>No persistent identifier</strong>: the session identifier is re-keyed daily and cannot be rebuilt</li>
+              <li><strong>Aggregate measurement</strong>: reports never describe individual visitors</li>
             </ol>
-            <p>If your site still needs a banner for other tags (advertising, social), visitors will still see it — but your analytics no longer depends on their answer.</p>
+            <p>Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>GDPR analytics</Link>.</p>
             <h2 className={h2}>How Sealmetrics Works</h2>
             <h3 className={h3}>Cookieless Tracking</h3>
             <p><strong>Session-ID tracking (primary method)</strong>:</p>
@@ -329,12 +327,12 @@ export default function CookieBannerGhostingDataLossPage() {
               <li><strong>No browser storage</strong>: never stored on the device — no cookies, no localStorage, no sessionStorage</li>
               <li><strong>Session tracking</strong>: pageviews in the same visit share the identifier</li>
               <li><strong>Expiry and daily re-keying</strong>: the session ends after 2 hours of inactivity, and before anything is stored the server re-keys the identifier with a daily salt that is destroyed on rotation — so visits cannot be linked across days, not even by Sealmetrics</li>
-              <li><strong>No consent required for its own analytics</strong>: nothing is stored on the device, and the browser properties read to compute the identifier rely on the audience-measurement exemption; the short-lived pseudonymised operational data relies on legitimate interest, GDPR Article 6(1)(f)</li>
+              <li><strong>Pseudonymised, not anonymous</strong>: while its daily salt exists the identifier is personal data, and that short-lived operational data relies on legitimate interest, GDPR Article 6(1)(f)</li>
             </ol>
             <p><strong>Isolated hits (fallback)</strong>: for visits where no session identifier arrives, each pageview is counted on its own as a new entrance.</p>
-            <h3 className={h3}>Why No Consent Is Required</h3>
+            <h3 className={h3}>ePrivacy and GDPR: Two Separate Questions</h3>
             <p>Two separate tracks, and it is worth keeping them apart:</p>
-            <p><strong>Track one — ePrivacy Article 5(3).</strong> This is the rule that actually mandates cookie banners. It requires consent to store information on, or gain access to information stored in, a user&apos;s device. Sealmetrics writes nothing to the device. It does read standard browser properties to compute its session identifier, so Article 5(3) is engaged by that read, and Sealmetrics relies on the audience-measurement exemption for it rather than on consent.</p>
+            <p><strong>Track one — ePrivacy Article 5(3).</strong> This is the rule that actually mandates cookie banners. It requires consent to store information on, or gain access to information stored in, a user&apos;s device. Sealmetrics writes nothing to the device. It does read standard browser properties to compute its session identifier, so Article 5(3) is engaged by that read. Whether that read can run without consent depends on the audience-measurement conditions your authority applies.</p>
             <p><strong>Track two — GDPR.</strong> While its key and daily salt exist, the session identifier is a pseudonym, and pseudonymised data is personal data (Recital 26). Sealmetrics keeps that window short: the salt rotates daily and the old one is destroyed, after which not even Sealmetrics can reconstruct the identifier; the per-hit log is purged after one day, and reports are always aggregated. That minimal operational data relies on legitimate interest, Article 6(1)(f).</p>
             <p>We don&apos;t store IPs. To filter bots we check the IP in flight against a public list of automated-traffic IPs, and don&apos;t keep it.</p>
             <p><strong>Regulatory guidance</strong>: the CNIL publishes criteria under which audience measurement can run without consent. It does not certify or approve individual tools, and neither does any other supervisory authority. See our <Link href="/docs/compliance/cnil-self-assessment" className={link}>CNIL self-assessment</Link> for how we assess ourselves against them. In Germany the question is open — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>.</p>
@@ -342,7 +340,7 @@ export default function CookieBannerGhostingDataLossPage() {
             <p><strong>Cookie-based analytics</strong>:</p>
             <pre className={pre}><code>{"Ghosting + rejection: the missing slice\nConsent Mode:         models part of it back, as estimates\nData capture:         visitors who consent, varying by sector,\n                      brand strength and traffic sources"}</code></pre>
             <p><strong>Cookieless analytics (Sealmetrics)</strong>:</p>
-            <pre className={pre}><code>{"Banner for analytics: none, so no ghosting or rejection of analytics\nData capture:         visits whose browser runs the tracker,\n                      minus the blockers no JavaScript tool can see\nConsent-driven loss:  none"}</code></pre>
+            <pre className={pre}><code>{"Device storage:       none (no cookies, no localStorage)\nIdentifier:           session only, re-keyed daily, cannot be rebuilt\nConsent:              depends on your authority and on what you measure\nBlockers:             visits where the tracker never runs are not measured"}</code></pre>
             <h2 className={h2}>Migrating to Cookieless Analytics</h2>
             <h3 className={h3}>Step 1: Measure Your Gap</h3>
             <p><strong>Install Sealmetrics alongside your current analytics</strong>:</p>
@@ -361,20 +359,20 @@ export default function CookieBannerGhostingDataLossPage() {
             <p><strong>Update your privacy policy</strong>, for example:</p>
             <pre className={pre}><code>{"We use Sealmetrics, a cookieless analytics service, to understand website\nusage and improve user experience. Sealmetrics does not use cookies, does not\nstore IP addresses, and stores no data that identifies anyone. Nothing is stored\non your device; standard browser properties are read only to compute a session\nidentifier that changes daily and cannot link your visits across days. Once\nrotated, not even Sealmetrics can reconstruct it, and reports are always\naggregated."}</code></pre>
             <h3 className={h3}>Step 3: Review the Consent Banner</h3>
-            <p>If analytics was the only reason for your banner, you can remove it — after checking every other tag the consent platform gates (advertising pixels, social embeds, chat widgets). If other tags still need consent, keep the banner for them; your analytics no longer depends on it.</p>
+            <p>Settle with your DPO how Sealmetrics sits in relation to your banner: the answer depends on your national authority and on what you measure, and in Germany it is not settled. Every other tag the consent platform gates (advertising pixels, social embeds, chat widgets) still needs consent.</p>
             <h3 className={h3}>Step 4: Decide on Google Analytics</h3>
             <p>If you no longer need it, remove the GA4 tag and export the history you want to keep (reports or a BigQuery export). If you rely on Google Ads features, you may keep it alongside Sealmetrics.</p>
             <h3 className={h3}>Step 5: Verify</h3>
             <ul className={dashList}>
               <li><strong>Reconcile against a source of truth</strong>: compare Sealmetrics orders and revenue with your shop or payment processor over the same days. Expect a small gap — visits where the JavaScript never runs are not measured. At Incapto, Sealmetrics recorded 95.7% of real online orders (<Link href="/case-studies/incapto" className={link}>case study</Link>).</li>
-              <li><strong>Test browsers</strong>: Chrome, Safari and Firefox, desktop and mobile, and check visits arrive in real time</li>
+              <li><strong>Test browsers</strong>: Chrome, Safari and Firefox, desktop and mobile, and check visits arrive in the dashboard</li>
               <li><strong>Test conversions</strong>: complete test purchases or signups and check source, medium and campaign</li>
             </ul>
             <h3 className={h3}>Step 6: Re-Run Old Decisions</h3>
-            <p>The finding is rarely the headline difference. It is which channels, devices and pages rise more than the average — those are the ones whose audiences consented least, and the ones your old reports undervalued. Re-run channel budgets on the new numbers and see which decisions flip.</p>
+            <p>The finding is rarely the headline difference. It is which channels, devices and pages rise more than the average — those are the ones your old reports undervalued. Re-run channel budgets on the new numbers and see which decisions flip.</p>
             <h2 className={h2}>Conclusion</h2>
             <p><strong>Ghosting, more than rejection, is the quiet cause of analytics data loss.</strong> Combined with explicit rejection, it produces a real gap whose size depends on your sector, the strength of your brand and where your traffic comes from. The missing visitors aren&apos;t privacy extremists running ad blockers; they&apos;re ordinary people avoiding a decision, which is exactly why they go missing in a systematic pattern rather than an even one.</p>
-            <p>Cookie-based analytics cannot remove that, because the banner causes it. Cookieless analytics can, for your own measurement: no banner for analytics, nothing to ghost, and the traffic you lose today to the cookie banner measured. The broader case is set out in <Link href="/consentless-analytics" className={link}>consentless analytics</Link>.</p>
+            <p>Cookie-based analytics cannot remove that, because the banner causes it. Cookieless analytics changes what the tool collects: no cookies, nothing stored on the device and no persistent identifier. The broader case is set out in our guide to <Link href="/consentless-analytics" className={link}>cookieless analytics</Link>.</p>
           </div>
 
           <CommercialModule hook="How many of your visitors ghost the banner? Run Sealmetrics alongside your current tool and see which channels move most." />

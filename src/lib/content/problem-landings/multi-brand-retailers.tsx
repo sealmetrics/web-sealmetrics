@@ -52,7 +52,7 @@ export const multiBrandRetailersEn: ProblemLandingContent = {
   eyebrow: "Industry · Multi-brand retail",
   h1: <>Each brand, its banner.<br />Each banner,<br /><em>its own gap.</em></>,
   heroBody:
-    "Your brands run different consent banners, GA4 properties, agencies and channel names, so a brand-against-brand report compares configurations as much as results. Sealmetrics measures every brand site on the same method, without consent loss, inside one group organization, with brand teams scoped to their own sites and one BigQuery dataset for the group.",
+    "Your brands run different consent banners, GA4 properties, agencies and channel names, so a brand-against-brand report compares configurations as much as results. Sealmetrics measures every brand site on the same cookieless method, inside one group organization, with brand teams scoped to their own sites and one BigQuery dataset for the group.",
   heroPrimary: { label: "See the group setup", href: "#method" },
   heroSecondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
   heroMicro: "One site per brand domain · per-site currency and timezone · shared channel rules · EU-hosted in Dublin",
@@ -77,8 +77,8 @@ export const multiBrandRetailersEn: ProblemLandingContent = {
       GA4 property loses a different share of visitors, because rejection varies
       with sector, brand strength and traffic mix; in our experience with
       clients, between 40% and 60% of traffic doesn&apos;t accept cookies. A comparison between brands then measures consent
-      rates as much as performance. Sealmetrics counts visits without cookies, so
-      rejecting a banner removes no visit from any brand. Each brand domain is a
+      rates as much as performance. Sealmetrics counts visits without cookies and
+      on the same method for every brand. Each brand domain is a
       site inside one group organization, with its own timezone and currency, and
       brand teams can be limited to their own sites. Channel rules move between
       sites as CSV, and several sites can write to one BigQuery dataset for the
@@ -93,7 +93,7 @@ export const multiBrandRetailersEn: ProblemLandingContent = {
     body: "Brand reports disagree for reasons that have nothing to do with how the brands perform. Each difference below is set brand by brand, usually by a different team or agency, and none of it is visible in the report that suffers from it.",
     headers: ["What differs by brand", "Effect on the report", "Why the group does not see it", "What makes it comparable"],
     rows: [
-      ["Consent banner and rejection rate", "Each brand loses a different share of its visits", "A property cannot show the visitors it never recorded", "Visits counted without waiting for the banner"],
+      ["Consent banner and rejection rate", "Each brand loses a different share of its visits", "A property cannot show the visitors it never recorded", "One cookieless method on every brand site"],
       ["Channel taxonomy", "Paid Social in one brand is Social or Unassigned in another", "Each property was configured by a different team or agency", "The same channel rules imported on every site"],
       ["Agency and ad platforms", "Each brand's agency reports its own platforms", "No neutral layer sits between the brands", "Measured revenue per brand on one method"],
       ["Currency and timezone", "Days and totals do not line up across markets", "Each property reports in its own settings", "Per-site currency and timezone, joined in the warehouse"],
@@ -120,7 +120,7 @@ export const multiBrandRetailersEn: ProblemLandingContent = {
     items: [
       ["01", "Budget moved between brands on consent rates", "A brand whose audience rejects the banner more often looks smaller and less efficient than it is. Shifting investment toward the brand that looks stronger can reward a banner, not a business."],
       ["02", "Group reviews spent reconciling brand reports", "Brand teams, departments and agencies arrive with figures built on different settings. Palladium Hotel Group's starting point was exactly that: the same meeting, different numbers and different incentives."],
-      ["03", "Channel mix misread brand by brand", "At Incapto, GA4 showed paid campaigns as 50% of traffic; measured without consent loss they were 62%. Repeat a twelve-point gap with a different size in every brand and the group media plan rests on none of them."],
+      ["03", "Channel mix misread brand by brand", "At Incapto, GA4 showed paid campaigns as 50% of traffic; in Sealmetrics they were 62%. Repeat a twelve-point gap with a different size in every brand and the group media plan rests on none of them."],
     ],
   },
 
@@ -228,7 +228,7 @@ export const multiBrandRetailersEs: ProblemLandingContent = {
   eyebrow: "Sector · Retail multimarca",
   h1: <>Cada marca, su banner.<br />Cada banner,<br /><em>su propio hueco.</em></>,
   heroBody:
-    "Tus marcas usan banners de consentimiento, propiedades de GA4, agencias y nombres de canal distintos, así que un informe que compara marcas compara configuraciones tanto como resultados. Sealmetrics mide cada web de marca con el mismo método, sin pérdida por consentimiento, dentro de una organización de grupo, con cada equipo limitado a sus sitios y un único dataset de BigQuery para el grupo.",
+    "Tus marcas usan banners de consentimiento, propiedades de GA4, agencias y nombres de canal distintos, así que un informe que compara marcas compara configuraciones tanto como resultados. Sealmetrics mide cada web de marca con el mismo método sin cookies, dentro de una organización de grupo, con cada equipo limitado a sus sitios y un único dataset de BigQuery para el grupo.",
   heroPrimary: { label: "Ver cómo se configura un grupo", href: "#method" },
   heroSecondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
   heroMicro: "Un sitio por dominio de marca · moneda y zona horaria por sitio · reglas de canal comunes · alojado en Dublín",
@@ -254,8 +254,8 @@ export const multiBrandRetailersEs: ProblemLandingContent = {
       proporción distinta de visitas, porque el rechazo varía según el sector, la
       fuerza de la marca y el mix de tráfico; en nuestra experiencia con clientes,
       entre el 40% y el 60% del tráfico no acepta cookies. Comparar marcas pasa a medir tasas de
-      consentimiento tanto como resultados. Sealmetrics cuenta visitas sin cookies,
-      así que rechazar un banner no quita visitas a ninguna marca. Cada dominio de
+      consentimiento tanto como resultados. Sealmetrics cuenta visitas sin cookies
+      y con el mismo método en todas las marcas. Cada dominio de
       marca es un sitio dentro de una organización de grupo, con su zona horaria y
       su moneda, y cada equipo puede limitarse a sus sitios. Las reglas de canal
       pasan de un sitio a otro en CSV, y varios sitios pueden escribir en un mismo
@@ -269,7 +269,7 @@ export const multiBrandRetailersEs: ProblemLandingContent = {
     body: "Los informes de marca no cuadran por motivos que no tienen nada que ver con cómo rinde cada marca. Cada diferencia de la tabla se decide marca a marca, casi siempre por un equipo o una agencia distintos, y ninguna se ve en el informe que la sufre.",
     headers: ["Qué cambia por marca", "Efecto en el informe", "Por qué el grupo no lo ve", "Qué lo hace comparable"],
     rows: [
-      ["Banner y tasa de rechazo", "Cada marca pierde una proporción distinta de visitas", "Una propiedad no puede mostrar las visitas que nunca registró", "Visitas contadas sin esperar al banner"],
+      ["Banner y tasa de rechazo", "Cada marca pierde una proporción distinta de visitas", "Una propiedad no puede mostrar las visitas que nunca registró", "Un mismo método sin cookies en todas las webs de marca"],
       ["Taxonomía de canales", "Lo que en una marca es Paid Social en otra es Social o Unassigned", "Cada propiedad la configuró un equipo o una agencia distintos", "Las mismas reglas de canal importadas en todos los sitios"],
       ["Agencia y plataformas publicitarias", "La agencia de cada marca reporta sus propias plataformas", "No hay una capa neutral entre marcas", "Ingresos medidos por marca con un mismo método"],
       ["Moneda y zona horaria", "Los días y los totales no cuadran entre mercados", "Cada propiedad reporta con su propia configuración", "Moneda y zona horaria por sitio, cruzadas en el warehouse"],
@@ -296,7 +296,7 @@ export const multiBrandRetailersEs: ProblemLandingContent = {
     items: [
       ["01", "Presupuesto entre marcas repartido por tasas de consentimiento", "Una marca cuyo público rechaza más el banner parece más pequeña y menos eficiente de lo que es. Mover inversión hacia la marca que parece más fuerte puede premiar un banner, no un negocio."],
       ["02", "Revisiones de grupo dedicadas a cuadrar informes", "Equipos de marca, departamentos y agencias llegan con cifras construidas sobre configuraciones distintas. Ese fue el punto de partida de Palladium Hotel Group: la misma reunión, cifras distintas e intereses distintos."],
-      ["03", "Mix de canales mal leído marca a marca", "En Incapto, GA4 mostraba las campañas de pago como el 50% del tráfico; medidas sin pérdida por consentimiento eran el 62%. Repite doce puntos de diferencia, con un tamaño distinto en cada marca, y el plan de medios del grupo no se apoya en ninguna."],
+      ["03", "Mix de canales mal leído marca a marca", "En Incapto, GA4 mostraba las campañas de pago como el 50% del tráfico; en Sealmetrics eran el 62%. Repite doce puntos de diferencia, con un tamaño distinto en cada marca, y el plan de medios del grupo no se apoya en ninguna."],
     ],
   },
 

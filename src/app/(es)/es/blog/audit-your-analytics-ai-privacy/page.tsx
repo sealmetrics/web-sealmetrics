@@ -541,7 +541,7 @@ export default function AuditYourAnalyticsAiPrivacyPageEs() {
                   href="/es/blog/the-prompt-is-born-clean"
                   className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
                 >
-                  El prompt nace limpio: por qué la analítica sin consentimiento hace sencilla la IA privada
+                  El prompt nace limpio: por qué la analítica sin cookies hace sencilla la IA privada
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">5 min de lectura</p>
               </div>

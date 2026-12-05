@@ -220,9 +220,14 @@ export default function Page() {
               <Link href="/glossary/cookieless-analytics" className={linkCls}>
                 cookieless analytics
               </Link>{" "}
-              that sets nothing on the device and keeps no data that identifies anyone, so it
-              does not depend on consent and keeps measuring the visitors who
-              decline the banner. From €499/mo, hosted only in Dublin, first
+              that sets nothing on the device and keeps no persistent identifier:
+              the session identifier is re-keyed daily and cannot be rebuilt.
+              Whether consent is required depends on your authority and on what
+              you measure; see{" "}
+              <Link href="/gdpr-analytics" className={linkCls}>
+                GDPR analytics
+              </Link>
+              . From €499/mo, hosted only in Dublin, first
               decision-ready report inside a week.
               <br />
               <span className="text-muted-light">The catch —</span> it is not
@@ -231,7 +236,7 @@ export default function Page() {
               <Link href="/glossary/last-click-attribution" className={linkCls}>
                 last-click
               </Link>{" "}
-              on the full dataset rather than modelled multi-touch. Teams that need
+              on measured sessions rather than modelled multi-touch. Teams that need
               Adobe&rsquo;s segmentation depth usually keep it and replace the
               collection layer underneath.
             </p>
@@ -292,7 +297,7 @@ export default function Page() {
                   <tr>
                     <td className="py-3 pr-4 font-medium">Sealmetrics</td>
                     <td className="py-3 pr-4">From €499/mo</td>
-                    <td className="py-3 pr-4">No — no cookies, no data that identifies anyone</td>
+                    <td className="py-3 pr-4">Depends on your authority and what you measure · no cookies, nothing stored on the device</td>
                     <td className="py-3">Yes — Dublin only</td>
                   </tr>
                 </tbody>

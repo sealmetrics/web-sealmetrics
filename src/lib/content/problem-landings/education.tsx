@@ -15,7 +15,7 @@ import type { ProblemLandingContent } from "./types";
  *
  * Product and contract facts (checked 15 Sep 2026):
  * - docs security-privacy/what-we-track: no cookies, localStorage,
- *   sessionStorage or fingerprinting; IP in memory, never persisted; no user
+ *   sessionStorage; IP in memory, never persisted; no user
  *   IDs, emails, names or demographic profiling; session marker in memory,
  *   ~2 h inactivity, not stored on the device, cannot recognise a returning
  *   visitor; country from the browser time zone; event rows 1 day, aggregates up
@@ -150,8 +150,8 @@ export const educationEn: ProblemLandingContent = {
       ["01", "Identifiers on visitors who may be minors", "Cookies and client IDs are set on everyone who reads a programme page, including visitors below the age of digital consent in their country. Your DPO has to assess that processing, whatever the tool reports."],
       ["02", "Channels judged on the visitors who accepted", (
         <>
-          A consent-based tool loses the visitors who reject its banner. The
-          In our experience with clients, between 40% and 60% of traffic
+          A consent-based tool loses the visitors who reject its banner. In our
+          experience with clients, between 40% and 60% of traffic
           doesn&apos;t accept cookies; no figure for education has been
           published. How that gap forms is explained under{" "}
           <Link className={link} href="/glossary/data-loss-in-analytics/">data loss in analytics</Link>.
@@ -197,7 +197,7 @@ export const educationEn: ProblemLandingContent = {
     title: <>From admissions to counsel,<br /><em>one set of numbers.</em></>,
     body: "Recruitment, legal, the web team and leadership look at the same deployment for different reasons.",
     items: [
-      { role: "Marketing and recruitment", need: "Know which channels bring enquiries and applications for each programme.", how: "Conversions by source, medium, campaign and landing page, credited to the last click of each session, without consent loss.", link: { label: "Revenue attribution", href: "/use-cases/revenue-attribution/" } },
+      { role: "Marketing and recruitment", need: "Know which channels bring enquiries and applications for each programme.", how: "Conversions by source, medium, campaign and landing page, credited to the last click of each session, measured in aggregate without cookies.", link: { label: "Revenue attribution", href: "/use-cases/revenue-attribution/" } },
       { role: "DPO and legal counsel", need: "Assess processing on an audience that includes minors.", how: "The DPA data inventory and the public field list as material for your assessment; the country analyses are self-assessments, not rulings.", link: { label: "Analytics for DPOs", href: "/for/dpo/" } },
       { role: "IT and web team", need: "Control which pages run the tag and what it sends.", how: "Tracker on public pages, generic properties, passthrough referrers for portals; role-based access and 2FA for staff accounts.", link: { label: "Analytics for CTOs", href: "/for/cto/" } },
       { role: "Leadership", need: "Allocate recruitment budget on numbers admissions can reconcile.", how: "Measured enquiries and applications reconciled with the CRM or admissions system before any channel is compared.", link: { label: "Single source of truth", href: "/use-cases/single-source-of-truth/" } },
@@ -391,7 +391,7 @@ export const educationEs: ProblemLandingContent = {
     title: <>De admisiones a la asesoría,<br /><em>las mismas cifras.</em></>,
     body: "Captación, asesoría jurídica, el equipo web y la dirección miran la misma implantación por motivos distintos.",
     items: [
-      { role: "Marketing y captación de alumnos", need: "Saber qué canales traen peticiones y solicitudes para cada programa.", how: "Conversiones por source, medium, campaign y página de llegada, atribuidas al último clic de cada sesión y sin pérdida por consentimiento.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
+      { role: "Marketing y captación de alumnos", need: "Saber qué canales traen peticiones y solicitudes para cada programa.", how: "Conversiones por source, medium, campaign y página de llegada, atribuidas al último clic de cada sesión y medidas en agregado, sin cookies.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
       { role: "DPO y asesoría jurídica", need: "Evaluar el tratamiento sobre una audiencia que incluye menores.", how: "El inventario de datos del DPA y la lista pública de campos como material para vuestra evaluación; los análisis por país son autoevaluaciones, no dictámenes.", link: { label: "Analítica para DPOs", href: "/es/for/dpo/" } },
       { role: "Sistemas y equipo web", need: "Controlar en qué páginas corre la etiqueta y qué envía.", how: "Tracker en páginas públicas, propiedades genéricas, passthrough referrers para los portales; acceso por roles y doble factor para las cuentas del personal.", link: { label: "Analítica para CTOs", href: "/es/for/cto/" } },
       { role: "Dirección", need: "Repartir el presupuesto de captación con cifras que admisiones pueda conciliar.", how: "Peticiones y solicitudes medidas y conciliadas con el CRM o el sistema de admisiones antes de comparar ningún canal.", link: { label: "Fuente única de verdad", href: "/es/use-cases/single-source-of-truth/" } },

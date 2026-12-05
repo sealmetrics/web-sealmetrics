@@ -16,11 +16,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://sealmetrics.com"),
   title: "Sealmetrics — Complete Analytics for eCommerce",
   description:
-    "Web analytics that doesn't depend on consent. No cookies, nothing stored on the device, no consent-driven data loss. Enterprise-grade complete data from €499/mo.",
+    "Cookieless web analytics for eCommerce. No cookies, nothing stored on the device, no persistent identifier, visitor data in the EU. From €499/mo.",
   openGraph: {
     title: "Sealmetrics — Complete Analytics for eCommerce",
     description:
-      "GA4 did not record 29% of visits on a measured Shopify store. Sealmetrics counts without cookies, consent walls or sampling. From €499/mo.",
+      "GA4 did not record 29% of visits on a measured Shopify store. Sealmetrics measures without cookies or sampling. From €499/mo.",
     url: "https://sealmetrics.com",
     siteName: "Sealmetrics",
     type: "website",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Sealmetrics — Complete Analytics for eCommerce",
     description:
-      "GA4 did not record 29% of visits on a measured Shopify store. Sealmetrics counts without cookies, consent walls or sampling.",
+      "GA4 did not record 29% of visits on a measured Shopify store. Sealmetrics measures without cookies or sampling.",
     images: [ogImage("/")],
   },
   alternates: {
