@@ -228,7 +228,7 @@
     "date": "2026-10-08"
   },
   "/alternatives/google-analytics/": {
-    "hash": "0cefbeaaa443cf66",
+    "hash": "2defc9e9355561cc",
     "date": "2026-12-05"
   },
   "/alternatives/adobe-analytics/": {
@@ -360,7 +360,7 @@
     "date": "2026-10-08"
   },
   "/es/alternatives/google-analytics/": {
-    "hash": "2bdfbc6e9427f172",
+    "hash": "dd8089de71c75284",
     "date": "2026-12-05"
   },
   "/es/glossary/server-side-tracking/": {
@@ -2732,11 +2732,11 @@
     "date": "2026-12-04"
   },
   "/alternatives/piwik-pro/": {
-    "hash": "249ef6642773508c",
+    "hash": "fdb66f55f8b79ce3",
     "date": "2026-12-05"
   },
   "/es/alternatives/piwik-pro/": {
-    "hash": "69103f7533222aff",
+    "hash": "c71db531e92da1b6",
     "date": "2026-12-05"
   }
 }

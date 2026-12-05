@@ -78,7 +78,7 @@ const FAQ = [
   {
     question: "¿Qué pierde Piwik PRO cuando el visitante no da su consentimiento?",
     answer:
-      "Según su centro de ayuda (artículo modificado por última vez el 19 de octubre de 2026, consultado el 5 de diciembre de 2026), los datos anónimos de quien rechaza conservan la ubicación solo a nivel de país y continente y pierden la distinción entre visitantes nuevos y recurrentes. Con solo el hash de sesión de 30 minutos, la atribución por canal es de último clic. Con las cookies de visitante y el hash de sesión desactivados, cada evento cuenta como una sesión nueva y no hay atribución por canal.",
+      "Según su centro de ayuda (consultado el 5 de diciembre de 2026), los datos anónimos de quien rechaza conservan la ubicación solo a nivel de país y continente y pierden la distinción entre visitantes nuevos y recurrentes. Con solo el hash de sesión de 30 minutos, la atribución por canal es de último clic. Con las cookies de visitante y el hash de sesión desactivados, cada evento cuenta como una sesión nueva y no hay atribución por canal.",
   },
   {
     question: "¿Es Matomo una buena alternativa a Piwik PRO?",
@@ -88,12 +88,12 @@ const FAQ = [
   {
     question: "¿Qué alternativas a Piwik PRO guardan los datos solo en la UE?",
     answer:
-      "A 5 de diciembre de 2026: Sealmetrics (Dublín), Matomo Cloud (Fráncfort) o Matomo en tu propio servidor, Plausible (Alemania y Finlandia), Simple Analytics (Países Bajos) y Piano Analytics (UE por defecto, con opción de EE. UU. o Asia-Pacífico). Adobe Analytics procesa en EE. UU., Londres o Singapur, y GA4 no ofrece almacenamiento solo en la UE. El plan Business de Piwik PRO se aloja en Suecia.",
+      "A 5 de diciembre de 2026: Sealmetrics (Dublín), Matomo Cloud (Fráncfort) o Matomo en tu propio servidor, Plausible (Alemania), Simple Analytics (Países Bajos) y Piano Analytics (UE por defecto, con opción de EE. UU. o Asia-Pacífico). Adobe Analytics procesa en EE. UU., Londres o Singapur, y GA4 no ofrece almacenamiento solo en la UE. El plan Business de Piwik PRO se aloja en Suecia.",
   },
   {
     question: "¿Cómo se compara el precio de Piwik PRO con sus alternativas?",
     answer:
-      "Precios consultados el 5 de diciembre de 2026 en la web de cada fabricante: Piwik PRO Business desde 36 € al mes por 2M de acciones y Enterprise desde 366 € al mes con facturación anual; Matomo Cloud desde 22 €; Plausible desde 9 €; Simple Analytics desde 20 €; Sealmetrics gratis el primer millón de eventos y desde 499 € al mes en Growth con facturación anual; GA4 gratis. Adobe Analytics, Piano Analytics y Analytics 360 solo dan precio bajo presupuesto.",
+      "Precios consultados el 5 de diciembre de 2026 en la web de cada fabricante: Piwik PRO Business desde 36 € al mes por hasta 2M de acciones y Enterprise desde 366 € al mes con facturación anual; Matomo Cloud desde 22 €; Plausible desde 9 €; Simple Analytics desde 20 €; Sealmetrics gratis el primer millón de eventos y desde 499 € al mes en Growth con facturación anual; GA4 gratis. Adobe Analytics, Piano Analytics y Analytics 360 no publican precio.",
   },
   {
     question: "¿Puedo quedarme con el gestor de etiquetas o de consentimiento de Piwik PRO y usar otra herramienta de analítica?",
@@ -236,8 +236,8 @@ export default function Page() {
             <ul className={dashList}>
               <li>
                 <strong>El precio en la renovación.</strong> Business empieza en 36 € al
-                mes por 2M de acciones; Enterprise, en 366 € al mes con facturación anual,
-                por tramos de volumen. Al renovar, los equipos lo comparan con lo que de
+                mes por hasta 2M de acciones; Enterprise, en 366 € al mes con facturación
+                anual, en tres niveles. Al renovar, los equipos lo comparan con lo que de
                 verdad usan.
               </li>
               <li>
@@ -249,8 +249,7 @@ export default function Page() {
               <li>
                 <strong>Los visitantes que no dan su consentimiento.</strong> Piwik PRO
                 usa cookies de visitante por defecto, así que necesita consentimiento. Su
-                centro de ayuda (artículo modificado por última vez el 19 de octubre de
-                2026) documenta qué conservan los modos de privacidad: los datos anónimos de
+                centro de ayuda (consultado el 5 de diciembre de 2026) documenta qué conservan los modos de privacidad: los datos anónimos de
                 quien rechaza tienen la ubicación a nivel de país y no distinguen visitantes
                 nuevos y recurrentes; con solo el hash de sesión de 30 minutos, la
                 atribución por canal es de último clic; y con las cookies de visitante y el
@@ -433,7 +432,7 @@ export default function Page() {
               giveUp={
                 <>
                   Casi toda la suite: sin gestor de etiquetas ni de consentimiento, sin datos
-                  a nivel de visitante, sin nuevos frente a recurrentes y sin exportación
+                  a nivel de visitante, sin enlace de visitas entre días y sin exportación
                   nativa a BigQuery. La atribución de ingresos está en su plan Business.
                 </>
               }
@@ -445,7 +444,8 @@ export default function Page() {
               bestFor={<>Equipos que quieren contar tráfico sin cookies y solo en la UE, y nada más.</>}
               giveUp={
                 <>
-                  El seguimiento de ingresos (no lo encontramos en su web), la atribución
+                  Los informes de ingresos (el importe del pedido solo puede enviarse como
+                  metadato de evento), la atribución
                   entre visitas y los módulos de la suite.
                 </>
               }

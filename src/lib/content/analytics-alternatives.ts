@@ -99,10 +99,10 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       es: "Cookies de visitante por defecto. Los modos anónimos para quien rechaza dejan la ubicación a nivel de país y pierden nuevos frente a recurrentes; con los dos identificadores desactivados, cada evento es una sesión nueva y no hay atribución de canal",
     },
     location: {
-      en: "Business: EU hosting in Sweden. Enterprise: Germany, the Netherlands, the US, Sweden, Hong Kong or UAE North, or private cloud",
-      es: "Business: alojamiento UE en Suecia. Enterprise: Alemania, Países Bajos, EE. UU., Suecia, Hong Kong o UAE North, o nube privada",
+      en: "Business: EU hosting in Sweden. Enterprise: Germany, the Netherlands, the US, Sweden, Hong Kong or UAE North; private cloud on the top Enterprise tier",
+      es: "Business: alojamiento UE en Suecia. Enterprise: Alemania, Países Bajos, EE. UU., Suecia, Hong Kong o UAE North; nube privada en el nivel Enterprise superior",
     },
-    sampling: { en: "No sampling by default (on request only)", es: "Sin muestreo por defecto (solo bajo petición)" },
+    sampling: { en: "No sampling by default", es: "Sin muestreo por defecto" },
     retention: { en: "25 months; custom on Enterprise", es: "25 meses; a medida en Enterprise" },
     attribution: {
       en: "Seven models, including custom; core reports use last click for goals and orders",
@@ -113,8 +113,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       es: "Business: solo API. Complemento Enterprise: exportación en bruto a BigQuery, S3, Blob o SFTP",
     },
     price: {
-      en: "Business from €36/mo (2M actions); Enterprise from €366/mo billed annually; 30-day trial",
-      es: "Business desde 36 €/mes (2M de acciones); Enterprise desde 366 €/mes en anual; prueba de 30 días",
+      en: "Business from €36/mo (up to 2M actions); Enterprise from €366/mo billed annually; 30-day trial",
+      es: "Business desde 36 €/mes (hasta 2M de acciones); Enterprise desde 366 €/mes en anual; prueba de 30 días",
     },
     scope: {
       en: "Analytics, Tag Manager, Data Activation (CDP) and the Cookie Information consent manager, all in Business",
@@ -151,8 +151,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
     },
     price: { en: "Quote only (Select, Prime, Ultimate)", es: "Solo bajo presupuesto (Select, Prime, Ultimate)" },
     scope: {
-      en: "Analytics; Adobe tags at no extra charge for Adobe CX Enterprise customers; Real-Time CDP sold separately; no own consent manager found",
-      es: "Analítica; etiquetas de Adobe sin coste extra para clientes de Adobe CX Enterprise; Real-Time CDP aparte; sin gestor de consentimiento propio",
+      en: "Analytics; Adobe tags at no extra charge for Adobe CX Enterprise customers; Real-Time CDP is a separate Adobe product; no own consent manager found",
+      es: "Analítica; etiquetas de Adobe sin coste extra para clientes de Adobe CX Enterprise; Real-Time CDP es un producto aparte de Adobe; sin gestor de consentimiento propio",
     },
     sources: [
       { label: "Adobe Analytics pricing", url: "https://business.adobe.com/products/adobe-analytics/pricing.html" },
@@ -160,6 +160,9 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       { label: "Experience League: data retention", url: "https://experienceleague.adobe.com/en/docs/analytics/technotes/data-retention" },
       { label: "Experience League: CNIL consent exemption", url: "https://experienceleague.adobe.com/en/docs/analytics/technotes/privacy/cnil-consent-exemption" },
       { label: "Experience League: tags FAQ", url: "https://experienceleague.adobe.com/en/docs/experience-platform/tags/faq" },
+      { label: "Experience League: attribution models", url: "https://experienceleague.adobe.com/en/docs/analytics/analyze/analysis-workspace/attribution/models" },
+      { label: "Experience League: regional data collection", url: "https://experienceleague.adobe.com/en/docs/core-services/interface/data-collection/rdc" },
+      { label: "Experience League: Web SDK consent", url: "https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/web-sdk/configure/consent" },
     ],
   },
   "piano-analytics": {
@@ -171,20 +174,20 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       es: "Cookies por defecto. Un modo exento \"Essential\" con las condiciones de la CNIL oculta el ID de visitante y exige un anexo al DPA; Piano indica que en general el banner sigue siendo necesario",
     },
     location: {
-      en: "EU by default; US or APAC on request",
+      en: "EU by default; US or APAC available",
       es: "UE por defecto; EE. UU. o APAC a elección",
     },
     sampling: { en: "No sampling", es: "Sin muestreo" },
     retention: { en: "25 months rolling; extension is a paid option", es: "25 meses móviles; la ampliación es de pago" },
     attribution: {
-      en: "Seven models, including Shapley value; the eCommerce module is enabled on request",
-      es: "Siete modelos, incluido Shapley; el módulo de eCommerce se activa bajo petición",
+      en: "Seven models, including Shapley value",
+      es: "Siete modelos, incluido Shapley",
     },
     export: {
       en: "Data Sharing (Snowflake) and Data Flow raw files to a bucket; no native BigQuery connector found",
       es: "Data Sharing (Snowflake) y ficheros en bruto con Data Flow; sin conector nativo a BigQuery",
     },
-    price: { en: "Quote only", es: "Solo bajo presupuesto" },
+    price: { en: "No published price", es: "Sin precio publicado" },
     scope: {
       en: "Analytics; Piano's CDP is a separate product; no own tag or consent manager found",
       es: "Analítica; el CDP de Piano es un producto aparte; sin gestor de etiquetas ni de consentimiento propios",
@@ -195,6 +198,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       { label: "Piano docs: data retention", url: "https://docs.piano.io/en/compliance/data-retention" },
       { label: "Piano docs: sampling", url: "https://docs.piano.io/en/analytics/does-piano-analytics-sample-the-data" },
       { label: "Piano platform overview", url: "https://www.piano.io/product/platform-overview" },
+      { label: "Piano docs: is a cookie banner needed", url: "https://docs.piano.io/en/analytics/do-we-need-to-display-a-cookie-consent-banner-if-w" },
+      { label: "Piano docs: attribution models", url: "https://docs.piano.io/en/analytics/attribution-in-data-query" },
     ],
   },
   matomo: {
@@ -202,8 +207,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
     competitor: "matomo",
     name: "Matomo",
     consent: {
-      en: "First-party cookies by default. Cookieless tracking makes unique and returning visitors inaccurate and empties multi-channel attribution; the CNIL-exempt setup strips campaign parameters and restricts eCommerce",
-      es: "Cookies propias por defecto. Sin cookies, los visitantes únicos y recurrentes pierden precisión y la atribución multicanal queda vacía; la configuración exenta CNIL elimina los parámetros de campaña y restringe el eCommerce",
+      en: "Cookies by default (visitor ID). Cookieless tracking makes unique and returning visitors inaccurate and empties multi-channel attribution; the CNIL-exempt setup strips campaign parameters and restricts eCommerce",
+      es: "Cookies por defecto (ID de visitante). Sin cookies, los visitantes únicos y recurrentes pierden precisión y la atribución multicanal queda vacía; la configuración exenta CNIL elimina los parámetros de campaña y restringe el eCommerce",
     },
     location: {
       en: "Cloud: Frankfurt, Germany (backups in Ireland). On-Premise: wherever you host it",
@@ -223,8 +228,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       es: "API HTTP en todos los planes; conector de Cloud a BigQuery y otros desde 5 €/mes",
     },
     price: {
-      en: "Cloud from €22/mo (50,000 hits) or €220/yr; On-Premise Community free",
-      es: "Cloud desde 22 €/mes (50.000 hits) o 220 €/año; On-Premise Community gratis",
+      en: "Cloud from €22/mo (50,000 hits), 2 months free with annual billing; On-Premise Community free",
+      es: "Cloud desde 22 €/mes (50.000 hits), 2 meses gratis con pago anual; On-Premise Community gratis",
     },
     scope: {
       en: "Analytics and Tag Manager; no own consent manager (integrates third-party ones)",
@@ -269,6 +274,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       { label: "etracker prices", url: "https://www.etracker.com/en/prices/" },
       { label: "etracker: consent-free analytics", url: "https://www.etracker.com/en/etracker-analytics-consent-free-in-compliance-with-ttdsg-and-gdpr/" },
       { label: "etracker Help: data protection", url: "https://help.etracker.com/en/article/data-protection/" },
+      { label: "etracker: data protection (Hamburg data centre)", url: "https://www.etracker.com/en/data-protection-by-etracker/" },
+      { label: "etracker Help: attribution models", url: "https://help.etracker.com/en/article/introduction/" },
     ],
   },
   plausible: {
@@ -276,14 +283,14 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
     competitor: "plausible",
     name: "Plausible Analytics",
     consent: {
-      en: "No cookies; visitors counted with a daily-salted hash of IP and user agent. Plausible states no banner is needed for its analytics; no new vs returning, no cross-day linking",
-      es: "Sin cookies; cuenta visitantes con un hash de IP y user agent con sal diaria. Plausible afirma que su analítica no necesita banner; sin nuevos frente a recurrentes ni enlace entre días",
+      en: "No cookies; visitors counted with a daily-salted hash of IP and user agent. Plausible states no banner is needed for its analytics; no cross-day linking, so no returning-visitor metric",
+      es: "Sin cookies; cuenta visitantes con un hash de IP y user agent con sal diaria. Plausible afirma que su analítica no necesita banner; sin enlace entre días, así que sin métrica de recurrentes",
     },
     location: {
-      en: "Germany (Hetzner, Falkenstein), database in Finland; Estonian company",
-      es: "Alemania (Hetzner, Falkenstein), base de datos en Finlandia; empresa estonia",
+      en: "Germany (Hetzner, Falkenstein); database hosted by UpCloud, a Finnish company; Estonian company",
+      es: "Alemania (Hetzner, Falkenstein); base de datos en UpCloud, empresa finlandesa; empresa estonia",
     },
-    sampling: { en: "No sampling", es: "Sin muestreo" },
+    sampling: { en: "No sampling by default; limited sampling on dashboard views above 10M pageviews", es: "Sin muestreo por defecto; muestreo limitado en vistas de más de 10M de páginas vistas" },
     retention: { en: "No retention limit while subscribed", es: "Sin límite de retención mientras dure la suscripción" },
     attribution: {
       en: "Revenue by source and campaign on the Business plan",
@@ -306,6 +313,7 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       { label: "Plausible data policy", url: "https://plausible.io/data-policy" },
       { label: "Plausible: EU-hosted analytics", url: "https://plausible.io/eu-hosted-web-analytics" },
       { label: "Plausible docs: revenue tracking", url: "https://plausible.io/docs/ecommerce-revenue-tracking" },
+      { label: "Plausible docs: dashboard FAQ (sampling)", url: "https://plausible.io/docs/dashboard-faq" },
     ],
   },
   fathom: {
@@ -320,11 +328,11 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       en: "EU traffic processed in the EU with the IP removed; anonymised analytics stored on US infrastructure; Canadian company",
       es: "El tráfico de la UE se procesa en la UE sin la IP; la analítica anonimizada se guarda en infraestructura de EE. UU.; empresa canadiense",
     },
-    sampling: { en: "Not stated explicitly", es: "No lo indica de forma explícita" },
+    sampling: { en: "Exact counts, no approximate counting", es: "Recuento exacto, sin métodos aproximados" },
     retention: { en: "Unlimited while a customer", es: "Ilimitada mientras seas cliente" },
     attribution: {
-      en: "Event revenue and UTM campaigns on every plan, attributed within the visit",
-      es: "Ingresos por evento y campañas UTM en todos los planes, atribuidos dentro de la visita",
+      en: "Event revenue and UTM campaigns on every plan, attributed to the visit's first referrer or UTM (session-level first touch)",
+      es: "Ingresos por evento y campañas UTM en todos los planes, atribuidos al primer referrer o UTM de la visita (primer contacto de la sesión)",
     },
     export: { en: "CSV and API; no warehouse export found", es: "CSV y API; sin exportación a almacén de datos" },
     price: {
@@ -354,18 +362,18 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       es: "Solo UE, infraestructura principal en los Países Bajos; empresa neerlandesa",
     },
     sampling: { en: "No sampling", es: "Sin muestreo" },
-    retention: { en: "3 years on the Simple plan; 30 days on the free plan", es: "3 años en el plan Simple; 30 días en el gratuito" },
+    retention: { en: "Longer history on paid plans; 30 days on the free plan", es: "Más historial en los planes de pago; 30 días en el gratuito" },
     attribution: {
-      en: "Goals, events and UTM filters; no revenue tracking found",
-      es: "Objetivos, eventos y filtros UTM; sin seguimiento de ingresos",
+      en: "Goals, events and UTM filters; no revenue reports (order value can be sent as event metadata)",
+      es: "Objetivos, eventos y filtros UTM; sin informes de ingresos (el importe del pedido puede enviarse como metadato de evento)",
     },
     export: {
-      en: "Stats API on Simple; Export API on Enterprise; warehouse loads through the third-party tool CloudQuery",
-      es: "Stats API en Simple; Export API en Enterprise; carga a almacén con la herramienta de terceros CloudQuery",
+      en: "Stats and Export APIs depending on plan; warehouse loads through the third-party tool CloudQuery",
+      es: "Stats API y Export API según el plan; carga a almacén con la herramienta de terceros CloudQuery",
     },
     price: {
-      en: "Free plan for hobby sites; Simple from €20/mo (100,000 pageviews); Enterprise custom",
-      es: "Plan gratuito para webs personales; Simple desde 20 €/mes (100.000 páginas vistas); Enterprise a medida",
+      en: "Free plan for hobby sites; Self-serve from €20/mo (100,000 pageviews); Enterprise custom",
+      es: "Plan gratuito para webs personales; Self-serve desde 20 €/mes (100.000 páginas vistas); Enterprise a medida",
     },
     scope: {
       en: "Analytics only; no tag or consent manager",
@@ -375,6 +383,7 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       { label: "simpleanalytics.com/pricing", url: "https://www.simpleanalytics.com/pricing" },
       { label: "Simple Analytics docs: unique visits", url: "https://docs.simpleanalytics.com/explained/unique-visits" },
       { label: "Simple Analytics: analytics without consent", url: "https://www.simpleanalytics.com/analytics-without-consent" },
+      { label: "Simple Analytics blog: tracking eCommerce metrics", url: "https://www.simpleanalytics.com/blog/track-e-commerce-metrics" },
     ],
   },
   "google-analytics-4": {
@@ -386,14 +395,14 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       es: "Cookies (_ga, 2 años). Consent Mode básico bloquea las etiquetas hasta el consentimiento; el avanzado envía pings sin cookies con los que Google modela el hueco",
     },
     location: {
-      en: "EU users collected on EU servers without storing the IP; storage in Google's global data centres, no EU-only option",
-      es: "Los usuarios de la UE se recogen en servidores de la UE sin guardar la IP; almacenamiento en los centros de datos globales de Google, sin opción solo UE",
+      en: "EU users collected on EU servers without storing the IP; storage in Google's geographically distributed data centres; no EU-only storage option offered",
+      es: "Los usuarios de la UE se recogen en servidores de la UE sin guardar la IP; almacenamiento en los centros de datos distribuidos de Google; no ofrece almacenamiento solo en la UE",
     },
     sampling: {
       en: "Explorations are sampled above 10M events per query; unsampled explorations only on 360",
       es: "Las exploraciones se muestrean por encima de 10M de eventos por consulta; sin muestreo solo en 360",
     },
-    retention: { en: "User-level data 2 or 14 months (up to 50 on 360)", es: "Datos de usuario 2 o 14 meses (hasta 50 en 360)" },
+    retention: { en: "User-level data 2 or 14 months; event data up to 50 months on 360", es: "Datos de usuario 2 o 14 meses; datos de eventos hasta 50 meses en 360" },
     attribution: {
       en: "Data-driven, paid and organic last click, Google paid last click",
       es: "Basada en datos, último clic de pago y orgánico, último clic de Google",
@@ -411,6 +420,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       { label: "Analytics Help: BigQuery export limits", url: "https://support.google.com/analytics/answer/9358801" },
       { label: "Analytics Help: attribution models", url: "https://support.google.com/analytics/answer/10596866" },
       { label: "Google Tag Manager", url: "https://marketingplatform.google.com/about/tag-manager/" },
+      { label: "Analytics Help: data centres", url: "https://support.google.com/analytics/answer/6004245" },
+      { label: "Analytics Help: exploration sampling", url: "https://support.google.com/analytics/answer/13331292" },
     ],
   },
 };

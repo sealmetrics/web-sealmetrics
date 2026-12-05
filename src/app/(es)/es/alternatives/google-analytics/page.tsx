@@ -78,7 +78,7 @@ const FAQ = [
   {
     question: "¿Qué alternativas a Google Analytics guardan los datos en la UE?",
     answer:
-      "A 5 de diciembre de 2026: Sealmetrics (Dublín), Piwik PRO Business (Suecia), Matomo Cloud (Fráncfort) o Matomo autoalojado, etracker (Hamburgo), Plausible (Alemania y Finlandia), Simple Analytics (Países Bajos) y Piano Analytics (UE por defecto). Adobe Analytics procesa en EE. UU., Londres o Singapur; Fathom procesa el tráfico europeo en la UE pero guarda los datos anonimizados en EE. UU.; GA4 no ofrece almacenamiento solo en la UE.",
+      "A 5 de diciembre de 2026: Sealmetrics (Dublín), Piwik PRO Business (Suecia), Matomo Cloud (Fráncfort) o Matomo autoalojado, etracker (Hamburgo), Plausible (Alemania), Simple Analytics (Países Bajos) y Piano Analytics (UE por defecto). Adobe Analytics procesa en EE. UU., Londres o Singapur; Fathom procesa el tráfico europeo en la UE pero guarda los datos anonimizados en EE. UU.; GA4 no ofrece almacenamiento solo en la UE.",
   },
   {
     question: "¿Cuáles son los principales competidores de Google Analytics?",
@@ -93,12 +93,12 @@ const FAQ = [
   {
     question: "¿Qué alternativa atribuye los ingresos de eCommerce a cada canal?",
     answer:
-      "Sealmetrics atribuye los ingresos a canal, campaña y creatividad con último clic por sesión, incluidas las visitas de quien rechaza el banner. Piwik PRO, Adobe, Piano y Matomo ofrecen varios modelos de atribución cuando se permiten cookies. Plausible atribuye ingresos a fuente y campaña en su plan Business y Fathom dentro de la visita; Simple Analytics no mide ingresos.",
+      "Sealmetrics atribuye los ingresos a canal, campaña y creatividad con último clic por sesión, incluidas las visitas de quien rechaza el banner. Piwik PRO, Adobe, Piano y Matomo ofrecen varios modelos de atribución cuando se permiten cookies. Plausible atribuye ingresos a fuente y campaña en su plan Business y Fathom a la primera fuente de la visita; Simple Analytics no tiene informes de ingresos, aunque el importe del pedido puede enviarse como metadato de evento.",
   },
   {
     question: "¿Cuánto cuestan las alternativas a Google Analytics?",
     answer:
-      "Precios comprobados el 5 de diciembre de 2026 en la web de cada fabricante: Plausible desde 9 € al mes, Fathom desde 15 $, Simple Analytics desde 20 €, etracker desde 10,80 € más IVA, Matomo Cloud desde 22 €, Piwik PRO Business desde 36 € y Enterprise desde 366 € en anual, y Sealmetrics gratis el primer millón de eventos y desde 499 € al mes en Growth con facturación anual. Adobe Analytics, Piano Analytics y Analytics 360 son solo bajo presupuesto.",
+      "Precios comprobados el 5 de diciembre de 2026 en la web de cada fabricante: Plausible desde 9 € al mes, Fathom desde 15 $, Simple Analytics desde 20 €, etracker desde 10,80 € más IVA, Matomo Cloud desde 22 €, Piwik PRO Business desde 36 € y Enterprise desde 366 € en anual, y Sealmetrics gratis el primer millón de eventos y desde 499 € al mes en Growth con facturación anual. Adobe Analytics, Piano Analytics y Analytics 360 no publican precio.",
   },
   {
     question: "¿Cuándo conviene quedarse en GA4?",
@@ -403,9 +403,9 @@ export default function Page() {
               }
               watchOut={
                 <>
-                  Solo bajo presupuesto. El modo exento exige un anexo al DPA y oculta el ID
+                  Sin precio publicado. El modo exento exige un anexo al DPA y oculta el ID
                   de visitante, y la propia Piano indica que en general el banner sigue
-                  siendo necesario. El eCommerce es un módulo que se activa bajo petición.
+                  siendo necesario.
                 </>
               }
             >
@@ -494,7 +494,8 @@ export default function Page() {
               bestFor={<>Equipos que quieren contar tráfico sin cookies, solo en la UE y con la mínima huella de datos.</>}
               watchOut={
                 <>
-                  En su web no consta medición de ingresos ni atribución entre visitas. El
+                  No tiene informes de ingresos (el importe del pedido solo puede enviarse como
+                  metadato de evento) ni atribución entre visitas. El
                   plan gratuito guarda 30 días de historial.
                 </>
               }

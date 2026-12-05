@@ -89,7 +89,7 @@ const FAQ = [
   {
     question: "Which Google Analytics alternatives keep data in the EU?",
     answer:
-      "As of 5 December 2026: Sealmetrics (Dublin), Piwik PRO Business (Sweden), Matomo Cloud (Frankfurt) or self-hosted Matomo, etracker (Hamburg), Plausible (Germany and Finland), Simple Analytics (the Netherlands) and Piano Analytics (EU by default). Adobe Analytics processes in the US, London or Singapore; Fathom processes EU traffic in the EU but stores the anonymised data in the US; GA4 has no EU-only storage option.",
+      "As of 5 December 2026: Sealmetrics (Dublin), Piwik PRO Business (Sweden), Matomo Cloud (Frankfurt) or self-hosted Matomo, etracker (Hamburg), Plausible (Germany), Simple Analytics (the Netherlands) and Piano Analytics (EU by default). Adobe Analytics processes in the US, London or Singapore; Fathom processes EU traffic in the EU but stores the anonymised data in the US; GA4 has no EU-only storage option.",
   },
   {
     question: "What are Google Analytics' main competitors?",
@@ -104,12 +104,12 @@ const FAQ = [
   {
     question: "Which alternative attributes eCommerce revenue to channels?",
     answer:
-      "Sealmetrics attributes revenue to channel, campaign and creative on last click per session, including visits from people who reject the banner. Piwik PRO, Adobe, Piano and Matomo offer several attribution models when cookies are allowed. Plausible attributes revenue to source and campaign on its Business plan and Fathom within the visit; Simple Analytics does not track revenue.",
+      "Sealmetrics attributes revenue to channel, campaign and creative on last click per session, including visits from people who reject the banner. Piwik PRO, Adobe, Piano and Matomo offer several attribution models when cookies are allowed. Plausible attributes revenue to source and campaign on its Business plan and Fathom to the visit's first source; Simple Analytics has no revenue reports, though order value can be sent as event metadata.",
   },
   {
     question: "How much do Google Analytics alternatives cost?",
     answer:
-      "Prices checked on 5 December 2026 on each vendor's site: Plausible from €9 a month, Fathom from $15, Simple Analytics from €20, etracker from €10.80 plus VAT, Matomo Cloud from €22, Piwik PRO Business from €36 and Enterprise from €366 billed annually, Sealmetrics free for the first million events and from €499 a month on Growth billed annually. Adobe Analytics, Piano Analytics and Analytics 360 are quote only.",
+      "Prices checked on 5 December 2026 on each vendor's site: Plausible from €9 a month, Fathom from $15, Simple Analytics from €20, etracker from €10.80 plus VAT, Matomo Cloud from €22, Piwik PRO Business from €36 and Enterprise from €366 billed annually, Sealmetrics free for the first million events and from €499 a month on Growth billed annually. Adobe Analytics, Piano Analytics and Analytics 360 publish no price.",
   },
   {
     question: "When should I stay on GA4?",
@@ -413,9 +413,8 @@ export default function Page() {
               }
               watchOut={
                 <>
-                  Quote only. The exempt mode needs a DPA appendix and hides the visitor ID,
-                  and Piano itself says a banner is generally still necessary. eCommerce
-                  reporting is a module enabled on request.
+                  No published price. The exempt mode needs a DPA appendix and hides the
+                  visitor ID, and Piano itself says a banner is generally still necessary.
                 </>
               }
             >
@@ -501,7 +500,8 @@ export default function Page() {
               bestFor={<>Teams that want EU-only, cookieless traffic counts with the lightest data footprint.</>}
               watchOut={
                 <>
-                  No revenue tracking found on its site and no attribution across visits.
+                  No revenue reports (order value can only be sent as event metadata) and no
+                  attribution across visits.
                   The free plan keeps 30 days of history.
                 </>
               }

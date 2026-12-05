@@ -25,7 +25,7 @@ import { V5Page, Button, Actions } from "@/components/v5";
  * existed. /vs/piwik-pro stays the head-to-head; this page is the list.
  *
  * Piwik PRO facts read on piwik.pro and help.piwik.pro on 5 Dec 2026 (the
- * privacy-modes article was last modified 19 Oct 2026). Other tools: see
+ * privacy-modes article carries dateModified 2026-10-19 in its metadata). Other tools: see
  * src/lib/content/analytics-alternatives.ts. No Piwik PRO data-loss
  * percentage: no side-by-side measurement has been run.
  */
@@ -88,7 +88,7 @@ const FAQ = [
   {
     question: "What does Piwik PRO lose when visitors don't consent?",
     answer:
-      "According to Piwik PRO's help centre (article last modified 19 October 2026, read on 5 December 2026), anonymous data from visitors who decline keeps location only at country and continent level and loses new versus returning visitors. With only the 30-minute session hash, channel attribution is last click. With visitor cookies and the session hash both off, each event becomes a new session and channel attribution is not available.",
+      "According to Piwik PRO's help centre (read on 5 December 2026), anonymous data from visitors who decline keeps location only at country and continent level and loses new versus returning visitors. With only the 30-minute session hash, channel attribution is last click. With visitor cookies and the session hash both off, each event becomes a new session and channel attribution is not available.",
   },
   {
     question: "Is Matomo a good alternative to Piwik PRO?",
@@ -98,12 +98,12 @@ const FAQ = [
   {
     question: "Which Piwik PRO alternatives host data only in the EU?",
     answer:
-      "As of 5 December 2026: Sealmetrics (Dublin), Matomo Cloud (Frankfurt) or self-hosted Matomo, Plausible (Germany and Finland), Simple Analytics (the Netherlands) and Piano Analytics (EU by default, with US or APAC options). Adobe Analytics processes in the US, London or Singapore, and GA4 has no EU-only storage. Piwik PRO Business itself is hosted in Sweden.",
+      "As of 5 December 2026: Sealmetrics (Dublin), Matomo Cloud (Frankfurt) or self-hosted Matomo, Plausible (Germany), Simple Analytics (the Netherlands) and Piano Analytics (EU by default, with US or APAC options). Adobe Analytics processes in the US, London or Singapore, and GA4 offers no EU-only storage option. Piwik PRO Business itself is hosted in Sweden.",
   },
   {
     question: "How does Piwik PRO pricing compare with its alternatives?",
     answer:
-      "Prices checked on 5 December 2026 on each vendor's site: Piwik PRO Business from €36 a month for 2M actions and Enterprise from €366 a month billed annually; Matomo Cloud from €22; Plausible from €9; Simple Analytics from €20; Sealmetrics free for the first million events and from €499 a month on Growth billed annually; GA4 free. Adobe Analytics, Piano Analytics and Analytics 360 are quote only.",
+      "Prices checked on 5 December 2026 on each vendor's site: Piwik PRO Business from €36 a month for up to 2M actions and Enterprise from €366 a month billed annually; Matomo Cloud from €22; Plausible from €9; Simple Analytics from €20; Sealmetrics free for the first million events and from €499 a month on Growth billed annually; GA4 free. Adobe Analytics, Piano Analytics and Analytics 360 publish no price.",
   },
   {
     question: "Can I keep Piwik PRO's tag manager or consent manager and use another tool for analytics?",
@@ -244,9 +244,9 @@ export default function Page() {
             </p>
             <ul className={dashList}>
               <li>
-                <strong>Price at renewal.</strong> Business starts at €36 a month for 2M
-                actions; Enterprise starts at €366 a month billed annually, in tiers by
-                volume. At renewal, teams weigh that against what they actually use.
+                <strong>Price at renewal.</strong> Business starts at €36 a month for up to
+                2M actions; Enterprise starts at €366 a month billed annually, in three
+                tiers. At renewal, teams weigh that against what they actually use.
               </li>
               <li>
                 <strong>Suite scope.</strong> Every plan bundles analytics, Tag Manager,
@@ -256,8 +256,8 @@ export default function Page() {
               </li>
               <li>
                 <strong>The visitors who do not consent.</strong> Piwik PRO sets visitor
-                cookies by default, so it needs consent. Its help centre (article last
-                modified on 19 October 2026) documents what the privacy modes keep:
+                cookies by default, so it needs consent. Its help centre (read on 5
+                December 2026) documents what the privacy modes keep:
                 anonymous data from visitors who decline has country-level location and no
                 new versus returning visitors; with only the 30-minute session hash, channel
                 attribution is last click; and with visitor cookies and the session hash
@@ -436,7 +436,7 @@ export default function Page() {
               giveUp={
                 <>
                   Almost all of the suite: no tag or consent manager, no visitor-level
-                  data, no new versus returning, and no native BigQuery export. Revenue
+                  data, no linking of visits across days, and no native BigQuery export. Revenue
                   attribution is on its Business plan.
                 </>
               }
@@ -448,7 +448,8 @@ export default function Page() {
               bestFor={<>Teams that want EU-only, cookieless traffic counts and nothing more.</>}
               giveUp={
                 <>
-                  Revenue tracking (none found on its site), attribution across visits,
+                  Revenue reports (order value can only be sent as event metadata), attribution
+                  across visits,
                   and the suite modules.
                 </>
               }
