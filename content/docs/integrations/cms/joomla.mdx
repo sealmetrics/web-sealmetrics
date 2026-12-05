@@ -1,6 +1,6 @@
 ---
 title: Joomla
-description: "Sealmetrics plugin for Joomla 4.x and 5.x: cookieless form, search and 404 tracking, with no consent banner for its own analytics (self-assessed)."
+description: "Sealmetrics plugin for Joomla 4.x and 5.x: cookieless form, search and 404 tracking, with nothing stored on the device."
 heading: "Joomla Integration"
 ---
 
@@ -161,8 +161,9 @@ $currency = 'EUR';
 - No cookies used
 - No data that identifies anyone stored; reports are aggregated
 - No order IDs or user IDs stored
-- Designed for GDPR and ePrivacy (self-assessed, see [Compliance](/docs/compliance/))
-- No consent banner for Sealmetrics' own analytics (self-assessed; Germany: open question — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/))
+- Designed with the GDPR and ePrivacy in mind (self-assessed, not certified; see [Compliance](/docs/compliance/))
+- No persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt
+- Whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/)
 
 ## Related documentation
 

@@ -3,7 +3,7 @@ title: First Steps with Sealmetrics
 description: Get started with Sealmetrics in 5 to 30 minutes, depending on your platform — from account setup and tracking installation to your first privacy-first analytics insights.
 ---
 
-You can get **Sealmetrics** running in under five minutes: create an account, add your site, install a single tracking script in your page `<head>`, and verify data collection. From there you instrument conversion tracking and explore your reports — all without cookies or a consent banner.
+You can get **Sealmetrics** running in under five minutes: create an account, add your site, install a single tracking script in your page `<head>`, and verify data collection. From there you instrument conversion tracking and explore your reports — all without cookies or anything stored on the device.
 
 :::tip[Prefer to delegate it?]
 
@@ -218,9 +218,9 @@ A chart lets you toggle between Entrances, Pageviews, and Conversions over time.
 - **Team Training:** Educate your marketing and analytics teams  
 
 ### Privacy Compliance
-- **No Consent Required (self-assessed):** cookieless; in Germany an open question — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/)  
+- **Consent:** whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/)  
 - **Data Protection:** Aggregated reports; daily-rotating session identifier that cannot be reconstructed  
-- **Legal Compliance:** designed to meet GDPR, CCPA and PECR (self-assessed, not certified)  
+- **GDPR:** designed to comply with the GDPR (self-assessed, not certified)  
 - **Transparency:** Communicate privacy-first analytics to users  
 
 ### Performance Optimization
@@ -233,7 +233,7 @@ A chart lets you toggle between Entrances, Pageviews, and Conversions over time.
 
 - Setup takes 5 to 30 minutes depending on your platform: sign up, create an organization and site, add one script tag (`https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID`) to the `<head>`, then check the **Last hit** timestamp on the Overview report.
 - Conversions are instrumented in code, not the dashboard: `sealmetrics.conv('purchase', 99.99)` for goals and `sealmetrics.micro('add_to_cart')` for funnel steps.
-- No cookies and no consent banner for its own analytics (self-assessed); Entrances are reported instead of unique visitors because identifying individuals is not done.
+- No cookies and nothing stored on the device; Entrances are reported instead of unique visitors because identifying individuals is not done.
 
 :::
 

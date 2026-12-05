@@ -54,7 +54,7 @@ export const agenciesEn: ProblemLandingContent = {
   eyebrow: "Audience · Marketing agencies",
   h1: <>You run the campaigns.<br />You write the report.<br /><em>Who checks it?</em></>,
   heroBody:
-    "Your results come from the platforms you run and the client's GA4, and the client knows both have a stake in the answer. Sealmetrics gives agency and client one measured layer, without consent loss and checked against the client's orders. The client owns the organization; your team works inside it with one login across every client.",
+    "Your results come from the platforms you run and the client's GA4, and the client knows both have a stake in the answer. Sealmetrics gives agency and client one measured layer, cookieless and checked against the client's orders. The client owns the organization; your team works inside it with one login across every client.",
   heroPrimary: { label: "See the client setup", href: "#method" },
   heroSecondary: { label: "Read the Palladium case", href: "/case-studies/palladium-hotel-group/" },
   heroMicro: "One organization per client · one login across clients · last click per session · EU-hosted in Dublin",
@@ -105,7 +105,7 @@ export const agenciesEn: ProblemLandingContent = {
     rows: [
       ["Meta Ads Manager", "Conversions Meta credits to its own ads", "Its own attribution window; view-through and modelled conversions, depending on settings", "Revenue measured on the client's site, by campaign"],
       ["Google Ads", "Conversions Google credits to its own ads", "Can claim the same sale Meta claims; modelled conversions where consent is missing", "The same measured revenue, same UTMs, same days"],
-      ["Client GA4", "Sessions from visitors who accepted the banner", "Consent loss is uneven: paid traffic loses more than direct, so the agency's channels look smaller", "A count that does not wait for the banner"],
+      ["Client GA4", "Sessions from visitors who accepted the banner", "Consent loss is uneven: paid traffic loses more than direct, so the agency's channels look smaller", "A cookieless count from the client's own site"],
       ["Agency dashboard", "Whatever the platform connectors return", "Built by the party being evaluated", "A dataset the client owns and can query"],
       ["Client order system or CRM", "Orders that were placed", "Accurate total, no dependable channel", "The reconciliation point for everything above"],
     ],
@@ -130,7 +130,7 @@ export const agenciesEn: ProblemLandingContent = {
     body: "When the client does not trust the source, three things happen to the agency, and none of them is about performance.",
     items: [
       ["01", "Quarterly reviews spent defending numbers", "The meeting that should decide next quarter's plan opens with a reconciliation. Brand, finance and the agency arrive with different figures, and the one with the least stake wins by default."],
-      ["02", "Paid work credited below what it delivered", "At Incapto, GA4 showed paid campaigns as 50% of traffic; measured without consent loss they were 62%. An agency judged on the consent-based figure is judged on twelve points less than it drove."],
+      ["02", "Paid work credited below what it delivered", "At Incapto, GA4 showed paid campaigns as 50% of traffic; in Sealmetrics they were 62%. An agency judged on the consent-based figure is judged on twelve points less than it drove."],
       ["03", "No fair comparison between partners", "Clients that run several agencies or partners cannot compare them when each reports its own platform. Palladium Hotel Group rebuilt its Display model on a neutral base before rebalancing partners, placements and audiences."],
     ],
   },
@@ -165,7 +165,7 @@ export const agenciesEn: ProblemLandingContent = {
     title: <>One dataset,<br /><em>four desks.</em></>,
     body: "Agency teams keep their platform tools. What changes is the figure the client report and the budget recommendation stand on.",
     items: [
-      { role: "Account lead", need: "Walk into the quarterly review with a number the client does not dispute.", how: "Channel revenue measured without consent loss and reconciled with the client's orders before it reaches the deck.", link: { label: "Single source of truth", href: "/use-cases/single-source-of-truth/" } },
+      { role: "Account lead", need: "Walk into the quarterly review with a number the client does not dispute.", how: "Channel revenue measured without cookies and reconciled with the client's orders before it reaches the deck.", link: { label: "Single source of truth", href: "/use-cases/single-source-of-truth/" } },
       { role: "Paid media specialist", need: "Show what each campaign sold, outside the platform's own report.", how: "Revenue by campaign and creative from the UTMs of the landing page, joined with the platform's spend.", link: { label: "Google Ads tracking", href: "/integrations/google-ads/" } },
       { role: "Data and BI", need: "Build client dashboards on data the client can audit.", how: "The BigQuery connector, included on every plan, feeds Data Studio or any BI tool from a star schema in the client's project.", link: { label: "BigQuery connector", href: "/integrations/bigquery/" } },
       { role: "Client CMO", need: "Judge the agency on a figure neither side produced.", how: "The client owns the organization and billing, sees the same dataset and controls who has access.", link: { label: "Analytics for CMOs", href: "/for/cmo/" } },
@@ -241,7 +241,7 @@ export const agenciesEs: ProblemLandingContent = {
   eyebrow: "Perfil · Agencias de marketing",
   h1: <>Tú llevas las campañas.<br />Tú haces el informe.<br /><em>¿Quién lo verifica?</em></>,
   heroBody:
-    "Tus resultados salen de las plataformas que gestionas y del GA4 del cliente, y el cliente sabe que ambos tienen interés en la respuesta. Sealmetrics da a agencia y cliente una misma capa medida, sin pérdida por consentimiento y contrastada con los pedidos del cliente. El cliente es dueño de la organización; tu equipo trabaja dentro con un solo acceso para todos los clientes.",
+    "Tus resultados salen de las plataformas que gestionas y del GA4 del cliente, y el cliente sabe que ambos tienen interés en la respuesta. Sealmetrics da a agencia y cliente una misma capa medida, sin cookies y contrastada con los pedidos del cliente. El cliente es dueño de la organización; tu equipo trabaja dentro con un solo acceso para todos los clientes.",
   heroPrimary: { label: "Ver cómo se configura un cliente", href: "#method" },
   heroSecondary: { label: "Leer el caso Palladium", href: "/es/case-studies/palladium-hotel-group/" },
   heroMicro: "Una organización por cliente · un acceso para todos · último clic por sesión · alojado en Dublín",
@@ -293,7 +293,7 @@ export const agenciesEs: ProblemLandingContent = {
     rows: [
       ["Meta Ads Manager", "Las conversiones que Meta atribuye a sus anuncios", "Su propia ventana de atribución; conversiones view-through y modeladas según la configuración", "Ingresos medidos en la web del cliente, por campaña"],
       ["Google Ads", "Las conversiones que Google atribuye a sus anuncios", "Puede reclamar la misma venta que Meta; conversiones modeladas donde falta el consentimiento", "Los mismos ingresos medidos, mismas UTM, mismos días"],
-      ["GA4 del cliente", "Sesiones de quien aceptó el banner", "La pérdida por consentimiento es desigual: el tráfico de pago pierde más que el directo y los canales de la agencia parecen más pequeños", "Un recuento que no espera al banner"],
+      ["GA4 del cliente", "Sesiones de quien aceptó el banner", "La pérdida por consentimiento es desigual: el tráfico de pago pierde más que el directo y los canales de la agencia parecen más pequeños", "Un recuento sin cookies en la propia web del cliente"],
       ["Panel de la agencia", "Lo que devuelven los conectores de las plataformas", "Lo ha construido la parte evaluada", "Un conjunto de datos que el cliente posee y puede consultar"],
       ["Sistema de pedidos o CRM del cliente", "Los pedidos que se hicieron", "Total exacto, sin un canal fiable detrás", "El punto de conciliación de todo lo anterior"],
     ],
@@ -319,7 +319,7 @@ export const agenciesEs: ProblemLandingContent = {
     body: "Cuando el cliente no se fía de la fuente, a la agencia le pasan tres cosas, y ninguna tiene que ver con sus resultados.",
     items: [
       ["01", "Revisiones trimestrales defendiendo cifras", "La reunión que debía decidir el plan del trimestre empieza con una conciliación. Marca, finanzas y agencia llegan con cifras distintas, y gana por defecto la de quien menos interés tiene."],
-      ["02", "Trabajo de pago infravalorado", "En Incapto, GA4 mostraba las campañas de pago como el 50% del tráfico; medidas sin pérdida por consentimiento eran el 62%. Una agencia evaluada con la cifra de GA4 se evalúa con doce puntos menos de los que generó."],
+      ["02", "Trabajo de pago infravalorado", "En Incapto, GA4 mostraba las campañas de pago como el 50% del tráfico; en Sealmetrics eran el 62%. Una agencia evaluada con la cifra de GA4 se evalúa con doce puntos menos de los que generó."],
       ["03", "Sin comparación justa entre partners", "Un cliente que trabaja con varias agencias o partners no puede compararlos si cada uno reporta desde su plataforma. Palladium Hotel Group rehízo su modelo de Display sobre una base neutral antes de reequilibrar partners, soportes y audiencias."],
     ],
   },
@@ -354,7 +354,7 @@ export const agenciesEs: ProblemLandingContent = {
     title: <>Unos mismos datos,<br /><em>cuatro mesas.</em></>,
     body: "Los equipos de la agencia conservan sus herramientas de plataforma. Lo que cambia es la cifra sobre la que se apoyan el informe y la recomendación de presupuesto.",
     items: [
-      { role: "Responsable de cuenta", need: "Llegar a la revisión trimestral con una cifra que el cliente no discuta.", how: "Ingresos por canal medidos sin pérdida por consentimiento y conciliados con los pedidos del cliente antes de llegar a la presentación.", link: { label: "Fuente única de verdad", href: "/es/use-cases/single-source-of-truth/" } },
+      { role: "Responsable de cuenta", need: "Llegar a la revisión trimestral con una cifra que el cliente no discuta.", how: "Ingresos por canal medidos sin cookies y conciliados con los pedidos del cliente antes de llegar a la presentación.", link: { label: "Fuente única de verdad", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "Especialista en paid media", need: "Enseñar lo que vendió cada campaña fuera del informe de la plataforma.", how: "Ingresos por campaña y creatividad a partir de las UTM de la página de llegada, cruzados con la inversión de la plataforma.", link: { label: "Seguimiento de Google Ads", href: "/es/integrations/google-ads/" } },
       { role: "Datos y BI", need: "Construir paneles de cliente sobre datos que el cliente puede auditar.", how: "El conector de BigQuery, incluido en todos los planes, alimenta Data Studio o cualquier herramienta de BI con un esquema en estrella en el proyecto del cliente.", link: { label: "Conector de BigQuery", href: "/es/integrations/bigquery/" } },
       { role: "CMO del cliente", need: "Evaluar a la agencia con una cifra que no ha producido ninguna de las partes.", how: "El cliente es dueño de la organización y de la facturación, ve los mismos datos y decide quién tiene acceso.", link: { label: "Analítica para CMOs", href: "/es/for/cmo/" } },

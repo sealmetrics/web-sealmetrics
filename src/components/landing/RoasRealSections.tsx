@@ -26,7 +26,7 @@ export function Hero() {
     <section className="bg-paper-white pt-14 md:pt-20 pb-20">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
         <p className="font-mono text-[11.5px] uppercase tracking-[0.16em] text-ink-soft">
-          Analítica privacy by design · Sin cookies ni identificadores persistentes · Diseñada para el RGPD desde la arquitectura
+          Analítica privacy by design · Sin cookies ni identificadores persistentes · Diseñada pensando en el RGPD (autoevaluada, no certificada)
         </p>
 
         <h1 className="h-display mt-5 max-w-[16ch]">
@@ -133,7 +133,7 @@ export function RoasMath() {
             <span className="text-[17px] leading-[1.3] text-ink">
               Tu ROAS real
               <small className="block mt-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
-                Ventas sin pérdida por consentimiento
+                Ventas medidas sin cookies
               </small>
             </span>
             <RevealBar pct={100} tone="us" delay={170} />
@@ -150,8 +150,8 @@ export function RoasMath() {
               El presupuesto que ibas a cortar era tu canal que mejor convierte.
             </p>
             <p className="mt-3 text-[15px] text-dark-text-secondary leading-[1.55] max-w-[60ch]">
-              Contar las conversiones sin pérdida por consentimiento significa que los canales que funcionan dejan de esconderse dentro de
-              «directo» y de tráfico sin consentimiento.
+              Leer la campaña en las UTM de la página de llegada, y no en una cookie, significa que los canales que funcionan dejan de
+              esconderse dentro de «directo».
             </p>
           </div>
         </div>
@@ -220,20 +220,24 @@ export function WhatWeDo() {
         <div>
           <Eyebrow>04 · Qué hacemos distinto</Eyebrow>
           <h2 className="h-section mt-5">
-            No pedimos permiso porque <em>no seguimos a nadie.</em>
+            Medimos campañas porque <em>no seguimos a nadie.</em>
           </h2>
         </div>
         <div>
           <p className="text-ink leading-[1.5] max-w-[58ch]" style={{ fontSize: "clamp(17px,1.6vw,20px)" }}>
             Sealmetrics no reconstruye recorridos. Registra hits agregados, agrupados como mucho dentro de
             una visita con un identificador efímero que rota cada día, sin identificador de usuario, sin cookies,
-            sin perfilado. Las visitas no se pueden enlazar entre días ni entre webs, y eso mantiene la medición
-            dentro de la exención de consentimiento para la medición de audiencia.
+            sin perfilado. Las visitas no se pueden enlazar entre días ni entre webs. Si hace falta consentimiento
+            depende de tu autoridad y de lo que midas; ver{" "}
+            <Link href="/es/gdpr-analytics/" className="underline underline-offset-2">
+              analítica y RGPD
+            </Link>
+            .
           </p>
           <p className="mt-5 text-[16px] leading-[1.6] text-ink-soft">
-            El píxel se dispara antes del banner y mide{" "}
-            <strong className="text-ink font-semibold">tus sesiones, ventas y eventos sin depender del consentimiento</strong>. Dato
-            real: no modelamos ni muestreamos, porque el rechazo del consentimiento no deja huecos que rellenar con estadística.
+            El píxel no usa cookies ni guarda nada en el dispositivo, y mide{" "}
+            <strong className="text-ink font-semibold">tus sesiones, ventas y eventos de forma agregada</strong>. Dato
+            medido: no modelamos ni muestreamos.
           </p>
           <p className="mt-5 text-[16px] leading-[1.6] text-ink-soft">
             El cambio de mentalidad es este: dejas de analizar{" "}
@@ -430,7 +434,7 @@ const TRADE_NO = [
 ];
 
 const TRADE_YES = [
-  "Sesiones, eventos y ventas sin pérdida por consentimiento.",
+  "Sesiones, eventos y ventas medidos sin cookies.",
   "Canal, campaña, medium, keyword, content y referrer sobre ese mismo dato.",
   "Embudo agregado completo: visita → producto visto → carrito → checkout → compra.",
   "Dato a nivel de producto: talla, color, marca, categoría, rango de precio, SKU.",
@@ -536,7 +540,7 @@ const GAUGES: { title: string; rows: GaugeRow[]; note: React.ReactNode }[] = [
 
 const TABLE_ROWS = [
   ["Transporte del hit", "sendBeacon · sobrevive al cierre de página", "Tipo beacon", "Image GET · se cancela al salir"],
-  ["Consentimiento en la UE", "Sin cookies ni identificadores persistentes · el banner depende de tu configuración", "Sí · Consent Mode modela el hueco", "Sí en la mayoría de instalaciones"],
+  ["Consentimiento en la UE", "Sin cookies ni identificadores persistentes · depende de tu autoridad y de lo que midas", "Sí · Consent Mode modela el hueco", "Sí en la mayoría de instalaciones"],
   ["Tráfico medido en paralelo", "Referencia", "25–45% menos (muestra de nuestros clientes)", "25% menos (30 días con doble etiqueta, campo)"],
 ];
 
@@ -552,7 +556,7 @@ const SPECS = [
   {
     h: "Verdad del dato",
     items: [
-      { v: "Sin pérdida por consentimiento", l: "Sin cookies ni identificadores persistentes: no hay nada que el visitante tenga que rechazar." },
+      { v: "Sin cookies", l: "Sin cookies ni identificadores persistentes: no se guarda nada en el dispositivo." },
       { v: "Cero modelado", l: "No modeling. No sampling. No estimaciones. Si está en el informe, pasó." },
       { v: "+25% vs Adobe o GA4", l: "Medido en campo, 30 días de doble etiqueta sobre el mismo sitio." },
     ],
@@ -804,8 +808,8 @@ export function Implementation() {
 /* ---------- 11 · USOS ---------- */
 const USES = [
   {
-    t: "Repartes inversión con el dato completo",
-    d: "Un cliente veía TikTok Ads casi plano en GA4. Con el dato sin huecos de consentimiento aparecieron las ventas reales y un peso en descubrimiento muy superior al reportado. La inversión se movió en consecuencia.",
+    t: "Repartes inversión con dato medido",
+    d: "Un cliente veía TikTok Ads casi plano en GA4. Con Sealmetrics midiendo en paralelo aparecieron ventas y un peso en descubrimiento muy superior al reportado. La inversión se movió en consecuencia.",
   },
   {
     t: "Optimizas campañas por producto",

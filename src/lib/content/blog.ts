@@ -76,7 +76,7 @@ export const blogPosts: BlogPost[] = [
     slug: "last-click-vs-modelled-attribution",
     title: "Last-Click vs Modelled Attribution: What Each One Gets Right",
     description:
-      "Data-driven attribution answers a better question on the paths it can see; last click a narrower one without consent. When to use each, and what to add.",
+      "Data-driven attribution answers a better question on the paths it can see; last click a narrower one without cookies. When to use each, and what to add.",
     date: "2026-09-14",
     category: "Attribution",
     readTime: "10 min",
@@ -130,7 +130,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "demdex-analytics-cookies-guide",
     title: "Demdex Analytics Cookies: Why They Are Being Blocked and How to Fix Data Loss",
-    description: "Understanding demdex analytics cookies: Why third-party cookie blocking is breaking Adobe Analytics and how to measure traffic cookieless, without consent loss.",
+    description: "Understanding demdex analytics cookies: Why third-party cookie blocking is breaking Adobe Analytics and how to measure traffic without cookies.",
     date: "2026-09-04",
     category: "Data Quality",
     readTime: "7 min",
@@ -140,7 +140,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "dpo-rejected-google-analytics-eu-alternatives",
     title: "Our DPO rejected Google Analytics. What analytics can we use without legal risk in the EU?",
-    description: "Is your DPO rejecting Google Analytics? Learn why GA4 is a legal risk in the EU and discover compliant, consentless analytics alternatives for your business.",
+    description: "Is your DPO rejecting Google Analytics? Learn why GA4 is a legal risk in the EU and discover cookieless analytics alternatives for your business.",
     date: "2026-08-30",
     dateModified: "2026-09-21",
     category: "Regulation",
@@ -175,7 +175,7 @@ export const blogPosts: BlogPost[] = [
     slug: "self-service-analytics-for-marketing-teams",
     title: "Self-Service Analytics for Marketing Teams: How Sealmetrics Does It",
     description:
-      "A marketing team gets a correct answer without opening a ticket. Traffic measured without consent loss, 40+ named read-only tools instead of raw SQL, and BYOK or an isolated private AI instance.",
+      "A marketing team gets a correct answer without opening a ticket. Traffic measured without cookies, 40+ named read-only tools instead of raw SQL, and BYOK or an isolated private AI instance.",
     date: "2026-08-06",
     dateModified: "2026-09-21",
     category: "AI & Analytics",
@@ -191,7 +191,7 @@ export const blogPosts: BlogPost[] = [
     slug: "best-web-analytics-tool",
     title: "The Best Web Analytics Tool: 12 Requirements That Decide It",
     description:
-      "Not a vendor list. The 12 technical requirements a web analytics platform must meet — pixel weight, real time, no consent gaps, API, MCP — and how to test each one.",
+      "Not a vendor list. The 12 technical requirements a web analytics platform must meet — pixel weight, real time, cookieless collection, API, MCP — and how to test each one.",
     date: "2026-08-06",
     dateModified: "2026-09-30",
     category: "Comparisons",
@@ -288,7 +288,7 @@ export const blogPosts: BlogPost[] = [
     slug: "cookieless-analytics-for-ecommerce",
     title: "Cookieless Analytics for eCommerce: The 2026 Guide",
     description:
-      "How European eCommerce teams measure revenue, attribution and conversion without cookies or consent banners. Shopify, WooCommerce and Magento reconciliation patterns.",
+      "How European eCommerce teams measure revenue, attribution and conversion without cookies. Shopify, WooCommerce and Magento reconciliation patterns.",
     date: "2026-04-24",
     dateModified: "2026-09-21",
     dateEs: "2026-09-14",
@@ -321,7 +321,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "cookieless-analytics-for-saas",
-    title: "Cookieless Analytics for SaaS: PLG Without Consent Banners",
+    title: "Cookieless Analytics for SaaS: Measuring PLG Funnels",
     description:
       "How European SaaS teams measure trial-to-paid, PQLs and self-serve funnels without cookies. Works alongside Mixpanel/Amplitude, exports to BigQuery.",
     date: "2026-04-24",
@@ -337,9 +337,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "consentless-analytics-for-dtc",
-    title: "Consentless Analytics for DTC: What It Is and Why It Matters in 2026",
+    title: "Cookieless Analytics for DTC: What It Is and Why It Matters in 2026",
     description:
-      "Consentless analytics measures DTC traffic without waiting for the cookie banner. How it works under GDPR and ePrivacy, and what European DTC teams get from it.",
+      "Cookieless analytics measures DTC traffic with nothing stored on the device. How it works under GDPR and ePrivacy, and what European DTC teams get from it.",
     date: "2026-04-24",
     dateModified: "2026-09-14",
     dateEs: "2026-09-14",
@@ -485,7 +485,7 @@ export const blogPosts: BlogPost[] = [
     title:
       "UK Analytics Exemption Is Now Live: Our PECR Self-Assessment",
     description:
-      "The DUAA 2025 exempts certain analytics from consent requirements in the UK. We published our self-assessment showing how Sealmetrics qualifies.",
+      "The DUAA 2025 exempts certain analytics from consent requirements in the UK. We published our self-assessment of Sealmetrics against its conditions.",
     date: "2026-02-17",
     dateModified: "2026-05-28",
     category: "Regulation",
@@ -535,7 +535,7 @@ export const blogPosts: BlogPost[] = [
     slug: "cnil-self-assessment-published",
     title: "We Published Our CNIL Self-Assessment",
     description:
-      "The French CNIL allows certain analytics tools to operate without cookie banners. We documented how Sealmetrics meets all 14 technical criteria.",
+      "The French CNIL allows certain analytics tools to operate without cookie banners. We documented how Sealmetrics answers each of the 14 technical criteria.",
     date: "2026-02-10",
     dateModified: "2026-05-28",
     category: "Regulation",
@@ -547,7 +547,7 @@ export const blogPosts: BlogPost[] = [
     slug: "cookieless-analytics-explained",
     title: "Cookieless Analytics Explained: How to Measure Without Cookies",
     description:
-      "Cookies are disappearing. Learn how cookieless analytics works, why it captures more data, and what it means for GDPR compliance.",
+      "Cookies are disappearing. Learn how cookieless analytics works, what it changes in your data, and what it means for GDPR compliance.",
     date: "2026-02-08",
     dateModified: "2026-09-21",
     category: "Technology",
@@ -644,7 +644,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "gdpr-analytics-without-consent",
     title:
-      "GDPR-Compliant Analytics Without Consent Banners: How It Works",
+      "Analytics and Consent Banners: When the Exemption Applies",
     description:
       "Consent banners are not always required for analytics. Learn the legal basis, technical requirements, and which analytics tools qualify under GDPR and ePrivacy.",
     date: "2026-03-02",
@@ -717,9 +717,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "the-prompt-is-born-clean",
-    title: "The Prompt Is Born Clean: Why Consentless Analytics Makes Private AI Simple",
+    title: "The Prompt Is Born Clean: Why Cookieless Analytics Makes Private AI Simple",
     description:
-      "Most privacy work for AI is damage limitation, because the data was personal to begin with. If your analytics never collects IPs, cookies or visitor identifiers, there is nothing personal to send to the model in the first place.",
+      "Most privacy work for AI is damage limitation, because the data was personal to begin with. If your analytics stores no IPs, sets no cookies and keeps no persistent visitor identifier, there is far less to protect before anything reaches the model.",
     date: "2026-07-24",
     dateModified: "2026-07-28",
     category: "Privacy",
@@ -899,9 +899,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "long-term-analytics-data-retention",
-    title: "Long-Term Analytics: 24-Month Data Retention Without Consent",
+    title: "Long-Term Analytics: 24-Month Data Retention Without Cookies",
     description:
-      "How cookieless analytics keeps 24 months of aggregated reports without depending on consent, and why that stays inside the CNIL's 25-month ceiling.",
+      "How cookieless analytics keeps 24 months of aggregated reports with nothing stored on the device, and why that stays inside the CNIL's 25-month ceiling.",
     date: "2026-03-10",
     dateModified: "2026-12-03",
     category: "Product",
@@ -961,7 +961,7 @@ export const blogPosts: BlogPost[] = [
     slug: "gdpr-compliant-analytics-framework",
     title: "GDPR and Web Analytics: A Framework for 2026",
     description:
-      "What the GDPR and ePrivacy ask of web analytics: legal bases, a checklist, country notes and how to measure without losing visitors to the banner.",
+      "What the GDPR and ePrivacy ask of web analytics: legal bases, a checklist, country notes and where cookieless measurement fits.",
     date: "2025-11-18",
     dateModified: "2026-12-03",
     category: "Regulation",
@@ -985,7 +985,7 @@ export const blogPosts: BlogPost[] = [
     slug: "cookieless-analytics-guide",
     title: "Cookieless Analytics: A Guide for 2026",
     description:
-      "How cookieless analytics works, why it can run without a consent banner for its own analytics, and what to check before choosing a platform.",
+      "How cookieless analytics works, why it stores nothing on the device, and what to check before choosing a platform.",
     date: "2025-11-13",
     dateModified: "2026-12-03",
     category: "Guides",

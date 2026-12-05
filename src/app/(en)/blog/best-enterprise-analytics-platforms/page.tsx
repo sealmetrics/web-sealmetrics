@@ -73,12 +73,12 @@ const platforms = [
     name: "Sealmetrics",
     url: "https://sealmetrics.com",
     pricing: "From \u20ac5,988/yr",
-    euDataCapture: "Not reduced by consent",
+    euDataCapture: "Cookieless (no cookies to accept)",
     strengths:
-      "Cookieless architecture measures traffic without depending on consent banners. EU-only data residency. Zero data sampling at any volume. LENS AI answers analytics questions in plain language, grounded in your complete data. Last-click revenue attribution built on complete data.",
+      "Cookieless architecture: no cookies and nothing stored on the device. Visitor data hosted and processed in the EU. Zero data sampling at any volume. LENS AI answers analytics questions in plain language, grounded in your own numbers. Last-click revenue attribution.",
     limitations:
       "Smaller ecosystem than Google or Adobe. No native Google Ads integration (data export available). Newer platform with a growing feature set. Best suited for EU-focused operations.",
-    bestFor: "EU eCommerce teams that need complete data, GDPR compliance by design, and enterprise analytics without enterprise pricing.",
+    bestFor: "EU eCommerce teams that want cookieless aggregate measurement, a design built with the GDPR in mind, and enterprise analytics without enterprise pricing.",
   },
   {
     name: "Piwik PRO",
@@ -195,8 +195,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
                 Enterprise analytics in 2026 splits into two categories:
                 cookie-dependent platforms (GA4, GA360, Adobe, Piwik PRO,
                 Amplitude, Mixpanel) that do not see visitors who reject consent (in our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies), and
-                cookieless platforms (Sealmetrics) that do not lose traffic to consent
-                rejection.
+                cookieless platforms (Sealmetrics) that do not rely on cookies.
               </li>
               <li>
                 GA360 and Adobe Analytics remain the incumbents for organizations
@@ -491,7 +490,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
             </p>
 
           <CommercialModule
-            hook="Shortlisting enterprise platforms? See complete-data analytics at \u20ac499/mo next to the six-figure incumbents — live, on your traffic."
+            hook="Shortlisting enterprise platforms? See cookieless analytics at \u20ac499/mo next to the six-figure incumbents — live, on your traffic."
           />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -514,17 +513,27 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               >
                 cookieless analytics
               </Link>{" "}
-              to measure traffic without depending on consent. No cookies are set. No data that identifies anyone
-              is collected. In our self-assessment its own analytics needs no consent banner: it meets the CNIL and AEPD criteria for consent-exempt audience measurement (in Germany, our reading, not settled).
+              to measure traffic. No cookies are set, nothing is stored on the
+              device, and there is no persistent identifier: the session
+              identifier is re-keyed daily and cannot be rebuilt. Whether
+              consent is required depends on your authority and on what you
+              measure; see{" "}
+              <Link
+                href="/gdpr-analytics"
+                className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+              >
+                GDPR analytics
+              </Link>
+              .
             </p>
 
             <p>
-              For EU eCommerce companies prioritizing data completeness,
+              For EU eCommerce companies prioritizing measured data,
               Sealmetrics offers enterprise-grade capabilities at a fraction of
               legacy enterprise pricing. LENS AI answers analytics questions in
               plain language, grounded in your own numbers. Last-click revenue attribution is built on
-              complete data — not estimates from a consented fraction. Data is processed and
-              stored exclusively in the EU.
+              measured hits, not modelled estimates. Visitor data is hosted and
+              processed in the EU.
             </p>
 
             <p>
@@ -532,15 +541,16 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               ecosystem and no native Google Ads integration (though data export
               is available). For teams whose primary analytics need is accurate
               measurement of EU web traffic and eCommerce performance, that
-              trade-off favors completeness.
+              trade-off favors measured data.
             </p>
 
             <p>
               <strong className="font-semibold text-text-primary">
                 Choose Sealmetrics if:
               </strong>{" "}
-              You operate in the EU, need no consent-driven data loss, want GDPR
-              compliance built into the architecture, and prefer enterprise
+              You operate in the EU, want cookieless measurement with visitor
+              data hosted in the EU and a design built with the GDPR in mind,
+              and prefer enterprise
               analytics at a fraction of GA360 or Adobe pricing.
             </p>
 
@@ -767,12 +777,12 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               consultants, ongoing maintenance, and the implicit cost of
               decisions made on incomplete data. A six-figure platform that only
               sees consenting EU visitors may cost more per accurate data point than a
-              {"€"}6K platform that does not lose traffic to consent rejection.
+              {"€"}6K cookieless platform.
             </p>
           </div>
 
           <CommercialModule
-            hook="Six-figure contracts buy estimates. See what complete data looks like on your own traffic before renewing one."
+            hook="Six-figure contracts buy estimates. See what cookieless data looks like on your own traffic before renewing one."
           />
 
           {/* Related */}

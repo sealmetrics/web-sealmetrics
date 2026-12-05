@@ -17,7 +17,7 @@ Event properties are key-value pairs you attach to a conversion or micro-convers
 
 ## What Are Event Properties?
 
-Event properties in Sealmetrics are customizable key-value pairs that attach additional context and metadata to any conversion or micro-conversion event you track. Unlike traditional analytics platforms that rely on cookies to build user profiles, Sealmetrics enables rich data collection through event properties while maintaining a consentless, privacy-first approach.
+Event properties in Sealmetrics are customizable key-value pairs that attach additional context and metadata to any conversion or micro-conversion event you track. Unlike traditional analytics platforms that rely on cookies to build user profiles, Sealmetrics enables rich data collection through event properties while maintaining a cookieless, privacy-first approach.
 
 These properties extend Sealmetrics' baseline tracking capabilities by allowing you to capture business-specific information at the moment of conversion. This approach proves particularly valuable for organizations operating under strict privacy regulations, as it collects contextual data about events rather than building persistent user profiles.
 
@@ -76,7 +76,7 @@ The properties object accepts any number of key-value pairs, with both keys and 
 
 Event properties let Sealmetrics collect detailed conversion context without collecting anything that identifies a person — never emails, order IDs or anything identifying a person. Unlike cookie-based systems that track users across sessions, Sealmetrics captures rich context at the moment of conversion without building persistent user profiles.
 
-For organizations concerned about privacy regulations, this approach provides the analytics depth of traditional platforms while avoiding consent requirements. Because measurement doesn't depend on the banner, the conversions of visitors who reject or ignore it are counted too.
+For organizations concerned about privacy regulations, this approach provides the analytics depth of traditional platforms without cookies and without a persistent identifier.
 
 ### 2. Advanced Segmentation Capabilities
 
@@ -333,7 +333,7 @@ This documentation proves invaluable as your team grows and your implementation 
 
 ### 6. Consider Data Privacy Implications
 
-Even with Sealmetrics' consentless approach, be mindful of what data you collect through properties:
+Even with Sealmetrics' cookieless approach, be mindful of what data you collect through properties:
 
 - **Avoid personal identifiers**: Don't include names, email addresses, or personal IDs
 - **Aggregate categories**: Use `'company-size: 50-100'` instead of exact employee counts
@@ -410,9 +410,9 @@ BigQuery integration transforms Sealmetrics into a comprehensive analytics wareh
 | Feature | Sealmetrics Event Properties | Google Analytics (Cookie-based) |
 |---------|----------------------------|--------------------------------|
 | **Data Collection Method** | Event-attached properties | User-scoped cookies + events |
-| **Privacy Compliance** | Designed for GDPR, no consent banner (self-assessed) | Requires consent banners |
+| **Privacy Compliance** | Designed with the GDPR in mind (self-assessed, not certified) | Requires consent banners |
 | **User Tracking** | Event-level only | Cross-session user profiles |
-| **Data Loss from Consent** | Not reduced by consent (self-assessed; Germany: open question) | Visitors who reject consent are lost; varies by site |
+| **Data Loss from Consent** | No cookies; whether consent is required depends on your authority and on what you measure ([GDPR analytics](/gdpr-analytics/)) | Visitors who reject consent are lost; varies by site |
 | **Custom Dimensions** | Unlimited properties | Limited by plan (20-200) |
 | **Implementation Complexity** | Simple key-value pairs | Complex data layer configuration |
 | **Data Availability** | Dashboard + API + BigQuery | Dashboard + API |
@@ -420,7 +420,7 @@ BigQuery integration transforms Sealmetrics into a comprehensive analytics wareh
 | **Cross-domain Tracking** | Manual property passing | Automatic with cookie linking |
 | **Real-time Analysis** | Via API | Dashboard interface |
 
-Sealmetrics' event properties approach trades cross-session user tracking for data capture that does not depend on consent. For businesses prioritizing data completeness and privacy compliance, this tradeoff proves highly favorable.
+Sealmetrics' event properties approach trades cross-session user tracking for data capture with no cookies and no persistent identifier. For businesses prioritizing privacy, this tradeoff proves highly favorable.
 
 ## Troubleshooting Common Issues
 
@@ -545,6 +545,6 @@ Now that you understand event properties in Sealmetrics, consider these next act
 6. **Request Advanced Access**: Contact Sealmetrics for API documentation or BigQuery integration
 7. **Build Custom Dashboards**: Leverage properties data for business-specific analytics
 
-Event properties transform Sealmetrics from simple conversion tracking into a comprehensive business intelligence platform. By capturing rich contextual data at the moment of conversion, you gain analytical depth comparable to cookie-based platforms without sending personal data and without depending on consent.
+Event properties transform Sealmetrics from simple conversion tracking into a comprehensive business intelligence platform. By capturing rich contextual data at the moment of conversion, you gain analytical depth comparable to cookie-based platforms without sending personal data and without cookies.
 
-The consentless approach combined with flexible property schemas positions Sealmetrics as the analytics solution for privacy-conscious organizations that refuse to compromise on data quality and analytical capabilities.
+The cookieless approach combined with flexible property schemas positions Sealmetrics as the analytics solution for privacy-conscious organizations that refuse to compromise on data quality and analytical capabilities.
