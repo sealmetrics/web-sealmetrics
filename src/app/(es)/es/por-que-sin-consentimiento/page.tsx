@@ -10,7 +10,7 @@ import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 const URL = "/es/por-que-sin-consentimiento";
-const TITLE = "Sealmetrics y el consentimiento: medir sin cookies";
+const TITLE = "La norma de consentimiento y cómo está hecho Sealmetrics";
 const DESCRIPTION =
   "Sin cookies, nada en el dispositivo e informes agregados. Si hace falta consentimiento depende de tu autoridad y de lo que midas.";
 const SOCIAL =
@@ -18,7 +18,7 @@ const SOCIAL =
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.
-  title: "Sealmetrics y el consentimiento: medir sin cookies",
+  title: "La norma de consentimiento y cómo está hecho Sealmetrics",
   description: DESCRIPTION,
   openGraph: {
     title: TITLE,

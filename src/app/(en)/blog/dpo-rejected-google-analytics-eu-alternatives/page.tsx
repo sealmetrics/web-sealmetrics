@@ -252,7 +252,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
           </p>
 
           <p>
-            You can collect accurate, high-fidelity analytics without a banner if your measurement qualifies for an exemption. Both the AEPD in Spain and CNIL in France recognize that audience measurement can be exempt from consent, provided it is used solely for &ldquo;own purposes.&rdquo;
+            Some audience measurement can run without a banner, but only if it qualifies for an exemption, and whether it does depends on your authority and on what you measure. Both the AEPD in Spain and CNIL in France recognize that audience measurement can be exempt from consent, provided it is used solely for &ldquo;own purposes.&rdquo;
           </p>
 
           <p>

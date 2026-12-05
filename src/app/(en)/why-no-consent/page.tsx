@@ -10,7 +10,7 @@ import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 const URL = "/why-no-consent";
-const TITLE = "Consent and Sealmetrics: What Changes by Country";
+const TITLE = "Consent Rules and Analytics: How Sealmetrics Is Built";
 const DESCRIPTION =
   "How Sealmetrics measures: cookieless, nothing stored on the device, a session identifier re-keyed daily, aggregate reports. Consent rules vary by country.";
 const SOCIAL =
@@ -18,7 +18,7 @@ const SOCIAL =
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.
-  title: "Consent and Sealmetrics: What Changes by Country",
+  title: "Consent Rules and Analytics: How Sealmetrics Is Built",
   description: DESCRIPTION,
   openGraph: {
     title: TITLE,
