@@ -312,8 +312,12 @@ export default function Page() {
                 <>
                   No es una herramienta a nivel de usuario: sin perfiles, sin visitantes
                   recurrentes, sin cross-device ni multi-touch. No importa costes
-                  publicitarios, así que no hay informe de ROAS. Para un blog personal encaja
-                  mejor una herramienta ligera.
+                  publicitarios, así que no hay informe de ROAS. El identificador de sesión es
+                  un hash de características del navegador que nuestra propia documentación
+                  califica de huella del dispositivo en sentido técnico: nunca se escribe en
+                  el dispositivo y se renueva cada día, y si queda exento de consentimiento lo
+                  valora tu autoridad. Para un blog personal encaja mejor una herramienta
+                  ligera.
                 </>
               }
             >

@@ -320,7 +320,11 @@ export default function Page() {
                 <>
                   It is not a user-level tool: no profiles, no returning visitors, no
                   cross-device, no multi-touch. It does not import ad costs, so there is no
-                  ROAS report. For a personal blog, a lightweight tool fits better.
+                  ROAS report. The session identifier is a hash of browser characteristics
+                  that our own docs call technically a device fingerprint: it is never
+                  written to the device and is re-keyed daily, and whether that is exempt
+                  from consent is for your authority to judge. For a personal blog, a
+                  lightweight tool fits better.
                 </>
               }
             >
