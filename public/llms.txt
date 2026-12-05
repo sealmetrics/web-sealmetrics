@@ -112,7 +112,7 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
 - /why-sealmetrics — The case in one page: consent banners hide the visitors who reject them (in our experience with clients, between 40% and 60% of traffic doesn't accept cookies), tracking prevention erases conversions, and ROAS gets defended on what survived
 - /product — Full platform overview: data capture, last-click revenue attribution, API, BigQuery and read-only MCP
 - /how-it-works — Technical explanation of cookieless first-party server-side collection
-- /growth-calculator — Interactive calculator: estimate revenue impact of complete data
+- /growth-calculator — Interactive calculator: estimate the revenue impact of measuring the traffic lost to the cookie banner
 - /pricing — Free start for every account (first 1M events in total over the life of the account, no card, no time limit; billing starts once they are used); Growth €499/mo billed annually (€599 monthly, 5M events); Scale €899/mo billed annually (€1,079 monthly, 15M events); Enterprise (custom). LENS AI is deprecated and being removed; Seal AI Private, the managed model behind it, is included on Scale and Enterprise (5M tokens a month), a paid add-on on Growth and not available on the free tier
 - /security — Privacy architecture, compliance, infrastructure security, trust model. EU-hosted in Dublin
 - /trust — Trust Center: index of Sealmetrics legal and security documentation — public documents, request-only assessments, and change notifications
@@ -125,7 +125,7 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
 - /careers — Work with us: apply with public links (LinkedIn, GitHub), no CV uploads, no personal data forms
 - /audit — Free Sealmetrics audit: we run your site through Sealmetrics and surface the attribution gap live
 - /free-audit — Free audit intake form
-- /modern-analytics — What modern analytics looks like in 2026: complete data, AI supervision, EU-hosted
+- /modern-analytics — What modern analytics looks like in 2026: measurement without consent gaps, AI supervision, EU-hosted
 - /ai-analytics — AI analytics done right: complete cookieless data + semantic MCP + private AI hosted in the EU (LENS AI). Connect Claude/ChatGPT to your analytics
 - /ai-analytics/prompts — MCP prompt library: twelve copy-ready prompts for Claude, ChatGPT, Cursor or Codex connected to the Sealmetrics MCP server, grouped by problem (A GA4 gaps by channel, untraceable traffic, reconciliation with store orders; B campaign revenue, measured ROAS with a Google Ads MCP, funnel by campaign; C finance reconciliation, board summary, Meta Ads Manager gap, channel-rule check; D personal data in custom properties and in UTM values). Each lists the tools it calls and what it cannot answer, plus prompts that will not work (journeys, returning customers, identifying visitors, sending conversions, publishing rules)
 - /docs/mcp — MCP server reference: the endpoint, OAuth 2.1 authorisation with dynamic client registration, the scopes it asks for, the read-only tools it lists, and the boundaries it will not cross (no visitor identifier, no write tool on the hosted endpoint)
@@ -207,7 +207,7 @@ Open is our public transparency hub: numbered chapters on how we run the company
 - /open/who-we-build-for — Chapter 2 (Audience): the operator we build for, the personas who push the change internally, and when we are not a fit
 - /open/what-complete-data-means — Chapter 3 (Definition): where the measurement gap comes from and what the measured Incapto case showed, sampling vs complete measurement, modeling vs measuring, and where Sealmetrics sits
 - /open/architecture-and-performance — Chapter 5 (Infrastructure): where the pixel runs, the latency and client footprint it adds, how it scales, and what we don't measure
-- /open/gdpr-by-architecture — Chapter 6 (Compliance): how we meet GDPR, ePrivacy and Schrems II without creative legal interpretations — and what we explicitly do not claim
+- /open/gdpr-by-architecture — Chapter 6 (Compliance): how we design for GDPR, ePrivacy and Schrems II without creative legal interpretations — a self-assessment, not a certification — and what we explicitly do not claim
 - /open/how-we-price — Chapter 7 (Commercial): we charge for human events, not bots; one architecture across plans; honest comparison against the enterprise tier we replace
 - /open/what-we-wont-do — Chapter 9 (Limits): no multi-touch attribution, no session reconstruction, no individual identification, no persistent device identifier — why this is a position, not a limitation
 - /open/glossary — Chapter 11 (Reference): opinionated definitions of the terms used across Open, flagging where we use a word differently from the rest of the industry
@@ -278,7 +278,7 @@ Seal AI is the managed model behind LENS, Sealmetrics' natural-language analytic
 - /blog/is-adobe-analytics-gdpr-compliant — Is Adobe Analytics GDPR Compliant? Yes, if configured: prior consent, DPA, transfer assessment, deliberate retention settings. The cost is statistical, not legal — a compliant Adobe deployment only measures the visitors who accept the banner; the ones who reject it are never measured. Note: Adobe's collection endpoints (dpm.demdex.net) measured as EU-hosted on AWS Dublin, so the common "US company therefore illegal" claim is wrong; Schrems II turns on legal access regimes, not server location
 - /blog/gdpr-analytics-spain-faq — GDPR Analytics in Spain: 7 Questions Online Stores Ask (AEPD guidance, GA4 legality, LSSI fines, banner data loss)
 - /blog/gdpr-eprivacy-analytics-legal-assessment — Is Your Analytics Actually GDPR-Compliant? A Legal Assessment (ePrivacy vs GDPR two-part test, per-tool verdicts: GA4, Matomo, Plausible, Piwik PRO, Sealmetrics)
-- /blog/self-service-analytics-lens-ai — What It Takes to Make Self-Service Analytics Actually Work (complete data + semantic MCP + LENS AI)
+- /blog/self-service-analytics-lens-ai — What It Takes to Make Self-Service Analytics Actually Work (data without consent gaps + semantic MCP + LENS AI)
 - /blog/self-service-analytics-for-marketing-teams — Self-service analytics for marketing teams: traffic measured without consent, 40+ named read-only tools instead of SQL, BYOK or private AI
 - /blog/server-side-tracking-gdpr — Server-side tracking and GDPR: a server container changes where data is processed, not whether consent or a legal basis is needed. ePrivacy Art. 5(3) applies to device storage and access regardless of personal data (EDPB Guidelines 2/2023, citing Planet49), and the EDPB treats JavaScript instructing the browser to send information as gaining access, while applicability does not automatically mean consent; server-set cookies are still cookies; GDPR and transfer questions remain. The CNIL's 2022 proxy conditions for Google Analytics (no IP transfer, replaced identifiers, URL parameters and external referrer removed) show both the minimisation server-side allows and its attribution cost. Includes a claims table and a DPO checklist, and states that Sealmetrics' own exemption depends on the national authority
 - /blog/ga4-vs-piwik-pro-vs-sealmetrics — GA4 vs Piwik PRO vs Sealmetrics, with dated vendor facts (14 Sep 2026): price, scope, identifiers, behaviour when a visitor rejects the banner (GA4 Consent Mode basic/advanced; Piwik PRO visitor cookies, 30-minute session hash or neither, where each event becomes a new session; Sealmetrics identifier-free), attribution, retention, hosting, export, tracker weight and MCP. Where each one is the right choice, what Sealmetrics does not do, and a vendor-neutral evaluation method. No Piwik PRO side-by-side percentage is claimed
@@ -338,7 +338,7 @@ Seal AI is the managed model behind LENS, Sealmetrics' natural-language analytic
 - /glossary/utm-parameters — UTM Parameters: the five query-string tags behind campaign attribution, and why they work at full coverage without cookies or consent
 - /glossary/return-on-ad-spend — ROAS: attributed revenue over ad spend; full spend divided by partial revenue understates the ratio and misdirects budget
 - /glossary/customer-lifetime-value — Customer Lifetime Value: computed from order data, not web analytics — the browser has no identity that survives years
-- /glossary/funnel — Conversion Funnel: step-by-step drop-off measurement, trustworthy only when every step is counted on 100% of sessions
+- /glossary/funnel — Conversion Funnel: step-by-step drop-off measurement, trustworthy only when every step is counted without consent gaps, as aggregate step counts
 - /glossary/cohort — Cohort Analysis: groups compared over time; per-user behavioural cohorts need persistent identifiers Sealmetrics deliberately doesn't have
 
 ## Enterprise positioning
@@ -498,7 +498,7 @@ Glossary (ES):
 - /es/glossary/data-sampling — Muestreo: cuándo GA4 extrapola desde un subconjunto y qué error introduce en las decisiones
 - /es/glossary/event-tracking — Tracking de eventos, el modelo de GA4 y su punto de fallo: si el script no se ejecuta, no hay ningún evento
 - /es/glossary/attribution-model — First-touch, last-touch, lineal, time-decay y data-driven; por qué todos necesitan el dato completo
-- /es/glossary/analytics-data-residency — Residencia del dato: qué marco legal aplica, Schrems II y por qué la residencia UE elimina la cuestión de la transferencia
+- /es/glossary/analytics-data-residency — Residencia del dato: qué marco legal aplica, Schrems II y por qué alojar la analítica en la UE evita la transferencia internacional de esos datos
 
 ## Contact
 - Demo: https://sealmetrics.com/demo
