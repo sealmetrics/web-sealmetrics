@@ -160,8 +160,8 @@
     "date": "2026-12-03"
   },
   "/vs-ga4/": {
-    "hash": "8ebeb51c5053d08f",
-    "date": "2026-12-04"
+    "hash": "ceed4870df7842cd",
+    "date": "2026-12-05"
   },
   "/modern-analytics/": {
     "hash": "44d2aceb5fa50244",
@@ -228,8 +228,8 @@
     "date": "2026-10-08"
   },
   "/alternatives/google-analytics/": {
-    "hash": "1dfca843a6bb66b6",
-    "date": "2026-12-04"
+    "hash": "eff6518539c83d51",
+    "date": "2026-12-05"
   },
   "/alternatives/adobe-analytics/": {
     "hash": "f9dcb1a1847414c4",
@@ -336,8 +336,8 @@
     "date": "2026-12-03"
   },
   "/es/vs-ga4/": {
-    "hash": "fdaca3c7ce553f95",
-    "date": "2026-12-04"
+    "hash": "8d5db775f53a186e",
+    "date": "2026-12-05"
   },
   "/es/modern-analytics/": {
     "hash": "c3d808f2322af4ca",
@@ -360,8 +360,8 @@
     "date": "2026-10-08"
   },
   "/es/alternatives/google-analytics/": {
-    "hash": "b4be8e0362a22ecb",
-    "date": "2026-12-04"
+    "hash": "596afd500bb4b9bf",
+    "date": "2026-12-05"
   },
   "/es/glossary/server-side-tracking/": {
     "hash": "8447dc2925b1d778",
@@ -516,8 +516,8 @@
     "date": "2026-09-04"
   },
   "/es/blog/ga4-alternatives-enterprise/": {
-    "hash": "4ee4e5921b3529f6",
-    "date": "2026-09-21"
+    "hash": "791479e1c5fa1d44",
+    "date": "2026-12-05"
   },
   "/es/blog/our-ai-got-it-wrong-in-production/": {
     "hash": "27e5a666ab03bc49",
@@ -528,8 +528,8 @@
     "date": "2026-10-08"
   },
   "/es/blog/best-web-analytics-tool/": {
-    "hash": "5b68783572a3a8b2",
-    "date": "2026-12-03"
+    "hash": "b1e26599b06ee461",
+    "date": "2026-12-05"
   },
   "/es/blog/meet-seal-ai/": {
     "hash": "7ebf45de38113815",
@@ -860,16 +860,16 @@
     "date": "2026-10-08"
   },
   "/blog/ga4-alternatives-enterprise/": {
-    "hash": "808bf6db48caee2f",
-    "date": "2026-10-08"
+    "hash": "abd78020b8488feb",
+    "date": "2026-12-05"
   },
   "/blog/our-ai-got-it-wrong-in-production/": {
     "hash": "52cde4b3a7c31949",
     "date": "2026-09-04"
   },
   "/blog/best-web-analytics-tool/": {
-    "hash": "8058a990a8abe1d6",
-    "date": "2026-12-03"
+    "hash": "a40951d513f2d1b8",
+    "date": "2026-12-05"
   },
   "/blog/analytics-tools-http-requests/": {
     "hash": "5de30e45add8afbc",
@@ -1084,8 +1084,8 @@
     "date": "2026-09-14"
   },
   "/blog/dpo-rejected-google-analytics-eu-alternatives/": {
-    "hash": "653e6cd84e80ee94",
-    "date": "2026-09-21"
+    "hash": "eb4c130cadc77c19",
+    "date": "2026-12-05"
   },
   "/blog/demdex-analytics-cookies-guide/": {
     "hash": "b57d0dfc43780684",
