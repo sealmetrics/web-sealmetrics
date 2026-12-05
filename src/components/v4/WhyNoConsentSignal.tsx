@@ -4,8 +4,8 @@ import { CopyParagraph } from "@/components/v4/CopyParagraph";
 import type { WhyNoConsentContent } from "@/lib/content/why-no-consent";
 
 /**
- * Native Signal (v4) page for "why can Sealmetrics measure without consent and
- * the others cannot". One component, one content object per language, so EN
+ * Native Signal (v4) page on consent and Sealmetrics: how it measures and what
+ * changes by country. One component, one content object per language, so EN
  * and ES keep the same order: what changes → answer → the browser → the data
  * → the rule → the conditions → what you get → the install mistake → by
  * country → for legal → 30 days → FAQ → what we do not say → final.

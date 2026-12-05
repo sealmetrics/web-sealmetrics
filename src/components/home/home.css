@@ -250,7 +250,7 @@
 
 /* ROAS */
 .v5h .roas11-wrap { overflow-x: auto; border: 1px solid rgba(17, 20, 18, 0.14); border-radius: 14px; background: var(--color-paper-white); margin: 8px 0 0; }
-.v5h .roas11-t { width: 100%; border-collapse: collapse; font: 14px var(--font-mono); color: var(--color-ink); min-width: 760px; }
+.v5h .roas11-t { width: 100%; border-collapse: collapse; font: 14px var(--font-mono); color: var(--color-ink); min-width: 520px; }
 .v5h .roas11-t th, .v5h .roas11-t td { padding: 12px; text-align: right; border-bottom: 1px solid rgba(17, 20, 18, 0.1); white-space: nowrap; }
 .v5h .roas11-t tbody tr:last-child th, .v5h .roas11-t tbody tr:last-child td { border-bottom: 0; font-weight: 600; }
 .v5h .roas11-t th[scope="row"] { text-align: left; font-family: var(--font-sans); font-weight: 600; }

@@ -106,9 +106,8 @@ export default function Page() {
             leaves through a REST API, webhooks, a{" "}
             <Link href="/integrations/bigquery" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">BigQuery connector</Link>,{" "}
             <Link href="/data-studio" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">Data Studio</Link>, and an MCP server that lets Claude, ChatGPT, Cursor or Codex
-            query it in plain language. None of it asks for a cookie or a visitor
-            identifier, so adding Sealmetrics adds no consent obligation to a
-            stack that already carries one.
+            query it in plain language. None of it sets a cookie or keeps a
+            persistent visitor identifier.
           </SignalAnswer>
         </div>
       </section>

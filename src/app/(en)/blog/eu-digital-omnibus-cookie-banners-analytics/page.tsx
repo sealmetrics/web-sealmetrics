@@ -87,7 +87,7 @@ export default function OmnibusShortPage() {
             privacy law and data completeness, this matters. Here is what
             the proposal says, what it changes, and what it means for your
             analytics setup. For the post-Omnibus framework for{" "}
-            <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consentless analytics</Link>,
+            <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>,
             see the pillar.
           </p>
 
@@ -153,7 +153,8 @@ export default function OmnibusShortPage() {
             >
               first-party cookieless tool
             </Link>{" "}
-            that aggregates data without identifying individuals would not.
+            that aggregates data without identifying individuals would not,
+            provided it meets the proposal&rsquo;s conditions.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -193,7 +194,7 @@ export default function OmnibusShortPage() {
           </p>
 
           <CommercialModule
-            hook="Consent-free measurement does not wait for browser signals or the final text — there is no banner to redesign. See what that removes from your roadmap."
+            hook="Cookieless, aggregate measurement stores nothing on the device and keeps no persistent identifier. See how it works on your own traffic."
           />
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -349,7 +350,7 @@ export default function OmnibusShortPage() {
         </div>
 
         <CommercialModule
-          hook="Whatever the Omnibus lands on, consent banners already hide part of your traffic today. Measure how much on your own site now."
+          hook="Whatever the Omnibus lands on, see how cookieless, aggregate measurement works on your own site."
         />
 
         {/* Related */}

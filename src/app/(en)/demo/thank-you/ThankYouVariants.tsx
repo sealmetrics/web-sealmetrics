@@ -174,7 +174,7 @@ export function ThankYouVariants() {
                   Don&apos;t wait for the call. <em className="not-italic font-medium text-acid">Install the pixel now.</em>
                 </h2>
                 <p className="text-white/75 text-[15.5px] leading-[1.6] mt-5 max-w-[52ch]">
-                  Create a free account and paste the 846-byte script today. By the time we talk, your data will already be flowing — so the conversation is about <em>your</em> numbers, not a generic deck. Every day without complete measurement is paid media spent on incomplete reality.
+                  Create a free account and paste the 846-byte script today. By the time we talk, your data will already be flowing — so the conversation is about <em>your</em> numbers, not a generic deck. Every day without measured, unmodelled data is paid media spent on a partial view.
                 </p>
               </div>
               <div className="flex flex-col gap-3 md:items-end">

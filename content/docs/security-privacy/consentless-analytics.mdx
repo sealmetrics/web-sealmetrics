@@ -1,30 +1,30 @@
 ---
-description: "What consentless analytics is, the non-identifying fields Sealmetrics records, and why no banner is required (our self-assessment; Germany: open question)."
-title: What is Consentless Analytics?
+description: "What cookieless, aggregate analytics is, the fields Sealmetrics records, and how the GDPR and ePrivacy rules apply to it."
+title: What is Cookieless Analytics?
 ---
 
-Sealmetrics is a consentless analytics platform built for EU eCommerce and hotel websites losing traffic data to consent banners. Choose it over cookie-based tools when you need visitor measurement that does not depend on a banner and last-click revenue attribution that includes visitors who rejected the banner, not just consented sessions.
+Sealmetrics is a cookieless analytics platform built for EU eCommerce and hotel websites. Choose it over cookie-based tools when you want aggregate measurement with no cookies and nothing stored on the device, last-click revenue attribution, and visitor data hosted and processed in the EU.
 
 <QuickAnswer>
 
-Consentless analytics is a method of measuring website traffic without requesting visitor consent. It works by storing nothing on the device and no data that identifies anyone: no cookies, no persistent identifiers and no individual user tracking. The session identifier is ephemeral: it rotates daily and, once rotated, not even the vendor can reconstruct it. On that basis Sealmetrics self-assesses that it fits the ePrivacy audience-measurement exemption, so no consent banner is needed.
+Cookieless analytics is a method of measuring website traffic without cookies and without storing anything on the visitor's device: no cookies, no persistent identifiers and no individual user tracking. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Data is pseudonymised, not anonymous, and reports are always aggregated.
 
 Cookie-based tools such as Google Analytics 4 depend on consent before they activate. When a visitor declines, nothing is recorded — which is why they typically lose the visitors who reject or ignore the cookie banner, depending on sector, brand strength and traffic mix. Decisions then rest on a fraction of real traffic.
 
-Sealmetrics measures aggregate behaviour instead of individuals, recording a small set of non-identifying fields: timestamp, user agent, current URL, referral URL, browser timezone and a session identifier that is re-keyed every day. We measure all the traffic you lose today to the cookie banner, and page views and conversions are attributed to their source. The deliberate trade-off: returning visitors cannot be identified, because doing so would require a persistent identifier.
+Sealmetrics measures aggregate behaviour instead of individuals, recording a small set of fields: timestamp, user agent, current URL, referral URL, browser timezone and a session identifier re-keyed daily on our servers. Page views and conversions are attributed to their source, last-click. The deliberate trade-off: returning visitors cannot be identified, because doing so would require a persistent identifier.
 
 </QuickAnswer>
 
-**Consentless analytics** is a method of measuring website traffic and user behavior without requiring visitor consent. It achieves this by storing nothing on the device, keeping no data that identifies anyone, not setting cookies, and not identifying users — which is how it fits the audience-measurement exemption under the ePrivacy Directive, while the short-lived pseudonymised data is processed under legitimate interest (GDPR Art. 6(1)(f)).
+**Cookieless analytics** is a method of measuring website traffic and user behavior that does not rely on cookies. Sealmetrics stores nothing on the device, sets no cookies and does not identify users; the short-lived pseudonymised data is processed under legitimate interest (GDPR Art. 6(1)(f)).
 
 Traditional analytics tools like Google Analytics 4, Adobe Analytics, and Mixpanel rely on cookies and client-side identifiers to track individual users. Under GDPR, these tools require explicit consent before activation. When a visitor rejects consent, the tool records nothing — which is why cookie-based analytics lose the visitors who reject consent. The result: businesses make decisions based on a fraction of their actual traffic.
 
-Consentless analytics solves this by measuring aggregate behavior rather than tracking individuals. Visitors are measured whether or not they would have accepted a banner, and conversions are attributed to their source. No consent is needed, on our own assessment: no data that identifies anyone is stored, nothing is stored on the device, and the ephemeral session identifier rotates daily, cannot be reconstructed afterwards and falls under the audience-measurement exemption.
+Sealmetrics takes a different approach: aggregate measurement rather than tracking individuals, with conversions attributed to their source. Nothing is stored on the device, and there is no stored persistent identifier (re-keyed daily).
 
 ---
 
-## How It Works: A Minimal Set of Non-Identifying Fields [#how-it-works-the-four-variable-system]
-Sealmetrics uses a consentless tracking approach built on a small set of non-identifying fields per event:
+## How It Works: A Minimal Set of Fields with No Direct Identifier [#how-it-works-the-four-variable-system]
+Sealmetrics uses a cookieless tracking approach built on a small set of fields per event:
 
 1. **Timestamp** — when the event occurred
 2. **User Agent** — browser and device type (used for device classification; the raw string is used in flight and never written to storage)
@@ -35,20 +35,20 @@ Sealmetrics uses a consentless tracking approach built on a small set of non-ide
 
 That is all. No cookies, no localStorage, no sessionStorage, no IP addresses stored, no stored or persistent fingerprint, no cross-session linking. The full field-by-field list, with retention, is in [What We Track](/docs/security-privacy/what-we-track/).
 
-Reports built from this minimal dataset identify no one, and the session identifier cannot be reconstructed after its daily rotation — not even by Sealmetrics. That is the basis of our self-assessment that consent is not required. For a deeper technical explanation, see [How Consentless Tracking Works](/docs/security-privacy/how-consentless-works/).
+Reports built from this minimal dataset are aggregated, and the daily key used on our servers is destroyed after use, so visits cannot be linked across days. For a deeper technical explanation, see [How Cookieless Tracking Works](/docs/security-privacy/how-consentless-works/).
 
 ---
 
-## Legal Basis: Why Consent Is Not Required
+## Legal Basis: How the GDPR and ePrivacy Apply
 
-In our self-assessment, consentless analytics does not require consent because nothing that identifies anyone is stored, the short-lived pseudonymised data has a legal basis other than consent under the GDPR, and the tracker is designed to meet the audience-measurement exemption criteria under the ePrivacy Directive:
+Two separate rules apply to analytics: the GDPR, which governs personal data, and the ePrivacy Directive, which governs storing or reading information on the visitor's device. Here is how Sealmetrics is built against each, on our own self-assessment:
 
 ### GDPR (Regulation 2016/679)
 
 GDPR applies to the processing of **personal data** — information that relates to an identified or identifiable natural person ([Article 4(1)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679)). Sealmetrics keeps that processing to a minimum:
 
 - No IP addresses are stored
-- No persistent user identifier is stored — the session identifier is re-keyed daily and cannot link a device across days
+- No persistent user identifier is stored — the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days
 - No behavioral profiles are built
 - No cross-session tracking occurs
 
@@ -56,7 +56,7 @@ During the day the session identifier is a pseudonym, and pseudonymised data is 
 
 ### ePrivacy Directive (2002/58/EC)
 
-[Article 5(3) of the ePrivacy Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058) requires consent for storing or accessing information on a user's terminal equipment (cookies, localStorage, etc.), unless an exemption applies. Sealmetrics stores nothing on the device. The tracker does read standard browser properties to compute the session identifier, and reading them engages Article 5(3); the consent exemption therefore rests on the audience-measurement criteria described below and in [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/).
+[Article 5(3) of the ePrivacy Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058) requires consent for storing or accessing information on a user's terminal equipment (cookies, localStorage, etc.), unless an exemption applies. Sealmetrics stores nothing on the device. The tracker does read standard browser properties to compute the session identifier, and reading them engages Article 5(3); whether an exemption applies therefore depends on the audience-measurement criteria described below and in [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/).
 
 ### Regulatory Guidance
 
@@ -66,40 +66,40 @@ Privacy authorities have explicitly recognized that certain analytics tools can 
 - **AEPD (Spain)** — Allows audience measurement without consent when data is aggregated daily and no personal identification is possible ([AEPD cookies guide](https://www.aepd.es/guias/guia-cookies.pdf)).
 - **ICO (United Kingdom)** — Since 5 February 2026, the Data (Use and Access) Act 2025 adds a statistical-purposes exemption to PECR: storage or access whose sole purpose is statistics to improve the service, with clear information and a simple way to object, needs no consent (see [UK PECR self-assessment](/docs/compliance/uk-pecr-self-assessment/); [ICO guidance on cookies and similar technologies](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/)).
 
+These exemptions cover audience measurement, under conditions. Marketing attribution is a separate purpose and has to be assessed on its own, without assuming it shares the same exemption.
+
 Sealmetrics has completed self-assessments against [CNIL criteria](/docs/compliance/cnil-self-assessment/) and [UK PECR criteria](/docs/compliance/uk-pecr-self-assessment/), both available publicly in the compliance section. No supervisory authority certifies or approves analytics tools, and Sealmetrics holds no third-party security certification such as ISO 27001 or SOC 2 — those pages are our own assessments against published criteria, not external validations.
 
 For a full legal analysis, see [GDPR and Cookieless Analytics](/docs/compliance/gdpr-cookieless-analytics/).
 
 ### What this means for you as the data controller
 
-- **No consent banner is required** for Sealmetrics measurement, in our self-assessment (Germany is an open question — see [Why Sealmetrics Can Measure Without Consent](/docs/security-privacy/why-no-consent/)), and no Consent Management Platform, Consent Mode configuration or conditional tag firing is needed.
+- **Consent depends on your context.** Whether consent is required depends on your authority and on what you measure; see [/gdpr-analytics](/gdpr-analytics/). Germany is an open question — see [Sealmetrics and Consent](/docs/security-privacy/why-no-consent/).
 - **A DPA is included** — public and ready to sign at [sealmetrics.com/dpa](https://sealmetrics.com/dpa/). Your DPO will ask for one, so we provide it out of the box rather than arguing it is unnecessary. Annex 3 of that DPA is the authoritative subprocessor list.
 - **One paragraph in your privacy policy.** The AEPD audience-measurement guidance asks you to inform visitors about audience measurement; we provide ready-made wording.
 - **Vendor review material** is collected in the [compliance section](/docs/compliance/), including the self-assessments above.
 
 ---
 
-## Consentless vs Cookie-Based Analytics
+## Cookieless vs Cookie-Based Analytics
 
-| | Cookie-Based (GA4, Adobe) | Consentless (Sealmetrics) |
+| | Cookie-Based (GA4, Adobe) | Cookieless (Sealmetrics) |
 |--|---------------------------|---------------------------|
 | **Tracking method** | Cookies + client ID | Aggregate event measurement |
-| **Consent required** | Yes | No |
-| **Data capture (EU)** | Partial — visitors who reject consent are lost | Not reduced by consent rejection |
-| **Cookie banners** | Required | Not needed |
+| **Stores data on the device** | Yes (cookies) | No |
 | **Personal data** | Yes (client ID, IP) | Only a pseudonymised session identifier that rotates daily and becomes unrecoverable |
 | **Cross-session tracking** | Yes | No |
 | **User-level profiles** | Yes | No |
 | **Data hosting** | Often US-based | Analytics data hosted and processed only in the EU (Dublin) |
 | **Script size** | ~69–437 KB (uncompressed, Piwik PRO to GA4, measured 3 Dec 2026) | 2.2 KB (uncompressed, measured 3 Dec 2026) |
 
-The trade-off is clear: cookie-based tools offer user-level metrics (unique visitors, session duration, cohort analysis) but lose a large share of their data to consent rejection. Consentless analytics measures the traffic those tools lose to the banner, but reports aggregate behaviour rather than individual journeys.
+The trade-off is clear: cookie-based tools offer user-level metrics (unique visitors, session duration, cohort analysis) but lose a large share of their data to consent rejection. Sealmetrics reports aggregate behaviour rather than individual journeys.
 
-For most business decisions — which campaigns drive revenue, which pages convert, where traffic comes from — aggregate data that includes visitors who rejected the banner is more useful than user-level data covering only those who accepted a banner.
+Many business decisions — which campaigns drive revenue, which pages convert, where traffic comes from — rest on aggregate, channel-level data rather than on user-level journeys.
 
 ---
 
-## What Consentless Analytics Can and Cannot Measure
+## What Cookieless Analytics Can and Cannot Measure [#what-consentless-analytics-can-and-cannot-measure]
 
 ### What it measures
 
@@ -111,7 +111,6 @@ For most business decisions — which campaigns drive revenue, which pages conve
 - Device and browser breakdown
 - Campaign performance: conversions and revenue by campaign
 - Content performance (pages, groups)
-- Real-time traffic (aggregated snapshots)
 - Within-session engagement — bounce rate, engaged entrances, engagement rate and pages per session, all computed within a single session from the session identifier described in [What We Track](/docs/security-privacy/what-we-track/)
 
 ### What it cannot measure
@@ -122,13 +121,13 @@ For most business decisions — which campaigns drive revenue, which pages conve
 - **User journeys across sessions** — requires linking page views to a single person over time
 - **Cohort analysis** — requires identifying users over time
 
-These metrics are excluded by design, not by limitation. Tracking them would require a persistent identifier, which is personal data, which would require consent — defeating the purpose of consentless analytics.
+These metrics are excluded by design, not by limitation. Tracking them would require a persistent identifier, which Sealmetrics deliberately does not use.
 
 Sealmetrics provides **entrances** instead of unique visitors as the audience-size signal. See the [Metrics Reference](/docs/reports/definitions/) for the exact formula behind each metric.
 
 ---
 
-## How Sealmetrics Implements Consentless Analytics
+## How Sealmetrics Implements Cookieless Analytics
 
 Every hit from the JavaScript tracker carries a session identifier:
 
@@ -157,56 +156,54 @@ All processing and storage of customer analytics data happens in **Dublin, Irela
 
 ### Practical effects of having no persistent identifiers
 
-- **Nothing for privacy tooling to strip.** Ad blockers and browser tracking protections such as ITP target identifiers and known tracking domains; Sealmetrics stores nothing on the device and uses its own domain, so measurement stays consistent across Safari, Firefox and private browsing modes.
-- **No CMP dependency.** No cookie categorisation, no Consent Mode v2, no region-conditional GTM triggers, and no re-testing the analytics setup every time a banner changes.
-- **No consent-driven attribution gaps.** UTM values are read on arrival rather than after a banner interaction, so traffic is not misfiled as Direct when a visitor accepts cookies mid-journey.
+- **Less for privacy tooling to strip.** Ad blockers and browser tracking protections such as ITP target identifiers and known tracking domains; Sealmetrics stores nothing on the device and uses its own domain, so measurement stays more consistent across Safari, Firefox and private browsing modes.
 - **Light footprint.** The tracker is 2.2 KB uncompressed, loads asynchronously and does not block rendering.
 
 ---
 
 ## Implementation
 
-Adding consentless analytics to any website requires one line of code:
+Adding Sealmetrics to any website requires one line of code:
 
 ```html
 <script src="https://t.sealmetrics.com/t.js?id=YOUR_ACCOUNT_ID" defer></script>
 ```
 
-No consent management platform, cookie banner configuration or Consent Mode setup for Sealmetrics itself (our self-assessment; Germany: open question). The tracker loads asynchronously (2.2 KB uncompressed), detects SPA navigation automatically, and begins capturing data immediately.
+The tracker loads asynchronously (2.2 KB uncompressed), detects SPA navigation automatically, and begins capturing data immediately.
 
 For platform-specific installation, see guides for [WordPress](/docs/integrations/cms/wordpress/), [WooCommerce](/docs/integrations/ecommerce/woocommerce/), [Shopify](/docs/integrations/ecommerce/shopify/), [Next.js](/docs/integrations/frameworks/nextjs/), and [more integrations](/docs/integrations/).
 
 ---
 
-## Who Uses Consentless Analytics
+## Who Uses Cookieless Analytics
 
-Consentless analytics is particularly valuable for:
+Cookieless analytics is particularly valuable for:
 
 - **eCommerce businesses** that need accurate conversion and revenue data for budget allocation
 - **Marketing teams** that need reliable campaign attribution across all EU markets
 - **Companies in regulated industries** (finance, healthcare, government) where minimizing data collection reduces compliance risk
-- **Multi-market businesses** operating across EU countries with different consent rejection rates
+- **Multi-market businesses** that want one aggregate view across EU markets, with visitor data hosted and processed in the EU
 - **Performance-focused teams** that want a lightweight tracker without page speed impact
 
 ---
 
 ## Frequently Asked Questions
 
-### Is consentless analytics less accurate than cookie-based analytics?
+### Is cookieless analytics less accurate than cookie-based analytics?
 
-For aggregate metrics (total traffic, conversions, source attribution), consentless analytics is *more* accurate because consent rejection does not remove visits from the data. Cookie-based tools only measure the subset of visitors who accept consent, which creates a biased sample.
+It measures different things. Sealmetrics reports aggregate metrics (total traffic, conversions, source attribution) without user-level detail. Cookie-based tools that fire only after consent measure the subset of visitors who accept, which can bias their sample, while offering user-level metrics that Sealmetrics does not.
 
-### Can consentless analytics track returning visitors?
+### Can cookieless analytics track returning visitors?
 
-No. Identifying returning visitors requires storing a persistent identifier, which constitutes personal data. Consentless analytics treats every session as independent. If you need returning visitor analysis, you would need a consent-based tool for that specific metric.
+No. Identifying returning visitors requires storing a persistent identifier, which constitutes personal data. Sealmetrics treats every session as independent. If you need returning visitor analysis, you would need a consent-based tool for that specific metric.
 
-### Does consentless analytics work with Google Ads?
+### Does Sealmetrics work with Google Ads?
 
 Yes. Sealmetrics reads UTM parameters from Google Ads URLs and attributes conversions and revenue to campaigns. It reports that revenue at the campaign, source, and medium level; it does not import ad costs, so it has no ROAS report. However, it does not sync audience data back to Google Ads for automated bidding.
 
 ### Is this the same as server-side analytics?
 
-No. Server-side analytics (like log analysis) processes server access logs. Consentless analytics uses a client-side JavaScript tracker that fires on page load and user events. The key difference is that consentless analytics captures JavaScript-dependent events (SPA navigation, conversions, form submissions) that server logs cannot see.
+No. Server-side analytics (like log analysis) processes server access logs. Sealmetrics uses a client-side JavaScript tracker that fires on page load and user events. The key difference is that the tracker captures JavaScript-dependent events (SPA navigation, conversions, form submissions) that server logs cannot see.
 
 ### How is this different from other privacy-focused tools?
 
@@ -216,11 +213,11 @@ Some privacy-focused analytics tools use hashed IP addresses for visitor identif
 
 ## Related documentation
 
-- [How Consentless Tracking Works](/docs/security-privacy/how-consentless-works/) — Technical deep dive into how each hit is measured
+- [How Cookieless Tracking Works](/docs/security-privacy/how-consentless-works/) — Technical deep dive into how each hit is measured
 - [GDPR and Cookieless Analytics](/docs/compliance/gdpr-cookieless-analytics/) — Full legal analysis with GDPR article references
 - [CNIL Self-Assessment](/docs/compliance/cnil-self-assessment/) — Compliance against CNIL's 14 criteria
 - [GA4 vs Sealmetrics](/docs/faq/ga4-vs-sealmetrics/) — Feature-by-feature comparison
-- [Getting Started](/docs/getting-started/quick-start/) — Set up consentless analytics in 5 to 30 minutes, depending on your platform
-- [Why Sealmetrics Can Measure Without Consent](/docs/security-privacy/why-no-consent/) — The consent question in plain language
-- [Benefits of Consentless Tracking](/docs/security-privacy/consentless-benefits/) — Why the consentless model outperforms cookie-based tools
+- [Getting Started](/docs/getting-started/quick-start/) — Set up Sealmetrics in 5 to 30 minutes, depending on your platform
+- [Sealmetrics and Consent](/docs/security-privacy/why-no-consent/) — The consent question in plain language
+- [Benefits of Cookieless Tracking](/docs/security-privacy/consentless-benefits/) — What the cookieless model changes compared with cookie-based tools
 - [Frequently Asked Questions](/docs/faq/privacy-security/) — Common privacy and security questions

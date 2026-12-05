@@ -76,7 +76,7 @@ export default function MeasureRoasAfterConsentPageEs() {
       <JsonLd
         data={howToSchema({
           name: "Cómo medir el ROAS después del consentimiento de cookies",
-          description: "Siete pasos para calcular un retorno de la inversión publicitaria por campaña que no dependa de quién aceptó el banner de cookies.",
+          description: "Siete pasos para calcular un retorno de la inversión publicitaria por campaña, conciliado con tus pedidos reales.",
           url: URL,
           steps: STEPS,
         })}
@@ -99,7 +99,7 @@ export default function MeasureRoasAfterConsentPageEs() {
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
             Para medir el ROAS después del consentimiento de cookies, calcúlalo dos
             veces: una con los ingresos que reporta cada plataforma publicitaria y
-            otra con ingresos medidos sin pérdida por consentimiento y conciliados con tus pedidos
+            otra con ingresos medidos con una herramienta sin cookies y conciliados con tus pedidos
             reales, ambas divididas entre la misma inversión. Usa la cifra de la
             plataforma para pujar dentro de ella y la medida para mover presupuesto
             entre canales.
@@ -109,7 +109,7 @@ export default function MeasureRoasAfterConsentPageEs() {
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>El consentimiento distorsiona el ROAS en dos direcciones opuestas: la analítica con consentimiento se queda corta con los ingresos de pago, y las plataformas rellenan el hueco con conversiones modeladas y por visualización que acreditan a sus propios anuncios.</li>
-              <li>La pérdida es desigual. En la tienda Shopify de Incapto, GA4 situaba las campañas de pago en el 50% del tráfico; medidas sin pérdida por consentimiento eran el 62%.</li>
+              <li>La pérdida es desigual. En la tienda Shopify de Incapto, GA4 situaba las campañas de pago en el 50% del tráfico; en Sealmetrics eran el 62%.</li>
               <li>Un ROAS defendible necesita tres cosas en el mismo periodo, zona horaria y moneda: clics etiquetados, ingresos conciliados con pedidos reales e inversión por campaña de cada plataforma.</li>
               <li>El ROAS a último clic por sesión es un suelo para las campañas de parte alta del embudo, no un veredicto. Pruébalas antes de recortarlas.</li>
               <li>Dreamplace Hotels movió presupuesto de Meta y Google cuando contrastó sus ventas medidas con el total del CRM.</li>
@@ -142,7 +142,7 @@ export default function MeasureRoasAfterConsentPageEs() {
               <Link href="/es/case-studies/incapto" className={link}>tienda Shopify de Incapto</Link>,
               Sealmetrics registró un 11% más de tráfico directo que GA4, pero entre un
               37% y un 52% más de tráfico de campañas de pago. Las campañas de pago eran
-              el 50% del tráfico en GA4 y el 62% medido sin pérdida por consentimiento. Un ROAS de
+              el 50% del tráfico en GA4 y el 62% en Sealmetrics. Un ROAS de
               analítica construido sobre esa base hace que el paid media parezca peor de
               lo que es. Por qué las visitas perdidas acaban como directo se explica en{" "}
               <Link href="/es/blog/why-ga4-shows-direct-none" className={link}>por qué GA4 muestra tanto tráfico (direct) / (none)</Link>.
@@ -164,7 +164,7 @@ export default function MeasureRoasAfterConsentPageEs() {
             <p>
               El resultado es un ROAS demasiado bajo en la analítica y generoso en las
               plataformas. Hacer la media no lo arregla. Lo arregla una cifra de
-              ingresos medida sobre una base que no dependa del banner y contrastada
+              ingresos medida sobre una base que no dependa de cookies y contrastada
               con un total de pedidos que no produce ninguna herramienta.
             </p>
 
@@ -217,7 +217,7 @@ export default function MeasureRoasAfterConsentPageEs() {
 
             <h2 className={h2}>Dónde también se equivoca el ROAS medido a último clic</h2>
             <p>
-              Un ROAS medido es más completo que uno con consentimiento, pero no es toda
+              Un ROAS medido es mejor base que uno con consentimiento, pero no es toda
               la verdad sobre una campaña, y sería poco honesto presentarlo así:
             </p>
             <ul className={dashList}>
@@ -253,7 +253,7 @@ export default function MeasureRoasAfterConsentPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Tres ROAS para una misma campaña? Medimos los ingresos sin pérdida por consentimiento, los conciliamos con tus pedidos y los ponemos junto al ROAS de tus plataformas."
+            hook="¿Tres ROAS para una misma campaña? Medimos los ingresos sin cookies, los conciliamos con tus pedidos y los ponemos junto al ROAS de tus plataformas."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
@@ -269,7 +269,7 @@ export default function MeasureRoasAfterConsentPageEs() {
               </div>
               <div>
                 <Link href="/es/blog/consentless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
-                  Cómo miden las marcas DTC los ingresos de paid media sin esperar al banner
+                  Cómo miden las marcas DTC los ingresos de paid media sin cookies
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">7 min de lectura</p>
               </div>

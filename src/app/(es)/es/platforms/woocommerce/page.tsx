@@ -16,7 +16,7 @@ const TITLE = "Analítica para WooCommerce sin cookies — Sealmetrics";
 const DESCRIPTION =
   "Analítica sin cookies para WooCommerce: un plugin de WordPress que mide todo el funnel, grupos de contenido, marcas y variaciones, sin cookies.";
 const SOCIAL =
-  "Una etiqueta con consentimiento pierde a quien rechaza el banner. Instala el plugin de Sealmetrics y ve los canales detrás de cada pedido WooCommerce.";
+  "Sin cookies y sin guardar nada en el dispositivo. Instala el plugin de Sealmetrics y ve qué canales hay detrás de tus pedidos WooCommerce.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

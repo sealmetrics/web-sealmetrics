@@ -12,11 +12,11 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Analítica cookieless: cómo medir sin cookies",
   description:
-    "Las cookies están desapareciendo. Aprende cómo funciona la analítica cookieless, por qué captura más datos y qué implica para el cumplimiento del RGPD.",
+    "Las cookies están desapareciendo. Aprende cómo funciona la analítica cookieless, qué cambia en tus datos y qué le toca evaluar a tu DPO según el RGPD.",
   openGraph: {
     title: "Analítica cookieless explicada",
     description:
-      "Cómo funciona la analítica sin cookies, por qué captura más datos y qué implica para compliance.",
+      "Cómo funciona la analítica sin cookies, qué cambia en tus datos y qué le toca evaluar a tu DPO.",
     type: "article",
     url: "https://sealmetrics.com/es/blog/cookieless-analytics-explained/",
     siteName: "Sealmetrics",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Analítica cookieless explicada",
-    description: "Cómo funciona la analítica sin cookies, por qué captura más datos y qué implica para compliance.",
+    description: "Cómo funciona la analítica sin cookies, qué cambia en tus datos y qué le toca evaluar a tu DPO.",
     images: ["https://sealmetrics.com/og/blog/cookieless-analytics-explained.png"],
   },
   alternates: {
@@ -52,7 +52,7 @@ export default function CookielessAnalyticsExplainedPageEs() {
             Tecnología
           </span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-            Cómo funciona la analítica web sin cookies, sin consentimiento y sin tracking por usuario
+            Cómo funciona la analítica web sin cookies y sin identificadores persistentes
           </h1>
           <PostByline
               {...dates}
@@ -69,9 +69,9 @@ export default function CookielessAnalyticsExplainedPageEs() {
           </h2>
           <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>La analítica basada en cookies falla a tres niveles estructurales: los navegadores bloquean las cookies de terceros por defecto, con el consentimiento RGPD, en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y los ad blockers eliminan los scripts en parte de lo que queda.</li>
-            <li>La analítica cookieless reemplaza las cookies por recolección de datos first-party a través de tu propia infraestructura — sin servidor de terceros, sin scripts bloqueados, sin dependencia del consentimiento.</li>
-            <li>El tracking con cookies no ve parte de tu tráfico, y cuánto depende de la tienda: en Incapto, medido en Shopify durante 48 días, GA4 no registró el 29% de las visitas; el tracking cookieless no pierde visitas por el consentimiento porque no hay nada que rechazar ni que expire.</li>
-            <li>La exención de consentimiento es arquitectónica, no un workaround — no se guarda ningún dato que identifique a nadie y no se almacenan cookies, siguiendo la guía de la CNIL (en Alemania, donde la DSK no extiende la exención a la medición de audiencia, es nuestra lectura, no algo resuelto).</li>
+            <li>La analítica cookieless reemplaza las cookies por recolección de datos first-party a través de tu propia infraestructura — sin servidor de terceros, sin scripts bloqueados, sin guardar nada en el dispositivo.</li>
+            <li>El tracking con cookies no ve parte de tu tráfico, y cuánto depende de la tienda: en Incapto, medido en Shopify durante 48 días, GA4 no registró el 29% de las visitas; el tracking cookieless no depende de cookies, así que no le afectan ni su caducidad ni los límites que les ponen los navegadores.</li>
+            <li>Sin cookies no es un atajo para saltarse el consentimiento. La CNIL y la AEPD eximen la medición de audiencia solo con condiciones, y en Alemania la DSK no extiende la exención a la medición de audiencia. Si hace falta consentimiento depende de tu autoridad y de lo que midas.</li>
           </ul>
         </div>
 
@@ -188,17 +188,12 @@ export default function CookielessAnalyticsExplainedPageEs() {
                   {
                     aspect: "Afectado por consentimiento",
                     cookie: "Sí (entre el 40% y el 60% no acepta, en nuestra experiencia con clientes)",
-                    cookieless: "No (sin cookies ni PII)",
+                    cookieless: "Sin cookies; el consentimiento depende de tu autoridad",
                   },
                   {
                     aspect: "Restricciones de navegador",
                     cookie: "ITP, ETP limitan vida de cookie",
                     cookieless: "No aplica",
-                  },
-                  {
-                    aspect: "Tráfico capturado",
-                    cookie: "Depende del consentimiento",
-                    cookieless: "Sin pérdida por consentimiento",
                   },
                 ].map((row) => (
                   <tr
@@ -219,30 +214,34 @@ export default function CookielessAnalyticsExplainedPageEs() {
           </div>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
-            Compliance de privacidad sin renunciar a nada
+            Sin cookies no es un atajo para el consentimiento
           </h2>
 
           <p>
             Una idea común equivocada es que la analítica cookieless es un workaround
-            para evitar requisitos de consentimiento. No lo es. El motivo de que el consentimiento no
-            sea requerido es arquitectónico: no se guarda ningún dato que identifique
-            a nadie, no se almacenan cookies en el dispositivo del visitante y los
-            informes son siempre agregados.
+            para evitar requisitos de consentimiento. No lo es, y por sí sola no
+            resuelve la cuestión. Sealmetrics no usa cookies ni guarda nada en el
+            dispositivo del visitante, no guarda identificadores persistentes (el
+            hash del dispositivo se vuelve a cifrar cada día en nuestros servidores
+            con una clave que después se destruye) y los informes son agregados. Mientras existe, ese
+            identificador de sesión es un dato seudonimizado, no anónimo.
           </p>
 
           <p>
-            Esto es consistente con los criterios de exención de la{" "}
+            Son las propiedades que examinan los criterios de exención de la{" "}
             <a href="https://www.cnil.fr/en/cookies-and-other-tracking-devices-cnil-publishes-new-guidelines" target="_blank" rel="noopener noreferrer">CNIL</a>{" "}
-            (DPA francesa) para herramientas de medición de audiencia. En Alemania la DSK no
-            extiende la exención a la medición de audiencia, así que allí es nuestra
-            lectura, no una posición resuelta. La página de{" "}
+            (DPA francesa) para herramientas de medición de audiencia, pero la
+            exención tiene condiciones y cada autoridad la aplica a su manera; en
+            Alemania la DSK no la extiende a la medición de audiencia. Si hace
+            falta consentimiento depende de tu autoridad y de lo que midas; ver{" "}
+            <Link href="/es/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analítica y RGPD</Link>. La página de{" "}
             <Link
               href="/es/security"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
               arquitectura de seguridad y privacidad
             </Link>{" "}
-            cubre la alineación regulatoria en detalle.
+            explica cómo se tratan los datos de los visitantes.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -252,9 +251,8 @@ export default function CookielessAnalyticsExplainedPageEs() {
           <p>
             La transición de analítica con cookies a analítica cookieless no es una
             mejora menor. Es un cambio fundamental en lo que puedes medir.
-            Modelos de atribución que eran poco fiables sobre la fracción del tráfico que acepta cookies pasan a ser útiles
-            sobre dato sin huecos de consentimiento. La optimización de campañas que se basaba en el
-            segmento que aceptaba cookies puede ahora reflejar el comportamiento real de los visitantes.
+            La atribución deja de depender de que una cookie sobreviva en el
+            navegador, y los informes son recuentos, no modelos.
           </p>
 
           <p>
@@ -280,7 +278,7 @@ export default function CookielessAnalyticsExplainedPageEs() {
 
         <CommercialModule
           locale="es"
-          hook="¿Quieres ver la analítica cookieless sobre tu propio sitio en lugar de en un diagrama? En una demo la ves midiendo tus visitas sin depender del consentimiento, sin cookies ni banner."
+          hook="¿Quieres ver la analítica cookieless sobre tu propio sitio en lugar de en un diagrama? En una demo la ves midiendo tus visitas sin cookies y sin guardar nada en el dispositivo."
         />
 
         {/* Related */}

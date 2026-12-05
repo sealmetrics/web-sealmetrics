@@ -14,13 +14,13 @@ import { mcpSetupSteps } from "@/lib/content/mcp-setup";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "AI Analytics — Private AI on Complete, EU-Hosted Data",
+  title: "AI Analytics — Private AI on Measured, EU-Hosted Data",
   description:
-    "AI analytics you can trust: complete cookieless data, a semantic MCP and private EU-hosted AI. Ask Claude or ChatGPT about revenue — no one identifiable.",
+    "AI analytics you can trust: measured cookieless data, a semantic MCP and private EU-hosted AI. Ask Claude or ChatGPT about revenue, no cookies.",
   openGraph: {
-    title: "AI Analytics — Private AI on Complete, EU-Hosted Data",
+    title: "AI Analytics — Private AI on Measured, EU-Hosted Data",
     description:
-      "Point an LLM at incomplete GA4 data and it invents answers. Sealmetrics is AI analytics done right: complete data, a semantic MCP, and private AI in the EU.",
+      "Point an LLM at incomplete GA4 data and it invents answers. Sealmetrics is AI analytics done right: measured data, a semantic MCP, and private AI in the EU.",
     type: "website",
     images: [ogImage("/ai-analytics/")],
     url: "https://sealmetrics.com/ai-analytics/",
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "AI Analytics — Private AI on Complete, EU-Hosted Data",
-    description: "Complete data. A semantic MCP. Private AI in the EU. Ask your analytics in plain language.",
+    title: "AI Analytics — Private AI on Measured, EU-Hosted Data",
+    description: "Measured, not modelled, data. A semantic MCP. Private AI in the EU. Ask your analytics in plain language.",
     images: [ogImage("/ai-analytics/")],
   },
   alternates: {
@@ -54,11 +54,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is AI analytics?",
-    a: "AI analytics is the ability to query your web and revenue data in plain language and get an answer directly — no SQL, no dashboard building, no analyst in the queue. A large language model like Claude or ChatGPT reads your analytics through a connector and returns the number, the diagnosis, or the next action. The catch is that the answer is only as trustworthy as the data underneath: point an LLM at incomplete, cookie-based analytics and it will produce confident, well-formatted, wrong answers. Sealmetrics is AI analytics built on complete cookieless data, so the answers aren't missing the visitors who reject consent.",
+    a: "AI analytics is the ability to query your web and revenue data in plain language and get an answer directly — no SQL, no dashboard building, no analyst in the queue. A large language model like Claude or ChatGPT reads your analytics through a connector and returns the number, the diagnosis, or the next action. The catch is that the answer is only as trustworthy as the data underneath: point an LLM at incomplete, cookie-based analytics and it will produce confident, well-formatted, wrong answers. Sealmetrics is AI analytics built on cookieless, aggregate data with a semantic layer the model cannot misread.",
   },
   {
-    q: "Is there a GDPR-compliant AI analytics tool?",
-    a: "Sealmetrics is AI analytics designed for GDPR from the architecture up; this is our self-assessment, not a certification. The measurement layer is cookieless and keeps no data that identifies anyone, and the AI layer runs on private, EU-hosted infrastructure. With LENS private AI, inference runs on an open-weight model (gpt-oss-120b, Apache 2.0) hosted by Scaleway in Paris, while your analytics data stays in Dublin — both in the EU. Analytics data is hosted and processed only in the EU, is never shared with any company, and is never used to train third-party models. Nothing that identifies anyone is in play.",
+    q: "Is there AI analytics designed with GDPR in mind?",
+    a: "Sealmetrics is AI analytics designed with GDPR in mind from the architecture up; this is our self-assessment, not a certification. The measurement layer is cookieless and keeps no persistent identifier (data is pseudonymised, not anonymous), and the AI layer runs on private, EU-hosted infrastructure. With LENS private AI, inference runs on an open-weight model (gpt-oss-120b, Apache 2.0) hosted by Scaleway in Paris, while your analytics data stays in Dublin — both in the EU. Analytics data is hosted and processed only in the EU, is never shared with any company, and is never used to train third-party models.",
   },
   {
     q: "Can I connect ChatGPT or Claude to my analytics?",
@@ -70,21 +70,21 @@ const faqs = [
   },
   {
     q: "How is this different from putting ChatGPT on top of GA4?",
-    a: "Two differences, both structural. First, the data: GA4 is cookie-based and consent-gated, so in the EU it typically captures a fraction of real traffic — an LLM reasoning over it is confident and wrong. Sealmetrics measures cookielessly, without depending on consent. Second, the interface: an open warehouse forces the model to guess which of hundreds of fields means 'revenue,' which produces plausible but false numbers. The Sealmetrics MCP exposes named tools with one canonical definition each, so the model cannot misread the schema. Complete data plus a constrained surface removes both failure modes.",
+    a: "Two differences, both structural. First, the data: GA4 is cookie-based and consent-gated, so in the EU it typically captures a fraction of real traffic — an LLM reasoning over it is confident and wrong. Sealmetrics measures without cookies and reports aggregates. Second, the interface: an open warehouse forces the model to guess which of hundreds of fields means 'revenue,' which produces plausible but false numbers. The Sealmetrics MCP exposes named tools with one canonical definition each, so the model cannot misread the schema. Aggregate data plus a constrained surface addresses both failure modes.",
   },
   {
     q: "Does AI analytics require cookies or personal data?",
-    a: "It does not have to. Sealmetrics measures aggregate events with no cookies, no localStorage, no persistent identifier (only an ephemeral one that rotates daily) and no data that identifies anyone, and attributes revenue last-click at the event level. Because nothing identifies anyone by construction, the AI layer cannot surface a person, reconstruct an individual journey, or run multi-touch models — it answers only what aggregate, complete data can answer, which is exactly what keeps the answers honest and compliant.",
+    a: "It does not have to. Sealmetrics measures aggregate events with no cookies, no localStorage, no stored persistent identifier (re-keyed daily), and attributes revenue last-click at the event level. Because there is no persistent identifier by construction, the AI layer cannot reconstruct an individual journey or run multi-touch models — it answers only what aggregate data can answer, which is what keeps the answers honest.",
   },
 ];
 
 const pillars = [
   {
     eyebrow: "The foundation",
-    title: "Complete data",
-    body: "AI is only as good as its input. Cookieless, first-party, no consent-driven data loss, never sampled — so every answer describes your traffic, not just the fraction that accepted a banner.",
-    metric: "0",
-    metricLabel: "visitors lost to consent, never modeled",
+    title: "Cookieless data",
+    body: "AI is only as good as its input. Cookieless, first-party, aggregate, never sampled — no cookies and nothing stored on the device, so the answer is not a modeled estimate.",
+    metric: "0 cookies",
+    metricLabel: "nothing stored on the device",
   },
   {
     eyebrow: "The interface",
@@ -103,42 +103,42 @@ const pillars = [
   {
     eyebrow: "Your choice",
     title: "Choose the algorithm",
-    body: "Use Sealmetrics private AI, or bring your own Anthropic, OpenAI, Gemini or DeepSeek key, or connect the hosted MCP from your own client. Same complete data underneath — you only pick the model.",
+    body: "Use Sealmetrics private AI, or bring your own Anthropic, OpenAI, Gemini or DeepSeek key, or connect the hosted MCP from your own client. Same measured data underneath — you only pick the model.",
     metric: "BYOK",
     metricLabel: "or private AI, or MCP",
   },
   {
     eyebrow: "The guardrail",
-    title: "No one identifiable, honest answers",
+    title: "No direct identifiers, honest answers",
     body: "Aggregate-only measurement: no per-user journeys, no cross-session identifiers, no multi-touch models. The model cannot fabricate a person because none was ever stored.",
-    metric: "0 PII",
-    metricLabel: "by construction",
+    metric: "0 direct IDs",
+    metricLabel: "stored, by construction",
   },
   {
     eyebrow: "The receipt",
     title: "Answers you can trace",
     body: "Every answer resolves to a named tool over an explicit period in your timezone, and attribution is last-click at the event level — so you can always see which metric produced the number.",
     metric: "Last-click",
-    metricLabel: "without consent gaps",
+    metricLabel: "per session, at the event level",
   },
 ];
 
 const comparisonRows: Array<{ feature: string; generic: string; native: string }> = [
-  { feature: "Data foundation", generic: "Cookie-based, consent-gated (partial)", native: "Cookieless, no consent loss" },
+  { feature: "Data foundation", generic: "Cookie-based, consent-gated (partial)", native: "Cookieless, aggregate, never sampled" },
   { feature: "How the AI reads it", generic: "Raw SQL against unseen tables", native: "Semantic MCP — named tools" },
   { feature: "Wrong-but-plausible answers", generic: "High — a staging column looks real", native: "Structurally constrained" },
-  { feature: "Personal data exposure", generic: "Possible — raw rows carry PII", native: "None — 0 PII by construction" },
+  { feature: "Personal data exposure", generic: "Possible — raw rows carry PII", native: "No direct identifiers stored; the session identifier is pseudonymised and short-lived" },
   { feature: "Where inference runs", generic: "Warehouse creds to a US model", native: "Private AI in the EU, or your key" },
   { feature: "Data residency", generic: "Mostly US", native: "EU — Dublin + Paris" },
-  { feature: "Attribution", generic: "Whatever the schema encodes", native: "Last-click on data without consent gaps" },
+  { feature: "Attribution", generic: "Whatever the schema encodes", native: "Last-click per session" },
   { feature: "Time to first answer", generic: "Build pipelines + dashboards", native: "Connect MCP, ask in words" },
 ];
 
 const useCases = [
   {
     role: "CMO",
-    headline: "Ask why ROAS moved, get an answer",
-    body: "“Why were sales soft this week?” returns a diagnosis — traffic vs conversion, which channel, which landing page — grounded in complete data, not a modeled estimate.",
+    headline: "Ask why revenue by channel moved, get an answer",
+    body: "“Why were sales soft this week?” returns a diagnosis — traffic vs conversion, which channel, which landing page — grounded in measured data, not a modeled estimate.",
   },
   {
     role: "eCommerce Manager",
@@ -148,7 +148,7 @@ const useCases = [
   {
     role: "CTO / DPO",
     headline: "An AI layer compliance signs off on",
-    body: "Private AI hosted in the EU, no data that identifies anyone, no third-party model training, a DPA included. The AI never sees a person because none was ever stored.",
+    body: "Private AI hosted in the EU, nothing that identifies a person directly, no third-party model training, a DPA included. The AI never sees a person because none was ever stored.",
   },
   {
     role: "AI builder",
@@ -191,7 +191,7 @@ export default function AiAnalyticsPage() {
             </h1>
             <p className="mt-8 text-[19px] leading-[1.6] text-ink-soft max-w-[68ch]">
               Point an LLM at incomplete, cookie-based analytics and it invents confident, wrong answers.
-              Sealmetrics is AI analytics built the other way round — complete cookieless data, a semantic
+              Sealmetrics is AI analytics built the other way round — measured cookieless data, a semantic
               MCP the model can&apos;t misread, and private AI hosted in the EU. Ask Claude or ChatGPT your
               revenue questions and get a number you can defend.
             </p>
@@ -210,7 +210,7 @@ export default function AiAnalyticsPage() {
               </Link>
             </div>
             <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.12em] mt-8">
-              Private AI · EU-hosted · 0 PII
+              Private AI · EU-hosted · No direct identifiers
             </p>
           </div>
         </div>
@@ -220,14 +220,14 @@ export default function AiAnalyticsPage() {
         answer={
           <>
             AI analytics is only as trustworthy as the data beneath it. Sealmetrics pairs{" "}
-            <strong>cookieless data with no consent gaps</strong> with a <strong>semantic MCP</strong> and{" "}
+            <strong>cookieless, aggregate data</strong> with a <strong>semantic MCP</strong> and{" "}
             <strong>private AI hosted in the EU</strong> (LENS AI), so an LLM answers your revenue
-            questions from complete data it cannot misread — with no data that identifies anyone in play.
+            questions from data it cannot misread.
           </>
         }
         bullets={[
           <>Generic AI on GA4: partial data, PII risk, US inference, plausible-but-wrong answers.</>,
-          <>Sealmetrics: complete data, 0 PII, EU private AI, last-click attribution without consent gaps.</>,
+          <>Sealmetrics: cookieless data, no direct identifiers stored, EU private AI, last-click attribution.</>,
           <>Connect Claude, ChatGPT, Cursor or Claude Code via MCP — or bring your own model key.</>,
         ]}
       />
@@ -418,15 +418,16 @@ export default function AiAnalyticsPage() {
             ))}
           </div>
           <p className="mt-10 text-[15px] leading-[1.6] text-ink-soft max-w-[720px]">
-            The compliance case rests on architecture, not a certificate — designed for GDPR (self-assessed), ePrivacy-clean,
-            EU-hosted in Dublin, DPA included. For the full posture, see{" "}
+            The privacy case rests on architecture, not a certificate — designed with GDPR in mind (self-assessed, not certified),
+            visitor data hosted and processed in the EU (Dublin), DPA included. For the full posture, see{" "}
             <Link href="/security" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
               security &amp; compliance
             </Link>{" "}
-            and how it holds up as{" "}
+            and what{" "}
             <Link href="/glossary/gdpr-analytics-compliance" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-              GDPR-compliant analytics
-            </Link>
+              GDPR analytics compliance
+            </Link>{" "}
+            involves
             .
           </p>
         </div>
@@ -446,10 +447,10 @@ export default function AiAnalyticsPage() {
               Four steps, about two minutes. What makes this different from every other analytics MCP
               is what sits behind it: the visitor data path is EU-only, hosted in Dublin; the model
               runs on Scaleway in Paris or on your own key; and the measurement is aggregated and
-              keeps no data that identifies anyone, so there is no personal identifier to hand a model in the first place.
-              Attribution is last-click on the complete dataset — see{" "}
+              stores no direct identifier; the session identifier is pseudonymised and short-lived, so there is no persistent personal identifier to hand a model in the first place.
+              Attribution is last-click on measured, unmodelled data — see{" "}
               <Link href="/complete-data" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-                complete data
+                measured, not modelled
               </Link>{" "}
               for why that matters more than the model you pick.
             </p>
@@ -495,7 +496,7 @@ export default function AiAnalyticsPage() {
         locale="en"
         titleEn={
           <>
-            Give your AI complete data.{" "}
+            Give your AI measured data.{" "}
             <em className="not-italic font-medium text-acid">
               Then trust what it tells you.
             </em>
@@ -503,14 +504,14 @@ export default function AiAnalyticsPage() {
         }
         titleEs={
           <>
-            Dale a tu IA datos completos.{" "}
+            Dale a tu IA datos medidos.{" "}
             <em className="not-italic font-medium text-acid">
               Y fíate de lo que te diga.
             </em>
           </>
         }
-        ledeEn="Book a demo and ask LENS AI a question about your own traffic. Complete cookieless data, private AI in the EU, nothing that identifies anyone. Thirty minutes, on your numbers."
-        ledeEs="Reserva una demo y hazle a LENS AI una pregunta sobre tu propio tráfico. Dato cookieless completo, IA privada en la UE, ningún dato que identifique a nadie. Treinta minutos, sobre tus números."
+        ledeEn="Book a demo and ask LENS AI a question about your own traffic. Cookieless data, private AI in the EU. Thirty minutes, on your numbers."
+        ledeEs="Reserva una demo y hazle a LENS AI una pregunta sobre tu propio tráfico. Dato sin cookies, IA privada en la UE. Treinta minutos, sobre tus números."
         primaryTextEn="Book a Demo →"
         primaryTextEs="Reserva una demo →"
       />

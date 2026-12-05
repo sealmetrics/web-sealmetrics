@@ -130,7 +130,7 @@ export const prestashopEn: ProblemLandingContent = {
           did not record 29% of visits. The mechanism does not depend on the
           platform: a tag that waits for consent never sees the visitor who says
           no. The argument in full is on{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
         </>
       )],
       ["02", "The loss is uneven by channel", "On that store, Sealmetrics recorded 11% more direct traffic than GA4 but 37–52% more from paid campaigns, so a consent-based channel report tilts toward traffic you already had."],
@@ -165,12 +165,12 @@ export const prestashopEn: ProblemLandingContent = {
   roles: {
     tag: "What stays, what changes",
     title: <>Nothing is ripped out.<br /><em>The decision moves.</em></>,
-    body: "Each tool keeps the job it does well. Sealmetrics takes the one a consent-gated tag cannot do: telling you which channels produced the orders.",
+    body: "Each tool keeps the job it does well. Sealmetrics takes one job: telling you which channels produced the orders.",
     items: [
       { role: "PrestaShop back office", need: "Stays: the order and catalogue view.", how: "Orders, products, customers and vouchers stay in PrestaShop, and Sealmetrics is checked against its order totals.", link: { label: "One number for marketing and finance", href: "/use-cases/single-source-of-truth/" } },
       { role: "GA4", need: "Can stay, for Google Ads.", how: "Many teams keep it as the Google Ads conduit while budget decisions move to the measured base.", link: { label: "GA4 migration plan", href: "/use-cases/ga4-migration/" } },
       { role: "Meta and Google pixels", need: "Stay for bidding, behind consent.", how: "Sealmetrics does not send conversions to ad platforms, so the platforms keep their own consent-gated setup.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
-      { role: "Sealmetrics", need: "Becomes the channel view.", how: "Revenue by channel, campaign and creative on every recorded session, checked against PrestaShop's orders.", link: { label: "Complete data", href: "/complete-data/" } },
+      { role: "Sealmetrics", need: "Becomes the channel view.", how: "Revenue by channel, campaign and creative on every recorded session, checked against PrestaShop's orders.", link: { label: "Measured data", href: "/complete-data/" } },
     ],
   },
 
@@ -214,8 +214,8 @@ export const prestashopEn: ProblemLandingContent = {
     { question: "Does it track product combinations?", answer: "Yes. The attributes of a product combination, such as size, colour or material, are recorded with the items of the purchase, together with product name, ID, SKU, price, category and brand." },
     { question: "Does it work with a multilingual PrestaShop store?", answer: "Yes. The module works with all PrestaShop languages: product names are sent in the shopper's current language, category names are localised and manufacturer names are included." },
     { question: "Why is a PrestaShop purchase missing in Sealmetrics?", answer: "Check that the order confirmation page loads after payment, because that is where the purchase is sent, and that the module's order confirmation hook is registered. Then test with the default theme to rule out a theme that bypasses it." },
-    { question: "Does Sealmetrics replace PrestaShop's statistics or GA4?", answer: "It replaces neither by default. The PrestaShop back office stays the source for orders, products and customers, and GA4 can stay as the Google Ads conduit. Sealmetrics becomes the channel and revenue view, measured without consent loss and checked against PrestaShop's order totals." },
-    { question: "Will I need to change my consent banner?", answer: "Not necessarily for the analytics: the module sets no cookie and collects no customer data. Ad pixels, chat tools or A/B testing that do store data still need consent, and whether your store is exempt for analytics depends on its configuration and your national authority's criteria." },
+    { question: "Does Sealmetrics replace PrestaShop's statistics or GA4?", answer: "It replaces neither by default. The PrestaShop back office stays the source for orders, products and customers, and GA4 can stay as the Google Ads conduit. Sealmetrics becomes the channel and revenue view, measured without cookies and checked against PrestaShop's order totals." },
+    { question: "Will I need to change my consent banner?", answer: "The module sets no cookie, stores nothing on the shopper's device and collects no customer data. Whether consent is required depends on your authority and on what you measure, including the attribution of orders to channels; see /gdpr-analytics. Ad pixels, chat tools or A/B testing that store data on the device still need consent." },
   ],
 
   final: {
@@ -315,7 +315,7 @@ export const prestashopEs: ProblemLandingContent = {
           registró el 29% de las visitas. El mecanismo no depende de la plataforma:
           una etiqueta que espera al consentimiento nunca ve al visitante que dice que
           no. El argumento completo está en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">el pilar de dato medido</Link>.
         </>
       )],
       ["02", "La pérdida es desigual por canal", "En esa tienda, Sealmetrics registró un 11% más de tráfico directo que GA4, pero entre un 37% y un 52% más desde campañas de pago, así que un informe por canal con consentimiento se inclina hacia el tráfico que ya tenías."],
@@ -350,12 +350,12 @@ export const prestashopEs: ProblemLandingContent = {
   roles: {
     tag: "Qué se queda y qué cambia",
     title: <>No se arranca nada.<br /><em>Se mueve la decisión.</em></>,
-    body: "Cada herramienta conserva el trabajo que hace bien. Sealmetrics asume el que no puede hacer una etiqueta con consentimiento: decirte qué canales produjeron los pedidos.",
+    body: "Cada herramienta conserva el trabajo que hace bien. Sealmetrics asume uno: decirte qué canales produjeron los pedidos.",
     items: [
       { role: "Back office de PrestaShop", need: "Se queda: la visión de pedidos y catálogo.", how: "Pedidos, productos, clientes y cupones siguen en PrestaShop, y Sealmetrics se contrasta con sus totales de pedidos.", link: { label: "Una cifra para marketing y finanzas", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "GA4", need: "Puede quedarse, para Google Ads.", how: "Muchos equipos lo mantienen como vía hacia Google Ads mientras las decisiones de presupuesto pasan a la base medida.", link: { label: "Sealmetrics frente a GA4", href: "/es/vs-ga4/" } },
       { role: "Píxeles de Meta y Google", need: "Se quedan para las pujas, con consentimiento.", how: "Sealmetrics no envía conversiones a las plataformas, así que estas mantienen su propia configuración sujeta a consentimiento.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
-      { role: "Sealmetrics", need: "Pasa a ser la visión por canal.", how: "Ingresos por canal, campaña y creatividad en cada sesión registrada, contrastados con los pedidos de PrestaShop.", link: { label: "Datos completos", href: "/es/complete-data/" } },
+      { role: "Sealmetrics", need: "Pasa a ser la visión por canal.", how: "Ingresos por canal, campaña y creatividad en cada sesión registrada, contrastados con los pedidos de PrestaShop.", link: { label: "Datos medidos", href: "/es/complete-data/" } },
     ],
   },
 
@@ -399,8 +399,8 @@ export const prestashopEs: ProblemLandingContent = {
     { question: "¿Mide las combinaciones de producto?", answer: "Sí. Los atributos de una combinación, como la talla, el color o el material, se recogen con los artículos de la compra, junto con el nombre, el ID, el SKU, el precio, la categoría y la marca del producto." },
     { question: "¿Funciona con una tienda PrestaShop en varios idiomas?", answer: "Sí. El módulo funciona con todos los idiomas de PrestaShop: los nombres de producto se envían en el idioma que ve el comprador, los de categoría van localizados y se incluye el nombre del fabricante." },
     { question: "¿Por qué falta una compra de PrestaShop en Sealmetrics?", answer: "Comprueba que la página de confirmación del pedido carga tras el pago, porque es ahí donde se envía la compra, y que el hook de confirmación del módulo está registrado. Después prueba con el tema por defecto para descartar un tema que lo evite." },
-    { question: "¿Sealmetrics sustituye a las estadísticas de PrestaShop o a GA4?", answer: "Por defecto no sustituye a ninguno. El back office de PrestaShop sigue siendo la fuente de pedidos, productos y clientes, y GA4 puede quedarse como vía hacia Google Ads. Sealmetrics pasa a ser la visión de canal e ingresos, medida sin pérdida por consentimiento y contrastada con los totales de pedidos de PrestaShop." },
-    { question: "¿Tendré que cambiar mi banner de consentimiento?", answer: "No necesariamente por la analítica: el módulo no instala cookies ni recoge datos de clientes. Los píxeles publicitarios, los chats o el A/B testing que sí guardan datos siguen necesitando consentimiento, y que tu tienda quede exenta para la analítica depende de su configuración y de los criterios de tu autoridad nacional." },
+    { question: "¿Sealmetrics sustituye a las estadísticas de PrestaShop o a GA4?", answer: "Por defecto no sustituye a ninguno. El back office de PrestaShop sigue siendo la fuente de pedidos, productos y clientes, y GA4 puede quedarse como vía hacia Google Ads. Sealmetrics pasa a ser la visión de canal e ingresos, medida sin cookies y contrastada con los totales de pedidos de PrestaShop." },
+    { question: "¿Tendré que cambiar mi banner de consentimiento?", answer: "El módulo no instala cookies, no guarda nada en el dispositivo del comprador y no recoge datos de clientes. Si hace falta consentimiento depende de tu autoridad y de lo que midas, incluida la atribución de pedidos a canales; ver /es/gdpr-analytics. Los píxeles publicitarios, los chats o el A/B testing que guardan datos en el dispositivo siguen necesitando consentimiento." },
   ],
 
   final: {

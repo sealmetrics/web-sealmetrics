@@ -10,11 +10,11 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Privacy end to end — Sealmetrics",
   description:
-    "Private from the first hit to AI processing. No cookies, nothing that identifies anyone, EU-hosted — and an AI in Europe that never trains on your data.",
+    "Private from the first hit to AI processing. No cookies, no persistent identifier, EU-hosted — and an AI in Europe that never trains on your data.",
   openGraph: {
     title: "Privacy end to end — Sealmetrics",
     description:
-      "Private from collection to AI. No cookies, no data that identifies anyone, EU-hosted, and a private EU AI that never trains on your data.",
+      "Private from collection to AI. No cookies, no persistent identifier, EU-hosted, and a private EU AI that never trains on your data.",
     type: "website",
     images: [ogImage("/privacy-end-to-end/")],
     url: "https://sealmetrics.com/privacy-end-to-end/",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Privacy end to end — Sealmetrics",
-    description: "Private from collection to AI. No cookies, no data that identifies anyone, EU-hosted, and a private EU AI that never trains on your data.",
+    description: "Private from collection to AI. No cookies, no persistent identifier, EU-hosted, and a private EU AI that never trains on your data.",
     images: [ogImage("/privacy-end-to-end/")],
   },
   alternates: {
@@ -38,8 +38,8 @@ const STEPS = [
   {
     n: "01",
     title: "Collection",
-    p: "An 846-byte pixel records events — no cookies, nothing stored on the device, only an ephemeral identifier that rotates daily. Measurement is limited to the site's own audience statistics, so traffic is measured without consent-driven loss.",
-    tags: ["No cookies", "No data that identifies anyone", "Nothing on the device"],
+    p: "An 846-byte pixel records events — no cookies and nothing stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Measurement is aggregate and limited to the site's own audience statistics.",
+    tags: ["No cookies", "No persistent identifier", "Nothing on the device"],
   },
   {
     n: "02",
@@ -120,12 +120,12 @@ export default function PrivacyEndToEndPage() {
             <Link href="/security" className="text-brand font-medium border-b border-brand/30 hover:border-brand">
               security page
             </Link>
-            , or see the legal basis for measuring without banners in{" "}
+            , or read how consent rules apply to cookieless measurement in{" "}
             <Link
               href="/consentless-analytics"
               className="text-brand font-medium border-b border-brand/30 hover:border-brand"
             >
-              consentless analytics
+              cookieless analytics and consent
             </Link>
             .
           </p>

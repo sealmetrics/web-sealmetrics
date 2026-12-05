@@ -255,15 +255,15 @@ export default function ConsentModeMeasuredVsModelledPageEs() {
               <li><strong>Webs por debajo del umbral.</strong> Una propiedad que nunca alcanza los requisitos no recibe modelado de comportamiento: solo la parte con consentimiento.</li>
             </ul>
 
-            <h2 className={h2}>La alternativa: medir sin necesitar consentimiento</h2>
+            <h2 className={h2}>La alternativa: medir sin cookies</h2>
             <p>
-              La otra forma de cerrar el hueco es dejar de depender de las cookies de
+              La otra vía es dejar de depender de las cookies de
               analítica. Sealmetrics no guarda nada en el dispositivo del visitante y lee el
               origen de cada página de llegada a partir de sus UTM o su referrer, así que
               cada visita y cada conversión se observa con su canal en lugar de estimarse. No
               se modela nada, y las mismas cifras están en el dashboard, la API y la
               exportación. La arquitectura se explica en{" "}
-              <Link href="/es/complete-data" className={link}>datos completos</Link>.
+              <Link href="/es/complete-data" className={link}>medido, no modelado</Link>.
             </p>
             <p>
               Tiene sus propios límites, y son los inversos de los de Consent Mode.

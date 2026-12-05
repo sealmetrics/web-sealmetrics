@@ -17,9 +17,9 @@ const SLUG = "last-click-vs-modelled-attribution";
 const URL = `/es/blog/${SLUG}`;
 const HEADLINE = "Último clic frente a atribución modelada: en qué acierta cada una";
 const DESCRIPTION =
-  "La atribución basada en datos responde mejor pregunta en los recorridos que ve; el último clic, una más estrecha sin consentimiento. Cuándo usar cada una.";
+  "La atribución basada en datos responde mejor pregunta en los recorridos que ve; el último clic, una más estrecha y auditable. Cuándo usar cada una.";
 const SOCIAL =
-  "Atribución basada en datos de GA4, modelos de las plataformas, marketing mix y tests de incrementalidad frente al último clic sin pérdida por consentimiento. Dónde falla cada uno y cómo combinarlos.";
+  "Atribución basada en datos de GA4, modelos de las plataformas, marketing mix y tests de incrementalidad frente al último clic por sesión. Dónde falla cada uno y cómo combinarlos.";
 
 export const metadata: Metadata = {
   title: "Último clic frente a atribución modelada",
@@ -55,7 +55,7 @@ const FAQ = [
   {
     question: "¿Es mejor la atribución basada en datos que el último clic?",
     answer:
-      "Responde a una pregunta mejor —cuánto aportó cada punto de contacto—, pero solo en los recorridos que puede observar, que necesitan un identificador persistente y, en Europa, consentimiento de cookies. El último clic responde a una pregunta más estrecha y puede funcionar sin consentimiento. La basada en datos es mejor para pujar dentro de una plataforma; el último clic sobre datos completos suele ser más fiable para repartir presupuesto entre canales.",
+      "Responde a una pregunta mejor —cuánto aportó cada punto de contacto—, pero solo en los recorridos que puede observar, que necesitan un identificador persistente y, en Europa, consentimiento de cookies. El último clic por sesión responde a una pregunta más estrecha y no necesita un identificador persistente. La basada en datos es mejor para pujar dentro de una plataforma; el último clic conciliado con los pedidos reales suele ser más fiable para repartir presupuesto entre canales.",
   },
   {
     question: "¿Qué modelos de atribución sigue ofreciendo GA4?",
@@ -124,7 +124,7 @@ export default function LastClickVsModelledAttributionPageEs() {
             modelada estima cuánto aportó cada punto de contacto. El modelo responde a la
             mejor pregunta, pero un modelo a nivel de usuario solo ve los recorridos que
             puede seguir, que en Europa son los de visitantes que aceptaron cookies. Usa
-            los modelos de las plataformas para pujar, el último clic sin pérdida por consentimiento para
+            los modelos de las plataformas para pujar, el último clic conciliado con los pedidos reales para
             repartir presupuesto, y experimentos o marketing mix models para valorar la
             parte alta del embudo.
           </p>
@@ -135,7 +135,7 @@ export default function LastClickVsModelledAttributionPageEs() {
               <li>GA4 ofrece hoy tres modelos: basado en datos, último clic en canales de pago y orgánicos, y último clic en canales de pago de Google. Primer clic, lineal, deterioro temporal y basado en la posición desaparecieron en noviembre de 2023.</li>
               <li>La atribución basada en datos hace algo que el último clic no puede: acredita las asistencias comparando recorridos que convierten y que no. Es una ventaja real, no marketing.</li>
               <li>Su debilidad está en lo que la alimenta. Un modelo a nivel de usuario aprende de los recorridos que puede seguir, y seguir a una persona exige un identificador persistente y, en Europa, consentimiento.</li>
-              <li>El último clic es estrecho pero auditable, igual para todos los canales y posible sin consentimiento, así que sus totales se pueden conciliar con los pedidos reales.</li>
+              <li>El último clic es estrecho pero auditable, igual para todos los canales y posible sin un identificador persistente, así que sus totales se pueden conciliar con los pedidos reales.</li>
               <li>La parte alta del embudo se valora mejor con tests de incrementalidad y marketing mix models, que trabajan con datos agregados, que cambiando de modelo de atribución.</li>
             </ul>
           </div>
@@ -190,7 +190,7 @@ export default function LastClickVsModelledAttributionPageEs() {
               <li><strong>Es auditable.</strong> Cualquiera puede comprobar por qué una conversión se acreditó donde se acreditó, y obtener la misma respuesta mañana.</li>
               <li><strong>Es la misma regla para todos los canales.</strong> Un modelo de plataforma acredita sus propios anuncios; una única regla aplicada a todo el tráfico no toma partido entre Google, Meta y el email.</li>
               <li><strong>Es estable.</strong> GA4 advierte de que las conversiones pueden reatribuirse hasta siete días después de producirse, y cambiar el modelo de los informes reescribe el histórico. Una cifra basada en reglas no se mueve a posteriori.</li>
-              <li><strong>Puede funcionar sin consentimiento.</strong> El último clic por sesión no necesita identificador, así que no depende del consentimiento y sus totales se pueden conciliar con los pedidos que realmente entraron.</li>
+              <li><strong>No necesita un identificador persistente.</strong> El último clic por sesión funciona dentro de una sola visita, así que no necesita cookies y sus totales se pueden conciliar con los pedidos que realmente entraron.</li>
             </ul>
 
             <h2 className={h2}>Dónde falla cada una</h2>
@@ -237,7 +237,7 @@ export default function LastClickVsModelledAttributionPageEs() {
                 </thead>
                 <tbody>
                   <tr><td className={td}>Pujas y presupuestos dentro de Google Ads o Meta</td><td className={td}>La atribución de la propia plataforma; es lo que optimiza su algoritmo</td></tr>
-                  <tr><td className={td}>Reparto semanal de presupuesto entre canales y campañas</td><td className={td}>Último clic sin pérdida por consentimiento, conciliado con los pedidos reales</td></tr>
+                  <tr><td className={td}>Reparto semanal de presupuesto entre canales y campañas</td><td className={td}>Último clic por sesión, conciliado con los pedidos reales</td></tr>
                   <tr><td className={td}>Si una campaña de parte alta del embudo aporta ingresos</td><td className={td}>Un test de incrementalidad: una audiencia de control o zonas sin la campaña</td></tr>
                   <tr><td className={td}>Mix anual de canales, medios offline incluidos</td><td className={td}>Un marketing mix model sobre inversión y resultados agregados</td></tr>
                   <tr><td className={td}>La cifra que firma finanzas</td><td className={td}>Una cifra basada en reglas contrastada con el sistema de pedidos</td></tr>
@@ -245,7 +245,7 @@ export default function LastClickVsModelledAttributionPageEs() {
               </table>
             </div>
             <p>
-              En la práctica, las capas trabajan juntas. El último clic sobre datos completos
+              En la práctica, las capas trabajan juntas. El último clic conciliado con los pedidos reales
               es la base diaria; los experimentos se hacen unas cuantas veces al año sobre las
               campañas cuyo valor no ve el último clic; un marketing mix model, donde exista el
               histórico, fija el marco anual; y las plataformas siguen pujando con sus
@@ -275,7 +275,7 @@ export default function LastClickVsModelledAttributionPageEs() {
               sesiones, ni atribución basada en datos, porque cada una de esas cosas necesita
               un identificador persistente que no crea. Lo que sí puede aportar a la medición
               modelada son los datos de entrada: conversiones e ingresos agregados por canal y
-              campaña, medidos sin pérdida por consentimiento y disponibles por API y con el conector de
+              campaña, medidos sin cookies y disponibles por API y con el conector de
               BigQuery para un marketing mix model o la lectura de un experimento. El modelo
               se describe en{" "}
               <Link href="/es/use-cases/revenue-attribution" className={link}>atribución de ingresos por campaña</Link>.
@@ -284,7 +284,7 @@ export default function LastClickVsModelledAttributionPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Atribución modelada sobre la parte que consiente, o último clic sin pérdida por consentimiento? Ve las dos sobre tu propio mix de canales, conciliadas con tus pedidos."
+            hook="¿Atribución modelada sobre la parte que consiente, o último clic por sesión conciliado con tus pedidos? Ve las dos sobre tu propio mix de canales."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

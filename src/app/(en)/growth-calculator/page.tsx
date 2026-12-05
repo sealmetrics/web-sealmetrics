@@ -10,10 +10,10 @@ import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Growth Calculator — Sealmetrics",
-  description: "How much revenue could you scale with complete data? Enter your numbers and see the growth potential your current analytics cannot show you.",
+  description: "How much revenue could you scale with measured data? Enter your numbers and see the growth potential your current analytics cannot show you.",
   openGraph: {
     title: "Growth Calculator — Sealmetrics",
-    description: "How much revenue could you scale with complete data? Enter your numbers and see the growth potential your current analytics cannot show you.",
+    description: "How much revenue could you scale with measured data? Enter your numbers and see the growth potential your current analytics cannot show you.",
     type: "website",
     images: [ogImage("/growth-calculator/")],
     url: "https://sealmetrics.com/growth-calculator/",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Growth Calculator — Sealmetrics",
-    description: "How much revenue could you scale with complete data? Enter your numbers and see the growth potential your current analytics cannot show you.",
+    description: "How much revenue could you scale with measured data? Enter your numbers and see the growth potential your current analytics cannot show you.",
     images: [ogImage("/growth-calculator/")],
   },
   alternates: { canonical: "https://sealmetrics.com/growth-calculator/", languages: getAlternates("/growth-calculator") },
@@ -35,7 +35,7 @@ export default function Page() {
     <V5Page>
       <Breadcrumbs items={[{ label: "Growth Calculator" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Growth Calculator", url: "/growth-calculator" }])} />
-      <JsonLd data={webApplicationSchema({ name: "Growth Calculator", description: "Estimate the revenue growth potential of switching to complete analytics.", url: "/growth-calculator" })} />
+      <JsonLd data={webApplicationSchema({ name: "Growth Calculator", description: "Estimate the revenue growth potential of switching to measured, unmodelled analytics.", url: "/growth-calculator" })} />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-10">
         <div className="max-w-[900px] mx-auto px-5 sm:px-8 text-center">
@@ -46,7 +46,7 @@ export default function Page() {
             How much growth is <em>hiding</em> in your unmeasured traffic?
           </h1>
           <p className="text-ink-soft mt-8 mx-auto max-w-[58ch] leading-[1.55]" style={{ fontSize: "clamp(16px, 1.3vw, 19px)" }}>
-            Your analytics capture a fraction of real traffic. Enter your numbers and see where complete data tells you to scale.
+            Your analytics capture a fraction of real traffic. Enter your numbers and see where measured data tells you to scale.
           </p>
         </div>
       </section>

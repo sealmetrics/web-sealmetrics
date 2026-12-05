@@ -10,13 +10,13 @@ import { CommercialModule } from "@/components/ui/CommercialModule";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "Analítica conforme con RGPD sin banners de consentimiento",
+  title: "Cuándo necesita banner la analítica: RGPD y ePrivacy",
   description:
-    "Hacer analítica sin banners es legalmente posible bajo RGPD y ePrivacy. Aprende la base jurídica, los criterios de la CNIL y los requisitos técnicos.",
+    "¿Cuándo puede funcionar la analítica sin banner de consentimiento según el RGPD y ePrivacy? Base jurídica, criterios de la CNIL y condiciones técnicas.",
   openGraph: {
-    title: "Analítica conforme con RGPD sin banners de consentimiento",
+    title: "Cuándo necesita banner la analítica: RGPD y ePrivacy",
     description:
-      "Bajo condiciones específicas, RGPD y ePrivacy permiten analítica sin consentimiento. Aquí está cómo.",
+      "En ciertas condiciones, el RGPD y ePrivacy permiten medir audiencia sin consentimiento. Te explicamos cuáles.",
     type: "article",
     url: "https://sealmetrics.com/es/blog/gdpr-analytics-without-consent/",
     siteName: "Sealmetrics",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Analítica conforme con RGPD sin banners de consentimiento",
-    description: "Bajo condiciones específicas, RGPD y ePrivacy permiten analítica sin consentimiento. Aquí está cómo.",
+    title: "Cuándo necesita banner la analítica: RGPD y ePrivacy",
+    description: "En ciertas condiciones, el RGPD y ePrivacy permiten medir audiencia sin consentimiento. Te explicamos cuáles.",
     images: ["https://sealmetrics.com/og/blog/gdpr-analytics-without-consent.png"],
   },
   alternates: {
@@ -41,8 +41,8 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica RGPD sin consentimiento" }]} locale="es" />
-      <JsonLd data={articleSchema({ headline: "Analítica conforme con RGPD sin banners de consentimiento: cómo funciona", description: "La analítica sin banners de consentimiento es legalmente posible bajo RGPD y ePrivacy.", ...dates, url: "/es/blog/gdpr-analytics-without-consent", category: "Regulación", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
+      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Cuándo necesita banner la analítica" }]} locale="es" />
+      <JsonLd data={articleSchema({ headline: "Cuándo necesita banner la analítica: qué dicen el RGPD y la ePrivacy", description: "¿Cuándo puede funcionar la analítica sin banner de consentimiento según el RGPD y ePrivacy? Base jurídica, criterios de la CNIL y condiciones técnicas.", ...dates, url: "/es/blog/gdpr-analytics-without-consent", category: "Regulación", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "Analítica RGPD sin consentimiento", url: "/es/blog/gdpr-analytics-without-consent" }])} />
       <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
@@ -52,7 +52,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
             Regulación
           </span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-            Analítica conforme con RGPD sin banners de consentimiento: cómo funciona
+            Cuándo necesita banner la analítica: qué dicen el RGPD y la ePrivacy
           </h1>
           <PostByline
               {...dates}
@@ -68,11 +68,11 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
             Conclusiones clave
           </h2>
           <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
-            <li>La analítica sin consentimiento es legalmente posible tanto bajo RGPD (Art. 6(1)(f) interés legítimo) como bajo ePrivacy (el Art. 5(3) no aplica si no se almacena nada en el dispositivo del usuario).</li>
+            <li>La analítica sin consentimiento puede ser posible con condiciones: el RGPD ofrece el interés legítimo (art. 6(1)(f)) y, en ePrivacy, leer información del dispositivo sigue siendo acceso según el art. 5(3), así que todo depende de la exención de medición de audiencia que aplique tu autoridad.</li>
             <li>La CNIL ha publicado criterios específicos para analítica exenta de consentimiento: solo output estadístico anónimo, sin cross-site tracking, sin uso publicitario y, como mínimo, anonimización de IP.</li>
-            <li>Hay que cumplir seis requisitos técnicos: sin cookies, sin localStorage, sin identificador persistente, sin datos que identifiquen a nadie, solo first-party y residencia de dato en UE — cualquier fallo invalida el enfoque.</li>
-            <li>El Digital Omnibus de la UE crearía un marco armonizado a nivel UE autorizando explícitamente la analítica first-party sin consentimiento, reemplazando el patchwork actual de interpretaciones por DPA nacional.</li>
-            <li>Sealmetrics se construyó desde cero para operar sin consentimiento — sin cookies, sin PII, infraestructura solo UE — cumpliendo simultáneamente los requisitos de CNIL, ePrivacy y RGPD.</li>
+            <li>Hay que cumplir seis requisitos técnicos: sin cookies, sin localStorage, sin identificador persistente, nada que identifique directamente a una persona, solo first-party y residencia de dato en UE — cualquier fallo invalida el enfoque.</li>
+            <li>La propuesta Digital Omnibus de la Comisión (COM(2025) 837) añadiría una excepción común en toda la UE para la medición de audiencia agregada. Sigue en negociación y no es ley.</li>
+            <li>Sealmetrics es analítica sin cookies: no guarda nada en el dispositivo, no tiene identificador persistente, la medición es agregada y los datos de visitantes se alojan y procesan en la UE. El dato es seudonimizado, no anónimo.</li>
           </ul>
         </div>
 
@@ -159,10 +159,10 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
           </p>
 
           <p>
-            Esta es la base arquitectónica de la analítica sin consentimiento.
-            No se trata de encontrar una exención al requisito. Se trata de
-            construir la analítica de forma que el requisito nunca llegue a
-            aplicar.
+            Por eso importa la arquitectura, y por eso ninguna herramienta
+            puede prometer el resultado: la exención tiene condiciones, cada
+            autoridad la aplica a su manera y en Alemania la cuestión no está
+            resuelta.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -226,7 +226,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Tu analítica actual superaría los criterios de exención de la CNIL? En una demo repasamos requisito a requisito cómo los cumple Sealmetrics midiendo tu propio tráfico."
+            hook="¿Tu analítica actual guarda algo en el dispositivo de tus visitantes? En una demo repasamos qué recoge Sealmetrics y nuestra autoevaluación frente a los criterios de la CNIL."
           />
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -254,7 +254,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
             </li>
             <li className="flex items-start gap-3 text-[0.95rem]">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
-              <strong className="font-semibold text-text-primary">Sin datos que identifiquen a nadie</strong> &mdash; sin almacenar IPs, sin perfiles a nivel de usuario
+              <strong className="font-semibold text-text-primary">Nada que identifique directamente a una persona</strong> &mdash; sin almacenar IPs, sin perfiles a nivel de usuario
             </li>
             <li className="flex items-start gap-3 text-[0.95rem]">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
@@ -286,20 +286,17 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
           </h2>
 
           <p>
-            La directiva propuesta del Digital Omnibus UE reforzaría
-            significativamente la base legal de la analítica sin consentimiento.
-            El borrador del reglamento autoriza explícitamente la analítica
-            first-party sin consentimiento bajo RGPD, siempre que se limite a
-            medición de audiencia y no implique cross-site tracking.
+            La propuesta Digital Omnibus de la Comisión (COM(2025) 837), que es
+            un reglamento y no una directiva, añadiría una excepción común en
+            toda la UE para la medición de audiencia agregada. Sigue en
+            negociación: los textos del Consejo de 2026 han cambiado o suprimido
+            ese artículo. No es ley.
           </p>
 
           <p>
-            Si se adopta tal como está propuesto, el Omnibus crearía un marco
-            armonizado a nivel UE reemplazando el patchwork actual de
-            interpretaciones por DPA nacional. Las herramientas que cumplan los
-            criterios técnicos de arriba tendrían autorización legal explícita
-            en lugar de depender del argumento de interés legítimo y la guía de
-            exención estilo CNIL.
+            Mientras no se apruebe un texto final, siguen aplicándose las normas
+            nacionales descritas arriba, y cada autoridad interpreta la excepción
+            a su manera.
           </p>
 
           <p>
@@ -316,12 +313,11 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
-            Cómo logra Sealmetrics el cumplimiento sin consentimiento
+            Cómo está construido Sealmetrics
           </h2>
 
           <p>
-            Sealmetrics se construyó desde cero para operar sin consentimiento.
-            No es una feature añadida a una plataforma con cookies&mdash; es la
+            Sealmetrics se construyó sin cookies desde cero. No es una feature añadida a una plataforma con cookies&mdash; es la
             base arquitectónica.
           </p>
 
@@ -343,31 +339,30 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
           </p>
 
           <p>
-            Toda la data se procesa y almacena en infraestructura UE. No se
-            guarda ningún dato que identifique a nadie. No se crean perfiles individuales. El
-            output es medición de audiencia agregada&mdash; pageviews, sesiones,
-            fuentes, eventos de conversión&mdash; sin perder tráfico
-            porque no existe la barrera del consentimiento.
+            Los datos de visitantes se alojan y procesan en la UE. Están
+            seudonimizados, no son anónimos, y no se crean perfiles
+            individuales. El resultado es medición de audiencia
+            agregada&mdash; páginas vistas, sesiones, fuentes y eventos de
+            conversión.
           </p>
 
           <p>
-            Esta arquitectura está diseñada para cumplir a la vez los criterios
-            de exención de la CNIL, los requisitos del art. 5(3) de ePrivacy y
-            la base de interés legítimo del RGPD. Sealmetrics no guarda nada que
-            identifique a nadie, es cookieless y está diseñada para el RGPD
-            desde la arquitectura (autoevaluación, no certificación).
-          </p>
-
-          <p>
-            El resultado: analítica enterprise sin huecos de consentimiento en los
-            datos, cero complejidad de{" "}
+            Sealmetrics ha publicado autoevaluaciones frente a los criterios
+            de la CNIL y otros marcos nacionales. Ninguna es una
+            certificación: ninguna autoridad de control certifica
+            herramientas de analítica. Si hace falta consentimiento depende
+            de tu autoridad y de lo que midas; ver{" "}
             <Link
-              href="/es/glossary/consent-management-platform"
+              href="/es/gdpr-analytics"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
-              gestión de consentimiento
-            </Link>{" "}
-            y compliance regulatorio total. Puedes{" "}
+              analítica y RGPD por país
+            </Link>
+            .
+          </p>
+
+          <p>
+            Puedes{" "}
             <Link
               href="/es/security"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
@@ -387,7 +382,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
 
         <CommercialModule
           locale="es"
-          hook="¿Cuánto dato recuperarías midiendo sin banner? Una herramienta con banner no mide a quien lo rechaza — ve en una demo tus informes sin esa pérdida por consentimiento."
+          hook="Medir sin cookies es una decisión de arquitectura, no una casilla. Míralo funcionar en una demo y lleva tus preguntas sobre la DPA a quien la firma."
         />
 
         <div className="mt-16 pt-10 border-t border-warm-100">

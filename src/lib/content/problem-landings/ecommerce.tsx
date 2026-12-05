@@ -54,7 +54,7 @@ export const ecommerceEn: ProblemLandingContent = {
   eyebrow: "Industry · eCommerce and DTC",
   h1: <>Your store knows<br />what sold.<br /><em>Not who sold it.</em></>,
   heroBody:
-    "Shopify, WooCommerce or Magento records every order. The channel behind it comes from analytics that loses visitors at the consent banner and from ad platforms that credit themselves. Sealmetrics measures channels, the purchase funnel and the products each channel sells without consent loss, checked against your store's own orders before you move budget.",
+    "Shopify, WooCommerce or Magento records every order. The channel behind it comes from analytics that loses visitors at the consent banner and from ad platforms that credit themselves. Sealmetrics measures channels, the purchase funnel and the products each channel sells without cookies, checked against your store's own orders before you move budget.",
   heroPrimary: { label: "See how to read the store", href: "#method" },
   heroSecondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
   heroMicro: "Shopify · WooCommerce · Magento 2 · last click per session · no cookies · EU-hosted in Dublin",
@@ -87,7 +87,7 @@ export const ecommerceEn: ProblemLandingContent = {
       not record visitors who reject it, and from ad platforms, which credit sales
       to their own ads. The loss is uneven by channel, so the mix itself is wrong:
       in Incapto&apos;s parallel run on Shopify, GA4 showed paid campaigns as 50%
-      of traffic against 62% measured without consent loss, and 14% of its visits
+      of traffic against 62% measured by Sealmetrics, and 14% of its visits
       had no usable origin. Sealmetrics counts visits without cookies and credits
       each order to the last click of its session. Its Shopify, WooCommerce and
       Magento 2 integrations send the purchase funnel and the line items of each
@@ -102,7 +102,7 @@ export const ecommerceEn: ProblemLandingContent = {
     body: "An eCommerce team asks the same questions every week. Each one is answered today by a tool that either loses part of the traffic or has a stake in the answer, and only the store's order total is beyond dispute.",
     headers: ["The weekly question", "Where it is answered today", "What goes wrong", "What changes when it is measured"],
     rows: [
-      ["Which channel sells?", "GA4 channel report", "Visitors who reject the banner are missing, and not evenly by channel; traffic with no usable source lands in Direct or Unassigned", "Channel revenue without consent loss; at Incapto, visits with no usable origin fell from 14% to 0.3%"],
+      ["Which channel sells?", "GA4 channel report", "Visitors who reject the banner are missing, and not evenly by channel; traffic with no usable source lands in Direct or Unassigned", "Channel revenue measured without cookies; at Incapto, visits with no usable origin fell from 14% to 0.3%"],
       ["Which campaign sells?", "Meta Ads Manager and Google Ads", "Each platform credits its own ads, with its own attribution window and modelled conversions", "Revenue by utm_campaign and utm_content, read from the landing page"],
       ["Where does the funnel leak?", "GA4 funnel exploration", "Built only on the sessions GA4 recorded", "Entrances, product views, add to cart, checkout and purchase by source, medium and campaign"],
       ["Which products does each channel sell?", "Store admin or GA4 item reports", "The store knows the products but not the channel; GA4 knows the channel only for the visits it recorded", "The line items of each order by source, medium and campaign"],
@@ -130,7 +130,7 @@ export const ecommerceEn: ProblemLandingContent = {
     title: <>The budget goes<br /><em>where the banner lets you see.</em></>,
     body: "Consent loss does not shrink the report evenly. It reshapes it, and each distortion lands on a decision the eCommerce team makes.",
     items: [
-      ["01", "Media budget moved on a distorted mix", "At Incapto, GA4 put paid campaigns at 50% of traffic; measured without consent loss they were 62%. Twelve points of difference in the line of the report that decides media allocation."],
+      ["01", "Media budget moved on a distorted mix", "At Incapto, GA4 put paid campaigns at 50% of traffic; measured by Sealmetrics they were 62%. Twelve points of difference in the line of the report that decides media allocation."],
       ["02", "New-customer channels under-credited", "Channels that bring people who already know the brand barely moved: Sealmetrics recorded 11% more direct traffic than GA4. Organic search showed 62% more, affiliates 73% and organic social 133%. The channels that find new customers were the ones GA4 understated."],
       ["03", "Funnel and product decisions on the shallowest visits", "The visits GA4 missed at Incapto browsed 3.3 pages on average, against 1.6 for the visits it recorded. Product and funnel analysis built on the recorded visits leaves out the shoppers who look at most products."],
     ],
@@ -194,7 +194,7 @@ export const ecommerceEn: ProblemLandingContent = {
     title: <>It reads the store.<br /><em>It does not know the customer.</em></>,
     body: (
       <>
-        These limits come from measuring without identifying anyone. Attribution is{" "}
+        These limits come from measuring without a persistent identifier. Attribution is{" "}
         <Link className={link} href="/glossary/last-click-attribution/">last click</Link>{" "}
         within each session, by design.
       </>
@@ -212,7 +212,7 @@ export const ecommerceEn: ProblemLandingContent = {
   faqTag: "Questions eCommerce teams ask",
   faqTitle: <>Before you move<br /><em>next month&apos;s budget.</em></>,
   faq: [
-    { question: "How do you attribute eCommerce revenue to channels without cookies?", answer: "Read the channel from the landing page of each visit, its UTMs, click IDs or referrer, and credit the order to the last click of the session in which it happens. Sealmetrics does this without cookies or stored identifiers, so visitors who reject the consent banner are still counted. Reconcile the measured orders with the store's own before reading any channel." },
+    { question: "How do you attribute eCommerce revenue to channels without cookies?", answer: "Read the channel from the landing page of each visit, its UTMs, click IDs or referrer, and credit the order to the last click of the session in which it happens. Sealmetrics does this without cookies or stored identifiers. Reconcile the measured orders with the store's own before reading any channel." },
     { question: "Which eCommerce platforms does Sealmetrics support?", answer: "Shopify through the Pixel app and app embed, with purchases from the orders/create webhook; WooCommerce through the WordPress plugin; Magento 2.4 and Adobe Commerce through a module; and PrestaShop and OpenCart through their own modules. Any other store can use the tracker and fire the purchase on the confirmation page. Installation takes 5 to 30 minutes depending on the platform." },
     { question: "Why does GA4 show a different channel mix from Sealmetrics?", answer: "Because GA4 behind a consent banner does not record visitors who reject it, and the loss is not the same in every channel. At Incapto, Sealmetrics recorded 11% more direct traffic than GA4 but 37–52% more from paid campaigns and 133% more from organic social, so paid campaigns were 50% of traffic in GA4 and 62% measured." },
     { question: "Can I see which products each channel sells?", answer: "Yes, if the purchase includes its line items. The Shopify, WooCommerce and Magento integrations send them; on other stores add an items array to the purchase. The Properties report then shows product fields such as name or category by source, medium and campaign, counting units by quantity." },
@@ -240,7 +240,7 @@ export const ecommerceEs: ProblemLandingContent = {
   eyebrow: "Sector · eCommerce y DTC",
   h1: <>Tu tienda sabe<br />qué se vendió.<br /><em>No quién lo vendió.</em></>,
   heroBody:
-    "Shopify, WooCommerce o Magento registran cada pedido. El canal que hay detrás sale de una analítica que pierde visitas en el banner de consentimiento y de unas plataformas publicitarias que se atribuyen las ventas. Sealmetrics mide canales, embudo de compra y productos vendidos por canal sin pérdida por consentimiento, contrastados con los pedidos de tu tienda antes de mover presupuesto.",
+    "Shopify, WooCommerce o Magento registran cada pedido. El canal que hay detrás sale de una analítica que pierde visitas en el banner de consentimiento y de unas plataformas publicitarias que se atribuyen las ventas. Sealmetrics mide canales, embudo de compra y productos vendidos por canal sin cookies, contrastados con los pedidos de tu tienda antes de mover presupuesto.",
   heroPrimary: { label: "Ver cómo leer la tienda", href: "#method" },
   heroSecondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
   heroMicro: "Shopify · WooCommerce · Magento 2 · último clic por sesión · sin cookies · alojado en Dublín",
@@ -274,7 +274,7 @@ export const ecommerceEs: ProblemLandingContent = {
       atribuyen las ventas a sus propios anuncios. La pérdida es desigual por
       canal, así que el propio mix está mal: en la medición en paralelo de Incapto
       sobre Shopify, GA4 daba a las campañas de pago el 50% del tráfico frente al
-      62% medido sin pérdida por consentimiento, y el 14% de sus visitas no tenía
+      62% medido por Sealmetrics, y el 14% de sus visitas no tenía
       un origen utilizable. Sealmetrics cuenta visitas sin cookies y atribuye cada
       pedido al último clic de su sesión. Sus integraciones con Shopify,
       WooCommerce y Magento 2 envían el embudo de compra y las líneas de cada
@@ -289,7 +289,7 @@ export const ecommerceEs: ProblemLandingContent = {
     body: "Un equipo de eCommerce se hace las mismas preguntas cada semana. Hoy las responde una herramienta que o pierde parte del tráfico o tiene interés en la respuesta, y solo el total de pedidos de la tienda está fuera de discusión.",
     headers: ["La pregunta de cada semana", "Dónde se responde hoy", "Qué falla", "Qué cambia al medirlo"],
     rows: [
-      ["¿Qué canal vende?", "Informe de canales de GA4", "Faltan las visitas que rechazan el banner, y no por igual en todos los canales; el tráfico sin origen utilizable acaba en Direct o Unassigned", "Ingresos por canal sin pérdida por consentimiento; en Incapto, las visitas sin origen utilizable bajaron del 14% al 0,3%"],
+      ["¿Qué canal vende?", "Informe de canales de GA4", "Faltan las visitas que rechazan el banner, y no por igual en todos los canales; el tráfico sin origen utilizable acaba en Direct o Unassigned", "Ingresos por canal medidos sin cookies; en Incapto, las visitas sin origen utilizable bajaron del 14% al 0,3%"],
       ["¿Qué campaña vende?", "Meta Ads Manager y Google Ads", "Cada plataforma se atribuye sus anuncios, con su ventana de atribución y sus conversiones modeladas", "Ingresos por utm_campaign y utm_content, leídos de la página de llegada"],
       ["¿Dónde pierde el embudo?", "Exploración de embudo de GA4", "Construida solo con las sesiones que GA4 registró", "Entradas, vistas de producto, carrito, checkout y compra por source, medium y campaign"],
       ["¿Qué productos vende cada canal?", "Admin de la tienda o informes de artículos de GA4", "La tienda conoce los productos pero no el canal; GA4 conoce el canal solo de las visitas que registró", "Las líneas de cada pedido por source, medium y campaign"],
@@ -317,7 +317,7 @@ export const ecommerceEs: ProblemLandingContent = {
     title: <>El presupuesto va<br /><em>donde el banner deja ver.</em></>,
     body: "La pérdida por consentimiento no encoge el informe por igual: lo deforma, y cada deformación cae sobre una decisión del equipo de eCommerce.",
     items: [
-      ["01", "Presupuesto de medios repartido sobre un mix deformado", "En Incapto, GA4 situaba las campañas de pago en el 50% del tráfico; medidas sin pérdida por consentimiento eran el 62%. Doce puntos de diferencia en la línea del informe que decide la inversión en medios."],
+      ["01", "Presupuesto de medios repartido sobre un mix deformado", "En Incapto, GA4 situaba las campañas de pago en el 50% del tráfico; medidas por Sealmetrics eran el 62%. Doce puntos de diferencia en la línea del informe que decide la inversión en medios."],
       ["02", "Canales de captación infravalorados", "Los canales de gente que ya conoce la marca apenas se movían: Sealmetrics registró un 11% más de tráfico directo que GA4. La búsqueda orgánica mostró un 62% más, la afiliación un 73% y el social orgánico un 133%. Los canales que traen clientes nuevos eran los que GA4 más infravaloraba."],
       ["03", "Decisiones de embudo y producto sobre las visitas más superficiales", "Las visitas que GA4 no registró en Incapto veían 3,3 páginas de media, frente a 1,6 las que sí registró. Un análisis de producto y embudo construido con las visitas registradas deja fuera a quienes más productos miran."],
     ],
@@ -354,7 +354,7 @@ export const ecommerceEs: ProblemLandingContent = {
     items: [
       { role: "Responsable de eCommerce", need: "Saber qué canales y productos generan los ingresos de la tienda.", how: "Ingresos por canal y producto sobre una base conciliada con los pedidos de la propia tienda.", link: { label: "Integración con Shopify", href: "/es/platforms/shopify/" } },
       { role: "Performance marketing", need: "Evaluar campañas fuera de los informes de las propias plataformas.", how: "Ingresos por campaña y creatividad a partir de las UTM de la página de llegada, cruzados con la inversión de cada plataforma.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
-      { role: "CRO y UX", need: "Encontrar el paso del embudo que más compradores pierde, por fuente.", how: "El embudo de compra fijo, con la tasa de cada paso, por campaña y por país.", link: { label: "Datos completos", href: "/es/complete-data/" } },
+      { role: "CRO y UX", need: "Encontrar el paso del embudo que más compradores pierde, por fuente.", how: "El embudo de compra fijo, con la tasa de cada paso, por campaña y por país.", link: { label: "Datos medidos", href: "/es/complete-data/" } },
       { role: "Finanzas", need: "Ligar los ingresos de marketing a los pedidos que registró el negocio.", how: "Totales medidos y conciliados con la tienda antes de leer ningún canal. No sustituye al reconocimiento de ingresos.", link: { label: "Fuente única de verdad", href: "/es/use-cases/single-source-of-truth/" } },
     ],
   },
@@ -381,7 +381,7 @@ export const ecommerceEs: ProblemLandingContent = {
     title: <>Lee la tienda.<br /><em>No conoce al cliente.</em></>,
     body: (
       <>
-        Estos límites vienen de medir sin identificar a nadie. La atribución es a
+        Estos límites vienen de medir sin identificador persistente. La atribución es a
         último clic dentro de cada sesión, por diseño; los{" "}
         <Link className={link} href="/es/glossary/attribution-model/">modelos de atribución</Link>{" "}
         explican la diferencia.
@@ -400,7 +400,7 @@ export const ecommerceEs: ProblemLandingContent = {
   faqTag: "Lo que preguntan los equipos de eCommerce",
   faqTitle: <>Antes de mover<br /><em>el presupuesto del mes que viene.</em></>,
   faq: [
-    { question: "¿Cómo se atribuyen los ingresos de un eCommerce a los canales sin cookies?", answer: "Leyendo el canal en la página de llegada de cada visita, con sus UTM, identificadores de clic o referrer, y atribuyendo el pedido al último clic de la sesión en la que ocurre. Sealmetrics lo hace sin cookies ni identificadores guardados, así que también cuenta a quien rechaza el banner. Concilia los pedidos medidos con los de la tienda antes de leer ningún canal." },
+    { question: "¿Cómo se atribuyen los ingresos de un eCommerce a los canales sin cookies?", answer: "Leyendo el canal en la página de llegada de cada visita, con sus UTM, identificadores de clic o referrer, y atribuyendo el pedido al último clic de la sesión en la que ocurre. Sealmetrics lo hace sin cookies ni identificadores guardados. Concilia los pedidos medidos con los de la tienda antes de leer ningún canal." },
     { question: "¿Qué plataformas de eCommerce admite Sealmetrics?", answer: "Shopify con la app Pixel y el app embed, con las compras desde el webhook orders/create; WooCommerce con el plugin de WordPress; Magento 2.4 y Adobe Commerce con un módulo; y PrestaShop y OpenCart con sus propios módulos. Cualquier otra tienda puede usar el tracker y enviar la compra en la página de confirmación. La instalación lleva entre 5 y 30 minutos según la plataforma." },
     { question: "¿Por qué GA4 muestra un mix de canales distinto al de Sealmetrics?", answer: "Porque GA4 detrás de un banner no registra a quien lo rechaza, y la pérdida no es igual en todos los canales. En Incapto, Sealmetrics registró un 11% más de tráfico directo que GA4, pero entre un 37% y un 52% más desde campañas de pago y un 133% más desde social orgánico, así que las campañas de pago eran el 50% del tráfico en GA4 y el 62% medido." },
     { question: "¿Puedo ver qué productos vende cada canal?", answer: "Sí, si la compra incluye sus líneas de pedido. Las integraciones de Shopify, WooCommerce y Magento las envían; en otras tiendas, añade un array items a la compra. El informe de propiedades muestra entonces campos de producto como el nombre o la categoría por source, medium y campaign, contando unidades según la cantidad." },

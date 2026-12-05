@@ -12,9 +12,9 @@ import { V5Page } from "@/components/v5";
 const URL = "/integrations/meta-ads";
 const TITLE = "Meta Ads Revenue Tracking Without Cookies — Sealmetrics";
 const DESCRIPTION =
-  "Track Meta Ads campaigns, ad sets and creatives in Sealmetrics with UTM parameters, measured without consent loss. Setup, parameters and what it does not do.";
+  "Track Meta Ads campaigns, ad sets and creatives in Sealmetrics with UTM parameters, measured without cookies. Setup, parameters and what it does not do.";
 const SOCIAL =
-  "Meta reports the results it credits. Sealmetrics measures revenue by campaign, ad set and creative without consent loss, beside Meta's own figure.";
+  "Meta reports the results it credits. Sealmetrics measures revenue by campaign, ad set and creative without cookies, beside Meta's own figure.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

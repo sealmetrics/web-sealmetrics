@@ -73,7 +73,7 @@ export const healthcareEn: ProblemLandingContent = {
   eyebrow: "Industry · Healthcare providers and health information",
   h1: <>The page a patient<br />reads is sensitive.<br /><em>So is the tag on it.</em></>,
   heroBody:
-    "Clinics, hospital groups and health publishers need to know which channels bring appointment requests. But a visit to a condition or treatment page can reveal health information once a tool ties it to an identifier, and a consent banner removes part of the traffic anyway. Sealmetrics counts visits and conversions in aggregate, without cookies or stored identifiers, and documents exactly what it stores so your DPO and counsel can decide.",
+    "Clinics, hospital groups and health publishers need to know which channels bring appointment requests. But a visit to a condition or treatment page can reveal health information once a tool ties it to an identifier, and cookie-based tools lose part of the traffic at the consent banner anyway. Sealmetrics counts visits and conversions in aggregate, without cookies or stored identifiers, and documents exactly what it stores so your DPO and counsel can decide.",
   heroPrimary: { label: "See the deployment path", href: "#method" },
   heroSecondary: { label: "Read the security overview", href: "/security/" },
   heroMicro: "Aggregate counts · no cookies · no cross-session identifier · EU-hosted in Dublin · not legal advice",
@@ -187,7 +187,7 @@ export const healthcareEn: ProblemLandingContent = {
     title: <>Four desks,<br /><em>one data boundary.</em></>,
     body: "Each function has a different question about the same deployment. The boundary of what is stored is what they share.",
     items: [
-      { role: "Marketing and patient acquisition", need: "Know which channels bring appointment requests.", how: "Requests by source, medium and campaign, credited to the last click of each session, without consent loss.", link: { label: "Conversion tracking", href: "/use-cases/conversion-tracking/" } },
+      { role: "Marketing and patient acquisition", need: "Know which channels bring appointment requests.", how: "Requests by source, medium and campaign, credited to the last click of each session, measured without cookies.", link: { label: "Conversion tracking", href: "/use-cases/conversion-tracking/" } },
       { role: "DPO and legal", need: "Decide whether the deployment involves personal or health data.", how: "The DPA data inventory, the public field list and the country analyses, as material for your own assessment rather than a conclusion.", link: { label: "Analytics for DPOs", href: "/for/dpo/" } },
       { role: "IT and security", need: "Control what the tag sends and who can see the reports.", how: "Which pages run the tracker, which properties are sent, role-based access and 2FA; audit logs from Scale, IP allowlist on Enterprise.", link: { label: "Security overview", href: "/security/" } },
       { role: "Management", need: "Invest in patient acquisition without adding patient data to analytics.", how: "Channel decisions on measured counts, reconciled with the booking system before any channel is compared.", link: { label: "Single source of truth", href: "/use-cases/single-source-of-truth/" } },
@@ -256,7 +256,7 @@ export const healthcareEs: ProblemLandingContent = {
   eyebrow: "Sector · Proveedores sanitarios e información de salud",
   h1: <>La página que lee<br />un paciente es sensible.<br /><em>La etiqueta, también.</em></>,
   heroBody:
-    "Clínicas, grupos hospitalarios y medios de salud necesitan saber qué canales traen peticiones de cita. Pero una visita a una página de una enfermedad o de un tratamiento puede revelar información de salud en cuanto una herramienta la liga a un identificador, y el banner de consentimiento se lleva además parte del tráfico. Sealmetrics cuenta visitas y conversiones en agregado, sin cookies ni identificadores guardados, y documenta exactamente qué guarda para que decidan tu DPO y tu asesoría jurídica.",
+    "Clínicas, grupos hospitalarios y medios de salud necesitan saber qué canales traen peticiones de cita. Pero una visita a una página de una enfermedad o de un tratamiento puede revelar información de salud en cuanto una herramienta la liga a un identificador, y las herramientas con cookies pierden además parte del tráfico en el banner de consentimiento. Sealmetrics cuenta visitas y conversiones en agregado, sin cookies ni identificadores guardados, y documenta exactamente qué guarda para que decidan tu DPO y tu asesoría jurídica.",
   heroPrimary: { label: "Ver el recorrido de implantación", href: "#method" },
   heroSecondary: { label: "Leer la visión general de seguridad", href: "/es/security/" },
   heroMicro: "Recuentos agregados · sin cookies · sin identificador entre sesiones · alojado en Dublín · no es asesoramiento jurídico",
@@ -374,7 +374,7 @@ export const healthcareEs: ProblemLandingContent = {
     title: <>Cuatro mesas,<br /><em>un mismo perímetro.</em></>,
     body: "Cada función tiene una pregunta distinta sobre la misma implantación. Lo que comparten es el perímetro de lo que se guarda.",
     items: [
-      { role: "Marketing y captación de pacientes", need: "Saber qué canales traen peticiones de cita.", how: "Peticiones por source, medium y campaign, atribuidas al último clic de cada sesión y sin pérdida por consentimiento.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
+      { role: "Marketing y captación de pacientes", need: "Saber qué canales traen peticiones de cita.", how: "Peticiones por source, medium y campaign, atribuidas al último clic de cada sesión y medidas sin cookies.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
       { role: "DPO y asesoría jurídica", need: "Decidir si la implantación trata datos personales o de salud.", how: "El inventario de datos del DPA, la lista pública de campos y los análisis por país, como material para vuestra evaluación y no como conclusión.", link: { label: "Analítica para DPOs", href: "/es/for/dpo/" } },
       { role: "Sistemas y seguridad", need: "Controlar qué envía la etiqueta y quién ve los informes.", how: "En qué páginas corre el tracker, qué propiedades se envían, acceso por roles y doble factor; logs de auditoría desde Scale y lista de IP permitidas en Enterprise.", link: { label: "Visión general de seguridad", href: "/es/security/" } },
       { role: "Dirección", need: "Invertir en captación de pacientes sin añadir datos de pacientes a la analítica.", how: "Decisiones de canal sobre recuentos medidos y conciliados con el sistema de citas antes de comparar ningún canal.", link: { label: "Fuente única de verdad", href: "/es/use-cases/single-source-of-truth/" } },

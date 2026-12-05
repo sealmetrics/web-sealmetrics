@@ -93,7 +93,7 @@ const FAQ = [
   {
     question: "Does cookieless analytics have direct traffic too?",
     answer:
-      "Yes. Sealmetrics classifies a visit as direct when there is no UTM and the referrer is empty, so referrer loss from redirects, apps or a strict Referrer-Policy still produces direct. What changes is that the source is read on every landing page regardless of consent, and visits that resume after the two-hour session window are labelled rejoined instead of direct.",
+      "Yes. Sealmetrics classifies a visit as direct when there is no UTM and the referrer is empty, so referrer loss from redirects, apps or a strict Referrer-Policy still produces direct. What changes is that the source does not depend on a cookie: it is read from the landing page's UTMs and referrer, and visits that resume after the two-hour session window are labelled rejoined instead of direct.",
   },
 ];
 
@@ -176,7 +176,7 @@ export default function WhyGa4ShowsDirectNonePage() {
               40% of inbound traffic had no source or medium in the previous stack,
               and 35% of the bookings GA4 recorded had no channel. That is the gap
               the{" "}
-              <Link href="/complete-data" className={link}>complete data</Link>{" "}
+              <Link href="/complete-data" className={link}>measured, not modelled</Link>{" "}
               argument starts from; this piece is about where it comes from.
             </p>
 
@@ -299,9 +299,8 @@ export default function WhyGa4ShowsDirectNonePage() {
 
             <h2 className={h2}>How cookieless measurement treats the same visits</h2>
             <p>
-              A cookieless tool does not depend on consent to read the landing page,
-              so causes 1 and 2 stop producing direct traffic. Sealmetrics reads the
-              source of every landing page — UTMs first, then a recognised referrer
+              A cookieless tool does not rely on a cookie history to know where a
+              visit came from. Sealmetrics reads the source of each landing page — UTMs first, then a recognised referrer
               such as a search engine or social network, then any other referrer —
               and records direct only when there is no UTM and the referrer is empty.
               Visits that resume after the two-hour session window are labelled

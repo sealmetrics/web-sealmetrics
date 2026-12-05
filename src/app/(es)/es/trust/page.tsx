@@ -161,12 +161,6 @@ export default function TrustEsPage() {
           </p>
           <ul className="list-disc pl-5 space-y-2 mt-3">
             <li>
-              Evaluación de impacto (DPIA) completa.
-            </li>
-            <li>
-              Evaluación de interés legítimo (LIA) de la capa de atribución.
-            </li>
-            <li>
               Evaluación documentada de conformidad con la guía AEPD de
               medición de audiencia (sección III.C.2).
             </li>

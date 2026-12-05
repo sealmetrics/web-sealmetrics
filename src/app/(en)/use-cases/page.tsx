@@ -42,7 +42,7 @@ const useCases = [
     name: "Revenue attribution without cookies",
     job: "Attribute revenue",
     tagline:
-      "Last-click revenue attribution without consent gaps, in aggregate at channel level. How it works without cookies, what it captures and what it doesn't.",
+      "Last-click revenue attribution, in aggregate at channel level. How it works without cookies, what it captures and what it doesn't.",
   },
   {
     href: "/use-cases/conversion-tracking",
@@ -149,7 +149,7 @@ export default function Page() {
             . Two problems sit upstream of these jobs and have their own pages:
             when GA4 does not reflect what really happened, start with{" "}
             <Link href="/complete-data" className="text-brand">
-              complete data
+              measured, not modelled, data
             </Link>
             ; when you have to prove the setup to a DPO, start with{" "}
             <Link href="/gdpr-analytics" className="text-brand">

@@ -14,7 +14,7 @@ const TITLE = "WooCommerce Analytics Without Cookies — Sealmetrics";
 const DESCRIPTION =
   "Cookieless WooCommerce analytics: a WordPress plugin that tracks the full funnel, content groups, brands and variations, with no cookie or customer data.";
 const SOCIAL =
-  "A consent-gated tag loses the shoppers who reject the banner. Install the Sealmetrics plugin and see the channels behind every WooCommerce order.";
+  "No cookies and nothing stored on the device. Install the Sealmetrics plugin and see the channels behind your WooCommerce orders.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

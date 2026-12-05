@@ -37,7 +37,7 @@ const SLUG = "last-click-vs-modelled-attribution";
 const URL = `/blog/${SLUG}`;
 const HEADLINE = "Last-Click vs Modelled Attribution: What Each One Gets Right";
 const DESCRIPTION =
-  "Data-driven attribution answers a better question on the paths it can see; last click a narrower one without consent. When to use each, and what to add.";
+  "Data-driven attribution answers a better question on the paths it can see; last click a narrower, auditable one. When to use each, and what to add.";
 
 export const metadata: Metadata = {
   title: "Last-Click vs Modelled Attribution: What Each Gets Right",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Last-Click vs Modelled Attribution: What Each One Gets Right",
     description:
-      "GA4 data-driven, platform models, marketing mix models and incrementality tests against last click without consent loss. Where each one fails, and how to combine them.",
+      "GA4 data-driven, platform models, marketing mix models and incrementality tests against session-scoped last click. Where each one fails, and how to combine them.",
     type: "article",
     images: [ogImage(`${URL}/`)],
     url: `https://sealmetrics.com${URL}/`,
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Last-Click vs Modelled Attribution: What Each One Gets Right",
     description:
-      "GA4 data-driven, platform models, marketing mix models and incrementality tests against last click without consent loss. Where each one fails, and how to combine them.",
+      "GA4 data-driven, platform models, marketing mix models and incrementality tests against session-scoped last click. Where each one fails, and how to combine them.",
     images: [ogImage(`${URL}/`)],
   },
   alternates: {
@@ -75,7 +75,7 @@ const FAQ = [
   {
     question: "Is data-driven attribution better than last click?",
     answer:
-      "It answers a better question — how much did each touchpoint contribute — but only on the paths it can observe, which need a persistent identifier and therefore cookie consent in Europe. Last click answers a narrower question and can run without consent. Data-driven is better for bidding inside a platform; last click on complete data is often more reliable for budget between channels.",
+      "It answers a better question — how much did each touchpoint contribute — but only on the paths it can observe, which need a persistent identifier and therefore cookie consent in Europe. Session-scoped last click answers a narrower question and needs no persistent identifier. Data-driven is better for bidding inside a platform; last click reconciled with real orders is often more reliable for budget between channels.",
   },
   {
     question: "Which attribution models does GA4 still offer?",
@@ -144,7 +144,7 @@ export default function LastClickVsModelledAttributionPage() {
             attribution estimates how much each touchpoint contributed. The model
             answers the better question, but a user-level model only sees the paths
             it can follow, which in Europe means visitors who accepted cookies. Use
-            platform models to bid, last click without consent loss to allocate budget,
+            platform models to bid, last click reconciled with real orders to allocate budget,
             and experiments or marketing mix models to value the upper funnel.
           </p>
 
@@ -154,7 +154,7 @@ export default function LastClickVsModelledAttributionPage() {
               <li>GA4 now offers three models: data-driven, paid and organic last click, and Google paid channels last click. First click, linear, time decay and position-based went in November 2023.</li>
               <li>Data-driven attribution does something last click cannot: it credits assists by comparing converting and non-converting paths. That is a real advantage, not marketing.</li>
               <li>Its weakness is its input. A user-level model learns from paths it can follow, and following a person needs a persistent identifier and, in Europe, consent.</li>
-              <li>Last click is narrow but auditable, identical across channels and possible without consent, so its totals can be reconciled with real orders.</li>
+              <li>Last click is narrow but auditable, identical across channels and possible without a persistent identifier, so its totals can be reconciled with real orders.</li>
               <li>The upper funnel is better valued with incrementality tests and marketing mix models, which work on aggregate data, than by switching attribution models.</li>
             </ul>
           </div>
@@ -208,7 +208,7 @@ export default function LastClickVsModelledAttributionPage() {
               <li><strong>It is auditable.</strong> Anyone can check why a conversion was credited where it was, and get the same answer tomorrow.</li>
               <li><strong>It is the same rule for every channel.</strong> A platform model credits its own ads; a single rule applied to all traffic does not take sides between Google, Meta and email.</li>
               <li><strong>It is stable.</strong> GA4 notes that conversions can be reattributed for up to seven days after they happen, and changing the reporting model rewrites history. A rule-based figure does not move after the fact.</li>
-              <li><strong>It can run without consent.</strong> Session-scoped last click needs no identifier, so it does not depend on consent and its totals can be reconciled with the orders you really took.</li>
+              <li><strong>It needs no persistent identifier.</strong> Session-scoped last click works within a single visit, so it needs no cookie and its totals can be reconciled with the orders you really took.</li>
             </ul>
 
             <h2 className={h2}>Where each one fails</h2>
@@ -256,7 +256,7 @@ export default function LastClickVsModelledAttributionPage() {
                 </thead>
                 <tbody>
                   <tr><td className={td}>Bids and budgets inside Google Ads or Meta</td><td className={td}>The platform&apos;s own attribution; it is what the algorithm optimises</td></tr>
-                  <tr><td className={td}>Weekly budget between channels and campaigns</td><td className={td}>Last click without consent loss, reconciled with real orders</td></tr>
+                  <tr><td className={td}>Weekly budget between channels and campaigns</td><td className={td}>Session-scoped last click, reconciled with real orders</td></tr>
                   <tr><td className={td}>Whether an upper-funnel campaign adds revenue</td><td className={td}>An incrementality test: a holdout audience or regions without the campaign</td></tr>
                   <tr><td className={td}>Annual channel mix, including offline media</td><td className={td}>A marketing mix model on aggregate spend and outcomes</td></tr>
                   <tr><td className={td}>The number finance signs off</td><td className={td}>A rule-based figure checked against the order system</td></tr>
@@ -264,7 +264,7 @@ export default function LastClickVsModelledAttributionPage() {
               </table>
             </div>
             <p>
-              In practice the layers work together. Last click on complete data is the
+              In practice the layers work together. Last click reconciled with real orders is the
               daily base; experiments run a few times a year on the campaigns whose value
               last click cannot see; a marketing mix model, where the history exists,
               sets the annual frame; and the platforms keep bidding on their own models.
@@ -293,14 +293,14 @@ export default function LastClickVsModelledAttributionPage() {
               cross-session lookback and no data-driven attribution, because each of them
               needs a persistent identifier that it does not create. What it can do for
               modelled measurement is supply the inputs: aggregate conversions and revenue
-              by channel and campaign, measured without consent loss, available through the API
+              by channel and campaign, measured without cookies, available through the API
               and the BigQuery connector for a marketing mix model or an experiment
               readout. The model itself is described in{" "}
               <Link href="/use-cases/revenue-attribution" className={link}>campaign revenue attribution</Link>.
             </p>
           </div>
 
-          <CommercialModule hook="Modelled attribution on the consenting fraction, or last click without consent loss? See both on your own channel mix, reconciled with your orders." />
+          <CommercialModule hook="Modelled attribution on the consenting fraction, or session-scoped last click reconciled with your orders? See both on your own channel mix." />
 
           <RelatedReading currentSlug={SLUG} />
 

@@ -11,7 +11,7 @@ function Arrow() {
 }
 
 const tracks = [
-  { number: "01", title: "See the whole funnel", description: "Know what happened before you decide where to spend more.", href: "/complete-data/", label: "Complete data" },
+  { number: "01", title: "See the whole funnel", description: "Know what happened before you decide where to spend more.", href: "/complete-data/", label: "Measured data" },
   { number: "02", title: "Attribute revenue", description: "Connect campaigns, conversions, and commercial outcomes without guessing.", href: "/use-cases/revenue-attribution/", label: "Revenue attribution" },
   { number: "03", title: "Protect conversion", description: "Remove measurement blind spots without adding more friction to the journey.", href: "/use-cases/conversion-tracking/", label: "Conversion tracking" },
   { number: "04", title: "Change the stack", description: "Move away from incomplete reporting with a plan your team can defend.", href: "/use-cases/ga4-migration/", label: "GA4 migration" },

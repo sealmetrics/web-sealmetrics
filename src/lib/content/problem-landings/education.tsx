@@ -15,7 +15,7 @@ import type { ProblemLandingContent } from "./types";
  *
  * Product and contract facts (checked 15 Sep 2026):
  * - docs security-privacy/what-we-track: no cookies, localStorage,
- *   sessionStorage or fingerprinting; IP in memory, never persisted; no user
+ *   sessionStorage; IP in memory, never persisted; no user
  *   IDs, emails, names or demographic profiling; session marker in memory,
  *   ~2 h inactivity, not stored on the device, cannot recognise a returning
  *   visitor; country from the browser time zone; event rows 1 day, aggregates up
@@ -24,7 +24,7 @@ import type { ProblemLandingContent } from "./types";
  *   the controller keeps direct personal data out of properties, URL parameters
  *   and campaign names; clause 4.6 DPIA assistance; clause 7 and Annex 3 visitor
  *   data in the EU, the one non-EU sub-processor receives no visitor data
- * - /security: TPSR package for technical, privacy and security review
+ * - /security: Security Overview (no TPSR document exists yet; do not promise one)
  * - docs how-to-track-ajax-forms (conv 'lead' with form_name); docs api/stats
  *   (no server-side whitelist for properties, readable back with stats:read)
  * - docs external-auth-sso-attribution: external admissions, identity or payment
@@ -150,8 +150,8 @@ export const educationEn: ProblemLandingContent = {
       ["01", "Identifiers on visitors who may be minors", "Cookies and client IDs are set on everyone who reads a programme page, including visitors below the age of digital consent in their country. Your DPO has to assess that processing, whatever the tool reports."],
       ["02", "Channels judged on the visitors who accepted", (
         <>
-          A consent-based tool loses the visitors who reject its banner. The
-          In our experience with clients, between 40% and 60% of traffic
+          A consent-based tool loses the visitors who reject its banner. In our
+          experience with clients, between 40% and 60% of traffic
           doesn&apos;t accept cookies; no figure for education has been
           published. How that gap forms is explained under{" "}
           <Link className={link} href="/glossary/data-loss-in-analytics/">data loss in analytics</Link>.
@@ -197,7 +197,7 @@ export const educationEn: ProblemLandingContent = {
     title: <>From admissions to counsel,<br /><em>one set of numbers.</em></>,
     body: "Recruitment, legal, the web team and leadership look at the same deployment for different reasons.",
     items: [
-      { role: "Marketing and recruitment", need: "Know which channels bring enquiries and applications for each programme.", how: "Conversions by source, medium, campaign and landing page, credited to the last click of each session, without consent loss.", link: { label: "Revenue attribution", href: "/use-cases/revenue-attribution/" } },
+      { role: "Marketing and recruitment", need: "Know which channels bring enquiries and applications for each programme.", how: "Conversions by source, medium, campaign and landing page, credited to the last click of each session, measured in aggregate without cookies.", link: { label: "Revenue attribution", href: "/use-cases/revenue-attribution/" } },
       { role: "DPO and legal counsel", need: "Assess processing on an audience that includes minors.", how: "The DPA data inventory and the public field list as material for your assessment; the country analyses are self-assessments, not rulings.", link: { label: "Analytics for DPOs", href: "/for/dpo/" } },
       { role: "IT and web team", need: "Control which pages run the tag and what it sends.", how: "Tracker on public pages, generic properties, passthrough referrers for portals; role-based access and 2FA for staff accounts.", link: { label: "Analytics for CTOs", href: "/for/cto/" } },
       { role: "Leadership", need: "Allocate recruitment budget on numbers admissions can reconcile.", how: "Measured enquiries and applications reconciled with the CRM or admissions system before any channel is compared.", link: { label: "Single source of truth", href: "/use-cases/single-source-of-truth/" } },
@@ -220,7 +220,7 @@ export const educationEn: ProblemLandingContent = {
     title: <>It counts enquiries.<br /><em>It does not know who sent them.</em></>,
     body: (
       <>
-        These limits come from measuring without identifying anyone. Attribution is{" "}
+        These limits come from measuring without a persistent identifier. Attribution is{" "}
         <Link className={link} href="/glossary/last-click-attribution/">last click</Link>{" "}
         within each session, by design.
       </>
@@ -243,7 +243,7 @@ export const educationEn: ProblemLandingContent = {
     { question: "How do we measure enquiries and applications?", answer: "Send each completed programme enquiry, open-day registration or application as a conversion with generic properties such as programme or campus. Each one is credited to the last click of its session. If the application continues on an external admissions or payment portal, register that domain as a passthrough referrer through the API so the original channel is kept." },
     { question: "Should Sealmetrics run on student portals or learning platforms?", answer: "Only after your DPO has reviewed that deployment. Logged-in areas are where URLs and events are most likely to carry student information, and Sealmetrics does not analyse individual users in any case. The acquisition questions sit on public programme pages and admissions flows." },
     { question: "What should never be sent in properties or URLs?", answer: "Names, emails, phone numbers, dates of birth, student or applicant numbers, and anything else that identifies a person. The DPA makes keeping direct personal data out of properties, URL parameters and campaign names the controller's obligation, and properties can be read back by anyone with access to the site's reports." },
-    { question: "Where is the data processed, and what documentation is available?", answer: "Visitor data is stored and processed in Dublin, Ireland; the only non-EU sub-processor sends service emails to account users and receives no visitor data. The Article 28 DPA covers the data inventory, retention, security measures and sub-processors. A TPSR package is available for technical, privacy and security review, and Sealmetrics assists with impact assessments under clause 4.6 of the DPA." },
+    { question: "Where is the data processed, and what documentation is available?", answer: "Visitor data is stored and processed in Dublin, Ireland; the only non-EU sub-processor sends service emails to account users and receives no visitor data. The Article 28 DPA covers the data inventory, retention, security measures and sub-processors. DPA and Security Overview published; further documentation on request. Sealmetrics assists with impact assessments under clause 4.6 of the DPA." },
     { question: "How long should we run it next to our current analytics?", answer: "At least one recruitment campaign or open-day period, with your current tools still running. Compare measured enquiries and applications with the totals in your CRM or admissions system by period and channel before moving budget." },
   ],
 
@@ -391,7 +391,7 @@ export const educationEs: ProblemLandingContent = {
     title: <>De admisiones a la asesoría,<br /><em>las mismas cifras.</em></>,
     body: "Captación, asesoría jurídica, el equipo web y la dirección miran la misma implantación por motivos distintos.",
     items: [
-      { role: "Marketing y captación de alumnos", need: "Saber qué canales traen peticiones y solicitudes para cada programa.", how: "Conversiones por source, medium, campaign y página de llegada, atribuidas al último clic de cada sesión y sin pérdida por consentimiento.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
+      { role: "Marketing y captación de alumnos", need: "Saber qué canales traen peticiones y solicitudes para cada programa.", how: "Conversiones por source, medium, campaign y página de llegada, atribuidas al último clic de cada sesión y medidas en agregado, sin cookies.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
       { role: "DPO y asesoría jurídica", need: "Evaluar el tratamiento sobre una audiencia que incluye menores.", how: "El inventario de datos del DPA y la lista pública de campos como material para vuestra evaluación; los análisis por país son autoevaluaciones, no dictámenes.", link: { label: "Analítica para DPOs", href: "/es/for/dpo/" } },
       { role: "Sistemas y equipo web", need: "Controlar en qué páginas corre la etiqueta y qué envía.", how: "Tracker en páginas públicas, propiedades genéricas, passthrough referrers para los portales; acceso por roles y doble factor para las cuentas del personal.", link: { label: "Analítica para CTOs", href: "/es/for/cto/" } },
       { role: "Dirección", need: "Repartir el presupuesto de captación con cifras que admisiones pueda conciliar.", how: "Peticiones y solicitudes medidas y conciliadas con el CRM o el sistema de admisiones antes de comparar ningún canal.", link: { label: "Fuente única de verdad", href: "/es/use-cases/single-source-of-truth/" } },
@@ -414,7 +414,7 @@ export const educationEs: ProblemLandingContent = {
     title: <>Cuenta peticiones.<br /><em>No sabe quién las envía.</em></>,
     body: (
       <>
-        Estos límites vienen de medir sin identificar a nadie. La atribución es a
+        Estos límites vienen de medir sin identificador persistente. La atribución es a
         último clic dentro de cada sesión, por diseño; los{" "}
         <Link className={link} href="/es/glossary/attribution-model/">modelos de atribución</Link>{" "}
         explican la diferencia.
@@ -438,7 +438,7 @@ export const educationEs: ProblemLandingContent = {
     { question: "¿Cómo medimos peticiones de información y solicitudes?", answer: "Envía cada petición de información, inscripción a una jornada de puertas abiertas o solicitud completada como una conversión con propiedades genéricas como el programa o el campus. Cada una se atribuye al último clic de su sesión. Si la solicitud continúa en un portal externo de admisiones o de pago, registra ese dominio por API como passthrough referrer para conservar el canal de origen." },
     { question: "¿Debe funcionar Sealmetrics en portales de alumnos o plataformas de aprendizaje?", answer: "Solo después de que tu DPO haya revisado esa implantación. Las áreas con login son donde es más probable que las URLs y los eventos lleven información de alumnos, y Sealmetrics tampoco analiza usuarios individuales. Las preguntas de captación están en las páginas públicas de programas y en los flujos de admisión." },
     { question: "¿Qué no debe enviarse nunca en propiedades o URLs?", answer: "Nombres, emails, teléfonos, fechas de nacimiento, números de alumno o de solicitante y cualquier otra cosa que identifique a una persona. El DPA fija como obligación del responsable mantener los datos personales directos fuera de las propiedades, los parámetros de URL y los nombres de campaña, y cualquiera con acceso a los informes de la web puede leer las propiedades." },
-    { question: "¿Dónde se tratan los datos y qué documentación hay?", answer: "El dato de visitante se almacena y trata en Dublín, Irlanda; el único subencargado fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante. El contrato de encargo del artículo 28 recoge el inventario de datos, la conservación, las medidas de seguridad y los subencargados. Hay un paquete TPSR para la revisión técnica, de privacidad y de seguridad, y Sealmetrics asiste con las evaluaciones de impacto según la cláusula 4.6 del DPA." },
+    { question: "¿Dónde se tratan los datos y qué documentación hay?", answer: "El dato de visitante se almacena y trata en Dublín, Irlanda; el único subencargado fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante. El contrato de encargo del artículo 28 recoge el inventario de datos, la conservación, las medidas de seguridad y los subencargados. DPA y Security Overview publicados; más documentación a petición. Sealmetrics asiste con las evaluaciones de impacto según la cláusula 4.6 del DPA." },
     { question: "¿Cuánto tiempo conviene medir junto a nuestra analítica actual?", answer: "Al menos una campaña de captación o un periodo de jornadas de puertas abiertas, con tus herramientas actuales funcionando. Compara las peticiones y solicitudes medidas con los totales de tu CRM o de tu sistema de admisiones por periodo y canal antes de mover presupuesto." },
   ],
 

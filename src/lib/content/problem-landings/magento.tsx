@@ -117,7 +117,7 @@ export const magentoEn: ProblemLandingContent = {
           did not record 29% of visits. The mechanism does not depend on the
           platform: a tag that waits for consent never sees the visitor who says
           no. The argument in full is on{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
         </>
       )],
       ["02", "The loss is uneven by channel", "On that store, Sealmetrics recorded 11% more direct traffic than GA4 but 37–52% more from paid campaigns, so a consent-based channel report tilts toward traffic you already had."],
@@ -152,12 +152,12 @@ export const magentoEn: ProblemLandingContent = {
   roles: {
     tag: "What stays, what changes",
     title: <>Nothing is ripped out.<br /><em>The decision moves.</em></>,
-    body: "Each tool keeps the job it does well. Sealmetrics takes the one a consent-gated tag cannot do: telling you which channels produced the orders.",
+    body: "Each tool keeps the job it does well. Sealmetrics takes the channel view: which channels produced the orders, measured without cookies.",
     items: [
       { role: "Magento reports", need: "Stay: the order and catalogue view.", how: "Sales, products, customers and coupons stay in Magento, and Sealmetrics is checked against its order totals.", link: { label: "One number for marketing and finance", href: "/use-cases/single-source-of-truth/" } },
       { role: "GA4", need: "Can stay, for Google Ads.", how: "Many teams keep it as the Google Ads conduit while budget decisions move to the measured base.", link: { label: "GA4 migration plan", href: "/use-cases/ga4-migration/" } },
       { role: "Meta and Google pixels", need: "Stay for bidding, behind consent.", how: "Sealmetrics does not send conversions to ad platforms, so the platforms keep their own consent-gated setup.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
-      { role: "Sealmetrics", need: "Becomes the channel view.", how: "Revenue by channel, campaign and creative on every recorded session, per store view, checked against Magento's orders.", link: { label: "Complete data", href: "/complete-data/" } },
+      { role: "Sealmetrics", need: "Becomes the channel view.", how: "Revenue by channel, campaign and creative on every recorded session, per store view, checked against Magento's orders.", link: { label: "Measured data", href: "/complete-data/" } },
     ],
   },
 
@@ -201,8 +201,8 @@ export const magentoEn: ProblemLandingContent = {
     { question: "Does it track configurable products?", answer: "Yes. The options selected on a configurable product, such as size or colour, are captured with add-to-cart and with the items of the purchase, together with product name, SKU, price, category and brand." },
     { question: "Why is a Magento purchase missing in Sealmetrics?", answer: "Check that the order success page loads after payment, because that is where the purchase is sent. Then check the JavaScript console for errors, confirm the module is enabled with the right Account ID, and clear the frontend cache before testing again." },
     { question: "Will the module affect Magento performance?", answer: "The tracker is about 2.2 KB uncompressed. For the store as a whole, the documentation recommends the usual Magento practices: production mode, deployed static content and full page cache enabled." },
-    { question: "Does Sealmetrics replace Magento's reports or GA4?", answer: "It replaces neither by default. Magento's reports stay the source for orders, products and customers, and GA4 can stay as the Google Ads conduit. Sealmetrics becomes the channel and revenue view, measured without consent loss and checked against Magento's order totals." },
-    { question: "Will I need to change my consent banner?", answer: "Not necessarily for the analytics: the module sets no cookie and collects no customer data. Ad pixels, chat tools or A/B testing that do store data still need consent, and whether your store is exempt for analytics depends on its configuration and your national authority's criteria." },
+    { question: "Does Sealmetrics replace Magento's reports or GA4?", answer: "It replaces neither by default. Magento's reports stay the source for orders, products and customers, and GA4 can stay as the Google Ads conduit. Sealmetrics becomes the channel and revenue view, measured without cookies and checked against Magento's order totals." },
+    { question: "Will I need to change my consent banner?", answer: "The module sets no cookie, stores nothing on the device and collects no customer data. Whether consent is required for it depends on your authority and on what you measure; see /gdpr-analytics. Ad pixels, chat tools or A/B testing that store data still need consent." },
   ],
 
   final: {
@@ -302,7 +302,7 @@ export const magentoEs: ProblemLandingContent = {
           registró el 29% de las visitas. El mecanismo no depende de la plataforma:
           una etiqueta que espera al consentimiento nunca ve al visitante que dice que
           no. El argumento completo está en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">el pilar de dato medido</Link>.
         </>
       )],
       ["02", "La pérdida es desigual por canal", "En esa tienda, Sealmetrics registró un 11% más de tráfico directo que GA4, pero entre un 37% y un 52% más desde campañas de pago, así que un informe por canal con consentimiento se inclina hacia el tráfico que ya tenías."],
@@ -337,12 +337,12 @@ export const magentoEs: ProblemLandingContent = {
   roles: {
     tag: "Qué se queda y qué cambia",
     title: <>No se arranca nada.<br /><em>Se mueve la decisión.</em></>,
-    body: "Cada herramienta conserva el trabajo que hace bien. Sealmetrics asume el que no puede hacer una etiqueta con consentimiento: decirte qué canales produjeron los pedidos.",
+    body: "Cada herramienta conserva el trabajo que hace bien. Sealmetrics asume la visión por canal: qué canales produjeron los pedidos, medidos sin cookies.",
     items: [
       { role: "Informes de Magento", need: "Se quedan: la visión de pedidos y catálogo.", how: "Ventas, productos, clientes y cupones siguen en Magento, y Sealmetrics se contrasta con sus totales de pedidos.", link: { label: "Una cifra para marketing y finanzas", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "GA4", need: "Puede quedarse, para Google Ads.", how: "Muchos equipos lo mantienen como vía hacia Google Ads mientras las decisiones de presupuesto pasan a la base medida.", link: { label: "Sealmetrics frente a GA4", href: "/es/vs-ga4/" } },
       { role: "Píxeles de Meta y Google", need: "Se quedan para las pujas, con consentimiento.", how: "Sealmetrics no envía conversiones a las plataformas, así que estas mantienen su propia configuración sujeta a consentimiento.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
-      { role: "Sealmetrics", need: "Pasa a ser la visión por canal.", how: "Ingresos por canal, campaña y creatividad en cada sesión registrada, por vista de tienda, contrastados con los pedidos de Magento.", link: { label: "Datos completos", href: "/es/complete-data/" } },
+      { role: "Sealmetrics", need: "Pasa a ser la visión por canal.", how: "Ingresos por canal, campaña y creatividad en cada sesión registrada, por vista de tienda, contrastados con los pedidos de Magento.", link: { label: "Datos medidos", href: "/es/complete-data/" } },
     ],
   },
 
@@ -386,8 +386,8 @@ export const magentoEs: ProblemLandingContent = {
     { question: "¿Mide los productos configurables?", answer: "Sí. Las opciones elegidas en un producto configurable, como la talla o el color, se recogen con el añadido al carrito y con los artículos de la compra, junto con el nombre, el SKU, el precio, la categoría y la marca del producto." },
     { question: "¿Por qué falta una compra de Magento en Sealmetrics?", answer: "Comprueba que la página de pedido completado carga tras el pago, porque es ahí donde se envía la compra. Después revisa la consola de JavaScript por si hay errores, confirma que el módulo está activo con el Account ID correcto y vacía la caché del frontal antes de volver a probar." },
     { question: "¿El módulo afecta al rendimiento de Magento?", answer: "El tracker pesa unos 2,2 KB sin comprimir. Para la tienda en conjunto, la documentación recomienda las prácticas habituales de Magento: modo producción, contenido estático desplegado y caché de página completa activada." },
-    { question: "¿Sealmetrics sustituye a los informes de Magento o a GA4?", answer: "Por defecto no sustituye a ninguno. Los informes de Magento siguen siendo la fuente de pedidos, productos y clientes, y GA4 puede quedarse como vía hacia Google Ads. Sealmetrics pasa a ser la visión de canal e ingresos, medida sin pérdida por consentimiento y contrastada con los totales de pedidos de Magento." },
-    { question: "¿Tendré que cambiar mi banner de consentimiento?", answer: "No necesariamente por la analítica: el módulo no instala cookies ni recoge datos de clientes. Los píxeles publicitarios, los chats o el A/B testing que sí guardan datos siguen necesitando consentimiento, y que tu tienda quede exenta para la analítica depende de su configuración y de los criterios de tu autoridad nacional." },
+    { question: "¿Sealmetrics sustituye a los informes de Magento o a GA4?", answer: "Por defecto no sustituye a ninguno. Los informes de Magento siguen siendo la fuente de pedidos, productos y clientes, y GA4 puede quedarse como vía hacia Google Ads. Sealmetrics pasa a ser la visión de canal e ingresos, medida sin cookies y contrastada con los totales de pedidos de Magento." },
+    { question: "¿Tendré que cambiar mi banner de consentimiento?", answer: "El módulo no instala cookies, no guarda nada en el dispositivo y no recoge datos de clientes. Si hace falta consentimiento para él depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics. Los píxeles publicitarios, los chats o el A/B testing que guardan datos siguen necesitando consentimiento." },
   ],
 
   final: {
