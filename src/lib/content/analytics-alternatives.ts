@@ -49,6 +49,8 @@ export type Alternative = {
   /** Export: BigQuery, warehouse, API. */
   export: Text;
   price: Text;
+  /** Product scope: analytics only, or tag manager, consent manager, CDP. */
+  scope?: Text;
   sources: { label: string; url: string }[];
 };
 
@@ -77,6 +79,10 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
     price: {
       en: "First 1M human events free, no card; Growth €499/mo billed annually (€599 monthly); Scale €899/mo annually; Enterprise custom",
       es: "El primer millón de eventos humanos gratis, sin tarjeta; Growth 499 €/mes en anual (599 € mensual); Scale 899 €/mes en anual; Enterprise a medida",
+    },
+    scope: {
+      en: "Analytics only: no tag manager or consent manager of its own, by design",
+      es: "Solo analítica: sin gestor de etiquetas ni de consentimiento propios, a propósito",
     },
     sources: [
       { label: "sealmetrics.com/pricing", url: "https://sealmetrics.com/pricing/" },
@@ -110,6 +116,10 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       en: "Business from €36/mo (2M actions); Enterprise from €366/mo billed annually; 30-day trial",
       es: "Business desde 36 €/mes (2M de acciones); Enterprise desde 366 €/mes en anual; prueba de 30 días",
     },
+    scope: {
+      en: "Analytics, Tag Manager, Data Activation (CDP) and the Cookie Information consent manager, all in Business",
+      es: "Analítica, Tag Manager, Data Activation (CDP) y el gestor de consentimiento de Cookie Information, todo en Business",
+    },
     sources: [
       { label: "piwik.pro/pricing", url: "https://piwik.pro/pricing/" },
       { label: "Piwik PRO Help: collect data in a privacy-friendly way", url: "https://help.piwik.pro/support/privacy/collect-data-in-a-privacy-friendly-way/" },
@@ -140,11 +150,16 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       es: "Data Feeds a S3, Google Cloud o Azure; Data Warehouse; API de informes",
     },
     price: { en: "Quote only (Select, Prime, Ultimate)", es: "Solo bajo presupuesto (Select, Prime, Ultimate)" },
+    scope: {
+      en: "Analytics; Adobe tags at no extra charge for Adobe CX Enterprise customers; Real-Time CDP sold separately; no own consent manager found",
+      es: "Analítica; etiquetas de Adobe sin coste extra para clientes de Adobe CX Enterprise; Real-Time CDP aparte; sin gestor de consentimiento propio",
+    },
     sources: [
       { label: "Adobe Analytics pricing", url: "https://business.adobe.com/products/adobe-analytics/pricing.html" },
       { label: "Experience League: privacy overview", url: "https://experienceleague.adobe.com/en/docs/analytics/technotes/privacy/privacy-overview" },
       { label: "Experience League: data retention", url: "https://experienceleague.adobe.com/en/docs/analytics/technotes/data-retention" },
       { label: "Experience League: CNIL consent exemption", url: "https://experienceleague.adobe.com/en/docs/analytics/technotes/privacy/cnil-consent-exemption" },
+      { label: "Experience League: tags FAQ", url: "https://experienceleague.adobe.com/en/docs/experience-platform/tags/faq" },
     ],
   },
   "piano-analytics": {
@@ -170,11 +185,16 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       es: "Data Sharing (Snowflake) y ficheros en bruto con Data Flow; sin conector nativo a BigQuery",
     },
     price: { en: "Quote only", es: "Solo bajo presupuesto" },
+    scope: {
+      en: "Analytics; Piano's CDP is a separate product; no own tag or consent manager found",
+      es: "Analítica; el CDP de Piano es un producto aparte; sin gestor de etiquetas ni de consentimiento propios",
+    },
     sources: [
       { label: "Piano Analytics", url: "https://lp.piano.io/analytics" },
       { label: "Piano docs: consent management", url: "https://docs.piano.io/en/analytics/consent-management" },
       { label: "Piano docs: data retention", url: "https://docs.piano.io/en/compliance/data-retention" },
       { label: "Piano docs: sampling", url: "https://docs.piano.io/en/analytics/does-piano-analytics-sample-the-data" },
+      { label: "Piano platform overview", url: "https://www.piano.io/product/platform-overview" },
     ],
   },
   matomo: {
@@ -206,11 +226,16 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       en: "Cloud from €22/mo (50,000 hits) or €220/yr; On-Premise Community free",
       es: "Cloud desde 22 €/mes (50.000 hits) o 220 €/año; On-Premise Community gratis",
     },
+    scope: {
+      en: "Analytics and Tag Manager; no own consent manager (integrates third-party ones)",
+      es: "Analítica y Tag Manager; sin gestor de consentimiento propio (se integra con otros)",
+    },
     sources: [
       { label: "matomo.org/pricing", url: "https://matomo.org/pricing/" },
       { label: "Matomo FAQ: cookieless tracking", url: "https://matomo.org/faq/general/faq_156/" },
       { label: "Matomo FAQ: CNIL exemption", url: "https://matomo.org/faq/how-to/how-do-i-configure-matomo-without-tracking-consent-for-french-visitors-cnil-exemption/" },
       { label: "Matomo: no data sampling", url: "https://matomo.org/no-data-sampling/" },
+      { label: "Matomo Tag Manager", url: "https://matomo.org/tag-manager/" },
     ],
   },
   etracker: {
@@ -235,6 +260,10 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
     price: {
       en: "Basic €10.80/mo, Pro €22.80/mo (25,000 hits), Enterprise €58.80/mo (50,000 hits); plus VAT, 12-month minimum",
       es: "Basic 10,80 €/mes, Pro 22,80 €/mes (25.000 hits), Enterprise 58,80 €/mes (50.000 hits); más IVA, mínimo 12 meses",
+    },
+    scope: {
+      en: "Analytics, consent manager included; tag manager scope depends on the edition",
+      es: "Analítica y gestor de consentimiento incluido; el gestor de etiquetas depende de la edición",
     },
     sources: [
       { label: "etracker prices", url: "https://www.etracker.com/en/prices/" },
@@ -268,6 +297,10 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       en: "From €9/mo (10,000 pageviews); Business from €19/mo; 30-day trial",
       es: "Desde 9 €/mes (10.000 páginas vistas); Business desde 19 €/mes; prueba de 30 días",
     },
+    scope: {
+      en: "Analytics only; no tag or consent manager",
+      es: "Solo analítica; sin gestor de etiquetas ni de consentimiento",
+    },
     sources: [
       { label: "plausible.io (pricing)", url: "https://plausible.io/" },
       { label: "Plausible data policy", url: "https://plausible.io/data-policy" },
@@ -297,6 +330,10 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
     price: {
       en: "From $15/mo (100,000 pageviews); 7-day trial, card required",
       es: "Desde 15 $/mes (100.000 páginas vistas); prueba de 7 días con tarjeta",
+    },
+    scope: {
+      en: "Analytics only; no tag or consent manager",
+      es: "Solo analítica; sin gestor de etiquetas ni de consentimiento",
     },
     sources: [
       { label: "usefathom.com/pricing", url: "https://usefathom.com/pricing" },
@@ -330,6 +367,10 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       en: "Free plan for hobby sites; Simple from €20/mo (100,000 pageviews); Enterprise custom",
       es: "Plan gratuito para webs personales; Simple desde 20 €/mes (100.000 páginas vistas); Enterprise a medida",
     },
+    scope: {
+      en: "Analytics only; no tag or consent manager",
+      es: "Solo analítica; sin gestor de etiquetas ni de consentimiento",
+    },
     sources: [
       { label: "simpleanalytics.com/pricing", url: "https://www.simpleanalytics.com/pricing" },
       { label: "Simple Analytics docs: unique visits", url: "https://docs.simpleanalytics.com/explained/unique-visits" },
@@ -359,12 +400,17 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
     },
     export: { en: "BigQuery: 1M events a day on the free tier", es: "BigQuery: 1M de eventos al día en la versión gratuita" },
     price: { en: "Free; Analytics 360 quote only", es: "Gratis; Analytics 360 solo bajo presupuesto" },
+    scope: {
+      en: "Analytics; Google Tag Manager is a separate free product; no consent manager or CDP",
+      es: "Analítica; Google Tag Manager es un producto gratuito aparte; sin gestor de consentimiento ni CDP",
+    },
     sources: [
       { label: "Analytics Help: consent mode", url: "https://support.google.com/analytics/answer/9976101" },
       { label: "Analytics Help: EU data collection", url: "https://support.google.com/analytics/answer/12017362" },
       { label: "Analytics Help: data retention", url: "https://support.google.com/analytics/answer/7667196" },
       { label: "Analytics Help: BigQuery export limits", url: "https://support.google.com/analytics/answer/9358801" },
       { label: "Analytics Help: attribution models", url: "https://support.google.com/analytics/answer/10596866" },
+      { label: "Google Tag Manager", url: "https://marketingplatform.google.com/about/tag-manager/" },
     ],
   },
 };
