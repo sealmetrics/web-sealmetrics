@@ -143,7 +143,7 @@ const useCases = [
   {
     role: "CMO",
     headline: "Decisions on truth, not estimates",
-    body: "Stop reallocating budget on modeled conversions. See revenue per channel and where the spend leaks before the quarter closes.",
+    body: "Stop reallocating budget on modeled conversions. See revenue per channel, last-click, and check it against your store's orders before the quarter closes.",
   },
   {
     role: "eCommerce Manager",

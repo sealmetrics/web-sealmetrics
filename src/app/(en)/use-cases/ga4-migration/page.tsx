@@ -159,7 +159,7 @@ export default function Ga4MigrationPage() {
         bullets={[
           <><strong>No rip-and-replace</strong> — parallel run from day one, decide per use case at day 30.</>,
           <><strong>Keep GA4</strong> for Google Ads conversion import and Search Console join.</>,
-          <><strong>Replace the decision layer</strong> — revenue, channel mix, paid ROAS.</>,
+          <><strong>Replace the decision layer</strong> — revenue, channel mix, conversions and revenue by source.</>,
           <><strong>30-day calibration</strong> against your CRM tells you the real gap on your real traffic.</>,
         ]}
       />
@@ -302,7 +302,7 @@ export default function Ga4MigrationPage() {
               {
                 week: "Day 30",
                 title: "Decide what stays where",
-                body: "One meeting, one decision. Most teams settle on: GA4 stays for Google Ads conversion import and Search Console join. Sealmetrics becomes the source of truth for revenue, channel mix, paid ROAS, board reporting. Update the dashboards stakeholders see; close the GA4-only views.",
+                body: "One meeting, one decision. Most teams settle on: GA4 stays for Google Ads conversion import and Search Console join. Sealmetrics becomes the source of truth for revenue, channel mix, conversions by source and board reporting. Update the dashboards stakeholders see; close the GA4-only views.",
               },
             ].map((item) => (
               <li key={item.week} className="flex gap-6">
@@ -359,7 +359,7 @@ export default function Ga4MigrationPage() {
               <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
                 {[
                   "Revenue and conversion reporting (the number you decide on).",
-                  "Channel mix and paid ROAS for board-level reporting.",
+                  "Channel mix and revenue by source, reconciled with your backend, for board-level reporting.",
                   "Reconciliation against CRM / Shopify / PMS — the source of truth.",
                   "EU compliance posture — GDPR / ePrivacy by architecture, EU-only processing.",
                   "AI-agent and MCP integration for the rest of the analytics stack.",

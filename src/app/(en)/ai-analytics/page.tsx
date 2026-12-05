@@ -137,7 +137,7 @@ const comparisonRows: Array<{ feature: string; generic: string; native: string }
 const useCases = [
   {
     role: "CMO",
-    headline: "Ask why ROAS moved, get an answer",
+    headline: "Ask why revenue by channel moved, get an answer",
     body: "“Why were sales soft this week?” returns a diagnosis — traffic vs conversion, which channel, which landing page — grounded in measured data, not a modeled estimate.",
   },
   {

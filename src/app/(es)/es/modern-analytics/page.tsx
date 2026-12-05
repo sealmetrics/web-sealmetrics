@@ -143,7 +143,7 @@ const useCases = [
   {
     role: "CMO",
     headline: "Decisiones sobre la verdad, no sobre estimaciones",
-    body: "Deja de redistribuir presupuesto sobre conversiones modeladas. Mira los ingresos reales por canal y dónde se fuga el spend antes del cierre de trimestre.",
+    body: "Deja de redistribuir presupuesto sobre conversiones modeladas. Mira los ingresos por canal, a último clic, y cuádralos con los pedidos de tu tienda antes del cierre de trimestre.",
   },
   {
     role: "eCommerce Manager",

@@ -149,7 +149,7 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
             scenario: "Conversiones de campañas Meta",
             ga: "Parcial. Dependiente del píxel. Deduplicado contra estimaciones modeladas de Consent Mode v2.",
             seal: "Conversiones server-side, sin cookies y desde un subdominio first-party.",
-            con: "El ROAS real suele ser bastante mayor de lo que sugiere GA4. La campaña que estabas a punto de matar puede llevar tiempo funcionando.",
+            con: "Los ingresos por campaña, a último clic, pueden diferir de lo que informa GA4: mídelos con tus datos antes de cortar una campaña. Para el ROAS, divide esos ingresos entre el gasto que informa Meta.",
           },
           {
             scenario: "Cubo de tráfico directo",
@@ -190,7 +190,7 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
             scenario: "Meta campaign conversions",
             ga: "Partial. Pixel-dependent. De-duplicated against modelled Consent Mode v2 estimations.",
             seal: "Server-side conversions, cookieless and from a first-party subdomain.",
-            con: "True ROAS is often meaningfully higher than GA4 suggests. The campaign you were about to kill may have been working the whole time.",
+            con: "Revenue by campaign, last-click, can differ from what GA4 reports: measure it on your own data before you cut a campaign. For ROAS, divide that revenue by the spend Meta reports.",
           },
           {
             scenario: "Direct traffic bucket",
