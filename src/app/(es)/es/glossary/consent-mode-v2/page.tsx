@@ -198,9 +198,7 @@ export default function ConsentModeV2PageEs() {
               <Link href="/es/complete-data" className={link}>datos completos</Link>.
             </p>
             <p>
-              Los límites van en sentido contrario. Sealmetrics no identifica a nadie, así que no hay informes de retención por usuario, cohortes ni recorridos entre sesiones. No envía conversiones a Google Ads, así que no sustituye a Consent Mode para pujar. Los bloqueadores pueden seguir deteniendo el tracker salvo que se sirva desde un subdominio de tu propio dominio. Y que una implantación sin cookies quede exenta de consentimiento depende de su configuración y de los criterios de tu autoridad nacional. Si esa evaluación concluye que lo está, el error habitual está en Google Tag Manager: una etiqueta de Sealmetrics que se queda detrás de una condición de consentimiento solo registra a quienes aceptan, y la{" "}
-              <a href="/docs/troubleshooting/gtm-consent-mode-blocking/" className={link}>documentación de Sealmetrics</a>{" "}
-              lo señala como la causa más frecuente de dato ausente.
+              Los límites van en sentido contrario. Sealmetrics no identifica a nadie, así que no hay informes de retención por usuario, cohortes ni recorridos entre sesiones. No envía conversiones a Google Ads, así que no sustituye a Consent Mode para pujar. Los bloqueadores pueden seguir deteniendo el tracker salvo que se sirva desde un subdominio de tu propio dominio. Y que una implantación sin cookies quede exenta de consentimiento depende de su configuración y de los criterios de tu autoridad nacional.
             </p>
           </div>
 

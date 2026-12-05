@@ -123,8 +123,7 @@ export const saasEn: ProblemLandingContent = {
   answer: (
     <p>
       Analytics for SaaS has to show which channels and campaigns bring trials and
-      paid sign-ups, on a count that does not depend on who accepted the consent
-      banner. Self-serve teams usually read acquisition from GA4, which does not
+      paid sign-ups, on a count that does not depend on cookies. Self-serve teams usually read acquisition from GA4, which does not
       record visitors who reject the banner, and from ad platforms, which credit
       sign-ups to their own ads. Sealmetrics counts visits without cookies and
       credits each conversion to the last click of the session in which it fires.
@@ -144,7 +143,7 @@ export const saasEn: ProblemLandingContent = {
     body: "A self-serve team asks the same acquisition questions every week. Each one is answered today by a tool that either loses part of the traffic before the form or grades its own ads, and one of them belongs in a different tool altogether.",
     headers: ["The weekly question", "Where it is answered today", "What goes wrong", "What changes when it is measured"],
     rows: [
-      ["Which channel brings trials?", "GA4 acquisition reports", "Visitors who reject the banner are not recorded, and not evenly by channel; sign-ups with no usable source land in Direct or Unassigned", "Sign-ups by source, medium and campaign, counted without consent loss"],
+      ["Which channel brings trials?", "GA4 acquisition reports", "Visitors who reject the banner are not recorded, and not evenly by channel; sign-ups with no usable source land in Direct or Unassigned", "Sign-ups by source, medium and campaign, counted without cookies"],
       ["Which campaign brings trials?", "Ad platform reports", "Each platform credits sign-ups to its own ads, with its own attribution window", "Sign-ups by utm_campaign and utm_content, read from the landing page of the session"],
       ["Where does the sign-up form lose people?", "Form tool or GA4 funnel exploration", "Built only on the sessions that were recorded", "One microconversion per step, compared by source, medium and campaign"],
       ["Which campaigns bring which plans?", "Billing system", "Knows the plan, not the channel of the visit", "A plan property on the sign-up or subscription, broken down by campaign"],
@@ -223,7 +222,7 @@ export const saasEn: ProblemLandingContent = {
     title: <>One sign-up count,<br /><em>four desks.</em></>,
     body: "Each team keeps its tools. What changes is the acquisition count its weekly decisions are built on.",
     items: [
-      { role: "Head of growth", need: "Know which channels and campaigns bring trials and paid sign-ups.", how: "Sign-ups and subscriptions by source, medium and campaign, counted without consent loss.", link: { label: "Revenue attribution", href: "/use-cases/revenue-attribution/" } },
+      { role: "Head of growth", need: "Know which channels and campaigns bring trials and paid sign-ups.", how: "Sign-ups and subscriptions by source, medium and campaign, counted without cookies.", link: { label: "Revenue attribution", href: "/use-cases/revenue-attribution/" } },
       { role: "Performance marketing", need: "Judge paid campaigns outside each platform's own report.", how: "Sign-ups by campaign and creative from the landing page's UTMs, joined with spend in a spreadsheet or BigQuery.", link: { label: "Google Ads tracking", href: "/integrations/google-ads/" } },
       { role: "Product and CRO", need: "Find the sign-up step that loses the most people, by source.", how: "One microconversion per form step, compared by campaign. Activation inside the product stays in product analytics.", link: { label: "Event tracking", href: "/glossary/event-tracking/" } },
       { role: "Data and BI", need: "Put acquisition next to billing without copying personal data.", how: "The BigQuery connector, on every plan, writes conversions with their properties by source, medium and campaign; the comparison with billing is made on aggregates such as date and plan.", link: { label: "BigQuery connector", href: "/integrations/bigquery/" } },
@@ -265,13 +264,13 @@ export const saasEn: ProblemLandingContent = {
   faqTag: "Questions SaaS teams ask",
   faqTitle: <>Before you change<br /><em>how sign-ups are counted.</em></>,
   faq: [
-    { question: "How do I attribute SaaS trial sign-ups to channels without cookies?", answer: "Fire a signup conversion with amount 0 on the page shown after the account is created. Sealmetrics reads the channel from the landing page of the session, with its UTMs, click IDs or referrer, and credits the sign-up to the last click of that session. Visitors who reject the consent banner are still counted, because no cookie or stored identifier is involved." },
+    { question: "How do I attribute SaaS trial sign-ups to channels without cookies?", answer: "Fire a signup conversion with amount 0 on the page shown after the account is created. Sealmetrics reads the channel from the landing page of the session, with its UTMs, click IDs or referrer, and credits the sign-up to the last click of that session. No cookie or stored identifier is involved." },
     { question: "Can Sealmetrics measure trial-to-paid conversion?", answer: "Not per account. It does not identify visitors across sessions, so it cannot link a payment to the trial that preceded it. A ratio of subscriptions to sign-ups over a period can be read, but it is not a cohort: payments in one month come partly from trials started earlier, and each payment is credited to the session in which it happens. Account-level trial-to-paid belongs in the billing system or product analytics." },
     { question: "Does it keep the source when sign-up happens in the app?", answer: "Yes, when the marketing site and the app use the same tracker account and share a root domain: moving from www to app is internal navigation, so the session keeps its source. If the flow passes through a login or payment page on another domain, register that domain as a passthrough referrer through the Sealmetrics API." },
     { question: "Can I see which campaigns bring which plans?", answer: "Yes. Add a property such as plan or billing cycle to the sign-up or subscription conversion. The Properties report breaks each property value down by source, medium and campaign, and the BigQuery connector exports conversions with their properties. Do not put emails, names or account IDs in properties." },
-    { question: "Does Sealmetrics replace product analytics tools?", answer: "No. Product analytics tools identify users after login to measure activation, feature adoption and retention; Sealmetrics identifies no one. It covers the marketing site and the sign-up flow, where visitors are anonymous and the consent banner removes part of the count, and it can sit next to a product analytics tool without overlap." },
+    { question: "Does Sealmetrics replace product analytics tools?", answer: "No. Product analytics tools identify users after login to measure activation, feature adoption and retention; Sealmetrics identifies no one. It covers the marketing site and the sign-up flow, where visitors have not logged in, and it can sit next to a product analytics tool without overlap." },
     { question: "Which Sealmetrics plans include the API, the MCP server and BigQuery?", answer: "All of them. The REST API, the MCP server and the BigQuery connector are included on every plan, from the free Agentic tier, which covers 1 million events over the life of the account with no card, to Growth, Scale and Enterprise." },
-    { question: "Does a SaaS marketing site still need a consent banner?", answer: "Sealmetrics sets no cookies and stores nothing on the visitor's device. Ad tags, chat widgets, session replay and product analytics that identify users usually do, and still need consent. Whether your analytics setup is exempt from consent depends on its configuration and on your national authority's criteria." },
+    { question: "Does a SaaS marketing site still need a consent banner?", answer: "Sealmetrics sets no cookies and stores nothing on the visitor's device. Ad tags, chat widgets, session replay and product analytics that identify users usually do, and still need consent. Whether consent is required for Sealmetrics depends on your authority and on what you measure; see /gdpr-analytics." },
   ],
 
   final: {
@@ -321,8 +320,7 @@ export const saasEs: ProblemLandingContent = {
   answer: (
     <p>
       La analítica para SaaS tiene que decir qué canales y campañas traen pruebas
-      y altas de pago, con una cifra que no dependa de quién aceptó el banner de
-      consentimiento. Los equipos self-serve suelen leer la captación en GA4,
+      y altas de pago, con una cifra que no dependa de las cookies. Los equipos self-serve suelen leer la captación en GA4,
       que no registra a quien rechaza el banner, y en las plataformas
       publicitarias, que atribuyen las altas a sus propios anuncios. Sealmetrics
       cuenta visitas sin cookies y atribuye cada conversión al último clic de la
@@ -343,7 +341,7 @@ export const saasEs: ProblemLandingContent = {
     body: "Un equipo self-serve se hace las mismas preguntas de captación cada semana. Hoy las responde una herramienta que o pierde parte del tráfico antes del formulario o se pone nota a sí misma, y una de ellas corresponde a otra herramienta.",
     headers: ["La pregunta de cada semana", "Dónde se responde hoy", "Qué falla", "Qué cambia al medirlo"],
     rows: [
-      ["¿Qué canal trae pruebas?", "Informes de adquisición de GA4", "No se registra a quien rechaza el banner, y no por igual en todos los canales; las altas sin origen utilizable acaban en Direct o Unassigned", "Altas por source, medium y campaign, contadas sin pérdida por consentimiento"],
+      ["¿Qué canal trae pruebas?", "Informes de adquisición de GA4", "No se registra a quien rechaza el banner, y no por igual en todos los canales; las altas sin origen utilizable acaban en Direct o Unassigned", "Altas por source, medium y campaign, contadas sin cookies"],
       ["¿Qué campaña trae pruebas?", "Informes de las plataformas publicitarias", "Cada plataforma se atribuye las altas de sus anuncios, con su propia ventana de atribución", "Altas por utm_campaign y utm_content, leídas de la página de llegada de la sesión"],
       ["¿Dónde pierde gente el formulario?", "Herramienta de formularios o exploración de embudo de GA4", "Construido solo con las sesiones que se registraron", "Una microconversión por paso, comparada por source, medium y campaign"],
       ["¿Qué campañas traen qué planes?", "Sistema de facturación", "Conoce el plan, no el canal de la visita", "Una propiedad de plan en el alta o la suscripción, desglosada por campaña"],
@@ -423,7 +421,7 @@ export const saasEs: ProblemLandingContent = {
     title: <>Una cifra de altas,<br /><em>cuatro mesas.</em></>,
     body: "Cada equipo conserva sus herramientas. Lo que cambia es la cifra de captación sobre la que toma sus decisiones de cada semana.",
     items: [
-      { role: "Responsable de growth", need: "Saber qué canales y campañas traen pruebas y altas de pago.", how: "Altas y suscripciones por source, medium y campaign, contadas sin pérdida por consentimiento.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
+      { role: "Responsable de growth", need: "Saber qué canales y campañas traen pruebas y altas de pago.", how: "Altas y suscripciones por source, medium y campaign, contadas sin cookies.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
       { role: "Performance marketing", need: "Evaluar campañas de pago fuera del informe de cada plataforma.", how: "Altas por campaña y creatividad a partir de las UTM de la página de llegada, cruzadas con la inversión en una hoja de cálculo o en BigQuery.", link: { label: "Seguimiento de Google Ads", href: "/es/integrations/google-ads/" } },
       { role: "Producto y CRO", need: "Encontrar el paso del alta que más gente pierde, por fuente.", how: "Una microconversión por paso del formulario, comparada por campaña. La activación dentro del producto sigue en la analítica de producto.", link: { label: "Seguimiento de eventos", href: "/es/glossary/event-tracking/" } },
       { role: "Datos y BI", need: "Poner la captación junto a la facturación sin copiar datos personales.", how: "El conector de BigQuery, incluido en todos los planes, escribe las conversiones con sus propiedades por source, medium y campaign; la comparación con la facturación se hace sobre agregados como la fecha y el plan.", link: { label: "Conector de BigQuery", href: "/es/integrations/bigquery/" } },
@@ -466,13 +464,13 @@ export const saasEs: ProblemLandingContent = {
   faqTag: "Lo que preguntan los equipos SaaS",
   faqTitle: <>Antes de cambiar<br /><em>cómo se cuentan las altas.</em></>,
   faq: [
-    { question: "¿Cómo se atribuyen las altas de prueba de un SaaS a los canales sin cookies?", answer: "Lanzando una conversión signup con importe 0 en la página que se muestra al crear la cuenta. Sealmetrics lee el canal en la página de llegada de la sesión, con sus UTM, identificadores de clic o referrer, y atribuye el alta al último clic de esa sesión. También cuenta a quien rechaza el banner, porque no interviene ninguna cookie ni identificador guardado." },
+    { question: "¿Cómo se atribuyen las altas de prueba de un SaaS a los canales sin cookies?", answer: "Lanzando una conversión signup con importe 0 en la página que se muestra al crear la cuenta. Sealmetrics lee el canal en la página de llegada de la sesión, con sus UTM, identificadores de clic o referrer, y atribuye el alta al último clic de esa sesión. No interviene ninguna cookie ni identificador guardado." },
     { question: "¿Puede Sealmetrics medir la conversión de prueba a pago?", answer: "No por cuenta. No identifica visitantes entre sesiones, así que no puede unir un pago con la prueba que lo precedió. Se puede leer la proporción entre suscripciones y altas en un periodo, pero no es una cohorte: los pagos de un mes vienen en parte de pruebas iniciadas antes, y cada pago se atribuye a la sesión en la que ocurre. La conversión de prueba a pago por cuenta corresponde a la facturación o a la analítica de producto." },
     { question: "¿Conserva el origen si el alta se hace dentro de la app?", answer: "Sí, cuando la web comercial y la app usan la misma cuenta del tracker y comparten dominio raíz: pasar de www a app es navegación interna, así que la sesión conserva su origen. Si el flujo pasa por una página de login o de pago en otro dominio, registra ese dominio como passthrough referrer con la API de Sealmetrics." },
     { question: "¿Puedo ver qué campañas traen qué planes?", answer: "Sí. Añade una propiedad como el plan o el ciclo de facturación a la conversión de alta o de suscripción. El informe de propiedades desglosa cada valor por source, medium y campaign, y el conector de BigQuery exporta las conversiones con sus propiedades. No pongas emails, nombres ni IDs de cuenta en las propiedades." },
-    { question: "¿Sealmetrics sustituye a las herramientas de analítica de producto?", answer: "No. Las herramientas de analítica de producto identifican al usuario tras el login para medir activación, adopción de funcionalidades y retención; Sealmetrics no identifica a nadie. Cubre la web comercial y el flujo de alta, donde los visitantes son anónimos y el banner de consentimiento se lleva parte de la cifra, y puede convivir con una herramienta de producto sin solaparse." },
+    { question: "¿Sealmetrics sustituye a las herramientas de analítica de producto?", answer: "No. Las herramientas de analítica de producto identifican al usuario tras el login para medir activación, adopción de funcionalidades y retención; Sealmetrics no identifica a nadie. Cubre la web comercial y el flujo de alta, donde los visitantes aún no han iniciado sesión, y puede convivir con una herramienta de producto sin solaparse." },
     { question: "¿Qué planes de Sealmetrics incluyen la API, el servidor MCP y BigQuery?", answer: "Todos. La API REST, el servidor MCP y el conector de BigQuery están incluidos en todos los planes, desde el nivel gratuito Agentic, que cubre 1 millón de eventos en toda la vida de la cuenta y no pide tarjeta, hasta Growth, Scale y Enterprise." },
-    { question: "¿La web comercial de un SaaS sigue necesitando banner de consentimiento?", answer: "Sealmetrics no instala cookies ni guarda nada en el dispositivo del visitante. Las etiquetas publicitarias, los chats, la grabación de sesiones y la analítica de producto que identifica usuarios normalmente sí lo hacen, y siguen necesitando consentimiento. Que tu analítica quede exenta de consentimiento depende de su configuración y de los criterios de tu autoridad nacional." },
+    { question: "¿La web comercial de un SaaS sigue necesitando banner de consentimiento?", answer: "Sealmetrics no instala cookies ni guarda nada en el dispositivo del visitante. Las etiquetas publicitarias, los chats, la grabación de sesiones y la analítica de producto que identifica usuarios normalmente sí lo hacen, y siguen necesitando consentimiento. Si hace falta consentimiento para Sealmetrics depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics." },
   ],
 
   final: {

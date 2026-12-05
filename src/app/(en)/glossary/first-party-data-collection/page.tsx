@@ -75,10 +75,10 @@ export default function FirstPartyDataCollectionPage() {
         <div className="mt-12">
           <QuickAnswer>
             <p>
-              First-party data collection routes analytics requests through your own domain (e.g. <code>pixel.yourdomain.com</code>) instead of a third-party host like <code>google-analytics.com</code>. To the browser, ad blocker rule lists and consent gates, the request is indistinguishable from any other resource on your site — so it is not stripped, not blocked, and not subject to third-party cookie restrictions imposed by Safari ITP or Firefox ETP.
+              First-party data collection routes analytics requests through your own domain (e.g. <code>pixel.yourdomain.com</code>) instead of a third-party host like <code>google-analytics.com</code>. To the browser and to ad blocker rule lists, the request is indistinguishable from any other resource on your site — so it is not stripped, not blocked, and not subject to third-party cookie restrictions imposed by Safari ITP or Firefox ETP.
             </p>
             <p>
-              For EU eCommerce, this matters because ad blockers silently drop part of the third-party analytics calls before they execute, and Safari caps third-party cookies entirely. First-party collection reduces the first loss and removes the second. Combined with no cookie or identifier stored on the device, it forms the architectural basis of consentless analytics — the same data path GDPR and the CNIL exemption criteria contemplate when describing analytics that do not require a consent banner.
+              For EU eCommerce, this matters because ad blockers silently drop part of the third-party analytics calls before they execute, and Safari caps third-party cookies entirely. First-party collection reduces the first loss and removes the second. Combined with no cookie or identifier stored on the device, it forms the architectural basis of cookieless analytics. Whether that measurement needs consent is a separate question: it depends on your authority and on what you measure.
             </p>
           </QuickAnswer>
         </div>

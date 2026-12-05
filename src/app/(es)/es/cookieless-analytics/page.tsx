@@ -20,7 +20,7 @@ const PILLAR_DATE_MODIFIED = "2026-09-21";
 export const metadata: Metadata = {
   title: "Analítica sin cookies, explicada — Sealmetrics",
   description:
-    "Analítica sin cookies con recolección first-party server-side: mide el tráfico sin depender del consentimiento. Nada en el dispositivo, sin muestreo.",
+    "Analítica sin cookies con recolección first-party server-side: mide el tráfico de forma agregada. Nada en el dispositivo, sin muestreo.",
   openGraph: {
     title: "Analítica sin cookies, explicada",
     description:
@@ -47,11 +47,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "¿La analítica sin cookies es legal bajo RGPD?",
-    a: "Puede serlo, y la vía es arquitectónica, no contractual. Cuando no se conserva nada que identifique a nadie ni identificadores persistentes, nada se guarda en el dispositivo y la medición solo sirve para las estadísticas de audiencia de la propia web, las obligaciones del RGPD se reducen a un identificador de sesión seudonimizado con base jurídica, y el uso encaja en la exención de medición de audiencia de la regla de almacenamiento y acceso de ePrivacy. Que una implantación concreta quede exenta de consentimiento depende aun así de su configuración y de los criterios de cada autoridad: la CNIL, la DSK alemana y el ICO británico publican los suyos, y no son idénticos. Sealmetrics incluye DPA, procesamiento exclusivo en la UE (Dublín) y un paquete TPSR para revisión legal.",
+    a: "Puede diseñarse para ello, pero nada lo hace automático. Cuando nada se guarda en el dispositivo, no se conserva un identificador persistente y la medición solo sirve para las estadísticas de audiencia de la propia web, el RGPD se aplica a un identificador de sesión seudonimizado, no anónimo, tratado con base jurídica. ePrivacy es otra cuestión: leer propiedades estándar del navegador es un acceso, y que una implantación concreta necesite consentimiento depende de su configuración y de los criterios de cada autoridad: la CNIL, la DSK alemana y el ICO británico publican los suyos, y no son idénticos. Sealmetrics incluye DPA, procesamiento exclusivo en la UE (Dublín) y un paquete TPSR para revisión legal.",
   },
   {
     q: "¿Qué precisión tiene comparada con GA4?",
-    a: "Captura más, no lo mismo. Las herramientas basadas en cookies pierden datos tres veces en Europa: en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, los ad-blockers eliminan el script en una proporción de visitantes que depende de la audiencia, y Safari/Firefox limitan las cookies first-party a 7 días. La recolección sin cookies evita las pérdidas por consentimiento y por expiración de cookies, y servida desde tu propio subdominio queda mucho menos expuesta a los ad-blockers. Casos medidos: Dreamplace Hotels ve aproximadamente un 30% más de tráfico que Google Analytics y atribuye un 15–20% más de ventas contra su CRM; en la tienda Shopify de Incapto, GA4 no registró el 29% de las visitas y Sealmetrics registró el 96% de los pedidos reales.",
+    a: "Captura más, no lo mismo. Las herramientas basadas en cookies pierden datos tres veces en Europa: en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, los ad-blockers eliminan el script en una proporción de visitantes que depende de la audiencia, y Safari/Firefox limitan las cookies first-party a 7 días. La recolección sin cookies evita la pérdida por expiración de cookies, y servida desde tu propio subdominio queda mucho menos expuesta a los ad-blockers. Casos medidos: Dreamplace Hotels ve aproximadamente un 30% más de tráfico que Google Analytics y atribuye un 15–20% más de ventas contra su CRM; en la tienda Shopify de Incapto, GA4 no registró el 29% de las visitas y Sealmetrics registró el 96% de los pedidos reales.",
   },
   {
     q: "¿Puedo correrla junto a Google Analytics 4?",
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "¿Y el Consent Mode v2 de Google?",
-    a: "Consent Mode es una capa de modelado: cuando los visitantes rechazan cookies, Google estima los datos que faltan estadísticamente. Sigue siendo basado en cookies. Parte de lo que ves en GA4 con Consent Mode es un modelo del tráfico que no puedes medir. La analítica sin cookies es una capa de medición — los visitantes se cuentan acepten o no el banner, sin modelo. Responden preguntas distintas.",
+    a: "Consent Mode es una capa de modelado: cuando los visitantes rechazan cookies, Google estima los datos que faltan estadísticamente. Sigue siendo basado en cookies. Parte de lo que ves en GA4 con Consent Mode es un modelo del tráfico que no puedes medir. La analítica sin cookies es una capa de medición: cuenta lo que recibe, sin cookie y sin modelo. Responden preguntas distintas.",
   },
   {
     q: "¿Cuánto tarda la implementación?",
@@ -112,7 +112,7 @@ export default function CookielessAnalyticsPillarEs() {
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Analítica sin cookies.{" "}
             <em className="italic-accent">
-              Datos completos, por arquitectura.
+              Datos observados, por arquitectura.
             </em>
           </h1>
           <ComparisonByline dateModified={PILLAR_DATE_MODIFIED} locale="es" />
@@ -135,8 +135,8 @@ export default function CookielessAnalyticsPillarEs() {
             <strong>de forma agregada, en el lado servidor</strong>, opcionalmente
             desde un subdominio de tu propio dominio — sin cookies y sin
             identificadores persistentes. No pierde visitas
-            por el rechazo del consentimiento porque no hay cookie que el
-            navegador expire ni que el visitante rechace, y servida first-party
+            por la expiración de cookies porque no hay cookie que el
+            navegador expire, y servida first-party
             reduce la pérdida por ad-blockers. El trade-off es honesto:
             mides canales y conversiones en agregado, no a personas
             individuales entre sesiones. Para un negocio eCommerce o
@@ -145,9 +145,9 @@ export default function CookielessAnalyticsPillarEs() {
           </>
         }
         bullets={[
-          <><strong>No pierde visitas</strong> por el rechazo del consentimiento — sin caída por ad-blocker, sin expiración de cookies a 7 días.</>,
-          <><strong>Diseñada para el RGPD desde la arquitectura</strong> (autoevaluación) — sin cookies, sin datos que identifiquen a nadie, sin identificadores entre sesiones. Procesamiento sólo en la UE.</>,
-          <><strong>Atribución de ingresos last-click</strong> a nivel de canal y campaña, sobre quienes aceptan y rechazan el banner por igual.</>,
+          <><strong>Sin cookies</strong> y sin guardar nada en el dispositivo — sin expiración de cookies a 7 días, y mucha menos caída por ad-blocker si se sirve first-party.</>,
+          <><strong>Diseñada para cumplir el RGPD</strong> (autoevaluado, no certificado) — sin cookies, sin identificadores entre sesiones, con datos seudonimizados, no anónimos. Datos de visitantes alojados y procesados en la UE.</>,
+          <><strong>Atribución de ingresos last-click</strong> a nivel de canal y campaña, dentro de cada sesión.</>,
           <><strong>Lo que no hace</strong> — identificar visitantes recurrentes, seguir individuos entre sesiones o construir perfiles por usuario. Si lo necesitas, usa un CDP.</>,
         ]}
       />
@@ -240,9 +240,9 @@ export default function CookielessAnalyticsPillarEs() {
                 una vez configurado el tracking first-party (la instalación
                 por defecto carga desde t.sealmetrics.com). Como la petición
                 sale desde el origen first-party, las listas de ad-block
-                tienen muchas menos probabilidades de reconocerla. Como no
-                se instala ni se lee cookie, no hay nada en el dispositivo
-                que un gate de consentimiento tenga que proteger.
+                tienen muchas menos probabilidades de reconocerla. No se
+                instala ni se lee ninguna cookie, y no se guarda nada en el
+                dispositivo.
               </p>
             </li>
 
@@ -304,7 +304,7 @@ export default function CookielessAnalyticsPillarEs() {
               <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">Lo que captura</h3>
               <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
                 {[
-                  "Pageviews, sesiones y eventos de conversión, sin pérdida por consentimiento.",
+                  "Pageviews, sesiones y eventos de conversión, sin cookies.",
                   "Canal, campaña, source y medium para cada evento.",
                   "Atribución last-click de ingresos a nivel de canal.",
                   "Conteos de pasos de embudo — cuántos visitantes llegaron al paso 1, paso 2, paso 3.",
@@ -368,7 +368,7 @@ export default function CookielessAnalyticsPillarEs() {
                 Analítica sin cookies, explicada
               </h3>
               <p className="mt-3 text-[15px] leading-[1.6] text-muted-light">
-                Cómo funciona la analítica web sin cookies, sin consentimiento y sin tracking por usuario.
+                Cómo funciona la analítica web sin cookies y sin tracking por usuario.
               </p>
               <span className="inline-flex items-center gap-1.5 mt-5 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">Leer →</span>
             </Link>
@@ -379,10 +379,10 @@ export default function CookielessAnalyticsPillarEs() {
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar legal</span>
               <h3 className="mt-3 text-[20px] font-semibold tracking-[-0.01em] text-ink leading-[1.25] group-hover:text-acid-ink transition-colors">
-                Analítica sin consentimiento
+                Analítica y consentimiento
               </h3>
               <p className="mt-3 text-[15px] leading-[1.6] text-muted-light">
-                La ruta arquitectónica a la legalidad bajo RGPD y ePrivacy. Guía de autoridades por país.
+                Qué dicen el RGPD, ePrivacy y cada autoridad, país por país.
               </p>
               <span className="inline-flex items-center gap-1.5 mt-5 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">Leer pillar →</span>
             </Link>

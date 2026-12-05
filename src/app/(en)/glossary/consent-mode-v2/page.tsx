@@ -223,9 +223,7 @@ export default function ConsentModeV2Page() {
               <Link href="/complete-data" className={link}>complete data</Link>.
             </p>
             <p>
-              The limits run the other way. Sealmetrics identifies no one, so there are no user-level retention reports, cohorts or cross-session journeys. It does not send conversions to Google Ads, so it does not replace Consent Mode for bidding. Ad blockers can still stop the tracker unless it is served from a subdomain of your own domain. And whether a cookieless deployment is exempt from consent depends on its configuration and on your national authority&rsquo;s criteria. If that assessment concludes it is, the common mistake is in Google Tag Manager: a Sealmetrics tag left behind a consent gate reports only the visitors who accept, which the{" "}
-              <a href="/docs/troubleshooting/gtm-consent-mode-blocking/" className={link}>Sealmetrics documentation</a>{" "}
-              lists as the most common cause of missing data.
+              The limits run the other way. Sealmetrics identifies no one, so there are no user-level retention reports, cohorts or cross-session journeys. It does not send conversions to Google Ads, so it does not replace Consent Mode for bidding. Ad blockers can still stop the tracker unless it is served from a subdomain of your own domain. And whether a cookieless deployment is exempt from consent depends on its configuration and on your national authority&rsquo;s criteria.
             </p>
           </div>
 

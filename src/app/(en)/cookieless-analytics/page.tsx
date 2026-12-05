@@ -20,7 +20,7 @@ const PILLAR_DATE_MODIFIED = "2026-09-21";
 export const metadata: Metadata = {
   title: "Cookieless analytics, explained — Sealmetrics",
   description:
-    "Cookieless analytics measures traffic without depending on consent, via first-party server-side collection — no cookies, nothing on the device, no sampling.",
+    "Cookieless analytics measures traffic in aggregate via first-party server-side collection — no cookies, nothing on the device, no sampling.",
   openGraph: {
     title: "Cookieless analytics, explained",
     description:
@@ -47,11 +47,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "Is cookieless analytics legal under GDPR?",
-    a: "It can be, and the route is architectural rather than contractual. When nothing that identifies anyone or persists is kept, nothing is stored on the device and measurement serves only the site's own audience statistics, GDPR obligations shrink to a pseudonymised session identifier with a lawful basis, and the use fits the audience-measurement exemption from the ePrivacy storage-and-access rule. Whether a given deployment is consent-exempt still depends on its configuration and on the national regulator's criteria — the CNIL, the German DSK and the UK ICO each publish their own, and they are not identical. Sealmetrics ships with a DPA, EU-only processing in Dublin, and a TPSR (Transfer, Privacy and Security Review) package for legal review.",
+    a: "It can be designed for it, but nothing makes it automatic. When nothing is stored on the device, no persistent identifier is kept and measurement serves only the site's own audience statistics, GDPR applies to a session identifier that is pseudonymised, not anonymous, processed with a lawful basis. ePrivacy is a separate question: reading standard browser properties is an access, and whether a given deployment needs consent depends on its configuration and on the national regulator's criteria — the CNIL, the German DSK and the UK ICO each publish their own, and they are not identical. Sealmetrics ships with a DPA, EU-only processing in Dublin, and a TPSR (Transfer, Privacy and Security Review) package for legal review.",
   },
   {
     q: "How accurate is cookieless tracking compared with GA4?",
-    a: "It captures more, not the same. Cookie-based tools lose data three times in Europe: in our experience with clients, between 40% and 60% of traffic doesn't accept cookies, ad blockers strip the script for a share of visitors that varies by audience, and Safari/Firefox cap first-party cookies at 7 days. Cookieless collection avoids the consent and cookie-expiry losses, and served from your own subdomain it is far less exposed to ad blockers. Measured cases: Dreamplace Hotels sees roughly 30% more traffic than Google Analytics and attributes 15–20% more sales against its CRM; on Incapto's Shopify store, GA4 missed 29% of visits while Sealmetrics recorded 96% of real orders.",
+    a: "It captures more, not the same. Cookie-based tools lose data three times in Europe: in our experience with clients, between 40% and 60% of traffic doesn't accept cookies, ad blockers strip the script for a share of visitors that varies by audience, and Safari/Firefox cap first-party cookies at 7 days. Cookieless collection avoids the cookie-expiry loss, and served from your own subdomain it is far less exposed to ad blockers. Measured cases: Dreamplace Hotels sees roughly 30% more traffic than Google Analytics and attributes 15–20% more sales against its CRM; on Incapto's Shopify store, GA4 missed 29% of visits while Sealmetrics recorded 96% of real orders.",
   },
   {
     q: "Can I run it alongside Google Analytics 4?",
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "What about Google Consent Mode v2?",
-    a: "Consent Mode is a modelling layer: when visitors reject cookies, Google estimates the missing data statistically. It is still cookie-based at heart. Part of what you see in GA4 with Consent Mode is a model of the traffic you cannot measure. Cookieless analytics is a measurement layer — visitors are counted whether or not they accept the banner, no model required. The two answer different questions.",
+    a: "Consent Mode is a modelling layer: when visitors reject cookies, Google estimates the missing data statistically. It is still cookie-based at heart. Part of what you see in GA4 with Consent Mode is a model of the traffic you cannot measure. Cookieless analytics is a measurement layer: it counts what it receives, with no cookie and no model. The two answer different questions.",
   },
   {
     q: "How fast is implementation?",
@@ -119,7 +119,7 @@ export default function CookielessAnalyticsPillar() {
           >
             Analytics without cookies.{" "}
             <em className="italic-accent">
-              Complete data, by architecture.
+              Observed data, by architecture.
             </em>
           </h1>
           <ComparisonByline dateModified={PILLAR_DATE_MODIFIED} locale="en" />
@@ -144,9 +144,8 @@ export default function CookielessAnalyticsPillar() {
             events and conversions{" "}
             <strong>in aggregate, on the server side</strong>, optionally from
             a subdomain of your own domain — without cookies or persistent
-            identifiers. It doesn&apos;t lose visitors to consent
-            rejection because there is no cookie for browsers to expire or for
-            visitors to reject, and served first-party it is far less exposed
+            identifiers. It doesn&apos;t lose visitors to cookie expiry
+            because there is no cookie for browsers to expire, and served first-party it is far less exposed
             to ad blockers. The
             trade-off is honest: you measure channels and conversions at
             aggregate scale, not individual people across sessions. For an
@@ -156,16 +155,16 @@ export default function CookielessAnalyticsPillar() {
         }
         bullets={[
           <>
-            <strong>No consent-driven loss</strong> of traffic — no consent gate, no
-            ad-blocker drop-off, no 7-day cookie expiry.
+            <strong>No cookies</strong> and nothing stored on the device — no
+            7-day cookie expiry, and far less ad-blocker drop-off when served first-party.
           </>,
           <>
-            <strong>Designed for GDPR from the architecture up</strong> (self-assessed) — no cookies, no
-            PII, no cross-session identifiers. EU-only processing.
+            <strong>Designed with GDPR in mind</strong> (self-assessed, not certified) — no cookies, no
+            cross-session identifiers, pseudonymised rather than anonymous. Visitor data hosted and processed in the EU.
           </>,
           <>
             <strong>Last-click revenue attribution</strong> at channel and
-            campaign level, on visitors who accept and reject the banner alike.
+            campaign level, scoped to the session.
           </>,
           <>
             <strong>What it doesn&apos;t do</strong> — identify returning
@@ -280,9 +279,8 @@ export default function CookielessAnalyticsPillar() {
                 once first-party tracking is configured (the default
                 install loads from t.sealmetrics.com). Because the request
                 leaves the page from the first-party origin, ad-block rule
-                lists are far less likely to match it. Because no cookie is
-                set or read, there is nothing on the device for a consent
-                gate to protect.
+                lists are far less likely to match it. No cookie is set or
+                read, and nothing is stored on the device.
               </p>
             </li>
 
@@ -360,7 +358,7 @@ export default function CookielessAnalyticsPillar() {
               </h3>
               <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
                 {[
-                  "Pageviews, sessions and conversion events — without consent gaps.",
+                  "Pageviews, sessions and conversion events — cookieless.",
                   "Channel, campaign, source and medium for every event.",
                   "Last-click revenue attribution at channel level.",
                   "Funnel step counts — how many visitors reached step 1, step 2, step 3.",
@@ -438,12 +436,12 @@ export default function CookielessAnalyticsPillar() {
               </thead>
               <tbody className="text-ink">
                 {[
-                  ["Traffic captured (EU)", "Consent-dependent — lost to consent, ad-block and ITP (GA4 missed 29% of visits on a measured store)", "Not reduced by consent — no script, no expiry"],
-                  ["Consent banner", "Required before any tracking", "Not required for Sealmetrics' own analytics, in our self-assessment"],
+                  ["Traffic captured (EU)", "Consent-dependent — lost to consent, ad-block and ITP (GA4 missed 29% of visits on a measured store)", "Does not rely on cookies — no expiry"],
+                  ["Consent banner", "Required before any tracking", "Depends on your authority and on what you measure; see /gdpr-analytics"],
                   ["Ad-blocker impact", "Script stripped for a share of visits that varies by audience", "First-party request — not in rule lists"],
                   ["Cookie lifespan", "Safari ITP caps at 7 days", "No cookie — irrelevant"],
                   ["Returning-visitor ID", "Possible (when cookie survives)", "Not possible by design"],
-                  ["Attribution model", "Data-driven or last-click on consented traffic", "Last-click on data without consent gaps"],
+                  ["Attribution model", "Data-driven or last-click on consented traffic", "Session-scoped last-click, cookieless"],
                   ["Data residency", "US default (GA), EU optional (Adobe, Piwik)", "EU-only (Dublin)"],
                 ].map(([dim, cookie, server]) => (
                   <tr key={dim} className="border-b border-line-light">
@@ -492,7 +490,7 @@ export default function CookielessAnalyticsPillar() {
                 href: "/blog/cookieless-analytics-for-ecommerce",
                 tag: "eCommerce",
                 title: "Cookieless analytics for eCommerce",
-                lede: "Shopify, WooCommerce and Magento reconciliation. Revenue, attribution, conversion — without consent banners.",
+                lede: "Shopify, WooCommerce and Magento reconciliation. Revenue, attribution, conversion — without cookies.",
               },
               {
                 href: "/blog/cookieless-analytics-for-hotels",
@@ -504,12 +502,12 @@ export default function CookielessAnalyticsPillar() {
                 href: "/blog/cookieless-analytics-for-saas",
                 tag: "SaaS",
                 title: "Cookieless analytics for SaaS",
-                lede: "PLG funnels without consent banners. Works alongside Mixpanel and Amplitude. BigQuery export.",
+                lede: "PLG funnels without cookies. Works alongside Mixpanel and Amplitude. BigQuery export.",
               },
               {
                 href: "/blog/consentless-analytics-for-dtc",
                 tag: "DTC",
-                title: "Consentless analytics for DTC brands",
+                title: "Cookieless analytics for DTC brands",
                 lede: "How direct-to-consumer brands measure paid social, influencer revenue and email last-click without cookies.",
               },
             ].map((s) => (
