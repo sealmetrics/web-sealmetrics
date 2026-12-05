@@ -16,8 +16,8 @@
     "date": "2026-09-02"
   },
   "/vs/": {
-    "hash": "50f8adde60eecdaa",
-    "date": "2026-09-29"
+    "hash": "02255edc2406582f",
+    "date": "2026-12-05"
   },
   "/searchmetrics-vs-sealmetrics/": {
     "hash": "a76e9cefa1b17436",
@@ -228,7 +228,7 @@
     "date": "2026-10-08"
   },
   "/alternatives/google-analytics/": {
-    "hash": "074c6371b0eb6b2c",
+    "hash": "691f128cede049b7",
     "date": "2026-12-05"
   },
   "/alternatives/adobe-analytics/": {
@@ -240,8 +240,8 @@
     "date": "2026-09-02"
   },
   "/es/vs/": {
-    "hash": "5a422351319314c3",
-    "date": "2026-09-29"
+    "hash": "eabc50676f635f71",
+    "date": "2026-12-05"
   },
   "/es/why-sealmetrics/": {
     "hash": "753674e71a16ca9f",
@@ -360,7 +360,7 @@
     "date": "2026-10-08"
   },
   "/es/alternatives/google-analytics/": {
-    "hash": "7805af8feb87cfcb",
+    "hash": "dea35fc2b9dcc2cb",
     "date": "2026-12-05"
   },
   "/es/glossary/server-side-tracking/": {
@@ -600,7 +600,7 @@
     "date": "2026-12-03"
   },
   "/es/vs/piwik-pro/": {
-    "hash": "32092e195436d5f5",
+    "hash": "d74e95bf07de06b8",
     "date": "2026-12-05"
   },
   "/es/vs/ga4/": {
@@ -1020,7 +1020,7 @@
     "date": "2026-12-03"
   },
   "/vs/piwik-pro/": {
-    "hash": "78ac94b6b6d4d799",
+    "hash": "a6fc8bbd8387a78e",
     "date": "2026-12-05"
   },
   "/vs/ga4/": {
@@ -1128,8 +1128,8 @@
     "date": "2026-10-01"
   },
   "/blog/ga4-vs-piwik-pro-vs-sealmetrics/": {
-    "hash": "39d9e68f25a967e1",
-    "date": "2026-12-03"
+    "hash": "89193104d5593fc7",
+    "date": "2026-12-05"
   },
   "/blog/last-click-vs-modelled-attribution/": {
     "hash": "0cf9c2cb68a2ad8f",
@@ -1168,8 +1168,8 @@
     "date": "2026-10-08"
   },
   "/es/blog/ga4-vs-piwik-pro-vs-sealmetrics/": {
-    "hash": "48c98962a114fcab",
-    "date": "2026-12-03"
+    "hash": "67410922601b1a28",
+    "date": "2026-12-05"
   },
   "/es/blog/last-click-vs-modelled-attribution/": {
     "hash": "4b3749bf7dd23826",
@@ -2730,5 +2730,13 @@
   "/privacy-template/": {
     "hash": "3193699339e404e7",
     "date": "2026-12-04"
+  },
+  "/alternatives/piwik-pro/": {
+    "hash": "a1f4a9ad18800fed",
+    "date": "2026-12-05"
+  },
+  "/es/alternatives/piwik-pro/": {
+    "hash": "6eebc88aba86f61b",
+    "date": "2026-12-05"
   }
 }

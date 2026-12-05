@@ -191,6 +191,16 @@
       "sourceHash": "cc34fe5d246efc89bb0e422bccf5a12e71548a9fbb33a5100e5a89b1797681b7",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/alternatives/piwik-pro.avif": {
+      "source": "public/og/alternatives/piwik-pro.png",
+      "sourceHash": "eb4e4c8114ccc7d9a35f2c537ac62d135055882fc073e84b365d93e5d2e5a06c",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/alternatives/piwik-pro.webp": {
+      "source": "public/og/alternatives/piwik-pro.png",
+      "sourceHash": "eb4e4c8114ccc7d9a35f2c537ac62d135055882fc073e84b365d93e5d2e5a06c",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/audit.avif": {
       "source": "public/og/audit.png",
       "sourceHash": "ffe6ec27bcc7d6f12760d73bac9b178b6f9c72fe60b32c4dd96fb7e15b00f1df",

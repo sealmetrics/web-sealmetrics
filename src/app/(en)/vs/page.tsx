@@ -37,6 +37,7 @@ const comparisons = [
   { slug: "vs/piwik-pro", name: "Piwik PRO", stat: "Enterprise quote-only", tagline: "EU-hosted — but still cookie-based and consent-dependent." },
   { slug: "vs/matomo", name: "Matomo", stat: "Open-source + ops cost", tagline: "EU-friendly and open-source — but cookies-by-default and self-hosting eats the 'free' label." },
   { slug: "alternatives/google-analytics", name: "Google Analytics alternatives", stat: "The broader picture", tagline: "What to pick if you're post-GA4 — and why most \"alternatives\" are just cheaper clones." },
+  { slug: "alternatives/piwik-pro", name: "Piwik PRO alternatives", stat: "When to switch", tagline: "Seven options grouped by why teams leave Piwik PRO, and when it is still the right choice." },
   { slug: "alternatives/adobe-analytics", name: "Adobe Analytics alternatives", stat: "Before you renew", tagline: "What replaces Adobe without a six-month implementation and a certified team to run it." },
 ];
 

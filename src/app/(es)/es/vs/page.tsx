@@ -36,6 +36,7 @@ const comparisons = [
   { slug: "es/vs/adobe-analytics", name: "Adobe Analytics", stat: "~50–200K$ + especialistas", tagline: "Profundidad enterprise, pero 6 meses de implementación y staff certificado Adobe." },
   { slug: "es/vs/piwik-pro", name: "Piwik PRO", stat: "Enterprise por presupuesto", tagline: "Alojado en UE — pero sigue con cookies y dependiente del consentimiento." },
   { slug: "es/vs/matomo", name: "Matomo", stat: "Open-source + coste ops", tagline: "EU-friendly y open-source — pero cookies por defecto y el self-hosting se come el 'gratis'." },
+  { slug: "es/alternatives/piwik-pro", name: "Alternativas a Piwik PRO", stat: "Cuándo cambiar", tagline: "Siete opciones agrupadas por el motivo para dejar Piwik PRO, y cuándo sigue siendo la opción adecuada." },
   { slug: "es/alternatives/google-analytics", name: "Alternativas a Google Analytics", stat: "La foto completa", tagline: "Qué elegir si estás post-GA4 — y por qué la mayoría de \"alternativas\" son solo clones más baratos." },
 ];
 
