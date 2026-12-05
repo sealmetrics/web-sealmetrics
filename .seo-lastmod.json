@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "11a1e4158919f0ce",
-    "date": "2026-12-02"
+    "hash": "76a54d5fc2178f6c",
+    "date": "2026-12-05"
   },
   "/404/": {
     "hash": "eff349124bb67735",
@@ -168,8 +168,8 @@
     "date": "2026-10-08"
   },
   "/es/": {
-    "hash": "3d7f74a7eb393fbf",
-    "date": "2026-12-03"
+    "hash": "87c8f2c8b4e1de2b",
+    "date": "2026-12-05"
   },
   "/pricing-plans/": {
     "hash": "7137e66e17a37086",
@@ -368,8 +368,8 @@
     "date": "2026-09-21"
   },
   "/es/glossary/consent-management-platform/": {
-    "hash": "0db70ee8411f1da4",
-    "date": "2026-09-21"
+    "hash": "147f8ad34535b584",
+    "date": "2026-12-05"
   },
   "/es/glossary/data-loss-in-analytics/": {
     "hash": "f60a7282f852b5ff",
@@ -600,16 +600,16 @@
     "date": "2026-12-03"
   },
   "/es/vs/piwik-pro/": {
-    "hash": "016ac617a2328a34",
-    "date": "2026-12-03"
+    "hash": "32092e195436d5f5",
+    "date": "2026-12-05"
   },
   "/es/vs/ga4/": {
     "hash": "a773d2e56165d147",
     "date": "2026-08-07"
   },
   "/es/vs/matomo/": {
-    "hash": "8f9429c2ebba79aa",
-    "date": "2026-12-03"
+    "hash": "ffe7dffb48cccb15",
+    "date": "2026-12-05"
   },
   "/es/demo/thank-you/": {
     "hash": "80badfd9c1866777",
@@ -624,8 +624,8 @@
     "date": "2026-09-21"
   },
   "/glossary/consent-management-platform/": {
-    "hash": "f1d383a45714a592",
-    "date": "2026-09-21"
+    "hash": "1712d60ef1c527e9",
+    "date": "2026-12-05"
   },
   "/glossary/personal-data-in-analytics/": {
     "hash": "ab9d720d60eaa0b5",
@@ -1020,16 +1020,16 @@
     "date": "2026-12-03"
   },
   "/vs/piwik-pro/": {
-    "hash": "9ea7ca63badae394",
-    "date": "2026-12-03"
+    "hash": "78ac94b6b6d4d799",
+    "date": "2026-12-05"
   },
   "/vs/ga4/": {
     "hash": "b7afd897dd156d41",
     "date": "2026-08-07"
   },
   "/vs/matomo/": {
-    "hash": "c22015bb0b02fcb3",
-    "date": "2026-12-03"
+    "hash": "675e9d97c8fa47e2",
+    "date": "2026-12-05"
   },
   "/demo/thank-you/": {
     "hash": "6cbff94eb9382a9c",
@@ -1508,8 +1508,8 @@
     "date": "2026-12-04"
   },
   "/docs/api/alerts/": {
-    "hash": "4d205c1c12f6dcdf",
-    "date": "2026-12-04"
+    "hash": "f4d0e14184137c04",
+    "date": "2026-12-05"
   },
   "/docs/api/api-tokens/": {
     "hash": "b3d26acb50e7783e",
@@ -1680,28 +1680,28 @@
     "date": "2026-12-04"
   },
   "/docs/billing/features-comparison/": {
-    "hash": "c648e9dc6bf82822",
-    "date": "2026-12-04"
+    "hash": "daa2d910065df7ca",
+    "date": "2026-12-05"
   },
   "/docs/billing/": {
-    "hash": "eac4077f587ea96b",
-    "date": "2026-12-04"
+    "hash": "2e0c706237962484",
+    "date": "2026-12-05"
   },
   "/docs/billing/invoices/": {
     "hash": "d8e8f878da409efe",
     "date": "2026-12-04"
   },
   "/docs/billing/plans/enterprise/": {
-    "hash": "be9ede6fb1f0dc61",
-    "date": "2026-12-04"
+    "hash": "976e28a17cd70032",
+    "date": "2026-12-05"
   },
   "/docs/billing/plans/growth/": {
-    "hash": "960599d1a5a4bc42",
-    "date": "2026-12-04"
+    "hash": "e754ffc749ca4a24",
+    "date": "2026-12-05"
   },
   "/docs/billing/plans/scale/": {
-    "hash": "bbcb42415c23a9f0",
-    "date": "2026-12-04"
+    "hash": "03b727d4c3a323b8",
+    "date": "2026-12-05"
   },
   "/docs/billing/seal-ai-private/": {
     "hash": "20409197806c18e4",
@@ -2124,8 +2124,8 @@
     "date": "2026-12-04"
   },
   "/docs/integrations/mcp-server/": {
-    "hash": "6a178e1f5dba753b",
-    "date": "2026-12-04"
+    "hash": "6fa752167f9db180",
+    "date": "2026-12-05"
   },
   "/docs/integrations/microsoft-copilot/": {
     "hash": "58ed5fe3d05507bf",
@@ -2176,12 +2176,12 @@
     "date": "2026-12-04"
   },
   "/docs/lens/getting-started/": {
-    "hash": "4aaf6b21049f1ecf",
-    "date": "2026-12-04"
+    "hash": "4aa3893008f03964",
+    "date": "2026-12-05"
   },
   "/docs/lens/": {
-    "hash": "30fa0b56e5dc2325",
-    "date": "2026-12-04"
+    "hash": "44941ce23626faaf",
+    "date": "2026-12-05"
   },
   "/docs/lens/reports/email-alerts/": {
     "hash": "8cba0349eb8a109b",
@@ -2500,8 +2500,8 @@
     "date": "2026-12-04"
   },
   "/docs/security-privacy/data-location/": {
-    "hash": "203beeb88e4b5a86",
-    "date": "2026-12-04"
+    "hash": "7e78d34196845ab7",
+    "date": "2026-12-05"
   },
   "/docs/security-privacy/demdex-net-cookies/": {
     "hash": "570967b94d3b5ff3",
@@ -2512,8 +2512,8 @@
     "date": "2026-12-04"
   },
   "/docs/security-privacy/how-we-protect-privacy/": {
-    "hash": "e0d56aa4fed6a4b4",
-    "date": "2026-12-04"
+    "hash": "6c3caa4584360abb",
+    "date": "2026-12-05"
   },
   "/docs/security-privacy/": {
     "hash": "293bcc364df0ef05",
@@ -2532,8 +2532,8 @@
     "date": "2026-12-04"
   },
   "/docs/security-privacy/what-we-track/": {
-    "hash": "958ed415ddb67b60",
-    "date": "2026-12-04"
+    "hash": "eace44eefe664756",
+    "date": "2026-12-05"
   },
   "/docs/security-privacy/why-no-consent/": {
     "hash": "99825f13940f34cb",

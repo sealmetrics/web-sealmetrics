@@ -124,7 +124,7 @@ With the standard tracker, screen resolution and browser languages are read only
 ## What We DO NOT Track
 
 ### No Identifying Data Stored
-- IP addresses (checked in flight against a public list of automated-traffic IPs to filter bots, never stored)
+- IP addresses (checked in flight against a public list of automated-traffic IPs to filter bots; never stored in the analytics database, though they may stay in internal processing queues until consumed and in retry queues for up to 7 days, per Annex 1 of the [DPA](https://sealmetrics.com/dpa/))
 - User IDs
 - Emails
 - Phone numbers

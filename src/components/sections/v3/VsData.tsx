@@ -465,7 +465,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Data capture", block: "technical", rows: [
             { feature: "Visitor cookies", them: "Optional", us: "Not used" },
-            { feature: "Session hash", them: "Optional · 30-minute lifetime", us: "Not used" },
+            { feature: "Session hash", them: "Optional · 30-minute lifetime", us: "Always on · re-keyed daily, never linked across days" },
             { feature: "Consent handling", them: "Built-in or third-party; behavior depends on configuration", us: "No browser identifiers; legal assessment still depends on purpose and implementation" },
           ]},
           { category: "Infrastructure", block: "technical", rows: [
@@ -556,7 +556,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Captura de datos", block: "technical", rows: [
             { feature: "Cookies de visitante", them: "Opcionales", us: "No se usan" },
-            { feature: "Hash de sesión", them: "Opcional · duración de 30 minutos", us: "No se usa" },
+            { feature: "Hash de sesión", them: "Opcional · duración de 30 minutos", us: "Siempre activo · se vuelve a cifrar cada día, nunca se enlaza entre días" },
             { feature: "Consentimiento", them: "Integrado o externo; depende de la configuración", us: "Sin identificadores persistentes; la valoración legal depende de finalidad e implementación" },
           ]},
           { category: "Infraestructura", block: "technical", rows: [
@@ -670,7 +670,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { category: "Data capture", block: "technical", rows: [
             { feature: "Default mode", them: "Cookies on · no banner only under a consent-exempt configuration (CNIL criteria); banner required in Germany", us: "Cookieless · nothing written to the device · session identifier rotates daily" },
             { feature: "Cookieless mode available", them: "Yes — config_id recognises a visitor for ~30 min (24h max) by design", us: "Full functionality, always cookieless" },
-            { feature: "ePrivacy Art. 5(3) exposure", them: "config_id derives from device and network characteristics · EDPB 2/2023 covers non-cookie techniques", us: "No storage, no device read · 5(3) not engaged" },
+            { feature: "ePrivacy Art. 5(3) exposure", them: "config_id derives from device and network characteristics · EDPB 2/2023 covers non-cookie techniques", us: "No storage on the device · standard browser characteristics are read to compute a daily-rotating session hash; whether that read is exempt under 5(3) is assessed per country" },
             { feature: "EU traffic captured (typical)", them: "~60% running a consent banner (default setup)", us: "Not reduced by consent" },
             { feature: "Report archiving at scale", them: "No sampling — but cron-driven archiving bottlenecks on self-host", us: "No archiving step · unsampled" },
           ]},
@@ -791,7 +791,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { category: "Captura de datos", block: "technical", rows: [
             { feature: "Modo por defecto", them: "Cookies on · sin banner solo bajo configuración de exención (criterios CNIL); banner requerido en Alemania", us: "Sin cookies · no escribe nada en el dispositivo · identificador de sesión que rota cada día" },
             { feature: "Modo cookieless disponible", them: "Sí — config_id reconoce al visitante ~30 min (24h máx) por diseño", us: "Funcionalidad completa, siempre sin cookies" },
-            { feature: "Exposición al art. 5(3) de ePrivacy", them: "config_id deriva de características del dispositivo y la red · EDPB 2/2023 cubre técnicas sin cookie", us: "Sin almacenamiento ni lectura · 5(3) no se activa" },
+            { feature: "Exposición al art. 5(3) de ePrivacy", them: "config_id deriva de características del dispositivo y la red · EDPB 2/2023 cubre técnicas sin cookie", us: "Sin almacenamiento en el dispositivo · se leen características estándar del navegador para calcular un hash de sesión que rota cada día; si esa lectura está exenta bajo el 5(3) se evalúa por país" },
             { feature: "Tráfico UE capturado (típico)", them: "~60% con banner de consentimiento (configuración por defecto)", us: "Sin pérdida por consentimiento" },
             { feature: "Archivado de informes a escala", them: "Sin muestreo — pero el archivado por cron hace cuello de botella en self-host", us: "Sin paso de archivado · sin muestreo" },
           ]},
