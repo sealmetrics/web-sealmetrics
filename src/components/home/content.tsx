@@ -509,7 +509,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
     {
       question: "Who sends the alerts, and where do I check them?",
       answer:
-        "Your assistant checks Sealmetrics when you ask, or periodically if its environment can schedule tasks with MCP connectors. To be alerted without asking, Sealmetrics has native alerts by email, Slack or webhook. You check any figure in the Sealmetrics dashboard.",
+        "Your assistant checks Sealmetrics when you ask, or periodically if its environment can schedule tasks with MCP connectors. Sealmetrics does not send automatic alerts today: scheduled checks run in your assistant's environment. You check any figure in the Sealmetrics dashboard.",
     },
     {
       question: "Do I have to remove GA4 or my current analytics?",
@@ -559,7 +559,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
     {
       question: "¿Quién envía los avisos y dónde los compruebo?",
       answer:
-        "Tu asistente consulta Sealmetrics cuando se lo pides o, si su entorno puede programar tareas con conectores MCP, de forma periódica. Para recibir avisos sin preguntar, Sealmetrics tiene alertas nativas por email, Slack o webhook. Cualquier cifra la compruebas en el panel de Sealmetrics.",
+        "Tu asistente consulta Sealmetrics cuando se lo pides o, si su entorno puede programar tareas con conectores MCP, de forma periódica. Sealmetrics no envía alertas automáticas hoy: las comprobaciones programadas se ejecutan en el entorno de tu asistente. Cualquier cifra la compruebas en el panel de Sealmetrics.",
     },
     {
       question: "¿Tengo que quitar GA4 o mi analítica actual?",

@@ -11,7 +11,7 @@ Sealmetrics is committed to data sovereignty and transparent retention policies.
 
 ### Customer Analytics Data: Dublin, Ireland
 
-All customer analytics data — every hit and every report — is stored and processed in **Dublin, Ireland (EU)**:
+Visitor hits and the analytics database are stored and processed in **Dublin, Ireland (EU)**. Other flows are listed separately below, as in the [DPA](https://sealmetrics.com/dpa/):
 
 | Component | Location | Provider |
 |-----------|----------|----------|
@@ -28,13 +28,14 @@ All customer analytics data — every hit and every report — is stored and pro
 - **Low latency** — Fast response times for European users
 - **Legal clarity** — Single regulatory framework
 
-### No Transfer of Analytics Data Outside the EU
+### Where Each Flow Is Processed
 
-Analytics data is hosted and processed only in the EU (Dublin). Your analytics data:
+Visitor analytics data (hits and the analytics database) is hosted and processed only in the EU (Dublin) and is not transferred to any third country. The other flows, each with its own location:
 
-- Is stored and processed exclusively on EU infrastructure
-- Is not transferred to any third country
-- Remains under EU data protection law
+- **Backups** — in the EU; provider and location in Annexes 2 and 3 of the DPA
+- **Seal AI inference** — on aggregated metrics, by Scaleway in Paris, France, with zero data retention
+- **Service emails** — verifications, alerts and reports with aggregated figures are delivered by Resend (US, under SCCs and the EU-US Data Privacy Framework); they never contain visitor-level data
+- **AI assistants you connect** (MCP or your own model key) — receive the data you ask for, under your own agreement with that provider
 
 ---
 

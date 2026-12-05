@@ -625,7 +625,7 @@ Your machine                             Sealmetrics cloud
 └──────────────────────────┘
 ```
 
-- Authenticated via `X-API-Key` header (your key never leaves your machine)
+- Authenticated via `X-API-Key` header: the key is stored on your machine and sent over HTTPS only to the Sealmetrics API, never to the AI model
 - Automatic retries with exponential backoff on rate limits
 - 30-second timeout per request
 - No data stored locally
