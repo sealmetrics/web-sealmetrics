@@ -14,7 +14,7 @@ const TITLE = "PrestaShop Analytics Without Cookies — Sealmetrics";
 const DESCRIPTION =
   "Cookieless PrestaShop analytics: a module for 1.7+ and 8.x that tracks product views, cart, checkout and purchases, with content groups and no cookies.";
 const SOCIAL =
-  "A consent-gated tag loses the shoppers who reject the banner. Install the Sealmetrics module and see the channels behind every PrestaShop order.";
+  "No cookies and nothing stored on the device. Install the Sealmetrics module and see the channels behind your PrestaShop orders.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

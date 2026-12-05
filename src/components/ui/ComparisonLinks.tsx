@@ -22,7 +22,7 @@ const CONTENT: Record<
         href: "/vs-ga4/",
         label: "Sealmetrics vs GA4",
         blurb: "The free default, and the 60% of EU sessions it never sees.",
-        tag: "Req 2 · data without consent gaps",
+        tag: "Req 2 · cookieless data",
       },
       {
         href: "/vs/ga360/",
@@ -40,7 +40,7 @@ const CONTENT: Record<
         href: "/vs/piwik-pro/",
         label: "Sealmetrics vs Piwik PRO",
         blurb: "EU-native and privacy-positioned, but still asking for consent.",
-        tag: "Req 11 · compliance by architecture",
+        tag: "Req 11 · privacy by architecture",
       },
       {
         href: "/vs/matomo/",
@@ -65,7 +65,7 @@ const CONTENT: Record<
         href: "/es/vs-ga4/",
         label: "Sealmetrics vs GA4",
         blurb: "El estándar gratuito, y el 60% de sesiones UE que nunca ve.",
-        tag: "Req 2 · dato sin huecos de consentimiento",
+        tag: "Req 2 · dato sin cookies",
       },
       {
         href: "/es/vs/ga360/",
@@ -83,7 +83,7 @@ const CONTENT: Record<
         href: "/es/vs/piwik-pro/",
         label: "Sealmetrics vs Piwik PRO",
         blurb: "Nativo europeo y posicionado en privacidad, pero sigue pidiendo consentimiento.",
-        tag: "Req 11 · cumplimiento por arquitectura",
+        tag: "Req 11 · privacidad por arquitectura",
       },
       {
         href: "/es/vs/matomo/",

@@ -22,9 +22,9 @@ const SLUG = "cookieless-analytics-guide";
 const URL = `/blog/${SLUG}`;
 const HEADLINE = "Cookieless Analytics: A Guide for 2026";
 const DESCRIPTION =
-  "How cookieless analytics works, why it can run without a consent banner for its own analytics, and what to check before choosing a platform.";
+  "How cookieless analytics works, what ePrivacy and the GDPR say about it, and what to check before choosing a platform.";
 const OG_DESCRIPTION =
-  "How cookieless analytics works, why it can run without a consent banner for its own analytics, and what to check before choosing a platform.";
+  "How cookieless analytics works, what ePrivacy and the GDPR say about it, and what to check before choosing a platform.";
 
 export const metadata: Metadata = {
   title: "Cookieless Analytics: A Guide for 2026",
@@ -54,11 +54,11 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     "question": "Is cookieless analytics legal under the GDPR?",
-    "answer": "It can be, when properly implemented. Nothing is written to the device and the browser properties read for the session identifier rely on the audience-measurement exemption of ePrivacy Article 5(3). The identifier rotates daily and becomes unrecoverable, reports are aggregated, and the short-lived pseudonymised data relies on legitimate interest, GDPR Article 6(1)(f). The CNIL's 2020 guidelines set the criteria under which audience measurement does not need consent."
+    "answer": "It depends on how the tool is built and on your authority. A cookieless tool that reads device properties still engages ePrivacy Article 5(3), and pseudonymised data is still personal data under the GDPR. The CNIL's 2020 guidelines set the criteria under which audience measurement can be exempt from consent; whether a deployment meets them depends on its configuration and on what you measure."
   },
   {
     "question": "Do I need a consent banner with cookieless analytics?",
-    "answer": "Not for Sealmetrics' own analytics, on our own assessment: nothing is written to the device and the audience-measurement exemption covers reading the browser properties used for the session identifier. \"Cookieless\" alone is not enough — reading device properties can also need consent under ePrivacy Article 5(3). In Germany it is an open question: check with your DPO. You still need a banner for any other cookies or trackers on the site (advertising, social media, etc.)."
+    "answer": "It depends on your authority and on what you measure. \"Cookieless\" alone is not enough — reading device properties can also need consent under ePrivacy Article 5(3), and authorities that exempt audience measurement do so under conditions. In Germany it is an open question: check with your DPO. You still need a banner for any other cookies or trackers on the site (advertising, social media, etc.)."
   },
   {
     "question": "How does cookieless analytics identify returning visitors?",
@@ -74,19 +74,19 @@ const FAQ = [
   },
   {
     "question": "Does cookieless analytics work with ad blockers?",
-    "answer": "Partially. Sealmetrics doesn't use cookies, so the consent banner costs it nothing, but its JavaScript tracker can still be stopped by an ad blocker, and a visit hidden that way isn't measured."
+    "answer": "Partially. Sealmetrics doesn't rely on cookies, but its JavaScript tracker can still be stopped by an ad blocker, and a visit hidden that way isn't measured."
   },
   {
     "question": "How accurate is cookieless analytics compared to Google Analytics?",
-    "answer": "More accurate for traffic volume, because there is no consent-driven loss, while Google Analytics only sees visitors who consent. Less detailed for user-level analysis across sessions."
+    "answer": "Different by design. Google Analytics measures only the visitors who accept its cookies; cookieless analytics does not rely on cookies and measures in aggregate. At Incapto, GA4 missed 29% of real visits over 48 days. Cookieless analytics is less detailed for user-level analysis across sessions."
   },
   {
     "question": "Can I use cookieless analytics and Google Analytics together?",
-    "answer": "Yes. During a migration, running both for a few weeks helps you understand the differences. Long term, some teams keep GA4 for Google Ads features and use cookieless analytics for the traffic the banner hides."
+    "answer": "Yes. During a migration, running both for a few weeks helps you understand the differences. Long term, some teams keep GA4 for Google Ads features and use cookieless analytics for aggregate, channel-level measurement."
   },
   {
     "question": "Does cookieless analytics affect SEO?",
-    "answer": "No direct effect. Removing the banner for your analytics removes an interruption on the first visit, which may help engagement."
+    "answer": "No direct effect. Script weight can matter for page speed: the Sealmetrics tracker is about 2.2 KB uncompressed."
   },
   {
     "question": "What about data retention with cookieless analytics?",
@@ -160,14 +160,14 @@ export default function CookielessAnalyticsGuidePage() {
           </header>
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
-            Cookieless analytics measures the visitors cookie-based tools lose to the banner. How it works, the CNIL&apos;s criteria, the two rules that apply, and how to choose and install a platform.
+            Cookieless analytics measures website traffic without cookies. How it works, the CNIL&apos;s criteria, the two rules that apply, and how to choose and install a platform.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
-              <li><strong>Cookieless analytics measures the traffic the banner loses</strong>, closing the consent gap for your own analytics</li>
-              <li><strong>No consent banner needed</strong> for Sealmetrics&apos; own analytics on our own assessment: nothing is written to the device, nothing stored identifies anyone, and the session identifier, which rotates daily and then cannot be reconstructed, is assessed against the audience-measurement exemption of ePrivacy Article 5(3). In Germany this is an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link></li>
+              <li><strong>Cookieless analytics does not rely on cookies</strong>: nothing is stored on the device, and measurement is aggregate</li>
+              <li><strong>Whether consent is needed depends on your authority and on what you measure</strong>: reading browser properties for a session identifier engages ePrivacy Article 5(3), and the audience-measurement exemption has conditions. In Germany this is an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link></li>
               <li><strong>Session-based tracking</strong> replaces cookies with temporary identifiers that are not linked across days</li>
               <li><strong>Sealmetrics doesn&apos;t store IP addresses</strong>, not even hashed</li>
             </ul>
@@ -175,8 +175,8 @@ export default function CookielessAnalyticsGuidePage() {
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
             <h2 className={h2}>Introduction</h2>
-            <p>Cookie-based analytics loses the visitors who ghost or reject the cookie banner. Cookieless analytics measures that traffic without consent banners for its own analytics, without cookies and without storing personal identifiers like IP addresses.</p>
-            <p>This guide explains how cookieless analytics works, how it can be designed to comply with the GDPR without consent, and what to check before you choose a platform.</p>
+            <p>Cookie-based analytics loses the visitors who ghost or reject the cookie banner. Cookieless analytics measures website traffic without cookies, with nothing stored on the device and without storing IP addresses.</p>
+            <p>This guide explains how cookieless analytics works, what ePrivacy and the GDPR say about it, and what to check before you choose a platform.</p>
             <h2 className={h2}>What is Cookieless Analytics?</h2>
             <p>Cookieless analytics is a web analytics method that measures website visits without cookies. Instead of placing tracking cookies in users&apos; browsers, cookieless platforms use other ways to group the events of a visit, and the legal question becomes whether those methods fall within the ePrivacy Directive&apos;s exemptions.</p>
             <p>The core principle is <strong>session-based tracking</strong>. Rather than identifying returning visitors across multiple sessions (which requires a persistent identifier), cookieless analytics treats each visit as an independent session. In Sealmetrics the session ends after 2 hours of inactivity, and the stored identifier rotates every day, so visits can&apos;t be linked across days. Closing the browser doesn&apos;t end it.</p>
@@ -187,7 +187,7 @@ export default function CookielessAnalyticsGuidePage() {
               <li><strong>Legal complexity</strong>: consent requirements under the GDPR and ePrivacy create compliance work</li>
               <li><strong>User experience</strong>: consent banners interrupt the first visit</li>
             </ol>
-            <p>Cookieless analytics addresses all three for your own measurement by removing cookies from the tracking process.</p>
+            <p>Cookieless analytics removes cookies from the tracking process. It does not settle the consent question on its own: that depends on how the tool is built, on your authority and on what you measure.</p>
             <h2 className={h2}>How Cookie-Based Analytics Creates Data Loss</h2>
             <h3 className={h3}>The Cookie Consent Problem</h3>
             <p>Under ePrivacy Directive Article 5(3), websites must obtain consent before setting non-exempt tracking cookies. This means:</p>
@@ -204,7 +204,7 @@ export default function CookielessAnalyticsGuidePage() {
             <p>Volume is the lesser half of the problem: the missing visitors are not a random sample, so their absence doesn&apos;t merely shrink the numbers, it bends them. Measure the gap on your own site.</p>
             <h2 className={h2}>How Cookieless Analytics Works: Technical Deep Dive</h2>
             <h3 className={h3}>Session-Based Tracking Methodology</h3>
-            <p>Sealmetrics uses a dual-system approach that measures the traffic you lose today to the cookie banner, without requiring consent for its own analytics:</p>
+            <p>Sealmetrics uses a dual-system approach:</p>
             <h4 className={h4}>System 1: Session ID Tracking</h4>
             <p>For visitors whose browser runs the tracker:</p>
             <ol className="list-decimal pl-5 space-y-2">
@@ -214,7 +214,7 @@ export default function CookielessAnalyticsGuidePage() {
               <li><strong>Session expires</strong> after ~2 hours of inactivity</li>
               <li><strong>Re-keyed daily on the server</strong> with a salt that is destroyed on rotation, so the stored identifier changes every day and visits cannot be linked across days (no returning visitor is recognised)</li>
             </ol>
-            <p><strong>Key point</strong>: the session identifier is never written to the device. Computing it does read standard browser properties, which engages ePrivacy Article 5(3); Sealmetrics relies on the audience-measurement exemption for that read (see the CNIL guidance below) rather than on consent. Details: <Link href="/docs/security-privacy/what-we-track#6-session-identifier" className={link}>what we track</Link>.</p>
+            <p><strong>Key point</strong>: the session identifier is never written to the device. Computing it does read standard browser properties, which engages ePrivacy Article 5(3); whether that read can be exempt from consent depends on your authority&apos;s audience-measurement criteria (see the CNIL guidance below). Details: <Link href="/docs/security-privacy/what-we-track#6-session-identifier" className={link}>what we track</Link>.</p>
             <h4 className={h4}>System 2: Isolated Hits Tracking</h4>
             <p>For visits where a session identifier can&apos;t be computed:</p>
             <ol className="list-decimal pl-5 space-y-2">
@@ -222,7 +222,7 @@ export default function CookielessAnalyticsGuidePage() {
               <li><strong>No cross-page session tracking</strong> (pages cannot be connected to the same visit)</li>
               <li><strong>Aggregated statistics only</strong> (pageviews, referrers, devices)</li>
             </ol>
-            <p>There is no consent gate for any of this to fail at. Visits where the JavaScript tracker never runs (JavaScript disabled, or an ad blocker that stops it) are not measured — there is no server-side capture for them.</p>
+            <p>Visits where the JavaScript tracker never runs (JavaScript disabled, or an ad blocker that stops it) are not measured — there is no server-side capture for them.</p>
             <h3 className={h3}>The CNIL&apos;s Criteria</h3>
             <p>The CNIL does not define &quot;cookieless&quot;; it sets criteria under which audience measurement can be exempt from consent. Among them:</p>
             <ol className="list-decimal pl-5 space-y-2">
@@ -239,16 +239,16 @@ export default function CookielessAnalyticsGuidePage() {
               <li><strong>Aggregates retained 24 months</strong>, inside the CNIL&apos;s 25-month ceiling</li>
             </ul>
             <p>Our <Link href="/docs/compliance/cnil-self-assessment" className={link}>CNIL self-assessment</Link> goes through them one by one.</p>
-            <h2 className={h2}>GDPR: Why Cookieless Analytics Can Work Without Consent</h2>
+            <h2 className={h2}>GDPR and ePrivacy: When Cookieless Analytics Needs Consent</h2>
             <p>The most common question about cookieless analytics: <strong>&quot;If you&apos;re measuring visits, doesn&apos;t that require consent?&quot;</strong></p>
             <p>The answer depends on two separate rules, and on how the tool is built.</p>
             <h3 className={h3}>The Prior Question: Is There Personal Data at All?</h3>
             <p><strong>GDPR Recital 26</strong> sets the line: anonymous information is outside the GDPR, but pseudonymised data — data that could still be linked back with additional information — is personal data. A daily-rotating session identifier is a pseudonym while its key and salt exist. The honest goal is to keep that data minimal and short-lived, so that it becomes unrecoverable quickly.</p>
             <p>So the honest answer isn&apos;t just &quot;we have a good legal basis.&quot; It&apos;s:</p>
             <ol className="list-decimal pl-5 space-y-2">
-              <li><strong>Nothing stored identifies a person</strong>: no IPs, no persistent identifiers, no cross-session correlation</li>
-              <li><strong>Nothing is written to the device</strong>: the standard browser properties read to compute the session identifier engage ePrivacy Article 5(3), the rule that actually mandates banners, and rely on its audience-measurement exemption rather than on consent</li>
-              <li><strong>The session identifier is ephemeral</strong>: it rotates daily and, once rotated, not even Sealmetrics can reconstruct it; the per-hit log is purged after one day and reports are always aggregated. That short-lived pseudonymised data relies on legitimate interest, Article 6(1)(f), and no consent record needs to exist</li>
+              <li><strong>No persistent identifier</strong>: no IPs stored, no cross-session correlation; the data is pseudonymised, not anonymous</li>
+              <li><strong>Nothing is written to the device</strong>: the standard browser properties read to compute the session identifier engage ePrivacy Article 5(3), the rule that actually mandates banners; whether its audience-measurement exemption applies depends on your authority&apos;s criteria</li>
+              <li><strong>The session identifier is ephemeral</strong>: it rotates daily and, once rotated, not even Sealmetrics can reconstruct it; the per-hit log is purged after one day and reports are always aggregated. Sealmetrics processes that short-lived pseudonymised data under legitimate interest, Article 6(1)(f)</li>
             </ol>
             <p>We don&apos;t store IPs. To filter bots we check the IP in flight against a public list of automated-traffic IPs, and don&apos;t keep it — a use Recital 49 addresses.</p>
             <h3 className={h3}>CNIL Guidance on Audience Measurement</h3>
@@ -263,9 +263,9 @@ export default function CookielessAnalyticsGuidePage() {
             <ol className="list-decimal pl-5 space-y-2">
               <li>Nothing is stored on the device — no cookies, no localStorage, no sessionStorage</li>
               <li>The tracker does read standard browser properties to compute its session identifier, so Article 5(3) is engaged by that read</li>
-              <li>Consent is avoided through the audience-measurement exemption (the CNIL&apos;s criteria), not by falling outside Article 5(3)</li>
+              <li>Any exemption would come from the audience-measurement criteria (the CNIL&apos;s, for example), not from falling outside Article 5(3)</li>
             </ol>
-            <p>This is why, on our own assessment, Sealmetrics requires no consent banner for its own analytics, while tools that don&apos;t meet those criteria do. Whether a deployment qualifies in your market is for you and your DPO to assess.</p>
+            <p>Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>/gdpr-analytics</Link>. Whether a deployment qualifies in your market is for you and your DPO to assess.</p>
             <h2 className={h2}>Cookieless vs Cookie-Based: Comparison</h2>
             <div className="overflow-x-auto">
               <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
@@ -274,9 +274,7 @@ export default function CookielessAnalyticsGuidePage() {
                 </thead>
                 <tbody>
                     <tr><td className={td}><strong>Requires cookies</strong></td><td className={td}>Yes</td><td className={td}><strong>No</strong></td></tr>
-                    <tr><td className={td}><strong>Consent banner</strong></td><td className={td}>Yes, in the EU</td><td className={td}><strong>No for its own analytics (self-assessed; Germany: open question)</strong></td></tr>
                     <tr><td className={td}><strong>Stores IP addresses</strong></td><td className={td}>Depends on the tool</td><td className={td}><strong>Never</strong></td></tr>
-                    <tr><td className={td}><strong>Consent-driven data loss</strong></td><td className={td}>Varies by site</td><td className={td}><strong>None</strong></td></tr>
                     <tr><td className={td}><strong>Cross-session tracking</strong></td><td className={td}>Yes</td><td className={td}><strong>No</strong></td></tr>
                     <tr><td className={td}><strong>GDPR legal basis</strong></td><td className={td}>Consent</td><td className={td}><strong>Legitimate interest — pseudonymised data, unrecoverable after daily rotation</strong></td></tr>
                     <tr><td className={td}><strong>CNIL exemption criteria</strong></td><td className={td}>Usually not met</td><td className={td}><strong>Designed to meet them (self-assessed)</strong></td></tr>
@@ -300,31 +298,29 @@ export default function CookielessAnalyticsGuidePage() {
               <li>Is designed to meet the CNIL&apos;s criteria by default, without configuration changes</li>
             </ol>
             <h2 className={h2}>Benefits of Cookieless Analytics</h2>
-            <h3 className={h3}>1. No Consent-Driven Data Loss</h3>
-            <p><strong>The biggest advantage</strong>: you also see the visitors the banner hides, not just the visitors who accept the banner — a self-selected sample, not your audience.</p>
+            <h3 className={h3}>1. No Cookie Dependency</h3>
+            <p><strong>The biggest advantage</strong>: measurement does not rely on cookies, so browsers that block or expire them do not shorten your data, and nothing is stored on the visitor&apos;s device.</p>
             <p><strong>Business impact</strong>:</p>
             <ul className={dashList}>
-              <li>More accurate conversion rates</li>
-              <li>Better channel attribution (last click)</li>
-              <li>No consent-driven blind spots in your data</li>
+              <li>Aggregate measurement that does not rely on cookies</li>
+              <li>Channel attribution (last click)</li>
             </ul>
-            <h3 className={h3}>2. No Consent Banner for Its Own Analytics (Self-Assessed)</h3>
-            <p><strong>User experience</strong>:</p>
+            <h3 className={h3}>2. Nothing on the Visitor&apos;s Device</h3>
+            <p><strong>For the visitor</strong>:</p>
             <ul className={dashList}>
-              <li>One less interruption on the first visit</li>
-              <li>Lighter pages (no consent management script for analytics)</li>
+              <li>No cookies, no localStorage, no sessionStorage</li>
+              <li>A lighter tracker (about 2.2 KB uncompressed)</li>
             </ul>
-            <p><strong>Legal simplification</strong>:</p>
+            <p><strong>For your privacy review</strong>:</p>
             <ul className={dashList}>
-              <li>No consent management platform for your analytics</li>
-              <li>Simpler privacy policy</li>
-              <li>A shorter DPO review</li>
+              <li>No persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt</li>
+              <li>Aggregate reports only</li>
             </ul>
-            <h3 className={h3}>3. Designed to Comply with the GDPR by Default</h3>
+            <h3 className={h3}>3. Designed with the GDPR in Mind (Self-Assessed)</h3>
             <p><strong>Built-in safeguards</strong>:</p>
             <ul className={dashList}>
-              <li>No data that identifies anyone; the session identifier rotates daily and becomes unrecoverable (legitimate interest, Article 6(1)(f), for that short-lived data)</li>
-              <li>ePrivacy Article 5(3): nothing written to the device; the browser properties read for the session identifier rely on the audience-measurement exemption</li>
+              <li>No persistent identifier; the session identifier is re-keyed daily and cannot be rebuilt (pseudonymised, not anonymous; legitimate interest, Article 6(1)(f), for that short-lived data)</li>
+              <li>ePrivacy Article 5(3): nothing written to the device; reading browser properties for the session identifier is assessed against the audience-measurement criteria</li>
               <li>Designed to meet the CNIL&apos;s exemption criteria (self-assessed)</li>
               <li>Data minimisation as the starting point</li>
               <li>Analytics data hosted and processed only in the EU (Dublin)</li>
@@ -338,9 +334,9 @@ export default function CookielessAnalyticsGuidePage() {
             </ul>
             <h2 className={h2}>How to Choose a Cookieless Analytics Platform</h2>
             <p>When evaluating cookieless analytics tools, ask these questions:</p>
-            <h3 className={h3}>Question 1: Does it need consent for its own analytics?</h3>
-            <p><strong>Red flag</strong>: &quot;cookieless, but show a banner to be safe&quot; means the vendor has not done the assessment.</p>
-            <p><strong>Sealmetrics answer</strong>: no consent banner required for its own analytics, on our self-assessment (in Germany an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>).</p>
+            <h3 className={h3}>Question 1: Has the vendor published its assessment?</h3>
+            <p><strong>Red flag</strong>: a vendor that promises &quot;no consent needed&quot; without explaining what it reads from the device and under which authority&apos;s criteria.</p>
+            <p><strong>Sealmetrics answer</strong>: our self-assessments against the CNIL criteria and other national rules are published in the docs. They are self-assessments, not certifications, and in Germany the question is open — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>.</p>
             <h3 className={h3}>Question 2: Does it store IP addresses?</h3>
             <p><strong>Red flag</strong>: IP addresses can be personal data (CJEU, <em>Breyer</em>, C-582/14), and hashing them is pseudonymisation, not anonymisation.</p>
             <p><strong>Sealmetrics answer</strong>: we don&apos;t store or hash IP addresses. To filter bots we check the IP in flight against a public list of automated-traffic IPs, and don&apos;t keep it.</p>
@@ -373,9 +369,9 @@ export default function CookielessAnalyticsGuidePage() {
             <ol className="list-decimal pl-5 space-y-2">
               <li><strong>Export historical data</strong> (download reports, set up a BigQuery export)</li>
               <li><strong>Run parallel tracking</strong> for at least a week</li>
-              <li><strong>Compare data quality</strong> (expect Sealmetrics to show more traffic; the size of the gap is specific to your site)</li>
+              <li><strong>Compare data quality</strong> (the size of any gap is specific to your site)</li>
               <li><strong>Remove the GA4 tracking code</strong></li>
-              <li><strong>Remove the consent banner</strong> if it was only used for analytics</li>
+              <li><strong>Review your consent banner with your DPO</strong>; it stays for any other cookies or trackers on the site</li>
             </ol>
             <h3 className={h3}>Step 5: Update Privacy Policy</h3>
             <p>Replace the analytics part of your cookie section with something like:</p>
@@ -384,15 +380,15 @@ export default function CookielessAnalyticsGuidePage() {
             </blockquote>
             <h2 className={h2}>Common Misconceptions About Cookieless Analytics</h2>
             <h3 className={h3}>Misconception 1: &quot;Cookieless means less accurate data&quot;</h3>
-            <p><strong>Reality</strong>: cookieless analytics also measures the traffic a banner loses, not just the visitors who accept the banner — and those visitors are not a random sample of your audience. At Incapto, GA4 missed 29% of real visits over 48 days (<Link href="/case-studies/incapto" className={link}>case study</Link>).</p>
+            <p><strong>Reality</strong>: cookie-based tools measure only the visitors who accept the banner, and those visitors are not a random sample of your audience. At Incapto, GA4 missed 29% of real visits over 48 days (<Link href="/case-studies/incapto" className={link}>case study</Link>).</p>
             <h3 className={h3}>Misconception 2: &quot;You can&apos;t track conversions without cookies&quot;</h3>
             <p><strong>Reality</strong>: cookieless analytics records conversions within a session. What you can&apos;t do is attribute a conversion to a visit on another day — which needs a persistent identifier, and therefore consent.</p>
             <p><strong>Example</strong>: a user visits Monday, returns Tuesday and converts. Cookie-based analytics (with consent) can connect the two visits. Cookieless analytics sees two separate sessions and credits the conversion to Tuesday&apos;s source, last click. Attribution is different, not missing.</p>
             <h3 className={h3}>Misconception 3: &quot;Cookieless analytics always needs consent somewhere&quot;</h3>
-            <p><strong>Reality</strong>: it depends on the tool and the country. A tool that stores nothing on the device, rotates its session identifier daily and meets the audience-measurement criteria can be assessed as exempt in many EU countries. Sealmetrics&apos; self-assessment reaches that conclusion; national readings differ.</p>
+            <p><strong>Reality</strong>: it depends on the tool, the country and what you measure. Several authorities publish criteria under which audience measurement can be exempt from consent, with conditions, and national readings differ.</p>
             <p><strong>Country notes</strong>:</p>
             <ul className={dashList}>
-              <li><strong>Germany (TDDDG)</strong>: an open question. Sealmetrics&apos; reading is that no consent is needed, but the DSK does not extend the §25(2) exemption to audience measurement, and reading device properties via JavaScript may count as &quot;access&quot; under §25(1) (EDPB Guidelines 2/2023 read access broadly). Check with your DPO or counsel</li>
+              <li><strong>Germany (TDDDG)</strong>: an open question. The DSK does not extend the §25(2) exemption to audience measurement, and reading device properties via JavaScript may count as &quot;access&quot; under §25(1) (EDPB Guidelines 2/2023 read access broadly). Check with your DPO or counsel</li>
               <li><strong>France (CNIL)</strong>: published criteria for consent-exempt audience measurement</li>
               <li>Other authorities publish their own guidance; check the one that applies to you</li>
             </ul>
@@ -402,7 +398,6 @@ export default function CookielessAnalyticsGuidePage() {
               <li>Derive identifiers from IP addresses</li>
               <li>Use localStorage (still storage on the device)</li>
               <li>Use persistent fingerprints to recognise visitors across visits (requires consent)</li>
-              <li>Ask for consent &quot;to be safe&quot;</li>
             </ul>
             <p>Check how each one is built before you compare prices.</p>
             <h2 className={h2}>The Future of Web Analytics Is Cookieless</h2>
@@ -417,9 +412,9 @@ export default function CookielessAnalyticsGuidePage() {
             <h3 className={h3}>Why Cookieless Analytics Is the Answer</h3>
             <ol className="list-decimal pl-5 space-y-2">
               <li><strong>Privacy</strong>: no persistent tracking, no IP storage, no cross-site tracking</li>
-              <li><strong>Accuracy</strong>: none of the consent gap — the traffic lost to the banner is measured</li>
-              <li><strong>Compliance</strong>: nothing stored on the device and no data that identifies anyone, so no consent banner needed for its own analytics (our self-assessment)</li>
-              <li><strong>Performance</strong>: smaller scripts, faster loads, no consent management overhead</li>
+              <li><strong>Accuracy</strong>: no cookies for browsers to block or expire, and no modelled estimates</li>
+              <li><strong>Privacy by design</strong>: nothing stored on the device and no persistent identifier; designed with the GDPR in mind (self-assessed)</li>
+              <li><strong>Performance</strong>: smaller scripts, faster loads</li>
             </ol>
             <h2 className={h2}>Conclusion: The Cookieless Analytics Advantage</h2>
             <p>Cookie-based web analytics is under two pressures:</p>
@@ -428,18 +423,17 @@ export default function CookielessAnalyticsGuidePage() {
               <li><strong>Technical</strong>: browsers restrict cookies regardless of consent</li>
             </ol>
             <p>Businesses that stay on cookie-based analytics alone face consent-driven data loss from banner ghosting and rejection, legal complexity across regions, an interrupted first visit, and cookies that browsers keep shortening.</p>
-            <p>Cookieless analytics removes those problems for your own measurement. Sealmetrics adds:</p>
+            <p>Cookieless analytics takes cookies out of measurement. Sealmetrics adds:</p>
             <ul className={dashList}>
-              <li><strong>No consent gap</strong>: we measure all the traffic you lose today to the cookie banner</li>
-              <li><strong>No consent required for its own analytics</strong> (nothing stored on the device, no data that identifies anyone; self-assessed)</li>
+              <li><strong>No persistent identifier</strong>: the session identifier is re-keyed daily and cannot be rebuilt</li>
               <li><strong>No IP storage</strong></li>
               <li><strong>Cookieless by default</strong></li>
               <li><strong>EU-hosted</strong>: analytics data is hosted and processed only in the EU (Dublin)</li>
             </ul>
-            <p>The broader case for consentless measurement is set out in <Link href="/consentless-analytics" className={link}>consentless analytics</Link>.</p>
+            <p>The broader case is set out in <Link href="/consentless-analytics" className={link}>cookieless analytics and consent</Link>.</p>
           </div>
 
-          <CommercialModule hook="Ready to measure the visitors your banner hides? Install the cookieless tracker and compare it with your current analytics." />
+          <CommercialModule hook="Ready to see cookieless, aggregate measurement on your own site? Install the tracker and compare it with your current analytics." />
 
           <RelatedReading currentSlug={SLUG} />
 

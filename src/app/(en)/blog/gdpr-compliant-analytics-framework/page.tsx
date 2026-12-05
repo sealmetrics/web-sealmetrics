@@ -23,9 +23,9 @@ const SLUG = "gdpr-compliant-analytics-framework";
 const URL = `/blog/${SLUG}`;
 const HEADLINE = "GDPR and Web Analytics: A Framework for 2026";
 const DESCRIPTION =
-  "What the GDPR and ePrivacy ask of web analytics: legal bases, a checklist, country notes and how to measure without losing visitors to the banner.";
+  "What the GDPR and ePrivacy ask of web analytics: legal bases, a checklist, country notes and what to document for your DPO.";
 const OG_DESCRIPTION =
-  "What the GDPR and ePrivacy ask of web analytics: legal bases, a checklist, country notes and how to measure without losing visitors to the banner.";
+  "What the GDPR and ePrivacy ask of web analytics: legal bases, a checklist, country notes and what to document for your DPO.";
 
 export const metadata: Metadata = {
   title: "GDPR and Web Analytics: A Framework for 2026",
@@ -55,11 +55,11 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     "question": "Is Google Analytics GDPR-compliant?",
-    "answer": "It depends on the configuration and on consent. Google Analytics uses cookies, so in the EU it needs consent under ePrivacy Article 5(3), which means a banner and the visitors who reject or ignore it. Google states that GA4 does not log or store IP addresses (Google, checked 3 December 2026). In 2022, the Austrian, French and Italian authorities found specific Google Analytics implementations unlawful on transfer grounds; those decisions predate the EU-US Data Privacy Framework adopted in July 2023. Sealmetrics is designed to comply with the GDPR without a banner for its own analytics (our self-assessment, not a certification)."
+    "answer": "It depends on the configuration and on consent. Google Analytics uses cookies, so in the EU it needs consent under ePrivacy Article 5(3), which means a banner and the visitors who reject or ignore it. Google states that GA4 does not log or store IP addresses (Google, checked 3 December 2026). In 2022, the Austrian, French and Italian authorities found specific Google Analytics implementations unlawful on transfer grounds; those decisions predate the EU-US Data Privacy Framework adopted in July 2023. Sealmetrics is designed to comply with the GDPR (our self-assessment, not a certification)."
   },
   {
     "question": "Can I use analytics without a cookie banner?",
-    "answer": "On our own assessment, yes, with properly implemented cookieless analytics like Sealmetrics (in Germany an open question). Cookie banners are required by the ePrivacy Directive when websites store information on user devices or read information from them, unless an exemption applies. If your analytics uses no cookies and whatever it reads is covered by an exemption, no banner is needed for it. The GDPR is a separate question, and both have to be satisfied."
+    "answer": "It depends on your authority and on what you measure. Cookie banners are required by the ePrivacy Directive when websites store information on user devices or read information from them, unless an exemption applies. Analytics that uses no cookies still has to fit an exemption for whatever it reads, and authorities set conditions for audience measurement; in Germany the question is open. The GDPR is a separate question, and both have to be satisfied."
   },
   {
     "question": "What's the difference between legitimate interest and consent?",
@@ -82,15 +82,15 @@ const FAQ = [
     "answer": "A DPIA is required under Article 35 when processing is likely to result in high risk — for example systematic profiling with significant effects or large-scale processing of special-category data. Minimal cookieless analytics usually doesn't reach that threshold; document your reasoning either way."
   },
   {
-    "question": "Can I use Sealmetrics without consent in Germany (TDDDG)?",
-    "answer": "It is an open question. Sealmetrics' reading is that no consent is needed, but check with your DPO or counsel: the DSK does not extend the §25(2) TDDDG exemption to audience measurement, and the tracker reads device properties via JavaScript, which may count as \"access\" under §25(1). How §25 applies to that read is assessed in our Germany self-assessment."
+    "question": "Does Sealmetrics need consent in Germany (TDDDG)?",
+    "answer": "It is an open question; check with your DPO or counsel: the DSK does not extend the §25(2) TDDDG exemption to audience measurement, and the tracker reads device properties via JavaScript, which may count as \"access\" under §25(1). How §25 applies to that read is assessed in our Germany self-assessment."
   },
   {
     "question": "What if my DPO pushes back on cookieless analytics?",
     "answer": "Give them the material to assess it: the CNIL's guidelines (criteria, not a certification), the technical documentation (no cookies, no IP storage, session-scoped identifiers never written to the device, EU-only analytics data), and what is stored field by field and for how long. Be precise about consent-driven data loss and don't inflate it — a DPO who catches an exaggerated number will discount everything else. If concerns remain, ask for a second opinion from external counsel."
   },
   {
-    "question": "How do I document a consentless analytics setup?",
+    "question": "How do I document a cookieless analytics setup?",
     "answer": "Purpose: \"We measure website usage to understand how visitors navigate our site, to improve it and to decide where to invest.\" Scope: Stored: pages viewed, referrer, aggregate engagement, country derived from the browser timezone. Not stored: IP addresses in any form, user IDs, cross-session identifiers. Device storage: none; standard browser properties are read only to compute a session identifier that the server re-keys daily. Conclusion: the session identifier is pseudonymised data under legitimate interest (Article 6(1)(f)), the per-hit log is purged after one day and the identifier is unrecoverable after the daily rotation; reports are aggregated. Safeguards: cookieless, no IP storage, EU-only analytics data, 24-month retention with automatic purging. Objection: describe how your site stops loading the tracker for visitors who object."
   }
 ];
@@ -146,12 +146,12 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
             <p>&quot;GDPR-compliant analytics&quot; is one of the most searched phrases in European marketing, and one of the least understood. Many businesses either accept the data loss that comes with cookie consent or run in a grey area they would rather not look at closely.</p>
-            <p>This framework explains what the GDPR and the ePrivacy Directive ask of web analytics, which legal bases are used, and how to measure without losing the visitors who reject or ignore the cookie banner. It is not legal advice: conclusions about a real deployment belong with your DPO.</p>
+            <p>This framework explains what the GDPR and the ePrivacy Directive ask of web analytics, which legal bases are used, and what to document for your DPO. It is not legal advice: conclusions about a real deployment belong with your DPO.</p>
             <p><strong>Key Takeaways</strong>:</p>
             <ul className={dashList}>
-              <li>Consent-based analytics loses the visitors who reject or ignore the cookie banner; the stronger position is minimising the data so far that no banner is needed for your analytics</li>
+              <li>Consent-based analytics loses the visitors who reject or ignore the cookie banner; minimising the data strengthens your legal position, whatever the answer to the consent question</li>
               <li>Two rules apply: ePrivacy Article 5(3) for what is stored on or read from the device, and the GDPR for personal data</li>
-              <li>Sealmetrics stores nothing on the device and no data that identifies anyone; its session identifier rotates daily and, once rotated, not even Sealmetrics can reconstruct it, and reports are always aggregated</li>
+              <li>Sealmetrics stores nothing on the device and keeps no persistent identifier: its session identifier is re-keyed daily and cannot be rebuilt, the data is pseudonymised, not anonymous, and reports are always aggregated</li>
               <li>Country-specific rules (TDDDG in Germany, the CNIL&apos;s criteria in France) add requirements beyond the baseline</li>
             </ul>
             <h2 className={h2}>What the GDPR Asks of Analytics</h2>
@@ -180,7 +180,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             <p><strong>When this position applies</strong>: to cookieless analytics that:</p>
             <ul className={dashList}>
               <li>Collects only necessary data (pageviews, sessions, referrers)</li>
-              <li>Stores no data that identifies anyone — no IP addresses, not even hashed</li>
+              <li>Stores no persistent identifier — no IP addresses, not even hashed</li>
               <li>Writes nothing to the device — no cookies, no localStorage, no persisted fingerprint — and reads from it only what an audience-measurement exemption covers</li>
               <li>Doesn&apos;t use data for other purposes (advertising, profiling)</li>
               <li>Retains aggregates for a reasonable period (24 months for trend analysis)</li>
@@ -193,7 +193,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             <p><strong>Retention limits</strong>: set retention periods and enforce them. Sealmetrics keeps aggregates and conversion events for 24 months, hourly aggregates for 90 days and the per-hit log for one day, enforced automatically.</p>
             <p><strong>Security</strong>: encryption in transit and at rest, and access controls. Sealmetrics uses TLS 1.2+ on every external connection, encrypts application secrets at rest and offers role-based access.</p>
             <h3 className={h3}>Legal Requirements</h3>
-            <p><strong>Privacy policy</strong>: explain what analytics you use, what is collected, how long it is kept, and on what footing you operate. With Sealmetrics, say that it handles minimal pseudonymised data under legitimate interest, keeps the per-hit log for one day, reports in aggregate, and explain why no consent is required for it.</p>
+            <p><strong>Privacy policy</strong>: explain what analytics you use, what is collected, how long it is kept, and on what footing you operate. With Sealmetrics, say that it handles minimal pseudonymised data under legitimate interest, keeps the per-hit log for one day, reports in aggregate, and whether you rely on consent or an exemption for it, as assessed with your DPO.</p>
             <p><strong>Legal position documentation</strong>: whichever footing you use, document what is stored field by field and how long each part is kept. For legitimate interest, also document the purpose, why the data is necessary, how you minimise impact and what safeguards apply.</p>
             <p><strong>Data Processing Agreement</strong>: GDPR Article 28 requires a DPA between you and your analytics provider. Sealmetrics includes a standard <Link href="/dpa" className={link}>DPA</Link>.</p>
             <p><strong>DPIA</strong>: required when processing is likely to result in high risk. Minimal cookieless analytics usually doesn&apos;t meet that threshold, but document why you concluded a DPIA isn&apos;t needed.</p>
@@ -210,13 +210,13 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             <p>ePrivacy Article 5(3) — often called the cookie law — requires consent before storing or reading information on user devices, alongside the GDPR.</p>
             <p><strong>The consent trap</strong>: analytics tools that use cookies can ask for consent and lose the visitors who reject or ignore the banner, or run without consent outside an exemption, which the rule does not allow.</p>
             <p><strong>The exemptions</strong>: Article 5(3) exempts what is strictly necessary for a service the user explicitly requested. Analytics cookies generally do not qualify, except where an authority&apos;s audience-measurement criteria are met.</p>
-            <p>Sealmetrics stores nothing on the device, and its ephemeral session identifier, which rotates daily, is assessed against the audience-measurement exemption rather than consent — so, on our own assessment, no consent banner for its own analytics and no data loss from rejections (in Germany an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>).</p>
+            <p>Sealmetrics stores nothing on the device, and the browser properties read for its session identifier are assessed against the audience-measurement criteria. Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>/gdpr-analytics</Link> (in Germany an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>).</p>
             <h3 className={h3}>Transfers Outside the EU</h3>
             <p><strong>Schrems II</strong> (CJEU, 2020) invalidated the Privacy Shield framework, holding that US surveillance law did not offer adequate protection for EU personal data. In 2022 the Austrian, French and Italian authorities issued decisions finding specific Google Analytics implementations unlawful on transfer grounds. Those decisions predate the EU-US Data Privacy Framework adopted in July 2023, which US transfers can now rely on. Your DPO will still ask where analytics data is processed and by whom.</p>
             <p>For Sealmetrics: analytics data is hosted and processed only in the EU (Dublin). Service emails go through Resend (US) under SCCs; the full list of sub-processors is Annex 3 of the <Link href="/dpa" className={link}>DPA</Link>.</p>
             <h2 className={h2}>How Sealmetrics Handles the GDPR</h2>
-            <h3 className={h3}>No Consent Banner for Its Own Analytics</h3>
-            <p>The reasoning has two parts. Nothing is stored on the user&apos;s device; the tracker does read standard browser properties to compute a session identifier, which engages ePrivacy Article 5(3) and relies on its audience-measurement exemption rather than on consent. And nothing stored identifies anyone: the session identifier rotates daily and becomes unrecoverable, and reports are aggregated; that short-lived pseudonymised data relies on legitimate interest, Article 6(1)(f). This is our self-assessment; in Germany it is an open question.</p>
+            <h3 className={h3}>Device Access and Personal Data</h3>
+            <p>The reasoning has two parts. Nothing is stored on the user&apos;s device, but the tracker reads standard browser properties to compute a session identifier, which engages ePrivacy Article 5(3); Sealmetrics assesses that read against the audience-measurement criteria, and whether it is exempt from consent depends on your authority. And there is no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt, and reports are aggregated; that short-lived pseudonymised data, which is not anonymous, is processed under legitimate interest, Article 6(1)(f). This is our self-assessment; in Germany it is an open question.</p>
             <p><strong>The technical foundation</strong>: the tracker computes, in the browser, a hash of standard device characteristics and never writes it to the device. Before anything is stored, the server re-keys it with a secret and a daily salt that is destroyed on rotation, so the stored identifier changes every day and two days of the same device cannot be linked. A session ends after 2 hours of inactivity. The site&apos;s account ID in the hash prevents correlation across sites. See <Link href="/docs/security-privacy/what-we-track#6-session-identifier" className={link}>what we track</Link>.</p>
             <h3 className={h3}>No IP Storage</h3>
             <p>We don&apos;t store IP addresses — not full, not truncated, not hashed. When a pageview arrives, the IP is checked in flight against a public list of automated-traffic IPs, and not kept. Country comes from the browser timezone, not the IP.</p>
@@ -232,7 +232,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             <h2 className={h2}>Country-Specific Considerations</h2>
             <h3 className={h3}>Germany (TDDDG)</h3>
             <p>Germany&apos;s TDDDG (renamed from TTDSG in May 2024) regulates storing and reading information on devices in §25, with exemptions in §25(2).</p>
-            <p><strong>Sealmetrics position</strong>: an open question. Sealmetrics stores nothing on the device, and our reading is that no consent is needed. But the DSK does not extend the §25(2) exemption to audience measurement, and the tracker reads device properties via JavaScript, which may count as &quot;access&quot; under §25(1) (EDPB Guidelines 2/2023 read access broadly). Check with your DPO or counsel.</p>
+            <p><strong>Sealmetrics position</strong>: an open question. Sealmetrics stores nothing on the device, but the DSK does not extend the §25(2) exemption to audience measurement, and the tracker reads device properties via JavaScript, which may count as &quot;access&quot; under §25(1) (EDPB Guidelines 2/2023 read access broadly). Check with your DPO or counsel.</p>
             <h3 className={h3}>France (CNIL)</h3>
             <p>The CNIL&apos;s 2020 guidelines describe audience measurement that can be exempt from consent under conditions:</p>
             <ul className={dashList}>
@@ -242,7 +242,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
               <li>Tracker lifetime of at most 13 months and data retention of at most 25 months</li>
               <li>Transparent information to users</li>
             </ul>
-            <p><strong>Sealmetrics and the CNIL criteria</strong>: on our <Link href="/docs/compliance/cnil-self-assessment" className={link}>self-assessment</Link>, Sealmetrics meets the CNIL criteria for the audience-measurement exemption. No supervisory authority certifies analytics tools.</p>
+            <p><strong>Sealmetrics and the CNIL criteria</strong>: our <Link href="/docs/compliance/cnil-self-assessment" className={link}>self-assessment</Link> goes through the CNIL criteria one by one. It is a self-assessment, not a certification: no supervisory authority certifies analytics tools, and whether a deployment qualifies depends on its configuration and on what you measure.</p>
             <h3 className={h3}>Other Countries</h3>
             <p>Other authorities publish their own guidance on analytics and consent. Check the one that applies to your audience, and document what you process — no IPs, no cookies, minimal pseudonymised data under legitimate interest that becomes unrecoverable daily, aggregated reports — in your privacy policy.</p>
             <h2 className={h2}>Implementation Guide</h2>
@@ -260,7 +260,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             <h3 className={h3}>Step 2: Technical Setup</h3>
             <p>For Sealmetrics, one tag in the <code className={code}>&lt;head&gt;</code>:</p>
             <pre className={pre}><code>{"<script src=\"https://t.sealmetrics.com/t.js?id=YOUR_SITE_ID\" defer></script>"}</code></pre>
-            <p>No cookie configuration and no consent management for Sealmetrics itself. Installation takes 5 to 30 minutes depending on the platform; see <Link href="/docs/implementation/tracker/installation" className={link}>tracker installation</Link>.</p>
+            <p>No cookie configuration. Installation takes 5 to 30 minutes depending on the platform; see <Link href="/docs/implementation/tracker/installation" className={link}>tracker installation</Link>.</p>
             <p><strong>For other platforms</strong>:</p>
             <ul className={dashList}>
               <li>Remove or configure cookie-based tracking</li>
@@ -269,14 +269,13 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             </ul>
             <h3 className={h3}>Step 3: Legal Documentation</h3>
             <p><strong>Privacy policy</strong> — add or update your analytics section, for example:</p>
-            <pre className={pre}><code>{"We use Sealmetrics for web analytics. Sealmetrics collects minimal\nusage data (pages viewed, referral sources, aggregate engagement)\nwithout cookies and without storing IP addresses. Nothing is stored\non your device; standard browser properties are read only to compute\na session identifier that changes daily and cannot link your visits\nacross days; once rotated, it cannot be reconstructed. This\npseudonymised data is processed on the basis of our legitimate\ninterest (GDPR Art. 6(1)(f)), the per-hit log is kept for one day,\nreports are aggregated, and measurement relies on the\naudience-measurement exemption rather than consent. Analytics data\nis retained for 24 months for trend analysis and hosted and\nprocessed only in the EU (Dublin, Ireland). You can object at\n[link to your objection page]; we will then stop loading the\nanalytics script for you."}</code></pre>
+            <pre className={pre}><code>{"We use Sealmetrics for web analytics. Sealmetrics collects minimal\nusage data (pages viewed, referral sources, aggregate engagement)\nwithout cookies and without storing IP addresses. Nothing is stored\non your device; standard browser properties are read only to compute\na session identifier that changes daily and cannot link your visits\nacross days; once rotated, it cannot be reconstructed. This\npseudonymised data is processed on the basis of our legitimate\ninterest (GDPR Art. 6(1)(f)), the per-hit log is kept for one day,\nand reports are aggregated. Analytics data\nis retained for 24 months for trend analysis and hosted and\nprocessed only in the EU (Dublin, Ireland). You can object at\n[link to your objection page]; we will then stop loading the\nanalytics script for you."}</code></pre>
             <p><strong>Internal records</strong>:</p>
             <ul className={dashList}>
               <li>What is stored, field by field, and how long (per-hit log one day, aggregated reports 24 months)</li>
-              <li>That nothing is written to the device, what is read from it (standard browser properties for the session identifier), and the ePrivacy Article 5(3) exemption relied on for that read</li>
+              <li>That nothing is written to the device, what is read from it (standard browser properties for the session identifier), and how that read is assessed under ePrivacy Article 5(3)</li>
               <li>That the session identifier is pseudonymised data under legitimate interest, Article 6(1)(f), and becomes unrecoverable after the daily rotation</li>
               <li>Safeguards: cookieless, no IP storage, EU-only analytics data, limited retention</li>
-              <li>Alternative considered: consent-based analytics, rejected because of consent-driven data loss</li>
             </ul>
             <p><strong>DPA</strong>: execute the Sealmetrics DPA, which covers processor obligations, sub-processors, assistance with data subject rights, breach notification and deletion at the end of the contract.</p>
             <h3 className={h3}>Step 4: Verify</h3>
@@ -288,16 +287,16 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             </ul>
             <p><strong>Legal</strong>:</p>
             <ul className={dashList}>
-              <li>Privacy policy describes the analytics accurately, including why no consent is required</li>
+              <li>Privacy policy describes the analytics accurately, including the legal basis and how it was assessed</li>
               <li>DPA executed</li>
               <li>Internal documentation complete</li>
               <li>Retention schedule understood (fixed 24 months for aggregates and conversions)</li>
             </ul>
             <p><strong>Ongoing</strong>: review the configuration and documentation when practices or guidance change.</p>
             <h2 className={h2}>Common Mistakes</h2>
-            <h3 className={h3}>Mistake 1: Relying on Consent for Analytics by Default</h3>
-            <p><strong>The problem</strong>: consent sounds safe but costs you the visitors who reject or ignore the banner, spread unevenly across your channels — which reorders your rankings rather than just shrinking your totals.</p>
-            <p><strong>The fix</strong>: use a properly implemented cookieless tool that stores nothing on the device and no data that identifies anyone, and rely on legitimate interest for the minimal data it handles. Document what is stored and for how long.</p>
+            <h3 className={h3}>Mistake 1: Treating Consent as the Only Lever</h3>
+            <p><strong>The problem</strong>: consent-based cookie analytics costs you the visitors who reject or ignore the banner, spread unevenly across your channels — which reorders your rankings rather than just shrinking your totals.</p>
+            <p><strong>The fix</strong>: minimise the data first, with a properly implemented cookieless tool that stores nothing on the device and keeps no persistent identifier, and rely on legitimate interest for the minimal data it handles. Document what is stored and for how long, and assess with your DPO whether consent is still needed.</p>
             <h3 className={h3}>Mistake 2: Installing a Cookie-Based Tool With Default Settings</h3>
             <p><strong>The problem</strong>: default configurations of cookie-based tools typically set cookies before consent, enable advertising features and send data to the vendor for its own purposes.</p>
             <p><strong>The fix</strong>: configure the tool deliberately (consent integration, advertising features off, data sharing reviewed) and accept consent-driven data loss, or use cookieless analytics for your own measurement.</p>
@@ -321,7 +320,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             <h3 className={h3}>The Sealmetrics Approach</h3>
             <p>Sealmetrics was designed around these principles:</p>
             <ol className="list-decimal pl-5 space-y-2">
-              <li><strong>Cookieless</strong>: nothing stored on the device; the session identifier is assessed against the audience-measurement exemption rather than consent, so no data loss from rejections</li>
+              <li><strong>Cookieless</strong>: nothing stored on the device; the browser properties read for the session identifier are assessed against the audience-measurement criteria</li>
               <li><strong>No IP storage</strong>: IPs are checked in flight for bots and not kept</li>
               <li><strong>Session-based</strong>: an identifier that rotates daily, with no cross-day or cross-site tracking</li>
               <li><strong>EU location</strong>: analytics data hosted and processed only in the EU (Dublin)</li>
@@ -330,7 +329,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             </ol>
             <p>Sealmetrics is designed to comply with the GDPR; that is our self-assessment, not a certification. No supervisory authority certifies analytics tools, and Sealmetrics holds no ISO 27001 or SOC 2 certification.</p>
             <h2 className={h2}>Conclusion</h2>
-            <p>The consent-or-data-loss dilemma comes from cookie-based architectures, not from the GDPR. The path to a defensible position without giving up the visitors who reject the banner:</p>
+            <p>Much of the consent-or-data-loss dilemma comes from cookie-based architectures. The path to a defensible position:</p>
             <ol className="list-decimal pl-5 space-y-2">
               <li><strong>Ask the prior question</strong>: how little data can you handle, and for how short a time?</li>
               <li><strong>Use cookieless analytics</strong> that writes nothing to the device and reads from it only what an exemption covers</li>
@@ -339,7 +338,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
               <li><strong>Update your privacy policy</strong> with specific disclosures</li>
               <li><strong>Sign a DPA</strong> with your analytics provider</li>
             </ol>
-            <p>Sealmetrics is designed for that position: nothing stored on the device, a session identifier that rotates daily, no IP storage, analytics data hosted and processed only in the EU (Dublin), and 24-month retention with automatic purging. It measures the traffic the banner loses, not just the visitors who accept it.</p>
+            <p>Sealmetrics is designed for that position: nothing stored on the device, a session identifier that rotates daily, no IP storage, analytics data hosted and processed only in the EU (Dublin), and 24-month retention with automatic purging.</p>
           </div>
 
           <CommercialModule hook="Preparing the analytics file for your DPO? Start with a setup that stores nothing on the device and no IP addresses." />

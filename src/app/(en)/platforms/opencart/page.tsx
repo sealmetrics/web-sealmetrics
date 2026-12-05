@@ -14,7 +14,7 @@ const TITLE = "OpenCart Analytics Without Cookies — Sealmetrics";
 const DESCRIPTION =
   "Cookieless OpenCart analytics: an extension for 4.x, and 3.x with modifications, that tracks product views, cart, checkout and purchases per store.";
 const SOCIAL =
-  "A consent-gated tag loses the shoppers who reject the banner. Install the Sealmetrics extension and see the channels behind every OpenCart order.";
+  "No cookies and nothing stored on the device. Install the Sealmetrics extension and see the channels behind your OpenCart orders.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

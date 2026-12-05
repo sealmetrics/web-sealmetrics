@@ -92,7 +92,7 @@ export default function ConversionTrackingPage() {
           headline:
             "Conversion tracking without cookies — setup patterns, event taxonomy, and platform-pixel coexistence",
           description:
-            "How to track conversions on an EU site without cookies or banners. Setup patterns by platform, event taxonomy, and what platform-side pixels still need.",
+            "How to track conversions on an EU site without cookies. Setup patterns by platform, event taxonomy, and what platform-side pixels still need.",
           datePublished: DATE_PUBLISHED,
           dateModified: DATE_MODIFIED,
           url: "/use-cases/conversion-tracking",
@@ -109,13 +109,13 @@ export default function ConversionTrackingPage() {
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Conversion tracking.{" "}
             <em className="italic-accent">
-              No cookie, no banner.
+              No cookies, nothing on the device.
             </em>
           </h1>
           <p className="text-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             How to track every conversion that matters — purchase,
-            form submit, lead, signup — on an EU site without a
-            cookie banner, without per-user identifiers, and without
+            form submit, lead, signup — on an EU site without
+            cookies, without per-user identifiers, and without
             losing the platform-side pixels that still power Google
             Ads and Meta optimisation.
           </p>
@@ -127,7 +127,7 @@ export default function ConversionTrackingPage() {
           <>
             Conversion tracking in 2026 needs two layers, not one. A
             <strong> measurement layer</strong> (aggregated, cookieless,
-            captures conversions without consent gaps for revenue reporting) and an
+            captures conversions for revenue reporting) and an
             <strong> optimisation layer</strong> (Meta pixel, Google
             Ads pixel — feeds the bidder, still requires consent for
             its cookies). Sealmetrics is the first; Meta Conversion
@@ -165,16 +165,16 @@ export default function ConversionTrackingPage() {
               <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">Measurement layer</h3>
               <p className="text-[15px] leading-[1.7] text-ink">
                 The number the CFO sees. Aggregate, no
-                cookie, no persistent identifier, no consent loss. Captures
-                observed conversions from visitors who accept and reject the
-                banner alike, without consent gaps.
+                cookie, nothing stored on the device, no persistent
+                identifier. Captures observed conversions for revenue
+                reporting.
                 Reconciles with the eCommerce backend&rsquo;s order total.
               </p>
               <ul className="mt-4 space-y-2 text-[14.5px] leading-[1.7] text-muted-light list-none pl-0">
                 {[
                   "Sealmetrics (this is the layer the page describes)",
                   "First-party server-side from pixel.yourdomain.com",
-                  "Designed to need no consent under ePrivacy / GDPR",
+                  "Designed with GDPR in mind (self-assessed, not certified)",
                 ].map((s) => (
                   <li key={s} className="flex gap-3"><span className="text-brand" aria-hidden>—</span><span>{s}</span></li>
                 ))}
@@ -204,9 +204,11 @@ export default function ConversionTrackingPage() {
           <p className="mt-10 text-[15.5px] leading-[1.7] text-muted-light">
             Both layers run from the same dataLayer push — one
             event fires the Sealmetrics pixel and the platform
-            pixels in parallel. The CMP gates only the platform
-            pixels; the Sealmetrics pixel runs regardless of
-            consent decision.
+            pixels in parallel. Whether consent is required for the
+            measurement layer depends on your authority and on what
+            you measure; see{" "}
+            <Link href="/gdpr-analytics" className="text-brand underline decoration-1 underline-offset-2">/gdpr-analytics</Link>
+            .
           </p>
         </div>
       </section>
@@ -218,7 +220,7 @@ export default function ConversionTrackingPage() {
             What can be tracked without cookies? In short: any event
             the browser fires or the server receives. The taxonomy
             below covers the common cases — none of them require a
-            cookie or a banner.
+            cookie.
           </p>
 
           <div className="mt-10 space-y-6">
@@ -318,9 +320,9 @@ export default function ConversionTrackingPage() {
 
           <p className="mt-8 text-[15.5px] leading-[1.7] text-muted-light">
             The right setup is parallel: Sealmetrics on the
-            measurement layer (always firing, always counting), the
-            platform pixels on the optimisation layer (firing only
-            when the visitor consents to the cookie banner).
+            measurement layer (cookieless, aggregate), the platform
+            pixels on the optimisation layer (firing when the visitor
+            consents to their cookies).
             Decisions are made on the Sealmetrics number; bidding is
             done on whatever signal the platforms accept.
           </p>
@@ -340,7 +342,7 @@ export default function ConversionTrackingPage() {
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Use case</span>
               <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Revenue attribution</h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
-                Last-click without consent gaps — what attribution looks like with complete data.
+                Last-click revenue attribution by channel, campaign and creative, in aggregate.
               </p>
             </Link>
             <Link href="/use-cases/ga4-migration" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
@@ -379,8 +381,8 @@ export default function ConversionTrackingPage() {
 
       <FinalCtaSharedV3
         locale="en"
-        titleEn={<>Set up <em className="italic-accent">complete conversion tracking</em>. Without the consent loss.</>}
-        titleEs={<>Configura <em className="italic-accent">conversion tracking completo</em>. Sin pérdida por consentimiento.</>}
+        titleEn={<>Set up <em className="italic-accent">cookieless conversion tracking</em>. Without per-user identifiers.</>}
+        titleEs={<>Configura <em className="italic-accent">conversion tracking sin cookies</em>. Sin identificadores por usuario.</>}
         ledeEn="Book 30 minutes with the founder. We map your existing conversion goals to Sealmetrics live, configure custom events, and confirm the platform pixels stay intact."
         ledeEs="Reserva 30 min con el founder. Mapeamos tus goals existentes a Sealmetrics en directo, configuramos eventos custom y confirmamos que los pixels de plataforma siguen vivos."
       />

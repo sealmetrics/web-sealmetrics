@@ -15,7 +15,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Modern Web Analytics — Clean, Unmodeled, AI-Agent Ready",
   description:
-    "Modern web analytics vs legacy cookie tools: no consent-driven data loss, no sampling, designed for GDPR (self-assessed), AI-agent ready via MCP.",
+    "Modern web analytics vs legacy cookie tools: no cookies, no sampling, designed with GDPR in mind (self-assessed), AI-agent ready via MCP.",
   openGraph: {
     title: "Modern Web Analytics — Clean, Unmodeled, AI-Agent Ready",
     description:
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What does \"modern analytics\" mean exactly?",
-    a: "Modern analytics is the next generation of web measurement: cookieless by architecture, capturing events server-side without consent banners or consent-driven loss, never sampling, never modeling missing data, and exposing clean event-level data to humans and AI agents through standards like MCP. Sealmetrics is the production-grade implementation of that approach.",
+    a: "Modern analytics is the next generation of web measurement: cookieless by architecture, capturing events server-side with no cookies and nothing stored on the device, never sampling, never modeling missing data, and exposing clean event-level data to humans and AI agents through standards like MCP. Sealmetrics is the production-grade implementation of that approach.",
   },
   {
     q: "How is this different from cookieless tools like Plausible or Fathom?",
@@ -60,15 +60,15 @@ const faqs = [
   },
   {
     q: "Why does \"no modeling\" matter?",
-    a: "GA4 fills consent-rejected gaps with statistical models. The output looks complete but is a synthetic estimate, not measurement. When you optimize ad spend on modeled data, the algorithm chases ghosts. Modern analytics measures every real event, so every decision is grounded in observed behavior.",
+    a: "GA4 fills consent-rejected gaps with statistical models. The output looks complete but is a synthetic estimate, not measurement. When you optimize ad spend on modeled data, the algorithm chases ghosts. Modern analytics reports only observed events, so every decision is grounded in observed behavior.",
   },
   {
     q: "What is AI-agent ready?",
     a: "It means an LLM or autonomous agent (Claude, ChatGPT Operator, internal copilots) can connect to the analytics platform through the Model Context Protocol (MCP) and query revenue, conversions, funnels and properties in natural language — without you building dashboards. Sealmetrics ships an MCP server with 40+ tools out of the box.",
   },
   {
-    q: "Is this really compliant with GDPR and ePrivacy?",
-    a: "It is designed to be; this is our self-assessment, not a certification. There is no data that identifies anyone, no cookie, no localStorage, no persistent identifier. Events are aggregated into channel-level totals server-side. The Spanish DPA (AEPD) framework and GDPR Article 6(1)(f) legitimate interest both cover this approach. In our self-assessment no consent banner is required for its own measurement (in Germany, our reading, not settled).",
+    q: "How does this approach handle GDPR and ePrivacy?",
+    a: "It is designed with GDPR in mind; this is our self-assessment, not a certification. No cookie, no localStorage, nothing stored on the device and no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt. The data is pseudonymised, not anonymous, and events are aggregated into channel-level totals server-side. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics.",
   },
   {
     q: "How do I switch from legacy analytics?",
@@ -82,11 +82,11 @@ const faqs = [
 
 const pillars = [
   {
-    eyebrow: "No consent loss",
+    eyebrow: "No cookies",
     title: "Clean data",
-    body: "Visitors and events counted whether or not the banner is accepted. No consent banner gating measurement, far less ad-blocker erasure, fewer JavaScript blockers wiping traffic. First-party server-side counting keeps what those tools would strip.",
+    body: "No cookies and nothing stored on the device. First-party, server-side counting means far less ad-blocker erasure and fewer JavaScript blockers wiping traffic.",
     metric: "40–60%",
-    metricLabel: "of traffic doesn't accept cookies, in our experience with clients",
+    metricLabel: "of traffic doesn't accept cookies in cookie-based tools, in our experience with clients",
   },
   {
     eyebrow: "Source agnostic",
@@ -119,16 +119,16 @@ const pillars = [
   {
     eyebrow: "Compliance",
     title: "Designed for GDPR",
-    body: "No cookies. No localStorage. No persistent identifier. No data that identifies anyone. EU-hosted in Dublin. Built to comply with the GDPR (self-assessed, not certified).",
+    body: "No cookies. No localStorage. No persistent identifier. Pseudonymised, not anonymous. Visitor data hosted and processed in the EU, in Dublin. Designed to comply with the GDPR (self-assessed, not certified).",
     metric: "0 cookies",
-    metricLabel: "0 banners required",
+    metricLabel: "nothing stored on the device",
   },
 ];
 
 const comparisonRows: Array<{ feature: string; legacy: string; modern: string }> = [
   { feature: "Cookies / persistent identifiers", legacy: "Required", modern: "None" },
-  { feature: "Consent banner needed", legacy: "Yes", modern: "No" },
-  { feature: "EU traffic captured", legacy: "Misses visitors who reject consent (40–60% of traffic, in our experience with clients)", modern: "No consent loss" },
+  { feature: "Stored on the visitor's device", legacy: "Cookies", modern: "Nothing" },
+  { feature: "Cookie acceptance", legacy: "Needed to measure a visit (40–60% of traffic doesn't accept cookies, in our experience with clients)", modern: "Does not rely on cookies" },
   { feature: "Sampling on heavy queries", legacy: "Yes (Card-2 / data thresholds)", modern: "No" },
   { feature: "Modeled / synthetic data", legacy: "Yes, undisclosed share", modern: "Never" },
   { feature: "Attribution model", legacy: "Data-driven (black box)", modern: "Last-click on raw events" },
@@ -143,7 +143,7 @@ const useCases = [
   {
     role: "CMO",
     headline: "Decisions on truth, not estimates",
-    body: "Stop reallocating budget on modeled conversions. See real ROAS per channel and where the spend leaks before the quarter closes.",
+    body: "Stop reallocating budget on modeled conversions. See revenue per channel and where the spend leaks before the quarter closes.",
   },
   {
     role: "eCommerce Manager",
@@ -187,9 +187,9 @@ export default function ModernAnalyticsPage() {
               </em>
             </h1>
             <p className="mt-8 text-[19px] leading-[1.6] text-muted-light max-w-[68ch]">
-              Legacy analytics rely on cookies, consent, sampling, and modeling. Modern analytics
-              measure every real event server-side, attribute revenue last-click on raw data, and
-              expose it to humans and AI agents through MCP. No estimates, no consent loss, no blind spots.
+              Legacy analytics rely on cookies, sampling, and modeling. Modern analytics
+              measure observed events server-side, attribute revenue last-click on raw data, and
+              expose it to humans and AI agents through MCP. No cookies, no estimates, no sampling.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
@@ -215,7 +215,7 @@ export default function ModernAnalyticsPage() {
       <TldrBlock
         answer={
           <>
-            Modern web analytics measures <strong>traffic without consent gaps</strong> or cookies, never
+            Modern web analytics measures <strong>traffic in aggregate, without cookies</strong>, never
             samples, never models, and exposes clean event-level data to AI agents via the{" "}
             <strong>Model Context Protocol</strong>. Sealmetrics is that platform — production-grade,
             EU-hosted, and ready for the post-cookie, AI-first era.
@@ -223,7 +223,7 @@ export default function ModernAnalyticsPage() {
         }
         bullets={[
           <>Legacy cookie-based analytics: blind to visitors who reject consent (in our experience with clients, 40–60% of traffic doesn&rsquo;t accept cookies), modeled gaps, US-hosted.</>,
-          <>Modern analytics: no consent-driven data loss, last-click on raw data, EU-hosted, AI-agent ready.</>,
+          <>Modern analytics: cookieless, aggregate measurement, last-click on raw data, EU-hosted, AI-agent ready.</>,
           <>No migration. Run both for 30 days. Decide on your own numbers.</>,
         ]}
       />

@@ -26,13 +26,13 @@ export const pillarAnswerLabel: Record<Locale, string> = {
 export const productAnswer: Record<Locale, ReactNode> = {
   en: (
     <p>
-      Sealmetrics is a cookieless, consentless web analytics platform for
-      eCommerce. It measures visits without cookies, identifiers or a consent
-      banner, so the reported total covers visitors who accept and reject the
-      banner alike, not only the share that accepted tracking — on Incapto&apos;s Shopify store,
+      Sealmetrics is a cookieless web analytics platform for eCommerce. It
+      measures visits in aggregate, with no cookies and nothing stored on the
+      device, and with no persistent identifier: the session identifier is
+      re-keyed daily and cannot be rebuilt. On Incapto&apos;s Shopify store,
       measured over 48 days, GA4 did not record 29% of visits, and the size of
-      that gap depends on the store and the channel. Revenue is attributed on last click across that
-      data, without consent gaps, under one declared model your team can name and defend.
+      that gap depends on the store and the channel. Revenue is attributed on last
+      click, under one declared model your team can name and defend.
       Four layers run on the same defined inputs: collection, attribution, nine
       reporting surfaces, and activation through the REST API, the MCP server
       and BigQuery. Visitor data is processed and stored in Dublin only. What
@@ -42,13 +42,13 @@ export const productAnswer: Record<Locale, ReactNode> = {
   ),
   es: (
     <p>
-      Sealmetrics es una plataforma de analítica web cookieless y sin
-      consentimiento para eCommerce. Mide las visitas sin cookies, sin identificadores persistentes y sin
-      banner, así que el total que reporta incluye a quien acepta y a quien
-      rechaza el banner, no solo a la parte que aceptó ser medida — en la tienda Shopify de
-      Incapto, medida durante 48 días, GA4 no registró el 29% de las visitas, y
-      el tamaño de ese hueco depende de la tienda y del canal. Los ingresos se atribuyen a
-      último clic sobre ese dato, sin huecos de consentimiento, bajo un modelo declarado que tu
+      Sealmetrics es una plataforma de analítica web sin cookies para
+      eCommerce. Mide las visitas de forma agregada, sin cookies y sin guardar
+      nada en el dispositivo, y sin identificador persistente: el identificador
+      de sesión cambia de clave cada día y no se puede reconstruir. En la tienda
+      Shopify de Incapto, medida durante 48 días, GA4 no registró el 29% de las
+      visitas, y el tamaño de ese hueco depende de la tienda y del canal. Los
+      ingresos se atribuyen a último clic, bajo un modelo declarado que tu
       equipo puede nombrar y defender. Cuatro capas trabajan sobre las mismas
       entradas definidas: recogida, atribución, nueve superficies de reporting y
       activación por API REST, servidor MCP y BigQuery. El dato de visitante se
@@ -102,8 +102,9 @@ export const securityAnswer: Record<Locale, ReactNode> = {
     <p>
       Sealmetrics security starts before encryption: the safest visitor record
       is the one never created. No cookie is set, no identifier is stored on the
-      device and no IP address is retained, so there is no data that identifies anyone
-      to secure, to breach or to hand over. What remains is aggregate
+      device and no IP address is retained; the session identifier is re-keyed
+      daily and cannot be rebuilt, so there is no persistent identifier to
+      secure, to breach or to hand over. What remains is aggregate
       event data — encrypted in transit (TLS 1.2+), isolated per account and
       deleted on a fixed retention schedule. Visitor data is processed and stored in
       Dublin, Ireland only, so no visitor-data transfer leaves the EU, GDPR
@@ -119,8 +120,9 @@ export const securityAnswer: Record<Locale, ReactNode> = {
       La seguridad de Sealmetrics empieza antes del cifrado: el registro de
       visitante más seguro es el que nunca se crea. No se escribe ninguna
       cookie, no se guarda ningún identificador en el dispositivo y no se
-      retiene ninguna IP, así que no hay ningún dato que identifique a nadie que
-      proteger, que filtrar ni que entregar. Lo que queda es dato de evento agregado —
+      retiene ninguna IP; el identificador de sesión cambia de clave cada día y
+      no se puede reconstruir, así que no hay ningún identificador persistente
+      que proteger, que filtrar ni que entregar. Lo que queda es dato de evento agregado —
       cifrado en tránsito (TLS 1.2+), aislado por cuenta y borrado según un
       calendario de retención fijo. El dato de visitante se trata y almacena
       solo en Dublín, Irlanda, así que ninguna transferencia de ese dato sale de
@@ -142,8 +144,8 @@ export const howItWorksAnswer: Record<Locale, ReactNode> = {
       is first-party and server-side: a script of about 2.2 KB (uncompressed) records the
       event, and no cookie, identifier or IP is stored on the way. Processing
       filters bot traffic and derives channel context from the URL and referrer
-      alone. Attribution assigns revenue on last click across data without
-      consent gaps, under one declared model rather than a blend nobody can
+      alone. Attribution assigns revenue on last click, under one declared
+      model rather than a blend nobody can
       reproduce. Activation moves that same evidence out through the REST API,
       the MCP server and BigQuery export. Keeping collection separate from
       interpretation is what makes a disagreement diagnosable — you can tell
@@ -160,8 +162,8 @@ export const howItWorksAnswer: Record<Locale, ReactNode> = {
       2,2 KB sin comprimir registra el evento, y por el camino no se guarda
       ninguna cookie, ningún identificador ni ninguna IP. El procesado filtra el
       tráfico de bots y deriva el contexto de canal solo a partir de la URL y el
-      referrer. La atribución asigna los ingresos a último clic sobre el dato
-      sin huecos de consentimiento, bajo un modelo declarado y no una mezcla que nadie puede
+      referrer. La atribución asigna los ingresos a último clic, bajo un modelo
+      declarado y no una mezcla que nadie puede
       reproducir. La activación saca esa misma evidencia por API REST, servidor
       MCP y exportación a BigQuery. Mantener separadas la recogida y la
       interpretación es lo que hace diagnosticable un desacuerdo: puedes saber
@@ -185,15 +187,14 @@ export const howItWorksAnswer: Record<Locale, ReactNode> = {
  */
 export const homeAnswer: ReactNode = (
   <p>
-    Sealmetrics is a cookieless, consentless web analytics platform for
-    eCommerce companies in the EU and UK. It records pageviews, events and
-    conversions without setting a cookie, storing an identifier or asking for
-    consent, so the number it reports includes visitors who reject the banner, not
-    only the fraction that accepted tracking — on Incapto&apos;s Shopify store, measured
+    Sealmetrics is a cookieless web analytics platform for eCommerce
+    companies in the EU and UK. It records pageviews, events and conversions
+    in aggregate, without setting a cookie or storing anything on the device,
+    and with no persistent identifier: the session identifier is re-keyed
+    daily and cannot be rebuilt. On Incapto&apos;s Shopify store, measured
     over 48 days, GA4 did not record 29% of visits, and the size of that gap
     depends on the store and the channel.
-    Revenue is attributed on last click across that data, without consent
-    gaps, and collection is first-party and server-side, processed and stored in
+    Revenue is attributed on last click, and collection is first-party and server-side, processed and stored in
     Dublin only. It is built to be checked rather than believed: run it beside
     your current analytics and compare both totals against the revenue your
     backend recorded. What it is not is a per-user tool — no profiles, no

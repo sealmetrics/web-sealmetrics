@@ -17,13 +17,13 @@ const PILLAR_DATE_PUBLISHED = "2026-05-29";
 const PILLAR_DATE_MODIFIED = "2026-05-29";
 
 export const metadata: Metadata = {
-  title: "Analítica sin consentimiento — medir sin banner de cookies",
+  title: "Analítica sin cookies y consentimiento: qué dice la norma",
   description:
-    "Analítica sin consentimiento: cuándo puede medirse sin banner de cookies bajo RGPD y ePrivacy, la exención CNIL y los límites por país.",
+    "Cuándo necesita consentimiento la analítica web según el RGPD y ePrivacy: las condiciones de la CNIL para medir audiencia, fuentes oficiales y límites.",
   openGraph: {
-    title: "Analítica sin consentimiento, diseñada para cumplir el RGPD",
+    title: "Analítica sin cookies y consentimiento: qué dice la norma",
     description:
-      "Cómo la analítica puede ser lícita bajo RGPD y ePrivacy sin banner de consentimiento. La ruta arquitectónica, la guía de autoridades, los límites.",
+      "Qué dicen el RGPD y ePrivacy sobre el consentimiento en la analítica web: las condiciones que fijan las autoridades, las fuentes oficiales y los límites.",
     type: "article",
     images: [ogImage("/es/consentless-analytics/")],
     locale: "es_ES",
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Analítica sin consentimiento, diseñada para cumplir el RGPD",
-    description: "Cómo la analítica puede ser lícita bajo RGPD y ePrivacy sin banner de consentimiento. La ruta arquitectónica, la guía de autoridades, los límites.",
+    title: "Analítica sin cookies y consentimiento: qué dice la norma",
+    description: "Qué dicen el RGPD y ePrivacy sobre el consentimiento en la analítica web: las condiciones que fijan las autoridades, las fuentes oficiales y los límites.",
     images: [ogImage("/es/consentless-analytics/")],
   },
   alternates: {
@@ -45,28 +45,28 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "¿La analítica sin consentimiento es realmente legal bajo RGPD?",
+    q: "¿Necesita consentimiento la analítica sin cookies según el RGPD y ePrivacy?",
     a: "Depende del tratamiento real y de las normas aplicables. Revisa si se tratan datos personales, si se almacena o se lee información del dispositivo y si aplica una exención. La CNIL describe una exención condicionada para la medición de audiencia. Las demás fuentes oficiales enlazadas abajo deben leerse en sus propios términos: no establecen una exención uniforme ni certifican ningún producto. En Alemania, la DSK no extiende la exención a la medición de audiencia.",
   },
   {
     q: "¿Qué cambiaría el Digital Omnibus UE?",
-    a: "Todavía nada: es una propuesta de la Comisión (COM(2025) 837, de 19 de noviembre de 2025), en procedimiento legislativo ordinario, con enmiendas sustantivas probables y adopción realista en 2027–2028. Tal como está redactada trasladaría las reglas sobre el equipo terminal al RGPD mediante un nuevo artículo 88a y eximiría de consentimiento la medición de audiencia agregada, first-party y de uso propio del responsable. Si sale adelante en esa forma, el banner deja de ser la línea divisoria y la pregunta pasa a ser qué te cuesta en medición una configuración de exención. La arquitectura sin consentimiento no se ve afectada en ningún caso — no hay banner que diseñar ni consentimiento que registrar.",
+    a: "Todavía nada: es una propuesta de la Comisión (COM(2025) 837, de 19 de noviembre de 2025), en procedimiento legislativo ordinario, con enmiendas sustantivas probables y adopción realista en 2027–2028. Tal como está redactada trasladaría las reglas sobre el equipo terminal al RGPD mediante un nuevo artículo 88a y eximiría de consentimiento la medición de audiencia agregada, first-party y de uso propio del responsable. Antes de cambiar una decisión de cumplimiento, comprueba el procedimiento legislativo y el texto final: una propuesta no demuestra que un despliegue concreto encaje en una exención.",
   },
   {
     q: "¿Sigo necesitando un banner por otras razones?",
-    a: "Posiblemente — para pixels de Google Ads, Meta, herramientas A/B o cualquier script third-party que sí instale cookies. Sealmetrics elimina la razón específica de analítica para el banner, no todas las razones. Muchos equipos reducen el alcance del banner (o lo eliminan en páginas sin ad-pixels) cuando la analítica se mueve a una capa sin consentimiento.",
+    a: "Posiblemente — para pixels de Google Ads, Meta, herramientas A/B o cualquier script third-party que sí instale cookies. Si Sealmetrics necesita consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics.",
   },
   {
     q: "¿En qué se diferencia de herramientas «consent-light» o «privacy-friendly»?",
-    a: "La mayoría de herramientas lightweight todavía instalan una cookie first-party o un ID de visitante aleatorio — son consent-light, no consentless. Las etiquetas de producto no bastan para comparar despliegues: revisa identificadores, finalidades, combinación de datos y capacidades de reporting frente a los requisitos aplicables. Sealmetrics se centra en la medición agregada; revisa su documentación actual y tu configuración antes de decidir si hace falta consentimiento.",
+    a: "La mayoría de herramientas lightweight todavía instalan una cookie first-party o un ID de visitante aleatorio, así que no son realmente sin cookies. Las etiquetas de producto no bastan para comparar despliegues: revisa identificadores, finalidades, combinación de datos y capacidades de reporting frente a los requisitos aplicables. Sealmetrics se centra en la medición agregada; revisa su documentación actual y tu configuración antes de decidir si hace falta consentimiento.",
   },
   {
     q: "¿Y Schrems II y las transferencias a EE.UU.?",
-    a: "El procesamiento es exclusivamente en Dublín, Irlanda, sobre infraestructura europea. No hay sub-procesadores estadounidenses en la ruta de datos. No se requiere evaluación de impacto de transferencia Schrems II porque no hay transferencia. El DPA, las SCCs (donde sean necesarias para servicios auxiliares) y el paquete TPSR están disponibles para revisión legal.",
+    a: "Los datos de visitantes se alojan y procesan en la UE, en Dublín (Irlanda). Revisa la ubicación del alojamiento, los subencargados, el acceso remoto y los flujos reales de datos en la DPA vigente: Resend (EE. UU., emails de servicio a usuarios de la cuenta, con SCC y DPF) es el único subencargado fuera de la UE y no trata datos de visitantes. Una dirección de alojamiento en la UE no resuelve por sí sola todas las preguntas de transferencia.",
   },
   {
     q: "¿Cambia la base legal si añado CRM o marketing tools después?",
-    a: "La base legal de la capa de analítica no cambia. Lo que cambia es la superficie general: si añades una herramienta que sí almacena cookies o procesa datos personales, esa herramienta trae su propio requisito de consentimiento. El estatus de Sealmetrics lo determina su propia arquitectura, no las otras herramientas que corran junto a ella.",
+    a: "Revisa el conjunto cada vez que cambien las herramientas, las finalidades o los flujos de datos. Vincular la analítica con datos del CRM o añadir etiquetas publicitarias puede cambiar el tratamiento que hay que evaluar. Vuelve a comprobar las condiciones de cualquier exención y los requisitos de consentimiento de cada herramienta.",
   },
 ];
 
@@ -112,19 +112,19 @@ const authorities = [
 export default function ConsentlessAnalyticsPillarEs() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Analítica sin consentimiento" }]} />
-      <JsonLd data={breadcrumbSchema([{ name: "Analítica sin consentimiento", url: "/es/consentless-analytics" }])} />
+      <Breadcrumbs items={[{ label: "Analítica sin cookies y consentimiento" }]} />
+      <JsonLd data={breadcrumbSchema([{ name: "Analítica sin cookies y consentimiento", url: "/es/consentless-analytics" }])} />
       <JsonLd
         data={speakableWebPageSchema({
           url: "/es/consentless-analytics",
-          name: "Analítica sin consentimiento — medir sin banner de cookies",
+          name: "Analítica sin cookies y consentimiento — qué dice la norma",
         })}
       />
       <JsonLd
         data={articleSchema({
-          headline: "Analítica sin consentimiento — cuándo se puede medir sin banner",
+          headline: "Analítica sin cookies y consentimiento — qué exigen el RGPD y ePrivacy",
           description:
-            "Cómo la analítica puede ser lícita bajo RGPD y ePrivacy sin banner de consentimiento. Las condiciones que evaluar, las fuentes oficiales y la documentación de cumplimiento.",
+            "Qué exigen el RGPD y ePrivacy a la analítica web. Las condiciones que evaluar, las fuentes oficiales y la documentación de cumplimiento.",
           datePublished: PILLAR_DATE_PUBLISHED,
           dateModified: PILLAR_DATE_MODIFIED,
           url: "/es/consentless-analytics",
@@ -136,12 +136,12 @@ export default function ConsentlessAnalyticsPillarEs() {
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
-            Pillar — Analítica sin consentimiento
+            Pillar — Analítica sin cookies y consentimiento
           </span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "24ch" }}>
-            Analítica sin banners.{" "}
+            Analítica sin cookies y consentimiento.{" "}
             <em className="italic-accent">
-              Diseñado para cumplir el RGPD, no por papeleo.
+              Lo que de verdad exigen las normas.
             </em>
           </h1>
           <p className="text-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
@@ -162,9 +162,10 @@ export default function ConsentlessAnalyticsPillarEs() {
             acogerse a una exención según su finalidad y funcionamiento;
             quitar las cookies no basta para saber si un despliegue
             necesita consentimiento. Sealmetrics no guarda nada en el
-            dispositivo ni datos que identifiquen a nadie: el
-            identificador de sesión rota cada día y los informes son
-            siempre agregados. Revisa la implantación real, los flujos
+            dispositivo y no tiene identificador persistente: el
+            identificador de sesión cambia de clave cada día y no se
+            puede reconstruir, y los informes son siempre agregados; el
+            dato está seudonimizado, no es anónimo. Revisa la implantación real, los flujos
             de datos y los criterios de tu autoridad (en Alemania, la DSK
             no extiende la exención a la medición de audiencia) en vez de
             tratar una etiqueta de producto como garantía de cumplimiento.
@@ -174,7 +175,7 @@ export default function ConsentlessAnalyticsPillarEs() {
           <><strong>Art. 6 RGPD</strong> — el identificador de sesión es un seudónimo y necesita base jurídica, como el interés legítimo.</>,
           <><strong>Art. 5(3) ePrivacy</strong> — revisa el almacenamiento y el acceso al dispositivo y las condiciones de la exención aplicable.</>,
           <><strong>Guía local</strong> — cada país necesita su revisión; las exenciones no son idénticas entre países.</>,
-          <><strong>Procesamiento sólo en UE</strong> en Dublín, Irlanda — la evaluación Schrems II es irrelevante porque no hay transferencia.</>,
+          <><strong>Flujos de datos</strong> — los datos de visitantes se alojan y procesan en la UE (Dublín); revisa alojamiento, subencargados y accesos al evaluar las transferencias.</>,
         ]}
       />
 
@@ -218,14 +219,14 @@ export default function ConsentlessAnalyticsPillarEs() {
             </div>
 
             <div>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">La fatiga de banner es ahora un coste UX documentado</h3>
+              <h3 className="text-[18px] font-semibold text-ink mb-2">Mide el efecto de tu interfaz de consentimiento</h3>
               <p className="text-[16px] leading-[1.7] text-muted-light">
-                Un estudio de la Universidad de Amsterdam de 2025 midió
-                una caída del 14% en el engagement de primera página
-                cuando el banner era la primera interacción. Para un
-                eCommerce con paid acquisition a €5–30 CPC, el coste de
-                abandono sólo por el banner ya excede el valor de los
-                datos analíticos que lo gating.
+                Comprueba cómo afecta tu interfaz de consentimiento a la
+                interacción en tu propia web. Compara la interacción con la
+                página y las elecciones de consentimiento con un método de
+                medición que respete esas elecciones. No des por buena una
+                tasa de abandono universal ni atribuyas al banner cada
+                visita perdida.
               </p>
             </div>
 
@@ -246,8 +247,8 @@ export default function ConsentlessAnalyticsPillarEs() {
                   el impacto del banner sobre tu analítica
                 </Link>
                 . Efecto neto: el coste legal de correr analítica
-                basada en cookies subió; la analítica sin
-                consentimiento carga con algo más ligero: cumplir las condiciones de la exención.
+                basada en cookies subió; la medición de audiencia sin
+                cookies sigue teniendo que cumplir las condiciones de cualquier exención.
               </p>
             </div>
           </div>
@@ -256,12 +257,11 @@ export default function ConsentlessAnalyticsPillarEs() {
 
       <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
-          <h2 className="h-section">La ruta arquitectónica a la legalidad</h2>
+          <h2 className="h-section">Tres anclajes regulatorios</h2>
           <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
-            La exención no es una interpretación inteligente; es la
-            redacción original. Tres anclajes regulatorios definen la
-            vía, y un sistema de medición o vive dentro de ellos por
-            diseño o no.
+            Tres anclajes regulatorios deciden si la analítica necesita
+            consentimiento. Cada uno tiene condiciones y se evalúa frente
+            a la configuración desplegada.
           </p>
 
           <div className="mt-10 space-y-6">
@@ -289,14 +289,14 @@ export default function ConsentlessAnalyticsPillarEs() {
               <p className="text-[16px] leading-[1.7] text-muted-light">
                 ePrivacy exige consentimiento antes de almacenar o acceder
                 a información en el dispositivo del usuario. El ejemplo
-                clásico es una cookie. Si el sistema de medición no
-                escribe cookie ni localStorage, no conserva identificadores
-                persistentes y usa lo que lee solo para las estadísticas de
-                audiencia de la propia web — sin seguimiento entre webs ni
-                reutilización —, encaja en la exención de medición de
-                audiencia que autoridades como la CNIL y la AEPD aplican al
-                Art. 5(3). No se requiere diálogo de consentimiento para esa
-                ruta de procesamiento.
+                clásico es una cookie, pero leer también cuenta: un tracker
+                que no escribe nada y lee propiedades del navegador sigue
+                activando el Art. 5(3). Autoridades como la CNIL y la AEPD
+                aplican al Art. 5(3) una exención de medición de audiencia
+                con condiciones — estadísticas de la propia web, sin
+                seguimiento entre webs ni reutilización — y cada una la
+                aplica a su manera. Que un despliegue encaje depende de su
+                configuración y de lo que mida.
               </p>
             </div>
 
@@ -326,7 +326,7 @@ export default function ConsentlessAnalyticsPillarEs() {
             </Link>
             . La misma respuesta para el marketer que tiene que explicarlo a su equipo, con dibujos, está en{" "}
             <Link href="/es/por-que-sin-consentimiento/" className="text-brand underline decoration-1 underline-offset-2">
-              por qué Sealmetrics mide sin consentimiento
+              cómo aborda Sealmetrics el consentimiento
             </Link>
             .
           </p>
@@ -337,10 +337,10 @@ export default function ConsentlessAnalyticsPillarEs() {
         <div className="max-w-[1000px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Guía de autoridades, por país</h2>
           <p className="mt-6 text-[17px] leading-[1.75] text-muted-light text-center max-w-[64ch] mx-auto">
-            Seis autoridades europeas de protección de datos han
-            publicado guía explícita de exención para analítica que
-            cumple los criterios arquitectónicos. La redacción cambia;
-            la conclusión converge.
+            Las reglas de consentimiento y sus exenciones dependen de la
+            jurisdicción y de la configuración desplegada. Las fuentes
+            oficiales siguientes son un punto de partida para la
+            revisión; no avalan ningún producto.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
@@ -367,7 +367,7 @@ export default function ConsentlessAnalyticsPillarEs() {
 
       <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
-          <h2 className="h-section">«Sin consentimiento» vs «consent-light» — la distinción que importa para DPOs</h2>
+          <h2 className="h-section">«Sin cookies» vs «consent-light» — la distinción que importa para DPOs</h2>
           <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             Confusión común: herramientas de analítica ligera que dicen
             «no banner needed» mientras siguen instalando una cookie
@@ -396,13 +396,13 @@ export default function ConsentlessAnalyticsPillarEs() {
             </div>
 
             <div className="border border-line-light rounded-card p-7 bg-paper-white">
-              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-3">Sin consentimiento (Sealmetrics)</h3>
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-3">Sin cookies (Sealmetrics)</h3>
               <ul className="space-y-2 text-[15px] leading-[1.6] text-ink list-none pl-0">
                 {[
-                  "No instala cookie, no escribe localStorage, no genera ID de visitante.",
-                  "El ámbito material RGPD no se activa — no se procesan datos personales.",
-                  "El Art. 5(3) ePrivacy no se dispara — nada se almacena en el dispositivo.",
-                  "Alineado con los criterios de exención CNIL, la guía AEPD, la posición DSK, las declaraciones de AP y ICO.",
+                  "No instala cookie, no escribe localStorage, no hay ID de visitante persistente.",
+                  "Lee propiedades estándar del navegador para un identificador de sesión, así que el Art. 5(3) ePrivacy sigue activándose.",
+                  "Revisa las fases de recogida y tratamiento: el identificador de sesión es un dato seudonimizado, no anónimo.",
+                  "Revisa la configuración desplegada frente a la guía local aplicable y las condiciones de la exención.",
                 ].map((s) => (
                   <li key={s} className="flex gap-3">
                     <span className="text-brand" aria-hidden>—</span>
@@ -414,10 +414,11 @@ export default function ConsentlessAnalyticsPillarEs() {
           </div>
 
           <p className="mt-10 text-[15px] leading-[1.7] text-muted-light">
-            Para un DPO evaluando riesgo de vendor, la pregunta práctica
-            es: ¿la defensa de la herramienta depende de interpretación
-            regulatoria, o de la ausencia de condiciones disparadoras?
-            La arquitectura sin consentimiento es la segunda respuesta.
+            Para un DPO que evalúa el riesgo de un proveedor, la pregunta
+            práctica es qué guarda la herramienta en el dispositivo, qué
+            lee de él y en qué condiciones de exención se apoya. No
+            escribir nada en el dispositivo acota esa pregunta; no la
+            elimina.
           </p>
         </div>
       </section>
@@ -426,17 +427,16 @@ export default function ConsentlessAnalyticsPillarEs() {
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Qué viene con la plataforma</h2>
           <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
-            La exención arquitectónica elimina la carga del consentimiento.
-            La siguiente documentación cubre el resto de una revisión de
-            vendor:
+            La siguiente documentación sirve para una revisión de
+            proveedor:
           </p>
 
           <div className="mt-10 space-y-5">
             {[
-              { name: "DPA", detail: "Data Processing Agreement, Art. 28 RGPD compliant, firmado por Sealmetrics S.L. como encargado. Pre-rellenado, listo para contraseñar." },
+              { name: "DPA", detail: "Data Processing Agreement bajo el Art. 28 RGPD, firmado por Sealmetrics S.L. como encargado. Pre-rellenado, listo para contraseñar." },
               { name: "Paquete TPSR", detail: "Documento de revisión de transferencia, privacidad y seguridad. Cubre flujos de datos, sub-procesadores (ninguno fuera de la UE sobre dato de visitante), retención, cifrado en reposo y en tránsito, control de accesos y procedimiento de brecha." },
-              { name: "Lista de sub-procesadores", detail: "Lista completa de sub-procesadores con sus roles, jurisdicciones y DPAs se incluye en el paquete TPSR. UE-only por política." },
-              { name: "Hosting y residencia", detail: "Todo el procesamiento en Dublín, Irlanda, sobre infraestructura europea. Sin sub-procesadores estadounidenses en la ruta de datos analíticos. Evaluación de transferencia Schrems II innecesaria — no hay transferencia." },
+              { name: "Lista de sub-procesadores", detail: "La lista de referencia es el Anexo 3 de la DPA. Los datos de visitantes no salen de la UE; Resend (EE. UU., emails de cuenta, con SCC y DPF) es el único subencargado fuera de la UE." },
+              { name: "Hosting y residencia", detail: "Datos de visitantes alojados y procesados en la UE, en Dublín (Irlanda). Revisa la documentación vigente de alojamiento y subencargados, con jurisdicciones y accesos, al evaluar la residencia de datos y las transferencias." },
               { name: "Retención", detail: "Fija e idéntica para todos los planes, aplicada por TTL automático de base de datos: log técnico a nivel de evento 1 día, agregados horarios 90 días, agregados diarios y conversiones 24 meses. No se almacenan datos crudos a nivel individual más allá de la ventana de agregación al milisegundo." },
             ].map((row) => (
               <div key={row.name} className="flex gap-5 pb-5 border-b border-line-light last:border-0">
@@ -466,7 +466,7 @@ export default function ConsentlessAnalyticsPillarEs() {
               className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">RGPD</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Analítica RGPD sin consentimiento</h3>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Analítica RGPD y consentimiento</h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 El razonamiento completo Art. 6 / Art. 5(3) con ejemplos de la CNIL, DSK y AEPD.
               </p>
@@ -506,8 +506,8 @@ export default function ConsentlessAnalyticsPillarEs() {
 
       <FinalCtaSharedV3
         locale="es"
-        titleEn={<>One <em className="italic-accent">compliance review</em>. Done.</>}
-        titleEs={<>Una <em className="italic-accent">revisión legal</em>. Resuelta.</>}
+        titleEn={<>One <em className="italic-accent">compliance review</em>, with the documents on the table.</>}
+        titleEs={<>Una <em className="italic-accent">revisión legal</em>, con los documentos sobre la mesa.</>}
         ledeEn="Book a 30-minute walkthrough with the founder. Bring your DPO."
         ledeEs="Reserva 30 min con el founder. Trae a tu DPO. Resolvemos las preguntas de arquitectura y te entregamos el DPA + TPSR en la llamada."
       />

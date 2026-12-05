@@ -71,8 +71,7 @@ export const shopifyEn: ProblemLandingContent = {
       Pixel that sends product, cart and checkout events, so there is no theme
       code to edit and nothing to paste. Because purchases arrive
       server-side from the webhook, they do not depend on a thank-you page
-      loading or on the shopper accepting cookies, and nothing is stored on the
-      shopper&apos;s device. On Incapto&apos;s Shopify store, measured side by
+      loading, and nothing is stored on the shopper&apos;s device. On Incapto&apos;s Shopify store, measured side by
       side with GA4 for 48 days, Sealmetrics recorded 96% of real online-store
       orders and 97% of revenue, while GA4 did not record 29% of visits. Order
       IDs are not stored, so reconciliation with Shopify is done on totals and
@@ -112,7 +111,7 @@ export const shopifyEn: ProblemLandingContent = {
     items: [
       ["01", "A third of the traffic supports no decision", "Put back on the real scale, Incapto's GA4 view had a 19% hole of traffic it never measured, plus 11% with no known origin: close to a third of real traffic that could not inform a budget decision."],
       ["02", "The missing visitors browse most", "The visits GA4 did not record averaged 3.3 pages each, against 1.6 for the visits it did record. The loss is concentrated in the most engaged traffic, not spread evenly."],
-      ["03", "Paid and social look smaller than they are", "GA4 put paid campaigns at 50% of Incapto's traffic; measured without consent loss they were 62%. Organic social showed 133% more traffic in Sealmetrics than in GA4."],
+      ["03", "Paid and social look smaller than they are", "GA4 put paid campaigns at 50% of Incapto's traffic; measured by Sealmetrics they were 62%. Organic social showed 133% more traffic in Sealmetrics than in GA4."],
     ],
   },
 
@@ -143,7 +142,7 @@ export const shopifyEn: ProblemLandingContent = {
   roles: {
     tag: "What stays, what changes",
     title: <>Nothing is ripped out.<br /><em>The decision moves.</em></>,
-    body: "Each tool keeps the job it does well. Sealmetrics takes the one GA4 cannot do on consent-shaped data: telling you which channels produced the orders.",
+    body: "Each tool keeps the job it does well. Sealmetrics takes the channel view: telling you which channels produced the orders, checked against Shopify's own orders.",
     items: [
       { role: "Shopify Analytics", need: "Stays: the merchandising view.", how: "Which products, collections and discount codes sell. Sealmetrics does not replace it and reconciles against its orders.", link: { label: "One number for marketing and finance", href: "/use-cases/single-source-of-truth/" } },
       { role: "GA4", need: "Can stay, for Google Ads.", how: "Many teams keep it as the Google Ads conduit while budget decisions move to the measured base.", link: { label: "GA4 migration plan", href: "/use-cases/ga4-migration/" } },
@@ -253,9 +252,8 @@ export const shopifyEs: ProblemLandingContent = {
       por OAuth, registra el webhook orders/create de Shopify y activa un Web
       Pixel de Shopify que envía los eventos de producto, carrito y checkout, así
       que no hay código del tema que editar ni nada que pegar. Como las compras llegan en
-      servidor desde el webhook, no dependen de que cargue la página de gracias ni
-      de que el comprador acepte las cookies, y no se guarda nada en su
-      dispositivo. En la tienda Shopify de Incapto, medida en paralelo con GA4
+      servidor desde el webhook, no dependen de que cargue la página de gracias,
+      y no se guarda nada en el dispositivo del comprador. En la tienda Shopify de Incapto, medida en paralelo con GA4
       durante 48 días, Sealmetrics registró el 96% de los pedidos reales de la
       tienda online y el 97% de la facturación, mientras GA4 no registraba el 29%
       de las visitas. No se guardan los ID de pedido, así que la conciliación con
@@ -293,7 +291,7 @@ export const shopifyEs: ProblemLandingContent = {
     items: [
       ["01", "Un tercio del tráfico no sostiene ninguna decisión", "Llevada a la escala real, la foto de GA4 en Incapto tenía un hueco del 19% de tráfico que nunca midió, más un 11% sin origen conocido: cerca de un tercio del tráfico real que no podía informar una decisión de presupuesto."],
       ["02", "Las visitas que faltan son las que más navegan", "Las visitas que GA4 no registró vieron de media 3,3 páginas, frente a 1,6 en las que sí registró. La pérdida se concentra en el tráfico más comprometido, no se reparte por igual."],
-      ["03", "El pago y el social parecen más pequeños", "GA4 situaba las campañas de pago en el 50% del tráfico de Incapto; medidas sobre todas las visitas eran el 62%. El social orgánico mostraba un 133% más de tráfico en Sealmetrics que en GA4."],
+      ["03", "El pago y el social parecen más pequeños", "GA4 situaba las campañas de pago en el 50% del tráfico de Incapto; medidas con Sealmetrics eran el 62%. El social orgánico mostraba un 133% más de tráfico en Sealmetrics que en GA4."],
     ],
   },
 
@@ -325,7 +323,7 @@ export const shopifyEs: ProblemLandingContent = {
   roles: {
     tag: "Qué se queda y qué cambia",
     title: <>No se arranca nada.<br /><em>Se mueve la decisión.</em></>,
-    body: "Cada herramienta conserva el trabajo que hace bien. Sealmetrics asume el que GA4 no puede hacer con dato condicionado por el consentimiento: decirte qué canales produjeron los pedidos.",
+    body: "Cada herramienta conserva el trabajo que hace bien. Sealmetrics asume la visión por canal: decirte qué canales produjeron los pedidos, contrastados con los de la propia Shopify.",
     items: [
       { role: "Shopify Analytics", need: "Se queda: la visión de merchandising.", how: "Qué productos, colecciones y códigos de descuento venden. Sealmetrics no lo sustituye y se concilia con sus pedidos.", link: { label: "Una cifra para marketing y finanzas", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "GA4", need: "Puede quedarse, para Google Ads.", how: "Muchos equipos lo mantienen como vía hacia Google Ads mientras las decisiones de presupuesto pasan a la base medida.", link: { label: "Sealmetrics frente a GA4", href: "/es/vs-ga4/" } },
@@ -381,7 +379,7 @@ export const shopifyEs: ProblemLandingContent = {
     { question: "¿Sealmetrics sustituye a Shopify Analytics?", answer: "No. Shopify Analytics se queda como visión de merchandising: qué productos, colecciones y códigos de descuento venden. Sealmetrics responde a otra pregunta sobre datos que se solapan: qué canales y campañas produjeron los ingresos." },
     { question: "¿Qué pasa con GA4 en mi tienda Shopify?", answer: "No hace falta cambiar nada. GA4 sigue funcionando, también para Google Ads, y Sealmetrics se instala a su lado. Ejecuta los dos durante un ciclo comercial completo; la comparación de Incapto cubrió 48 días. La mayoría de equipos pasa después las decisiones de presupuesto a Sealmetrics y mantiene GA4 como vía hacia Google Ads." },
     { question: "¿Cómo se factura Sealmetrics en Shopify?", answer: "Las tiendas que instalan la app pública pagan a través de Shopify Managed Pricing, y el plan se aprueba y gestiona en el Admin de Shopify; desinstalar la app detiene la facturación. Las tiendas con app personalizada pagan directamente a Sealmetrics. Consulta los planes vigentes en el Admin de Shopify o en la página de precios." },
-    { question: "¿Sealmetrics cumple los requisitos RGPD de Shopify?", answer: "La app se suscribe a los webhooks obligatorios de cumplimiento de Shopify (solicitud de datos de cliente, borrado de cliente y borrado de tienda), no instala cookies y no guarda los ID de pedido fuera de Shopify. Que tu tienda necesite consentimiento para la analítica sigue dependiendo de tu configuración y de los criterios de tu autoridad nacional." },
+    { question: "¿Cómo gestiona Sealmetrics los requisitos RGPD de Shopify?", answer: "La app se suscribe a los webhooks obligatorios de cumplimiento de Shopify (solicitud de datos de cliente, borrado de cliente y borrado de tienda), no instala cookies y no guarda los ID de pedido fuera de Shopify. Que tu tienda necesite consentimiento para la analítica sigue dependiendo de tu configuración y de los criterios de tu autoridad nacional." },
   ],
 
   final: {

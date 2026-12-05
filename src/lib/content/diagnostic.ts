@@ -412,22 +412,22 @@ export function buildComparison(answers: QuizAnswers): ComparisonRow[] {
     {
       metric: "Conversion data",
       current: `Based on ${Math.round((1 - lossRate) * 100)}% of traffic`,
-      sealmetrics: "Not reduced by consent",
+      sealmetrics: "Cookieless, aggregate measurement",
     },
     {
       metric: "ROAS reliability",
       current: `Distorted by ${Math.round(lossRate * 100)}% data gap`,
-      sealmetrics: "Not reduced by consent rejection",
+      sealmetrics: "Does not rely on cookies",
     },
     {
       metric: "Revenue attribution",
       current: tool === "no analytics tool" ? "None" : "Partial — cookie-dependent",
-      sealmetrics: "Channel-level attribution, no consent gap",
+      sealmetrics: "Channel-level last-click attribution, cookieless",
     },
     {
-      metric: "Consent dependency",
-      current: "Requires cookie consent",
-      sealmetrics: "Cookieless — no consent needed",
+      metric: "Cookie dependency",
+      current: "Relies on cookies and cookie consent",
+      sealmetrics: "Cookieless — nothing stored on the device",
     },
   ];
 }
@@ -462,7 +462,7 @@ export function getIndustryContext(business: string): string {
     media:
       "Publishers monetizing through advertising sell based on audience size and engagement. When consent hides part of your audience from analytics — in our experience with clients, between 40% and 60% of traffic doesn't accept cookies — you systematically undervalue your inventory. Programmatic buyers using your GA4 data see a smaller, less engaged audience than actually exists.",
     agency:
-      "For agencies, data credibility is client retention. When your reports show different numbers than your clients see in their own systems, trust erodes. Complete data lets you demonstrate true campaign impact — not an estimate based on the fraction of visitors who accepted cookies.",
+      "For agencies, data credibility is client retention. When your reports show different numbers than your clients see in their own systems, trust erodes, and an estimate built on the fraction of visitors who accepted cookies is hard to defend.",
   };
   return contexts[business] ?? contexts.eCommerce;
 }

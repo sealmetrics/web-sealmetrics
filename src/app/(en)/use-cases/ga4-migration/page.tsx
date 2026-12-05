@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     q: "How does the EU consent banner change?",
-    a: "If Sealmetrics replaces the analytics layer entirely, the analytics-specific reason for the banner disappears. The banner may still be required for other tools — Meta pixel, Google Ads remarketing, A/B testing platforms that set cookies. Many teams reduce the banner scope (or remove it on pages without ad pixels) once analytics moves to a cookieless layer. The full legal walk-through lives on the consentless analytics pillar.",
+    a: "Moving analytics to a cookieless layer takes the analytics cookies out of your banner. Whether consent is required for Sealmetrics itself depends on your authority and on what you measure; see /gdpr-analytics. The banner is still required for other tools — Meta pixel, Google Ads remarketing, A/B testing platforms that set cookies.",
   },
   {
     q: "Will my paid agency push back?",
@@ -207,13 +207,13 @@ export default function Ga4MigrationPage() {
                 transfer and the Consent Mode v2 modelling all need
                 defending in writing. GA4&rsquo;s compliance defence is
                 always &ldquo;here are the layers we added on top.&rdquo;
-                Cookieless EU-hosted is the answer for teams that prefer
-                compliance designed into the architecture over compliance by paperwork. See the{" "}
+                Cookieless measurement, with visitor data hosted and processed
+                in the EU, gives the DPO a simpler architecture to document. See the{" "}
                 <Link
                   href="/consentless-analytics"
                   className="text-brand underline decoration-1 underline-offset-2"
                 >
-                  consentless analytics pillar
+                  cookieless analytics and consent pillar
                 </Link>{" "}
                 for the framework.
               </p>
@@ -381,7 +381,7 @@ export default function Ga4MigrationPage() {
             >
               Sealmetrics vs Google Analytics 4
             </Link>
-            . For the architecture of how consent-independent capture is possible, see{" "}
+            . For the architecture of how cookieless capture works, see{" "}
             <Link
               href="/cookieless-analytics"
               className="text-brand underline decoration-1 underline-offset-2"
