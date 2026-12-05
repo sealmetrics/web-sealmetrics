@@ -90,7 +90,7 @@ export default function PrivacyPageEs() {
                 <li className="flex items-start gap-3">
                   <span className="text-text-tertiary shrink-0">&mdash;</span>
                   Datos de analítica mediante nuestro propio script de Sealmetrics
-                  (páginas vistas, duración de la sesión, referente), agrupados
+                  (páginas vistas, eventos, referente), agrupados
                   con un identificador de sesión seudonimizado que rota cada día;
                   no se guarda nada en tu dispositivo
                 </li>

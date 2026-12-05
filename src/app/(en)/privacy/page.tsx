@@ -84,7 +84,7 @@ export default function PrivacyPage() {
               <li className="flex items-start gap-3">
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 Analytics data via our own Sealmetrics script (page views,
-                session duration, referrer), grouped by a pseudonymised session
+                events, referrer), grouped by a pseudonymised session
                 identifier that rotates daily; nothing is stored on your device
               </li>
             </ul>
