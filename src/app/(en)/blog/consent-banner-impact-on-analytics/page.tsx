@@ -82,8 +82,8 @@ export default function ConsentBannerImpactPage() {
             <Link href="/glossary/consent-management-platform" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consent banner</Link>{" "}
             was meant to protect user privacy. The side effect was to make web analytics
             deeply unreliable. The way out is{" "}
-            <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consentless analytics</Link>{" "}
-            — measurement that does not trigger the consent requirement in the first place.
+            <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>{" "}
+            — aggregate measurement that does not rely on cookies or store anything on the device.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -230,9 +230,17 @@ export default function ConsentBannerImpactPage() {
             >
               Cookieless analytics
             </Link>{" "}
-            measures traffic regardless of consent banner status — not
-            because it bypasses consent, but because it does not collect data
-            that requires consent.
+            stores nothing on the device and uses no persistent identifier:
+            the session identifier is re-keyed daily and cannot be rebuilt.
+            Whether consent is required depends on your authority and on what
+            you measure; see the{" "}
+            <Link
+              href="/gdpr-analytics"
+              className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+            >
+              GDPR analytics guide
+            </Link>
+            .
           </p>
 
           <p>
@@ -254,7 +262,7 @@ export default function ConsentBannerImpactPage() {
           </p>
         </div>
 
-        <CommercialModule hook="Every rejected banner is a sale your analytics never saw. Measure the gap on your own site, live, in 30 minutes." />
+        <CommercialModule hook="Every rejected banner is a sale your cookie-based analytics never saw. See how cookieless measurement works on your own site, live, in 30 minutes." />
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">

@@ -69,7 +69,7 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
             <li>Zero-cookie tools split into two categories: lightweight privacy analytics for simple reporting, and Sealmetrics for enterprise revenue attribution.</li>
             <li>GA4 sets 2 first-party cookies (_ga and _ga_XXXX) with a 2-year expiry — each one requires consent under the ePrivacy Directive.</li>
             <li>EU consent rejection rates run between 60% and 70%, meaning any tool that sets cookies measures at most 30-40% of actual traffic.</li>
-            <li>Zero cookies means zero consent dependency means no consent-driven data loss — every cookie above zero is a gate most EU visitors will close.</li>
+            <li>Every cookie above zero is a consent gate most EU visitors will close. Zero cookies removes the cookie from the question, not the question itself: whether consent is required depends on your authority and on what you measure.</li>
           </ul>
         </div>
 
@@ -506,14 +506,25 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
           <p>
             Four tools in our audit set zero cookies: Sealmetrics plus
             privacy-first lightweight tools such as Plausible, Fathom and Simple
-            Analytics. All four can operate without consent banners under{" "}
+            Analytics. None of the four depends on cookies. That takes the
+            cookie out of the consent question, not the question itself: under
+            ePrivacy and the{" "}
             <Link
               href="/glossary/gdpr-analytics-compliance"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
               GDPR
-            </Link>{" "}
-            because they process no personal data through cookies.
+            </Link>
+            , reading information from the device or processing an identifier
+            can also count. Whether consent is required depends on your
+            authority and on what you measure; see{" "}
+            <Link
+              href="/gdpr-analytics"
+              className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+            >
+              GDPR analytics by country
+            </Link>
+            .
           </p>
 
           <p>
@@ -521,15 +532,15 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
             Fathom, and Simple Analytics are privacy-first lightweight
             alternatives — they give you pageviews, referrers, and basic
             metrics. Sealmetrics combines zero cookies with enterprise-grade
-            channel attribution, complete observed data, and{" "}
+            channel attribution and{" "}
             <Link
               href="/glossary/first-party-data-collection"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
               cookieless first-party data collection
-            </Link>{" "}
-            that does not lose visitors to consent rejection. Zero cookies,
-              zero consent dependency, zero consent-driven data loss —
+            </Link>
+            : nothing stored on the device and no persistent identifier, since
+            the session identifier is re-keyed daily and cannot be rebuilt —
             with the depth that marketing teams at enterprise companies actually
             need.
           </p>
@@ -588,21 +599,20 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
 
           <p>
             The number of cookies an analytics tool sets directly determines
-            how much of your traffic you can actually measure. Zero cookies
-            means zero consent dependency means no consent-driven data loss. Every
-            cookie above zero is a gate that 60&ndash;70% of EU visitors
+            how much of your traffic a cookie-based tool can actually measure.
+            Every cookie above zero is a gate that 60&ndash;70% of EU visitors
             will close.
           </p>
 
           <p>
-            Sealmetrics counts visits whether or not the banner is accepted, through{" "}
+            Sealmetrics measures through{" "}
             <Link
               href="/how-it-works"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
               cookieless first-party collection
             </Link>{" "}
-            — no cookies, nothing stored on the device, no consent-driven data loss. Read more about
+            — no cookies, nothing stored on the device, aggregate measurement. Read more about
             how we handle{" "}
             <Link
               href="/security"
@@ -622,7 +632,7 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
         </div>
 
         <CommercialModule
-          hook="Zero cookies means no banner gating your measurement. Run Sealmetrics in parallel and compare the counts against your consent-gated tool."
+          hook="Zero cookies, nothing stored on the device. Run Sealmetrics in parallel and compare the counts against your cookie-based tool."
         />
 
         {/* Related */}
@@ -641,7 +651,7 @@ export default function AnalyticsToolsCookiesCatalogedPage() {
               href="/blog/gdpr-analytics-without-consent"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              GDPR-Compliant Analytics Without Consent Banners
+              GDPR, Analytics and Consent Banners
             </Link>
           </div>
         </div>

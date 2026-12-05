@@ -18,17 +18,17 @@ import { V5Page } from "@/components/v5";
 
 const SLUG = "the-prompt-is-born-clean";
 const URL = `/blog/${SLUG}`;
-const TITLE = "The Prompt Is Born Clean: Why Consentless Analytics Makes Private AI Simple";
+const TITLE = "The Prompt Is Born Clean: Why Cookieless Analytics Makes Private AI Simple";
 const DESCRIPTION =
   "Most AI privacy work is damage limitation on data that was personal to begin with. If your analytics never collected an IP, a cookie or a visitor identifier, there is nothing personal to redact before the model sees it.";
 
 export const metadata: Metadata = {
-  title: "Why Consentless Analytics Makes Private AI Simple",
+  title: "Why Cookieless Analytics Makes Private AI Simple",
   description: "Most AI privacy work is damage limitation on data that was personal to begin with. If analytics never collected an IP or cookie, there is nothing to redact.",
   openGraph: {
     title: "The Prompt Is Born Clean",
     description:
-      "Redaction, DPAs and retention policies are cleanup. Consentless analytics removes the mess upstream: there is no visitor identifier to send to the model.",
+      "Redaction, DPAs and retention policies are cleanup. Cookieless analytics removes the mess upstream: there is no persistent visitor identifier to send to the model.",
     type: "article",
     url: "https://sealmetrics.com/blog/the-prompt-is-born-clean/",
     siteName: "Sealmetrics",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "The Prompt Is Born Clean",
-    description: "Redaction, DPAs and retention policies are cleanup. Consentless analytics removes the mess upstream: there is no visitor identifier to send to the model.",
+    description: "Redaction, DPAs and retention policies are cleanup. Cookieless analytics removes the mess upstream: there is no persistent visitor identifier to send to the model.",
     images: ["https://sealmetrics.com/og/blog/the-prompt-is-born-clean.png"],
   },
   alternates: {
@@ -50,9 +50,9 @@ export const metadata: Metadata = {
 
 const FAQ = [
   {
-    question: "Can AI analytics be GDPR compliant without consent?",
+    question: "Does adding AI to analytics change the consent question?",
     answer:
-      "Yes, if the underlying analytics collects no personal data. Consent under ePrivacy is triggered by storing or accessing information on a device, and GDPR obligations are triggered by processing personal data. Analytics that sets no cookies, stores no IPs, keeps no persistent visitor identifier and is limited to the site's own audience statistics can rely on the audience-measurement exemption and keep no data that identifies anyone, so an AI layer reading those aggregated metrics never sees anyone.",
+      "Not by itself: the answer is set by the underlying analytics. Consent under ePrivacy is triggered by storing or accessing information on a device, and GDPR obligations are triggered by processing personal data. If the analytics sets no cookies, keeps no persistent visitor identifier and reports only aggregates, an AI layer reading those aggregated metrics never sees an individual visitor. Whether the analytics itself needs consent depends on your national authority and on what you measure.",
   },
   {
     question: "What data does an AI analytics assistant actually send to the model?",
@@ -121,7 +121,7 @@ export default function ThePromptIsBornCleanPage() {
               Privacy
             </span>
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-              The Prompt Is Born Clean: Why Consentless Analytics Makes Private AI Simple
+              The Prompt Is Born Clean: Why Cookieless Analytics Makes Private AI Simple
             </h1>
             <PostByline
               {...dates}
@@ -189,9 +189,8 @@ export default function ThePromptIsBornCleanPage() {
               Privacy starts before the AI
             </h2>
             <p>
-              Sealmetrics is consentless analytics. That is not a claim about
-              cookie banners being optional; it is a statement about what the
-              tracker records. It never stores IP addresses, never sets
+              Sealmetrics is cookieless analytics, and what matters here is what
+              the tracker records. It never stores IP addresses, never sets
               cookies and never assigns a persistent visitor identifier. The
               only identifier is an ephemeral session one, pseudonymised on the
               server with a salt that rotates daily, so it cannot be linked

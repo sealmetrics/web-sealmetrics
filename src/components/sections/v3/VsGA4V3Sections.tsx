@@ -11,7 +11,7 @@ export function VsGA4HeroV3({ locale = "en" as Locale }) {
         eyebrow: "vs Google Analytics 4",
         h1Pre: "GA4 te enseña el ",
         h1Em: "40%",
-        h1Post: " de tu tráfico. Sealmetrics no depende del consentimiento.",
+        h1Post: " de tu tráfico. Sealmetrics no usa cookies.",
         lede: "GA4 funciona bien para lo que Google necesita. No para el CMO que defiende un presupuesto de 2M€. Esta es la comparación honesta — y por qué la mayoría de equipos eCommerce corren los dos en paralelo.",
         ctaA: "Empieza gratis",
         ctaB: "Reserva una demo",
@@ -21,7 +21,7 @@ export function VsGA4HeroV3({ locale = "en" as Locale }) {
         eyebrow: "vs Google Analytics 4",
         h1Pre: "GA4 shows you ",
         h1Em: "40%",
-        h1Post: " of your traffic. Sealmetrics doesn't depend on consent.",
+        h1Post: " of your traffic. Sealmetrics is cookieless.",
         lede: "GA4 works fine for what Google needs. Not for the CMO defending a €2M budget. This is the honest comparison — and why most eCommerce teams end up running both in parallel.",
         ctaA: "Start free",
         ctaB: "Book a demo",
@@ -142,13 +142,13 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
           {
             scenario: "Tráfico orgánico",
             ga: "Muestreado y filtrado por cookie. Las sesiones donde se rechazó el consent desaparecen del canal orgánico.",
-            seal: "Observado server-side, independiente del consent.",
+            seal: "Observado server-side, sin cookies.",
             con: "Los canales orgánicos suelen ser 2–4× mayores que lo que reporta GA4. La inversión SEO que estás a punto de recortar puede ser tu mejor canal.",
           },
           {
             scenario: "Conversiones de campañas Meta",
             ga: "Parcial. Dependiente del píxel. Deduplicado contra estimaciones modeladas de Consent Mode v2.",
-            seal: "Conversiones server-side, independientes del rechazo de consent o el bloqueo del píxel.",
+            seal: "Conversiones server-side, sin cookies y desde un subdominio first-party.",
             con: "El ROAS real suele ser bastante mayor de lo que sugiere GA4. La campaña que estabas a punto de matar puede llevar tiempo funcionando.",
           },
           {
@@ -166,8 +166,8 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
           {
             scenario: "Atribución de reservas (hoteles y travel)",
             ga: "Dependiente de cookie y consent. Una parte de las reservas reales del CRM simplemente no aparece en los reports de marketing.",
-            seal: "Conversiones de reserva contadas server-side a nivel de canal de aterrizaje — independientes del estado de consent.",
-            con: "20–25% de las reservas reales del CRM dejan de ser invisibles. Agencias y equipos internos cuadran sobre el mismo número de reservas.",
+            seal: "Conversiones de reserva contadas server-side a nivel de canal de aterrizaje, sin cookies.",
+            con: "Las reservas del informe se pueden contrastar con el CRM. Agencias y equipos internos cuadran sobre el mismo número de reservas.",
           },
         ],
       }
@@ -183,13 +183,13 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
           {
             scenario: "Organic search traffic",
             ga: "Sampled and cookie-filtered. Sessions where consent was rejected are missing from the organic channel entirely.",
-            seal: "Observed server-side, consent-independent.",
+            seal: "Observed server-side, without cookies.",
             con: "Organic channels are typically 2–4× bigger than GA4 reports. The SEO investment you're about to cut may be your best-performing channel.",
           },
           {
             scenario: "Meta campaign conversions",
             ga: "Partial. Pixel-dependent. De-duplicated against modelled Consent Mode v2 estimations.",
-            seal: "Server-side conversions, independent of consent rejection or pixel-blocking.",
+            seal: "Server-side conversions, cookieless and from a first-party subdomain.",
             con: "True ROAS is often meaningfully higher than GA4 suggests. The campaign you were about to kill may have been working the whole time.",
           },
           {
@@ -207,8 +207,8 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
           {
             scenario: "Booking attribution (hotels & travel)",
             ga: "Cookie-dependent, consent-gated. A share of real CRM bookings simply doesn't appear in marketing reports.",
-            seal: "Booking conversions counted server-side at landing-channel level — independent of consent state.",
-            con: "20–25% of real CRM bookings stop being invisible. Agencies and internal teams align on the same booking number.",
+            seal: "Booking conversions counted server-side at landing-channel level, without cookies.",
+            con: "Bookings in the report can be checked against the CRM. Agencies and internal teams align on the same booking number.",
           },
         ],
       };
@@ -283,9 +283,8 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       category: "Data capture",
       block: "technical",
       rows: [
-        { feature: "Consent required", ga4: "Yes · 40–60% of traffic doesn't accept (our client experience)", seal: "No · no consent loss" },
         { feature: "Ad blocker affected", ga4: "Yes · ~25% blocked", seal: "Far less · first-party subdomain" },
-        { feature: "Cookies on visitor device", ga4: "Required", seal: "None" },
+        { feature: "Cookies on visitor device", ga4: "Required · 40–60% of traffic doesn't accept (our client experience)", seal: "None" },
         { feature: "Sampling at scale", ga4: "Yes · above threshold", seal: "Never · full resolution" },
       ],
     },
@@ -302,9 +301,9 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       category: "Attribution",
       block: "reporting",
       rows: [
-        { feature: "Channel attribution", ga4: "Cookie-dependent", seal: "Session-level, consent-free" },
+        { feature: "Channel attribution", ga4: "Cookie-dependent", seal: "Session-level, cookieless" },
         { feature: "Direct/(none) bucket", ga4: "14% with no usable origin (Incapto)", seal: "0.3% (Incapto, same days)" },
-        { feature: "Last-click", ga4: "Limited", seal: "Default · on complete data" },
+        { feature: "Last-click", ga4: "Limited", seal: "Default · on observed events" },
       ],
     },
     {
@@ -324,7 +323,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
         { feature: "Meta / TikTok Ads", ga4: "Via external sync", seal: "Native + BigQuery" },
         { feature: "BigQuery export", ga4: "Yes · daily export cap on the free tier", seal: "Yes · daily and hourly aggregates, one row per conversion" },
         { feature: "MCP / AI agents", ga4: "Official server · experimental, read-only", seal: "Native · managed · read-only" },
-        { feature: "What the agent can read", ga4: "Post-consent subset, modelled where consent is missing", seal: "Every recorded event, no consent gap" },
+        { feature: "What the agent can read", ga4: "Post-consent subset, modelled where consent is missing", seal: "Recorded events, aggregated and unsampled" },
       ],
     },
     {
@@ -351,7 +350,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
         { feature: "Standard reports", ga4: "Reports + Explorations · 24–48 h processing lag", seal: "Decision-ready defaults · no sampling" },
         { feature: "Custom analysis", ga4: "Explorations · sampled at scale", seal: "Segments + property breakdowns · unsampled" },
         { feature: "Data thresholding", ga4: "Rows hidden by privacy thresholds", seal: "None · aggregate by design" },
-        { feature: "Audiences & remarketing", ga4: "Yes · its real strength", seal: "Not a remarketing tool — no personal identifiers by design" },
+        { feature: "Audiences & remarketing", ga4: "Yes · its real strength", seal: "Not a remarketing tool — no persistent identifier by design" },
       ],
     },
   ];
@@ -361,9 +360,8 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       category: "Captura de datos",
       block: "technical",
       rows: [
-        { feature: "Consentimiento requerido", ga4: "Sí · el 40–60% del tráfico no acepta (nuestra experiencia con clientes)", seal: "No · sin pérdida por consent" },
         { feature: "Afectado por ad blockers", ga4: "Sí · ~25% bloqueado", seal: "Mucho menos · subdominio first-party" },
-        { feature: "Cookies en el dispositivo", ga4: "Obligatorias", seal: "Ninguna" },
+        { feature: "Cookies en el dispositivo", ga4: "Obligatorias · el 40–60% del tráfico no las acepta (nuestra experiencia con clientes)", seal: "Ninguna" },
         { feature: "Muestreo a escala", ga4: "Sí · sobre cierto umbral", seal: "Nunca · resolución completa" },
       ],
     },
@@ -380,9 +378,9 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       category: "Atribución",
       block: "reporting",
       rows: [
-        { feature: "Atribución de canal", ga4: "Depende de cookies", seal: "A nivel sesión, sin consentimiento" },
+        { feature: "Atribución de canal", ga4: "Depende de cookies", seal: "A nivel sesión, sin cookies" },
         { feature: "Bucket directo/(none)", ga4: "14% sin origen útil (Incapto)", seal: "0,3% (Incapto, mismos días)" },
-        { feature: "Last-click", ga4: "Limitado", seal: "Por defecto · sobre datos completos" },
+        { feature: "Last-click", ga4: "Limitado", seal: "Por defecto · sobre eventos observados" },
       ],
     },
     {
@@ -402,7 +400,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
         { feature: "Meta / TikTok Ads", ga4: "Vía sync externo", seal: "Nativo + BigQuery" },
         { feature: "Export BigQuery", ga4: "Sí · tope diario de export en el tier gratuito", seal: "Sí · agregados diarios y horarios, una fila por conversión" },
         { feature: "MCP / agentes IA", ga4: "Servidor oficial · experimental, solo lectura", seal: "Nativo · gestionado · solo lectura" },
-        { feature: "Qué puede leer el agente", ga4: "Subconjunto post-consentimiento, modelado donde falta consentimiento", seal: "Todos los eventos registrados, sin hueco de consent" },
+        { feature: "Qué puede leer el agente", ga4: "Subconjunto post-consentimiento, modelado donde falta consentimiento", seal: "Eventos registrados, agregados y sin muestreo" },
       ],
     },
     {
@@ -429,7 +427,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
         { feature: "Informes estándar", ga4: "Reports + Explorations · 24–48 h de retraso de procesado", seal: "Listos por defecto · sin muestreo" },
         { feature: "Análisis custom", ga4: "Explorations · muestreado a escala", seal: "Segmentos + breakdowns por propiedad · sin muestreo" },
         { feature: "Thresholding de datos", ga4: "Filas ocultas por umbrales de privacidad", seal: "Ninguno · agregado por diseño" },
-        { feature: "Audiencias y remarketing", ga4: "Sí · su verdadera fortaleza", seal: "No es una herramienta de remarketing — sin identificadores personales por diseño" },
+        { feature: "Audiencias y remarketing", ga4: "Sí · su verdadera fortaleza", seal: "No es una herramienta de remarketing — sin identificador persistente por diseño" },
       ],
     },
   ];
@@ -547,8 +545,8 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
             {locale === "es" ? 'No es "GA4 está roto".' : 'Not "GA4 is broken".'}
           </b>{" "}
           {locale === "es"
-            ? "GA4 funciona para el ecosistema Google Ads. Para defender un presupuesto de marketing con datos completos, se quedan cortos. Corre ambos 30 días y "
-            : "GA4 works well for the Google Ads ecosystem. For defending a marketing budget on complete data, it falls short. Run both for 30 days and "}
+            ? "GA4 funciona para el ecosistema Google Ads. Para defender un presupuesto de marketing con datos observados, se queda corto. Corre ambos 30 días y "
+            : "GA4 works well for the Google Ads ecosystem. For defending a marketing budget on observed data, it falls short. Run both for 30 days and "}
           <em className="italic-accent">
             {locale === "es" ? "decide tú." : "you decide."}
           </em>

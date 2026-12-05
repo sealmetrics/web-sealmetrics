@@ -69,7 +69,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             <li>Analytics data loss compounds through 4 layers: consent rejection, ad blockers, browser restrictions (ITP/ETP) and data sampling. How much each removes depends on the store and the channel. At Incapto, measured over 48 days on Shopify, GA4 did not record 29% of visits.</li>
             <li>Data loss is not inaccuracy — an inaccurate tool misattributes a visit, but a tool with data loss has no record the visit happened at all.</li>
             <li>Revenue attribution built on partial data systematically over-credits channels correlated with cookie acceptance and under-credits channels used by privacy-conscious visitors.</li>
-            <li>First-party cookieless collection addresses the main causes of data loss together: no consent dependency, far less ad-blocker exposure, no third-party cookie restrictions, no sampling.</li>
+            <li>First-party cookieless collection does not rely on cookies, so it addresses the cookie-related causes of data loss together: nothing stored on the device, far less ad-blocker exposure, no third-party cookie restrictions, no sampling.</li>
           </ul>
         </div>
 
@@ -344,16 +344,17 @@ export default function WhatIsDataLossInAnalyticsPage() {
             The only way to eliminate the gap is to remove the dependency on
             cookies entirely. First-party cookieless collection &mdash; where
             analytics data flows through your own infrastructure without
-            cookies, without PII, and without third-party scripts &mdash;
-            addresses the main causes of data loss together:
+            cookies, without persistent identifiers, and without third-party
+            scripts &mdash; addresses the cookie-related causes of data loss
+            together:
           </p>
 
           <ul className="space-y-2 pl-0 list-none">
             {[
-              "No consent dependency \u2014 no cookies or PII means no consent requirement",
+              "No cookies \u2014 nothing stored on the device and no persistent identifier",
               "Far less ad-blocker exposure \u2014 first-party requests avoid third-party block lists",
               "No browser restrictions \u2014 no cookies to expire or partition",
-              "No sampling \u2014 100% of collected data is processed",
+              "No sampling \u2014 collected data is processed in full",
             ].map((item) => (
               <li
                 key={item}
@@ -367,13 +368,13 @@ export default function WhatIsDataLossInAnalyticsPage() {
 
           <p>
             The result is not a marginal improvement. It is the difference
-            between making decisions on the fraction of traffic that consented and making decisions
-            on data without consent gaps.{" "}
+            between making decisions on a cookie-dependent fraction of traffic
+            and making decisions on cookieless, aggregate measurement.{" "}
             <Link
               href="/how-it-works"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
-              See how Sealmetrics removes consent-driven data loss
+              See how Sealmetrics measures without cookies
             </Link>{" "}
             or{" "}
             <Link

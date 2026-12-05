@@ -209,8 +209,17 @@ export default function ConsentBannerImpactPageEs() {
             >
               analítica cookieless
             </Link>{" "}
-            mide el tráfico sin depender del estado del banner — no
-            porque salte el consentimiento, sino porque no recoge datos que lo requieran.
+            no guarda nada en el dispositivo ni usa un identificador persistente:
+            el identificador de sesión cambia de clave cada día y no se puede
+            reconstruir, y los informes son agregados. Si hace falta consentimiento
+            depende de tu autoridad y de lo que midas; lo explicamos país por país en{" "}
+            <Link
+              href="/es/gdpr-analytics"
+              className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+            >
+              analítica y RGPD
+            </Link>
+            .
           </p>
 
           <p>
@@ -234,7 +243,7 @@ export default function ConsentBannerImpactPageEs() {
 
         <CommercialModule
           locale="es"
-          hook="¿Cuánto tráfico te está borrando el banner — el 40%, el 60%? Ve en una demo cómo quedarían tus informes sin perder visitas por el rechazo del consentimiento."
+          hook="¿Cuánto tráfico te está borrando el banner — el 40%, el 60%? Ve en una demo cómo es una medición agregada, sin cookies y sin guardar nada en el dispositivo."
         />
 
         <div className="mt-16 pt-10 border-t border-warm-100">

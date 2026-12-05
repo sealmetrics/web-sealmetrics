@@ -59,7 +59,7 @@ The weight figures are the part of this report easiest to verify independently, 
 
 ### How consent is treated
 
-Every GA4 measurement and model in this report represents its technical chain *once the tag fires* — that is, GA4's **best case** (a visitor who has already granted consent). The cost of the consent banner is quantified separately, as volume loss, in the traffic impact section. Sealmetrics trackers have no such wait: they are consentless measurement by design (nothing stored on the device; an ephemeral identifier that rotates daily).
+Every GA4 measurement and model in this report represents its technical chain *once the tag fires* — that is, GA4's **best case** (a visitor who has already granted consent). The cost of the consent banner is quantified separately, as volume loss, in the traffic impact section. Sealmetrics trackers store nothing on the device and use an ephemeral session identifier re-keyed daily; whether consent is required for them depends on your authority and on what you measure — see [GDPR analytics](/gdpr-analytics/).
 
 ## Script weight
 
@@ -255,7 +255,7 @@ GA4 also uses beacon-style transport — its problem is not the transport but th
 | Comparison | Traffic difference | Where it comes from |
 |---|---|---|
 | Current vs legacy v1 | **+25–30% on average** | Observed on dual-tagged accounts (both trackers in parallel on the same site). Gain concentrated in mobile traffic, slow connections, and visitors far from Dublin: earlier fire, race-free chain, `sendBeacon`, HTTP/2, and HTTP/2. |
-| Current vs GA4 (EU markets) | **Specific to each site** | Three GA4 losses the Sealmetrics tracker does not have: consent banner rejection/ignoring, blocking of Google domains by browsers and filter lists (partially overlapping), and abandonment before gtag fires. How large they are depends on the site — measure it side by side; in the [Incapto case](https://sealmetrics.com/case-studies/incapto/) (one store, not a benchmark), GA4 did not record 29% of real visits. |
+| Current vs GA4 (EU markets) | **Specific to each site** | GA4 loses visitors who reject or ignore the consent banner, and two more the Sealmetrics tracker does not share: blocking of Google domains by browsers and filter lists (partially overlapping), and abandonment before gtag fires. How large these losses are depends on the site — measure it side by side; in the [Incapto case](https://sealmetrics.com/case-studies/incapto/) (one store, not a benchmark), GA4 did not record 29% of real visits. |
 
 ### Session window change ("Rejoined Traffic"): 6 h → 2 h
 
@@ -267,7 +267,6 @@ This effect is **more granular measurement, not newly captured traffic**: it add
 
 ## Deployment recommendations
 
-- **Do not gate Sealmetrics tags behind consent in GTM.** A frequent misconfiguration: if Sealmetrics tags sit behind the CMP's consent state, you give up their main advantage — Sealmetrics is designed to measure without consent (no cookies, no persistent identifiers; our self-assessment). Fire them on *Consent Initialization* or with no consent condition.
 - **Install the snippet directly in the `<head>`, outside GTM.** Loaded through GTM, the tracker inherits the container's latency (typically 100–250 KB): if GTM is slow, blocked, or the visitor leaves before it loads, the tracker cannot measure either. With the snippet directly in the `<head>` you capture the full advantage shown above.
 - **Compare v1 and the current tracker with homogeneous metrics.** When evaluating a dual-tag, compare pageviews with pageviews and entrances with entrances — and account for the different session windows (Rejoined at 6 h in v1 vs 2 h in the current tracker, see above): mixing metrics or ignoring the window inflates or hides differences.
 - **Keep the dual-tag for a validation period.** Running both trackers in parallel lets you quantify the capture difference with your own data, segmented by device and geography, before retiring v1.
@@ -276,9 +275,9 @@ This effect is **more granular measurement, not newly captured traffic**: it add
 
 - Latencies were measured from a single location (fiber, Spain) in July 2026; the four network scenarios are **models**, not field measurements, and should be cited as such.
 - The GA4 timings above are its **best case**: they exclude the consent wait, which for new EU visitors adds seconds or prevents measurement entirely.
-- The +25–30% vs v1 is an average across dual-tagged accounts; each site will have its own figure depending on its device, network, and geography mix. The gap vs GA4 depends critically on each site's CMP acceptance rate.
+- The +25–30% vs v1 is an average across dual-tagged accounts; each site will have its own figure depending on its device, network, and geography mix. The gap vs GA4 is specific to each site.
 - Part of the entrance increase vs v1 is definitional, not capture: the Rejoined session window changed from 6 h (v1) to 2 h (current tracker).
-- [EasyPrivacy](https://easylist.to/) includes the rule `||sealmetrics.com^$third-party`: visitors with uBlock/AdGuard block both Sealmetrics tracker versions equally. The advantage over GA4 lies in consent and timing, not in ad blockers.
+- [EasyPrivacy](https://easylist.to/) includes the rule `||sealmetrics.com^$third-party`: visitors with uBlock/AdGuard block both Sealmetrics tracker versions equally. The advantage over GA4 lies in weight and timing, not in ad blockers.
 - Matomo and Piwik PRO were measured on **each vendor's own public demo instance**, the most neutral source available for products that are otherwise self-hosted or account-provisioned. The file a given install serves can differ — Matomo in particular bundles installed plugins' tracker code into `matomo.js`.
 - There is **no field run, no dual-tag data and no latency measurement for Matomo or Piwik PRO**. Their script weights are measured; nothing else about them in this report is claimed.
 - To preserve the anonymity of the reference site, GA4 figures and latencies are rounded and lightly adjusted (see methodology); Sealmetrics tracker weights are exact.
@@ -287,7 +286,7 @@ This effect is **more granular measurement, not newly captured traffic**: it add
 
 - Measured 3 December 2026, uncompressed: Sealmetrics `t.js` is 2.2 KB — ~6× lighter than the legacy v1 tracker (measured August 2026), ~32× lighter than Piwik PRO, ~103× lighter than Matomo and ~202× lighter than GA4's gtag.js.
 - Dual-tagged sites measure 25–30% more traffic with the current tracker than with v1; the gap vs GA4 in EU markets is specific to each site, and no timing or capture claim is made for Matomo or Piwik PRO.
-- The current tracker fires from a single small script via `sendBeacon`, so the hit survives page close; install it directly in the `<head>` and never gate it behind consent in GTM.
+- The current tracker fires from a single small script via `sendBeacon`, so the hit survives page close; install it directly in the `<head>`.
 
 :::
 

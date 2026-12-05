@@ -128,8 +128,8 @@ export const mediaEn: ProblemLandingContent = {
   answer: (
     <p>
       Analytics for media and publishers has to show which sections, channels and
-      articles bring readers, newsletter sign-ups and subscriptions, on a count
-      that is not decided by the consent banner or by a blocklist. Publisher
+      articles bring readers, newsletter sign-ups and subscriptions, and what its
+      count leaves out. Publisher
       analytics loses readers twice: tools that wait for consent do not record
       visitors who reject the banner, and ad blockers stop scripts loaded from
       known third-party tracking domains. Sealmetrics counts pageviews without
@@ -151,7 +151,7 @@ export const mediaEn: ProblemLandingContent = {
     headers: ["The weekly question", "Where it is answered today", "What goes wrong", "What changes when it is measured"],
     rows: [
       ["How much was each section read?", "GA4 pages and screens report", "Readers who reject the banner or block the analytics script are missing", "Pageviews by content group, counted without cookies from your own subdomain"],
-      ["Which channels bring readers?", "GA4 acquisition reports", "The loss differs by channel; traffic with no usable source lands in Direct or Unassigned", "Entrances by source, medium and referrer, without consent loss"],
+      ["Which channels bring readers?", "GA4 acquisition reports", "The loss differs by channel; traffic with no usable source lands in Direct or Unassigned", "Entrances by source, medium and referrer, counted without cookies"],
       ["Does the newsletter bring readers to the site?", "Email platform click report", "It counts clicks in the email, not the visits that reach the site", "Visits and sign-ups from UTM-tagged newsletter links, credited to that session"],
       ["Which articles start the visits that sign up?", "Newsletter tool and GA4 conversions", "A sign-up from a visit that was not recorded has no page and no channel", "Newsletter sign-ups by landing page, content group and campaign"],
       ["What happens at the paywall?", "Subscription platform", "Knows the subscriber, not the channel of the visit", "Paywall views as microconversions and subscriptions as conversions, by source and campaign"],
@@ -228,7 +228,7 @@ export const mediaEn: ProblemLandingContent = {
     title: <>One reader count,<br /><em>four desks.</em></>,
     body: "Each team keeps its tools. What changes is the count its weekly editorial and commercial decisions are built on.",
     items: [
-      { role: "Audience development", need: "Know which channels bring readers to each section.", how: "Entrances and pageviews by source, medium and content group, counted without consent loss.", link: { label: "UTM parameters", href: "/glossary/utm-parameters/" } },
+      { role: "Audience development", need: "Know which channels bring readers to each section.", how: "Entrances and pageviews by source, medium and content group, counted without cookies.", link: { label: "UTM parameters", href: "/glossary/utm-parameters/" } },
       { role: "Newsletter and CRM", need: "See which articles and campaigns grow the list.", how: "Newsletter sign-ups as conversions, by landing page and by the UTMs of the email or social link.", link: { label: "Conversion tracking", href: "/use-cases/conversion-tracking/" } },
       { role: "Subscriptions", need: "Understand where paywall views turn into subscriptions.", how: "Paywall views as microconversions and subscriptions with their price as conversions, by source and campaign. Subscriber history stays in the subscription platform.", link: { label: "Revenue attribution", href: "/use-cases/revenue-attribution/" } },
       { role: "Data and BI", need: "Build section and channel dashboards on a count the newsroom accepts.", how: "The BigQuery connector, included on every plan, writes daily traffic, pages, landing pages, conversions and microconversions to your own project.", link: { label: "BigQuery connector", href: "/integrations/bigquery/" } },
@@ -326,9 +326,8 @@ export const mediaEs: ProblemLandingContent = {
   answer: (
     <p>
       La analítica para medios y editores tiene que decir qué secciones, canales y
-      artículos traen lectores, altas en la newsletter y suscripciones, con una
-      cifra que no decidan el banner de consentimiento ni una lista de bloqueo.
-      La analítica de un medio pierde lectores dos veces: las herramientas que
+      artículos traen lectores, altas en la newsletter y suscripciones, y qué deja
+      fuera su cifra. La analítica de un medio pierde lectores dos veces: las herramientas que
       esperan al consentimiento no registran a quien rechaza el banner, y los
       bloqueadores detienen los scripts que cargan desde dominios de tracking de
       terceros conocidos. Sealmetrics cuenta páginas vistas sin cookies. Servido
@@ -349,7 +348,7 @@ export const mediaEs: ProblemLandingContent = {
     headers: ["La pregunta de cada semana", "Dónde se responde hoy", "Qué falla", "Qué cambia al medirlo"],
     rows: [
       ["¿Cuánto se leyó cada sección?", "Informe de páginas y pantallas de GA4", "Faltan los lectores que rechazan el banner o bloquean el script de analítica", "Páginas vistas por grupo de contenido, contadas sin cookies desde tu subdominio"],
-      ["¿Qué canales traen lectores?", "Informes de adquisición de GA4", "La pérdida cambia según el canal; el tráfico sin origen utilizable acaba en Direct o Unassigned", "Entradas por source, medium y referrer, sin pérdida por consentimiento"],
+      ["¿Qué canales traen lectores?", "Informes de adquisición de GA4", "La pérdida cambia según el canal; el tráfico sin origen utilizable acaba en Direct o Unassigned", "Entradas por source, medium y referrer, contadas sin cookies"],
       ["¿La newsletter trae lectores a la web?", "Informe de clics de la plataforma de email", "Cuenta clics en el correo, no las visitas que llegan a la web", "Visitas y altas desde enlaces de newsletter con UTM, atribuidas a esa sesión"],
       ["¿Qué artículos abren las visitas que se dan de alta?", "Herramienta de newsletter y conversiones de GA4", "Un alta desde una visita que no se registró no tiene página ni canal", "Altas en la newsletter por página de llegada, grupo de contenido y campaña"],
       ["¿Qué pasa en el muro de pago?", "Plataforma de suscripciones", "Conoce al suscriptor, no el canal de la visita", "Vistas del muro como microconversiones y suscripciones como conversiones, por source y campaign"],
@@ -429,7 +428,7 @@ export const mediaEs: ProblemLandingContent = {
     title: <>Una cifra de lectores,<br /><em>cuatro mesas.</em></>,
     body: "Cada equipo conserva sus herramientas. Lo que cambia es la cifra sobre la que toma sus decisiones editoriales y comerciales de cada semana.",
     items: [
-      { role: "Desarrollo de audiencia", need: "Saber qué canales traen lectores a cada sección.", how: "Entradas y páginas vistas por source, medium y grupo de contenido, contadas sin pérdida por consentimiento.", link: { label: "Pérdida de datos en analítica", href: "/es/glossary/data-loss-in-analytics/" } },
+      { role: "Desarrollo de audiencia", need: "Saber qué canales traen lectores a cada sección.", how: "Entradas y páginas vistas por source, medium y grupo de contenido, contadas sin cookies.", link: { label: "Pérdida de datos en analítica", href: "/es/glossary/data-loss-in-analytics/" } },
       { role: "Newsletter y CRM", need: "Ver qué artículos y campañas hacen crecer la lista.", how: "Altas en la newsletter como conversiones, por página de llegada y por las UTM del enlace de email o de redes.", link: { label: "Seguimiento de eventos", href: "/es/glossary/event-tracking/" } },
       { role: "Suscripciones", need: "Entender dónde las vistas del muro de pago se convierten en suscripciones.", how: "Vistas del muro como microconversiones y suscripciones con su precio como conversiones, por source y campaign. El historial del suscriptor sigue en la plataforma de suscripciones.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
       { role: "Datos y BI", need: "Construir paneles de secciones y canales sobre una cifra que la redacción acepte.", how: "El conector de BigQuery, incluido en todos los planes, escribe en tu propio proyecto el tráfico diario, las páginas, las páginas de llegada, las conversiones y las microconversiones.", link: { label: "Conector de BigQuery", href: "/es/integrations/bigquery/" } },
