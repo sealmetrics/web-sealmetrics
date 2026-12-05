@@ -10,11 +10,11 @@ import { ogImage } from "@/lib/seo/og";
 export const metadata: Metadata = {
   title: "Product — Sealmetrics · Complete analytics, no compromises",
   description:
-    "Consentless tracking, last-click revenue attribution, SuperAPI, BigQuery export and a read-only MCP server — on observed data. No sampling, no modelling.",
+    "Cookieless tracking, last-click revenue attribution, SuperAPI, BigQuery export and a read-only MCP server — on observed data. No sampling, no modelling.",
   openGraph: {
     title: "Product — Sealmetrics · Complete analytics, no compromises",
     description:
-      "A full analytics stack for eCommerce teams. Consentless, observed server-side, EU-hosted. SuperAPI, BigQuery and read-only MCP.",
+      "A full analytics stack for eCommerce teams. Cookieless, observed server-side, EU-hosted. SuperAPI, BigQuery and read-only MCP.",
     type: "website",
     images: [ogImage("/product/")],
     url: "https://sealmetrics.com/product/",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Product — Sealmetrics · Complete analytics, no compromises",
-    description: "A full analytics stack for eCommerce teams. Consentless, observed server-side, EU-hosted. SuperAPI, BigQuery and read-only MCP.",
+    description: "A full analytics stack for eCommerce teams. Cookieless, observed server-side, EU-hosted. SuperAPI, BigQuery and read-only MCP.",
     images: [ogImage("/product/")],
   },
   alternates: {

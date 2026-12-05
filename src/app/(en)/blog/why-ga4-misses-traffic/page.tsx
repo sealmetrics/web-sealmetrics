@@ -60,7 +60,7 @@ export default function WhyGA4MissesTrafficPage() {
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
             {TITLE}
           </h1>
-          <QuickAnswer>{`GA4 doesn't see part of your traffic: visitors who reject the consent banner, visitors whose ad blocker stops the tag, and visitors whose browser cuts the cookie short. How much depends on the store and the channel, so it has to be measured on each site. In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview, which is the page that carries the traffic source. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 missed 29% of visits and 45% of pageviews, and the gap was uneven by channel. Sealmetrics measures without cookies and without processing personal data, so it meets the CNIL and AEPD criteria for consent-exempt audience measurement (self-assessed) and does not lose visits to consent rejection. It attributes revenue on last click, back to the campaign and keyword that earned it.`}</QuickAnswer>
+          <QuickAnswer>{`GA4 doesn't see part of your traffic: visitors who reject the consent banner, visitors whose ad blocker stops the tag, and visitors whose browser cuts the cookie short. How much depends on the store and the channel, so it has to be measured on each site. In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview, which is the page that carries the traffic source. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 missed 29% of visits and 45% of pageviews, and the gap was uneven by channel. Sealmetrics measures without cookies and with nothing stored on the device; its session identifier is pseudonymised, not anonymous, and re-keyed daily. Whether consent is required depends on your authority and on what you measure. It attributes revenue on last click, back to the campaign and keyword that earned it.`}</QuickAnswer>
           <PostByline
               {...dates}
               readTime="7 min read"
@@ -319,13 +319,13 @@ export default function WhyGA4MissesTrafficPage() {
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
-            What complete data looks like
+            What cookieless measurement looks like
           </h2>
 
           <p>
             The alternative is analytics that does not depend on cookies,
-            does not load client-side scripts that can be blocked, and does
-            not require consent for basic measurement.
+            does not load client-side scripts that can be blocked, and keeps
+            no persistent identifier.
           </p>
 
           <p>
@@ -337,10 +337,9 @@ export default function WhyGA4MissesTrafficPage() {
             can be served from a subdomain of your own domain, collects
             events. No cookies are set and nothing is stored on the visitor&apos;s
             device; the session identifier rotates daily and serves only the
-            site&apos;s own audience statistics, so measurement can rely on the
-            audience-measurement exemption and no visits are lost to consent
-            rejection.
-            How complete the rest of the coverage is depends on the
+            site&apos;s own audience statistics, and reports are always
+            aggregated.
+            How complete the coverage is depends on the
             implementation, which is why the Incapto figures are reconciled
             against the store&rsquo;s real orders rather than asserted.
           </p>

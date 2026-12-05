@@ -10,11 +10,11 @@ import { ogImage } from "@/lib/seo/og";
 export const metadata: Metadata = {
   title: "Producto — Sealmetrics · Analítica completa",
   description:
-    "Tracking sin consentimiento, atribución last-click, SuperAPI, export a BigQuery y servidor MCP de solo lectura sobre datos observados. Sin muestreo.",
+    "Tracking sin cookies, atribución last-click, SuperAPI, export a BigQuery y servidor MCP de solo lectura sobre datos observados. Sin muestreo.",
   openGraph: {
     title: "Producto — Sealmetrics · Analítica completa",
     description:
-      "Stack analítico completo para equipos eCommerce. Sin consentimiento, observado en servidor, alojado en UE. SuperAPI, BigQuery y MCP de solo lectura.",
+      "Stack analítico completo para equipos eCommerce. Sin cookies, observado en servidor, alojado en UE. SuperAPI, BigQuery y MCP de solo lectura.",
     type: "website",
     images: [ogImage("/es/product/")],
     locale: "es_ES",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Producto — Sealmetrics · Analítica completa",
-    description: "Stack analítico completo para equipos eCommerce. Sin consentimiento, observado en servidor, alojado en UE. SuperAPI, BigQuery y MCP de solo lectura.",
+    description: "Stack analítico completo para equipos eCommerce. Sin cookies, observado en servidor, alojado en UE. SuperAPI, BigQuery y MCP de solo lectura.",
     images: [ogImage("/es/product/")],
   },
   alternates: {

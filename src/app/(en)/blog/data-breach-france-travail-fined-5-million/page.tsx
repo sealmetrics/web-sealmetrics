@@ -107,7 +107,7 @@ export default function Page() {
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
             <p>
-              Sealmetrics is a <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless, consentless web analytics platform</Link> for eCommerce that measures traffic without depending on consent, providing a privacy-first alternative to traditional tracking methods that often trigger complex compliance requirements. By avoiding the collection of <Link href="/glossary/#personal-identifiers" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">personal identifiers</Link>, it helps businesses mitigate the risks associated with data breaches and the evolving regulatory landscape of the GDPR and the EU Digital Omnibus.
+              Sealmetrics is a <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless web analytics platform</Link> for eCommerce that measures traffic in aggregate, with nothing stored on the device, providing a privacy-first alternative to traditional tracking methods that often trigger complex compliance requirements. By avoiding <Link href="/glossary/#personal-identifiers" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">persistent identifiers</Link>, it helps businesses mitigate the risks associated with data breaches and the evolving regulatory landscape of the GDPR and the EU Digital Omnibus.
             </p>
 
             {/* ── Quick answer ── */}
@@ -133,7 +133,7 @@ export default function Page() {
               For eCommerce businesses, the takeaway is simple: reduce your data surface area. You can assess your potential exposure using our <Link href="/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data loss calculator</Link>. Most companies collect and store far more data than they actually need for measurement, creating a massive target for attackers. If your measurement stack relies on heavy cookie-based tracking, complex identity stitching, and massive IP databases, you are building a liability rather than an asset.
             </p>
             <p>
-              Sealmetrics is a cookieless, consentless web analytics platform for eCommerce that measures traffic without depending on consent. By design, we eliminate the most common vectors for privacy-related incidents. We don't store IP addresses, we don't use cookies, and we don't create the "data delta" that regulators target during an audit. Privacy-by-design, not privacy-by-policy, means your measurement strategy actually helps minimize your risk rather than compounding it.
+              Sealmetrics is a cookieless web analytics platform for eCommerce that measures traffic in aggregate. By design, we eliminate the most common vectors for privacy-related incidents. We don't store IP addresses, we don't use cookies, and we don't create the "data delta" that regulators target during an audit. Privacy-by-design, not privacy-by-policy, means your measurement strategy actually helps minimize your risk rather than compounding it.
             </p>
             <p>
               While the <a href="https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Guidelines 05/2020 on consent under Regulation 2016/679</a> focus on how users agree to tracking, the France Travail case proves that even with perfect consent, weak security architecture is a multi-million euro mistake.
@@ -189,7 +189,7 @@ export default function Page() {
               Sealmetrics changes the math by removing the liability at the source. 
             </p>
             <p>
-              Because our architecture uses no cookies, stores no IP addresses and keeps nothing that identifies anyone, we don't create an attack surface within your measurement stack. We practice privacy-by-design, not privacy-by-policy. 
+              Because our architecture uses no cookies, stores no IP addresses and keeps no persistent identifier (the session identifier is re-keyed daily and cannot be rebuilt), we don't create an attack surface within your measurement stack. We practice privacy-by-design, not privacy-by-policy. 
             </p>
             <p>
               This matters deeply when considering the impact of a security incident. Under the new EU regulatory landscape, the requirement to notify authorities often hinges on whether a breach poses a "high risk" to individuals. By stripping away the identifiers that enable identity theft, profiling, or fraud, you significantly reduce the likelihood that an analytics-related incident will ever reach that "high risk" threshold. You aren't just protecting users; you are protecting your company from the catastrophic costs of regulatory escalation.

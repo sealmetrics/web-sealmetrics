@@ -230,14 +230,14 @@ export default function AnalyticsScriptsPage() {
                   <td className="py-2.5 text-right font-mono text-[#267A5E]">2.2 KB</td>
                 </tr>
                 <tr className="border-b border-warm-100">
-                  <td className="py-2.5 pr-4 text-text-body">Consent required</td>
+                  <td className="py-2.5 pr-4 text-text-body">Cookies on the device</td>
                   <td className="py-2.5 text-right pr-6 font-mono text-text-body">Yes</td>
                   <td className="py-2.5 text-right font-mono text-[#267A5E]">No</td>
                 </tr>
                 <tr className="border-b border-warm-100">
-                  <td className="py-2.5 pr-4 text-text-body">Tracked visitors</td>
-                  <td className="py-2.5 text-right pr-6 font-mono text-negative-light">30-75%</td>
-                  <td className="py-2.5 text-right font-mono text-[#267A5E]">No consent loss</td>
+                  <td className="py-2.5 pr-4 text-text-body">Persistent identifier</td>
+                  <td className="py-2.5 text-right pr-6 font-mono text-negative-light">Yes · 2 years</td>
+                  <td className="py-2.5 text-right font-mono text-[#267A5E]">No · re-keyed daily</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Ad blocker resistant</td>

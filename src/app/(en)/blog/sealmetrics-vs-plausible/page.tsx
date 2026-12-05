@@ -145,7 +145,7 @@ export default function SealmetricsVsPlausiblePage() {
             <h2 className={h2}>Key Comparison Points</h2>
             <ul className={dashList}>
               <li><strong>IP handling</strong>: Plausible hashes IP + User-Agent into a daily identifier, with a salt rotated and deleted every 24 hours (<a href="https://plausible.io/data-policy" className={link} target="_blank" rel="noopener noreferrer">data policy</a>); Sealmetrics derives no identifier from the IP</li>
-              <li><strong>Consent</strong>: Plausible states that no cookie banner is required (<a href="https://plausible.io/privacy-focused-web-analytics" className={link} target="_blank" rel="noopener noreferrer">plausible.io</a>); Sealmetrics&apos; self-assessment reaches the same conclusion for its own analytics, with Germany an open question</li>
+              <li><strong>Consent</strong>: Plausible states that no cookie banner is required (<a href="https://plausible.io/privacy-focused-web-analytics" className={link} target="_blank" rel="noopener noreferrer">plausible.io</a>); Sealmetrics makes no such blanket claim: see the consent section below</li>
               <li><strong>AI</strong>: both offer an MCP integration (<a href="https://plausible.io/docs/subscription-plans" className={link} target="_blank" rel="noopener noreferrer">Plausible plans</a>); Sealmetrics adds in-app natural-language chat and reports (LENS) and EU-hosted LLM inference</li>
               <li><strong>Scale limits</strong>: Plausible&apos;s self-serve plans include 1, 3 or 10 sites (<a href="https://plausible.io/#pricing" className={link} target="_blank" rel="noopener noreferrer">pricing</a>); Sealmetrics includes unlimited sites and users on every plan</li>
               <li><strong>Pricing</strong>: Plausible starts at $9/month for 10k monthly pageviews (<a href="https://plausible.io/#pricing" className={link} target="_blank" rel="noopener noreferrer">pricing</a>); Sealmetrics Growth is €499/month with annual billing, and every account starts with its first 1M events free</li>
@@ -182,7 +182,7 @@ export default function SealmetricsVsPlausiblePage() {
               <li>Simple, minimalist dashboard</li>
             </ul>
             <h3 className={h3}>What is Sealmetrics?</h3>
-            <p><strong>Sealmetrics</strong> was built to solve the &quot;consent paradox&quot; in web analytics: cookie- and consent-based analytics lose the visitors who reject or ignore the cookie banner. It stores nothing on the device and no data that identifies anyone, and in February 2026 shipped <strong>V2</strong>, a full rebuild of the platform.</p>
+            <p><strong>Sealmetrics</strong> was built as cookieless, aggregate analytics for marketing teams that need revenue attribution. It stores nothing on the device and keeps no persistent identifier, and in February 2026 shipped <strong>V2</strong>, a full rebuild of the platform.</p>
             <p><strong>Key characteristics</strong>:</p>
             <ul className={dashList}>
               <li>Proprietary (closed-source), cloud-hosted only</li>
@@ -192,7 +192,7 @@ export default function SealmetricsVsPlausiblePage() {
               <li>Attribution, funnels and revenue as first-class features</li>
               <li>Built-in AI layer (LENS) and an MCP server for AI assistants</li>
             </ul>
-            <p><strong>Market position</strong>: aimed at EU eCommerce, lead generation and multi-site businesses that need marketing-grade attribution without a consent banner for their analytics (self-assessed; Germany: open question).</p>
+            <p><strong>Market position</strong>: aimed at EU eCommerce, lead generation and multi-site businesses that need marketing-grade attribution on cookieless, aggregate data.</p>
             <h2 className={h2}>Technical Architecture Comparison</h2>
             <h3 className={h3}>Session Identification</h3>
             <p><strong>Plausible&apos;s approach</strong>, as published in its <a href="https://plausible.io/data-policy" className={link} target="_blank" rel="noopener noreferrer">data policy</a>:</p>
@@ -233,7 +233,7 @@ export default function SealmetricsVsPlausiblePage() {
             <h2 className={h2}>Privacy &amp; GDPR Comparison</h2>
             <h3 className={h3}>Consent Requirements</h3>
             <p><strong>Plausible&apos;s position</strong>: Plausible states &quot;No cookie banner required&quot; and describes its analytics as using no cookies and no personal data (<a href="https://plausible.io/privacy-focused-web-analytics" className={link} target="_blank" rel="noopener noreferrer">privacy-focused web analytics</a>).</p>
-            <p><strong>Sealmetrics&apos; position</strong> (our self-assessment): no consent banner required for its own analytics, on the basis that:</p>
+            <p><strong>Sealmetrics&apos; position</strong>: whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>/gdpr-analytics</Link>. What our self-assessments rest on:</p>
             <ol className="list-decimal pl-5 space-y-2">
               <li><strong>No IP-derived identifier</strong>: nothing in the pipeline is derived from an IP address</li>
               <li><strong>Ephemeral identifier</strong>: the session identifier rotates daily and, once rotated, not even Sealmetrics can reconstruct it; that short-lived pseudonymised data relies on legitimate interest, GDPR Article 6(1)(f)</li>
@@ -245,7 +245,7 @@ export default function SealmetricsVsPlausiblePage() {
             <h3 className={h3}>Retention and the CNIL Exemption</h3>
             <p>The CNIL&apos;s criteria for consent-exempt audience measurement include a retention limit: collected data must not be kept beyond 25 months. Sealmetrics applies 24 months, fixed, on every plan. Plausible&apos;s pricing table lists &quot;No retention limit&quot; on its plans (<a href="https://plausible.io/#pricing" className={link} target="_blank" rel="noopener noreferrer">pricing</a>), which is a genuine advantage if you want multi-year history. If you rely on the CNIL exemption to run without a banner in France, check how long your account keeps data and whether that fits the 25-month criterion.</p>
             <h3 className={h3}>Germany (TDDDG §25)</h3>
-            <p>§25 TDDDG (renamed from TTDSG in May 2024) requires consent for storing or accessing information on a user&apos;s device. Neither tool stores anything on the device. Sealmetrics&apos; reading is that no consent is needed, but it is an open question: the DSK does not extend the §25(2) exemption to audience measurement, and reading device properties via JavaScript may count as &quot;access&quot; under §25(1) (EDPB Guidelines 2/2023 read access broadly), so check with your DPO or counsel. See the <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>TDDDG self-assessment</Link> for the full argument.</p>
+            <p>§25 TDDDG (renamed from TTDSG in May 2024) requires consent for storing or accessing information on a user&apos;s device. Neither tool stores anything on the device. For Sealmetrics it is an open question: the DSK does not extend the §25(2) exemption to audience measurement, and reading device properties via JavaScript may count as &quot;access&quot; under §25(1) (EDPB Guidelines 2/2023 read access broadly), so check with your DPO or counsel. See the <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>TDDDG self-assessment</Link> for the full argument.</p>
             <h2 className={h2}>Feature Comparison</h2>
             <p>Plausible column checked on 3 December 2026 against its <a href="https://plausible.io/#pricing" className={link} target="_blank" rel="noopener noreferrer">pricing</a>, <a href="https://plausible.io/docs/subscription-plans" className={link} target="_blank" rel="noopener noreferrer">plans</a> and <a href="https://plausible.io/data-policy" className={link} target="_blank" rel="noopener noreferrer">data policy</a> pages, unless another source is linked.</p>
             <h3 className={h3}>Core Analytics Metrics</h3>
@@ -422,7 +422,7 @@ export default function SealmetricsVsPlausiblePage() {
             <p><strong>Process</strong>:</p>
             <p><strong>Step 1: Run both in parallel</strong></p>
             <pre className={pre}><code>{"<script defer data-domain=\"yourdomain.com\" src=\"https://plausible.io/js/script.js\"></script>\n<script src=\"https://t.sealmetrics.com/t.js?id=YOUR_SITE_ID\" defer></script>"}</code></pre>
-            <p><strong>Step 2: Compare for 14+ days.</strong> Expect the numbers to differ, and expect the differences to be explainable rather than dramatic: neither tool depends on a cookie banner for its own analytics. The typical sources of variance are session-window definitions (Sealmetrics uses a ~2-hour inactivity window), bot filtering, and the fact that Plausible&apos;s unique-visitor count has no Sealmetrics equivalent — compare entrances to visits, not to unique visitors.</p>
+            <p><strong>Step 2: Compare for 14+ days.</strong> Expect the numbers to differ, and expect the differences to be explainable rather than dramatic: neither tool uses cookies. The typical sources of variance are session-window definitions (Sealmetrics uses a ~2-hour inactivity window), bot filtering, and the fact that Plausible&apos;s unique-visitor count has no Sealmetrics equivalent — compare entrances to visits, not to unique visitors.</p>
             <p><strong>Step 3: Instrument conversions.</strong> This is the real work of the migration. Add <code className={code}>sealmetrics.conv(&apos;purchase&apos;, amount)</code> and <code className={code}>sealmetrics.micro(&apos;add_to_cart&apos;)</code> calls, then verify with <Link href="/docs/getting-started/see-your-data-flow" className={link}>setup verification</Link>.</p>
             <p><strong>Step 4: Remove Plausible</strong> and export your historical reports first — data cannot be migrated between platforms.</p>
             <h2 className={h2}>Conclusion: Plausible vs Sealmetrics in 2026</h2>

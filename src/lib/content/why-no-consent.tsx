@@ -129,19 +129,19 @@ const ICO_STORAGE_GUIDANCE = "https://ico.org.uk/for-organisations/direct-market
 
 export const whyNoConsentEn: WhyNoConsentContent = {
   route: "/why-no-consent",
-  breadcrumbs: [{ label: "Home", href: "/" }, { label: "Why no consent" }],
+  breadcrumbs: [{ label: "Home", href: "/" }, { label: "Consent and measurement" }],
   eyebrow: "The question customers ask",
-  h1: <>Why can Sealmetrics measure without consent, <em>and the others cannot?</em></>,
+  h1: <>What the consent rules ask of analytics, <em>and how Sealmetrics is built</em></>,
   heroBody:
-    "Because the law does not forbid measuring. It forbids storing or reading things on the visitor's device without permission, unless the purpose is counting the audience of the site itself and nothing else. Most tools do not fit inside that exemption. Sealmetrics is built to fit.",
+    "The law does not forbid measuring. It makes storing or reading things on the visitor's device conditional on permission, with an exemption, under conditions, for counting the audience of the site itself. Sealmetrics is cookieless and stores nothing on the device. This page shows how it works, so your DPO can judge it against your authority's rules.",
   heroPrimary: { label: "Run it next to GA4 for 30 days", href: "/demo/" },
   heroSecondary: { label: "The package for your legal team", href: "/dpa/" },
-  heroMicro: "EU-hosted in Dublin · DPA included · not legal advice · Germany: our reading, not settled",
+  heroMicro: "Visitor data hosted and processed in the EU · DPA included · not legal advice",
   byline: { byLabel: "By", authorName: "Rafa Jiménez", authorHref: "/authors/rafa-jimenez/", dateLabel: "Published", date: WHY_NO_CONSENT_PUBLISHED, dateDisplay: "13 October 2026" },
   frame: {
     title: "Before you read on: what changes and what does not",
     stays: { tag: "What does not change", title: "The banner stays if you keep GA4, the Meta pixel or remarketing", body: "Those tools write to the device and need consent. Sealmetrics does not replace them in that, and it does not let you remove the banner on their behalf." },
-    changes: { tag: "What changes", title: "You stop losing the visitors who reject the banner", body: "Sealmetrics measures before the visitor answers and when the answer is no. The traffic the banner hides today comes back into your reports." },
+    changes: { tag: "What changes", title: "Your measurement no longer relies on cookies", body: "Sealmetrics sets no cookies and stores nothing on the device. Reports are aggregate counts with no persistent identifier: the session identifier is re-keyed daily and cannot be rebuilt." },
   },
 
   answerLabel: "Quick answer",
@@ -156,11 +156,11 @@ export const whyNoConsentEn: WhyNoConsentContent = {
       nothing to the device; it reads only what the browser sends anyway,
       computes a session identifier that rotates every day with a key that is
       destroyed at 04:00, does not store the IP address, and reports only
-      aggregate counts for the site itself. That is the configuration the CNIL
-      and the AEPD describe as consent-exempt audience measurement, as our own
-      self-assessment reads it. The exemption has conditions and each country
-      applies it its own way; in Germany it is not settled, and the banner stays
-      for any other tool that needs it.
+      aggregate counts for the site itself. Whether consent is required depends
+      on your authority and on what you measure; see{" "}
+      <a className={link} href="/gdpr-analytics/">/gdpr-analytics</a>. The
+      exemption has conditions, each country applies it its own way, and the
+      banner stays for any other tool that needs it.
     </p>
   ),
 
@@ -185,8 +185,8 @@ export const whyNoConsentEn: WhyNoConsentContent = {
       empty: "empty",
       emptyNote: "no cookie, no localStorage, no ID",
       remote: ["EU only (Dublin)", "your own domain"],
-      banner: "no banner needed here for measurement",
-      verdict: "Writes nothing to the device. What it reads serves only to count this site's audience. It fits the audience-measurement exemption.",
+      banner: "nothing stored on the device",
+      verdict: "Writes nothing to the device. What it reads serves only to count this site's audience, in aggregate.",
     },
   },
 
@@ -235,7 +235,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
     ],
     resultLabel: "Result",
     resultA: { title: "Consent is required. Banner.", body: "The Meta pixel and the \"cookieless\" analytics that keep a visitor ID in localStorage land here too." },
-    resultB: { title: "Fits the audience-measurement exemption.", body: "No banner needed for measurement, in our self-assessment. How each country applies it is in the table below." },
+    resultB: { title: "Cookieless, aggregate, no persistent identifier.", body: "Whether that is enough for the exemption is for your authority to decide, and depends on what you measure. How each country applies it is in the table below." },
   },
 
   checklist: {
@@ -261,13 +261,12 @@ export const whyNoConsentEn: WhyNoConsentContent = {
     title: <>What you have, <em>and what you do not</em></>,
     body: "Measuring without a persistent identifier has a price, and we would rather tell you ourselves. This is what the product does today, not a promise.",
     yes: {
-      title: "Yes, on the visitors the banner hides today",
+      title: "Yes, without cookies",
       items: [
         <><strong>Visits and pageviews</strong> by channel, campaign, source and landing page.</>,
         <><strong>Conversions and sales</strong> with their value, attributed last-click.</>,
         <><strong>Conversions and revenue by source</strong> for every campaign carrying UTM parameters.</>,
         <><strong>A side-by-side with GA4</strong> from day one.</>,
-        <><strong>Traffic you do not see today</strong>: visitors who reject, visitors who never answer, and a good share of those running ad blockers.</>,
       ],
     },
     no: {
@@ -284,10 +283,10 @@ export const whyNoConsentEn: WhyNoConsentContent = {
 
   install: {
     tag: "The installation mistake",
-    title: <>The one mistake <em>that throws it all away</em></>,
-    body: "Many teams put the Sealmetrics pixel inside the \"analytics\" category of their consent manager (CMP). It then loads only when the visitor accepts, and you lose exactly what you came to measure. The pixel does not need consent: it goes outside the CMP, in the base template, like the CSS.",
-    bad: { label: "Wrong: inside the CMP", code: "<script type=\"text/plain\"\n  data-cookieconsent=\"statistics\"\n  src=\"https://your-domain.com/sm.js\">\n</script>\n// loads only on accept: the rest is lost", verdict: "You measure only those who accept. The same hole as GA4." },
-    good: { label: "Right: outside the CMP", code: "<script async\n  src=\"https://your-domain.com/sm.js\">\n</script>\n// in the base template, before the CMP\n// loads every time, writes nothing", verdict: "You measure every visit. It is lawful because it does not touch the device for anything beyond audience measurement." },
+    title: <>The one mistake <em>that changes the assessment</em></>,
+    body: "The tracker stores nothing on the device, but it records the URL of every page. If your URLs, campaign names or custom properties carry names or emails, personal data reaches your analytics and the assessment changes, whatever the tool. Keep them out.",
+    bad: { label: "Wrong: personal data in the URL", code: "https://your-store.com/thank-you\n  ?email=ana%40example.com\n  &utm_campaign=ana-garcia\n// every hit carries a name and an email", verdict: "Personal data reaches your analytics. Your DPO has to assess it again." },
+    good: { label: "Right: nothing personal in the URL", code: "https://your-store.com/thank-you\n  ?order=confirmed\n  &utm_campaign=winter-sale\n// pages, sources and campaigns only", verdict: "Only what audience measurement needs. Keep custom properties and conversion values free of names and emails too." },
   },
 
   countries: {
@@ -299,7 +298,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
       { country: "Spain", authority: <>AEPD · <a className={link} href={AEPD_GUIDE}>Guía sobre el uso de las cookies</a> and its <a className={link} href={AEPD_AUDIENCE_GUIDE}>guide on cookies for audience-measurement tools</a></>, status: "Exemption with conditions", statusMark: "ok", note: <>Inform in the privacy policy and keep the purpose to the site&apos;s own audience. <a className={link} href="/gdpr-analytics/spain/">Our analysis for Spain</a>.</> },
       { country: "France", authority: <>CNIL · <a className={link} href={CNIL_GUIDANCE}>Solutions pour les outils de mesure d&apos;audience</a></>, status: "Exemption with conditions", statusMark: "ok", note: <>The reference document: limited purpose, no cross-site matching, bounded retention. <a className={link} href="/gdpr-analytics/france/">Our analysis for France</a>.</> },
       { country: "Italy", authority: <>Garante · <a className={link} href={GARANTE_GUIDELINES}>Linee guida cookie e altri strumenti di tracciamento</a> (10 June 2021)</>, status: "Exemption with conditions", statusMark: "ok", note: "The Garante treats analytics like technical cookies when it cannot single anyone out, the IP is masked, it measures one site only and produces aggregate statistics; a third-party provider may not combine the data with anything else." },
-      { country: "Germany", authority: <>DSK · <a className={link} href={DSK_GUIDANCE}>OH Digitale Dienste</a> (version 1.2, November 2024, paras. 87–90) · §25 TDDDG</>, status: "Not settled", statusMark: "mid", note: <>The DSK declines to declare audience measurement exempt and assesses it case by case; its only example without consent is a simple page counter that captures nothing else, and GDPR legitimate interest does not satisfy §25 on its own. Our reading is that Sealmetrics fits that example, but it is not settled: review with your adviser. <a className={link} href="/gdpr-analytics/germany/">Our analysis for Germany</a>.</> },
+      { country: "Germany", authority: <>DSK · <a className={link} href={DSK_GUIDANCE}>OH Digitale Dienste</a> (version 1.2, November 2024, paras. 87–90) · §25 TDDDG</>, status: "Not settled", statusMark: "mid", note: <>The DSK declines to declare audience measurement exempt and assesses it case by case; its only example without consent is a simple page counter that captures nothing else, and GDPR legitimate interest does not satisfy §25 on its own. It is not settled: review with your adviser. <a className={link} href="/gdpr-analytics/germany/">Our analysis for Germany</a>.</> },
       { country: "United Kingdom", authority: <>ICO · <a className={link} href={ICO_STORAGE_GUIDANCE}>Guidance on the use of storage and access technologies</a>, &ldquo;What are the exceptions?&rdquo;</>, status: "Exemption with conditions", statusMark: "ok", note: <>Outside the EU the basis is PECR, not ePrivacy. The ICO&apos;s statistical-purposes exception applies when the sole purpose is statistics about the use of the site, the output is aggregate and identifies nobody, there is no advertising or tracking, and the visitor gets clear information and a simple, free way to object. <a className={link} href="/blog/uk-pecr-analytics-exemption/">The UK PECR analytics exemption, explained</a>.</> },
     ],
   },
@@ -312,14 +311,14 @@ export const whyNoConsentEn: WhyNoConsentContent = {
     copiedLabel: "Copied",
     dpo: {
       title: "Summary for the DPO",
-      text: "We want to use Sealmetrics to measure the audience of our website. It writes no cookies and nothing else to the visitor's device. It processes the technical data the browser sends in order to compute an ephemeral session identifier that rotates every day with a key that is destroyed, so it cannot be rebuilt or matched across sites. It does not store the IP address. Reports are always aggregated. Analytics data is processed only in the EU (Dublin), with fixed retention: technical log 1 day, hourly aggregates 90 days, daily aggregates and conversions 24 months. It relies on the audience-measurement exemption to Art. 5(3) ePrivacy as applied by the AEPD and the CNIL, with legitimate interest (Art. 6(1)(f) GDPR) as the basis for the session identifier. The vendor provides a DPA, a TPSR review and documentation of EU hosting.",
+      text: "We want to use Sealmetrics to measure the audience of our website. It writes no cookies and nothing else to the visitor's device. It processes the technical data the browser sends in order to compute an ephemeral session identifier that rotates every day with a key that is destroyed, so it cannot be rebuilt or matched across sites. It does not store the IP address. Reports are always aggregated. Analytics data is processed only in the EU (Dublin), with fixed retention: technical log 1 day, hourly aggregates 90 days, daily aggregates and conversions 24 months. The vendor has self-assessed it against the AEPD and CNIL audience-measurement criteria (not a certification); whether it fits the exemption to Art. 5(3) ePrivacy depends on our authority and on what we measure. The session identifier is pseudonymised, not anonymous, with legitimate interest (Art. 6(1)(f) GDPR) as its basis. The vendor provides a DPA, a TPSR review and documentation of EU hosting.",
     },
     policy: {
       title: "Paragraph for your privacy policy",
       text: "Audience measurement. We use Sealmetrics to measure the audience of this website. It installs no cookies and stores nothing on your device. It processes the technical data your browser sends when a page loads in order to compute an ephemeral session identifier that rotates every day and cannot be rebuilt, and it does not store your IP address. The data is processed in the European Union in aggregate form, on the basis of our legitimate interest in knowing the audience of our website. To object to this measurement, see the rights section of this policy.",
     },
     give: <><strong>What we give you:</strong> the <a className={link} href="/dpa/">DPA</a>, the TPSR package (Transfer, Privacy and Security Review) and the documentation of the Dublin hosting.</>,
-    yours: <><strong>What stays yours:</strong> informing in the privacy policy. The exemption removes the banner for measurement, not the duty to inform.</>,
+    yours: <><strong>What stays yours:</strong> informing in the privacy policy, and deciding with your DPO whether your authority requires consent. The duty to inform stays either way.</>,
   },
 
   trial: {
@@ -327,9 +326,9 @@ export const whyNoConsentEn: WhyNoConsentContent = {
     title: <>You do not have to believe this page. <em>Measure it.</em></>,
     body: "Install it next to GA4, change nothing, and compare at day 30.",
     steps: [
-      { when: "Day 1", title: "Install the pixel", body: "5 to 30 minutes depending on the platform. Outside the CMP. First data within the hour." },
+      { when: "Day 1", title: "Install the pixel", body: "5 to 30 minutes depending on the platform. First data within the hour." },
       { when: "Days 1 to 30", title: "Change nothing", body: "GA4 keeps running. Sealmetrics measures beside it, on the same UTM parameters." },
-      { when: "Day 30", title: "Compare visits and sales", body: "By channel and campaign. The difference is your hidden traffic, and it is different on every site: that is why it has to be measured." },
+      { when: "Day 30", title: "Compare visits and sales", body: "By channel and campaign. The gap between the two varies from site to site: that is why it has to be measured." },
       { when: "Before you start", title: "Estimate your loss", body: <>The <a className={link} href="/data-loss-calculator/">data loss calculator</a> gives you a first figure from your traffic and your acceptance rate.</> },
     ],
     proof: { eyebrow: "Measured case · Incapto, Shopify store", value: "GA4 missed 29% of visits", body: "Over 48 days, Sealmetrics recorded 96% of real orders against the store's back office. Your figure will be different: measure it.", href: "/case-studies/incapto/", readCase: "Read the case" },
@@ -338,18 +337,18 @@ export const whyNoConsentEn: WhyNoConsentContent = {
   faqTag: "FAQ",
   faqTitle: <>What customers <em>actually ask</em></>,
   faq: [
-    { question: "Can I remove the cookie banner?", answer: "Only if the only thing your site loads is Sealmetrics and what it strictly needs to work. If you keep GA4, the Meta pixel, remarketing or a third-party chat, the banner is still needed for them. What changes is that your measurement no longer depends on it." },
-    { question: "Is this not fingerprinting?", answer: "What makes fingerprinting a problem is that it creates an identifier that persists and lets a person be followed over time and across sites. Our session identifier is computed with a key of the day that is destroyed at 04:00: the next day not even we can rebuild it, and it is never matched across sites. While it lasts it is pseudonymised data, which is why it has its own legal basis (legitimate interest)." },
+    { question: "Can I remove the cookie banner?", answer: "Not on the strength of Sealmetrics alone. If you keep GA4, the Meta pixel, remarketing or a third-party chat, the banner is still needed for them. For Sealmetrics itself, whether consent is required depends on your authority and on what you measure: decide it with your DPO." },
+    { question: "Is this not fingerprinting?", answer: "Technically, the hash computed in the browser is a device fingerprint, but it is never written to the device and never kept in a persistent form. What makes fingerprinting a problem is that it creates an identifier that persists and lets a person be followed over time and across sites. Our session identifier is computed with a key of the day that is destroyed at 04:00: the next day not even we can rebuild it, and it is never matched across sites. While it lasts it is pseudonymised data, which is why it has its own legal basis (legitimate interest)." },
     { question: "Do I keep using GA4?", answer: "Yes, if you want to. They run side by side without conflict, and that is what we recommend for the first 30 days. Many customers keep GA4 for what they already had built and use Sealmetrics as the source of the real figure for visits and sales." },
-    { question: "What about remarketing?", answer: "Sealmetrics does no remarketing and builds no audiences, because that requires recognising the person. If you need it, it still goes through consent with whichever tool you use. What we give you is the full measurement of what those campaigns bring." },
-    { question: "What happens in Germany?", answer: "Germany applies the strictest reading of what counts as accessing the device (§25 TDDDG). We will not tell you \"no banner needed\" there without a caveat: our reading is that none is needed for Sealmetrics, but it is not settled. Review it with your adviser with our legal package in hand." },
-    { question: "Why do other tools say \"cookieless\" and still need a banner?", answer: "Because \"no cookies\" is not the same as \"no identifier\". Many tools replace the cookie with a visitor ID in localStorage or a hash that never expires. For the rule that is the same as a cookie. What counts is whether you write anything, and whether what you read serves anything beyond counting this site's audience." },
-    { question: "What personal data does Sealmetrics process?", answer: "We store nothing on the device and no data that identifies anyone. The session identifier is ephemeral: it rotates every day and, once it rotates, not even we can rebuild it. Reports are always aggregated. We do not store the IP: it is compared on the fly against a public list of automated traffic and discarded." },
+    { question: "What about remarketing?", answer: "Sealmetrics does no remarketing and builds no audiences, because that requires recognising the person. If you need it, it still goes through consent with whichever tool you use. What we give you is the aggregate measurement of what those campaigns bring." },
+    { question: "What happens in Germany?", answer: "Germany applies the strictest reading of what counts as accessing the device (§25 TDDDG). The DSK does not extend the exemption to audience measurement, and the tracker reads device properties via JavaScript, which may count as access. It is not settled: review it with your adviser with our legal package in hand." },
+    { question: "Why does \"cookieless\" not settle the consent question?", answer: "Because \"no cookies\" is not the same as \"no identifier\". Many tools replace the cookie with a visitor ID in localStorage or a hash that never expires. For the rule that is the same as a cookie. Reading counts too: Sealmetrics writes nothing but reads browser properties, which is why the exemption's conditions matter. What counts is whether you write anything, and whether what you read serves anything beyond counting this site's audience." },
+    { question: "What personal data does Sealmetrics process?", answer: "We store nothing on the device. The session identifier is pseudonymised, not anonymous, and ephemeral: it rotates every day and, once it rotates, not even we can rebuild it. Reports are always aggregated. We do not store the IP: it is compared on the fly against a public list of automated traffic and discarded." },
   ],
 
   notSaid: {
     title: "What this page deliberately does not say",
-    body: "We do not say \"anonymous\": the session identifier, while it lasts, is pseudonymised data with its own legal basis (legitimate interest). We do not say \"100% GDPR compliant\": we say designed for GDPR from the architecture up, self-assessed and not certified. And we do not say \"no banner needed\" without a caveat: the exemption has conditions and each country applies it its own way. This is not legal advice.",
+    body: "We do not say \"anonymous\": the session identifier, while it lasts, is pseudonymised data with its own legal basis (legitimate interest). We do not say \"100% GDPR compliant\": we say designed with GDPR in mind, self-assessed and not certified. And we do not say \"no banner needed\": the exemption has conditions, each country applies it its own way, and whether consent is required depends on your authority and on what you measure. This is not legal advice.",
   },
 
   final: {
@@ -363,19 +362,19 @@ export const whyNoConsentEn: WhyNoConsentContent = {
 
 export const whyNoConsentEs: WhyNoConsentContent = {
   route: "/es/por-que-sin-consentimiento",
-  breadcrumbs: [{ label: "Inicio", href: "/es/" }, { label: "Por qué sin consentimiento" }],
+  breadcrumbs: [{ label: "Inicio", href: "/es/" }, { label: "Consentimiento y medición" }],
   eyebrow: "Lo que nos preguntan los clientes",
-  h1: <>¿Por qué Sealmetrics puede medir sin consentimiento <em>y los demás no?</em></>,
+  h1: <>Qué exige la norma de consentimiento a la analítica <em>y cómo está hecho Sealmetrics</em></>,
   heroBody:
-    "Porque la ley no prohíbe medir. Prohíbe guardar o leer cosas en el dispositivo del visitante sin que lo autorice, salvo que sea para contar la audiencia del propio sitio y nada más. La mayoría de herramientas no caben en esa excepción. Sealmetrics está diseñado para caber.",
+    "La ley no prohíbe medir. Condiciona a la autorización del visitante guardar o leer cosas en su dispositivo, con una excepción, sujeta a condiciones, para contar la audiencia del propio sitio. Sealmetrics no usa cookies ni guarda nada en el dispositivo. Esta página explica cómo funciona para que tu DPO lo valore con las reglas de tu autoridad.",
   heroPrimary: { label: "Pruébalo 30 días junto a GA4", href: "/es/demo/" },
   heroSecondary: { label: "El paquete para tu equipo legal", href: "/es/dpa/" },
-  heroMicro: "Alojado en la UE (Dublín) · DPA incluido · no es asesoramiento legal · Alemania: nuestra lectura, no está asentado",
+  heroMicro: "Datos de visitantes alojados y procesados en la UE · DPA incluido · no es asesoramiento legal",
   byline: { byLabel: "Por", authorName: "Rafa Jiménez", authorHref: "/es/authors/rafa-jimenez/", dateLabel: "Publicado", date: WHY_NO_CONSENT_PUBLISHED, dateDisplay: "13 de octubre de 2026" },
   frame: {
     title: "Antes de seguir: lo que cambia y lo que no",
     stays: { tag: "Lo que no cambia", title: "El banner se queda si sigues usando GA4, el píxel de Meta o remarketing", body: "Esas herramientas escriben en el dispositivo y necesitan consentimiento. Sealmetrics no las sustituye en eso ni te permite quitar el banner por ellas." },
-    changes: { tag: "Lo que sí cambia", title: "Dejas de perder a los visitantes que rechazan el banner", body: "Sealmetrics mide antes de que el visitante conteste y también cuando dice que no. El tráfico que hoy esconde el banner vuelve a tus informes." },
+    changes: { tag: "Lo que sí cambia", title: "Tu medición deja de depender de las cookies", body: "Sealmetrics no instala cookies ni guarda nada en el dispositivo. Los informes son recuentos agregados, sin identificador persistente: el identificador de sesión cambia de clave cada día y no se puede reconstruir." },
   },
 
   answerLabel: "Respuesta rápida",
@@ -391,11 +390,11 @@ export const whyNoConsentEs: WhyNoConsentContent = {
       dispositivo; lee solo lo que el navegador envía de todos modos, calcula un
       identificador de sesión que rota cada día con una clave que se destruye a
       las 04:00, no guarda la dirección IP y solo entrega recuentos agregados
-      del propio sitio. Esa es la configuración que la CNIL y la AEPD describen
-      como medición de audiencia exenta de consentimiento, según nuestra propia
-      autoevaluación. La excepción tiene condiciones y cada país la aplica a su
-      manera; en Alemania no está asentado, y el banner se queda para cualquier
-      otra herramienta que lo necesite.
+      del propio sitio. Si hace falta consentimiento depende de tu autoridad y
+      de lo que midas; ver{" "}
+      <a className={link} href="/es/gdpr-analytics/">/es/gdpr-analytics</a>. La
+      excepción tiene condiciones, cada país la aplica a su manera, y el banner
+      se queda para cualquier otra herramienta que lo necesite.
     </p>
   ),
 
@@ -420,8 +419,8 @@ export const whyNoConsentEs: WhyNoConsentContent = {
       empty: "vacío",
       emptyNote: "ni cookie, ni localStorage, ni ID",
       remote: ["solo en la UE (Dublín)", "tu propio dominio"],
-      banner: "aquí no hace falta banner para medir",
-      verdict: "No escribe nada en el dispositivo. Lo que lee sirve solo para contar la audiencia de este sitio. Cabe en la excepción de medición de audiencia.",
+      banner: "nada guardado en el dispositivo",
+      verdict: "No escribe nada en el dispositivo. Lo que lee sirve solo para contar la audiencia de este sitio, de forma agregada.",
     },
   },
 
@@ -470,7 +469,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
     ],
     resultLabel: "Resultado",
     resultA: { title: "Hace falta consentimiento. Banner.", body: "Aquí caen también el píxel de Meta y la analítica «sin cookies» que guarda un ID de visitante en localStorage." },
-    resultB: { title: "Cabe en la excepción de medición de audiencia.", body: "Sin banner para medir, según nuestra autoevaluación. Cómo lo aplica cada país, en la tabla de más abajo." },
+    resultB: { title: "Sin cookies, agregado y sin identificador persistente.", body: "Si eso basta para la excepción lo decide tu autoridad, y depende de lo que midas. Cómo la aplica cada país, en la tabla de más abajo." },
   },
 
   checklist: {
@@ -496,13 +495,12 @@ export const whyNoConsentEs: WhyNoConsentContent = {
     title: <>Lo que tienes, <em>y lo que no</em></>,
     body: "Medir sin identificador persistente tiene un precio, y preferimos decírtelo nosotros. Esto es lo que hace el producto hoy, no una promesa.",
     yes: {
-      title: "Sí, sobre los visitantes que hoy esconde el banner",
+      title: "Sí, sin cookies",
       items: [
         <><strong>Visitas y páginas vistas</strong> por canal, campaña, fuente y landing.</>,
         <><strong>Conversiones y ventas</strong> con su importe, atribuidas a último clic.</>,
         <><strong>Conversiones e ingresos por fuente</strong> de cada campaña con parámetros UTM.</>,
         <><strong>Comparación con GA4</strong> desde el primer día, en paralelo.</>,
-        <><strong>Tráfico que hoy no ves</strong>: quien rechaza, quien no contesta y buena parte de quien usa bloqueador.</>,
       ],
     },
     no: {
@@ -519,10 +517,10 @@ export const whyNoConsentEs: WhyNoConsentContent = {
 
   install: {
     tag: "El error de instalación",
-    title: <>El error que <em>lo tira todo</em></>,
-    body: "Muchos equipos meten el píxel de Sealmetrics dentro de la categoría «analítica» de su gestor de consentimiento (CMP). Así solo se carga cuando el visitante acepta, y pierdes exactamente lo que venías a medir. El píxel no necesita consentimiento: va fuera del CMP, en la plantilla base, como el CSS.",
-    bad: { label: "Mal: dentro del CMP", code: "<script type=\"text/plain\"\n  data-cookieconsent=\"statistics\"\n  src=\"https://tu-dominio.com/sm.js\">\n</script>\n// solo se carga si aceptan: el resto se pierde", verdict: "Mides solo a quien acepta. El mismo agujero que GA4." },
-    good: { label: "Bien: fuera del CMP", code: "<script async\n  src=\"https://tu-dominio.com/sm.js\">\n</script>\n// en la plantilla base, antes del CMP\n// se carga siempre, no escribe nada", verdict: "Mides todas las visitas. Es legal porque no toca el dispositivo con fines ajenos a la medición de audiencia." },
+    title: <>El error que <em>cambia la evaluación</em></>,
+    body: "El tracker no guarda nada en el dispositivo, pero registra la URL de cada página. Si tus URL, tus nombres de campaña o tus propiedades personalizadas llevan nombres o emails, llegan datos personales a tu analítica y la evaluación cambia, uses la herramienta que uses. Déjalos fuera.",
+    bad: { label: "Mal: datos personales en la URL", code: "https://tu-tienda.com/gracias\n  ?email=ana%40ejemplo.com\n  &utm_campaign=ana-garcia\n// cada hit lleva un nombre y un email", verdict: "Llegan datos personales a tu analítica. Tu DPO tiene que volver a evaluarlo." },
+    good: { label: "Bien: nada personal en la URL", code: "https://tu-tienda.com/gracias\n  ?pedido=confirmado\n  &utm_campaign=rebajas-invierno\n// solo páginas, fuentes y campañas", verdict: "Solo lo que necesita la medición de audiencia. Deja también sin nombres ni emails las propiedades personalizadas y los valores de conversión." },
   },
 
   countries: {
@@ -534,7 +532,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
       { country: "España", authority: <>AEPD · <a className={link} href={AEPD_GUIDE}>Guía sobre el uso de las cookies</a> y su <a className={link} href={AEPD_AUDIENCE_GUIDE}>guía sobre cookies para herramientas de medición de audiencia</a></>, status: "Excepción con condiciones", statusMark: "ok", note: <>Informar en la política de privacidad y limitar la finalidad a la audiencia del propio sitio. <a className={link} href="/es/gdpr-analytics/spain/">Nuestro análisis para España</a>.</> },
       { country: "Francia", authority: <>CNIL · <a className={link} href={CNIL_GUIDANCE}>Solutions pour les outils de mesure d&apos;audience</a></>, status: "Excepción con condiciones", statusMark: "ok", note: <>El documento de referencia: finalidad limitada, sin cruce entre sitios, retención acotada. <a className={link} href="/gdpr-analytics/france/">Nuestro análisis para Francia</a> (en inglés).</> },
       { country: "Italia", authority: <>Garante · <a className={link} href={GARANTE_GUIDELINES}>Linee guida cookie e altri strumenti di tracciamento</a> (10 de junio de 2021)</>, status: "Excepción con condiciones", statusMark: "ok", note: "El Garante equipara la analítica a las cookies técnicas cuando no puede identificar a nadie, la IP va enmascarada, mide un solo sitio y produce estadísticas agregadas; un proveedor tercero no puede combinar los datos con nada más." },
-      { country: "Alemania", authority: <>DSK · <a className={link} href={DSK_GUIDANCE}>OH Digitale Dienste</a> (versión 1.2, noviembre de 2024, apdos. 87–90) · §25 TDDDG</>, status: "No está asentado", statusMark: "mid", note: <>La DSK no declara exenta la medición de audiencia y la evalúa caso por caso; su único ejemplo sin consentimiento es un contador simple de páginas vistas que no capte nada más, y el interés legítimo del RGPD no basta por sí solo para el §25. Nuestra lectura es que Sealmetrics encaja en ese ejemplo, pero no está asentado: revísalo con tu asesor. <a className={link} href="/gdpr-analytics/germany/">Nuestro análisis para Alemania</a> (en inglés).</> },
+      { country: "Alemania", authority: <>DSK · <a className={link} href={DSK_GUIDANCE}>OH Digitale Dienste</a> (versión 1.2, noviembre de 2024, apdos. 87–90) · §25 TDDDG</>, status: "No está asentado", statusMark: "mid", note: <>La DSK no declara exenta la medición de audiencia y la evalúa caso por caso; su único ejemplo sin consentimiento es un contador simple de páginas vistas que no capte nada más, y el interés legítimo del RGPD no basta por sí solo para el §25. No está asentado: revísalo con tu asesor. <a className={link} href="/gdpr-analytics/germany/">Nuestro análisis para Alemania</a> (en inglés).</> },
       { country: "Reino Unido", authority: <>ICO · <a className={link} href={ICO_STORAGE_GUIDANCE}>Guidance on the use of storage and access technologies</a>, «What are the exceptions?»</>, status: "Excepción con condiciones", statusMark: "ok", note: <>Fuera de la UE la base es PECR, no ePrivacy. La excepción de fines estadísticos del ICO aplica cuando el único propósito es la estadística de uso del sitio, el resultado es agregado y no identifica a nadie, no hay publicidad ni seguimiento, y el visitante recibe información clara y un medio simple y gratuito de oponerse. <a className={link} href="/blog/uk-pecr-analytics-exemption/">La excepción de analítica de PECR, explicada</a> (en inglés).</> },
     ],
   },
@@ -547,14 +545,14 @@ export const whyNoConsentEs: WhyNoConsentContent = {
     copiedLabel: "Copiado",
     dpo: {
       title: "Resumen para el DPO",
-      text: "Queremos usar Sealmetrics para medir la audiencia de nuestra web. No escribe cookies ni nada en el dispositivo del visitante. Procesa los datos técnicos que el navegador envía para calcular un identificador de sesión efímero que rota cada día con una clave que se destruye, de modo que no puede reconstruirse ni cruzarse entre sitios. No almacena la dirección IP. Los informes son siempre agregados. Los datos de analítica se procesan solo en la UE (Dublín), con retención fija: log técnico 1 día, agregados por hora 90 días, agregados por día y conversiones 24 meses. Se apoya en la excepción de medición de audiencia del art. 5.3 de ePrivacy tal y como la aplican la AEPD y la CNIL, con base en el interés legítimo (art. 6.1.f RGPD) para el identificador de sesión. El proveedor facilita DPA, revisión TPSR y documentación del alojamiento en la UE.",
+      text: "Queremos usar Sealmetrics para medir la audiencia de nuestra web. No escribe cookies ni nada en el dispositivo del visitante. Procesa los datos técnicos que el navegador envía para calcular un identificador de sesión efímero que rota cada día con una clave que se destruye, de modo que no puede reconstruirse ni cruzarse entre sitios. No almacena la dirección IP. Los informes son siempre agregados. Los datos de analítica se procesan solo en la UE (Dublín), con retención fija: log técnico 1 día, agregados por hora 90 días, agregados por día y conversiones 24 meses. El proveedor lo ha autoevaluado con los criterios de medición de audiencia de la AEPD y la CNIL (no es una certificación); si encaja en la excepción del art. 5.3 de ePrivacy depende de nuestra autoridad y de lo que midamos. El identificador de sesión es un dato seudonimizado, no anónimo, con base en el interés legítimo (art. 6.1.f RGPD). El proveedor facilita DPA, revisión TPSR y documentación del alojamiento en la UE.",
     },
     policy: {
       title: "Párrafo para tu política de privacidad",
       text: "Medición de audiencia. Utilizamos Sealmetrics para medir la audiencia de este sitio. No instala cookies ni guarda información en tu dispositivo. Procesa los datos técnicos que tu navegador envía al cargar la página para calcular un identificador de sesión efímero que rota cada día y no puede reconstruirse, y no almacena tu dirección IP. Los datos se tratan en la Unión Europea en forma agregada, sobre la base de nuestro interés legítimo en conocer la audiencia de nuestro sitio. Para oponerte a esta medición, consulta el apartado de derechos de esta política.",
     },
     give: <><strong>Lo que te damos:</strong> el <a className={link} href="/es/dpa/">DPA</a>, el paquete TPSR (Transfer, Privacy and Security Review) y la documentación del alojamiento en Dublín.</>,
-    yours: <><strong>Lo que te toca a ti:</strong> informar en la política de privacidad. La excepción quita el banner para medir, no la obligación de informar.</>,
+    yours: <><strong>Lo que te toca a ti:</strong> informar en la política de privacidad y decidir con tu DPO si tu autoridad exige consentimiento. La obligación de informar se mantiene en cualquier caso.</>,
   },
 
   trial: {
@@ -562,9 +560,9 @@ export const whyNoConsentEs: WhyNoConsentContent = {
     title: <>No hace falta creerse esta página. <em>Mídelo.</em></>,
     body: "Instálalo junto a GA4, no toques nada y compara a los 30 días.",
     steps: [
-      { when: "Día 1", title: "Instala el píxel", body: "De 5 a 30 minutos según la plataforma. Fuera del CMP. Primeros datos en la primera hora." },
+      { when: "Día 1", title: "Instala el píxel", body: "De 5 a 30 minutos según la plataforma. Primeros datos en la primera hora." },
       { when: "Días 1 a 30", title: "No toques nada", body: "GA4 sigue igual. Sealmetrics mide a su lado, con los mismos parámetros UTM." },
-      { when: "Día 30", title: "Compara visitas y ventas", body: "Por canal y campaña. La diferencia es tu tráfico escondido, y es distinta en cada sitio: por eso hay que medirla." },
+      { when: "Día 30", title: "Compara visitas y ventas", body: "Por canal y campaña. La diferencia entre las dos varía de un sitio a otro: por eso hay que medirla." },
       { when: "Antes de empezar", title: "Estima tu pérdida", body: <>La <a className={link} href="/es/data-loss-calculator/">calculadora de pérdida de datos</a> te da una primera cifra con tu tráfico y tu tasa de aceptación.</> },
     ],
     proof: { eyebrow: "Caso medido · Incapto, tienda en Shopify", value: "GA4 no vio el 29% de las visitas", body: "En 48 días, Sealmetrics registró el 96% de los pedidos reales contra el back office de la tienda. Tu cifra será otra: mídela.", href: "/es/case-studies/incapto/", readCase: "Leer el caso" },
@@ -573,18 +571,18 @@ export const whyNoConsentEs: WhyNoConsentContent = {
   faqTag: "Preguntas",
   faqTitle: <>Lo que de verdad <em>nos preguntan</em></>,
   faq: [
-    { question: "¿Puedo quitar el banner de cookies?", answer: "Solo si lo único que carga tu web es Sealmetrics y lo estrictamente necesario para que funcione. Si mantienes GA4, el píxel de Meta, remarketing o un chat de terceros, el banner sigue haciendo falta por ellos. Lo que cambia es que tu medición deja de depender de él." },
-    { question: "¿Esto no es fingerprinting?", answer: "Lo que hace problemático al fingerprinting es que crea un identificador que persiste y permite seguir a una persona en el tiempo y entre sitios. Nuestro identificador de sesión se calcula con una clave del día que se destruye a las 04:00: al día siguiente ni nosotros podemos rehacerlo, y nunca se cruza con otros sitios. Mientras dura es un dato seudonimizado, y por eso tiene base legal propia (interés legítimo)." },
+    { question: "¿Puedo quitar el banner de cookies?", answer: "No por el hecho de usar Sealmetrics. Si mantienes GA4, el píxel de Meta, remarketing o un chat de terceros, el banner sigue haciendo falta por ellos. Para el propio Sealmetrics, si hace falta consentimiento depende de tu autoridad y de lo que midas: decídelo con tu DPO." },
+    { question: "¿Esto no es fingerprinting?", answer: "Técnicamente, el hash que se calcula en el navegador es una huella del dispositivo, pero nunca se escribe en el dispositivo ni se guarda de forma persistente. Lo que hace problemático al fingerprinting es que crea un identificador que persiste y permite seguir a una persona en el tiempo y entre sitios. Nuestro identificador de sesión se calcula con una clave del día que se destruye a las 04:00: al día siguiente ni nosotros podemos rehacerlo, y nunca se cruza con otros sitios. Mientras dura es un dato seudonimizado, y por eso tiene base legal propia (interés legítimo)." },
     { question: "¿Sigo usando GA4?", answer: "Sí, si quieres. Conviven sin problema y es lo que recomendamos los primeros 30 días. Muchos clientes mantienen GA4 para lo que ya tenían montado y usan Sealmetrics como fuente de la cifra real de visitas y ventas." },
-    { question: "¿Y el remarketing?", answer: "Sealmetrics no hace remarketing ni crea audiencias, porque eso exige reconocer a la persona. Si lo necesitas, sigue pasando por consentimiento con la herramienta que uses. Lo que te damos es la medición completa de lo que esas campañas traen." },
-    { question: "¿Qué pasa en Alemania?", answer: "Alemania aplica la lectura más estricta de qué es acceder al dispositivo (§25 TDDDG). No te vamos a decir «no necesitas banner» allí sin matiz: nuestra lectura es que Sealmetrics no lo necesita, pero no está asentado. Revísalo con tu asesor con nuestro paquete legal en la mano." },
-    { question: "¿Por qué otros dicen «sin cookies» y aun así necesitan banner?", answer: "Porque «sin cookies» no es lo mismo que «sin identificador». Muchas herramientas sustituyen la cookie por un ID de visitante en localStorage o por un hash que no caduca. Para la norma es lo mismo que una cookie. Lo que cuenta es si escribes algo y si lo que lees sirve para algo más que contar la audiencia de este sitio." },
-    { question: "¿Qué datos personales trata Sealmetrics?", answer: "No guardamos nada en el dispositivo ni datos que identifiquen a nadie. El identificador de sesión es efímero: rota cada día y, al rotar, ni nosotros podemos reconstruirlo. Los informes son siempre agregados. No almacenamos la IP: se compara al instante con una lista pública de tráfico automatizado y se desecha." },
+    { question: "¿Y el remarketing?", answer: "Sealmetrics no hace remarketing ni crea audiencias, porque eso exige reconocer a la persona. Si lo necesitas, sigue pasando por consentimiento con la herramienta que uses. Lo que te damos es la medición agregada de lo que esas campañas traen." },
+    { question: "¿Qué pasa en Alemania?", answer: "Alemania aplica la lectura más estricta de qué es acceder al dispositivo (§25 TDDDG). La DSK no extiende la excepción a la medición de audiencia, y el tracker lee propiedades del dispositivo con JavaScript, lo que puede contar como acceso. No está asentado: revísalo con tu asesor con nuestro paquete legal en la mano." },
+    { question: "¿Por qué «sin cookies» no resuelve la cuestión del consentimiento?", answer: "Porque «sin cookies» no es lo mismo que «sin identificador». Muchas herramientas sustituyen la cookie por un ID de visitante en localStorage o por un hash que no caduca. Para la norma es lo mismo que una cookie. Leer también cuenta: Sealmetrics no escribe nada, pero lee propiedades del navegador, y por eso importan las condiciones de la excepción. Lo que cuenta es si escribes algo y si lo que lees sirve para algo más que contar la audiencia de este sitio." },
+    { question: "¿Qué datos personales trata Sealmetrics?", answer: "No guardamos nada en el dispositivo. El identificador de sesión es un dato seudonimizado, no anónimo, y efímero: rota cada día y, al rotar, ni nosotros podemos reconstruirlo. Los informes son siempre agregados. No almacenamos la IP: se compara al instante con una lista pública de tráfico automatizado y se desecha." },
   ],
 
   notSaid: {
     title: "Lo que esta página no dice, a propósito",
-    body: "No decimos «anónimo»: el identificador de sesión, mientras dura, es un dato seudonimizado con su base legal (interés legítimo). No decimos «100 % conforme con el RGPD»: decimos diseñado para cumplirlo desde la arquitectura, autoevaluado y sin certificar. Y no decimos «no necesitas banner» sin matiz: la excepción tiene condiciones y cada país la aplica a su manera. Esto no es asesoramiento legal.",
+    body: "No decimos «anónimo»: el identificador de sesión, mientras dura, es un dato seudonimizado con su base legal (interés legítimo). No decimos «100 % conforme con el RGPD»: decimos diseñado para cumplir el RGPD, autoevaluado y sin certificar. Y no decimos «no necesitas banner»: la excepción tiene condiciones, cada país la aplica a su manera y si hace falta consentimiento depende de tu autoridad y de lo que midas. Esto no es asesoramiento legal.",
   },
 
   final: {
