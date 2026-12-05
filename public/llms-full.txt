@@ -36,7 +36,7 @@ Sealmetrics avoids the consent part of this problem by using first-party server-
 - Real-time data processing
 
 ### Intelligence
-- LENS AI: ask business questions in plain language and get answers grounded in your complete data. Automated rule-based anomaly detection, forecasting and growth opportunities are on the roadmap, not live today
+- LENS AI: ask business questions in plain language and get answers grounded in your analytics data. Automated rule-based anomaly detection, forecasting and growth opportunities are on the roadmap, not live today
 - Natural language queries: ask business questions in plain English, get data-driven answers
 - Last-click revenue attribution on data without consent gaps (not only the consenting, unblocked visitors that consent-dependent tools capture)
 - 9 specialized report types including funnel analysis with drop-off diagnostics
@@ -102,7 +102,7 @@ Not for Sealmetrics' own analytics, according to our self-assessment. Sealmetric
 Analytics data is hosted and processed only in the EU (Dublin), so no transfer mechanism is needed for it. The only non-EU subprocessor is Resend (US), for service emails to account users, under SCCs and the DPF.
 
 **What is LENS AI?**
-LENS is Sealmetrics' AI layer. It answers business questions about your analytics in plain language, grounded in your complete data, and turns those answers into reports. Automated rule-based anomaly detection, forecasting and growth opportunities are on the roadmap and are not live today.
+LENS is Sealmetrics' AI layer. It answers business questions about your analytics in plain language, grounded in your analytics data, and turns those answers into reports. Automated rule-based anomaly detection, forecasting and growth opportunities are on the roadmap and are not live today.
 
 **Does Sealmetrics detect AI agents?**
 No. Sealmetrics does not detect, classify or report AI agents or crawlers. Crawlers do not run the JavaScript tag, so server logs are the source for them. Visitors who click through from an AI answer arrive as referral traffic and can be grouped into their own channel with a channel rule.
@@ -126,7 +126,7 @@ It is designed for it, and this is our self-assessment rather than a certificati
 Visitor analytics data is processed and stored exclusively on EU servers in Dublin. The only non-EU subprocessor is Resend (US), which sends service emails to account users under SCCs and the DPF (see /dpa).
 
 **What happens if I exceed my event limit?**
-Tracking is never blocked. At 80% you get an email alert, at 100% a dashboard notification, at 120% we contact you to discuss upgrading. Hits are not dropped for exceeding the plan.
+On a paid plan, collection does not stop, throttle or start sampling when you exceed the limit. You get an email at 80%, an email and a dashboard alert at 100%, and an email at 120%; reaching 120% in a single month does not trigger an upgrade. On the free start, measurement pauses when the 1M events are used, and nothing is charged automatically.
 
 **Is there a Data Processing Agreement?**
 Yes. A DPA is available for all clients, documenting data processing practices, security measures, and sub-processor list.
@@ -145,7 +145,7 @@ Yes. A DPA is available for all clients, documenting data processing practices, 
 - https://sealmetrics.com/about — Company and mission
 - https://sealmetrics.com/data-loss-calculator — Interactive data loss calculator
 - https://sealmetrics.com/case-studies — Customer results and success stories
-- https://sealmetrics.com/growth-calculator — Interactive calculator: estimate revenue impact of complete data
+- https://sealmetrics.com/growth-calculator — Interactive calculator: estimate the revenue impact of measuring the traffic lost to the cookie banner
 
 ### Competitor comparisons
 - https://sealmetrics.com/vs-ga4 — Sealmetrics vs Google Analytics 4
