@@ -10,7 +10,7 @@ type Column = "consent" | "location" | "sampling" | "retention" | "attribution" 
 
 const HEADINGS: Record<Locale, Record<Column, string>> = {
   en: {
-    consent: "Visitor who rejects the banner",
+    consent: "Cookies and consent",
     location: "Where the data lives",
     sampling: "Sampling",
     retention: "Retention",
@@ -20,7 +20,7 @@ const HEADINGS: Record<Locale, Record<Column, string>> = {
     scope: "Scope",
   },
   es: {
-    consent: "Visitante que rechaza el banner",
+    consent: "Cookies y consentimiento",
     location: "Dónde están los datos",
     sampling: "Muestreo",
     retention: "Retención",

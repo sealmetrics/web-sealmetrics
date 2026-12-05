@@ -25,7 +25,7 @@ const HEADLINE = "Alternativas a Google Analytics: 9 opciones comparadas para em
 const DESCRIPTION =
   "Nueve alternativas a Google Analytics comparadas: consentimiento, dónde están los datos, muestreo, retención, atribución de ingresos, exportación y precio.";
 const SOCIAL =
-  "Suites enterprise, herramientas ligeras sin cookies y analítica sin consentimiento para atribuir ingresos: nueve alternativas a GA con datos fechados.";
+  "Suites enterprise, herramientas ligeras sin cookies y atribución de ingresos sin cookies: nueve alternativas a GA con datos fechados.";
 
 export const metadata: Metadata = {
   title: "Alternativas a Google Analytics: 9 comparadas (2026)",
@@ -68,12 +68,12 @@ const FAQ = [
   {
     question: "¿Cuál es la mejor alternativa a Google Analytics para una empresa europea?",
     answer:
-      "Depende de por qué la dejas. Si necesitas una suite completa con gestor de etiquetas y de consentimiento, mira Piwik PRO, Adobe Analytics o Piano Analytics. Si tienes una web de contenidos y quieres cifras de tráfico sencillas sin cookies, encajan Plausible, Fathom o Simple Analytics. Si vendes online y necesitas ingresos por canal que incluyan a quien rechaza el banner de cookies, Sealmetrics está hecho para eso.",
+      "Depende de por qué la dejas. Si necesitas una suite completa con gestor de etiquetas y de consentimiento, mira Piwik PRO, Adobe Analytics o Piano Analytics. Si tienes una web de contenidos y quieres cifras de tráfico sencillas sin cookies, encajan Plausible, Fathom o Simple Analytics. Si vendes online y necesitas los ingresos por canal y campaña con una herramienta que no usa cookies, Sealmetrics está hecho para eso.",
   },
   {
     question: "¿Qué alternativa a Google Analytics no necesita banner de cookies?",
     answer:
-      "Varias herramientas están pensadas para funcionar sin consentimiento: Sealmetrics, etracker en su modo por defecto, Plausible, Fathom y Simple Analytics, y Matomo, Piwik PRO, Piano y Adobe con configuraciones restringidas. Que haga falta banner lo decide cada autoridad nacional, no el fabricante: España, Francia, Italia y Reino Unido aceptan la medición de audiencia con condiciones, y en Alemania no está resuelto. Si tu web carga además GA4, el píxel de Meta u otras etiquetas, el banner sigue siendo necesario para ellas.",
+      "Plausible, Fathom y Simple Analytics afirman que su analítica no necesita banner, y etracker funciona sin cookies por defecto; Matomo, Piwik PRO, Piano y Adobe documentan configuraciones restringidas. Sealmetrics no usa cookies ni guarda nada en el dispositivo. Que haga falta banner lo decide cada autoridad nacional, y depende de lo que midas, no del fabricante. Si tu web carga además GA4, el píxel de Meta u otras etiquetas, el banner sigue siendo necesario para ellas.",
   },
   {
     question: "¿Qué alternativas a Google Analytics guardan los datos en la UE?",
@@ -83,17 +83,17 @@ const FAQ = [
   {
     question: "¿Cuáles son los principales competidores de Google Analytics?",
     answer:
-      "En el segmento enterprise, Adobe Analytics, Piwik PRO y Piano Analytics. En analítica de código abierto y autoalojada, Matomo. Entre las herramientas ligeras de privacidad, Plausible, Fathom y Simple Analytics. Y un grupo más reciente que mide sin consentimiento para atribuir ingresos, donde está Sealmetrics.",
+      "En el segmento enterprise, Adobe Analytics, Piwik PRO y Piano Analytics. En analítica de código abierto y autoalojada, Matomo. Entre las herramientas ligeras de privacidad, Plausible, Fathom y Simple Analytics. Y herramientas sin cookies pensadas para atribuir ingresos, donde está Sealmetrics.",
   },
   {
     question: "¿Puedo usar una alternativa junto a GA4 en lugar de sustituirlo?",
     answer:
-      "Sí, y es la forma más segura de decidir. Usa las dos durante 30 días y compara cada una con los pedidos de tu tienda o los leads de tu CRM. GA4 sigue detrás del banner de consentimiento; una herramienta pensada para medir sin consentimiento va fuera del gestor de consentimiento, en la plantilla base.",
+      "Sí, y es la forma más segura de decidir. Usa las dos durante 30 días y compara cada una con los pedidos de tu tienda o los leads de tu CRM. GA4 sigue detrás del banner de consentimiento; pregunta a tu DPO dónde va la segunda herramienta en tu configuración de consentimiento.",
   },
   {
     question: "¿Qué alternativa atribuye los ingresos de eCommerce a cada canal?",
     answer:
-      "Sealmetrics atribuye los ingresos a canal, campaña y creatividad con último clic por sesión, incluidas las visitas de quien rechaza el banner. Piwik PRO, Adobe, Piano y Matomo ofrecen varios modelos de atribución cuando se permiten cookies. Plausible atribuye ingresos a fuente y campaña en su plan Business y Fathom a la primera fuente de la visita; Simple Analytics no tiene informes de ingresos, aunque el importe del pedido puede enviarse como metadato de evento.",
+      "Sealmetrics atribuye los ingresos a canal, campaña y creatividad con último clic por sesión. Piwik PRO, Adobe, Piano y Matomo ofrecen varios modelos de atribución cuando se permiten cookies. Plausible atribuye ingresos a fuente y campaña en su plan Business y Fathom a la primera fuente de la visita; Simple Analytics no tiene informes de ingresos, aunque el importe del pedido puede enviarse como metadato de evento.",
   },
   {
     question: "¿Cuánto cuestan las alternativas a Google Analytics?",
@@ -103,7 +103,7 @@ const FAQ = [
   {
     question: "¿Cuándo conviene quedarse en GA4?",
     answer:
-      "Cuando las pujas de Google Ads son el centro de tu marketing, porque los eventos clave de GA4 alimentan directamente las conversiones y las pujas, y cuando necesitas análisis a nivel de usuario, como las exploraciones de usuario. Además, GA4 es gratis. Si eso pesa más que las visitas que rechazan el consentimiento, quédate y valora una segunda herramienta solo para los ingresos por canal.",
+      "Cuando las pujas de Google Ads son el centro de tu marketing, porque los eventos clave de GA4 alimentan directamente las conversiones y las pujas, y cuando necesitas análisis a nivel de usuario, como las exploraciones de usuario. Además, GA4 es gratis. Si eso es lo que más pesa, quédate y valora una segunda herramienta solo para los ingresos por canal.",
   },
 ];
 
@@ -167,7 +167,7 @@ export default function Page() {
           dateModified: CHECKED_ON,
           author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez" },
           criteria: [
-            "Qué pasa con el visitante que rechaza el banner de cookies",
+            "Cookies, almacenamiento en el dispositivo y consentimiento",
             "Dónde se guardan y procesan los datos",
             "Muestreo de datos",
             "Retención de datos",
@@ -216,11 +216,10 @@ export default function Page() {
               Las alternativas a Google Analytics se reparten en tres grupos. Las suites
               enterprise (Adobe Analytics, Piwik PRO, Piano Analytics) sustituyen a GA con
               más control y soporte. Las herramientas ligeras sin cookies (Plausible,
-              Fathom, Simple Analytics) dan cifras de tráfico sencillas sin banner. La
-              analítica sin consentimiento para atribuir ingresos (Sealmetrics) mide a
-              quien rechaza las cookies y liga los ingresos a cada canal. Tres preguntas
-              deciden cuál encaja: el banner, la atribución de ingresos y dónde viven los
-              datos.
+              Fathom, Simple Analytics) dan cifras de tráfico sencillas sin cookies. La
+              atribución de ingresos sin cookies (Sealmetrics) liga los ingresos a cada
+              canal sin guardar nada en el dispositivo. Tres preguntas deciden cuál encaja:
+              cookies y consentimiento, atribución de ingresos y dónde viven los datos.
             </p>
           </QuickAnswer>
 
@@ -256,7 +255,7 @@ export default function Page() {
             <h2 className={h2}>Cómo las hemos comparado</h2>
             <p>Siete criterios, los mismos que pregunta una revisión de proveedor:</p>
             <ul className={dashList}>
-              <li><strong>El visitante que rechaza el banner:</strong> si esa visita se mide, se modela, se reduce o se pierde.</li>
+              <li><strong>Cookies y consentimiento:</strong> qué guarda la herramienta en el dispositivo y qué pasa con quien rechaza el banner en las que lo necesitan.</li>
               <li>
                 <strong>Dónde están los datos:</strong> el país donde se guardan y procesan, que decide
                 si hay transferencia internacional. Ver{" "}
@@ -304,8 +303,8 @@ export default function Page() {
               bestFor={
                 <>
                   Equipos de eCommerce y captación de leads en Europa que pagan medios y
-                  necesitan los ingresos por canal, campaña y creatividad, incluidas las
-                  visitas de quien rechaza el banner.
+                  necesitan los ingresos por canal, campaña y creatividad con una
+                  herramienta que no usa cookies.
                 </>
               }
               watchOut={
@@ -315,8 +314,8 @@ export default function Page() {
                   publicitarios, así que no hay informe de ROAS. El identificador de sesión es
                   un hash de características del navegador que nuestra propia documentación
                   califica de huella del dispositivo en sentido técnico: nunca se escribe en
-                  el dispositivo y se renueva cada día, y si queda exento de consentimiento lo
-                  valora tu autoridad. Para un blog personal encaja mejor una herramienta
+                  el dispositivo y se renueva cada día. Si hace falta consentimiento depende de
+                  tu autoridad y de lo que midas. Para un blog personal encaja mejor una herramienta
                   ligera.
                 </>
               }
@@ -324,11 +323,9 @@ export default function Page() {
               <p>
                 Es la nuestra, tenlo en cuenta. Sealmetrics es{" "}
                 <Link href="/es/glossary/cookieless-analytics" className={link}>analítica sin cookies</Link>{" "}
-                pensada para no necesitar consentimiento: no guarda nada en el dispositivo,
-                así que quien rechaza el banner se mide igual que quien acepta. El dato está
-                seudonimizado, no es anónimo, y que se aplique la exención de consentimiento
-                depende de cada autoridad: España, Francia, Italia y Reino Unido la admiten
-                con condiciones y en Alemania no está resuelto (más contexto en{" "}
+                que no usa cookies ni guarda nada en el dispositivo. El dato está
+                seudonimizado, no es anónimo, y si hace falta consentimiento depende de tu
+                autoridad y de lo que midas (más contexto en{" "}
                 <Link href="/es/gdpr-analytics" className={link}>nuestra guía para la revisión del DPO</Link>).
                 Los datos de visitantes se alojan y procesan solo en Dublín, los informes no
                 se muestrean, la retención es de 24 meses en todos los planes y la atribución
@@ -517,10 +514,10 @@ export default function Page() {
             <p>
               No hace falta decidir a ciegas. Instala la alternativa junto a GA4 y
               mantén las dos durante 30 días. Después compara cada una, por canal, con los
-              pedidos de tu tienda o los leads de tu CRM. GA4 sigue detrás del banner; una
-              herramienta pensada para medir sin consentimiento va fuera del gestor de
-              consentimiento, en la plantilla base. Mantén el banner para las etiquetas que
-              lo necesitan, como GA4 o el píxel de Meta. Para tiendas online, lee también{" "}
+              pedidos de tu tienda o los leads de tu CRM. GA4 sigue detrás del banner, junto con
+              las etiquetas que lo necesitan, como el píxel de Meta; dónde va la segunda
+              herramienta en tu configuración de consentimiento es una pregunta para tu
+              DPO. Para tiendas online, lee también{" "}
               <Link href="/es/for/ecommerce" className={link}>analítica para eCommerce</Link>.
             </p>
           </div>
@@ -532,7 +529,7 @@ export default function Page() {
       <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[760px] mx-auto px-5 sm:px-8">
           <h2 className="text-[1.75rem] font-semibold tracking-[-0.03em] text-ink leading-[1.25] mb-4">
-            Mide las visitas que tu banner esconde
+            Compáralo con GA4 sobre tus propios pedidos
           </h2>
           <p className="text-[1.05rem] leading-[1.8] text-ink">
             Usa Sealmetrics junto a GA4 durante 30 días y compara los dos con tus pedidos.

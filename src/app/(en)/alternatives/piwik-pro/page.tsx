@@ -78,12 +78,12 @@ const FAQ = [
   {
     question: "What are the best alternatives to Piwik PRO?",
     answer:
-      "It depends on why you are leaving. To stay on a suite you can self-host, Matomo. To move to another enterprise suite, Adobe Analytics or Piano Analytics. To measure without depending on consent and attribute revenue by channel, Sealmetrics. For simple traffic numbers, Plausible or Simple Analytics. GA4 with Consent Mode is the free option, with data stored outside the EU.",
+      "It depends on why you are leaving. To stay on a suite you can self-host, Matomo. To move to another enterprise suite, Adobe Analytics or Piano Analytics. To attribute revenue by channel with a tool that sets no cookies, Sealmetrics. For simple traffic numbers, Plausible or Simple Analytics. GA4 with Consent Mode is the free option, with data stored outside the EU.",
   },
   {
-    question: "Is there a Piwik PRO alternative that measures visitors who reject cookies?",
+    question: "Is there a Piwik PRO alternative that sets no cookies?",
     answer:
-      "Sealmetrics measures a visitor who rejects the banner the same way as one who accepts, because it stores nothing on the device; it is designed not to need consent, and whether the exemption applies depends on each authority (Germany has not settled it). Plausible and Simple Analytics also count visits without cookies, with simpler reports. Piwik PRO itself can collect anonymous data from visitors who decline, with less detail.",
+      "Sealmetrics, Plausible and Simple Analytics set no cookies; Sealmetrics also stores nothing else on the device and re-keys its session identifier daily. Whether consent is required depends on your authority and on what you measure. Piwik PRO itself can collect anonymous data from visitors who decline, with less detail.",
   },
   {
     question: "What does Piwik PRO lose when visitors don't consent?",
@@ -108,12 +108,12 @@ const FAQ = [
   {
     question: "Can I keep Piwik PRO's tag manager or consent manager and use another tool for analytics?",
     answer:
-      "Yes. Piwik PRO's Tag Manager and consent manager come with its plans, so keeping them means keeping a Piwik PRO subscription next to the new analytics tool. Sealmetrics has no tag manager or consent manager of its own, so it sits alongside them; its pixel goes outside the consent manager, in the base template, not in the analytics consent category.",
+      "Yes. Piwik PRO's Tag Manager and consent manager come with its plans, so keeping them means keeping a Piwik PRO subscription next to the new analytics tool. Sealmetrics has no tag manager or consent manager of its own, so it sits alongside them; where it goes in your consent setup is a question for your DPO.",
   },
   {
     question: "When is Piwik PRO still the right choice?",
     answer:
-      "When you need visitor-level analysis, use the whole suite including data activation, need a private cloud or a specific data centre, or want several attribution models for visitors who give consent. Piwik PRO does these things and the alternatives that measure without consent, Sealmetrics included, deliberately do not.",
+      "When you need visitor-level analysis, use the whole suite including data activation, need a private cloud or a specific data centre, or want several attribution models for visitors who give consent. Piwik PRO does these things and the cookieless alternatives, Sealmetrics included, deliberately do not.",
   },
 ];
 
@@ -177,7 +177,7 @@ export default function Page() {
           dateModified: CHECKED_ON,
           author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez" },
           criteria: [
-            "Behaviour when a visitor rejects the cookie banner",
+            "Cookies, device storage and consent",
             "Where the data is stored and processed",
             "Product scope: analytics, tag manager, consent manager, CDP",
             "Attribution models",
@@ -222,8 +222,8 @@ export default function Page() {
             <p>
               The right Piwik PRO alternative depends on why you are leaving. To stay on a
               suite you can self-host, Matomo. For another enterprise suite, Adobe
-              Analytics or Piano Analytics. To measure without depending on consent and
-              attribute revenue by channel, Sealmetrics. For simple traffic numbers,
+              Analytics or Piano Analytics. To attribute revenue by channel with a tool
+              that sets no cookies, Sealmetrics. For simple traffic numbers,
               Plausible or Simple Analytics. Piwik PRO remains the stronger choice for
               visitor-level analysis and data activation.
             </p>
@@ -326,8 +326,8 @@ export default function Page() {
               bestFor={
                 <>
                   eCommerce and lead-generation teams in Europe that mainly use Piwik PRO
-                  for campaign and revenue reporting and want it to include the visitors
-                  who reject the banner.
+                  for campaign and revenue reporting and want it from a tool that sets no
+                  cookies.
                 </>
               }
               giveUp={
@@ -337,7 +337,8 @@ export default function Page() {
                   manager or consent manager, and no ad cost import, so no ROAS. The
                   session identifier is a hash of browser characteristics that our own docs
                   call technically a device fingerprint; it is never written to the device
-                  and is re-keyed daily, and whether that is exempt is for your authority.
+                  and is re-keyed daily. Whether consent is required depends on your
+                  authority and on what you measure.
                   No ISO 27001 or SOC 2 certification today.
                 </>
               }
@@ -345,13 +346,10 @@ export default function Page() {
               <p>
                 Ours, so weigh it accordingly. Sealmetrics is{" "}
                 <Link href="/glossary/cookieless-analytics" className={link}>cookieless analytics</Link>{" "}
-                designed not to need consent: no cookies and nothing stored on the device,
-                so a visitor who rejects the banner is treated the same as one who accepts.
-                The data is pseudonymised, not anonymous, and the exemption depends on each
-                authority; the{" "}
-                <Link href="/why-no-consent" className={link}>country table</Link>{" "}
-                lists Spain, France, Italy and the UK with conditions and Germany as not
-                settled. Visitor data is hosted and processed only in Dublin
+                with no cookies and nothing stored on the device. The data is pseudonymised,
+                not anonymous, and whether consent is required depends on your authority and
+                on what you measure; see{" "}
+                <Link href="/gdpr-analytics" className={link}>our GDPR analytics guide</Link>. Visitor data is hosted and processed only in Dublin
                 (<Link href="/glossary/analytics-data-residency" className={link}>data residency</Link>),
                 reports are not sampled, retention is fixed at 24 months, and revenue is
                 attributed to channel and campaign on{" "}
@@ -462,9 +460,8 @@ export default function Page() {
               them and measure with another tool; since those modules come with Piwik PRO
               plans, that means keeping a Piwik PRO subscription next to the new tool.
               Sealmetrics has no tag manager or consent manager of its own, so it sits
-              alongside either. One rule matters: its pixel goes outside the consent
-              manager, in the base template, not in the analytics consent category, or it
-              will only see the visitors who accept.
+              alongside either; where it goes in your consent setup is a question for your
+              DPO.
             </p>
 
             <h2 className={h2}>When to stay on Piwik PRO</h2>
@@ -473,7 +470,7 @@ export default function Page() {
               returning visitors; if you use the whole suite, including data activation
               for audiences; if you need a private cloud or a specific data centre; or if
               several attribution models on consented traffic matter more to you than
-              campaign reporting on the visitors who decline. Piwik PRO does these things,
+              cookieless campaign reporting. Piwik PRO does these things,
               and Sealmetrics deliberately does not.
             </p>
 
