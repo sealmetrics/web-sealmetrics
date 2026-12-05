@@ -57,8 +57,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
     key: "sealmetrics",
     name: "Sealmetrics",
     consent: {
-      en: "Measured the same way as one who accepts: no cookies, nothing stored on the device. Designed not to need consent; the exemption depends on each authority (Germany: not settled)",
-      es: "Se mide igual que quien acepta: sin cookies, nada guardado en el dispositivo. Pensado para no necesitar consentimiento; la exención depende de cada autoridad (Alemania: no resuelto)",
+      en: "No cookies and nothing stored on the device; the session identifier is re-keyed daily and cannot be rebuilt. Whether consent is required depends on your authority and on what you measure",
+      es: "Sin cookies y sin guardar nada en el dispositivo; el identificador de sesión cambia de clave cada día y no se puede reconstruir. Si hace falta consentimiento depende de tu autoridad y de lo que midas",
     },
     location: {
       en: "Visitor data hosted and processed only in the EU (Dublin)",
