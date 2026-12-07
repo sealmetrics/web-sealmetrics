@@ -40,7 +40,7 @@ export function HomeJsonLd({ locale }: { locale: Locale }) {
       <JsonLd
         data={speakableWebPageSchema({
           url,
-          name: es ? "Sealmetrics — Analítica verificada para agentes de IA" : "Sealmetrics — Verified analytics for AI agents",
+          name: es ? "Sealmetrics — Analítica web sin cookies para eCommerce y hoteles" : "Sealmetrics — Cookieless web analytics for eCommerce and hotels",
         })}
       />
       <JsonLd

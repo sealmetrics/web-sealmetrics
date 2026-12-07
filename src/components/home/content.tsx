@@ -31,8 +31,15 @@ export function homeCopy(l: Locale) {
     return {
       hero: {
         announce: "Nuevo · Conecta Sealmetrics a Claude o ChatGPT",
-        h1: "Analítica verificada ",
-        h1Glow: "para agentes de IA.",
+        h1: "Analítica web sin cookies ",
+        h1Glow: "que atribuye ingresos.",
+        sub: "Sealmetrics es una plataforma de analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA.",
+        proof: (
+          <>
+            Caso medido: en Incapto, GA4 no registró el 29 % de las visitas en 48 días.{" "}
+            <A to={h("/for/ecommerce/")}>Para eCommerce</A> · <A to={h("/for/hotels/")}>Para hoteles</A>
+          </>
+        ),
         use: "Conecta Claude, ChatGPT o tu propio agente a los datos de tu negocio.",
         cta: "Abrir mi cuenta gratis",
         ghost: "Ver un agente en acción",
@@ -65,13 +72,14 @@ export function homeCopy(l: Locale) {
       },
       roas: {
         eyebrow: "Ingresos por campaña",
-        h2: "Contrasta lo que atribuye cada plataforma ",
-        h2Soft: "con lo que registró tu tienda.",
+        h2: "Contrasta lo que cada plataforma se atribuye ",
+        h2Soft: "con lo que registra tu tienda.",
         sub: (
           <>
             Cada plataforma informa de los ingresos que atribuye a cada campaña. Sealmetrics{" "}
             <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos que registra tu tienda</A>. Compara las dos cifras,
-            campaña a campaña, a último clic.
+            campaña a campaña, a último clic. El coste lo pone tu plataforma de anuncios; Sealmetrics pone los ingresos
+            medidos, y la división para obtener el ROAS la haces tú o tu asistente.
           </>
         ),
         note: (
@@ -251,8 +259,15 @@ export function homeCopy(l: Locale) {
   return {
     hero: {
       announce: "New · Connect Sealmetrics to Claude or ChatGPT",
-      h1: "Verified analytics ",
-      h1Glow: "for AI agents.",
+      h1: "Cookieless web analytics ",
+      h1Glow: "that attributes revenue.",
+      sub: "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants.",
+      proof: (
+        <>
+          Measured case: at Incapto, GA4 missed 29% of visits over 48 days.{" "}
+          <A to={h("/for/ecommerce/")}>For eCommerce</A> · <A to={h("/for/hotels/")}>For hotels</A>
+        </>
+      ),
       use: "Connect Claude, ChatGPT or your own agent to your business data.",
       cta: "Open my free account",
       ghost: "See an agent at work",
@@ -285,13 +300,14 @@ export function homeCopy(l: Locale) {
     },
     roas: {
       eyebrow: "Revenue by campaign",
-      h2: "Check what each platform credits ",
-      h2Soft: "against what your store recorded.",
+      h2: "Check what each platform claims ",
+      h2Soft: "against what your store records.",
       sub: (
         <>
           Your platforms report the revenue they credit to each campaign. Sealmetrics{" "}
           <A to={h("/use-cases/revenue-attribution/")}>counts the revenue your store records</A>. Compare the two figures,
-          campaign by campaign, last-click.
+          campaign by campaign, last-click. Your ad platform supplies the cost; Sealmetrics supplies the measured
+          revenue, and you or your assistant do the division to get ROAS.
         </>
       ),
       note: (

@@ -109,7 +109,7 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
 - /why-no-consent — What the consent rules ask of analytics and how Sealmetrics is built, answered for the marketer with drawings: what a cookie tool does to the device vs an empty device store, the ephemeral daily-rotating identifier, the three questions of the ePrivacy audience-measurement exemption, the conditions a DPO checks, what you get and what you do not (no returning visitors, no remarketing), the installation mistake of personal data in URLs, a by-country table, paste-ready text for the DPO and the privacy policy, and a 30-day side-by-side with GA4. Whether consent is required depends on the national authority; in Germany it is not settled
 
 ## Core pages
-- / — Homepage: cookieless analytics for eCommerce. Measure your traffic with no cookies and no models, EU-hosted
+- / — Homepage: Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants. Measured case (Incapto), revenue by campaign against platform claims, EU-hosted
 - /why-sealmetrics — The case in one page: consent banners hide the visitors who reject them (in our experience with clients, between 40% and 60% of traffic doesn't accept cookies), tracking prevention erases conversions, and ROAS gets defended on what survived
 - /product — Full platform overview: data capture, last-click revenue attribution, API, BigQuery and read-only MCP
 - /how-it-works — Technical explanation of cookieless first-party server-side collection
@@ -362,7 +362,7 @@ Pillars (ES):
 - /es/por-que-sin-consentimiento — Qué exige la norma de consentimiento a la analítica y cómo está hecho Sealmetrics, contestado para el marketer con dibujos: qué hace una herramienta con cookies en el dispositivo frente al almacenamiento vacío, el identificador efímero que rota cada día, las tres preguntas de la excepción de medición de audiencia de ePrivacy, las condiciones que comprueba un DPO, qué tienes y qué no (sin recurrentes, sin remarketing), el error de instalación de meter datos personales en las URL, tabla por país, textos listos para el DPO y la política de privacidad, y 30 días en paralelo con GA4. Si hace falta consentimiento depende de cada autoridad; en Alemania no está asentado
 
 Core pages (ES):
-- /es/ — Homepage (ES)
+- /es/ — Portada: plataforma de analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA
 - /es/why-sealmetrics — Por qué Sealmetrics: los banners ocultan a quien los rechaza (en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies), y el ROAS se defiende sobre la fracción que sobrevivió
 - /es/product — Plataforma completa
 - /es/how-it-works — Cómo funciona la analítica sin cookies
