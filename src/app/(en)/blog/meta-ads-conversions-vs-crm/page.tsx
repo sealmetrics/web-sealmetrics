@@ -95,7 +95,7 @@ const FAQ = [
   {
     question: "Does Sealmetrics send conversions back to Meta?",
     answer:
-      "No. Sealmetrics does not push conversions to ad platforms, so Meta's pixel or Conversions API keeps feeding its bidding. Sealmetrics measures, without consent loss, the conversions and revenue from visits that arrived from Meta ads, identified by their UTMs, and that total is what you set next to the CRM.",
+      "No. Sealmetrics does not push conversions to ad platforms, so Meta's pixel or Conversions API keeps feeding its bidding. Sealmetrics measures, without cookies, the conversions and revenue from visits that arrived from Meta ads, identified by their UTMs, and that total is what you set next to the CRM.",
   },
 ];
 
@@ -145,7 +145,7 @@ export default function MetaAdsConversionsVsCrmPage() {
             the conversions its ads may have influenced, within its own attribution
             setting and partly modelled; the CRM counts the leads and orders that
             exist. Reconcile them on weekly totals with a third figure in the middle:
-            conversions measured on your site from Meta traffic, without consent loss.
+            conversions measured on your site from Meta traffic, without cookies.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
@@ -185,7 +185,7 @@ export default function MetaAdsConversionsVsCrmPage() {
                   <tr>
                     <th className={th}></th>
                     <th className={th}>Meta Ads Manager</th>
-                    <th className={th}>Site analytics, without consent loss</th>
+                    <th className={th}>Cookieless site analytics</th>
                     <th className={th}>CRM or order system</th>
                   </tr>
                 </thead>
@@ -277,8 +277,7 @@ export default function MetaAdsConversionsVsCrmPage() {
               Sealmetrics does not do it either, by design: it does not identify users
               and it does not store order IDs. What it gives you is the middle column of
               the table above — conversions and revenue from sessions that arrived from
-              Meta ads, measured whether or not the visitor accepted
-              the banner, and credited by{" "}
+              Meta ads, measured without cookies, and credited by{" "}
               <Link href="/glossary/last-click-attribution" className={link}>last click</Link>{" "}
               within the session. That column is what turns two incompatible numbers
               into three comparable ones.
@@ -334,7 +333,7 @@ export default function MetaAdsConversionsVsCrmPage() {
             </p>
           </div>
 
-          <CommercialModule hook="Meta says one number, your CRM another? We measure conversions from Meta traffic without consent loss and set them between the two, week by week." />
+          <CommercialModule hook="Meta says one number, your CRM another? We measure conversions from Meta traffic without cookies and set them between the two, week by week." />
 
           <RelatedReading currentSlug={SLUG} />
 

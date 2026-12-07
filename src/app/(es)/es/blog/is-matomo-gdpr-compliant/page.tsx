@@ -288,24 +288,25 @@ export default function Page() {
               La alternativa arquitectónica
             </h2>
             <p>
-              Hay una segunda vía al mismo sitio, y es la que no depende de
-              sostener una configuración correcta en el tiempo. Si una herramienta
-              no escribe nada en el dispositivo, no conserva identificadores
-              persistentes y usa lo que lee solo para las estadísticas de audiencia
-              de la propia web, encaja por construcción en la exención de medición
-              de audiencia del artículo 5(3). Si además no guarda datos que identifiquen a
-              nadie, la parte del RGPD se reduce a un identificador seudonimizado que
-              rota cada día. El cumplimiento deja de
-              ser un ajuste que tu equipo tiene que mantener y demostrar, y pasa a
-              ser una propiedad de cómo se recoge el dato.
+              Hay una segunda vía, y no depende de sostener una configuración
+              correcta en el tiempo. Una herramienta puede no escribir nada en el
+              dispositivo, no conservar identificadores persistentes y usar lo
+              que lee solo para las estadísticas de audiencia de la propia web.
+              Leer propiedades del dispositivo puede seguir contando como acceso
+              según el artículo 5(3), así que si hace falta consentimiento
+              depende de tu autoridad y de lo que midas; ver{" "}
+              <Link href="/es/gdpr-analytics" className={linkCls}>
+                /es/gdpr-analytics
+              </Link>
+              . En la parte del RGPD queda un identificador seudonimizado que
+              se vuelve a cifrar cada día en nuestros servidores, con su base legal.
             </p>
             <p>
-              Esa es la base de la{" "}
+              Así se plantea{" "}
               <Link href="/es/consentless-analytics" className={linkCls}>
-                analítica sin consentimiento
-              </Link>
-              , y por eso el problema de cobertura no reaparece: no hay banner que
-              rechazar ni configuración exenta contra la que cambiar features. Los
+                la exención de medición de audiencia
+              </Link>{" "}
+              desde la arquitectura y no desde la configuración. Los
               límites son reales y conviene decirlos sin rodeos — sin análisis a
               nivel individual, sin costura entre sesiones, sin activación de
               audiencias, porque todo eso necesita exactamente los identificadores
@@ -336,8 +337,7 @@ export default function Page() {
               visita del martes con la compra de esa misma persona el jueves está
               respondiendo una pregunta más estrecha de la que la mayoría de equipos
               de eCommerce cree estar comprando. Eso no es un defecto de Matomo. Es
-              el precio de llegar al cumplimiento por configuración en vez de por
-              arquitectura.
+              lo que cuesta una configuración exenta.
             </p>
             <p className="text-[0.95rem] text-text-tertiary pt-4">
               Este artículo analiza cómo la tecnología interactúa con la norma; no
@@ -348,7 +348,7 @@ export default function Page() {
 
           <CommercialModule
             locale="es"
-            hook="Si la configuración conforme de Matomo es justo la que deja de reconocer visitantes recurrentes, el trato es medición a cambio de papeleo. Mira cómo se ve la medición sin banner y sin pérdida por consentimiento sobre tu propio tráfico."
+            hook="Si la configuración conforme de Matomo es justo la que deja de reconocer visitantes recurrentes, el trato es medición a cambio de papeleo. Mira cómo se ve la medición agregada y sin cookies sobre tu propio tráfico."
           />
 
           <div className="mt-16 pt-10 border-t border-warm-100">
@@ -366,7 +366,7 @@ export default function Page() {
                 href="/es/blog/gdpr-analytics-without-consent"
                 className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
-                Analítica conforme con RGPD sin banners
+                RGPD y analítica: cuándo hace falta banner
               </Link>
               <Link
                 href="/es/vs/matomo"

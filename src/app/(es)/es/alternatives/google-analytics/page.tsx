@@ -12,10 +12,10 @@ import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Alternativas a Google Analytics — Sealmetrics",
-  description: "¿Buscando una alternativa a GA que no commoditice tus datos? Sealmetrics es otra categoría: completo, UE-hosted, grado enterprise.",
+  description: "¿Buscando una alternativa a GA que no commoditice tus datos? Sealmetrics es otra categoría: medido, no modelado, alojado en la UE, grado enterprise.",
   openGraph: {
     title: "Alternativas a Google Analytics — Sealmetrics",
-    description: "¿Buscando una alternativa a GA que no commoditice tus datos? Sealmetrics es otra categoría: completo, UE-hosted, grado enterprise.",
+    description: "¿Buscando una alternativa a GA que no commoditice tus datos? Sealmetrics es otra categoría: medido, no modelado, alojado en la UE, grado enterprise.",
     type: "website",
     images: [ogImage("/es/alternatives/google-analytics/")],
     url: "https://sealmetrics.com/es/alternatives/google-analytics/",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Alternativas a Google Analytics — Sealmetrics",
-    description: "¿Buscando una alternativa a GA que no commoditice tus datos? Sealmetrics es otra categoría: completo, UE-hosted, grado enterprise.",
+    description: "¿Buscando una alternativa a GA que no commoditice tus datos? Sealmetrics es otra categoría: medido, no modelado, alojado en la UE, grado enterprise.",
     images: [ogImage("/es/alternatives/google-analytics/")],
   },
   alternates: { canonical: "https://sealmetrics.com/es/alternatives/google-analytics/", languages: getAlternatesEs("/alternatives/google-analytics") },
@@ -39,7 +39,7 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "Alternativas a Google Analytics", url: "/es/alternatives/google-analytics" }])} />
       <JsonLd data={comparisonPageSchema({
         name: "Alternativas a Google Analytics — Sealmetrics",
-        description: "Alternativa enterprise a Google Analytics para empresas europeas que necesitan datos completos y residencia UE.",
+        description: "Alternativa enterprise a Google Analytics para empresas europeas que necesitan datos medidos, no modelados, y residencia UE.",
         url: "/es/alternatives/google-analytics",
         competitor: competitor("google-analytics"),
         datePublished: "2026-04-15",
@@ -51,7 +51,7 @@ export default function Page() {
           "Residencia de datos y postura Schrems II",
           "Muestreo a escala",
           "Export BigQuery a resolución completa",
-          "Qué puede leer un agente IA (dataset completo vs subconjunto post-consentimiento)",
+          "Qué puede leer un agente IA (dataset medido sin cookies vs subconjunto post-consentimiento)",
           "Pricing y propiedad de los datos",
         ],
       })} />

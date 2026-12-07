@@ -231,8 +231,8 @@ export default function MeetSealAiPage() {
               </li>
               <li>
                 <strong>The prompt is born clean.</strong> Sealmetrics is
-                consentless analytics: we never store IPs, set cookies or keep
-                persistent visitor identifiers in the first place. So there is no personal identifier
+                cookieless analytics: we never store IPs or keep persistent
+                visitor identifiers in the first place. So there is no personal identifier
                 to send to the AI, even before privacy controls apply.
               </li>
             </ul>

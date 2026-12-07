@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 const URL = "/es/gdpr-analytics";
 const TITLE = "Analítica y RGPD sin cookies: la evidencia para tu DPO";
 const DESCRIPTION =
-  "Analítica diseñada para cumplir el RGPD: nada en el dispositivo, ningún dato que identifique a nadie, en la UE. DPA, checklist y AEPD, CNIL y DSK.";
+  "Analítica diseñada para cumplir el RGPD: nada en el dispositivo, ningún identificador directo guardado, en la UE. DPA, checklist y AEPD, CNIL y DSK.";
 const SOCIAL =
   "Un banner o un sello no aguantan la revisión de un DPO. Qué recoge Sealmetrics, adónde va, cuánto se guarda y cómo se lee frente a cada autoridad.";
 

@@ -49,7 +49,7 @@ export default function EducationPage() {
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
         data={articleSchema({
-          headline: "Analytics for education: enquiries and applications by channel, without personal data",
+          headline: "Analytics for education: enquiries and applications by channel, with nothing that identifies a person directly",
           description: DESCRIPTION,
           datePublished: EDUCATION_PUBLISHED,
           dateModified: EDUCATION_MODIFIED,

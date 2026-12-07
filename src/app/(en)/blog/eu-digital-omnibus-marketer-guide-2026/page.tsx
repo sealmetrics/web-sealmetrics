@@ -255,7 +255,7 @@ export default function OmnibusGuidePage() {
           </p>
 
           <CommercialModule
-            hook="Whatever the final text says, consent-free measurement is unaffected — there is nothing to re-paper. See how consentless analytics sidesteps the timeline."
+            hook="Whatever the final text says, check what your analytics stores on the device today. See how cookieless, aggregate measurement works on your own site."
           />
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">

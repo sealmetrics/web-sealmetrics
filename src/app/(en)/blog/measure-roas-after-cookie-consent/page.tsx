@@ -81,7 +81,7 @@ export default function MeasureRoasAfterConsentPage() {
       <JsonLd
         data={howToSchema({
           name: "How to measure ROAS after cookie consent",
-          description: "Seven steps to calculate a return on ad spend per campaign that does not depend on who accepted the cookie banner.",
+          description: "Seven steps to calculate a return on ad spend per campaign, reconciled with your real orders.",
           url: URL,
           steps: STEPS,
         })}
@@ -104,7 +104,7 @@ export default function MeasureRoasAfterConsentPage() {
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
             To measure ROAS after cookie consent, calculate it twice: once with the
             revenue each ad platform reports, and once with revenue measured
-            without consent loss and reconciled with your real orders, both divided by the
+            by a cookieless tool and reconciled with your real orders, both divided by the
             same spend. Use the platform number to bid inside the platform and the
             measured number to move budget between channels.
           </p>
@@ -113,7 +113,7 @@ export default function MeasureRoasAfterConsentPage() {
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Consent distorts ROAS in two opposite directions: consent-gated analytics undercounts paid revenue, while ad platforms fill the gap with modelled and view-through conversions credited to their own ads.</li>
-              <li>The undercount is uneven. On Incapto&apos;s Shopify store, GA4 put paid campaigns at 50% of traffic; measured without consent loss they were 62%.</li>
+              <li>The undercount is uneven. On Incapto&apos;s Shopify store, GA4 put paid campaigns at 50% of traffic; in Sealmetrics they were 62%.</li>
               <li>A defensible ROAS needs three things in the same period, timezone and currency: tagged clicks, revenue reconciled with real orders, and spend per campaign from each platform.</li>
               <li>Session-scoped last-click ROAS is a floor for upper-funnel campaigns, not a verdict. Test before cutting them.</li>
               <li>Dreamplace Hotels moved Meta and Google budget once its measured sales were checked against the CRM total.</li>
@@ -148,7 +148,7 @@ export default function MeasureRoasAfterConsentPage() {
               <Link href="/case-studies/incapto" className={link}>Incapto&apos;s Shopify store</Link>,
               Sealmetrics recorded 11% more direct traffic than GA4 but 37–52% more
               traffic from paid campaigns. Paid campaigns were 50% of traffic in GA4
-              and 62% measured without consent loss. An analytics ROAS built on that base
+              and 62% in Sealmetrics. An analytics ROAS built on that base
               makes paid media look worse than it is. Why the lost visits end up as
               direct is explained in{" "}
               <Link href="/blog/why-ga4-shows-direct-none" className={link}>why GA4 shows (direct) / (none)</Link>.
@@ -168,7 +168,7 @@ export default function MeasureRoasAfterConsentPage() {
             <p>
               The result is a ROAS that is too low in analytics and generous in the
               platforms. Averaging the two does not fix it. What fixes it is a revenue
-              figure measured on a base that does not depend on the banner, checked
+              figure measured on a base that does not rely on cookies, checked
               against an order total that no tool produces.
             </p>
 
@@ -221,7 +221,7 @@ export default function MeasureRoasAfterConsentPage() {
 
             <h2 className={h2}>Where measured last-click ROAS is wrong too</h2>
             <p>
-              A measured ROAS is more complete than a consent-gated one, but it is not
+              A measured ROAS is a better base than a consent-gated one, but it is not
               the whole truth about a campaign, and it would be dishonest to present
               it that way:
             </p>
@@ -255,7 +255,7 @@ export default function MeasureRoasAfterConsentPage() {
             </p>
           </div>
 
-          <CommercialModule hook="Three ROAS numbers for one campaign? We measure revenue without consent loss, reconcile it with your orders and set it next to your platform ROAS." />
+          <CommercialModule hook="Three ROAS numbers for one campaign? We measure revenue without cookies, reconcile it with your orders and set it next to your platform ROAS." />
 
           <RelatedReading currentSlug={SLUG} />
 

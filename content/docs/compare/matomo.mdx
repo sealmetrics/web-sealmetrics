@@ -1,5 +1,5 @@
 ---
-title: "Sealmetrics vs Matomo: self-hosted vs consentless cloud"
+title: "Sealmetrics vs Matomo: self-hosted vs cookieless cloud"
 description: "Matomo is GPL and self-hostable; its cookieless mode hashes the IP. Sealmetrics doesn't store the IP or build its identifier from it, and keeps data in Dublin."
 heading: "Sealmetrics vs Matomo"
 ---
@@ -18,7 +18,7 @@ Matomo facts checked 2026-09-04 on matomo.org; each row links to the page it was
 | Identifier between pageviews | Hash of standard device characteristics computed in the browser, not derived from IP, never written to the device; re-keyed server-side with a daily salt destroyed on rotation; live session ~2 h ([details](/docs/security-privacy/what-we-track/)) | Cookie by default; without cookies a `config_id` hashed from OS, browser, plugins, IP address and language, valid for one session and at most 24 h ([source](https://matomo.org/faq/general/how-is-the-visitor-config_id-processed/)) |
 | Visitor IP address | Never stored; country from browser timezone ([details](/docs/security-privacy/country-detection/)) | Processed; "considered personal data, unless you have enabled the IP anonymisation to at least 2 bytes" ([source](https://matomo.org/faq/general/faq_18254/)) |
 | Data residency | Dublin, Ireland only ([details](/docs/security-privacy/data-location/)) | Cloud: Frankfurt, Germany; On-Premise: your choice ([source](https://matomo.org/pricing/)) |
-| Vendor's position on consent | No banner needed for its own measurement (self-assessed; Germany: open question) | "No need for cookie consent screens" once anonymisation techniques are configured ([source](https://matomo.org/gdpr-analytics/)); consent-free operation depends on a checklist of settings ([source](https://matomo.org/faq/new-to-piwik/how-do-i-use-matomo-analytics-without-consent-or-cookie-banner/)) |
+| Vendor's position on consent | No blanket claim: whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/) | "No need for cookie consent screens" once anonymisation techniques are configured ([source](https://matomo.org/gdpr-analytics/)); consent-free operation depends on a checklist of settings ([source](https://matomo.org/faq/new-to-piwik/how-do-i-use-matomo-analytics-without-consent-or-cookie-banner/)) |
 | Accuracy without cookies | Designed for it — no unique-visitor metric to degrade | Unique and returning visitors "will be inaccurate" when cookies are disabled ([source](https://matomo.org/faq/general/faq_156/)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | Not published; Sealmetrics measured ~222 KB on the vendor demo instance, 3 Dec 2026 — varies with installed plugins ([method](/docs/guides/tracker-performance-report/)) |
 | Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | On-Premise free; Cloud has a free trial, paid plans from about €29/month — see [pricing](https://matomo.org/pricing/) |
@@ -37,13 +37,13 @@ Sealmetrics has no cookie mode to switch off. Every hit carries only what's need
 
 ## When Sealmetrics is the better choice
 
-- You want consent-free measurement without a configuration checklist — there is no IP masking to set, no cookie to disable, no User ID feature to leave off.
+- You want cookieless measurement without a configuration checklist — there is no IP masking to set, no cookie to disable, no User ID feature to leave off.
 - You do not want any identifier derived from the IP address, even a daily-rotated hash.
 - You want a light tracker: Matomo's script measured roughly 103 times heavier uncompressed than Sealmetrics' (3 Dec 2026).
 
 ## Frequently asked questions
 
-### Is Matomo's cookieless mode the same as Sealmetrics' consentless design?
+### Is Matomo's cookieless mode the same as Sealmetrics' cookieless design?
 
 No, though both rest on a daily-rotated hash of device characteristics. Matomo's cookieless mode computes a visitor fingerprint (`config_id`) that includes the IP address, rotated daily. Sealmetrics' tracker computes a device-characteristics hash in the browser that includes nothing derived from the IP; it is never written to the device, never stored as sent, and re-keyed on the server with a daily salt that is destroyed on rotation, so two days of the same device cannot be re-linked — not even by Sealmetrics.
 
@@ -63,13 +63,13 @@ No. Sealmetrics starts collecting from the day the tracker is installed and keep
 
 - Matomo is GPLv3 and self-hostable; Sealmetrics is a managed cloud in Dublin.
 - Matomo's cookieless identifier is a daily hash that includes the IP; Sealmetrics derives nothing from the IP.
-- Matomo gives you unique visitors with consent; Sealmetrics measures, without consent, the traffic you lose today to the cookie banner.
+- Matomo gives you unique visitors with consent; Sealmetrics gives you cookieless, aggregate measurement with no persistent identifier.
 
 :::
 
 ## Related documentation
 
-- [How Consentless Tracking Works](/docs/security-privacy/how-consentless-works/)
+- [How Cookieless Tracking Works](/docs/security-privacy/how-consentless-works/)
 - [How Sealmetrics determines the country without IP addresses](/docs/security-privacy/country-detection/)
 - [Tracker performance report](/docs/guides/tracker-performance-report/)
 - [Data Location & Retention](/docs/security-privacy/data-location/)

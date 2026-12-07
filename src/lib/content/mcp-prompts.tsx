@@ -73,7 +73,7 @@ export const mcpPromptsEn: PromptLibraryContent = {
   eyebrow: "AI analytics · MCP prompt library",
   h1: <>Twelve prompts.<br />Four problems.<br /><em>Your own data.</em></>,
   heroBody:
-    "Copy a prompt into Claude, ChatGPT or any assistant connected to the Sealmetrics MCP server and get the answer from your own analytics, measured without consent loss. Each prompt is grouped by the problem it solves, lists the tools it calls and says what it cannot answer.",
+    "Copy a prompt into Claude, ChatGPT or any assistant connected to the Sealmetrics MCP server and get the answer from your own cookieless analytics. Each prompt is grouped by the problem it solves, lists the tools it calls and says what it cannot answer.",
   heroPrimary: { label: "Browse the prompts", href: "#problem-a" },
   heroSecondary: { label: "Read the MCP reference", href: "/docs/mcp/" },
   heroMicro: "Remote MCP endpoint · read-only analytics tools · every plan, Agentic included · data hosted in Dublin",
@@ -137,7 +137,7 @@ export const mcpPromptsEn: PromptLibraryContent = {
         <>
           Size the gap, find where untraceable traffic comes from and check the
           measured total against the store. The argument behind these prompts is on{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
         </>
       ),
       items: [
@@ -394,7 +394,7 @@ export const mcpPromptsEs: PromptLibraryContent = {
   eyebrow: "Analítica con IA · biblioteca de prompts MCP",
   h1: <>Doce prompts.<br />Cuatro problemas.<br /><em>Tus propios datos.</em></>,
   heroBody:
-    "Copia un prompt en Claude, ChatGPT o cualquier asistente conectado al servidor MCP de Sealmetrics y obtén la respuesta de tu propia analítica, medida sin pérdida por consentimiento. Cada prompt está agrupado por el problema que resuelve, indica las herramientas que usa y dice qué no puede responder.",
+    "Copia un prompt en Claude, ChatGPT o cualquier asistente conectado al servidor MCP de Sealmetrics y obtén la respuesta de tu propia analítica sin cookies. Cada prompt está agrupado por el problema que resuelve, indica las herramientas que usa y dice qué no puede responder.",
   heroPrimary: { label: "Ver los prompts", href: "#problem-a" },
   heroSecondary: { label: "Leer la referencia del MCP", href: "/docs/mcp/" },
   heroMicro: "Endpoint MCP remoto · herramientas de analítica de solo lectura · todos los planes, también Agentic · datos alojados en Dublín",
@@ -458,7 +458,7 @@ export const mcpPromptsEs: PromptLibraryContent = {
         <>
           Mide el hueco, encuentra de dónde viene el tráfico sin origen y contrasta el
           total medido con la tienda. El razonamiento detrás de estos prompts está en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">el pilar de dato medido</Link>.
         </>
       ),
       items: [

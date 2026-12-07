@@ -18,13 +18,13 @@ const PILLAR_DATE_PUBLISHED = "2026-05-28";
 const PILLAR_DATE_MODIFIED = "2026-09-21";
 
 export const metadata: Metadata = {
-  title: "Consentless analytics — measuring without cookie banners",
+  title: "Cookieless analytics and consent: what the rules say",
   description:
-    "Consentless analytics: when web measurement can run without cookie banners under GDPR and ePrivacy, the CNIL exemption, and the limits by country.",
+    "When web analytics needs consent under the GDPR and ePrivacy: the CNIL conditions for audience measurement, official sources by country, and the limits.",
   openGraph: {
-    title: "Consentless analytics — built to comply with the GDPR",
+    title: "Cookieless analytics and consent — what the rules say",
     description:
-      "How analytics can be lawful under GDPR and ePrivacy without a consent banner — the architectural path, the authority guidance, the limits.",
+      "What the GDPR and ePrivacy say about consent for web analytics: the conditions authorities set, the official sources, the limits.",
     type: "article",
     images: [ogImage("/consentless-analytics/")],
     url: "https://sealmetrics.com/consentless-analytics/",
@@ -34,8 +34,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Consentless analytics — built to comply with the GDPR",
-    description: "How analytics can be lawful under GDPR and ePrivacy without a consent banner — the architectural path, the authority guidance, the limits.",
+    title: "Cookieless analytics and consent — what the rules say",
+    description: "What the GDPR and ePrivacy say about consent for web analytics: the conditions authorities set, the official sources, the limits.",
     images: [ogImage("/consentless-analytics/")],
   },
   alternates: {
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "Is consentless analytics actually legal under GDPR?",
+    q: "Does cookieless analytics need consent under the GDPR and ePrivacy?",
     a: "It depends on the actual processing and applicable rules. Review whether personal data is processed, whether information is stored on or read from a device, and whether an exemption applies. The CNIL describes a conditional exemption for audience measurement. The other official sources linked below should be reviewed on their own terms; they do not establish a uniform exemption or certify a product.",
   },
   {
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: "Do I still need a cookie banner for other reasons?",
-    a: "Possibly — for Google Ads pixels, Meta pixels, A/B testing tools or any third-party script that does set cookies. Sealmetrics removes the analytics-specific reason for the banner, not every reason. Many teams reduce the banner's scope (or eliminate it on pages without ad pixels) once analytics moves to a consentless layer.",
+    a: "Possibly — for Google Ads pixels, Meta pixels, A/B testing tools or any third-party script that does set cookies. Whether Sealmetrics itself needs consent depends on your authority and on what you measure; see /gdpr-analytics.",
   },
   {
     q: "How does this differ from \"consent-light\" or \"privacy-friendly\" tools?",
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "What about Schrems II and US transfers?",
-    a: "Review the hosting location, sub-processors, remote access and actual data flows in the current DPA and TPSR package. Assess transfer requirements against that deployment; an EU hosting address alone does not settle every transfer question.",
+    a: "Review the hosting location, sub-processors, remote access and actual data flows in the current DPA and Security Overview. Assess transfer requirements against that deployment; an EU hosting address alone does not settle every transfer question.",
   },
   {
     q: "Can the legal basis change if I add CRM or marketing tools later?",
@@ -107,24 +107,24 @@ const authorities = [
 export default function ConsentlessAnalyticsPillar() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Consentless analytics" }]} />
+      <Breadcrumbs items={[{ label: "Cookieless analytics and consent" }]} />
       <JsonLd
         data={breadcrumbSchema([
-          { name: "Consentless analytics", url: "/consentless-analytics" },
+          { name: "Cookieless analytics and consent", url: "/consentless-analytics" },
         ])}
       />
       <JsonLd
         data={speakableWebPageSchema({
           url: "/consentless-analytics",
-          name: "Consentless analytics — web measurement without banners",
+          name: "Cookieless analytics and consent — what the rules say",
         })}
       />
       <JsonLd
         data={articleSchema({
           headline:
-            "Consentless analytics — when web measurement can run without cookie banners",
+            "Cookieless analytics and consent — what the GDPR and ePrivacy require",
           description:
-            "How analytics can be lawful under GDPR and ePrivacy without a consent banner. The conditions to assess, official regulatory sources, and the compliance documentation.",
+            "What the GDPR and ePrivacy require of web analytics. The conditions to assess, official regulatory sources, and the compliance documentation.",
           datePublished: PILLAR_DATE_PUBLISHED,
           dateModified: PILLAR_DATE_MODIFIED,
           url: "/consentless-analytics",
@@ -144,15 +144,15 @@ export default function ConsentlessAnalyticsPillar() {
             className="eyebrow mb-5"
             style={{ display: "inline-flex", justifyContent: "center" }}
           >
-            Pillar — Consentless analytics
+            Pillar — Cookieless analytics and consent
           </span>
           <h1
             className="h-display mx-auto mt-5"
             style={{ maxWidth: "24ch" }}
           >
-            Analytics without consent banners.{" "}
+            Cookieless analytics and consent.{" "}
             <em className="italic-accent">
-              Built to comply with the GDPR, not by paperwork.
+              What the rules actually require.
             </em>
           </h1>
           <ComparisonByline dateModified={PILLAR_DATE_MODIFIED} locale="en" />
@@ -285,8 +285,8 @@ export default function ConsentlessAnalyticsPillar() {
                   the marketer&apos;s guide
                 </Link>
                 . Net effect: the legal cost of running cookie-based
-                analytics rose; consentless analytics
-                carries the lighter burden of meeting the exemption&apos;s conditions.
+                analytics rose; cookieless audience measurement still has
+                to meet the conditions of any exemption.
               </p>
             </div>
           </div>
@@ -296,12 +296,11 @@ export default function ConsentlessAnalyticsPillar() {
       {/* THE LEGAL ROUTE */}
       <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
-          <h2 className="h-section">The architectural route to lawfulness</h2>
+          <h2 className="h-section">Three regulatory anchors</h2>
           <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
-            The exemption is not a clever interpretation; it is the original
-            wording. Three regulatory anchors define the path, and a
-            measurement system either sits inside them by design or it does
-            not.
+            Three regulatory anchors decide whether analytics needs consent.
+            Each has conditions, and each is assessed against the deployed
+            configuration.
           </p>
 
           <div className="mt-10 space-y-6">
@@ -335,13 +334,14 @@ export default function ConsentlessAnalyticsPillar() {
               <p className="text-[16px] leading-[1.7] text-muted-light">
                 ePrivacy requires consent before storing or accessing
                 information on the user&apos;s terminal device. The classic
-                example is a cookie. If the measurement system writes no
-                cookie and no localStorage, keeps no persistent identifier
-                and uses what it reads only for the site&apos;s own audience
-                statistics — no cross-site tracking, no reuse — it fits the
-                audience-measurement exemption that authorities such as the
-                CNIL and the AEPD apply to Art. 5(3). No consent dialog is
-                required for that processing path.
+                example is a cookie, but reading counts too: a tracker that
+                writes nothing and reads browser properties still engages
+                Art. 5(3). Authorities such as the CNIL and the AEPD apply an
+                audience-measurement exemption to Art. 5(3) under conditions
+                — the site&apos;s own statistics, no cross-site tracking, no
+                reuse — and each applies it in its own way. Whether a
+                deployment fits depends on its configuration and on what it
+                measures.
               </p>
             </div>
 
@@ -385,7 +385,7 @@ export default function ConsentlessAnalyticsPillar() {
               href="/why-no-consent/"
               className="text-brand underline decoration-1 underline-offset-2"
             >
-              why Sealmetrics measures without consent
+              how Sealmetrics approaches consent
             </Link>
             .
           </p>
@@ -444,7 +444,7 @@ export default function ConsentlessAnalyticsPillar() {
       <section className="py-20 bg-paper-white border-t border-line-light">
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">
-            &ldquo;Consentless&rdquo; vs &ldquo;consent-light&rdquo; — the
+            &ldquo;Cookieless&rdquo; vs &ldquo;consent-light&rdquo; — the
             distinction that matters for DPOs
           </h2>
           <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
@@ -477,11 +477,12 @@ export default function ConsentlessAnalyticsPillar() {
 
             <div className="border border-line-light rounded-card p-7 bg-paper-white">
               <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-3">
-                Consentless (Sealmetrics)
+                Cookieless (Sealmetrics)
               </h3>
               <ul className="space-y-2 text-[15px] leading-[1.6] text-ink list-none pl-0">
                 {[
-                  "Sets no cookie, writes no localStorage, no visitor ID generated.",
+                  "Sets no cookie, writes no localStorage, no persistent visitor ID.",
+                  "Reads standard browser properties for a session identifier, so ePrivacy Art. 5(3) is still engaged.",
                   "Review the collection and processing stages to establish whether personal data is involved.",
                   "Review terminal-device storage and access practices separately from reporting output.",
                   "Review the deployed configuration against the applicable local guidance and exemption conditions.",
@@ -496,10 +497,10 @@ export default function ConsentlessAnalyticsPillar() {
           </div>
 
           <p className="mt-10 text-[15px] leading-[1.7] text-muted-light">
-            For a DPO reviewing vendor risk, the practical question is:
-            does the tool&apos;s defence rely on regulatory interpretation,
-            or on the absence of triggering conditions? Consentless
-            architecture is the second answer.
+            For a DPO reviewing vendor risk, the practical question is what
+            the tool stores on and reads from the device, and which
+            exemption conditions it relies on. Writing nothing to the
+            device narrows that question; it does not remove it.
           </p>
         </div>
       </section>
@@ -509,8 +510,7 @@ export default function ConsentlessAnalyticsPillar() {
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">What ships with the platform</h2>
           <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
-            The architectural exemption removes the consent burden. The
-            following documentation supports the rest of a vendor review:
+            The following documentation supports a vendor review:
           </p>
 
           <div className="mt-10 space-y-5">
@@ -518,17 +518,17 @@ export default function ConsentlessAnalyticsPillar() {
               {
                 name: "DPA",
                 detail:
-                  "Data Processing Agreement, GDPR Art. 28 compliant, signed by Sealmetrics S.L. as processor. Pre-filled, ready to counter-sign.",
+                  "Data Processing Agreement under GDPR Art. 28, signed by Sealmetrics S.L. as processor. Pre-filled, ready to counter-sign.",
               },
               {
-                name: "TPSR package",
+                name: "Security Overview",
                 detail:
-                  "Transfer, Privacy and Security Review document. Covers data flows, sub-processors (none outside the EU on visitor data), retention, encryption at rest and in transit, access controls, breach procedure.",
+                  "Published: data minimisation, encryption, isolation, retention and access controls. DPA and Security Overview published; further documentation on request.",
               },
               {
                 name: "Sub-processor list",
                 detail:
-                  "Full list of sub-processors with their roles, jurisdictions and DPAs ships inside the TPSR package. All EU-only by policy.",
+                  "The authoritative list is Annex 3 of the DPA. Visitor data stays in the EU; Resend (US, account emails, SCCs and DPF) is the one non-EU sub-processor.",
               },
               {
                 name: "Hosting & residency",
@@ -585,7 +585,7 @@ export default function ConsentlessAnalyticsPillar() {
               {
                 href: "/blog/gdpr-analytics-without-consent",
                 tag: "GDPR",
-                title: "GDPR analytics without consent",
+                title: "GDPR analytics and consent",
                 lede: "The full Art. 6 / Art. 5(3) reasoning, with worked examples from CNIL, DSK, AEPD enforcement files.",
               },
               {
@@ -670,18 +670,18 @@ export default function ConsentlessAnalyticsPillar() {
           <>
             One <em className="italic-accent">
               compliance review
-            </em>. Done.
+            </em>, with the documents on the table.
           </>
         }
         titleEs={
           <>
             Una <em className="italic-accent">
               revisión legal
-            </em>. Resuelta.
+            </em>, con los documentos sobre la mesa.
           </>
         }
-        ledeEn="Book a 30-minute walkthrough with the founder. Bring your DPO. We answer the architecture questions and hand over the DPA + TPSR package on the call."
-        ledeEs="Reserva 30 min con el founder. Trae a tu DPO. Resolvemos las preguntas de arquitectura y te entregamos el DPA + TPSR en la llamada."
+        ledeEn="Book a 30-minute walkthrough with the founder. Bring your DPO. We answer the architecture questions and go through the DPA and Security Overview on the call."
+        ledeEs="Reserva 30 min con el founder. Trae a tu DPO. Resolvemos las preguntas de arquitectura y repasamos contigo el DPA y el Security Overview en la llamada."
       />
     </V5Page>
   );

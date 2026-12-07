@@ -118,7 +118,7 @@ export default function GA4GoogleAdsSeparationPage() {
                 funcionan de forma independiente.
               </li>
               <li>
-                La alternativa lógica: analítica completa con Sealmetrics + tag
+                La alternativa lógica: analítica sin cookies con Sealmetrics + tag
                 propio de Google Ads solo para conversiones.
               </li>
             </ul>
@@ -477,7 +477,7 @@ export default function GA4GoogleAdsSeparationPage() {
             </p>
 
             <p>
-              La arquitectura que elimina este riesgo es sencilla:
+              La arquitectura que reduce este riesgo es sencilla:
             </p>
 
             <ul className="list-none space-y-2 pl-0">
@@ -486,9 +486,10 @@ export default function GA4GoogleAdsSeparationPage() {
                 <strong className="text-text-primary">
                   Analítica web: Sealmetrics
                 </strong>{" "}
-                &mdash; mide el tráfico sin depender del consentimiento: sin cookies, nada guardado en el
-                dispositivo, sin transferencias de datos de visitantes a terceros.
-                Datos sin huecos de consentimiento para decisiones de negocio.
+                &mdash; mide el tráfico sin cookies y sin guardar nada en el
+                dispositivo, con datos de visitantes alojados y procesados en la
+                UE y sin cederlos a terceros. Medición agregada para decisiones
+                de negocio.
               </li>
               <li className="text-text-secondary">
                 &mdash;{" "}
@@ -503,9 +504,8 @@ export default function GA4GoogleAdsSeparationPage() {
             <p>
               Con esta configuración, eliminas la dependencia de GA4, reduces la
               superficie de riesgo legal a un unico tag con un propósito
-              específico (conversión de campanyass), y obtienes datos de analítica
-              sin huecos de consentimiento que GA4 nunca podrá darte por su
-              dependencia de cookies y consentimiento.
+              específico (conversión de campanyass), y tu analítica deja de
+              depender de cookies.
             </p>
 
             <p>
@@ -516,14 +516,22 @@ export default function GA4GoogleAdsSeparationPage() {
               >
                 ver cómo funciona Sealmetrics
               </Link>{" "}
-              y entender por qué no necesita cookies ni banners de consentimiento
-              para medir el tráfico sin perder visitas por el rechazo del consentimiento.
+              y entender cómo mide el tráfico sin cookies y sin identificador
+              persistente. Si hace falta consentimiento depende de tu autoridad
+              y de lo que midas; ver{" "}
+              <Link
+                href="/es/gdpr-analytics"
+                className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+              >
+                /es/gdpr-analytics
+              </Link>
+              .
             </p>
           </div>
 
           <CommercialModule
             locale="es"
-            hook="¿Reconstruyendo tu medición tras la separación GA4–Google Ads? Ve en una demo cómo funciona Sealmetrics junto al tag de Google Ads: sin pérdida por consentimiento y atribución last-click sin cookies."
+            hook="¿Reconstruyendo tu medición tras la separación GA4–Google Ads? Ve en una demo cómo funciona Sealmetrics junto al tag de Google Ads: medición agregada y atribución last-click sin cookies."
           />
 
           {/* Related articles */}
@@ -542,7 +550,7 @@ export default function GA4GoogleAdsSeparationPage() {
                 href="/blog/gdpr-analytics-without-consent"
                 className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
-                GDPR-Compliant Analytics Without Consent Banners: How It Works
+                GDPR and Analytics: When a Consent Banner Is Required
               </Link>
               <Link
                 href="/blog/cookieless-analytics-explained"

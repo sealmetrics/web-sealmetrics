@@ -80,7 +80,7 @@ export function organizationSchema() {
           height: 32,
         },
         description:
-          "The source of truth for revenue in European eCommerce: measures traffic without depending on consent, powers revenue decisions with LENS AI, and is designed for GDPR from the architecture up (self-assessed). Enterprise-grade alternative to GA360, Adobe Analytics and Piwik PRO.",
+          "The source of truth for revenue in European eCommerce: measures traffic without cookies, powers revenue decisions with LENS AI, and is designed with the GDPR in mind (self-assessed, not certified). Enterprise-grade alternative to GA360, Adobe Analytics and Piwik PRO.",
         foundingDate: "2024-03-22",
         // References the canonical Person node emitted by the author page.
         // It used to restate him as "Rafa Jimenez" (no accent) pointing at
@@ -228,9 +228,9 @@ export function verticalSoftwareApplicationSchema(props: {
     inLanguage: langOf(props.url),
     featureList: [
       `Cookieless analytics for ${props.vertical}`,
-      "Traffic measurement without consent loss",
-      "Designed for GDPR from the architecture up (self-assessed)",
-      "Last-click revenue attribution on complete data",
+      "No cookies and nothing stored on the device",
+      "Designed with the GDPR in mind (self-assessed, not certified)",
+      "Last-click revenue attribution",
       "EU-hosted in Dublin, Ireland",
     ],
   };
@@ -249,21 +249,21 @@ export function softwareApplicationSchema(opts?: { locale?: "en" | "es" }) {
     inLanguage: locale,
     description:
       locale === "es"
-        ? "La fuente de verdad del revenue para eCommerce europeo. Mide el tráfico sin depender del consentimiento, sostiene decisiones de inversión con LENS AI y está diseñada para el RGPD desde la arquitectura (autoevaluación). Alternativa a GA360 y Adobe Analytics."
-        : "The source of truth for revenue in European eCommerce. Measures traffic without depending on consent, powers revenue decisions with LENS AI, and is designed for GDPR from the architecture up (self-assessed). Alternative to GA360 and Adobe Analytics.",
+        ? "La fuente de verdad del revenue para eCommerce europeo. Mide el tráfico sin cookies, sostiene decisiones de inversión con LENS AI y está diseñada pensando en el RGPD (autoevaluada, no certificada). Alternativa a GA360 y Adobe Analytics."
+        : "The source of truth for revenue in European eCommerce. Measures traffic without cookies, powers revenue decisions with LENS AI, and is designed with the GDPR in mind (self-assessed, not certified). Alternative to GA360 and Adobe Analytics.",
     featureList:
       locale === "es"
         ? [
-            "Medición cookieless (sin pérdida por consentimiento)",
-            "Medición sin pérdida por consentimiento",
-            "Diseñada para RGPD/ePrivacy (autoevaluación)",
+            "Medición sin cookies",
+            "Sin identificador persistente",
+            "Diseñada pensando en el RGPD y ePrivacy (autoevaluada, no certificada)",
             "Atribución de ingresos a último clic",
             "LENS AI — pregunta a tus datos en lenguaje natural",
           ]
         : [
-      "Cookieless tracking (no consent loss)",
-      "Traffic measurement without consent loss",
-      "Designed for GDPR/ePrivacy (self-assessed)",
+      "Cookieless tracking",
+      "No persistent identifier",
+      "Designed with the GDPR and ePrivacy in mind (self-assessed, not certified)",
       "Revenue attribution",
       "LENS AI — ask your data in plain language",
     ],
@@ -540,8 +540,8 @@ export function pricingSchema(
     // tree is the kind of inconsistency an engine notices while triangulating.
     description:
       locale === "es"
-        ? "Analítica web cookieless que mide sin depender del consentimiento y está diseñada para el RGPD desde la arquitectura (autoevaluación). Alternativa enterprise a GA360 y Adobe Analytics."
-        : "Cookieless web analytics that measures without depending on consent, designed for GDPR from the architecture up (self-assessed). Enterprise alternative to GA360 and Adobe Analytics.",
+        ? "Analítica web sin cookies ni nada guardado en el dispositivo, diseñada pensando en el RGPD (autoevaluada, no certificada). Alternativa enterprise a GA360 y Adobe Analytics."
+        : "Cookieless web analytics with nothing stored on the device, designed with the GDPR in mind (self-assessed, not certified). Enterprise alternative to GA360 and Adobe Analytics.",
     inLanguage: locale,
     image: `${SITE_URL}/logos/logo-sealmetrics-negro.png`,
     brand: { "@type": "Brand", name: ORG_NAME },

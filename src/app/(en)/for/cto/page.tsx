@@ -14,7 +14,7 @@ const TITLE = "Analytics for CTOs: A 2.2 KB Tracker — Sealmetrics";
 const DESCRIPTION =
   "Analytics for engineering: a 2.2 KB deferred script with no device storage, automatic SPA tracking, and API, MCP and BigQuery on every plan.";
 const SOCIAL =
-  "GA4 ships about 437 KB uncompressed and needs consent wiring. Sealmetrics is one 2.2 KB script with no cookies, SPA tracking built in and the data behind an API.";
+  "GA4 ships about 437 KB uncompressed. Sealmetrics is one 2.2 KB script with no cookies, SPA tracking built in and the data behind an API.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

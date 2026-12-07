@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 /** The Spanish pillar was published a day after the English one. */
 const PUBLISHED_ES = "2026-05-29";
 const URL = "/es/complete-data";
-const TITLE = "Datos completos — cuando GA4 no refleja la realidad";
+const TITLE = "Medido, no modelado — cuando GA4 no refleja la realidad";
 const DESCRIPTION =
   "GA4 pierde una parte grande y desigual del tráfico europeo. Lo que mostró una tienda Shopify medida 48 días, por qué ocurre y cómo medir tu brecha.";
 const SOCIAL =
@@ -46,11 +46,11 @@ export const metadata: Metadata = {
 export default function CompleteDataPillarEs() {
   return (
     <V5Page>
-      <JsonLd data={breadcrumbSchema([{ name: "Datos completos", url: URL }])} />
+      <JsonLd data={breadcrumbSchema([{ name: "Datos medidos", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
         data={articleSchema({
-          headline: "GA4 no te enseña lo que pasó de verdad: datos completos, medidos",
+          headline: "GA4 no te enseña lo que pasó de verdad: datos medidos, no modelados",
           description: DESCRIPTION,
           datePublished: PUBLISHED_ES,
           dateModified: COMPLETE_DATA_MODIFIED,

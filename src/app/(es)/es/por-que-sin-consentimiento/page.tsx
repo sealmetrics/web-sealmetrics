@@ -10,15 +10,15 @@ import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 const URL = "/es/por-que-sin-consentimiento";
-const TITLE = "Por qué Sealmetrics mide sin consentimiento";
+const TITLE = "La norma de consentimiento y cómo está hecho Sealmetrics";
 const DESCRIPTION =
-  "Por qué Sealmetrics mide sin banner de consentimiento y las herramientas con cookies no: nada en el dispositivo, ID diario, sin IP, informes agregados.";
+  "Sin cookies, nada en el dispositivo e informes agregados. Si hace falta consentimiento depende de tu autoridad y de lo que midas.";
 const SOCIAL =
-  "La ley no prohíbe medir. Prohíbe guardar o leer en el dispositivo sin permiso, salvo que sea medición de audiencia del propio sitio. Aquí está la diferencia, dibujada.";
+  "La ley no prohíbe medir. Condiciona a tu permiso guardar o leer en el dispositivo, con una excepción sujeta a condiciones para la audiencia del propio sitio.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.
-  title: "Por qué Sealmetrics mide sin consentimiento",
+  title: "La norma de consentimiento y cómo está hecho Sealmetrics",
   description: DESCRIPTION,
   openGraph: {
     title: TITLE,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 export default function PorQueSinConsentimientoPage() {
   return (
     <V5Page>
-      <JsonLd data={breadcrumbSchema([{ name: "Por qué sin consentimiento", url: URL }])} />
+      <JsonLd data={breadcrumbSchema([{ name: "Sealmetrics y el consentimiento", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
         data={articleSchema({

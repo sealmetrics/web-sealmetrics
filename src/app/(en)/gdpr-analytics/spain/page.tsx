@@ -19,11 +19,11 @@ const DATE_MODIFIED = "2026-05-29";
 export const metadata: Metadata = {
   title: "GDPR analytics in Spain — AEPD cookies guide explained",
   description:
-    "How analytics runs lawfully in Spain without a cookie banner. AEPD 2024 cookies guide, LSSI-CE Art. 22.2, and the architectural exemption.",
+    "How the AEPD 2024 cookies guide and LSSI-CE Art. 22.2 apply to analytics in Spain, the conditions for audience measurement, and the Digital Omnibus.",
   openGraph: {
     title: "GDPR analytics in Spain — AEPD cookies guide explained",
     description:
-      "AEPD 2024 cookies guide, LSSI-CE Art. 22.2, and the conditions for anonymous audience measurement without consent.",
+      "AEPD 2024 cookies guide, LSSI-CE Art. 22.2, and the conditions under which audience measurement can be exempt from consent.",
     type: "article",
     images: [ogImage("/gdpr-analytics/spain/")],
     url: "https://sealmetrics.com/gdpr-analytics/spain/",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "GDPR analytics in Spain — AEPD cookies guide explained",
-    description: "AEPD 2024 cookies guide, LSSI-CE Art. 22.2, and the conditions for anonymous audience measurement without consent.",
+    description: "AEPD 2024 cookies guide, LSSI-CE Art. 22.2, and the conditions under which audience measurement can be exempt from consent.",
     images: [ogImage("/gdpr-analytics/spain/")],
   },
   alternates: {
@@ -48,11 +48,11 @@ const criteria = [
     n: "01",
     title: "Anonymous aggregate measurement",
     requirement: "AEPD 2024 cookies guide: tools used only for anonymous audience measurement, with no cross-site tracking, do not require consent.",
-    us: "Aggregate channel and conversion counts only. No persistent identifier per visitor, no profile, no cross-site behaviour tracked. The criterion is met by architectural design.",
+    us: "Aggregate channel and conversion counts only. No persistent identifier per visitor, no profile, no cross-site behaviour tracked.",
   },
   {
     n: "02",
-    title: "No data that identifies anyone",
+    title: "Nothing that identifies a person directly",
     requirement: "AEPD aligns with the EDPB Opinion 5/2019: if the processing does not relate to an identified or identifiable person, GDPR material scope does not apply.",
     us: "No IP address stored: to filter bots we check it in flight against a public list of automated-traffic IPs, and don't keep it. No User-Agent fingerprint stored. No persistent identifier: the session identifier rotates daily and cannot be linked across days. The events are channel-level aggregates from the moment they hit the server. The session identifier is a pseudonym processed under legitimate interest; once rotated, not even we can reconstruct it.",
   },
@@ -66,14 +66,14 @@ const criteria = [
     n: "04",
     title: "EU residency",
     requirement: "Spanish authorities emphasise EU-only processing to keep Schrems II transfer concerns out of the analysis.",
-    us: "Processing exclusively in Dublin, Ireland — within the GDPR adequacy zone. No third-country transfer occurs.",
+    us: "Visitor data is hosted and processed in the EU (Dublin, Ireland). No third-country transfer of visitor data occurs.",
   },
 ];
 
 const faqs = [
   {
     q: "Does the AEPD exemption mean no cookie banner at all?",
-    a: "It means no cookie banner is required for the analytics layer specifically, provided the analytics meets the conditions: aggregate, anonymous, no cross-site tracking, no personal data. Other tools on your site (Google Ads pixels, Meta pixels, A/B testing platforms that set cookies) still require consent. Many Spanish eCommerce teams reduce the banner scope to those specific tools instead of running a catch-all banner.",
+    a: "When its conditions are met, the exemption covers the audience-measurement layer only. The conditions: aggregate, anonymous, no cross-site tracking, no personal data. Other tools on your site (Google Ads pixels, Meta pixels, A/B testing platforms that set cookies) still require consent. Many Spanish eCommerce teams reduce the banner scope to those specific tools instead of running a catch-all banner.",
   },
   {
     q: "What does the LSSI-CE say about cookies?",
@@ -85,11 +85,11 @@ const faqs = [
   },
   {
     q: "Is Sealmetrics suitable for Spanish public-sector sites?",
-    a: "Yes. Public-sector procurement in Spain typically requires processing with no US transfer, a signed DPA under GDPR Art. 28, and either explicit consent or an exemption. Sealmetrics ships all three: EU-only processing in Dublin, a pre-filled DPA, and the architectural exemption under LSSI-CE 22.2. Several Spanish public-sector operators run Sealmetrics for that reason.",
+    a: "It can be. Public-sector procurement in Spain typically requires processing with no US transfer, a signed DPA under GDPR Art. 28, and either explicit consent or an exemption. Sealmetrics provides visitor data hosted and processed in the EU (Dublin) and a pre-filled DPA. Whether the LSSI-CE 22.2 exemption applies depends on your deployment and on what you measure, and is for your DPO to assess.",
   },
   {
     q: "What does the privacy policy still need to say?",
-    a: "The privacy policy must mention the analytics tool, its purpose, the data categories processed (channel-level aggregates), the retention period, and the lawful basis (Art. 6(1)(f) legitimate interest, paired with the LSSI-CE 22.2 exemption). The transparency obligation under GDPR Art. 13/14 applies regardless of whether consent is collected. A template is included in our TPSR package.",
+    a: "The privacy policy must mention the analytics tool, its purpose, the data categories processed (channel-level aggregates), the retention period, and the lawful basis (Art. 6(1)(f) legitimate interest and, where it applies, the LSSI-CE 22.2 exemption). The transparency obligation under GDPR Art. 13/14 applies regardless of whether consent is collected. We publish a privacy policy template you can adapt.",
   },
   {
     q: "Does the AEPD position align with the CNIL?",
@@ -118,7 +118,7 @@ export default function GdprAnalyticsSpainPage() {
           headline:
             "GDPR analytics in Spain — the AEPD 2024 cookies guide and the LSSI-CE Art. 22.2 exemption",
           description:
-            "How analytics runs lawfully in Spain without a cookie banner under the AEPD 2024 guide and LSSI-CE Art. 22.2. Architectural requirements, public-sector posture, and the Digital Omnibus proposal.",
+            "How the AEPD 2024 guide and LSSI-CE Art. 22.2 apply to analytics in Spain. The conditions for audience measurement, public-sector posture, and the Digital Omnibus proposal.",
           datePublished: DATE_PUBLISHED,
           dateModified: DATE_MODIFIED,
           url: "/gdpr-analytics/spain",
@@ -133,9 +133,9 @@ export default function GdprAnalyticsSpainPage() {
             Country — Spain · AEPD
           </span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
-            Analítica en España.{" "}
+            Analytics in Spain.{" "}
             <em className="italic-accent">
-              Sin banner de cookies.
+              The AEPD guide, explained.
             </em>
           </h1>
           <p className="text-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
@@ -157,17 +157,16 @@ export default function GdprAnalyticsSpainPage() {
             measurement from the consent requirement provided four
             conditions hold: aggregate-only reporting, no personal
             data, first-party context with no cross-site tracking,
-            and EU residency. Sealmetrics is built around these
-            conditions (self-assessed, not certified) — the same
-            architectural pattern we assess against the CNIL criteria in
-            France; in Germany the DSK does not extend the exemption to
-            audience measurement, so there it is our reading, not settled.
+            and EU residency. Sealmetrics is designed around these
+            conditions — the same architectural pattern we assess
+            against the CNIL criteria in France. According to our self-assessment, Sealmetrics&apos; audience measurement meets the CNIL criteria and can be used without consent when correctly configured. Attribution features are assessed separately. Not a certification. In Germany the DSK does not
+            extend the exemption to audience measurement.
           </>
         }
         bullets={[
           <><strong>AEPD 2024 cookies guide</strong> — explicit carve-out for anonymous aggregate measurement.</>,
           <><strong>LSSI-CE Art. 22.2</strong> — the Spanish ePrivacy implementation, in force since 2009.</>,
-          <><strong>Public-sector compatible</strong> — analytics data only in the EU, signed DPA, architectural exemption.</>,
+          <><strong>Public-sector procurement</strong> — visitor data hosted and processed in the EU, signed DPA.</>,
           <><strong>~50% rejection rate</strong> on standard banners — average for Spanish B2C eCommerce.</>,
         ]}
       />
@@ -210,18 +209,17 @@ export default function GdprAnalyticsSpainPage() {
           <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             Spanish public-sector procurement (administraciones
             públicas, universities, hospitals, regional governments)
-            applies stricter rules than commercial eCommerce — and the
-            architectural exemption fits the procurement requirements
-            cleanly:
+            applies stricter rules than commercial eCommerce. What
+            Sealmetrics brings to that review:
           </p>
 
           <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-muted-light list-none pl-0">
             {[
               "Analytics data hosted and processed only in the EU (Dublin); the only US sub-processor, Resend, sends account emails under SCCs + DPF.",
               "Signed DPA under GDPR Art. 28, available pre-filled for counter-signature.",
-              "TPSR package covering data flows, retention, encryption and access control.",
+              "DPA and Security Overview published; further documentation on request.",
               "ENS / ISO posture documented (we are not currently ISO 27001 or SOC 2 certified — the roadmap and controls operated today are documented in full).",
-              "Lawful basis under Art. 6(1)(f) plus LSSI-CE 22.2 exemption — no consent banner required for the analytics layer.",
+              "Lawful basis under Art. 6(1)(f) legitimate interest for the pseudonymised session identifier; whether the LSSI-CE 22.2 exemption applies is assessed for each deployment.",
             ].map((s) => (
               <li key={s} className="flex gap-3">
                 <span className="text-brand" aria-hidden>—</span>
@@ -280,7 +278,7 @@ export default function GdprAnalyticsSpainPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
             <Link href="/consentless-analytics" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Consentless analytics</h3>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Cookieless analytics</h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 The full legal framework — GDPR + ePrivacy + 6 EU authorities aligned.
               </p>
@@ -296,7 +294,7 @@ export default function GdprAnalyticsSpainPage() {
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Country</span>
               <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Germany — §25 TDDDG</h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
-                The DSK orientation paper and the architectural exemption.
+                The DSK orientation paper and why the question is not settled.
               </p>
             </Link>
             <Link href="/reg-gap-analysis" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
@@ -321,8 +319,8 @@ export default function GdprAnalyticsSpainPage() {
         locale="en"
         titleEn={<>One <em className="italic-accent">AEPD review</em>. Resuelta.</>}
         titleEs={<>Una <em className="italic-accent">revisión AEPD</em>. Resuelta.</>}
-        ledeEn="Book with the founder. Bring your DPO. We walk through the AEPD conditions live and ship the DPA + TPSR on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos las condiciones AEPD en directo y enviamos DPA + TPSR en la llamada."
+        ledeEn="Book with the founder. Bring your DPO. We walk through the AEPD conditions live and go through the DPA and Security Overview on the call."
+        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos las condiciones AEPD en directo y repasamos contigo el DPA y el Security Overview en la llamada."
       />
     </V5Page>
   );

@@ -22,9 +22,9 @@ const SLUG = "cookieless-tracking-technical-deep-dive";
 const URL = `/blog/${SLUG}`;
 const HEADLINE = "How Session-Based Tracking Works: Cookieless Architecture Explained";
 const DESCRIPTION =
-  "How session-based tracking replaces cookies: the daily-rotating session identifier, no IP storage, retention and data flow in Sealmetrics' architecture.";
+  "How session-based tracking replaces cookies: no stored persistent identifier (re-keyed daily), no IP storage, retention and data flow.";
 const OG_DESCRIPTION =
-  "How session-based tracking replaces cookies: the daily-rotating session identifier, no IP storage, retention and data flow in Sealmetrics' architecture.";
+  "How session-based tracking replaces cookies: no stored persistent identifier (re-keyed daily), no IP storage, retention and data flow.";
 
 export const metadata: Metadata = {
   title: "How Session-Based Cookieless Tracking Works",
@@ -70,11 +70,11 @@ const FAQ = [
   },
   {
     "question": "What if JavaScript is disabled in the visitor's browser?",
-    "answer": "Then that visit isn't measured. Sealmetrics counts visits through its JavaScript tracker (plus Shopify order webhooks for orders); there is no server-side capture of pageviews, so a browser with JavaScript disabled — or an ad blocker that stops the tracker — hides that visit. Unlike consent loss, this doesn't depend on a banner."
+    "answer": "Then that visit isn't measured. Sealmetrics counts visits through its JavaScript tracker (plus Shopify order webhooks for orders); there is no server-side capture of pageviews, so a browser with JavaScript disabled — or an ad blocker that stops the tracker — hides that visit."
   },
   {
     "question": "How does Sealmetrics handle GDPR data subject requests?",
-    "answer": "Sealmetrics stores no IPs and no persistent IDs, and the session identifier cannot be reconstructed after the daily rotation. In practice, a data subject request cannot be matched to a person (GDPR Article 11): there is no stored record that can be linked to the requester, the per-hit log is purged after one day, and reports are aggregated."
+    "answer": "Sealmetrics stores no IPs. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. In practice, a data subject request cannot be matched to a person (GDPR Article 11): there is no stored record that can be linked to the requester, the per-hit log is purged after one day, and reports are aggregated."
   },
   {
     "question": "Can I integrate Sealmetrics with my other tools?",
@@ -82,15 +82,15 @@ const FAQ = [
   },
   {
     "question": "How accurate is Sealmetrics compared to Google Analytics?",
-    "answer": "Sealmetrics also measures the visitors a cookie-based tool loses to the banner, so in EU markets it typically reports more traffic — by an amount specific to your site. At Incapto, GA4 did not record 29% of real visits over 48 days, while Sealmetrics recorded 95.7% of real online orders (case study). Measure your own gap by running both for 30 days and checking each against a source neither controls."
+    "answer": "Sealmetrics does not rely on cookies, so in EU markets it often reports more traffic than a cookie-based tool — by an amount specific to your site and your implementation. At Incapto, GA4 did not record 29% of real visits over 48 days, while Sealmetrics recorded 95.7% of real online orders (case study). Measure your own gap by running both for 30 days and checking each against a source neither controls."
   },
   {
     "question": "What about subdomains?",
     "answer": "Sessions continue across subdomains of the same site without the cookie-scoping work cookie-based tools need, because the session identifier is computed the same way on every page load."
   },
   {
-    "question": "How does the architecture support GDPR compliance?",
-    "answer": "Sealmetrics is designed to comply with the GDPR; that is our self-assessment, not a certification."
+    "question": "What is Sealmetrics' position on the GDPR?",
+    "answer": "Sealmetrics is designed to comply with the GDPR (self-assessed, not certified). Compliance also depends on your deployment: its configuration, its purposes and your national authority's rules."
   }
 ];
 
@@ -140,16 +140,16 @@ export default function CookielessTrackingTechnicalDeepDivePage() {
           </header>
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
-            How session-based tracking replaces cookies: a session identifier computed in the browser and re-keyed daily, no IP storage, aggregated reports and 24-month retention.
+            How session-based tracking replaces cookies: a session identifier computed in the browser and re-keyed daily on the server, no IP storage, aggregated reports and 24-month retention.
           </p>
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
             <h2 className={h2}>Introduction</h2>
-            <p><strong>The problem</strong>: cookie-based analytics loses the visitors who drop out at the banner through <Link href="/blog/cookie-banner-ghosting-data-loss" className={link}>cookie rejections and banner ghosting</Link> — how many depends on your sector, brand strength and traffic sources. Cookieless analytics measures them by working without cookies, without a consent banner for its own analytics and without storing IP addresses.</p>
+            <p><strong>The problem</strong>: cookie-based analytics loses the visitors who drop out at the banner through <Link href="/blog/cookie-banner-ghosting-data-loss" className={link}>cookie rejections and banner ghosting</Link> — how many depends on your sector, brand strength and traffic sources. Cookieless analytics works differently: no cookies, nothing stored on the device and no IP addresses stored.</p>
             <p><strong>What you&apos;ll learn</strong>:</p>
             <ul className={dashList}>
               <li>How cookieless tracking works technically</li>
-              <li>Why it measures the visits cookie-based tools miss</li>
+              <li>Why its numbers differ from cookie-based tools</li>
               <li>The session-based architecture behind Sealmetrics</li>
               <li>Implementation differences from cookie-based analytics</li>
               <li>The legal position: minimal, pseudonymised data under legitimate interest (Art. 6(1)(f))</li>
@@ -157,9 +157,8 @@ export default function CookielessTrackingTechnicalDeepDivePage() {
             <p><strong>Key takeaways</strong>:</p>
             <ul className={dashList}>
               <li>Cookieless tracking uses session identifiers instead of persistent cookies</li>
-              <li>Nothing stored on the device and no data that identifies anyone (no consent banner needed for Sealmetrics&apos; own analytics, self-assessed; in Germany an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>)</li>
+              <li>Nothing stored on the device and no persistent identifier; while it exists, the session identifier is pseudonymised data, not anonymous</li>
               <li>24-month retention on aggregated, non-identifying reports</li>
-              <li>Sealmetrics measures the visits a cookie-based tool loses to the banner: <Link href="/blog/cookie-banner-ghosting-data-loss" className={link}>ghosted users</Link> and cookie rejecters</li>
             </ul>
             <p>For an overview, see the <Link href="/blog/cookieless-analytics-guide" className={link}>cookieless analytics guide</Link>.</p>
             <h2 className={h2}>How Cookies Work (and Where They Fall Short)</h2>
@@ -180,16 +179,16 @@ export default function CookielessTrackingTechnicalDeepDivePage() {
             <h2 className={h2}>Cookieless Architecture Explained</h2>
             <h3 className={h3}>The Fundamental Shift</h3>
             <p><strong>Cookie-based</strong> → one persistent ID across all visits <strong>Cookieless</strong> → no persistent ID: the stored session identifier changes every day</p>
-            <pre className={pre}><code>{"COOKIE-BASED:\nVisitor arrives → cookie ID \"abc123\" stored on the device for 2 years\nSame browser returns 3 months later → same ID \"abc123\"\n= Can follow the browser over time\n\nCOOKIELESS:\nVisitor arrives (Nov 14, 2pm) → browser computes a device hash,\n  server stores a daily pseudonym \"sess_1234\"\nSession ends after ~2h of inactivity\nVisitor returns (Nov 20, 3pm) → new daily salt → different pseudonym \"sess_5678\"\n= Cannot link across days, only within a single visit\nBUT = no consent-driven loss (no banner needed for its own analytics, self-assessed)"}</code></pre>
-            <h3 className={h3}>Why This Changes the Consent Question</h3>
-            <p>See the <Link href="/blog/gdpr-compliant-analytics-framework" className={link}>GDPR framework guide</Link> for the full argument. In short, cookieless analytics can be designed to need no consent for its own analytics because:</p>
+            <pre className={pre}><code>{"COOKIE-BASED:\nVisitor arrives → cookie ID \"abc123\" stored on the device for 2 years\nSame browser returns 3 months later → same ID \"abc123\"\n= Can follow the browser over time\n\nCOOKIELESS:\nVisitor arrives (Nov 14, 2pm) → browser computes a device hash,\n  server stores a daily pseudonym \"sess_1234\"\nSession ends after ~2h of inactivity\nVisitor returns (Nov 20, 3pm) → new daily salt → different pseudonym \"sess_5678\"\n= Cannot link across days, only within a single visit"}</code></pre>
+            <h3 className={h3}>What This Means for the Consent Question</h3>
+            <p>See the <Link href="/blog/gdpr-compliant-analytics-framework" className={link}>GDPR framework guide</Link> for the full argument. In short, these are the properties regulators look at when they assess audience measurement:</p>
             <ol className="list-decimal pl-5 space-y-2">
-              <li>No persistent identifiers: the session identifier rotates daily and, once rotated, cannot be reconstructed</li>
+              <li>No stored persistent identifier (re-keyed daily)</li>
               <li>No IP addresses stored</li>
               <li>Sessions reset: no cross-session profiling</li>
               <li>Nothing written to the device (standard browser properties are read only to compute the session identifier — see the <Link href="/docs/compliance/analytics-cookies-exemption" className={link}>consent exemption requirements</Link> for how ePrivacy Article 5(3) applies)</li>
             </ol>
-            <p>On our own assessment, Sealmetrics measures all the traffic you lose today to the cookie banner, without one for its own analytics (Germany: open question). The short-lived pseudonymised data it handles relies on legitimate interest, GDPR Article 6(1)(f), and reports are always aggregated.</p>
+            <p>They narrow the question but do not settle it: reading browser properties is itself an access to the device, the exemption has conditions, and each authority applies it its own way (in Germany it is an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>). Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>GDPR analytics</Link>. The short-lived pseudonymised data Sealmetrics handles relies on legitimate interest, GDPR Article 6(1)(f), and reports are always aggregated.</p>
             <h2 className={h2}>Session-Based Tracking Deep Dive</h2>
             <h3 className={h3}>What Is a Session Identifier?</h3>
             <p>A <strong>session identifier</strong> is computed in the browser on each page load and re-keyed daily on the server, so nothing stored links a device across days:</p>
@@ -244,7 +243,7 @@ export default function CookielessTrackingTechnicalDeepDivePage() {
                 </thead>
                 <tbody>
                     <tr><td className={td}>Lawful basis</td><td className={td}>Needed if personal data is processed</td><td className={td}>Legitimate interest, Art. 6(1)(f), for short-lived pseudonymised data</td></tr>
-                    <tr><td className={td}>Minimal identifier</td><td className={td}>Session-only</td><td className={td}>Session identifier re-keyed daily, never stored as sent, unrecoverable after rotation</td></tr>
+                    <tr><td className={td}>Minimal identifier</td><td className={td}>Session-only</td><td className={td}>No stored persistent identifier (re-keyed daily)</td></tr>
                     <tr><td className={td}>No IP storage</td><td className={td}>Avoid identifying data</td><td className={td}>IPs checked in flight, not stored</td></tr>
                     <tr><td className={td}>Data minimisation</td><td className={td}>Collect only what is necessary</td><td className={td}>Only what&apos;s needed to measure the visit</td></tr>
                     <tr><td className={td}>Storage limitation</td><td className={td}>Don&apos;t keep longer than needed</td><td className={td}>Per-hit log 1 day, hourly aggregates 90 days, daily aggregates 24 months</td></tr>
@@ -261,18 +260,16 @@ export default function CookielessTrackingTechnicalDeepDivePage() {
             <pre className={pre}><code>{"┌─────────────────────────────────────────────────────────┐\n│                    WEBSITE VISITOR                      │\n└────────────────────────┬────────────────────────────────┘\n                         │ page loads\n                         ▼\n┌─────────────────────────────────────────────────────────┐\n│              SEALMETRICS TRACKER (t.js)                 │\n│  1. Compute session hash (never stored on device)       │\n│  2. Collect pageview data and timezone                  │\n│  3. No cookie, no device storage                        │\n└────────────────────────┬────────────────────────────────┘\n                         │ HTTPS\n                         ▼\n┌─────────────────────────────────────────────────────────┐\n│              COLLECTION ENDPOINT (EU)                   │\n│  • Validates the request                                │\n│  • Checks the IP in flight for bots, does not keep it   │\n│  • Re-keys the session hash with the daily salt         │\n└────────────────────────┬────────────────────────────────┘\n                         ▼\n┌─────────────────────────────────────────────────────────┐\n│              AGGREGATION AND RETENTION                  │\n│  • Aggregates by date, page, source, device, country    │\n│  • Per-hit log purged after 1 day                       │\n│  • 24-month maximum on aggregates                       │\n└────────────────────────┬────────────────────────────────┘\n                         ▼\n┌─────────────────────────────────────────────────────────┐\n│              DASHBOARD, API AND EXPORTS                 │\n│  • Entrances, pageviews, bounce rate, engagement        │\n│  • Conversions and revenue, last click                  │\n│  • Exports, API, BigQuery                               │\n└─────────────────────────────────────────────────────────┘"}</code></pre>
             <p>Analytics data is hosted and processed only in the EU (Dublin).</p>
             <h2 className={h2}>Data Accuracy</h2>
-            <h3 className={h3}>Where the Extra Visits Come From</h3>
+            <h3 className={h3}>Why the Numbers Differ</h3>
             <p><strong>Cookie-based analytics</strong>: only the visitors who accept the banner are measured. Those who reject it or ignore it are lost, and browser protections such as Safari&apos;s ITP shorten what is kept for the rest. How large the gap is depends on the site — measure it side by side. In the <Link href="/case-studies/incapto" className={link}>Incapto case</Link> (one Shopify store, not a benchmark), GA4 did not record 29% of real visits.</p>
-            <p><strong>Sealmetrics (cookieless)</strong>: there is no banner to reject or ignore for its own analytics. Visits whose browser runs the tracker are measured — most visits with a session identifier, and the few without one as isolated hits (each counted as a new entrance). Visits where the JavaScript never runs (JavaScript disabled, or an ad blocker that stops it) are not measured.</p>
+            <p><strong>Sealmetrics (cookieless)</strong>: visits whose browser runs the tracker are measured — most visits with a session identifier, and the few without one as isolated hits (each counted as a new entrance). Visits where the JavaScript never runs (JavaScript disabled, or an ad blocker that stops it) are not measured. How many visits that leaves depends on your implementation, including how your consent setup loads the tracker.</p>
             <div className="overflow-x-auto">
               <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Metric</th><th className={th}>Cookie-based analytics</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
                 <tbody>
-                    <tr><td className={td}><strong>Data capture (EU)</strong></td><td className={td}>Only visitors who consent</td><td className={td}><strong>No consent-driven loss</strong></td></tr>
-                    <tr><td className={td}><strong>Consent banner</strong></td><td className={td}>Yes</td><td className={td}><strong>No for its own analytics (self-assessed)</strong></td></tr>
-                    <tr><td className={td}><strong>Identifier lifetime</strong></td><td className={td}>Cookie, often up to 2 years</td><td className={td}><strong>Session, re-keyed daily</strong></td></tr>
+                    <tr><td className={td}><strong>Identifier lifetime</strong></td><td className={td}>Cookie, often up to 2 years</td><td className={td}><strong>Session; no stored persistent identifier (re-keyed daily)</strong></td></tr>
                     <tr><td className={td}><strong>GDPR position</strong></td><td className={td}>Consent</td><td className={td}><strong>Legitimate interest, identifier unrecoverable after one day</strong></td></tr>
                 </tbody>
               </table>
@@ -282,7 +279,7 @@ export default function CookielessTrackingTechnicalDeepDivePage() {
             <p><strong>Cookie-based</strong></p>
             <pre className={pre}><code>{"Day 1: visit\n├─ Cookie created (e.g. 2-year expiry), stored on the device\n└─ Requires consent in the EU\n\nDay 30: same browser returns\n└─ Same visitor recognised (if the cookie survived)\n\nSafari, after 7 days without a visit:\n└─ Script-set cookie expired: counted as a new visitor"}</code></pre>
             <p><strong>Cookieless (Sealmetrics)</strong></p>
-            <pre className={pre}><code>{"Day 1: visit\n├─ Session computed (in-browser hash, re-keyed daily on the server)\n├─ Nothing stored on the device; session ends after ~2h of inactivity\n└─ No consent banner for its own analytics (self-assessed)\n\nDay 1: same visitor browses 3 pages\n└─ All 3 pages in the same session\n\nDay 2: same visitor returns\n├─ New stored identifier (new daily salt)\n└─ Counted as a new entrance — no returning-visitor metric"}</code></pre>
+            <pre className={pre}><code>{"Day 1: visit\n├─ Session computed (in-browser hash, re-keyed daily on the server)\n└─ Nothing stored on the device; session ends after ~2h of inactivity\n\nDay 1: same visitor browses 3 pages\n└─ All 3 pages in the same session\n\nDay 2: same visitor returns\n├─ New stored identifier (new daily salt)\n└─ Counted as a new entrance — no returning-visitor metric"}</code></pre>
             <h3 className={h3}>What Each Approach Answers</h3>
             <div className="overflow-x-auto">
               <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
@@ -290,11 +287,11 @@ export default function CookielessTrackingTechnicalDeepDivePage() {
                   <tr><th className={th}>Question</th><th className={th}>Cookie-based</th><th className={th}>Cookieless</th></tr>
                 </thead>
                 <tbody>
-                    <tr><td className={td}>How many visits?</td><td className={td}>Only visitors who consent</td><td className={td}><strong>Visits whatever the consent choice</strong></td></tr>
+                    <tr><td className={td}>How many visits?</td><td className={td}>Only visitors who consent</td><td className={td}><strong>Visits where the tracker runs</strong></td></tr>
                     <tr><td className={td}>Pages per session?</td><td className={td}>On the consenting sample</td><td className={td}><strong>On all measured sessions</strong></td></tr>
                     <tr><td className={td}>Which pages and channels convert?</td><td className={td}>Biased toward visitors who accept cookies</td><td className={td}><strong>Last click, on all measured sessions</strong></td></tr>
                     <tr><td className={td}>Are users returning?</td><td className={td}>For visitors who accept cookies</td><td className={td}><strong>Not measured — each entrance counts as new</strong></td></tr>
-                    <tr><td className={td}>Where do visitors from Germany go?</td><td className={td}>Only German visitors who consent</td><td className={td}><strong>German traffic, whatever the consent choice</strong></td></tr>
+                    <tr><td className={td}>Where do visitors from Germany go?</td><td className={td}>Only German visitors who consent</td><td className={td}><strong>German traffic where the tracker runs</strong></td></tr>
                 </tbody>
               </table>
             </div>
@@ -307,10 +304,10 @@ export default function CookielessTrackingTechnicalDeepDivePage() {
             </ul>
             <p><strong>What Sealmetrics does</strong>:</p>
             <ul className={dashList}>
-              <li>Cookieless tracking measures <strong>all the traffic you lose today to the cookie banner</strong></li>
-              <li>No consent banner needed for its own analytics (self-assessed)</li>
+              <li>Cookieless tracking: <strong>no cookies and nothing stored on the device</strong></li>
+              <li>No stored persistent identifier (re-keyed daily)</li>
               <li>No IP storage, so no hashed-IP debate to have</li>
-              <li>Reports based on visitors whatever their consent choice</li>
+              <li>Aggregate reports, never sampled</li>
             </ul>
             <p><strong>Implementation</strong>:</p>
             <ol className="list-decimal pl-5 space-y-2">

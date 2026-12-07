@@ -16,7 +16,7 @@ import type { ProblemLandingContent } from "./types";
  * (security-privacy/what-we-track and data-location: retention TTLs and
  * Dublin; compliance/cnil-self-assessment: recommended privacy notice text and
  * opt-out through browser controls or the site's implementation) and from
- * /security (no ISO 27001 or SOC 2 claimed, TPSR package available).
+ * /security (no ISO 27001 or SOC 2 claimed, Security Overview published; no TPSR document exists yet).
  * The tone follows #186: exemption from consent depends on configuration and on
  * each national authority.
  *
@@ -101,7 +101,7 @@ export const dpoEn: ProblemLandingContent = {
       ["Purposes", "Is marketing attribution separate from audience measurement?", "Listed as separate purposes; attribution is optional and configured by you", "DPA"],
       ["Retention", "Fixed or configurable, and who enforces it?", "Fixed TTLs: event rows 1 day, hourly aggregates 90 days, daily aggregates and conversions 24 months", "Data location and retention"],
       ["Location and transfers", "Where is visitor data processed, and who processes it?", "Dublin, Ireland; the only non-EU sub-processor sends account emails and receives no visitor data", "DPA Annex 3"],
-      ["Assurance", "Which certifications, audits and assistance?", "No ISO 27001 or SOC 2; audit rights and DPIA assistance in the DPA; TPSR package", "DPA clauses 4.6 and 4.7 · security"],
+      ["Assurance", "Which certifications, audits and assistance?", "No ISO 27001 or SOC 2; audit rights and DPIA assistance in the DPA; Security Overview published", "DPA clauses 4.6 and 4.7 · security"],
     ],
     note: (
       <>
@@ -134,7 +134,7 @@ export const dpoEn: ProblemLandingContent = {
           A banner-dependent tool records only visitors who accept. On a Shopify
           store measured side by side for 48 days, GA4 did not record 29% of visits.
           The trade-off between compliance and data is argued in{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">what GA4 does not record</Link>.
         </>
       )],
     ],
@@ -217,7 +217,7 @@ export const dpoEn: ProblemLandingContent = {
     { question: "What should our privacy notice say about Sealmetrics?", answer: "That the site uses Sealmetrics for audience measurement, which data it processes and for which purposes, and how visitors can object. The documentation includes recommended text in its CNIL self-assessment that you can adapt to your notice and your national rules." },
     { question: "Can visitors opt out?", answer: "Sealmetrics builds no individual profile, so there is no personal history to opt out of. Visitors can block analytics through their browser's privacy settings or an ad blocker, and a site can add its own opt-out mechanism, as the CNIL self-assessment in the documentation describes." },
     { question: "Where is visitor data processed, and who are the sub-processors?", answer: "Visitor data is stored and processed in Dublin, Ireland. Annex 3 of the DPA lists the sub-processors: the only one outside the EU sends service emails to account users and receives no visitor data, and the managed AI inference for Private AI runs in Paris." },
-    { question: "Which certifications does Sealmetrics hold?", answer: "None. Sealmetrics does not hold ISO 27001 or SOC 2 certification and does not claim either. The security measures are listed in the DPA, customers have audit rights under clause 4.7, and a TPSR package is available for procurement reviews." },
+    { question: "Which certifications does Sealmetrics hold?", answer: "None. Sealmetrics does not hold ISO 27001 or SOC 2 certification and does not claim either. The security measures are listed in the DPA, customers have audit rights under clause 4.7. DPA and Security Overview published; further documentation on request." },
   ],
 
   final: {
@@ -293,7 +293,7 @@ export const dpoEs: ProblemLandingContent = {
       ["Finalidades", "¿La atribución de marketing está separada de la medición de audiencia?", "Aparecen como finalidades distintas; la atribución es opcional y la configuras tú", "DPA"],
       ["Conservación", "¿Fija o configurable, y quién la aplica?", "TTL fijos: filas de evento 1 día, agregados por horas 90 días, agregados diarios y conversiones 24 meses", "Ubicación y conservación de datos"],
       ["Ubicación y transferencias", "¿Dónde se trata el dato de visitante y quién lo trata?", "Dublín, Irlanda; el único subencargado fuera de la UE envía emails de cuenta y no recibe dato de visitante", "Anexo 3 del DPA"],
-      ["Garantías", "¿Qué certificaciones, auditorías y asistencia?", "Sin ISO 27001 ni SOC 2; derecho de auditoría y asistencia en EIPD en el DPA; paquete TPSR", "Cláusulas 4.6 y 4.7 del DPA · seguridad"],
+      ["Garantías", "¿Qué certificaciones, auditorías y asistencia?", "Sin ISO 27001 ni SOC 2; derecho de auditoría y asistencia en EIPD en el DPA; Security Overview publicado", "Cláusulas 4.6 y 4.7 del DPA · seguridad"],
     ],
     note: (
       <>
@@ -327,7 +327,7 @@ export const dpoEs: ProblemLandingContent = {
           Una herramienta que depende del banner solo registra a quien acepta. En
           una tienda Shopify medida en paralelo durante 48 días, GA4 no registró el
           29% de las visitas. El equilibrio entre cumplimiento y dato se explica en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">lo que GA4 no registra</Link>.
         </>
       )],
     ],
@@ -410,7 +410,7 @@ export const dpoEs: ProblemLandingContent = {
     { question: "¿Qué debe decir nuestra política de privacidad sobre Sealmetrics?", answer: "Que el sitio usa Sealmetrics para medir la audiencia, qué datos trata y con qué finalidades, y cómo pueden oponerse los visitantes. La documentación incluye un texto recomendado en su autoevaluación frente a la CNIL que puedes adaptar a tu política y a tu normativa nacional." },
     { question: "¿Pueden los visitantes oponerse a la medición?", answer: "Sealmetrics no construye perfiles individuales, así que no hay un historial personal del que darse de baja. Los visitantes pueden bloquear la analítica con los ajustes de privacidad del navegador o un bloqueador, y el sitio puede añadir su propio mecanismo de oposición, como describe la autoevaluación frente a la CNIL de la documentación." },
     { question: "¿Dónde se trata el dato de visitante y quiénes son los subencargados?", answer: "El dato de visitante se guarda y se trata en Dublín, Irlanda. El Anexo 3 del DPA enumera los subencargados: el único fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante, y la inferencia de IA gestionada de Private AI funciona en París." },
-    { question: "¿Qué certificaciones tiene Sealmetrics?", answer: "Ninguna. Sealmetrics no tiene certificación ISO 27001 ni SOC 2 y no declara ninguna. Las medidas de seguridad están en el DPA, los clientes tienen derecho de auditoría según la cláusula 4.7 y hay un paquete TPSR disponible para las revisiones de compras." },
+    { question: "¿Qué certificaciones tiene Sealmetrics?", answer: "Ninguna. Sealmetrics no tiene certificación ISO 27001 ni SOC 2 y no declara ninguna. Las medidas de seguridad están en el DPA, los clientes tienen derecho de auditoría según la cláusula 4.7. DPA y Security Overview publicados; más documentación a petición." },
   ],
 
   final: {
