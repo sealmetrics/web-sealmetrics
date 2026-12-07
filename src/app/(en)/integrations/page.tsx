@@ -10,7 +10,7 @@ import { ogImage } from "@/lib/seo/og";
 const faqs = [
   {
     question: "Does Sealmetrics connect to Google Ads for conversion import?",
-    answer: "Sealmetrics tracks Google Ads campaigns end-to-end via UTM parameters and click IDs and reports ROAS on them. It does not push audiences back to Google Ads for automated bidding — that needs GA4 with consented users. Most teams keep GA4 as the Ads conduit and use Sealmetrics as the source of truth for decisions.",
+    answer: "Sealmetrics tracks Google Ads campaigns end-to-end via UTM parameters and click IDs and reports the conversions and revenue they bring. It does not push audiences back to Google Ads for automated bidding — that needs GA4 with consented users. Most teams keep GA4 as the Ads conduit and use Sealmetrics as the source of truth for decisions.",
   },
   {
     question: "Which eCommerce CMS does Sealmetrics work with?",

@@ -265,7 +265,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
       items: [
         <><strong>Visits and pageviews</strong> by channel, campaign, source and landing page.</>,
         <><strong>Conversions and sales</strong> with their value, attributed last-click.</>,
-        <><strong>ROAS and cost per conversion</strong> for every campaign carrying UTM parameters.</>,
+        <><strong>Conversions and revenue by source</strong> for every campaign carrying UTM parameters.</>,
         <><strong>A side-by-side with GA4</strong> from day one.</>,
         <><strong>Traffic you do not see today</strong>: visitors who reject, visitors who never answer, and a good share of those running ad blockers.</>,
       ],
@@ -500,7 +500,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
       items: [
         <><strong>Visitas y páginas vistas</strong> por canal, campaña, fuente y landing.</>,
         <><strong>Conversiones y ventas</strong> con su importe, atribuidas a último clic.</>,
-        <><strong>ROAS y coste por conversión</strong> de cada campaña con parámetros UTM.</>,
+        <><strong>Conversiones e ingresos por fuente</strong> de cada campaña con parámetros UTM.</>,
         <><strong>Comparación con GA4</strong> desde el primer día, en paralelo.</>,
         <><strong>Tráfico que hoy no ves</strong>: quien rechaza, quien no contesta y buena parte de quien usa bloqueador.</>,
       ],
