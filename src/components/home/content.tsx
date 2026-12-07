@@ -290,7 +290,8 @@ export function homeCopy(l: Locale) {
       sub: (
         <>
           Your platforms report the revenue they credit to each campaign. Sealmetrics{" "}
-          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue your store records</A>. Compare the two figures,
+          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue of each campaign</A>, as Sealmetrics measures it
+          on your store. Compare the two figures,
           campaign by campaign, last-click.
         </>
       ),
