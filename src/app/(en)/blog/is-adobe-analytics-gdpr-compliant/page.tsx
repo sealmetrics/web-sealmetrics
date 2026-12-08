@@ -233,7 +233,7 @@ export default function Page() {
             </p>
             <p>
               That is the basis for{" "}
-              <Link href="/consentless-analytics" className={linkCls}>
+              <Link href="/cookieless-analytics" className={linkCls}>
                 the audience-measurement exemption
               </Link>{" "}
               that some authorities apply, with conditions. The trade is real

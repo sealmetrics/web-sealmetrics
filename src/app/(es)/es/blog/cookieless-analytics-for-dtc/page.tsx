@@ -11,11 +11,11 @@ import { CommercialModule } from "@/components/ui/CommercialModule";
 import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
-const SLUG = "consentless-analytics-for-dtc";
+const SLUG = "cookieless-analytics-for-dtc";
 const URL = `/es/blog/${SLUG}`;
 const HEADLINE = "Cómo miden las marcas DTC los ingresos de paid media sin cookies";
 const DESCRIPTION =
-  "Analítica sin cookies para marcas DTC: qué significa \"consentless\", qué no resuelve, cómo convive con los píxeles publicitarios y qué revisa un DPO.";
+  "Analítica sin cookies para marcas DTC: qué significa y qué no resuelve, cómo convive con los píxeles publicitarios y qué revisa un DPO.";
 const SOCIAL =
   "Sin cookies y sin guardar nada en el dispositivo: medición agregada por canal. Qué es y cómo encaja en un stack DTC.";
 
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: "Analítica sin cookies para marcas DTC: guía 2026",
     description: SOCIAL,
     type: "article",
-    images: [ogImage("/blog/consentless-analytics-for-dtc/")],
+    images: [ogImage("/blog/cookieless-analytics-for-dtc/")],
     url: `https://sealmetrics.com${URL}/`,
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Analítica sin cookies para marcas DTC: guía 2026",
     description: SOCIAL,
-    images: [ogImage("/blog/consentless-analytics-for-dtc/")],
+    images: [ogImage("/blog/cookieless-analytics-for-dtc/")],
   },
   alternates: {
     canonical: `https://sealmetrics.com${URL}/`,
@@ -46,12 +46,12 @@ export const metadata: Metadata = {
 
 const FAQ = [
   {
-    question: "¿Qué significa \u201canalítica sin consentimiento\u201d?",
+    question: "¿La analítica sin cookies significa que no hace falta consentimiento?",
     answer:
-      "Es una etiqueta del sector (consentless, en inglés) para la medición web diseñada en torno a la exención de medición de audiencia de las normas ePrivacy: no guarda nada en el dispositivo del visitante, no conserva ningún identificador persistente y solo sirve para las estadísticas de audiencia de la propia web. La etiqueta promete más de lo que hay. Autoridades como la CNIL y la AEPD eximen la medición de audiencia solo con condiciones, cada una las aplica a su manera y la exención no se extiende sin más a la atribución de ingresos.",
+      "No por sí sola. La analítica sin cookies está diseñada en torno a la exención de medición de audiencia de las normas ePrivacy: no guarda nada en el dispositivo del visitante, no conserva ningún identificador persistente y solo sirve para las estadísticas de audiencia de la propia web. Si hace falta consentimiento depende de tu autoridad y de lo que midas. Autoridades como la CNIL y la AEPD eximen la medición de audiencia solo con condiciones, cada una las aplica a su manera y la exención no se extiende sin más a la atribución de ingresos.",
   },
   {
-    question: "¿\u201cSin consentimiento\u201d es lo mismo que sin cookies?",
+    question: "¿Sin cookies es lo mismo que no necesitar consentimiento?",
     answer:
       "No. Sin cookies es un hecho técnico: no se usan cookies. Si hace falta consentimiento es una conclusión jurídica que depende del despliegue: qué se guarda o se lee en el dispositivo, si un identificador perdura y para qué se usan los datos. Sealmetrics es sin cookies: no usa cookies ni localStorage y no guarda nada en el dispositivo. No se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos. Si eso resuelve la cuestión del consentimiento en tu web lo tiene que valorar tu DPO con los criterios de tu autoridad.",
   },
@@ -83,7 +83,7 @@ const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
 const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
 
-export default function ConsentlessAnalyticsForDtcPageEs() {
+export default function CookielessAnalyticsForDtcPageEs() {
   const dates = postDates(SLUG, "es");
 
   return (
@@ -153,9 +153,8 @@ export default function ConsentlessAnalyticsForDtcPageEs() {
               que GA4, frente a un 11% más de tráfico directo.
             </p>
             <p>
-              &ldquo;Sin consentimiento&rdquo; —consentless, en el sector— es el
-              nombre que se suele dar a la solución. No es un término jurídico y
-              conviene leerlo como un objetivo de diseño, no como una garantía: una
+              La solución se describe a menudo como una exención de
+              consentimiento. No es una garantía, sino un objetivo de diseño: una
               arquitectura que no guarda nada en el dispositivo, no conserva
               identificadores persistentes y limita la medición a las estadísticas
               de audiencia de la propia web, que son las condiciones con las que
@@ -163,7 +162,7 @@ export default function ConsentlessAnalyticsForDtcPageEs() {
               Que un despliegue concreto las cumpla depende de la autoridad y de lo
               que se mida; la atribución de ingresos, por ejemplo, es otra
               finalidad. Los criterios de cada autoridad están en la guía de{" "}
-              <Link href="/es/consentless-analytics" className={link}>analítica y consentimiento</Link>;
+              <Link href="/es/cookieless-analytics" className={link}>analítica y consentimiento</Link>;
               la arquitectura, en la de{" "}
               <Link href="/es/cookieless-analytics" className={link}>analítica sin cookies</Link>.
             </p>

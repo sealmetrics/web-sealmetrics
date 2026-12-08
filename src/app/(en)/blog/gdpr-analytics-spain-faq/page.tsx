@@ -162,7 +162,7 @@ export default function GdprAnalyticsSpainFaqPage() {
                 <p className="text-[0.8rem] text-text-tertiary mt-1">The full AEPD cookies-guide walkthrough with the audience-measurement exemption criteria.</p>
               </li>
               <li>
-                <Link href="/consentless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics — the legal framework</Link>
+                <Link href="/cookieless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics — the legal framework</Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">GDPR Art. 6, ePrivacy Art. 5(3), and six EU authorities aligned.</p>
               </li>
               <li>

@@ -144,7 +144,7 @@ export const completeDataEn: ProblemLandingContent = {
       { role: "CMO", need: "Allocate budget on the real channel mix.", how: "Channel revenue on every recorded session, counted without cookies, so paid and organic are judged on the same base.", link: { label: "Analytics for CMOs", href: "/for/cmo/" } },
       { role: "eCommerce manager", need: "Attribution that matches what the store recorded.", how: "Revenue per channel checked against the order total, with the purchase confirmed server-side on Shopify.", link: { label: "Analytics for eCommerce", href: "/for/ecommerce/" } },
       { role: "CTO / Analytics", need: "Data you can audit, without sampling or modelling.", how: "A 2.2 KB tracker, full-resolution BigQuery export, REST API and MCP server over the same dataset.", link: { label: "Analytics for CTOs", href: "/for/cto/" } },
-      { role: "DPO", need: "Measurement whose privacy design can be reviewed.", how: "No cookies, nothing stored on the device, no stored persistent identifier (re-keyed daily) and processing in Dublin. The data is pseudonymised, not anonymous.", link: { label: "Cookieless analytics", href: "/consentless-analytics/" } },
+      { role: "DPO", need: "Measurement whose privacy design can be reviewed.", how: "No cookies, nothing stored on the device, no stored persistent identifier (re-keyed daily) and processing in Dublin. The data is pseudonymised, not anonymous.", link: { label: "Cookieless analytics", href: "/cookieless-analytics/" } },
     ],
   },
 
@@ -333,7 +333,7 @@ export const completeDataEs: ProblemLandingContent = {
       { role: "CMO", need: "Repartir el presupuesto sobre el mix real de canales.", how: "Ingresos por canal sobre cada sesión registrada, contada sin cookies, para juzgar pago y orgánico sobre la misma base.", link: { label: "Analítica para CMOs", href: "/es/for/cmo/" } },
       { role: "Responsable de eCommerce", need: "Una atribución que cuadre con lo que registró la tienda.", how: "Ingresos por canal contrastados con el total de pedidos, con la compra confirmada en servidor en Shopify.", link: { label: "Analítica para eCommerce", href: "/es/for/ecommerce/" } },
       { role: "CTO / Analítica", need: "Dato auditable, sin muestreo ni modelado.", how: "Un tracker de 2,2 KB, export a BigQuery a resolución completa, API REST y servidor MCP sobre el mismo dataset.", link: { label: "Analítica para CTOs", href: "/es/for/cto/" } },
-      { role: "DPO", need: "Una medición cuyo diseño de privacidad se pueda revisar.", how: "Sin cookies, sin guardar nada en el dispositivo, sin identificador persistente guardado (se vuelve a cifrar cada día) y con procesamiento en Dublín. El dato está seudonimizado, no es anónimo.", link: { label: "Analítica sin cookies", href: "/es/consentless-analytics/" } },
+      { role: "DPO", need: "Una medición cuyo diseño de privacidad se pueda revisar.", how: "Sin cookies, sin guardar nada en el dispositivo, sin identificador persistente guardado (se vuelve a cifrar cada día) y con procesamiento en Dublín. El dato está seudonimizado, no es anónimo.", link: { label: "Analítica sin cookies", href: "/es/cookieless-analytics/" } },
     ],
   },
 

@@ -361,7 +361,7 @@ export default function PrivacyFirstAnalytics2025Page() {
               <li><strong>Minimal data to account for</strong> (no IP, nothing on the device, an identifier that becomes unrecoverable daily)</li>
               <li><strong>Lighter pages</strong></li>
             </ul>
-            <p>Start with 30 days of parallel tracking, compare against a source neither tool controls, and decide on your own numbers. The broader case is set out in <Link href="/consentless-analytics" className={link}>cookieless measurement</Link>.</p>
+            <p>Start with 30 days of parallel tracking, compare against a source neither tool controls, and decide on your own numbers. The broader case is set out in <Link href="/cookieless-analytics" className={link}>cookieless measurement</Link>.</p>
           </div>
 
           <CommercialModule hook="Want to see how a cookieless tool reads your channels? Run Sealmetrics in parallel for 30 days." />

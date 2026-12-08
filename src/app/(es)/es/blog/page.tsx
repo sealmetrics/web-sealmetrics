@@ -117,7 +117,7 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
     category: "eCommerce",
     readTime: "10 min",
   },
-  "consentless-analytics-for-dtc": {
+  "cookieless-analytics-for-dtc": {
     title: "Cómo miden las marcas DTC los ingresos de paid media sin cookies",
     description: "Qué es la analítica sin cookies, qué guarda y qué no, cómo convive con los píxeles publicitarios y qué revisa un DPO.",
     category: "eCommerce",

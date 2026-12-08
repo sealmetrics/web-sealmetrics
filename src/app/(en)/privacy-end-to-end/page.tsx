@@ -122,7 +122,7 @@ export default function PrivacyEndToEndPage() {
             </Link>
             , or read how consent rules apply to cookieless measurement in{" "}
             <Link
-              href="/consentless-analytics"
+              href="/cookieless-analytics"
               className="text-brand font-medium border-b border-brand/30 hover:border-brand"
             >
               cookieless analytics and consent

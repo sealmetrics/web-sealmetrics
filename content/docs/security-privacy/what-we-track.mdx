@@ -4,7 +4,7 @@ sidebar_label: What We Track vs What We Don’t
 description: Field-by-field list of what Sealmetrics records on every hit, how long each field is kept, and what it never collects.
 ---
 
-Sealmetrics records a small set of **variables with no direct identifier** per page view ("hit") — timestamp, user agent (for device classification), current URL, referral URL, browser timezone (for the country), and a session identifier re-keyed daily on our servers — and never sets cookies. **No IP address, user ID, name or email is stored, and nothing stored can link the same device across days.** During the day the session identifier is pseudonymised data, processed under legitimate interest (GDPR Art. 6(1)(f)); the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are always aggregated. Nothing is stored on the visitor's device. This page is the authority on what is collected and for how long; for the concept and the legal reasoning, see [What is Cookieless Analytics?](/docs/security-privacy/consentless-analytics/).
+Sealmetrics records a small set of **variables with no direct identifier** per page view ("hit") — timestamp, user agent (for device classification), current URL, referral URL, browser timezone (for the country), and a session identifier re-keyed daily on our servers — and never sets cookies. **No IP address, user ID, name or email is stored, and nothing stored can link the same device across days.** During the day the session identifier is pseudonymised data, processed under legitimate interest (GDPR Art. 6(1)(f)); the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are always aggregated. Nothing is stored on the visitor's device. This page is the authority on what is collected and for how long; for the concept and the legal reasoning, see [What is Cookieless Analytics?](/docs/security-privacy/cookieless-analytics/).
 
 ---
 
@@ -211,7 +211,7 @@ What it does not report is anything tied to an individual — that is the delibe
 
 ## Related documentation
 
-- [What is Cookieless Analytics?](/docs/security-privacy/consentless-analytics/) — the concept and the reasoning in full
+- [What is Cookieless Analytics?](/docs/security-privacy/cookieless-analytics/) — the concept and the reasoning in full
 - [Data Location & Retention](/docs/security-privacy/data-location/) — where the data lives and the complete retention schedule
 - [How Attribution Works Without a User-ID](/docs/security-privacy/attribution-without-userid/) — how these variables still produce attribution
 - [How Sealmetrics determines the country without using IP addresses](/docs/security-privacy/country-detection/) — timezone-based geo without the IP address

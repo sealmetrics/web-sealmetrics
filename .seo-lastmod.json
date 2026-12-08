@@ -83,10 +83,6 @@
     "hash": "3fbea26645ec4bbb",
     "date": "2026-12-05"
   },
-  "/consentless-analytics/": {
-    "hash": "0cc8384773fdc4f9",
-    "date": "2026-12-05"
-  },
   "/growth-calculator/": {
     "hash": "fb1c26a8a1515714",
     "date": "2026-12-05"
@@ -270,10 +266,6 @@
   "/es/terms/": {
     "hash": "e5b1f3c8e2be21f4",
     "date": "2026-12-04"
-  },
-  "/es/consentless-analytics/": {
-    "hash": "fb3b9cd744966996",
-    "date": "2026-12-05"
   },
   "/es/growth-calculator/": {
     "hash": "ce59e2d23f59c647",
@@ -975,10 +967,6 @@
     "hash": "21ee085cb2ed7ff8",
     "date": "2026-12-05"
   },
-  "/blog/consentless-analytics-for-dtc/": {
-    "hash": "a116985601848380",
-    "date": "2026-12-05"
-  },
   "/blog/analytics-tools-external-domains/": {
     "hash": "8a0770b1c564c01d",
     "date": "2026-09-04"
@@ -1153,10 +1141,6 @@
   },
   "/es/blog/consent-mode-measured-vs-modelled/": {
     "hash": "eb90a9252a89b90f",
-    "date": "2026-12-05"
-  },
-  "/es/blog/consentless-analytics-for-dtc/": {
-    "hash": "bd96c2c5f196b93e",
     "date": "2026-12-05"
   },
   "/es/blog/cookieless-analytics-for-ecommerce/": {
@@ -1500,8 +1484,8 @@
     "date": "2026-12-05"
   },
   "/docs/ai-usage/": {
-    "hash": "702907223a9eb3ff",
-    "date": "2026-12-05"
+    "hash": "4ec79429f25e29f1",
+    "date": "2026-12-08"
   },
   "/docs/api/2fa/": {
     "hash": "54d0d9512711ef59",
@@ -1857,10 +1841,6 @@
   },
   "/docs/faq/attribution/": {
     "hash": "136b71da7afaa789",
-    "date": "2026-12-05"
-  },
-  "/docs/faq/consentless-analytics/": {
-    "hash": "e011b9e1b8240117",
     "date": "2026-12-05"
   },
   "/docs/faq/ga4-vs-sealmetrics/": {
@@ -2483,14 +2463,6 @@
     "hash": "a4783274c770a0e1",
     "date": "2026-12-05"
   },
-  "/docs/security-privacy/consentless-analytics/": {
-    "hash": "242bee60bc179b30",
-    "date": "2026-12-05"
-  },
-  "/docs/security-privacy/consentless-benefits/": {
-    "hash": "9df79afd9207ebe8",
-    "date": "2026-12-05"
-  },
   "/docs/security-privacy/content-security-policy/": {
     "hash": "f61cdce8a171129a",
     "date": "2026-12-05"
@@ -2505,10 +2477,6 @@
   },
   "/docs/security-privacy/demdex-net-cookies/": {
     "hash": "70c2292c90ee2647",
-    "date": "2026-12-05"
-  },
-  "/docs/security-privacy/how-consentless-works/": {
-    "hash": "e857b129c80b3fed",
     "date": "2026-12-05"
   },
   "/docs/security-privacy/how-we-protect-privacy/": {
@@ -2730,5 +2698,29 @@
   "/privacy-template/": {
     "hash": "3193699339e404e7",
     "date": "2026-12-04"
+  },
+  "/blog/cookieless-analytics-for-dtc/": {
+    "hash": "a37623e490f196bf",
+    "date": "2026-12-08"
+  },
+  "/docs/faq/cookieless-analytics/": {
+    "hash": "e011b9e1b8240117",
+    "date": "2026-12-08"
+  },
+  "/docs/security-privacy/cookieless-analytics/": {
+    "hash": "242bee60bc179b30",
+    "date": "2026-12-08"
+  },
+  "/docs/security-privacy/cookieless-benefits/": {
+    "hash": "9df79afd9207ebe8",
+    "date": "2026-12-08"
+  },
+  "/docs/security-privacy/how-cookieless-works/": {
+    "hash": "e857b129c80b3fed",
+    "date": "2026-12-08"
+  },
+  "/es/blog/cookieless-analytics-for-dtc/": {
+    "hash": "64198c053cc87334",
+    "date": "2026-12-08"
   }
 }

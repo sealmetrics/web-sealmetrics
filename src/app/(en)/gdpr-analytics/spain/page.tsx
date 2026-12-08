@@ -276,7 +276,7 @@ export default function GdprAnalyticsSpainPage() {
         <div className="max-w-[960px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
-            <Link href="/consentless-analytics" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
+            <Link href="/cookieless-analytics" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
               <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Cookieless analytics</h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">

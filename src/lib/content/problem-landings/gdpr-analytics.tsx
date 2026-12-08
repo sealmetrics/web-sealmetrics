@@ -103,7 +103,7 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
         set their own conditions. The field list is public in{" "}
         <a className={link} href={WHAT_WE_TRACK}>what we track</a>,
         and the legal reasoning across the EU is set out under{" "}
-        <Link className={link} href="/consentless-analytics/">audience measurement and consent</Link>, the{" "}
+        <Link className={link} href="/cookieless-analytics/">audience measurement and consent</Link>, the{" "}
         <Link className={link} href="/glossary/eprivacy-directive/">ePrivacy Directive</Link> and{" "}
         <Link className={link} href="/glossary/personal-data-in-analytics/">personal data in analytics</Link>.
       </>
@@ -300,7 +300,7 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
         las suyas. La lista de campos es pública en{" "}
         <a className={link} href={WHAT_WE_TRACK}>what we track</a>{" "}
         (en inglés), y el razonamiento jurídico para toda la UE está en{" "}
-        <Link className={link} href="/es/consentless-analytics/">medición de audiencia y consentimiento</Link> y en la entrada del glosario sobre{" "}
+        <Link className={link} href="/es/cookieless-analytics/">medición de audiencia y consentimiento</Link> y en la entrada del glosario sobre{" "}
         <Link className={link} href="/es/glossary/gdpr-analytics-compliance/">cumplimiento del RGPD en analítica</Link>.
       </>
     ),

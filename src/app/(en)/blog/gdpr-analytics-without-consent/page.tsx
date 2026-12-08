@@ -111,7 +111,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             framework — including country-by-country authority guidance —
             lives on the{" "}
             <Link
-              href="/consentless-analytics"
+              href="/cookieless-analytics"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
               consent and analytics pillar

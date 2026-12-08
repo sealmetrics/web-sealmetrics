@@ -210,7 +210,7 @@ export default function Ga4MigrationPage() {
                 Cookieless measurement, with visitor data hosted and processed
                 in the EU, gives the DPO a simpler architecture to document. See the{" "}
                 <Link
-                  href="/consentless-analytics"
+                  href="/cookieless-analytics"
                   className="text-brand underline decoration-1 underline-offset-2"
                 >
                   cookieless analytics and consent pillar
