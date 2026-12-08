@@ -13,7 +13,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "GA360 is quote-based and scales with event volume — entry contracts around $50K/yr, mid-market typically $100–175K. Whatever you pay, the cookie and consent architecture is the same as free GA4.",
         eyebrow: "vs Google Analytics 360",
         h1: <>Enterprise data <em>without the six-figure invoice.</em></>,
-        lede: "GA360 costs tens to hundreds of thousands per year and still misses the same visitors free GA4 misses — the ones who reject consent, which in our experience with clients is between 40% and 60% of traffic — because the collection architecture is identical. Sealmetrics is cookieless, unsampled and EU-hosted, from €499/mo.",
+        lede: "GA360 costs tens to hundreds of thousands per year and still misses the same visitors free GA4 misses — the ones who reject consent, which in our experience with clients is between 40% and 60% of traffic — because the collection architecture is identical. Sealmetrics is cookieless, unsampled and EU-hosted, from €499/mo, billed annually.",
         tldr: {
           answer: (
             <>
@@ -60,7 +60,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         ],
         comparison: [
           { category: "Pricing", block: "commercial", rows: [
-            { feature: "Starting price", them: "Quote-based · from ~$50,000/yr, scales with events", us: "€499/mo billed annually (€599 monthly) · published" },
+            { feature: "Starting price", them: "Quote-based · from ~$50,000/yr, scales with events", us: "€499/mo billed annually, or €599/mo with no annual commitment · published" },
             { feature: "Billing model", them: "Enterprise sales negotiation", us: "Self-serve · transparent pricing" },
             { feature: "Contract length", them: "12-month minimum", us: "Monthly or annual (2 months free)" },
           ]},
@@ -113,7 +113,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "GA360 va por presupuesto y escala con el volumen de eventos — contratos de entrada sobre 50.000$/año, mid-market normalmente 100–175K$. Pagues lo que pagues, la arquitectura de cookies y consentimiento es la de GA4 gratis.",
         eyebrow: "vs Google Analytics 360",
         h1: <>Datos enterprise <em>sin la factura de seis cifras.</em></>,
-        lede: "GA360 cuesta entre decenas y cientos de miles al año y sigue sin ver a los mismos visitantes que GA4 gratis — quienes rechazan el consentimiento, que en nuestra experiencia con clientes son entre el 40% y el 60% del tráfico — porque la capa de recolección es idéntica. Sealmetrics mide sin cookies y sin muestreo, con el dato alojado en la UE, desde €499/mes.",
+        lede: "GA360 cuesta entre decenas y cientos de miles al año y sigue sin ver a los mismos visitantes que GA4 gratis — quienes rechazan el consentimiento, que en nuestra experiencia con clientes son entre el 40% y el 60% del tráfico — porque la capa de recolección es idéntica. Sealmetrics mide sin cookies y sin muestreo, con el dato alojado en la UE, desde €499/mes, en pago anual.",
         tldr: {
           answer: (
             <>
@@ -161,7 +161,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         ],
         comparison: [
           { category: "Precio", block: "commercial", rows: [
-            { feature: "Precio de entrada", them: "Por presupuesto · desde ~50.000$/año, escala con eventos", us: "€499/mes en anual (599 € mensual) · publicado" },
+            { feature: "Precio de entrada", them: "Por presupuesto · desde ~50.000$/año, escala con eventos", us: "499 €/mes en pago anual, o 599 €/mes sin compromiso anual · publicado" },
             { feature: "Modelo facturación", them: "Negociación enterprise sales", us: "Self-serve · precio transparente" },
             { feature: "Duración contrato", them: "Mínimo 12 meses", us: "Mensual o anual (2 meses gratis)" },
           ]},
@@ -216,7 +216,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "Adobe Analytics is powerful for enterprise reporting but requires specialists, enterprise contracts and the same consent-dependent data capture. In 2026, power tools working on incomplete data are a liability.",
         eyebrow: "vs Adobe Analytics",
         h1: <>Enterprise power. <em>Zero enterprise overhead.</em></>,
-        lede: "Adobe Analytics delivers depth at the cost of complexity: dedicated analysts, implementation consultants and unpublished annual contracts that run from around $50K to $200K+. Sealmetrics delivers unsampled, cookieless data with no specialists required — from €499/mo.",
+        lede: "Adobe Analytics delivers depth at the cost of complexity: dedicated analysts, implementation consultants and unpublished annual contracts that run from around $50K to $200K+. Sealmetrics delivers unsampled, cookieless data with no specialists required — from €499/mo, billed annually.",
         tldr: {
           answer: (
             <>
@@ -316,7 +316,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "Adobe Analytics es potente para reporting enterprise pero requiere especialistas, contratos enterprise y la misma captura de datos dependiente del consentimiento. En 2026, herramientas potentes sobre datos incompletos son una liability.",
         eyebrow: "vs Adobe Analytics",
         h1: <>Potencia enterprise. <em>Cero overhead enterprise.</em></>,
-        lede: "Adobe Analytics da profundidad a coste de complejidad: analistas dedicados, consultores de implementación y contratos anuales no publicados que van de unos 50K$ a 200K$+. Sealmetrics da dato sin muestreo y sin cookies, sin especialistas — desde €499/mes.",
+        lede: "Adobe Analytics da profundidad a coste de complejidad: analistas dedicados, consultores de implementación y contratos anuales no publicados que van de unos 50K$ a 200K$+. Sealmetrics da dato sin muestreo y sin cookies, sin especialistas — desde €499/mes, en pago anual.",
         tldr: {
           answer: (
             <>
@@ -359,7 +359,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         ],
         comparison: [
           { category: "Precio y tiempo al valor", block: "commercial", rows: [
-            { feature: "Precio de entrada", them: "No publicado · Select desde ~50.000$/año + fees implementación", us: "€499/mes · publicado · sin fees ocultos" },
+            { feature: "Precio de entrada", them: "No publicado · Select desde ~50.000$/año + fees implementación", us: "€499/mes en anual · publicado · sin fees ocultos" },
             { feature: "Tiempo implementación", them: "3–6 meses típicamente", us: "1 semana a decisiones" },
             { feature: "Especialistas requeridos", them: "Analista certificado Adobe", us: "Self-serve · sin rol de analista certificado" },
           ]},
@@ -831,7 +831,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         faqs: [
           { q: "¿Matomo no tiene exención de la CNIL? ¿Para qué necesito Sealmetrics?", a: "La tiene, y merece tomarse en serio: la CNIL republicó sus criterios de medición de audiencia en julio de 2025 con una herramienta de autoevaluación, y Matomo publica su guía de configuración para ella. Cloud y On-Premise pueden calificar, con las cookies aún activas. Dos cosas deciden si eso resuelve tu problema. Alcance: los criterios son franceses. El §25 de la TDDDG alemana no los reconoce, y la mayoría de mercados UE no tiene una lista equivalente de soluciones nominadas, así que un eCommerce multimercado sigue enseñando banner fuera de Francia. Coste: la configuración exenta elimina los parámetros UTM y de campaña, reduce el referrer al dominio, deshabilita informes y APIs a nivel de visita, apaga el cross-domain y recomienda desactivar el tracking de eCommerce. Si inviertes en paid media, eso te quita la atribución por la que compraste la analítica. Sealmetrics no escribe nada en el dispositivo del visitante y se diseñó en torno a las condiciones de la medición de audiencia — solo estadísticas de la propia web, sin seguimiento entre webs, con un identificador de sesión que se vuelve a cifrar cada día en nuestros servidores — sin recortar campañas, canales ni ingresos. Eso tampoco resuelve la cuestión para Sealmetrics: si hace falta consentimiento depende de tu autoridad y de lo que midas, y la atribución de ingresos es otra finalidad que se evalúa por separado (ver /es/gdpr-analytics)." },
           { q: "¿No es el modo cookieless de Matomo equivalente a Sealmetrics?", a: "No del todo. Sin cookies, Matomo cae a config_id, un hash de entorno efímero — una ventana de unos 30 minutos, 24 horas como máximo — diseñado deliberadamente para no reconocer visitantes recurrentes. Páginas vistas, eventos, descargas, outlinks y búsqueda interna sobreviven intactos; se degradan los visitantes recurrentes, la frecuencia de visita, la atribución de campaña multi-sesión y las cohortes. Sealmetrics es cookieless en todo el producto, sin toggle y sin pérdida de funcionalidad. La configuración también difiere: Matomo sin banner depende de sostener una configuración de exención — permitida por los criterios de la CNIL en Francia, no por el §25 de la TDDDG alemana — mientras que Sealmetrics tiene una única configuración fija: no escribe nada en el dispositivo del visitante y su identificador de sesión se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se puede enlazar entre días ni entre webs." },
-          { q: "Matomo self-hosted es gratis. Sealmetrics cuesta €499/mes. ¿Por qué pagar?", a: "Self-hosting es gratis en licencia. No es gratis en operación: necesitas servidor, parches de seguridad, backups, mantenimiento de plugins, ciclos de upgrade y alguien responsable cuando el archivado se rompe a las 3 AM. Para un eCommerce serio, suele ser 0,2–0,5 FTE — 15K€–40K€/año de coste real. Sealmetrics reemplaza todo eso por 6K€/año, con dato cookieless y stack moderno encima. Y si prefieres comparar peras con peras, mira Matomo Cloud: $23 / ~29€ al mes cubren 50.000 hits, y por encima de 10 millones de hits al mes pasa a presupuesto, así que a volumen de eCommerce estás negociando un precio, no leyéndolo." },
+          { q: "Matomo self-hosted es gratis. Sealmetrics cuesta €499/mes en anual. ¿Por qué pagar?", a: "Self-hosting es gratis en licencia. No es gratis en operación: necesitas servidor, parches de seguridad, backups, mantenimiento de plugins, ciclos de upgrade y alguien responsable cuando el archivado se rompe a las 3 AM. Para un eCommerce serio, suele ser 0,2–0,5 FTE — 15K€–40K€/año de coste real. Sealmetrics reemplaza todo eso por 6K€/año, con dato cookieless y stack moderno encima. Y si prefieres comparar peras con peras, mira Matomo Cloud: $23 / ~29€ al mes cubren 50.000 hits, y por encima de 10 millones de hits al mes pasa a presupuesto, así que a volumen de eCommerce estás negociando un precio, no leyéndolo." },
           { q: "¿Cómo se compara Matomo con Piwik PRO?", a: "Piwik PRO es un fork comercial de Matomo, con features enterprise y hosting UE encima. Ambos comparten el origen de arquitectura basada en cookies y ambos ofrecen una configuración de exención que cambia dato por compliance. Piwik PRO vende Business desde 35€/mes y cotiza Enterprise en privado, y retira su plan Core gratuito el 31 de marzo de 2026; Matomo Cloud publica sus tiers. Sealmetrics se diferencia de ambos en arquitectura: no es una configuración privacy-friendly sobre tracking con cookies, sino captura sin cookies por diseño — sin nada que configurar y sin nada que mantener configurado." },
           { q: "¿Y el ecosistema de Matomo y su modelo open-source?", a: "Ambos son reales y para algunos equipos deciden la elección: código que puedes auditar, una base de datos que es tuya con acceso SQL directo, y una suite que incluye Tag Manager, mapas de calor, grabación de sesión y tests A/B. Sealmetrics no hace nada de eso ni pretende hacerlo — es solo analítica, agregada por diseño, sin grabación de sesión y sin dato a nivel individual. Donde los dos divergen de verdad es en el caso de paid media: si la configuración exenta te está costando la atribución a nivel de campaña en un eCommerce grande, ningún ecosistema sustituye al dato de campaña que falta." },
           { q: "¿Qué pasa con esta comparativa si sale adelante el Digital Omnibus europeo?", a: "Estrecha la diferencia, y conviene decirlo sin rodeos. La propuesta de la Comisión de 19 de noviembre de 2025 (COM(2025) 837) trasladaría las reglas de cookies al RGPD mediante un nuevo artículo 88a y eximiría de consentimiento la medición de audiencia agregada, first-party y de uso propio del responsable. Si se adopta en algo parecido a su forma actual — procedimiento legislativo ordinario, realistamente 2027–2028, con enmiendas sustantivas probables — un Matomo en configuración de exención encajaría en toda la UE y no solo en Francia. Lo que no cambia: esa configuración te sigue eliminando los parámetros de campaña y el dato a nivel de visita, te sigue costando el reconocimiento de visitante recurrente y la atribución multi-sesión, un endpoint first-party sigue sobreviviendo a bloqueadores que tumban un script de tercera parte, y los servidores los sigues llevando tú. Nuestra posición nunca ha dependido solo del banner." },

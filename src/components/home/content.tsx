@@ -45,7 +45,7 @@ export function homeCopy(l: Locale) {
       source: {
         eyebrow: "Por qué importa la fuente",
         h2: "Alimenta a tus agentes con ",
-        h2Glow: "data limpia, propia (first-party), sin modelar y completa.",
+        h2Glow: "datos limpios, propios (first-party), sin modelar y completos.",
         big: "Tus agentes serán tan buenos como los datos con los que los alimentes.",
         b1: (
           <>
