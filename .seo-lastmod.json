@@ -188,7 +188,7 @@
     "date": "2026-08-13"
   },
   "/cookieless-analytics/": {
-    "hash": "83ad20d0c1ee6bcd",
+    "hash": "95c6fc5f71fd0368",
     "date": "2026-12-08"
   },
   "/open/what-we-wont-do/": {
@@ -348,7 +348,7 @@
     "date": "2026-08-13"
   },
   "/es/cookieless-analytics/": {
-    "hash": "e40072f64dd3813a",
+    "hash": "c308ff4874d17c50",
     "date": "2026-12-08"
   },
   "/es/alternatives/google-analytics/": {
@@ -1700,8 +1700,8 @@
     "date": "2026-12-05"
   },
   "/docs/compare/fathom/": {
-    "hash": "58758507cf7e3f9f",
-    "date": "2026-12-05"
+    "hash": "c03271fa9195d23a",
+    "date": "2026-12-08"
   },
   "/docs/compare/google-analytics-4/": {
     "hash": "a7746f2c2cf71343",
@@ -1720,12 +1720,12 @@
     "date": "2026-12-05"
   },
   "/docs/compare/plausible/": {
-    "hash": "73ffdfb17804342a",
-    "date": "2026-12-05"
+    "hash": "7b7073a6ad0f307a",
+    "date": "2026-12-08"
   },
   "/docs/compare/simple-analytics/": {
-    "hash": "9f2b8b78dfa403b3",
-    "date": "2026-12-05"
+    "hash": "ee3a6ee1a9e4aa58",
+    "date": "2026-12-08"
   },
   "/docs/compliance/analytics-cookies-exemption/": {
     "hash": "165c5ce71e28160a",
@@ -2724,11 +2724,11 @@
     "date": "2026-12-08"
   },
   "/alternatives/piwik-pro/": {
-    "hash": "1689707fe5790c57",
+    "hash": "faf01acdfab418e1",
     "date": "2026-12-08"
   },
   "/es/alternatives/piwik-pro/": {
-    "hash": "1d5108c377d93c3c",
+    "hash": "6651e03b3ad35f14",
     "date": "2026-12-08"
   }
 }

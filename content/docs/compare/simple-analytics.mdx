@@ -1,6 +1,6 @@
 ---
 title: "Sealmetrics vs Simple Analytics: the closest architecture"
-description: "Both skip cookies and IPs and get country from timezone. Simple Analytics stays minimal; Sealmetrics adds attribution, eCommerce and AI."
+description: "Both skip cookies and IPs and get country from timezone. Simple Analytics stays minimal; Sealmetrics adds revenue attribution and item-level eCommerce data."
 heading: "Sealmetrics vs Simple Analytics"
 ---
 
@@ -8,7 +8,7 @@ Sealmetrics and Simple Analytics are the two tools in this section with the most
 
 ## Side-by-side
 
-Simple Analytics facts checked 2026-09-04 on simpleanalytics.com and docs.simpleanalytics.com; each row links to the page it was read on.
+Simple Analytics facts checked 2026-12-08 on simpleanalytics.com and docs.simpleanalytics.com; each row links to the page it was read on.
 
 | Criterion | Sealmetrics | Simple Analytics |
 |---|---|---|
@@ -21,6 +21,8 @@ Simple Analytics facts checked 2026-09-04 on simpleanalytics.com and docs.simple
 | Vendor's position on consent | No blanket claim: whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/) | No consent needed, citing ICO guidance on techniques that do not store or access information on the device ([source](https://docs.simpleanalytics.com/compliance)) |
 | Cookies | None | "We do NOT set any cookies (or use similar technologies)" ([source](https://docs.simpleanalytics.com/what-we-collect)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | 9.4 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) |
+| AI assistant access (MCP) | Read-only hosted MCP server on every plan, free tier included ([details](/docs/integrations/mcp-server/)) | MCP server and an AI assistant; it can also change settings and, on plans with the Export API, export raw data ([source](https://www.simpleanalytics.com/features/mcp)) |
+| Data export and API | REST API, MCP and BigQuery export on every plan, free tier included ([details](/docs/integrations/bigquery/)) | APIs, CSV download and raw export; the raw Export API depends on the plan ([source](https://www.simpleanalytics.com/)) |
 | Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | Free plan with 30-day history plus a 14-day trial of paid plans — see [pricing](https://www.simpleanalytics.com/pricing) |
 
 ## How each one measures visitors
@@ -38,7 +40,7 @@ Sealmetrics collects URL, referrer, timestamp and browser timezone per hit (the 
 ## When Sealmetrics is the better choice
 
 - You need revenue attribution by channel, campaign and landing page, with item-level eCommerce data and micro-conversions.
-- You want an API and BigQuery export on every plan, and a read-only [MCP server](/docs/integrations/mcp-server/) for AI assistants.
+- You want to ask Claude or ChatGPT which channels and campaigns drive revenue. Both tools offer MCP; Sealmetrics includes a read-only [MCP server](/docs/integrations/mcp-server/), the REST API and BigQuery export on every plan, including the free tier, with item-level eCommerce data behind the answers.
 - You are replacing GA4 on an eCommerce site and need funnel and revenue-by-campaign reporting rather than a traffic overview.
 
 ## Frequently asked questions
@@ -63,7 +65,7 @@ Time on page, and a per-page unique-visit count. Sealmetrics reports bounce rate
 
 - Both set no cookies, store no IP and derive country from the timezone.
 - Simple Analytics infers unique visits from the Referer; Sealmetrics groups a visit with a device-characteristics hash re-keyed daily on the server and reports entrances.
-- Simple Analytics is minimal with a free plan; Sealmetrics adds attribution, eCommerce depth, API on every plan and AI.
+- Simple Analytics is minimal with a free plan; Sealmetrics adds revenue attribution, item-level eCommerce depth, and API, MCP and BigQuery on every plan.
 
 :::
 

@@ -8,7 +8,7 @@ Sealmetrics and Fathom Analytics are both cookieless tools. The main difference 
 
 ## Side-by-side
 
-Fathom facts checked 2026-09-04 on usefathom.com; each row links to the page it was read on.
+Fathom facts checked 2026-12-08 on usefathom.com; each row links to the page it was read on.
 
 | Criterion | Sealmetrics | Fathom Analytics |
 |---|---|---|
@@ -21,6 +21,8 @@ Fathom facts checked 2026-09-04 on usefathom.com; each row links to the page it 
 | Vendor's position on consent | No blanket claim; see the FAQ below | "You don't need to clutter your site with a cookie banner for analytics" ([source](https://usefathom.com/features)) |
 | Cookies | None | "We don't use cookies or similar technology" ([source](https://usefathom.com/privacy)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | 6.8 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)); the vendor cites typical load times of about 30 ms ([source](https://usefathom.com/data)) |
+| AI referral traffic | Visits from people who click through from an AI assistant are measured; default "AI" channel in channel grouping ([details](/docs/platform/settings/tracking/channel-grouping/)) | Separate "AI referrals" view for ChatGPT, Claude, Perplexity, Gemini and others ([source](https://usefathom.com/features)) |
+| Data retention | 24 months on every plan ([billing](/docs/billing/)) | Unlimited: history kept as long as you are a customer ([source](https://usefathom.com/pricing)) |
 | Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | 7-day free trial, no credit card; no free plan — see [pricing](https://usefathom.com/pricing) |
 
 ## How each one measures visitors
@@ -34,12 +36,13 @@ Sealmetrics never builds a hash from the IP. The tracker sends URL, referrer, ti
 - You want daily unique visitor counts without cookies and accept a daily-rotated hash of the IP as the mechanism.
 - Your primary audience is outside the EU and a US-stored dashboard is not a review question for you.
 - You want a simple, single-dashboard product with a fast trial and a low entry price.
+- You want your full history kept for as long as you are a customer: Fathom retains data without a limit, while Sealmetrics keeps 24 months.
 
 ## When Sealmetrics is the better choice
 
 - Your data residency requirement is "EU only, one region", not "EU-processed then stored elsewhere".
 - You do not want any visitor hash derived from the IP, even one that expires at midnight.
-- You need conversion and revenue attribution with item-level properties, an API on every plan, and a read-only [MCP server](/docs/integrations/mcp-server/) for AI assistants.
+- You need conversion and revenue attribution with item-level properties, an API on every plan, and a read-only [MCP server](/docs/integrations/mcp-server/) for AI assistants, with BigQuery export included on every plan. Fathom's assistant, Luna, answers questions from inside its dashboard ([source](https://usefathom.com/features)); we found no MCP server on its pages as of 2026-12-08.
 
 ## Frequently asked questions
 
@@ -63,7 +66,7 @@ Unique visitors and time on site. Sealmetrics reports entrances, bounce rate, en
 
 - Both are cookieless; Fathom says no banner is required for its product.
 - Fathom hashes IP and user agent daily and stores anonymised data in the US; Sealmetrics hashes nothing from the IP and stores only in Dublin.
-- Fathom reports daily unique visitors; Sealmetrics reports entrances and adds eCommerce depth and AI.
+- Fathom reports daily unique visitors; Sealmetrics reports entrances and adds item-level eCommerce data, with API, MCP and BigQuery on every plan.
 
 :::
 
