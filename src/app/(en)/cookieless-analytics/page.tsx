@@ -89,7 +89,7 @@ const FAQ = [
   {
     question: "How much does a cookieless analytics platform cost?",
     answer:
-      "It depends on what the tool does. Lightweight privacy tools are priced for counting pageviews; platforms that attribute revenue cost more. Sealmetrics starts free up to 1 million human events in total, with no card. Growth is €499 a month billed annually or €599 monthly, Scale is €899 or €1,079, and Enterprise is priced on request. Prices exclude VAT, and every plan includes unlimited users and sites, the API, the MCP server, BigQuery export and the DPA.",
+      "It depends on what the tool attributes and what you can take out of it. Sealmetrics attributes revenue by channel and campaign, with item-level eCommerce data, and starts free up to 1 million human events in total, with no card. Growth is €499 a month billed annually or €599 monthly, Scale is €899 or €1,079, and Enterprise is priced on request. Prices exclude VAT, and every plan includes unlimited users and sites, the API, the MCP server, BigQuery export and the DPA.",
   },
 ];
 
@@ -500,7 +500,9 @@ export default function CookielessAnalyticsCategory() {
                 A tool you cannot query is a dashboard you rent. Sealmetrics
                 includes a REST API, BigQuery export and a read-only MCP server
                 that Claude, ChatGPT or Cursor can query, on every plan,
-                including the free start.
+                including the free start. Other tools now offer an MCP server
+                too, so ask what it returns: here it is revenue by channel and
+                campaign, and eCommerce data down to the product.
               </p>
             </Card>
             <Card>

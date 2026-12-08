@@ -152,7 +152,7 @@
     "date": "2026-12-05"
   },
   "/complete-data/": {
-    "hash": "3eccf6c0bc518189",
+    "hash": "f8b80798aa1fc61c",
     "date": "2026-12-08"
   },
   "/vs-ga4/": {
@@ -188,7 +188,7 @@
     "date": "2026-08-13"
   },
   "/cookieless-analytics/": {
-    "hash": "83ad20d0c1ee6bcd",
+    "hash": "95c6fc5f71fd0368",
     "date": "2026-12-08"
   },
   "/open/what-we-wont-do/": {
@@ -324,7 +324,7 @@
     "date": "2026-12-05"
   },
   "/es/complete-data/": {
-    "hash": "0e09482ae7e00f60",
+    "hash": "4d0a30a50af1e283",
     "date": "2026-12-08"
   },
   "/es/vs-ga4/": {
@@ -348,7 +348,7 @@
     "date": "2026-08-13"
   },
   "/es/cookieless-analytics/": {
-    "hash": "e40072f64dd3813a",
+    "hash": "c308ff4874d17c50",
     "date": "2026-12-08"
   },
   "/es/alternatives/google-analytics/": {
@@ -440,7 +440,7 @@
     "date": "2026-12-08"
   },
   "/es/for/finance/": {
-    "hash": "5daad4022b6c700c",
+    "hash": "10a519652019b4cb",
     "date": "2026-12-08"
   },
   "/es/for/agencies/": {
@@ -740,7 +740,7 @@
     "date": "2026-12-08"
   },
   "/for/finance/": {
-    "hash": "f2bbf0f30911a3e0",
+    "hash": "3509b8b40e941cf5",
     "date": "2026-12-08"
   },
   "/for/agencies/": {
@@ -1700,7 +1700,7 @@
     "date": "2026-12-05"
   },
   "/docs/compare/fathom/": {
-    "hash": "0287ec0e4c5da806",
+    "hash": "0d02be39d2dca3ca",
     "date": "2026-12-08"
   },
   "/docs/compare/google-analytics-4/": {
@@ -1720,11 +1720,11 @@
     "date": "2026-12-08"
   },
   "/docs/compare/plausible/": {
-    "hash": "3fb867d37322dfbd",
+    "hash": "32fabf2fbc781cc9",
     "date": "2026-12-08"
   },
   "/docs/compare/simple-analytics/": {
-    "hash": "f1381c908a8798ae",
+    "hash": "8b98dcb7347419bd",
     "date": "2026-12-08"
   },
   "/docs/compliance/analytics-cookies-exemption/": {
@@ -1836,7 +1836,7 @@
     "date": "2026-12-08"
   },
   "/docs/compliance/uk-pecr-self-assessment/": {
-    "hash": "ef43a70a31d35a91",
+    "hash": "92e575d418d40412",
     "date": "2026-12-08"
   },
   "/docs/faq/attribution/": {
@@ -2492,7 +2492,7 @@
     "date": "2026-12-05"
   },
   "/docs/security-privacy/privacy-by-design/": {
-    "hash": "71ce175c23cd1ee3",
+    "hash": "9107e95152605796",
     "date": "2026-12-08"
   },
   "/docs/security-privacy/third-party-analytics-domains/": {
@@ -2668,7 +2668,7 @@
     "date": "2026-12-05"
   },
   "/blog/gdpr-compliant-analytics-framework/": {
-    "hash": "4acefea79ea09049",
+    "hash": "e636deee16102ab8",
     "date": "2026-12-08"
   },
   "/blog/google-analytics-vs-sealmetrics/": {
@@ -2724,11 +2724,11 @@
     "date": "2026-12-08"
   },
   "/alternatives/piwik-pro/": {
-    "hash": "1689707fe5790c57",
+    "hash": "faf01acdfab418e1",
     "date": "2026-12-08"
   },
   "/es/alternatives/piwik-pro/": {
-    "hash": "1d5108c377d93c3c",
+    "hash": "6651e03b3ad35f14",
     "date": "2026-12-08"
   }
 }
