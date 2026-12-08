@@ -1023,12 +1023,12 @@
     },
     "public/og/cookieless-analytics.avif": {
       "source": "public/og/cookieless-analytics.png",
-      "sourceHash": "b3d5eafbffaf25d0ce93ab453a6181fd9351b60ff447c66fc8adb4f78911ff68",
+      "sourceHash": "7251f6378da66923fd4caf6bac182ea4d85609ccecc3fe53f3c77f83e0e844c1",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/cookieless-analytics.webp": {
       "source": "public/og/cookieless-analytics.png",
-      "sourceHash": "b3d5eafbffaf25d0ce93ab453a6181fd9351b60ff447c66fc8adb4f78911ff68",
+      "sourceHash": "7251f6378da66923fd4caf6bac182ea4d85609ccecc3fe53f3c77f83e0e844c1",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/data-loss-calculator.avif": {

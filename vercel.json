@@ -742,6 +742,11 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/faq/consentless-analytics.txt",
+      "destination": "/docs-raw/faq/cookieless-analytics.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/implementation/ecommerce-conversion-tracking/event-properties-guide.txt",
       "destination": "/docs-raw/implementation/ecommerce-conversion-tracking/event-properties.txt",
       "statusCode": 301
@@ -757,8 +762,23 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/security-privacy/consentless-analytics.txt",
+      "destination": "/docs-raw/security-privacy/cookieless-analytics.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/consentless-benefits.txt",
+      "destination": "/docs-raw/security-privacy/cookieless-benefits.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/security-privacy/first-party-tracking.txt",
       "destination": "/docs-raw/implementation/tracker/first-party.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/how-consentless-works.txt",
+      "destination": "/docs-raw/security-privacy/how-cookieless-works.txt",
       "statusCode": 301
     },
     {
