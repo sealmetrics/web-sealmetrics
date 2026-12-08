@@ -665,7 +665,7 @@ export default function CookielessAnalyticsCategory() {
           <p className={body}>
             The reasoning in full, with a by-country table and text you can
             hand to your DPO, is in{" "}
-            <Link href="/why-no-consent" className={link}>
+            <Link href="/when-is-consent-required" className={link}>
               how Sealmetrics approaches consent
             </Link>
             .

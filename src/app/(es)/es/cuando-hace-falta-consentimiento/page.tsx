@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
-import { getAlternates } from "@/lib/i18n/navigation";
+import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { WhyNoConsentSignal } from "@/components/v4/WhyNoConsentSignal";
-import { WHY_NO_CONSENT_MODIFIED, WHY_NO_CONSENT_PUBLISHED, whyNoConsentEn as content } from "@/lib/content/why-no-consent";
+import { WHY_NO_CONSENT_MODIFIED, WHY_NO_CONSENT_PUBLISHED, whyNoConsentEs as content } from "@/lib/content/when-is-consent-required";
 import "@/components/v4/why-no-consent-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
-const URL = "/why-no-consent";
-const TITLE = "Consent Rules and Analytics: How Sealmetrics Is Built";
+const URL = "/es/cuando-hace-falta-consentimiento";
+const TITLE = "La norma de consentimiento y cómo está hecho Sealmetrics";
 const DESCRIPTION =
-  "How Sealmetrics measures: cookieless, nothing stored on the device, no stored persistent identifier, aggregate reports. Consent rules vary by country.";
+  "Sin cookies, nada en el dispositivo e informes agregados. Si hace falta consentimiento depende de tu autoridad y de lo que midas.";
 const SOCIAL =
-  "Cookieless, nothing stored on the device, no stored persistent identifier (re-keyed daily). What the CNIL and the AEPD say about audience measurement, and what changes by country.";
+  "La ley no prohíbe medir. Condiciona a tu permiso guardar o leer en el dispositivo, con una excepción sujeta a condiciones para la audiencia del propio sitio.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.
-  title: "Consent Rules and Analytics: How Sealmetrics Is Built",
+  title: "La norma de consentimiento y cómo está hecho Sealmetrics",
   description: DESCRIPTION,
   openGraph: {
     title: TITLE,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     images: [ogImage(`${URL}/`)],
     url: `https://sealmetrics.com${URL}/`,
     siteName: "Sealmetrics",
-    locale: "en_US",
+    locale: "es_ES",
   },
   twitter: {
     card: "summary_large_image",
@@ -38,14 +38,14 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: `https://sealmetrics.com${URL}/`,
-    languages: getAlternates(URL),
+    languages: getAlternatesEs("/cuando-hace-falta-consentimiento"),
   },
 };
 
-export default function WhyNoConsentPage() {
+export default function PorQueSinConsentimientoPage() {
   return (
     <V5Page>
-      <JsonLd data={breadcrumbSchema([{ name: "Consent and Sealmetrics", url: URL }])} />
+      <JsonLd data={breadcrumbSchema([{ name: "Sealmetrics y el consentimiento", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
         data={articleSchema({
@@ -55,7 +55,7 @@ export default function WhyNoConsentPage() {
           dateModified: WHY_NO_CONSENT_MODIFIED,
           url: URL,
           category: "Compliance",
-          author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" },
+          author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" },
         })}
       />
       <JsonLd data={faqPageSchema(content.faq, URL)} />

@@ -91,6 +91,7 @@
   "public/og/complete-data.png": "623ba8a1919d9917517f54c8c173b96a",
   "public/og/consentless-analytics.png": "161a86a250725e663df8eacc98ee8aec",
   "public/og/cookieless-analytics.png": "32a773a1e5026d23c4e2a48e320b37df",
+  "public/og/cuando-hace-falta-consentimiento.png": "b21416611e98786c0be3fc5b1207973e",
   "public/og/data-loss-calculator.png": "9d6b14d97256a90aefa9ea955391c29f",
   "public/og/data-studio.png": "07bb90b46786060fb8b022ccc5a3877c",
   "public/og/demo.png": "c20bdcbfc2d982723fb092cd85ee4d06",
@@ -189,6 +190,7 @@
   "public/og/vs/matomo.png": "d6d130e6bc53435e0944d5201db23fe3",
   "public/og/vs/piwik-pro.png": "be7f763a8a2c3a8c8290587c14ee2d66",
   "public/og/what-ai-says.png": "ad9e95afce3ed1d97d2d403ddceca656",
+  "public/og/when-is-consent-required.png": "2ad4d394a69cb6c000f8af821c09e950",
   "public/og/why-no-consent.png": "2ad4d394a69cb6c000f8af821c09e950",
   "public/og/why-sealmetrics.png": "a72fce43f1bf4c3bc67529df48049a8b"
 }
