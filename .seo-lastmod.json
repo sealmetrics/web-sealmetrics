@@ -228,8 +228,8 @@
     "date": "2026-10-08"
   },
   "/alternatives/google-analytics/": {
-    "hash": "691f128cede049b7",
-    "date": "2026-12-05"
+    "hash": "e6535dce6cd1a011",
+    "date": "2026-12-08"
   },
   "/alternatives/adobe-analytics/": {
     "hash": "f9dcb1a1847414c4",
@@ -360,8 +360,8 @@
     "date": "2026-10-08"
   },
   "/es/alternatives/google-analytics/": {
-    "hash": "dea35fc2b9dcc2cb",
-    "date": "2026-12-05"
+    "hash": "1c6349b58d359fae",
+    "date": "2026-12-08"
   },
   "/es/glossary/server-side-tracking/": {
     "hash": "8447dc2925b1d778",
@@ -2732,11 +2732,11 @@
     "date": "2026-12-04"
   },
   "/alternatives/piwik-pro/": {
-    "hash": "a1f4a9ad18800fed",
-    "date": "2026-12-05"
+    "hash": "1689707fe5790c57",
+    "date": "2026-12-08"
   },
   "/es/alternatives/piwik-pro/": {
-    "hash": "6eebc88aba86f61b",
-    "date": "2026-12-05"
+    "hash": "1d5108c377d93c3c",
+    "date": "2026-12-08"
   }
 }

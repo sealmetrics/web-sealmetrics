@@ -98,7 +98,7 @@ const FAQ = [
   {
     question: "Which Piwik PRO alternatives host data only in the EU?",
     answer:
-      "As of 5 December 2026: Sealmetrics (Dublin), Matomo Cloud (Frankfurt) or self-hosted Matomo, Plausible (Germany), Simple Analytics (the Netherlands) and Piano Analytics (EU by default, with US or APAC options). Adobe Analytics processes in the US, London or Singapore, and GA4 offers no EU-only storage option. Piwik PRO Business itself is hosted in Sweden.",
+      "As of 5 December 2026: Sealmetrics (EU), Matomo Cloud (Frankfurt) or self-hosted Matomo, Plausible (Germany), Simple Analytics (the Netherlands) and Piano Analytics (EU by default, with US or APAC options). Adobe Analytics processes in the US, London or Singapore, and GA4 offers no EU-only storage option. Piwik PRO Business itself is hosted in Sweden.",
   },
   {
     question: "How does Piwik PRO pricing compare with its alternatives?",
@@ -349,7 +349,7 @@ export default function Page() {
                 with no cookies and nothing stored on the device. The data is pseudonymised,
                 not anonymous, and whether consent is required depends on your authority and
                 on what you measure; see{" "}
-                <Link href="/gdpr-analytics" className={link}>our GDPR analytics guide</Link>. Visitor data is hosted and processed only in Dublin
+                <Link href="/gdpr-analytics" className={link}>our GDPR analytics guide</Link>. Visitor data is hosted and processed only in the EU
                 (<Link href="/glossary/analytics-data-residency" className={link}>data residency</Link>),
                 reports are not sampled, retention is fixed at 24 months, and revenue is
                 attributed to channel and campaign on{" "}

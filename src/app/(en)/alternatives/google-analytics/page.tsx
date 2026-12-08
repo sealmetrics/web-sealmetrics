@@ -89,7 +89,7 @@ const FAQ = [
   {
     question: "Which Google Analytics alternatives keep data in the EU?",
     answer:
-      "As of 5 December 2026: Sealmetrics (Dublin), Piwik PRO Business (Sweden), Matomo Cloud (Frankfurt) or self-hosted Matomo, etracker (Hamburg), Plausible (Germany), Simple Analytics (the Netherlands) and Piano Analytics (EU by default). Adobe Analytics processes in the US, London or Singapore; Fathom processes EU traffic in the EU but stores the anonymised data in the US; GA4 has no EU-only storage option.",
+      "As of 5 December 2026: Sealmetrics (EU), Piwik PRO Business (Sweden), Matomo Cloud (Frankfurt) or self-hosted Matomo, etracker (Hamburg), Plausible (Germany), Simple Analytics (the Netherlands) and Piano Analytics (EU by default). Adobe Analytics processes in the US, London or Singapore; Fathom processes EU traffic in the EU but stores the anonymised data in the US; GA4 has no EU-only storage option.",
   },
   {
     question: "What are Google Analytics' main competitors?",
@@ -335,7 +335,7 @@ export default function Page() {
                 not anonymous, and whether consent is required depends on your authority and
                 on what you measure; see{" "}
                 <Link href="/gdpr-analytics" className={link}>our GDPR analytics guide</Link>.
-                Visitor data is hosted and processed only in Dublin, reports are not sampled,
+                Visitor data is hosted and processed only in the EU, reports are not sampled,
                 retention is 24 months on every plan, and attribution is{" "}
                 <Link href="/glossary/last-click-attribution" className={link}>last click</Link>{" "}
                 per session. BigQuery export is included on every plan, alongside a REST API

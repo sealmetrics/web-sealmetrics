@@ -88,7 +88,7 @@ const FAQ = [
   {
     question: "¿Qué alternativas a Piwik PRO guardan los datos solo en la UE?",
     answer:
-      "A 5 de diciembre de 2026: Sealmetrics (Dublín), Matomo Cloud (Fráncfort) o Matomo en tu propio servidor, Plausible (Alemania), Simple Analytics (Países Bajos) y Piano Analytics (UE por defecto, con opción de EE. UU. o Asia-Pacífico). Adobe Analytics procesa en EE. UU., Londres o Singapur, y GA4 no ofrece almacenamiento solo en la UE. El plan Business de Piwik PRO se aloja en Suecia.",
+      "A 5 de diciembre de 2026: Sealmetrics (UE), Matomo Cloud (Fráncfort) o Matomo en tu propio servidor, Plausible (Alemania), Simple Analytics (Países Bajos) y Piano Analytics (UE por defecto, con opción de EE. UU. o Asia-Pacífico). Adobe Analytics procesa en EE. UU., Londres o Singapur, y GA4 no ofrece almacenamiento solo en la UE. El plan Business de Piwik PRO se aloja en Suecia.",
   },
   {
     question: "¿Cómo se compara el precio de Piwik PRO con sus alternativas?",
@@ -343,7 +343,7 @@ export default function Page() {
                 seudonimizados, no son anónimos, y si hace falta consentimiento depende de tu
                 autoridad y de lo que midas (más detalle en{" "}
                 <Link href="/es/gdpr-analytics" className={link}>nuestra guía para la revisión del DPO</Link>).
-                Los datos de visitantes se alojan y procesan solo en Dublín (
+                Los datos de visitantes se alojan y procesan solo en la UE (
                 <Link href="/es/glossary/analytics-data-residency" className={link}>residencia de datos</Link>),
                 los informes no se muestrean, la retención es de 24 meses y los ingresos se
                 atribuyen a canal y campaña por último clic en cada sesión. Todos los planes

@@ -63,8 +63,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       es: "Sin cookies y sin guardar nada en el dispositivo; el identificador de sesión cambia de clave cada día y no se puede reconstruir. Si hace falta consentimiento depende de tu autoridad y de lo que midas",
     },
     location: {
-      en: "Visitor data hosted and processed only in the EU (Dublin)",
-      es: "Datos de visitantes alojados y procesados solo en la UE (Dublín)",
+      en: "Visitor data hosted and processed only in the EU",
+      es: "Datos de visitantes alojados y procesados solo en la UE",
     },
     sampling: { en: "No sampling", es: "Sin muestreo" },
     retention: { en: "24 months on every plan", es: "24 meses en todos los planes" },
