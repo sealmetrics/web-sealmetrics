@@ -798,7 +798,7 @@ function ComparisonAnchor() {
     { label: "EU–US transfers", ga4: "Yes · SCCs + DPF (Google, Nov 2026)", ga360: "Yes · SCCs + DPF (Google, Nov 2026)", adobe: "May transfer to US · SCCs + DPF (Adobe, Nov 2026)", seal: "Analytics data stays in the EU" },
     { label: "Your data & AI", ga4: "Google ecosystem", ga360: "Google ecosystem", adobe: "Adobe ecosystem", seal: "Private AI or BYOK" },
     { label: "Setup", ga4: "Tag plan + CMP", ga360: "Months", adobe: "Months", seal: "5–30 minutes by platform" },
-    { label: "Cost", ga4: "Free", ga360: "~$50–175K/yr", adobe: "~$50–200K/yr", seal: "From €499/mo" },
+    { label: "Cost", ga4: "Free", ga360: "~$50–175K/yr", adobe: "~$50–200K/yr", seal: "From €499/mo billed annually" },
   ];
 
   return (

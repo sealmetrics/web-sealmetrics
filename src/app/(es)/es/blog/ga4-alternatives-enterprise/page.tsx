@@ -887,7 +887,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
 
           <CommercialModule
             locale="es"
-            hook="¿Migrando de GA4 este trimestre? Compara tus números de GA4 con Sealmetrics sobre tu propio tráfico en una demo — 499 €/mes frente a los seis dígitos de GA360 o Adobe."
+            hook="¿Migrando de GA4 este trimestre? Compara tus números de GA4 con Sealmetrics sobre tu propio tráfico en una demo — 499 €/mes en anual frente a los seis dígitos de GA360 o Adobe."
           />
 
           {/* Relacionados */}

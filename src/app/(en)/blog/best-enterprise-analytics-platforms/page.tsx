@@ -490,7 +490,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
             </p>
 
           <CommercialModule
-            hook="Shortlisting enterprise platforms? See cookieless analytics at \u20ac499/mo next to the six-figure incumbents — live, on your traffic."
+            hook="Shortlisting enterprise platforms? See cookieless analytics at \u20ac499/mo, billed annually, next to the six-figure incumbents — live, on your traffic."
           />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">

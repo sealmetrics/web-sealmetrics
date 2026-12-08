@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "807a5906f81c2ae2",
+    "hash": "af65387dabb2f6f6",
     "date": "2026-12-08"
   },
   "/404/": {
@@ -20,7 +20,7 @@
     "date": "2026-12-08"
   },
   "/searchmetrics-vs-sealmetrics/": {
-    "hash": "a3758c1a0cae7fdf",
+    "hash": "fa036e37e55a00b2",
     "date": "2026-12-08"
   },
   "/privacy-end-to-end/": {
@@ -28,7 +28,7 @@
     "date": "2026-12-08"
   },
   "/why-sealmetrics/": {
-    "hash": "922ca164b117649f",
+    "hash": "d432cfc7e93c6eb2",
     "date": "2026-12-08"
   },
   "/contact/": {
@@ -48,7 +48,7 @@
     "date": "2026-12-02"
   },
   "/real-roas/": {
-    "hash": "167dfeba28153745",
+    "hash": "7992b02823e532d9",
     "date": "2026-12-08"
   },
   "/changelog/": {
@@ -164,7 +164,7 @@
     "date": "2026-12-08"
   },
   "/es/": {
-    "hash": "ce10e177256bb3c2",
+    "hash": "1ac9e73b1848f7ae",
     "date": "2026-12-08"
   },
   "/pricing-plans/": {
@@ -228,7 +228,7 @@
     "date": "2026-12-08"
   },
   "/alternatives/adobe-analytics/": {
-    "hash": "984d23468c1421ac",
+    "hash": "d40a96ae4218a8ef",
     "date": "2026-12-08"
   },
   "/es/demo/": {
@@ -240,7 +240,7 @@
     "date": "2026-12-08"
   },
   "/es/why-sealmetrics/": {
-    "hash": "720f6cce00fdfd9f",
+    "hash": "345f09cef55ac472",
     "date": "2026-12-08"
   },
   "/es/platforms/": {
@@ -308,7 +308,7 @@
     "date": "2026-09-21"
   },
   "/es/roas-real/": {
-    "hash": "b2f46cdf1df35140",
+    "hash": "7db1959c98208600",
     "date": "2026-12-08"
   },
   "/es/for/": {
@@ -508,7 +508,7 @@
     "date": "2026-09-04"
   },
   "/es/blog/ga4-alternatives-enterprise/": {
-    "hash": "a6768bb1be313082",
+    "hash": "ac3b086442652c17",
     "date": "2026-12-08"
   },
   "/es/blog/our-ai-got-it-wrong-in-production/": {
@@ -584,11 +584,11 @@
     "date": "2026-12-08"
   },
   "/es/vs/ga360/": {
-    "hash": "30dba6cdbc6c1c3c",
+    "hash": "55d76d305fbeab5f",
     "date": "2026-12-08"
   },
   "/es/vs/adobe-analytics/": {
-    "hash": "2d4f6c781f57ed4d",
+    "hash": "4daa206615c8edbf",
     "date": "2026-12-08"
   },
   "/es/vs/piwik-pro/": {
@@ -600,7 +600,7 @@
     "date": "2026-08-07"
   },
   "/es/vs/matomo/": {
-    "hash": "4c358df71ea6df50",
+    "hash": "7e48f75963f7030a",
     "date": "2026-12-08"
   },
   "/es/demo/thank-you/": {
@@ -780,8 +780,8 @@
     "date": "2026-09-02"
   },
   "/blog/best-enterprise-analytics-platforms/": {
-    "hash": "110f487169081c26",
-    "date": "2026-12-05"
+    "hash": "d99c1091c6fc2fc9",
+    "date": "2026-12-08"
   },
   "/blog/self-service-analytics-for-marketing-teams/": {
     "hash": "5c2cb680bb296876",
@@ -1000,11 +1000,11 @@
     "date": "2026-12-08"
   },
   "/vs/ga360/": {
-    "hash": "73c12e2213bbe7c4",
+    "hash": "6b7d3ccc19383198",
     "date": "2026-12-08"
   },
   "/vs/adobe-analytics/": {
-    "hash": "9227d9fd7241c7fb",
+    "hash": "67c4dc068d3b27c2",
     "date": "2026-12-08"
   },
   "/vs/piwik-pro/": {
@@ -1016,7 +1016,7 @@
     "date": "2026-08-07"
   },
   "/vs/matomo/": {
-    "hash": "10efc0e1f010e891",
+    "hash": "8d7457c35d0a47b8",
     "date": "2026-12-08"
   },
   "/demo/thank-you/": {

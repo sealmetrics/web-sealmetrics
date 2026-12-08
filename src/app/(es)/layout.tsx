@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://sealmetrics.com"),
   title: "Sealmetrics — Analítica sin cookies para eCommerce",
   description:
-    "Analítica web sin cookies para eCommerce. Nada guardado en el dispositivo, medido y no modelado, con datos de visitantes en la UE. Desde 499 EUR/mes.",
+    "Analítica web sin cookies para eCommerce. Nada guardado en el dispositivo, medido y no modelado, con datos de visitantes en la UE. Desde 499 EUR/mes con facturación anual.",
   openGraph: {
     title: "Sealmetrics — Analítica sin cookies para eCommerce",
     description:

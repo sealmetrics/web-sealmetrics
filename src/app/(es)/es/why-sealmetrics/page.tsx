@@ -798,7 +798,7 @@ function ComparisonAnchor() {
     { label: "Transferencias UE–EE. UU.", ga4: "Sí · CCT + DPF (Google, nov 2026)", ga360: "Sí · CCT + DPF (Google, nov 2026)", adobe: "Puede transferir a EE. UU. · CCT + DPF (Adobe, nov 2026)", seal: "Los datos de analítica permanecen en la UE" },
     { label: "Tus datos e IA", ga4: "Ecosistema Google", ga360: "Ecosistema Google", adobe: "Ecosistema Adobe", seal: "IA privada o BYOK" },
     { label: "Setup", ga4: "Plan de etiquetado + CMP", ga360: "Meses", adobe: "Meses", seal: "5–30 minutos según plataforma" },
-    { label: "Coste", ga4: "Gratis", ga360: "~50–175K$/año", adobe: "~50–200K$/año", seal: "Desde 499 €/mes" },
+    { label: "Coste", ga4: "Gratis", ga360: "~50–175K$/año", adobe: "~50–200K$/año", seal: "Desde 499 €/mes en anual" },
   ];
 
   return (

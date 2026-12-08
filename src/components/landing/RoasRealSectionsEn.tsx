@@ -861,7 +861,7 @@ export function PriceDoors() {
             <span className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-soft min-w-[250px]">
               Up to 5M events / month
             </span>
-            <span className="text-[24px] font-semibold tracking-[-0.02em] text-ink">€499 per month</span>
+            <span className="text-[24px] font-semibold tracking-[-0.02em] text-ink">€499 per month, billed annually</span>
           </div>
           <div className="flex flex-wrap items-baseline gap-4 py-4">
             <span className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-soft min-w-[250px]">
