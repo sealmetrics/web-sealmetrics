@@ -54,7 +54,7 @@ const criteria = [
     n: "02",
     title: "Nothing that identifies a person directly",
     requirement: "DSK orientation paper: if no personal data is processed, GDPR's material scope does not apply.",
-    us: "Reports are always aggregated. No IP address stored, no persistent identifier, no per-visitor profile. The session identifier is a pseudonym that is re-keyed daily and not stored persistently.",
+    us: "Reports are always aggregated. No IP address stored, no persistent identifier, no per-visitor profile. The session identifier is a pseudonym that is re-keyed daily, so no persistent identifier is stored.",
   },
   {
     n: "03",

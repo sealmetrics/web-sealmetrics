@@ -82,7 +82,7 @@ const requirements = [
     title: "Data subject rights (access, erasure)",
     demand: "Individuals can request access to, and erasure of, their personal data.",
     gap: "Per-user analytics data creates a standing obligation to locate, disclose and delete it on request.",
-    close: "No persistent identifier is stored, and the identifier is re-keyed daily, so there is nothing stored to match to a request.",
+    close: "No persistent identifier is stored and the daily key is destroyed, so after that day the stored data cannot normally be matched to a person's request (in Shopify stores the session value is also attached to the cart to attribute the order).",
   },
   {
     reg: "AEPD · cookie guidance",

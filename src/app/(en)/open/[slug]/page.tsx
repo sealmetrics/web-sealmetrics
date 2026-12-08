@@ -1492,7 +1492,7 @@ function ChapterSixBody() {
         request hit /product-X, originated from a referrer, on a device
         for which we keep{" "}
         <em className="italic-accent">no persistent identifier</em>. The
-        session identifier is re-keyed daily and not stored persistently. During the day it is a pseudonym, and pseudonymised
+        session identifier is re-keyed daily, so no persistent identifier is stored. During the day it is a pseudonym, and pseudonymised
         data is still personal data under GDPR, so it needs a lawful basis.
       </p>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">

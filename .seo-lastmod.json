@@ -48,7 +48,7 @@
     "date": "2026-12-02"
   },
   "/real-roas/": {
-    "hash": "13e97420fc6fa79f",
+    "hash": "167dfeba28153745",
     "date": "2026-12-08"
   },
   "/changelog/": {
@@ -68,7 +68,7 @@
     "date": "2026-12-05"
   },
   "/reg-gap-analysis/": {
-    "hash": "2a9ad85d4fa6c4d1",
+    "hash": "69d23d2ae0b35ce6",
     "date": "2026-12-08"
   },
   "/features/": {
@@ -208,7 +208,7 @@
     "date": "2026-12-05"
   },
   "/open/gdpr-by-architecture/": {
-    "hash": "286230bf14b06b73",
+    "hash": "f0e1f0fc4f11d4a5",
     "date": "2026-12-08"
   },
   "/open/what-complete-data-means/": {
@@ -308,7 +308,7 @@
     "date": "2026-09-21"
   },
   "/es/roas-real/": {
-    "hash": "797be51de8a54731",
+    "hash": "b2f46cdf1df35140",
     "date": "2026-12-08"
   },
   "/es/for/": {
@@ -756,8 +756,8 @@
     "date": "2026-12-08"
   },
   "/use-cases/ga4-migration/": {
-    "hash": "f696334eef0769ed",
-    "date": "2026-12-05"
+    "hash": "3cc3f618409012cd",
+    "date": "2026-12-08"
   },
   "/use-cases/revenue-attribution/": {
     "hash": "3a2a31f0ac722216",
@@ -980,11 +980,11 @@
     "date": "2026-12-08"
   },
   "/gdpr-analytics/spain/": {
-    "hash": "ac3d6b0af312d333",
+    "hash": "8a0af7c058c796d5",
     "date": "2026-12-08"
   },
   "/gdpr-analytics/germany/": {
-    "hash": "45fb769f2f13fdbf",
+    "hash": "920d87eaf3040f25",
     "date": "2026-12-08"
   },
   "/authors/rafa-jimenez/": {
@@ -1272,7 +1272,7 @@
     "date": "2026-12-08"
   },
   "/free-account/": {
-    "hash": "b76996b0c0175580",
+    "hash": "6bec8ac6f8b41516",
     "date": "2026-12-08"
   },
   "/blog/why-ga4-misses-traffic/": {

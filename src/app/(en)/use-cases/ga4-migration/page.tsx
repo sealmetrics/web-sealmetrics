@@ -361,7 +361,7 @@ export default function Ga4MigrationPage() {
                   "Revenue and conversion reporting (the number you decide on).",
                   "Channel mix and revenue by source, reconciled with your backend, for board-level reporting.",
                   "Reconciliation against CRM / Shopify / PMS — the source of truth.",
-                  "EU compliance posture — GDPR / ePrivacy by architecture, EU-only processing.",
+                  "Designed with GDPR in mind; analytics data hosted and processed in the EU.",
                   "AI-agent and MCP integration for the rest of the analytics stack.",
                 ].map((s) => (
                   <li key={s} className="flex gap-3">
