@@ -26,7 +26,7 @@ import { V5Page, Button, Actions } from "@/components/v5";
  *
  * Competitor facts: src/lib/content/analytics-alternatives.ts, each read on the
  * vendor's own site on 5 Dec 2026, with sources printed under the table.
- * Sealmetrics facts: sealmetrics.com/pricing, /why-no-consent, /docs (BigQuery,
+ * Sealmetrics facts: sealmetrics.com/pricing, /when-is-consent-required, /docs (BigQuery,
  * FAQ GA4 vs Sealmetrics: 2.2 KB tracker vs ~437 KB gtag.js, measured 3 Dec
  * 2026), /vs-ga4 (Incapto case). No Shopify App Store claim (pending approval).
  */

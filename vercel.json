@@ -37,6 +37,16 @@
       "statusCode": 301
     },
     {
+      "source": "/why-no-consent/",
+      "destination": "/when-is-consent-required/",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/por-que-sin-consentimiento/",
+      "destination": "/es/cuando-hace-falta-consentimiento/",
+      "statusCode": 301
+    },
+    {
       "source": "/avoid-cookie-consent/",
       "destination": "/cookieless-analytics/",
       "statusCode": 301
@@ -163,7 +173,7 @@
     },
     {
       "source": "/cookie-consent-table-when-we-must-ask-for-tracking-consent/",
-      "destination": "/why-no-consent/",
+      "destination": "/when-is-consent-required/",
       "statusCode": 301
     },
     {
@@ -782,6 +792,11 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/security-privacy/why-no-consent.txt",
+      "destination": "/docs-raw/security-privacy/when-consent-is-required.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/web-analytics-prompts/01-revenue-leak.txt",
       "destination": "/docs-raw/web-analytics-prompts/revenue-leak.txt",
       "statusCode": 301
@@ -1183,7 +1198,7 @@
     },
     {
       "source": "/docs/first-steps/why-sealmetrics-measures-without-consent/",
-      "destination": "/docs/security-privacy/why-no-consent/",
+      "destination": "/docs/security-privacy/when-consent-is-required/",
       "statusCode": 301
     },
     {
@@ -1624,6 +1639,16 @@
     {
       "source": "/docs/security-privacy/overview/",
       "destination": "/docs/security-privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/why-no-consent.md",
+      "destination": "/docs/security-privacy/when-consent-is-required.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/why-no-consent/",
+      "destination": "/docs/security-privacy/when-consent-is-required/",
       "statusCode": 301
     },
     {

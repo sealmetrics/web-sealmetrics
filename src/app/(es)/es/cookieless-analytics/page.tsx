@@ -659,7 +659,7 @@ export default function CookielessAnalyticsCategoryEs() {
           </div>
           <p className={body}>
             El razonamiento completo, con tabla por países, está en{" "}
-            <Link href="/es/por-que-sin-consentimiento" className={link}>
+            <Link href="/es/cuando-hace-falta-consentimiento" className={link}>
               cómo aborda Sealmetrics el consentimiento
             </Link>
             .

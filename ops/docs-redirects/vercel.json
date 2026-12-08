@@ -261,6 +261,11 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/docs/security-privacy/why-no-consent.txt",
+      "destination": "https://sealmetrics.com/docs-raw/security-privacy/when-consent-is-required.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/faq/consentless-analytics.txt",
       "destination": "https://sealmetrics.com/docs-raw/faq/cookieless-analytics.txt",
       "statusCode": 301
@@ -293,6 +298,11 @@
     {
       "source": "/docs-raw/security-privacy/how-consentless-works.txt",
       "destination": "https://sealmetrics.com/docs-raw/security-privacy/how-cookieless-works.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/why-no-consent.txt",
+      "destination": "https://sealmetrics.com/docs-raw/security-privacy/when-consent-is-required.txt",
       "statusCode": 301
     },
     {
@@ -403,6 +413,11 @@
     {
       "source": "/docs/security-privacy/how-consentless-works{/}?",
       "destination": "https://sealmetrics.com/docs/security-privacy/how-cookieless-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/why-no-consent{/}?",
+      "destination": "https://sealmetrics.com/docs/security-privacy/when-consent-is-required/",
       "statusCode": 301
     },
     {
@@ -527,7 +542,7 @@
     },
     {
       "source": "/first-steps/why-sealmetrics-measures-without-consent{/}?",
-      "destination": "https://sealmetrics.com/docs/security-privacy/why-no-consent/",
+      "destination": "https://sealmetrics.com/docs/security-privacy/when-consent-is-required/",
       "statusCode": 301
     },
     {
@@ -853,6 +868,16 @@
     {
       "source": "/security-privacy/overview{/}?",
       "destination": "https://sealmetrics.com/docs/security-privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/why-no-consent.md",
+      "destination": "https://sealmetrics.com/docs/security-privacy/when-consent-is-required.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/why-no-consent{/}?",
+      "destination": "https://sealmetrics.com/docs/security-privacy/when-consent-is-required/",
       "statusCode": 301
     },
     {

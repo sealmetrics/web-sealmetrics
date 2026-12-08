@@ -9,7 +9,7 @@
  * CHECKED_ON. The URLs are in `sources` and are printed under the table, so the
  * reader can verify them. No third-party price estimates: quote-only is written
  * as quote-only. Sealmetrics facts come from sealmetrics.com (pricing, docs,
- * why-no-consent) as summarised in the support knowledge base.
+ * when-is-consent-required) as summarised in the support knowledge base.
  *
  * Re-check before reusing a cell on a new page; vendors change these monthly.
  */
@@ -86,7 +86,7 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
     },
     sources: [
       { label: "sealmetrics.com/pricing", url: "https://sealmetrics.com/pricing/" },
-      { label: "sealmetrics.com/why-no-consent", url: "https://sealmetrics.com/why-no-consent/" },
+      { label: "sealmetrics.com/when-is-consent-required", url: "https://sealmetrics.com/when-is-consent-required/" },
       { label: "BigQuery integration docs", url: "https://sealmetrics.com/docs/integrations/bigquery/" },
     ],
   },

@@ -224,7 +224,7 @@
     "date": "2026-12-08"
   },
   "/alternatives/google-analytics/": {
-    "hash": "1d8da1898aed6686",
+    "hash": "a34944de4af841ce",
     "date": "2026-12-08"
   },
   "/alternatives/adobe-analytics/": {
@@ -352,7 +352,7 @@
     "date": "2026-12-08"
   },
   "/es/alternatives/google-analytics/": {
-    "hash": "e5c5bdba7f6afb37",
+    "hash": "9e314157ff9b4384",
     "date": "2026-12-08"
   },
   "/es/glossary/server-side-tracking/": {
@@ -1451,14 +1451,6 @@
     "hash": "32245154c866f227",
     "date": "2026-10-02"
   },
-  "/es/por-que-sin-consentimiento/": {
-    "hash": "6702354e568684ce",
-    "date": "2026-12-05"
-  },
-  "/why-no-consent/": {
-    "hash": "fdb6ca73a7764632",
-    "date": "2026-12-05"
-  },
   "/checkout/cancel/": {
     "hash": "74714e5cd380cc5c",
     "date": "2026-10-20"
@@ -1748,11 +1740,11 @@
     "date": "2026-12-08"
   },
   "/docs/compliance/compliance-overview/legal-faq/": {
-    "hash": "e21f66b70cadbb1a",
+    "hash": "01e3f5a73fb1a066",
     "date": "2026-12-08"
   },
   "/docs/compliance/data-subject-rights/": {
-    "hash": "0de9ba33194613b0",
+    "hash": "c5b14baddfce2da9",
     "date": "2026-12-08"
   },
   "/docs/compliance/gdpr-and-eprivacy/do-session-ids-require-consent/": {
@@ -1764,7 +1756,7 @@
     "date": "2026-12-05"
   },
   "/docs/compliance/gdpr-cookieless-analytics/": {
-    "hash": "6bebd95aa97b9f18",
+    "hash": "e304cf75ffc923c0",
     "date": "2026-12-08"
   },
   "/docs/compliance/germany-ttdsg-self-assessment/": {
@@ -1788,8 +1780,8 @@
     "date": "2026-12-05"
   },
   "/docs/compliance/omnibus/cookies-eprivacy/": {
-    "hash": "715b8e9cc0479b6c",
-    "date": "2026-12-05"
+    "hash": "38f026f45e1b7e57",
+    "date": "2026-12-08"
   },
   "/docs/compliance/omnibus/data-consolidation/": {
     "hash": "6a8e24dd760e9342",
@@ -1800,24 +1792,24 @@
     "date": "2026-12-05"
   },
   "/docs/compliance/omnibus/edpb-edps-opinion/": {
-    "hash": "5234e3749f0f911f",
-    "date": "2026-12-05"
+    "hash": "7dddb424bef71c3b",
+    "date": "2026-12-08"
   },
   "/docs/compliance/omnibus/gdpr-changes/": {
     "hash": "f0b1aa176fff8bda",
     "date": "2026-12-05"
   },
   "/docs/compliance/omnibus/impact-analytics/": {
-    "hash": "82a91f6c3881e537",
-    "date": "2026-12-05"
+    "hash": "c1ce89f168a4afc1",
+    "date": "2026-12-08"
   },
   "/docs/compliance/omnibus/incident-reporting/": {
     "hash": "751220aad75033d4",
     "date": "2026-12-05"
   },
   "/docs/compliance/omnibus/": {
-    "hash": "2417189e652ff491",
-    "date": "2026-12-05"
+    "hash": "308fa61b60089f31",
+    "date": "2026-12-08"
   },
   "/docs/compliance/omnibus/smes-small-midcaps/": {
     "hash": "6e8d101d7a7e9546",
@@ -1836,7 +1828,7 @@
     "date": "2026-12-08"
   },
   "/docs/compliance/uk-pecr-self-assessment/": {
-    "hash": "92e575d418d40412",
+    "hash": "0b13428e459d79fb",
     "date": "2026-12-08"
   },
   "/docs/faq/attribution/": {
@@ -2503,10 +2495,6 @@
     "hash": "456f66ab4f37be39",
     "date": "2026-12-08"
   },
-  "/docs/security-privacy/why-no-consent/": {
-    "hash": "1ccdd53195e9a9e5",
-    "date": "2026-12-05"
-  },
   "/docs/troubleshooting/conversions-not-appearing/": {
     "hash": "7ea3b696ca8fe4a8",
     "date": "2026-12-05"
@@ -2724,11 +2712,23 @@
     "date": "2026-12-08"
   },
   "/alternatives/piwik-pro/": {
-    "hash": "faf01acdfab418e1",
+    "hash": "122d29ceaa0709d1",
     "date": "2026-12-08"
   },
   "/es/alternatives/piwik-pro/": {
-    "hash": "6651e03b3ad35f14",
+    "hash": "ae4663df08c69995",
+    "date": "2026-12-08"
+  },
+  "/docs/security-privacy/when-consent-is-required/": {
+    "hash": "1ccdd53195e9a9e5",
+    "date": "2026-12-08"
+  },
+  "/es/cuando-hace-falta-consentimiento/": {
+    "hash": "6702354e568684ce",
+    "date": "2026-12-08"
+  },
+  "/when-is-consent-required/": {
+    "hash": "fdb6ca73a7764632",
     "date": "2026-12-08"
   }
 }
