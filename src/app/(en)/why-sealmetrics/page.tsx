@@ -665,7 +665,7 @@ function CmoOutcomes() {
    ============================================ */
 function Mechanism() {
   const steps = [
-    { n: "01", t: "No cookies", d: "Nothing stored on the device; an ephemeral identifier that rotates daily. Aggregate events — hits, not people." },
+    { n: "01", t: "No cookies", d: "Nothing stored on the device; no stored persistent identifier (re-keyed daily). Aggregate events — hits, not people." },
     { n: "02", t: "Aggregate events", d: "The product is designed around hits and commercial properties, not personal profiles." },
     { n: "03", t: "No persistent identifier", d: "Coverage still depends on implementation and delivery; the privacy model does not depend on a visitor profile." },
   ];
@@ -699,7 +699,7 @@ function Mechanism() {
 
         <div className="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-line-light">
           <div className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
-            {["Designed with GDPR in mind", "EU-only analytics data", "EU-hosted", "DPA included", "Security Overview published"].map((b) => (
+            {["Designed with GDPR in mind", "Analytics data hosted and processed in the EU", "EU-hosted", "DPA included", "Security Overview published"].map((b) => (
               <span key={b} className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
                 {b}

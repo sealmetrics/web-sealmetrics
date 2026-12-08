@@ -28,7 +28,7 @@
     "date": "2026-12-08"
   },
   "/why-sealmetrics/": {
-    "hash": "b8e38dc6c51c5918",
+    "hash": "922ca164b117649f",
     "date": "2026-12-08"
   },
   "/contact/": {
@@ -48,7 +48,7 @@
     "date": "2026-12-02"
   },
   "/real-roas/": {
-    "hash": "d1172408df84bc8d",
+    "hash": "167dfeba28153745",
     "date": "2026-12-08"
   },
   "/changelog/": {
@@ -56,7 +56,7 @@
     "date": "2026-12-08"
   },
   "/security/": {
-    "hash": "3a71bcbed7fdfc2b",
+    "hash": "7aac53c76d9a9c1e",
     "date": "2026-12-08"
   },
   "/ai-analytics/": {
@@ -68,7 +68,7 @@
     "date": "2026-12-05"
   },
   "/reg-gap-analysis/": {
-    "hash": "faf958c0835303a0",
+    "hash": "69d23d2ae0b35ce6",
     "date": "2026-12-08"
   },
   "/features/": {
@@ -96,7 +96,7 @@
     "date": "2026-12-04"
   },
   "/product/": {
-    "hash": "d9984ac459feb99e",
+    "hash": "f546e6057a9681f5",
     "date": "2026-12-08"
   },
   "/how-it-works/": {
@@ -208,7 +208,7 @@
     "date": "2026-12-05"
   },
   "/open/gdpr-by-architecture/": {
-    "hash": "093ae4843dbd213b",
+    "hash": "f0e1f0fc4f11d4a5",
     "date": "2026-12-08"
   },
   "/open/what-complete-data-means/": {
@@ -308,7 +308,7 @@
     "date": "2026-09-21"
   },
   "/es/roas-real/": {
-    "hash": "c813e461cd645411",
+    "hash": "b2f46cdf1df35140",
     "date": "2026-12-08"
   },
   "/es/for/": {
@@ -700,8 +700,8 @@
     "date": "2026-12-05"
   },
   "/glossary/eprivacy-directive/": {
-    "hash": "c3e76d16acae940f",
-    "date": "2026-12-05"
+    "hash": "f813fcdbb8c129ef",
+    "date": "2026-12-08"
   },
   "/glossary/cookieless-analytics/": {
     "hash": "716346b656a66333",
@@ -724,7 +724,7 @@
     "date": "2026-12-08"
   },
   "/for/cto/": {
-    "hash": "909853f8e45a3ca1",
+    "hash": "9b819c2f83af040d",
     "date": "2026-12-08"
   },
   "/for/education/": {
@@ -756,8 +756,8 @@
     "date": "2026-12-08"
   },
   "/use-cases/ga4-migration/": {
-    "hash": "f696334eef0769ed",
-    "date": "2026-12-05"
+    "hash": "3cc3f618409012cd",
+    "date": "2026-12-08"
   },
   "/use-cases/revenue-attribution/": {
     "hash": "3a2a31f0ac722216",
@@ -980,11 +980,11 @@
     "date": "2026-12-08"
   },
   "/gdpr-analytics/spain/": {
-    "hash": "8f87bba201f995f8",
+    "hash": "8a0af7c058c796d5",
     "date": "2026-12-08"
   },
   "/gdpr-analytics/germany/": {
-    "hash": "a35d6e4385a1cc4b",
+    "hash": "920d87eaf3040f25",
     "date": "2026-12-08"
   },
   "/authors/rafa-jimenez/": {
@@ -1004,7 +1004,7 @@
     "date": "2026-12-08"
   },
   "/vs/adobe-analytics/": {
-    "hash": "e322e712fef04253",
+    "hash": "9227d9fd7241c7fb",
     "date": "2026-12-08"
   },
   "/vs/piwik-pro/": {
@@ -1016,7 +1016,7 @@
     "date": "2026-08-07"
   },
   "/vs/matomo/": {
-    "hash": "0e2fa86efba7fd77",
+    "hash": "10efc0e1f010e891",
     "date": "2026-12-08"
   },
   "/demo/thank-you/": {
@@ -1032,8 +1032,8 @@
     "date": "2026-12-05"
   },
   "/es/changelog/": {
-    "hash": "39507c1551bdac89",
-    "date": "2026-12-04"
+    "hash": "4838c7db4b208db8",
+    "date": "2026-12-08"
   },
   "/es/privacy/": {
     "hash": "7acbe06fc2df076b",
@@ -1052,7 +1052,7 @@
     "date": "2026-12-08"
   },
   "/es/gdpr-analytics/spain/": {
-    "hash": "fe78e378e0fc3356",
+    "hash": "03017641e168334f",
     "date": "2026-12-08"
   },
   "/blog/data-breach-france-travail-fined-5-million/": {
@@ -1236,7 +1236,7 @@
     "date": "2026-12-08"
   },
   "/ai-analytics/prompts/": {
-    "hash": "903479191e5dbf65",
+    "hash": "9bb8e1d55467c0c1",
     "date": "2026-12-08"
   },
   "/es/ai-analytics/prompts/": {
@@ -1272,7 +1272,7 @@
     "date": "2026-12-08"
   },
   "/free-account/": {
-    "hash": "4867e48298dbb355",
+    "hash": "6bec8ac6f8b41516",
     "date": "2026-12-08"
   },
   "/blog/why-ga4-misses-traffic/": {
@@ -2712,7 +2712,7 @@
     "date": "2026-12-08"
   },
   "/alternatives/piwik-pro/": {
-    "hash": "122d29ceaa0709d1",
+    "hash": "a06d8e0a57625188",
     "date": "2026-12-08"
   },
   "/es/alternatives/piwik-pro/": {

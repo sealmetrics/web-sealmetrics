@@ -95,7 +95,7 @@
     {
       "id": "unique-visitors",
       "label": "Unique visitors",
-      "why": "docs/reports/definitions.mdx states plainly that Sealmetrics does not calculate unique visitors — any persistent per-user identifier would break the consentless basis.",
+      "why": "docs/reports/definitions.mdx states plainly that Sealmetrics does not calculate unique visitors — any persistent per-user identifier would break the cookieless basis.",
       "patterns": [
         "track(?:s|ing)? unique visitors",
         "unique visitor (?:count|tracking|metric)"
@@ -148,7 +148,7 @@
     {
       "id": "session-recording",
       "label": "Session recording / heatmaps",
-      "why": "Never built, and structurally incompatible with consentless operation. Excluded by design, not by roadmap.",
+      "why": "Never built, and structurally incompatible with cookieless operation. Excluded by design, not by roadmap.",
       "patterns": [
         "session recording",
         "session replay",

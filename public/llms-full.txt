@@ -21,7 +21,7 @@ Sealmetrics collects data with a lightweight first-party script that uses no coo
 2. Data is collected by a lightweight first-party script, served from the customer's own domain with the first-party setup
 3. No cookies are set on visitor devices — no storage is accessed on the device at all
 4. No IP addresses, persistent device IDs or user IDs are stored; the device hash computed in the browser is re-keyed on Sealmetrics' servers with a daily key that is then destroyed, so visits cannot be linked across days (in Shopify stores the session value is also attached to the cart to attribute the order). The data is pseudonymised, not anonymous
-5. All visitor analytics data is processed and stored exclusively on EU servers
+5. All visitor analytics data is hosted and processed only in the EU
 6. The optional first-party setup avoids the third-party lists common ad blockers rely on
 
 ## Key capabilities
@@ -120,7 +120,7 @@ Technically the browser-side hash is a device fingerprint, but not a stored or p
 It is designed to comply with the GDPR, and this is our self-assessment rather than a certification; compliance is a property of each deployment. Sealmetrics stores nothing on the device and stores no IP addresses, persistent device identifiers or user identifiers. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous. Reports are always aggregated.
 
 **Does Sealmetrics transfer data outside the EU?**
-Visitor analytics data is processed and stored exclusively on EU servers. The only non-EU subprocessor is Resend (US), which sends service emails to account users under SCCs and the DPF (see /dpa).
+Visitor analytics data is hosted and processed only in the EU. The only non-EU subprocessor is Resend (US), which sends service emails to account users under SCCs and the DPF (see /dpa).
 
 **What happens if I exceed my event limit?**
 Tracking is never blocked. At 80% you get an email alert, at 100% a dashboard notification, at 120% we contact you to discuss upgrading. Hits are not dropped for exceeding the plan.

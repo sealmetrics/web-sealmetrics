@@ -1492,13 +1492,12 @@ function ChapterSixBody() {
         request hit /product-X, originated from a referrer, on a device
         for which we keep{" "}
         <em className="italic-accent">no persistent identifier</em>. The
-        session identifier rotates daily and, once rotated, not even we can
-        reconstruct it. During the day it is a pseudonym, and pseudonymised
+        session identifier is re-keyed daily, so no persistent identifier is stored. During the day it is a pseudonym, and pseudonymised
         data is still personal data under GDPR, so it needs a lawful basis.
       </p>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
         For the session identifier (pseudonymised on the server with a
-        salt that rotates daily, used to group the hits of a visit for
+        salt that changes daily, used to group the hits of a visit for
         last-click attribution), the lawful basis is Article 6(1)(f) — legitimate interest in measuring a customer's own website.
       </p>
 

@@ -414,7 +414,7 @@ export default function Page() {
               }
               giveUp={
                 <>
-                  EU-only storage, and observed data for visitors who decline: advanced
+                  Hosting and processing only in the EU, and observed data for visitors who decline: advanced
                   Consent Mode sends cookieless pings that Google uses to model the gap.
                   User-level data is kept 2 or 14 months on the free tier.
                 </>

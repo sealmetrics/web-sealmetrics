@@ -54,14 +54,14 @@ const requirements = [
     title: "Consent for device storage",
     demand: "Any non-essential cookie, localStorage entry or fingerprint needs prior consent before it is set.",
     gap: "GA4 and Adobe set cookies, so a consent banner is mandatory — and roughly a third of EU visitors decline it.",
-    close: "No cookies, no localStorage — nothing is stored on the device. The session identifier is ephemeral and rotates daily. The tracker still reads browser properties, so whether consent is required depends on your authority and on what you measure.",
+    close: "No cookies, no localStorage — nothing is stored on the device. The session identifier is ephemeral and re-keyed daily, with no stored persistent identifier. The tracker still reads browser properties, so whether consent is required depends on your authority and on what you measure.",
   },
   {
     reg: "GDPR · Art 6",
     title: "Lawful basis for personal data",
     demand: "Processing an IP address or online identifier needs a valid lawful basis — consent or a defensible legitimate interest.",
     gap: "Cookie-based tools lean on consent that is often withheld, or a legitimate interest that regulators increasingly contest.",
-    close: "Legitimate interest (Art. 6(1)(f)) for a session identifier that rotates daily; it is pseudonymised, not anonymous.",
+    close: "Legitimate interest (Art. 6(1)(f)) for a session identifier that is re-keyed daily; it is pseudonymised, not anonymous.",
   },
   {
     reg: "GDPR · Art 5(1)(c)",
@@ -82,7 +82,7 @@ const requirements = [
     title: "Data subject rights (access, erasure)",
     demand: "Individuals can request access to, and erasure of, their personal data.",
     gap: "Per-user analytics data creates a standing obligation to locate, disclose and delete it on request.",
-    close: "No persistent identifier is stored, and once the daily identifier rotates not even we can reconstruct it, so after rotation there is nothing to match to a request.",
+    close: "No persistent identifier is stored and the daily key is destroyed, so after that day the stored data cannot normally be matched to a person's request (in Shopify stores the session value is also attached to the cart to attribute the order).",
   },
   {
     reg: "AEPD · cookie guidance",
