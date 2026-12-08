@@ -52,7 +52,7 @@
     "date": "2026-12-08"
   },
   "/changelog/": {
-    "hash": "8549466e2532106a",
+    "hash": "07d54f6501e55460",
     "date": "2026-12-08"
   },
   "/security/": {
@@ -288,7 +288,7 @@
     "date": "2026-12-08"
   },
   "/es/blog/": {
-    "hash": "9fcd972c9421113a",
+    "hash": "07015cb3acb5e58e",
     "date": "2026-12-08"
   },
   "/es/case-studies/": {
@@ -360,8 +360,8 @@
     "date": "2026-12-05"
   },
   "/es/glossary/consent-management-platform/": {
-    "hash": "6b41e450c16bc40e",
-    "date": "2026-12-05"
+    "hash": "c87f33edc52aa43d",
+    "date": "2026-12-08"
   },
   "/es/glossary/data-loss-in-analytics/": {
     "hash": "f60a7282f852b5ff",
@@ -488,16 +488,16 @@
     "date": "2026-12-08"
   },
   "/es/blog/consent-banner-impact-on-analytics/": {
-    "hash": "b122b085e51efd4f",
-    "date": "2026-12-05"
+    "hash": "fe45d6d029c7e6b3",
+    "date": "2026-12-08"
   },
   "/es/blog/audit-your-analytics-ai-privacy/": {
     "hash": "c324bbd4f869bf1e",
     "date": "2026-12-08"
   },
   "/es/blog/cookieless-analytics-explained/": {
-    "hash": "57f3f42a23f6e0b0",
-    "date": "2026-12-05"
+    "hash": "3f61fbaff5987937",
+    "date": "2026-12-08"
   },
   "/es/blog/seal-ai-vs-bring-your-own-key/": {
     "hash": "2c01821176a12426",
@@ -516,7 +516,7 @@
     "date": "2026-09-04"
   },
   "/es/blog/ga4-google-ads-separation/": {
-    "hash": "e09413fb4f5865a9",
+    "hash": "a0bb2c4bdbd78c84",
     "date": "2026-12-08"
   },
   "/es/blog/best-web-analytics-tool/": {
@@ -528,8 +528,8 @@
     "date": "2026-12-05"
   },
   "/es/blog/ga4-data-sampling-problem/": {
-    "hash": "b5bbd5f1ff53a14e",
-    "date": "2026-09-21"
+    "hash": "223e6d22d5e055c2",
+    "date": "2026-12-08"
   },
   "/es/blog/grounding-analytics-ai/": {
     "hash": "0bec5b6bbceb51cd",
@@ -564,8 +564,8 @@
     "date": "2026-09-04"
   },
   "/es/blog/gdpr-analytics-without-consent/": {
-    "hash": "5279d6eb5256013c",
-    "date": "2026-12-05"
+    "hash": "4abecf16248d8b7d",
+    "date": "2026-12-08"
   },
   "/es/blog/we-changed-our-ai-model-twice/": {
     "hash": "e1a523af40f3e384",
@@ -1140,16 +1140,16 @@
     "date": "2026-12-08"
   },
   "/es/blog/consent-mode-measured-vs-modelled/": {
-    "hash": "eb90a9252a89b90f",
-    "date": "2026-12-05"
+    "hash": "cbf77c644167bbc6",
+    "date": "2026-12-08"
   },
   "/es/blog/cookieless-analytics-for-ecommerce/": {
     "hash": "7742debbd89a22ae",
     "date": "2026-12-05"
   },
   "/es/blog/cookieless-analytics-for-hotels/": {
-    "hash": "10688e26622268c6",
-    "date": "2026-12-05"
+    "hash": "029f212a8a9b6696",
+    "date": "2026-12-08"
   },
   "/es/blog/ga4-vs-piwik-pro-vs-sealmetrics/": {
     "hash": "b5fc9a911f4a9c3f",
@@ -1160,8 +1160,8 @@
     "date": "2026-12-05"
   },
   "/es/blog/measure-roas-after-cookie-consent/": {
-    "hash": "823561fa5af1a1b4",
-    "date": "2026-12-05"
+    "hash": "b60e841319e2bff1",
+    "date": "2026-12-08"
   },
   "/es/blog/meta-ads-conversions-vs-crm/": {
     "hash": "0ef198cd2e43a3fa",
@@ -1172,8 +1172,8 @@
     "date": "2026-12-08"
   },
   "/es/blog/why-ga4-shows-direct-none/": {
-    "hash": "67e7d74731a058fe",
-    "date": "2026-12-05"
+    "hash": "c7bb1641edc4081e",
+    "date": "2026-12-08"
   },
   "/es/integrations/bigquery/": {
     "hash": "1b71430876572396",
@@ -1280,8 +1280,8 @@
     "date": "2026-12-08"
   },
   "/es/blog/why-ga4-misses-traffic/": {
-    "hash": "c4f3437d37de97b3",
-    "date": "2026-12-05"
+    "hash": "187c748c2d50a5ba",
+    "date": "2026-12-08"
   },
   "/about-us/": {
     "hash": "f7ca9bd3efa8cb98",
@@ -2708,7 +2708,7 @@
     "date": "2026-12-08"
   },
   "/es/blog/cookieless-analytics-for-dtc/": {
-    "hash": "86977e4568dd1b72",
+    "hash": "19dce336b0b86cdd",
     "date": "2026-12-08"
   },
   "/alternatives/piwik-pro/": {

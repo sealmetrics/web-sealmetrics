@@ -394,7 +394,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
               href="/es/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              Cómo los banners de consentimiento destruyen tus datos de analítica
+              Cómo los banners de consentimiento reducen lo que mide tu analítica
             </Link>
             <Link
               href="/es/blog/cookieless-analytics-explained"

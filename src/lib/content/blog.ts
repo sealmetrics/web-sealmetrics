@@ -631,7 +631,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ga4-google-ads-separation",
-    title: "GA4 y Google Ads: la separacion que nadie vio venir",
+    title: "GA4 y Google Ads: la separación que nadie vio venir",
     description:
       "Google elimina Google Signals como control de datos GA4 a Google Ads en junio 2026. Analisis del impacto real en datos y riesgo legal para anunciantes europeos.",
     date: "2026-04-16",

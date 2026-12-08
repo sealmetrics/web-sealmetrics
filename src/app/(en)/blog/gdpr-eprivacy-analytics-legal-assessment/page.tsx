@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   description:
     "A plain-language legal assessment of web analytics under GDPR and ePrivacy — with a per-tool verdict for GA4, Matomo, Plausible, Piwik PRO and Sealmetrics.",
   openGraph: {
-    title: "Is Your Analytics GDPR-Compliant? A Practical Checklist of GA4, Matomo, Plausible and Sealmetrics",
+    title: "Is Your Analytics GDPR-Compliant? A Practical Checklist for GA4, Matomo, Plausible and Sealmetrics",
     description:
       "GDPR and ePrivacy are two different laws. Analytics has to clear both to run without a consent banner. Here is the legal test, and where each major tool lands.",
     type: "article",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Is Your Analytics GDPR-Compliant? A Practical Checklist of GA4, Matomo, Plausible and Sealmetrics",
+    title: "Is Your Analytics GDPR-Compliant? A Practical Checklist for GA4, Matomo, Plausible and Sealmetrics",
     description: "GDPR and ePrivacy are two different laws. Analytics has to clear both to run without a consent banner. Here is the legal test, and where each major tool lands.",
     images: [ogImage("/blog/gdpr-eprivacy-analytics-legal-assessment/")],
   },

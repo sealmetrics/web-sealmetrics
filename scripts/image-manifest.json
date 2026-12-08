@@ -1143,12 +1143,12 @@
     },
     "public/og/es/blog/consent-banner-impact-on-analytics.avif": {
       "source": "public/og/es/blog/consent-banner-impact-on-analytics.png",
-      "sourceHash": "0815c7eea42fbfede6179c1ad6db76848bc300d756b1e2555e86cafdf68b84e0",
+      "sourceHash": "57887c8955a56c9a8c5dd5b07ca78f674a0cba5c741b90eb8ad034660f794022",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/es/blog/consent-banner-impact-on-analytics.webp": {
       "source": "public/og/es/blog/consent-banner-impact-on-analytics.png",
-      "sourceHash": "0815c7eea42fbfede6179c1ad6db76848bc300d756b1e2555e86cafdf68b84e0",
+      "sourceHash": "57887c8955a56c9a8c5dd5b07ca78f674a0cba5c741b90eb8ad034660f794022",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/es/blog/consent-mode-measured-vs-modelled.avif": {
@@ -1233,12 +1233,12 @@
     },
     "public/og/es/blog/ga4-google-ads-separation.avif": {
       "source": "public/og/es/blog/ga4-google-ads-separation.png",
-      "sourceHash": "1a4c3c5ec0bcf7b971019b19cb41504498ba2bf64a64cb97896bf3ba6a4057ba",
+      "sourceHash": "17374f4f25d11f96ccd2369ee57ae792bd2b4ec1748ae786563e018e3ae87159",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/es/blog/ga4-google-ads-separation.webp": {
       "source": "public/og/es/blog/ga4-google-ads-separation.png",
-      "sourceHash": "1a4c3c5ec0bcf7b971019b19cb41504498ba2bf64a64cb97896bf3ba6a4057ba",
+      "sourceHash": "17374f4f25d11f96ccd2369ee57ae792bd2b4ec1748ae786563e018e3ae87159",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/es/blog/ga4-vs-piwik-pro-vs-sealmetrics.avif": {
@@ -1273,12 +1273,12 @@
     },
     "public/og/es/blog/gdpr-eprivacy-analytics-legal-assessment.avif": {
       "source": "public/og/es/blog/gdpr-eprivacy-analytics-legal-assessment.png",
-      "sourceHash": "1911425596327412b3f2af431020f7a7ac618da5c1fb5acbb0ebfcfe0fc32baa",
+      "sourceHash": "a974f7d1dc4ded44aaf975ce42cd23e35c6212044ad3392c155881d30ce7af72",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/es/blog/gdpr-eprivacy-analytics-legal-assessment.webp": {
       "source": "public/og/es/blog/gdpr-eprivacy-analytics-legal-assessment.png",
-      "sourceHash": "1911425596327412b3f2af431020f7a7ac618da5c1fb5acbb0ebfcfe0fc32baa",
+      "sourceHash": "a974f7d1dc4ded44aaf975ce42cd23e35c6212044ad3392c155881d30ce7af72",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/es/blog/grounding-analytics-ai.avif": {

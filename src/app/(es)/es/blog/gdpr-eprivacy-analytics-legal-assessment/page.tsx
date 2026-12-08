@@ -11,11 +11,11 @@ import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "¿Tu analítica cumple el RGPD? Análisis legal",
+  title: "¿Tu analítica cumple el RGPD? Lista de comprobación práctica",
   description:
     "Análisis legal en lenguaje claro de la analítica web bajo RGPD y ePrivacy, con veredicto por herramienta: GA4, Matomo, Plausible, Piwik PRO y Sealmetrics.",
   openGraph: {
-    title: "¿Tu analítica cumple el RGPD? Análisis legal de GA4, Matomo, Plausible y Sealmetrics",
+    title: "¿Tu analítica cumple el RGPD? Lista de comprobación práctica de GA4, Matomo, Plausible y Sealmetrics",
     description:
       "RGPD y ePrivacy son dos leyes distintas. La analítica tiene que superar las dos para funcionar sin banner de consentimiento. Aquí está el test legal y dónde cae cada herramienta.",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "¿Tu analítica cumple el RGPD? Análisis legal de GA4, Matomo, Plausible y Sealmetrics",
+    title: "¿Tu analítica cumple el RGPD? Lista de comprobación práctica de GA4, Matomo, Plausible y Sealmetrics",
     description: "RGPD y ePrivacy son dos leyes distintas. La analítica tiene que superar las dos para funcionar sin banner de consentimiento. Aquí está el test legal y dónde cae cada herramienta.",
     images: [ogImageEs("/es/blog/gdpr-eprivacy-analytics-legal-assessment/")],
   },

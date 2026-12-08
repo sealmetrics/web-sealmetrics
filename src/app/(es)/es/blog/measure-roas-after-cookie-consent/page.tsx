@@ -275,7 +275,7 @@ export default function MeasureRoasAfterConsentPageEs() {
               </div>
               <div>
                 <Link href="/es/blog/consent-banner-impact-on-analytics" className={`text-[0.95rem] ${link}`}>
-                  Cómo los banners de consentimiento destruyen tus datos
+                  Cómo los banners de consentimiento reducen lo que mide tu analítica
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">6 min de lectura</p>
               </div>

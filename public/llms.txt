@@ -461,7 +461,7 @@ Blog (ES):
 - /es/blog/gdpr-analytics-without-consent — RGPD y analítica: cuándo hace falta banner de consentimiento para medir y qué exigen las excepciones
 - /es/blog/why-ga4-misses-traffic — Por qué GA4 no ve parte de tu tráfico (rechazo de cookies, consentimiento tardío, bloqueadores y navegador, y lo que mostró el caso medido de Incapto)
 - /es/blog/cookieless-analytics-explained — Analítica cookieless explicada: cómo medir sin cookies
-- /es/blog/consent-banner-impact-on-analytics — Cómo los banners de consentimiento destruyen tus datos
+- /es/blog/consent-banner-impact-on-analytics — Cómo los banners de consentimiento reducen lo que mide tu analítica
 - /es/blog/ga4-data-sampling-problem — Muestreo de datos en GA4: por qué tus números están mal
 
 Seal AI (ES) — la serie sobre IA privada para analítica:

@@ -70,7 +70,7 @@ const entries = [
       {
         title: "No stored persistent identifier — re-keyed daily",
         type: "Improved",
-        desc: "We count visits without cookies and with no stored persistent identifier: the session key is re-keyed daily. Your reports are unaffected and no action is required.",
+        desc: "We count visits without cookies and with no stored persistent identifier: the session identifier is re-keyed daily on our servers. Your reports are unaffected and no action is required.",
       },
       {
         title: "Click IDs are no longer stored",

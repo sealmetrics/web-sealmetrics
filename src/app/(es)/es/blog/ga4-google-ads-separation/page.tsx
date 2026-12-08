@@ -10,11 +10,11 @@ import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "GA4 y Google Ads: la separacion que nadie vio venir",
+  title: "GA4 y Google Ads: la separación que nadie vio venir",
   description:
     "Google elimina Google Signals como control de datos GA4 a Google Ads en junio 2026. Impacto en datos y riesgo legal para anunciantes europeos.",
   openGraph: {
-    title: "GA4 y Google Ads: la separacion que nadie vio venir",
+    title: "GA4 y Google Ads: la separación que nadie vio venir",
     description:
       "Google elimina Google Signals como control de datos GA4 a Google Ads. Qué significa para tu privacidad y tus campañas.",
     type: "article",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "GA4 y Google Ads: la separacion que nadie vio venir",
+    title: "GA4 y Google Ads: la separación que nadie vio venir",
     description: "Google elimina Google Signals como control de datos GA4 a Google Ads. Qué significa para tu privacidad y tus campañas.",
     images: [ogImageEs("/es/blog/ga4-google-ads-separation/")],
   },
@@ -55,7 +55,7 @@ export default function GA4GoogleAdsSeparationPage() {
       <JsonLd
         data={articleSchema({
           headline:
-            "GA4 y Google Ads: la separacion que nadie vio venir",
+            "GA4 y Google Ads: la separación que nadie vio venir",
           description:
             "Google elimina Google Signals como control de datos GA4 a Google Ads en junio 2026. Análisis del impacto real en datos y riesgo legal.",
           ...dates,
@@ -81,7 +81,7 @@ export default function GA4GoogleAdsSeparationPage() {
               Privacidad
             </span>
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-              GA4 y Google Ads: la separacion que nadie vio venir
+              GA4 y Google Ads: la separación que nadie vio venir
             </h1>
             <PostByline
               {...dates}
