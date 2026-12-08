@@ -136,7 +136,7 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
     readTime: "8 min",
   },
   "consent-banner-impact-on-analytics": {
-    title: "Cómo los banners de consentimiento destruyen tus datos",
+    title: "Cómo los banners de consentimiento reducen lo que mide tu analítica",
     description: "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies. El impacto real sobre atribución y revenue.",
     category: "Calidad del dato",
     readTime: "6 min",

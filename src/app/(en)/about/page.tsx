@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "Where is Sealmetrics based?",
-    answer: "Sealmetrics is headquartered in Spain (EU). All visitor data is processed on EU-owned infrastructure in the EU. The team is distributed across Spain and the broader EU.",
+    answer: "Sealmetrics is headquartered in Spain (EU). Analytics data is hosted and processed in the EU. The team is distributed across Spain and the broader EU.",
   },
   {
     question: "Who are Sealmetrics customers?",

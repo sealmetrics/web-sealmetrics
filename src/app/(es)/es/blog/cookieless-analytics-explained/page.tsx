@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/cookieless-analytics-explained/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/cookieless-analytics-explained.png"],
+    images: ["https://sealmetrics.com/og/es/blog/cookieless-analytics-explained.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Analítica cookieless explicada",
     description: "Cómo funciona la analítica sin cookies, qué cambia en tus datos y qué le toca evaluar a tu DPO.",
-    images: ["https://sealmetrics.com/og/blog/cookieless-analytics-explained.png"],
+    images: ["https://sealmetrics.com/og/es/blog/cookieless-analytics-explained.png"],
   },
   alternates: {
     languages: getAlternates("/blog/cookieless-analytics-explained"),
@@ -291,7 +291,7 @@ export default function CookielessAnalyticsExplainedPageEs() {
               href="/es/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              Cómo los banners de consentimiento destruyen tus datos de analítica
+              Cómo los banners de consentimiento reducen lo que mide tu analítica
             </Link>
             <Link
               href="/es/blog/ga4-data-sampling-problem"

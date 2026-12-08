@@ -143,12 +143,12 @@
     },
     "public/og-image.avif": {
       "source": "public/og-image.png",
-      "sourceHash": "1035c30836d98a4556176feddc619111240ad4e00318946b3311330035e5d002",
+      "sourceHash": "c2760c2b2769439a19bdefe170f318fd5771a3064a775553aa1cb6e43e01610a",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og-image.webp": {
       "source": "public/og-image.png",
-      "sourceHash": "1035c30836d98a4556176feddc619111240ad4e00318946b3311330035e5d002",
+      "sourceHash": "c2760c2b2769439a19bdefe170f318fd5771a3064a775553aa1cb6e43e01610a",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/about.avif": {
@@ -363,12 +363,12 @@
     },
     "public/og/blog/consent-banner-impact-on-analytics.avif": {
       "source": "public/og/blog/consent-banner-impact-on-analytics.png",
-      "sourceHash": "c28189de9baddc524ebbe897baed5e14876fed4aee84ea3d872b287411b7f939",
+      "sourceHash": "22b09cfd7a5622ab8e3bc1e2420793e5e2ed204f85897b734fd1367d6cb2dded",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/blog/consent-banner-impact-on-analytics.webp": {
       "source": "public/og/blog/consent-banner-impact-on-analytics.png",
-      "sourceHash": "c28189de9baddc524ebbe897baed5e14876fed4aee84ea3d872b287411b7f939",
+      "sourceHash": "22b09cfd7a5622ab8e3bc1e2420793e5e2ed204f85897b734fd1367d6cb2dded",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/consent-mode-measured-vs-modelled.avif": {
@@ -613,12 +613,12 @@
     },
     "public/og/blog/gdpr-eprivacy-analytics-legal-assessment.avif": {
       "source": "public/og/blog/gdpr-eprivacy-analytics-legal-assessment.png",
-      "sourceHash": "856645bed789a0b59f402b5334c7bfedcf581a92704dd3287345dcee0eb66d0e",
+      "sourceHash": "d82b1296bdc1a6f5f7aa05ff3292a378ec141164b6ae54635ff411c20bed8311",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/blog/gdpr-eprivacy-analytics-legal-assessment.webp": {
       "source": "public/og/blog/gdpr-eprivacy-analytics-legal-assessment.png",
-      "sourceHash": "856645bed789a0b59f402b5334c7bfedcf581a92704dd3287345dcee0eb66d0e",
+      "sourceHash": "d82b1296bdc1a6f5f7aa05ff3292a378ec141164b6ae54635ff411c20bed8311",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/google-analytics-vs-sealmetrics.avif": {
@@ -723,12 +723,12 @@
     },
     "public/og/blog/multi-touch-attribution-complete-data.avif": {
       "source": "public/og/blog/multi-touch-attribution-complete-data.png",
-      "sourceHash": "be75327a7b424b11c880a5b5589d9716d8f8838a93c9e6b86593c6cbd2b942a5",
+      "sourceHash": "5b46260705a183527cf2dc01cace2629c006f0bddc571f900aac5f6aef45da1f",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/blog/multi-touch-attribution-complete-data.webp": {
       "source": "public/og/blog/multi-touch-attribution-complete-data.png",
-      "sourceHash": "be75327a7b424b11c880a5b5589d9716d8f8838a93c9e6b86593c6cbd2b942a5",
+      "sourceHash": "5b46260705a183527cf2dc01cace2629c006f0bddc571f900aac5f6aef45da1f",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/open-weights-exit-strategy.avif": {
@@ -1101,14 +1101,404 @@
       "sourceHash": "bf370abe8a0a735b817bb55cb19142c1da5dd6ce4bfecd155d4fd824ee7a66ea",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/es/blog/analytics-if-data-privacy-framework-falls.avif": {
+      "source": "public/og/es/blog/analytics-if-data-privacy-framework-falls.png",
+      "sourceHash": "ab622c50258b8b2708e26ddc87bf62a29b4842621c47d557fa30fa8bef41e21a",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/analytics-if-data-privacy-framework-falls.webp": {
+      "source": "public/og/es/blog/analytics-if-data-privacy-framework-falls.png",
+      "sourceHash": "ab622c50258b8b2708e26ddc87bf62a29b4842621c47d557fa30fa8bef41e21a",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/audit-your-analytics-ai-privacy.avif": {
+      "source": "public/og/es/blog/audit-your-analytics-ai-privacy.png",
+      "sourceHash": "d139cc0e7c24b7bbf50d6a877c045c2668d862bf5a504757160230d06c293673",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/audit-your-analytics-ai-privacy.webp": {
+      "source": "public/og/es/blog/audit-your-analytics-ai-privacy.png",
+      "sourceHash": "d139cc0e7c24b7bbf50d6a877c045c2668d862bf5a504757160230d06c293673",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/best-llm-for-data-analytics.avif": {
+      "source": "public/og/es/blog/best-llm-for-data-analytics.png",
+      "sourceHash": "7cfe303a510eea485ce393bebb44d81c466561ce530ec084f2716c99fa74ebd0",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/best-llm-for-data-analytics.webp": {
+      "source": "public/og/es/blog/best-llm-for-data-analytics.png",
+      "sourceHash": "7cfe303a510eea485ce393bebb44d81c466561ce530ec084f2716c99fa74ebd0",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/best-web-analytics-tool.avif": {
+      "source": "public/og/es/blog/best-web-analytics-tool.png",
+      "sourceHash": "1dccff90b9f5a74afd4b6274ea240f900d50ce2c775d03bb8e18326186673dfc",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/best-web-analytics-tool.webp": {
+      "source": "public/og/es/blog/best-web-analytics-tool.png",
+      "sourceHash": "1dccff90b9f5a74afd4b6274ea240f900d50ce2c775d03bb8e18326186673dfc",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/consent-banner-impact-on-analytics.avif": {
+      "source": "public/og/es/blog/consent-banner-impact-on-analytics.png",
+      "sourceHash": "57887c8955a56c9a8c5dd5b07ca78f674a0cba5c741b90eb8ad034660f794022",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/consent-banner-impact-on-analytics.webp": {
+      "source": "public/og/es/blog/consent-banner-impact-on-analytics.png",
+      "sourceHash": "57887c8955a56c9a8c5dd5b07ca78f674a0cba5c741b90eb8ad034660f794022",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/consent-mode-measured-vs-modelled.avif": {
+      "source": "public/og/es/blog/consent-mode-measured-vs-modelled.png",
+      "sourceHash": "9ee6dc18dcc290de2492e690aa72453b4868111bcba4d64e6936dde04e4f68f3",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/consent-mode-measured-vs-modelled.webp": {
+      "source": "public/og/es/blog/consent-mode-measured-vs-modelled.png",
+      "sourceHash": "9ee6dc18dcc290de2492e690aa72453b4868111bcba4d64e6936dde04e4f68f3",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/cookieless-analytics-explained.avif": {
+      "source": "public/og/es/blog/cookieless-analytics-explained.png",
+      "sourceHash": "683ed38c1a601cf434677ce462157aab52cd5a74ad7e474af964db7de1a0b696",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/cookieless-analytics-explained.webp": {
+      "source": "public/og/es/blog/cookieless-analytics-explained.png",
+      "sourceHash": "683ed38c1a601cf434677ce462157aab52cd5a74ad7e474af964db7de1a0b696",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/cookieless-analytics-for-dtc.avif": {
+      "source": "public/og/es/blog/cookieless-analytics-for-dtc.png",
+      "sourceHash": "05eff09e37d0aca68242d3a84ed323e97a340488af63a9e31542e1245ab972a1",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/cookieless-analytics-for-dtc.webp": {
+      "source": "public/og/es/blog/cookieless-analytics-for-dtc.png",
+      "sourceHash": "05eff09e37d0aca68242d3a84ed323e97a340488af63a9e31542e1245ab972a1",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/cookieless-analytics-for-ecommerce.avif": {
+      "source": "public/og/es/blog/cookieless-analytics-for-ecommerce.png",
+      "sourceHash": "34349279b540a2dd96c389645c6021c897de55cd636625ef90cf7005f3b371fd",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/cookieless-analytics-for-ecommerce.webp": {
+      "source": "public/og/es/blog/cookieless-analytics-for-ecommerce.png",
+      "sourceHash": "34349279b540a2dd96c389645c6021c897de55cd636625ef90cf7005f3b371fd",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/cookieless-analytics-for-hotels.avif": {
+      "source": "public/og/es/blog/cookieless-analytics-for-hotels.png",
+      "sourceHash": "8fdeedb63e4ecf6c4be76ba5c8384e0472cd3635bd1b01f1f8dd52efd4403103",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/cookieless-analytics-for-hotels.webp": {
+      "source": "public/og/es/blog/cookieless-analytics-for-hotels.png",
+      "sourceHash": "8fdeedb63e4ecf6c4be76ba5c8384e0472cd3635bd1b01f1f8dd52efd4403103",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/eu-ai-act-for-marketers.avif": {
+      "source": "public/og/es/blog/eu-ai-act-for-marketers.png",
+      "sourceHash": "22b0c5ff44f131d7e9578f9f8eb1406a8af79623a87b18d6fe3b1a98ca521c16",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/eu-ai-act-for-marketers.webp": {
+      "source": "public/og/es/blog/eu-ai-act-for-marketers.png",
+      "sourceHash": "22b0c5ff44f131d7e9578f9f8eb1406a8af79623a87b18d6fe3b1a98ca521c16",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/ga4-alternatives-enterprise.avif": {
+      "source": "public/og/es/blog/ga4-alternatives-enterprise.png",
+      "sourceHash": "a80775d3688968298ca44eea689985f49ed74b3e4a5a51167c0a0be29049946e",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/ga4-alternatives-enterprise.webp": {
+      "source": "public/og/es/blog/ga4-alternatives-enterprise.png",
+      "sourceHash": "a80775d3688968298ca44eea689985f49ed74b3e4a5a51167c0a0be29049946e",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/ga4-data-sampling-problem.avif": {
+      "source": "public/og/es/blog/ga4-data-sampling-problem.png",
+      "sourceHash": "b43fd87dda70c1c8de727b9cfcb930ac4458a0c1f11e8cb151932619cb8cd370",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/ga4-data-sampling-problem.webp": {
+      "source": "public/og/es/blog/ga4-data-sampling-problem.png",
+      "sourceHash": "b43fd87dda70c1c8de727b9cfcb930ac4458a0c1f11e8cb151932619cb8cd370",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/ga4-google-ads-separation.avif": {
+      "source": "public/og/es/blog/ga4-google-ads-separation.png",
+      "sourceHash": "17374f4f25d11f96ccd2369ee57ae792bd2b4ec1748ae786563e018e3ae87159",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/ga4-google-ads-separation.webp": {
+      "source": "public/og/es/blog/ga4-google-ads-separation.png",
+      "sourceHash": "17374f4f25d11f96ccd2369ee57ae792bd2b4ec1748ae786563e018e3ae87159",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/ga4-vs-piwik-pro-vs-sealmetrics.avif": {
+      "source": "public/og/es/blog/ga4-vs-piwik-pro-vs-sealmetrics.png",
+      "sourceHash": "6f43ce6330f6df0c12be378921dbd670b1ea27f98db65b6033b28d5cf7a46e37",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/ga4-vs-piwik-pro-vs-sealmetrics.webp": {
+      "source": "public/og/es/blog/ga4-vs-piwik-pro-vs-sealmetrics.png",
+      "sourceHash": "6f43ce6330f6df0c12be378921dbd670b1ea27f98db65b6033b28d5cf7a46e37",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/gdpr-analytics-spain-faq.avif": {
+      "source": "public/og/es/blog/gdpr-analytics-spain-faq.png",
+      "sourceHash": "f9dd30d7e19c15747181aac4795f6180ff6e72a447a2a7d8456b535363121b40",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/gdpr-analytics-spain-faq.webp": {
+      "source": "public/og/es/blog/gdpr-analytics-spain-faq.png",
+      "sourceHash": "f9dd30d7e19c15747181aac4795f6180ff6e72a447a2a7d8456b535363121b40",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/gdpr-analytics-without-consent.avif": {
+      "source": "public/og/es/blog/gdpr-analytics-without-consent.png",
+      "sourceHash": "aeb16ebf773a4e4e80088911b54b7d94a891578b2007e55667668a6526c22bf8",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/gdpr-analytics-without-consent.webp": {
+      "source": "public/og/es/blog/gdpr-analytics-without-consent.png",
+      "sourceHash": "aeb16ebf773a4e4e80088911b54b7d94a891578b2007e55667668a6526c22bf8",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/gdpr-eprivacy-analytics-legal-assessment.avif": {
+      "source": "public/og/es/blog/gdpr-eprivacy-analytics-legal-assessment.png",
+      "sourceHash": "a974f7d1dc4ded44aaf975ce42cd23e35c6212044ad3392c155881d30ce7af72",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/gdpr-eprivacy-analytics-legal-assessment.webp": {
+      "source": "public/og/es/blog/gdpr-eprivacy-analytics-legal-assessment.png",
+      "sourceHash": "a974f7d1dc4ded44aaf975ce42cd23e35c6212044ad3392c155881d30ce7af72",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/grounding-analytics-ai.avif": {
+      "source": "public/og/es/blog/grounding-analytics-ai.png",
+      "sourceHash": "4292b1dca47fc0d39e74f8991ef5e9fd1a8af09b15fc025f96ae1cd837bf34b2",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/grounding-analytics-ai.webp": {
+      "source": "public/og/es/blog/grounding-analytics-ai.png",
+      "sourceHash": "4292b1dca47fc0d39e74f8991ef5e9fd1a8af09b15fc025f96ae1cd837bf34b2",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/how-we-benchmark-our-own-ai.avif": {
+      "source": "public/og/es/blog/how-we-benchmark-our-own-ai.png",
+      "sourceHash": "2a43d8e1b9e08cb532ea9c4aa5cb4fd6013933600cf91921dde84b8a03341d8e",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/how-we-benchmark-our-own-ai.webp": {
+      "source": "public/og/es/blog/how-we-benchmark-our-own-ai.png",
+      "sourceHash": "2a43d8e1b9e08cb532ea9c4aa5cb4fd6013933600cf91921dde84b8a03341d8e",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/is-matomo-gdpr-compliant.avif": {
+      "source": "public/og/es/blog/is-matomo-gdpr-compliant.png",
+      "sourceHash": "c86b96f8e8672063999f1a100b11d4e97cdaf60f514fec38081c256d8c1eb463",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/is-matomo-gdpr-compliant.webp": {
+      "source": "public/og/es/blog/is-matomo-gdpr-compliant.png",
+      "sourceHash": "c86b96f8e8672063999f1a100b11d4e97cdaf60f514fec38081c256d8c1eb463",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/last-click-vs-modelled-attribution.avif": {
+      "source": "public/og/es/blog/last-click-vs-modelled-attribution.png",
+      "sourceHash": "96139f07392eea7195726162de7215ff2f45b748930c5d174a9ee1b922f7c321",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/last-click-vs-modelled-attribution.webp": {
+      "source": "public/og/es/blog/last-click-vs-modelled-attribution.png",
+      "sourceHash": "96139f07392eea7195726162de7215ff2f45b748930c5d174a9ee1b922f7c321",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/measure-roas-after-cookie-consent.avif": {
+      "source": "public/og/es/blog/measure-roas-after-cookie-consent.png",
+      "sourceHash": "a75126aeaad181fb83912739faf549a758d892959d92ad64336bb48a92f06417",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/measure-roas-after-cookie-consent.webp": {
+      "source": "public/og/es/blog/measure-roas-after-cookie-consent.png",
+      "sourceHash": "a75126aeaad181fb83912739faf549a758d892959d92ad64336bb48a92f06417",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/meet-seal-ai.avif": {
+      "source": "public/og/es/blog/meet-seal-ai.png",
+      "sourceHash": "12d0a3a7f3cd3281ab9dca957c67514919b69a26535e48a6a8dd7c05803b02e4",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/meet-seal-ai.webp": {
+      "source": "public/og/es/blog/meet-seal-ai.png",
+      "sourceHash": "12d0a3a7f3cd3281ab9dca957c67514919b69a26535e48a6a8dd7c05803b02e4",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/meta-ads-conversions-vs-crm.avif": {
+      "source": "public/og/es/blog/meta-ads-conversions-vs-crm.png",
+      "sourceHash": "6a1c2fa95f6e38a8cf2db48779fc4a242344db5f969e4904f2a0e8dc4a901239",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/meta-ads-conversions-vs-crm.webp": {
+      "source": "public/og/es/blog/meta-ads-conversions-vs-crm.png",
+      "sourceHash": "6a1c2fa95f6e38a8cf2db48779fc4a242344db5f969e4904f2a0e8dc4a901239",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/open-weights-exit-strategy.avif": {
+      "source": "public/og/es/blog/open-weights-exit-strategy.png",
+      "sourceHash": "293ff0ef261e712b41a6bb73c637bc00390c54d97bb66f291f256e2843fdc77f",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/open-weights-exit-strategy.webp": {
+      "source": "public/og/es/blog/open-weights-exit-strategy.png",
+      "sourceHash": "293ff0ef261e712b41a6bb73c637bc00390c54d97bb66f291f256e2843fdc77f",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/our-ai-got-it-wrong-in-production.avif": {
+      "source": "public/og/es/blog/our-ai-got-it-wrong-in-production.png",
+      "sourceHash": "8476f0ab7d13c46296434c8efe57b7a82780392afafa83199de6c55ff49f2d4b",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/our-ai-got-it-wrong-in-production.webp": {
+      "source": "public/og/es/blog/our-ai-got-it-wrong-in-production.png",
+      "sourceHash": "8476f0ab7d13c46296434c8efe57b7a82780392afafa83199de6c55ff49f2d4b",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/prompt-injection-is-language-dependent.avif": {
+      "source": "public/og/es/blog/prompt-injection-is-language-dependent.png",
+      "sourceHash": "64c3dd91f6b74700e009bf9d9a8f637330042ebc7819dbae50123b1c9354b3f0",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/prompt-injection-is-language-dependent.webp": {
+      "source": "public/og/es/blog/prompt-injection-is-language-dependent.png",
+      "sourceHash": "64c3dd91f6b74700e009bf9d9a8f637330042ebc7819dbae50123b1c9354b3f0",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/public-llm-benchmarks-vs-your-use-case.avif": {
+      "source": "public/og/es/blog/public-llm-benchmarks-vs-your-use-case.png",
+      "sourceHash": "d6b5b4e1867f6df21e00e5a186584655a144aff1b789792c8f9e05c3544403d0",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/public-llm-benchmarks-vs-your-use-case.webp": {
+      "source": "public/og/es/blog/public-llm-benchmarks-vs-your-use-case.png",
+      "sourceHash": "d6b5b4e1867f6df21e00e5a186584655a144aff1b789792c8f9e05c3544403d0",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/residency-is-not-sovereignty.avif": {
+      "source": "public/og/es/blog/residency-is-not-sovereignty.png",
+      "sourceHash": "033495807f49e299a3cd8a4fb437027746e88dcc37e139ba8ef9dccbef260acc",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/residency-is-not-sovereignty.webp": {
+      "source": "public/og/es/blog/residency-is-not-sovereignty.png",
+      "sourceHash": "033495807f49e299a3cd8a4fb437027746e88dcc37e139ba8ef9dccbef260acc",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/rival-model-as-judge.avif": {
+      "source": "public/og/es/blog/rival-model-as-judge.png",
+      "sourceHash": "2dd5849488059b4fa8a5c413a090d664b7151f19126c386bb9e09db1a87d2f25",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/rival-model-as-judge.webp": {
+      "source": "public/og/es/blog/rival-model-as-judge.png",
+      "sourceHash": "2dd5849488059b4fa8a5c413a090d664b7151f19126c386bb9e09db1a87d2f25",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/seal-ai-vs-bring-your-own-key.avif": {
+      "source": "public/og/es/blog/seal-ai-vs-bring-your-own-key.png",
+      "sourceHash": "fcb0dbc5455929b8bdfa473247849c69ac35a7e42393185f224471df0e654b6b",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/seal-ai-vs-bring-your-own-key.webp": {
+      "source": "public/og/es/blog/seal-ai-vs-bring-your-own-key.png",
+      "sourceHash": "fcb0dbc5455929b8bdfa473247849c69ac35a7e42393185f224471df0e654b6b",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/self-service-analytics-lens-ai.avif": {
+      "source": "public/og/es/blog/self-service-analytics-lens-ai.png",
+      "sourceHash": "efd3772b53f28744316e5e62e24db9e3e2114092b804a4db6f24cb1c37f0292c",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/self-service-analytics-lens-ai.webp": {
+      "source": "public/og/es/blog/self-service-analytics-lens-ai.png",
+      "sourceHash": "efd3772b53f28744316e5e62e24db9e3e2114092b804a4db6f24cb1c37f0292c",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/server-side-tracking-gdpr.avif": {
+      "source": "public/og/es/blog/server-side-tracking-gdpr.png",
+      "sourceHash": "017179f4bb783bfe5aefe066c211b3f5575589c3357a3a9e42f7753e5b68ccfc",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/server-side-tracking-gdpr.webp": {
+      "source": "public/og/es/blog/server-side-tracking-gdpr.png",
+      "sourceHash": "017179f4bb783bfe5aefe066c211b3f5575589c3357a3a9e42f7753e5b68ccfc",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/the-prompt-is-born-clean.avif": {
+      "source": "public/og/es/blog/the-prompt-is-born-clean.png",
+      "sourceHash": "5eadffa4820adfcd902e68fc85b5acc26c7e998f1bbe963163b507e8b607b78d",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/the-prompt-is-born-clean.webp": {
+      "source": "public/og/es/blog/the-prompt-is-born-clean.png",
+      "sourceHash": "5eadffa4820adfcd902e68fc85b5acc26c7e998f1bbe963163b507e8b607b78d",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/three-questions-to-ask-seal-ai.avif": {
+      "source": "public/og/es/blog/three-questions-to-ask-seal-ai.png",
+      "sourceHash": "a9e15fb5d9f746f2ac73e7fd18031904934425732e246c61c0b96a0f4478af17",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/three-questions-to-ask-seal-ai.webp": {
+      "source": "public/og/es/blog/three-questions-to-ask-seal-ai.png",
+      "sourceHash": "a9e15fb5d9f746f2ac73e7fd18031904934425732e246c61c0b96a0f4478af17",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/we-changed-our-ai-model-twice.avif": {
+      "source": "public/og/es/blog/we-changed-our-ai-model-twice.png",
+      "sourceHash": "567c58cfe0662188658f4c8fa49f2ff4857127d87606297d8e13fc583bf3f5d8",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/we-changed-our-ai-model-twice.webp": {
+      "source": "public/og/es/blog/we-changed-our-ai-model-twice.png",
+      "sourceHash": "567c58cfe0662188658f4c8fa49f2ff4857127d87606297d8e13fc583bf3f5d8",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/why-ga4-misses-traffic.avif": {
+      "source": "public/og/es/blog/why-ga4-misses-traffic.png",
+      "sourceHash": "e1f04504892bf1a408998d930b98b5cbf241f33fadf4c6b8fe6a72fdd09c4b65",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/why-ga4-misses-traffic.webp": {
+      "source": "public/og/es/blog/why-ga4-misses-traffic.png",
+      "sourceHash": "e1f04504892bf1a408998d930b98b5cbf241f33fadf4c6b8fe6a72fdd09c4b65",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/why-ga4-shows-direct-none.avif": {
+      "source": "public/og/es/blog/why-ga4-shows-direct-none.png",
+      "sourceHash": "efd1b75a3d5c3e7792c77a4015f890fc103578d4238603e8c0ca0270eea68283",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/why-ga4-shows-direct-none.webp": {
+      "source": "public/og/es/blog/why-ga4-shows-direct-none.png",
+      "sourceHash": "efd1b75a3d5c3e7792c77a4015f890fc103578d4238603e8c0ca0270eea68283",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/for.avif": {
       "source": "public/og/for.png",
-      "sourceHash": "17c95dfd5c649f2782ba007b12a4fcdfb9cb5f50a867ef6d02cc4ea7887e9d0b",
+      "sourceHash": "608a7eaad822f093ab57344027b0fb80c8ce160b8670f6f3e5154decb1cff51c",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/for.webp": {
       "source": "public/og/for.png",
-      "sourceHash": "17c95dfd5c649f2782ba007b12a4fcdfb9cb5f50a867ef6d02cc4ea7887e9d0b",
+      "sourceHash": "608a7eaad822f093ab57344027b0fb80c8ce160b8670f6f3e5154decb1cff51c",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/for/agencies.avif": {
@@ -1183,12 +1573,12 @@
     },
     "public/og/for/healthcare.avif": {
       "source": "public/og/for/healthcare.png",
-      "sourceHash": "ef178cb2d6cbbc10783a16a44bf08ca1a00390211fec2d53f33b67eddaadc947",
+      "sourceHash": "4aa092f9b13542077d07d0f8341adbd89514fe4bf1c387221e4ff31fe3ce4ad9",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/for/healthcare.webp": {
       "source": "public/og/for/healthcare.png",
-      "sourceHash": "ef178cb2d6cbbc10783a16a44bf08ca1a00390211fec2d53f33b67eddaadc947",
+      "sourceHash": "4aa092f9b13542077d07d0f8341adbd89514fe4bf1c387221e4ff31fe3ce4ad9",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/for/hotels.avif": {
@@ -1573,12 +1963,12 @@
     },
     "public/og/how-it-works.avif": {
       "source": "public/og/how-it-works.png",
-      "sourceHash": "9f86292c85dd1400dd89da60ccbfb3cae2e70239de856292139e0971621ec174",
+      "sourceHash": "8cfd46cc8637dc2809966ff1be0c6cbdfc8eea3a23f6dbe8fc804d4783f543ac",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/how-it-works.webp": {
       "source": "public/og/how-it-works.png",
-      "sourceHash": "9f86292c85dd1400dd89da60ccbfb3cae2e70239de856292139e0971621ec174",
+      "sourceHash": "8cfd46cc8637dc2809966ff1be0c6cbdfc8eea3a23f6dbe8fc804d4783f543ac",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/integrations.avif": {
@@ -1813,12 +2203,12 @@
     },
     "public/og/product.avif": {
       "source": "public/og/product.png",
-      "sourceHash": "9f94ce826d6bda0818592ae39ad3bf858e23d6a04a690a53356e36622270a9b5",
+      "sourceHash": "8e6f954fea57144f6855217b4ae04a5070b5d3e22762e797e569aa20ca683c55",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/product.webp": {
       "source": "public/og/product.png",
-      "sourceHash": "9f94ce826d6bda0818592ae39ad3bf858e23d6a04a690a53356e36622270a9b5",
+      "sourceHash": "8e6f954fea57144f6855217b4ae04a5070b5d3e22762e797e569aa20ca683c55",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/que-dicen-las-ia.avif": {
@@ -1893,12 +2283,12 @@
     },
     "public/og/use-cases.avif": {
       "source": "public/og/use-cases.png",
-      "sourceHash": "6356e1a817e656362c2389933c799b3dbbd0dde74fa2256606e8765eaf74c65b",
+      "sourceHash": "511edee8b9df187c7fa4f28c74b80d42160d03d5000c5cc5263a5c4d08f6c9e7",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/use-cases.webp": {
       "source": "public/og/use-cases.png",
-      "sourceHash": "6356e1a817e656362c2389933c799b3dbbd0dde74fa2256606e8765eaf74c65b",
+      "sourceHash": "511edee8b9df187c7fa4f28c74b80d42160d03d5000c5cc5263a5c4d08f6c9e7",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/use-cases/conversion-tracking.avif": {

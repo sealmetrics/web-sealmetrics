@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const criteria = [
   {
     n: "01",
-    title: "Anonymous aggregate measurement",
+    title: "Aggregate, cookieless measurement",
     requirement: "AEPD 2024 cookies guide: tools used only for anonymous audience measurement, with no cross-site tracking, do not require consent.",
     us: "Aggregate channel and conversion counts only. No persistent identifier per visitor, no profile, no cross-site behaviour tracked.",
   },

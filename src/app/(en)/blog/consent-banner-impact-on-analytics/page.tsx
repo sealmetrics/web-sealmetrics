@@ -11,11 +11,11 @@ import { CommercialModule } from "@/components/ui/CommercialModule";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "How Consent Banners Destroy Your Analytics Data",
+  title: "How Consent Banners Reduce What Your Analytics Measures",
   description:
     "In our experience with clients, 40–60% of traffic doesn't accept cookies, and many accept too late. The impact on attribution, conversions and revenue.",
   openGraph: {
-    title: "How Consent Banners Destroy Your Analytics Data",
+    title: "How Consent Banners Reduce What Your Analytics Measures",
     description:
       "In our experience with clients, 40–60% of traffic doesn't accept cookies. Here is what that does to your analytics.",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "How Consent Banners Destroy Your Analytics Data",
+    title: "How Consent Banners Reduce What Your Analytics Measures",
     description: "In our experience with clients, 40–60% of traffic doesn't accept cookies. Here is what that does to your analytics.",
     images: ["https://sealmetrics.com/og/blog/consent-banner-impact-on-analytics.png"],
   },
@@ -43,7 +43,7 @@ export default function ConsentBannerImpactPage() {
   return (
     <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Consent Banner Impact" }]} />
-      <JsonLd data={articleSchema({ headline: "How Consent Banners Destroy Your Analytics Data", description: "Consent banners hide part of your traffic from analytics — and even accepted cookies often arrive too late for attribution.", ...dates, url: "/blog/consent-banner-impact-on-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
+      <JsonLd data={articleSchema({ headline: "How Consent Banners Reduce What Your Analytics Measures", description: "Consent banners hide part of your traffic from analytics — and even accepted cookies often arrive too late for attribution.", ...dates, url: "/blog/consent-banner-impact-on-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Consent Banner Impact", url: "/blog/consent-banner-impact-on-analytics" }])} />
       <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
@@ -53,7 +53,7 @@ export default function ConsentBannerImpactPage() {
             Data Quality
           </span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-            How Consent Banners Destroy Your Analytics Data
+            How Consent Banners Reduce What Your Analytics Measures
           </h1>
           <PostByline
               {...dates}

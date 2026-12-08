@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/audit-your-analytics-ai-privacy/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/audit-your-analytics-ai-privacy.png"],
+    images: ["https://sealmetrics.com/og/es/blog/audit-your-analytics-ai-privacy.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Audita la IA de tu analítica: checklist de privacidad en 5 preguntas",
     description: "Un checklist neutral para comprobar si una función de analítica con IA es realmente privada: propiedad, ubicación, retención, entrenamiento y salida.",
-    images: ["https://sealmetrics.com/og/blog/audit-your-analytics-ai-privacy.png"],
+    images: ["https://sealmetrics.com/og/es/blog/audit-your-analytics-ai-privacy.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

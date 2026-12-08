@@ -237,13 +237,13 @@ export default function GA4DataSamplingPage() {
               href="/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              How Consent Banners Destroy Your Analytics Data
+              How Consent Banners Reduce What Your Analytics Measures
             </Link>
             <Link
               href="/blog/multi-touch-attribution-complete-data"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              Why Multi-Touch Attribution Fails Without Complete Data
+              Why Multi-Touch Attribution Fails When Data Is Missing
             </Link>
           </div>
         </div>

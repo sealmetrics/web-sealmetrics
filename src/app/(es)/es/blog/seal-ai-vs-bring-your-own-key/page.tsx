@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/seal-ai-vs-bring-your-own-key/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/seal-ai-vs-bring-your-own-key.png"],
+    images: ["https://sealmetrics.com/og/es/blog/seal-ai-vs-bring-your-own-key.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Seal AI o clave propia (BYOK)",
     description: "¿IA gestionada solo en la UE o tu propia clave de OpenAI, Anthropic, Gemini o DeepSeek? Qué te cuesta realmente cada opción y cómo elegir.",
-    images: ["https://sealmetrics.com/og/blog/seal-ai-vs-bring-your-own-key.png"],
+    images: ["https://sealmetrics.com/og/es/blog/seal-ai-vs-bring-your-own-key.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 const SLUG = "cookieless-analytics-for-dtc";
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: "Analítica sin cookies para marcas DTC: guía 2026",
     description: SOCIAL,
     type: "article",
-    images: [ogImage("/blog/cookieless-analytics-for-dtc/")],
+    images: [ogImageEs("/blog/cookieless-analytics-for-dtc/")],
     url: `https://sealmetrics.com${URL}/`,
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Analítica sin cookies para marcas DTC: guía 2026",
     description: SOCIAL,
-    images: [ogImage("/blog/cookieless-analytics-for-dtc/")],
+    images: [ogImageEs("/blog/cookieless-analytics-for-dtc/")],
   },
   alternates: {
     canonical: `https://sealmetrics.com${URL}/`,
@@ -280,7 +280,7 @@ export default function CookielessAnalyticsForDtcPageEs() {
               </div>
               <div>
                 <Link href="/es/blog/consent-banner-impact-on-analytics" className={`text-[0.95rem] ${link}`}>
-                  Cómo los banners de consentimiento destruyen tus datos
+                  Cómo los banners de consentimiento reducen lo que mide tu analítica
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">6 min de lectura</p>
               </div>

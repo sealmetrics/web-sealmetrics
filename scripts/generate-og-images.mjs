@@ -93,6 +93,7 @@ const logoNode = (h = LOGO_H) => ({
 });
 
 mkdirSync(path.join(outDir, "blog"), { recursive: true });
+mkdirSync(path.join(outDir, "es", "blog"), { recursive: true });
 mkdirSync(path.join(outDir, "case-studies"), { recursive: true });
 mkdirSync(path.join(outDir, "glossary"), { recursive: true });
 
@@ -148,14 +149,14 @@ function parseGlossaryTerms() {
  */
 const HUB_OVERRIDES = {
   vs: { eyebrow: "Comparisons", title: "Sealmetrics compared with the enterprise analytics you already run" },
-  for: { eyebrow: "By industry", title: "Complete measurement, by the kind of business you run" },
-  "use-cases": { eyebrow: "Use cases", title: "What teams do with data without consent gaps" },
+  for: { eyebrow: "By industry", title: "Cookieless measurement, by the kind of business you run" },
+  "use-cases": { eyebrow: "Use cases", title: "What teams do with cookieless, first-party data" },
   platforms: { eyebrow: "Platforms", title: "Install on the eCommerce platform you already use" },
   integrations: { eyebrow: "Integrations", title: "Plugs into the stack you already run" },
   glossary: { eyebrow: "Glossary", title: "The vocabulary of cookieless measurement" },
   "case-studies": { eyebrow: "Case studies", title: "Named European teams, inspectable figures" },
-  product: { eyebrow: "Product", title: "Enterprise analytics that doesn’t depend on consent" },
-  "how-it-works": { eyebrow: "How it works", title: "No cookies, no consent banner, no blind spot" },
+  product: { eyebrow: "Product", title: "Enterprise analytics without cookies" },
+  "how-it-works": { eyebrow: "How it works", title: "No cookies, nothing stored on the device" },
   pricing: { eyebrow: "Pricing", title: "Enterprise analytics at a fraction of GA360 and Adobe" },
   security: { eyebrow: "Security", title: "Designed for GDPR, EU-hosted" },
   open: { eyebrow: "Open", title: "How Sealmetrics works, written down in public" },
@@ -495,13 +496,13 @@ let adopted = 0;
     outFile: out,
     node: ogSiteTemplate({
       eyebrow: "eCommerce analytics",
-      title: "See the sales consent hides — the revenue GA4 can’t.",
+      title: "See the sales your cookie-based analytics misses.",
       blurb:
-        "No cookies, no consent banner, no 40–60% blind spot.",
+        "No cookies, nothing stored on the device. Where audience measurement needs no consent, visits that reject the banner count too.",
       stats: [
-        { value: "0", label: "Consent loss" },
         { value: "0", label: "Cookies used" },
-        { value: "EU", label: "Data residency" },
+        { value: "EU", label: "Hosted and processed" },
+        { value: "Aggregate", label: "No user profiles" },
       ],
       note: "Enterprise analytics from €499/mo",
     }),
@@ -514,6 +515,23 @@ let adopted = 0;
 for (const post of parseBlogPosts()) {
   const out = path.join(outDir, "blog", `${post.slug}.png`);
   const made = await renderOg({ outFile: out, eyebrow: post.category, title: post.title, font });
+  if (made) generated++; else skipped++;
+}
+
+// Spanish blog: same card, title taken from the Spanish page metadata so the
+// preview shown when a /es/blog/ link is shared is in Spanish.
+for (const d of readdirSync(path.join(repoRoot, "src/app/(es)/es/blog"), { withFileTypes: true })) {
+  if (!d.isDirectory()) continue;
+  const pagePath = path.join(repoRoot, "src/app/(es)/es/blog", d.name, "page.tsx");
+  if (!existsSync(pagePath)) continue;
+  const page = readFileSync(pagePath, "utf8");
+  const title =
+    page.match(/^\s{2}title:\s*"([^"]+)"/m)?.[1] ??
+    page.match(/const TITLE\s*=\s*"([^"]+)"/)?.[1] ??
+    page.match(/^\s+title:\s*"([^"]+)"/m)?.[1];
+  if (!title) { console.log(`[og] no Spanish title for ${d.name}`); continue; }
+  const out = path.join(outDir, "es", "blog", `${d.name}.png`);
+  const made = await renderOg({ outFile: out, eyebrow: "Blog", title, font });
   if (made) generated++; else skipped++;
 }
 
