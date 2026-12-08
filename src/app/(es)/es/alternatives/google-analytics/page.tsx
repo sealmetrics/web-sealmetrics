@@ -327,7 +327,7 @@ export default function Page() {
                 seudonimizado, no es anónimo, y si hace falta consentimiento depende de tu
                 autoridad y de lo que midas (más contexto en{" "}
                 <Link href="/es/gdpr-analytics" className={link}>nuestra guía para la revisión del DPO</Link>).
-                Los datos de visitantes se alojan y procesan solo en Dublín, los informes no
+                Los datos de visitantes se alojan y procesan solo en la UE, los informes no
                 se muestrean, la retención es de 24 meses en todos los planes y la atribución
                 es de último clic por sesión. La exportación a BigQuery está incluida en
                 todos los planes, junto a una API REST y un servidor MCP de solo lectura para

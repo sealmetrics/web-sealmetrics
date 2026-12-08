@@ -335,7 +335,7 @@ export default function Page() {
                 not anonymous, and whether consent is required depends on your authority and
                 on what you measure; see{" "}
                 <Link href="/gdpr-analytics" className={link}>our GDPR analytics guide</Link>.
-                Visitor data is hosted and processed only in Dublin, reports are not sampled,
+                Visitor data is hosted and processed only in the EU, reports are not sampled,
                 retention is 24 months on every plan, and attribution is{" "}
                 <Link href="/glossary/last-click-attribution" className={link}>last click</Link>{" "}
                 per session. BigQuery export is included on every plan, alongside a REST API
