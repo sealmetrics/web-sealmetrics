@@ -278,7 +278,7 @@ export default function SearchmetricsVsSealmetricsPage() {
               href="/pricing"
               className="text-[0.95rem] text-ink no-underline border-b border-line-light-2 pb-0.5 hover:text-ink transition-colors w-fit"
             >
-              See pricing — from €499/mo
+              See pricing — from €499/mo billed annually
             </Link>
           </div>
           <p className="text-[0.9rem] leading-[1.7] text-muted-light mt-6">

@@ -504,7 +504,7 @@ let adopted = 0;
         { value: "EU", label: "Hosted and processed" },
         { value: "Aggregate", label: "No user profiles" },
       ],
-      note: "Enterprise analytics from €499/mo",
+      note: "Enterprise analytics from €499/mo, billed annually",
     }),
     font,
   });

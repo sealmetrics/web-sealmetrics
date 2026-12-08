@@ -143,12 +143,12 @@
     },
     "public/og-image.avif": {
       "source": "public/og-image.png",
-      "sourceHash": "c2760c2b2769439a19bdefe170f318fd5771a3064a775553aa1cb6e43e01610a",
+      "sourceHash": "7400e52015ff26912e9228172f086773d642596f5d9fbd39fe0fbc9c6d2610e8",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og-image.webp": {
       "source": "public/og-image.png",
-      "sourceHash": "c2760c2b2769439a19bdefe170f318fd5771a3064a775553aa1cb6e43e01610a",
+      "sourceHash": "7400e52015ff26912e9228172f086773d642596f5d9fbd39fe0fbc9c6d2610e8",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/about.avif": {

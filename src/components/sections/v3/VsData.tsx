@@ -60,7 +60,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         ],
         comparison: [
           { category: "Pricing", block: "commercial", rows: [
-            { feature: "Starting price", them: "Quote-based · from ~$50,000/yr, scales with events", us: "€499/mo · published · no annual commit" },
+            { feature: "Starting price", them: "Quote-based · from ~$50,000/yr, scales with events", us: "€499/mo billed annually (€599 monthly) · published" },
             { feature: "Billing model", them: "Enterprise sales negotiation", us: "Self-serve · transparent pricing" },
             { feature: "Contract length", them: "12-month minimum", us: "Monthly or annual (2 months free)" },
           ]},
@@ -161,7 +161,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         ],
         comparison: [
           { category: "Precio", block: "commercial", rows: [
-            { feature: "Precio de entrada", them: "Por presupuesto · desde ~50.000$/año, escala con eventos", us: "€499/mes · publicado · sin compromiso anual" },
+            { feature: "Precio de entrada", them: "Por presupuesto · desde ~50.000$/año, escala con eventos", us: "€499/mes en anual (599 € mensual) · publicado" },
             { feature: "Modelo facturación", them: "Negociación enterprise sales", us: "Self-serve · precio transparente" },
             { feature: "Duración contrato", them: "Mínimo 12 meses", us: "Mensual o anual (2 meses gratis)" },
           ]},
@@ -232,7 +232,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               AppMeasurement collection layer is still cookie-based and
               consent-gated — the EU traffic gap is unchanged. Sealmetrics
               replaces the measurement layer (cookieless capture, visitor
-              data in the EU, from €499/mo) and lets Adobe do what it does
+              data in the EU, from €499/mo billed annually) and lets Adobe do what it does
               best.
             </>
           ),
@@ -259,7 +259,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         ],
         comparison: [
           { category: "Pricing & time to value", block: "commercial", rows: [
-            { feature: "Starting price", them: "Unpublished · Select from ~$50,000/yr + implementation fees", us: "€499/mo · published · no hidden fees" },
+            { feature: "Starting price", them: "Unpublished · Select from ~$50,000/yr + implementation fees", us: "€499/mo billed annually · published · no hidden fees" },
             { feature: "Implementation time", them: "3–6 months typical", us: "1 week to decision-ready" },
             { feature: "Required specialists", them: "Adobe-certified analyst on team", us: "Self-serve · no certified-analyst role" },
           ]},
@@ -332,7 +332,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               de recolección AppMeasurement sigue siendo basada en
               cookies y dependiente de consentimiento — el gap UE no
               cambia. Sealmetrics reemplaza la capa de medición (captura
-              sin cookies, dato de visitantes en la UE, desde €499/mes) y
+              sin cookies, dato de visitantes en la UE, desde €499/mes en anual) y
               deja que Adobe haga lo que mejor hace.
             </>
           ),
@@ -603,7 +603,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "Matomo is open-source, EU-friendly, and it can run banner-free in France under the CNIL criteria. Read what that configuration costs: UTM and campaign parameters stripped, eCommerce tracking recommended off, visit-level reports disabled — and it does not travel to Germany.",
         eyebrow: "vs Matomo",
         h1: <>Open-source is great. <em>The exemption costs you the UTMs.</em></>,
-        lede: "Matomo (Cloud or self-hosted) is the most credible open-source analytics in Europe, and unlike most privacy tools it can drop the banner in France under the CNIL exemption criteria. The configuration that earns it strips campaign parameters, disables visit-level reporting and recommends turning eCommerce tracking off — and Germany's TDDDG §25 does not recognise it. Sealmetrics is cookieless by default and keeps campaign and revenue reporting — from €499/mo, no devops required.",
+        lede: "Matomo (Cloud or self-hosted) is the most credible open-source analytics in Europe, and unlike most privacy tools it can drop the banner in France under the CNIL exemption criteria. The configuration that earns it strips campaign parameters, disables visit-level reporting and recommends turning eCommerce tracking off — and Germany's TDDDG §25 does not recognise it. Sealmetrics is cookieless by default and keeps campaign and revenue reporting — from €499/mo billed annually, no devops required.",
         tldr: {
           answer: (
             <>
@@ -630,7 +630,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               patches, plugin maintenance and on-call. Sealmetrics is
               cookieless across the entire product, fully managed,
               EU-hosted, with native MCP and BigQuery — from
-              €499/mo, no devops required. We wrote up the full legal
+              €499/mo billed annually, no devops required. We wrote up the full legal
               picture in{" "}
               <Link href="/blog/is-matomo-gdpr-compliant" className="underline underline-offset-2">
                 Is Matomo GDPR compliant?
@@ -678,7 +678,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "EU–US transfers", them: "Cloud stored in Frankfurt (Matomo, checked Nov 2026)", us: "Analytics data stays in the EU" },
           ]},
           { category: "Pricing & operations", block: "commercial", rows: [
-            { feature: "Entry cost", them: "Cloud from $23 / ~€29 per month (50K hits) · self-hosted 'free' + ops", us: "€499/mo · all-inclusive · no ops" },
+            { feature: "Entry cost", them: "Cloud from $23 / ~€29 per month (50K hits) · self-hosted 'free' + ops", us: "€499/mo billed annually · all-inclusive · no ops" },
             { feature: "Cloud price at eCommerce volume", them: "Quote-based above 10M hits/mo", us: "Published pricing at every tier" },
             { feature: "Total cost of ownership (self-host)", them: "Server, ops, security, plugins, upgrades", us: "Zero infra cost · fully managed" },
             { feature: "Implementation support", them: "Free support on Cloud · forum or paid bundles On-Premise", us: "Self-service docs · onboarding session from Scale" },
@@ -711,7 +711,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         faqs: [
           { q: "Doesn't Matomo have a CNIL exemption? Why would I need Sealmetrics?", a: "It does, and it deserves to be taken seriously — the CNIL republished its audience-measurement criteria in July 2025 with a self-assessment tool, and Matomo publishes a configuration guide for it. Both Cloud and On-Premise can qualify, with cookies still on. Two things decide whether it solves your problem. Scope: the criteria are French. Germany's TDDDG §25 does not recognise them, and most EU markets run no equivalent named-solution list, so a multi-market eCommerce is still showing a banner outside France. Cost: the exempt configuration strips UTM and campaign parameters, cuts referrers to the domain, disables visit-level reports and APIs, turns off cross-domain tracking, and recommends disabling eCommerce tracking. If you run paid media, that removes the attribution you bought analytics for. Sealmetrics writes nothing to the visitor's device and was designed around the audience-measurement conditions — own-site statistics only, no cross-site tracking, a session identifier that is re-keyed daily — without stripping campaigns, channels or revenue. That does not settle the question for it either: whether consent is required depends on your authority and on what you measure, and revenue attribution is a separate purpose to assess (see /gdpr-analytics)." },
           { q: "Isn't Matomo's cookieless mode equivalent to Sealmetrics?", a: "Not really. Without cookies Matomo falls back to config_id, a short-lived environment hash — a window of roughly 30 minutes, 24 hours at most — deliberately built not to recognise returning visitors. Pageviews, events, downloads, outlinks and site search survive intact; returning-visitor counts, visit frequency, multi-session campaign attribution and cohorts degrade. Sealmetrics is cookieless across the entire product with no toggle and no feature loss. Configuration also differs: Matomo without a banner depends on holding a consent-exempt configuration — permitted under the CNIL criteria in France, not under Germany's TDDDG §25 — while Sealmetrics has one fixed configuration: it writes nothing to the visitor's device, and its session identifier is re-keyed on our servers with a daily key that is then destroyed, so it cannot be linked across days or across sites." },
-          { q: "Self-hosted Matomo is free. Sealmetrics costs €499/mo. Why pay?", a: "Self-hosting is free on the licence. It is not free in operations: you need a server, security patches, backups, plugin maintenance, upgrade cycles and someone responsible when archiving breaks at 3 AM. For a serious eCommerce, that's typically 0.2–0.5 FTE — €15K–€40K/yr in real cost. Sealmetrics replaces all of that for €6K/yr, with cookieless data and a modern stack on top. If you would rather compare like for like, use Matomo Cloud: $23 / ~€29 a month covers 50,000 hits, and above 10 million hits a month it is quote-based, so at eCommerce volume you are negotiating a price rather than reading one." },
+          { q: "Self-hosted Matomo is free. Sealmetrics costs €499/mo billed annually. Why pay?", a: "Self-hosting is free on the licence. It is not free in operations: you need a server, security patches, backups, plugin maintenance, upgrade cycles and someone responsible when archiving breaks at 3 AM. For a serious eCommerce, that's typically 0.2–0.5 FTE — €15K–€40K/yr in real cost. Sealmetrics replaces all of that for €6K/yr, with cookieless data and a modern stack on top. If you would rather compare like for like, use Matomo Cloud: $23 / ~€29 a month covers 50,000 hits, and above 10 million hits a month it is quote-based, so at eCommerce volume you are negotiating a price rather than reading one." },
           { q: "How does Matomo compare to Piwik PRO?", a: "Piwik PRO is a commercial fork of Matomo, with enterprise features and EU hosting layered on top. Both share the cookie-based architecture origin, and both offer a consent-exempt configuration that trades data for compliance. Piwik PRO sells Business from €35/mo and quotes Enterprise privately, and is retiring its free Core plan on 31 March 2026; Matomo Cloud publishes its tiers. Sealmetrics differs from both at the architecture level: not a privacy-friendly configuration of cookie tracking, but cookieless capture by design — nothing to configure and nothing to keep configured." },
           { q: "What about Matomo's ecosystem and open-source model?", a: "Both are real, and for some teams they decide the choice: source code you can audit, a database you own with direct SQL access, and a suite that includes Tag Manager, heatmaps, session recording and A/B testing. Sealmetrics does none of those things and is not trying to — it is analytics only, aggregate by design, with no session recording and no individual-level data. Where the two genuinely diverge is the paid-media case: if the exempt configuration is costing you campaign-level attribution on a large eCommerce, no amount of ecosystem replaces the missing campaign data." },
           { q: "What happens to this comparison if the EU Digital Omnibus passes?", a: "It narrows the gap, and it is worth saying so plainly. The Commission's proposal of 19 November 2025 (COM(2025) 837) would move cookie rules into the GDPR through a new Article 88a and exempt first-party, aggregated audience measurement for the controller's own use from consent. Adopted broadly as drafted — ordinary legislative procedure, realistically 2027–2028, substantive amendments likely — a Matomo in exempt configuration would qualify across the EU rather than only in France. What does not change: that configuration still strips your campaign parameters and visit-level data, it still costs you returning-visitor recognition and multi-session attribution, a first-party endpoint still survives ad blockers that a third-party script does not, and you still run the servers. Our position has never depended on the banner alone." },
@@ -727,7 +727,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
         hook: "Matomo es open-source, amigable con UE, y puede funcionar sin banner en Francia bajo los criterios de la CNIL. Lee lo que cuesta esa configuración: parámetros UTM y de campaña eliminados, eCommerce recomendado off, informes a nivel de visita deshabilitados. Y no viaja a Alemania.",
         eyebrow: "vs Matomo",
         h1: <>Open-source está bien. <em>La exención te cuesta los UTMs.</em></>,
-        lede: "Matomo (Cloud o self-hosted) es la analítica open-source más creíble de Europa y, a diferencia de la mayoría de herramientas privacy, puede quitar el banner en Francia bajo los criterios de exención de la CNIL. La configuración que se la gana elimina los parámetros de campaña, deshabilita el reporting a nivel de visita y recomienda apagar el tracking de eCommerce — y el §25 de la TDDDG alemana no la reconoce. Sealmetrics es cookieless por defecto y conserva el reporting de campañas e ingresos — desde €499/mes, sin devops.",
+        lede: "Matomo (Cloud o self-hosted) es la analítica open-source más creíble de Europa y, a diferencia de la mayoría de herramientas privacy, puede quitar el banner en Francia bajo los criterios de exención de la CNIL. La configuración que se la gana elimina los parámetros de campaña, deshabilita el reporting a nivel de visita y recomienda apagar el tracking de eCommerce — y el §25 de la TDDDG alemana no la reconoce. Sealmetrics es cookieless por defecto y conserva el reporting de campañas e ingresos — desde €499/mes en anual, sin devops.",
         tldr: {
           answer: (
             <>
@@ -754,7 +754,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               cuentas servidores, parches de seguridad, mantenimiento
               de plugins y on-call. Sealmetrics es cookieless en todo
               el producto, totalmente gestionado, alojado en la UE, con
-              MCP nativo y BigQuery — desde €499/mes, cero devops.
+              MCP nativo y BigQuery — desde €499/mes en anual, cero devops.
             </>
           ),
           bullets: [
@@ -798,7 +798,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Transferencias UE–EE. UU.", them: "Cloud alojado en Fráncfort (Matomo, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE" },
           ]},
           { category: "Precio y operación", block: "commercial", rows: [
-            { feature: "Coste de entrada", them: "Cloud desde $23 / ~29€ al mes (50K hits) · self-hosted 'gratis' + ops", us: "€499/mes · todo incluido · sin ops" },
+            { feature: "Coste de entrada", them: "Cloud desde $23 / ~29€ al mes (50K hits) · self-hosted 'gratis' + ops", us: "€499/mes en anual · todo incluido · sin ops" },
             { feature: "Precio Cloud a volumen eCommerce", them: "Bajo presupuesto por encima de 10M hits/mes", us: "Precio publicado en todos los tiers" },
             { feature: "TCO (self-host)", them: "Servidor, ops, seguridad, plugins, upgrades", us: "Cero coste de infra · totalmente gestionado" },
             { feature: "Soporte implementación", them: "Soporte gratuito en Cloud · foro o bundles de pago On-Premise", us: "Docs self-service · sesión de onboarding desde Scale" },
