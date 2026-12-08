@@ -169,7 +169,9 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
               termina con los casos en que ese producto es la mejor opción. Las
               comparativas a dos entran más a fondo:{" "}
               <Link href="/es/vs-ga4" className={link}>Sealmetrics frente a GA4</Link> y{" "}
-              <Link href="/es/vs/piwik-pro" className={link}>Sealmetrics frente a Piwik PRO</Link>.
+              <Link href="/es/vs/piwik-pro" className={link}>Sealmetrics frente a Piwik PRO</Link>. Si ya
+              usas Piwik PRO y te planteas cambiar, la lista completa está en{" "}
+              <Link href="/es/alternatives/piwik-pro" className={link}>alternativas a Piwik PRO</Link>.
             </p>
 
             <h2 className={h2}>La comparativa, lado a lado</h2>

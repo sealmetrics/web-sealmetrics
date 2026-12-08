@@ -194,7 +194,9 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
               comes from the vendor&apos;s own documentation, is dated, and ends with where
               each product is the better choice. The two-way comparisons go deeper:{" "}
               <Link href="/vs-ga4" className={link}>Sealmetrics vs GA4</Link> and{" "}
-              <Link href="/vs/piwik-pro" className={link}>Sealmetrics vs Piwik PRO</Link>.
+              <Link href="/vs/piwik-pro" className={link}>Sealmetrics vs Piwik PRO</Link>. If you are
+              already on Piwik PRO and weighing a move, the wider list is in{" "}
+              <Link href="/alternatives/piwik-pro" className={link}>Piwik PRO alternatives</Link>.
             </p>
 
             <h2 className={h2}>The comparison, side by side</h2>
