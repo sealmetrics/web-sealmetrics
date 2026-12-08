@@ -117,8 +117,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
       es: "Business desde 36 €/mes (hasta 2M de acciones); Enterprise desde 366 €/mes en anual; prueba de 30 días",
     },
     scope: {
-      en: "Analytics, Tag Manager, Data Activation (CDP) and the Cookie Information consent manager, all in Business",
-      es: "Analítica, Tag Manager, Data Activation (CDP) y el gestor de consentimiento de Cookie Information, todo en Business",
+      en: "Analytics, Tag Manager, Data Activation and the Cookie Information consent manager, all in Business",
+      es: "Analítica, Tag Manager, Data Activation y el gestor de consentimiento de Cookie Information, todo en Business",
     },
     sources: [
       { label: "piwik.pro/pricing", url: "https://piwik.pro/pricing/" },

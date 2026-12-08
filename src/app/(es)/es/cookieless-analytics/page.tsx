@@ -88,7 +88,7 @@ const FAQ = [
   {
     question: "¿Cuánto cuesta una plataforma de analítica sin cookies?",
     answer:
-      "Depende de lo que haga: contar páginas vistas cuesta menos que atribuir ingresos. Sealmetrics se puede empezar gratis hasta 1 millón de eventos humanos en total, sin tarjeta. Growth cuesta 499 € al mes en pago anual o 599 € en mensual, Scale 899 € o 1.079 €, y Enterprise va a medida. Los precios no incluyen IVA, y todos los planes incluyen usuarios y sitios ilimitados, la API, el servidor MCP, la exportación a BigQuery y el DPA.",
+      "Depende de lo que atribuya y de lo que puedas sacar de la herramienta. Sealmetrics atribuye ingresos por canal y campaña, con datos de eCommerce a nivel de producto, y se puede empezar gratis hasta 1 millón de eventos humanos en total, sin tarjeta. Growth cuesta 499 € al mes en pago anual o 599 € en mensual, Scale 899 € o 1.079 €, y Enterprise va a medida. Los precios no incluyen IVA, y todos los planes incluyen usuarios y sitios ilimitados, la API, el servidor MCP, la exportación a BigQuery y el DPA.",
   },
 ];
 
@@ -494,7 +494,9 @@ export default function CookielessAnalyticsCategoryEs() {
                 Sealmetrics incluye API REST, exportación a BigQuery y un
                 servidor MCP de solo lectura que pueden consultar Claude,
                 ChatGPT o Cursor, en todos los planes, también en el inicio
-                gratuito.
+                gratuito. Otras herramientas ya ofrecen un servidor MCP, así
+                que pregunta qué devuelve: aquí son ingresos por canal y
+                campaña, y datos de eCommerce hasta el producto.
               </p>
             </Card>
             <Card>
