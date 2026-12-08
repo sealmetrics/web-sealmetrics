@@ -623,7 +623,7 @@ export default function CookielessAnalyticsCategory() {
             <div>
               <H3 className="text-[19px]">Our self-assessment</H3>
               <p className="mt-2 text-[17px] leading-[1.7] text-muted-light">
-                According to our self-assessment, Sealmetrics&apos; audience
+                In France: according to our self-assessment, Sealmetrics&apos; audience
                 measurement meets the{" "}
                 <a
                   href="https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience"
@@ -636,6 +636,8 @@ export default function CookielessAnalyticsCategory() {
                 and can be used without consent when correctly configured.
                 Attribution features are assessed separately. Not a
                 certification.
+                Elsewhere, whether consent is required depends on your authority
+                and on what you measure.
               </p>
             </div>
             <div>

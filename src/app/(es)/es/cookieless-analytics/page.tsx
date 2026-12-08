@@ -618,7 +618,7 @@ export default function CookielessAnalyticsCategoryEs() {
             <div>
               <H3 className="text-[19px]">Nuestra autoevaluación</H3>
               <p className="mt-2 text-[17px] leading-[1.7] text-muted-light">
-                Según nuestra autoevaluación, la medición de audiencia de
+                En Francia: según nuestra autoevaluación, la medición de audiencia de
                 Sealmetrics cumple los{" "}
                 <a
                   href="https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience"
@@ -631,6 +631,8 @@ export default function CookielessAnalyticsCategoryEs() {
                 y puede usarse sin consentimiento si está bien configurada. Las
                 funciones de atribución se evalúan aparte. No es una
                 certificación.
+                En el resto de países, si hace falta consentimiento depende de tu
+                autoridad y de lo que midas.
               </p>
             </div>
             <div>
