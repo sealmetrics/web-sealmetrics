@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 const criteria = [
   {
     n: "01",
-    title: "Medición agregada y anónima",
+    title: "Medición agregada y sin cookies",
     requirement:
       "Guía de cookies de la AEPD de 2024: las herramientas usadas únicamente para medición de audiencia anónima, sin seguimiento entre sitios, no requieren consentimiento.",
     us: "Solo recuentos agregados de canal y conversión. Ningún identificador persistente por visitante, ningún perfil, ningún comportamiento cruzado entre sitios.",

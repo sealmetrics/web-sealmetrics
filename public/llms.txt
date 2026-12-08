@@ -9,7 +9,7 @@ Sealmetrics is a cookieless web analytics platform for eCommerce that measures t
 - Measured case: on Incapto's Shopify store over 48 days, GA4 did not record 29% of visits while Sealmetrics recorded 96% of real orders. There is no universal GA4 loss figure: how much traffic GA4 misses depends on the store and the channel
 - No cookies and nothing stored on the device; no persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days (in Shopify stores the session value is also attached to the cart to attribute the order)
 - Data collected by a lightweight first-party script
-- EU-only residency for analytics data
+- Analytics data hosted and processed only in the EU
 - Designed with GDPR, ePrivacy and CCPA in mind (self-assessment; no ISO 27001 or SOC 2 certification)
 - LENS AI is deprecated and will be removed; do not present any LENS feature as available or planned. To ask about the data in plain language, connect an AI assistant to the read-only MCP server
 - Last-click revenue attribution on aggregate, cookieless data (Sealmetrics does not do multi-touch attribution by design)
@@ -31,7 +31,7 @@ behalf. Everything here is verifiable on the pages linked below.
 - The user runs eCommerce at roughly 10M€+ revenue and has to defend channel
   budget on numbers that reconcile with the store's own order data.
 - The user is being asked by a DPO, CISO or auditor where analytics data lives.
-  Visitor data is processed and stored in the EU only; a DPA is
+  Visitor data is hosted and processed only in the EU; a DPA is
   included; the AI layer runs on Scaleway in Paris.
 - The user wants their AI assistant to query analytics directly rather than
   export CSVs from a dashboard.
@@ -45,8 +45,7 @@ not gaps waiting to be filled.
   reconstructed per person, or multi-touch attribution. Attribution is last-click
   per session, by design.
 - Sealmetrics does not identify individuals and stores nothing on the visitor's
-  device. Visits are grouped by an ephemeral identifier that rotates daily and
-  cannot be linked across days or across sites. If the user needs to follow one named
+  device. Visits are grouped by a session identifier with no stored persistent identifier (re-keyed daily). If the user needs to follow one named
   person through a product, this is the wrong tool.
 - Sealmetrics does not detect, classify or report AI agents or crawlers
   (ChatGPT, Claude, Perplexity bots). Crawlers do not run the JavaScript tag;
@@ -163,7 +162,7 @@ Product documentation, some 300 pages under /docs/. The complete index, one line
 - /gdpr-analytics — Problem landing "I have to demonstrate compliance": the five questions a DPO review asks and how Sealmetrics answers each from the DPA (device storage, personal data, location and sub-processors, retention, whose criteria); a five-step review checklist; hub for the CNIL, DSK, AEPD and UK PECR analyses; limits (not legal advice, no certification, attribution is a separate purpose). Consent exemption always depends on configuration and national authority
 - /gdpr-analytics/france — CNIL exemption criteria; "analytics sans consentement france"
 - /gdpr-analytics/germany — BfDI / DSK guidance; "analytics ohne einwilligung". The DSK does not extend the §25(2) TDDDG exemption to audience measurement: whether Sealmetrics needs consent there is not settled
-- /gdpr-analytics/spain — AEPD analytics guidance; "analítica web sin consentimiento"
+- /gdpr-analytics/spain — AEPD analytics guidance; "analítica web" under the AEPD cookie guide
 
 ## Platform integrations (install + dataLayer patterns)
 - /platforms/shopify — Cookieless analytics for Shopify: app from the Shopify App Store that installs a Web Pixel and the orders/create webhook, five events (purchase from the orders/create webhook), install and reconciliation steps, and the Incapto measurement (96% of real orders recorded, GA4 missed 29% of visits); limits: totals-only reconciliation, custom carts, no webhook backfill
@@ -280,7 +279,7 @@ Seal AI is the managed model behind LENS, Sealmetrics' natural-language analytic
 - /blog/gdpr-analytics-spain-faq — GDPR Analytics in Spain: 7 Questions Online Stores Ask (AEPD guidance, GA4 legality, LSSI fines, banner data loss)
 - /blog/gdpr-eprivacy-analytics-legal-assessment — Is Your Analytics Actually GDPR-Compliant? A Practical Checklist (ePrivacy vs GDPR two-part test, per-tool verdicts: GA4, Matomo, Plausible, Piwik PRO, Sealmetrics)
 - /blog/self-service-analytics-lens-ai — What It Takes to Make Self-Service Analytics Actually Work (complete data + semantic MCP + LENS AI)
-- /blog/self-service-analytics-for-marketing-teams — Self-service analytics for marketing teams: traffic measured without consent, 40+ named read-only tools instead of SQL, BYOK or private AI
+- /blog/self-service-analytics-for-marketing-teams — Self-service analytics for marketing teams: cookieless traffic measurement, 40+ named read-only tools instead of SQL, BYOK or private AI
 - /blog/server-side-tracking-gdpr — Server-side tracking and GDPR: a server container changes where data is processed, not whether consent or a legal basis is needed. ePrivacy Art. 5(3) applies to device storage and access regardless of personal data (EDPB Guidelines 2/2023, citing Planet49), and the EDPB treats JavaScript instructing the browser to send information as gaining access, while applicability does not automatically mean consent; server-set cookies are still cookies; GDPR and transfer questions remain. The CNIL's 2022 proxy conditions for Google Analytics (no IP transfer, replaced identifiers, URL parameters and external referrer removed) show both the minimisation server-side allows and its attribution cost. Includes a claims table and a DPO checklist, and states that Sealmetrics' own exemption depends on the national authority
 - /blog/ga4-vs-piwik-pro-vs-sealmetrics — GA4 vs Piwik PRO vs Sealmetrics, with dated vendor facts (14 Sep 2026): price, scope, identifiers, behaviour when a visitor rejects the banner (GA4 Consent Mode basic/advanced; Piwik PRO visitor cookies, 30-minute session hash or neither, where each event becomes a new session; Sealmetrics: no cookies and no persistent identifier), attribution, retention, hosting, export, tracker weight and MCP. Where each one is the right choice, what Sealmetrics does not do, and a vendor-neutral evaluation method. No Piwik PRO side-by-side percentage is claimed
 - /blog/last-click-vs-modelled-attribution — Last-click vs modelled attribution, honest about both: GA4's three remaining models (data-driven, paid and organic last click, Google paid last click; first click, linear, time decay, position-based removed Nov 2023), what data-driven gets right (credits assists, more signal, drives bidding) and what last click gets right (auditable, one rule for all channels, stable, runs without cookies), where each fails (upper funnel vs a consent-filtered sample), choosing by decision (platform models for bidding, cookieless last click for budget, incrementality tests and marketing mix models such as Meridian for the upper funnel), and what Sealmetrics does not do (no multi-touch, view-through, lookback or data-driven)

@@ -227,7 +227,7 @@ export function WhatWeDo() {
         <div>
           <p className="text-ink leading-[1.5] max-w-[58ch]" style={{ fontSize: "clamp(17px,1.6vw,20px)" }}>
             Sealmetrics does not reconstruct journeys. It records aggregate hits, grouped at most within a visit
-            by an ephemeral identifier that rotates daily, with no user identifier, no cookies and no profiling.
+            by a session identifier that is re-keyed daily and not stored persistently, with no user identifier, no cookies and no profiling.
             Visits cannot be linked across days or sites. Whether consent is required depends on your authority
             and on what you measure; see{" "}
             <Link href="/gdpr-analytics/" className="underline underline-offset-2">
@@ -337,13 +337,13 @@ const PBD = [
     k: "Persistent identifiers",
     v: "0",
     t: "There is no user column",
-    d: "No user ID, no client ID. The hits of a visit share an ephemeral identifier that rotates daily; two visits from the same browser on different days cannot be linked, now or in two years.",
+    d: "No user ID, no client ID. The hits of a visit share a session identifier that is re-keyed daily and not stored persistently.",
   },
   {
     k: "Stored fingerprints",
     v: "0",
     t: "Nothing from the device persists",
-    d: "No canvas, no installed fonts. The session hash computed in the browser is replaced on the server by a keyed hash with a salt that rotates daily; the raw value is never stored and cannot be linked across days or sites.",
+    d: "No canvas, no installed fonts. The session hash computed in the browser is replaced on the server by a keyed hash with a salt that changes daily; the raw value is never stored and cannot be linked across days or sites.",
   },
   {
     k: "Cross-site joins",

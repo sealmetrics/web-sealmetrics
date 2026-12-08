@@ -357,7 +357,7 @@ For each flag, show the parameter, a masked example, the entrances affected and 
     items: [
       ["\"Show me the journey of the customers who bought\"", "There are no journeys. Visits are not linked across sessions and no visitor has an identifier."],
       ["\"How many returning customers did we get?\"", "A returning visit is a new visit. Repeat customers belong in the store or the CRM."],
-      ["\"Which companies or people visited the pricing page?\"", "No IP address is stored and no visitor is identified."],
+      ["\"Which companies or people visited the pricing page?\"", "No IP address is stored and nothing identifies a visitor directly."],
       ["\"Send these conversions to Google Ads\"", "The MCP reads analytics. Sealmetrics sends no conversions to ad platforms."],
       ["\"Publish the new channel rules\"", "Channel-rule tools create drafts only. Publishing is a human action in the dashboard."],
       ["\"Give me every raw purchase event of the last quarter\"", "Raw event tools cover up to 31 days per request; use aggregated tools or the BigQuery connector for longer periods."],

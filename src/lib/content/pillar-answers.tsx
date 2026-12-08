@@ -36,7 +36,7 @@ export const productAnswer: Record<Locale, ReactNode> = {
       click, under one declared model your team can name and defend.
       Four layers run on the same defined inputs: collection, attribution, nine
       reporting surfaces, and activation through the REST API, the MCP server
-      and BigQuery. Visitor data is processed and stored in EU only. What
+      and BigQuery. Visitor data is hosted and processed only in the EU. What
       the platform does not do is equally definite: no per-user profiles, no
       cohorts, no session replay, no multi-touch attribution.
     </p>
@@ -111,8 +111,7 @@ export const securityAnswer: Record<Locale, ReactNode> = {
       linked across days and there is no persistent identifier to secure, to
       breach or to hand over. What remains is aggregate
       event data — encrypted in transit (TLS 1.2+), isolated per account and
-      deleted on a fixed retention schedule. Visitor data is processed and stored in
-      EU only, so no visitor-data transfer leaves the EU, GDPR
+      deleted on a fixed retention schedule. Visitor data is hosted and processed only in the EU, so no visitor-data transfer leaves the EU, GDPR
       Chapter V is never triggered for it, and there are no Standard Contractual
       Clauses or Transfer Impact Assessment to maintain on visitor data. DPA and Security Overview published; further documentation on request.
       The case rests on architecture rather than on a certificate, and that cuts
@@ -201,8 +200,7 @@ export const homeAnswer: ReactNode = (
     on our servers). On Incapto&apos;s Shopify store, measured
     over 48 days, GA4 did not record 29% of visits, and the size of that gap
     depends on the store and the channel.
-    Revenue is attributed on last click, and collection is first-party and server-side, processed and stored in
-    EU only. It is built to be checked rather than believed: run it beside
+    Revenue is attributed on last click, and collection is first-party and server-side, hosted and processed only in the EU. It is built to be checked rather than believed: run it beside
     your current analytics and compare both totals against the revenue your
     backend recorded. What it is not is a per-user tool — no profiles, no
     cohorts, no session replay, no multi-touch attribution.

@@ -54,7 +54,7 @@ const criteria = [
     n: "02",
     title: "Nothing that identifies a person directly",
     requirement: "AEPD aligns with the EDPB Opinion 5/2019: if the processing does not relate to an identified or identifiable person, GDPR material scope does not apply.",
-    us: "No IP address stored: to filter bots we check it in flight against a public list of automated-traffic IPs, and don't keep it. No User-Agent fingerprint stored. No persistent identifier: the session identifier rotates daily and cannot be linked across days. The events are channel-level aggregates from the moment they hit the server. The session identifier is a pseudonym processed under legitimate interest; once rotated, not even we can reconstruct it.",
+    us: "No IP address stored: to filter bots we check it in flight against a public list of automated-traffic IPs, and don't keep it. No User-Agent fingerprint stored. No persistent identifier: the session identifier is re-keyed daily and not stored persistently. The events are channel-level aggregates from the moment they hit the server. The session identifier is a pseudonym processed under legitimate interest.",
   },
   {
     n: "03",

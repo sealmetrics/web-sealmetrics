@@ -342,7 +342,7 @@ const PBD = [
     k: "Huellas guardadas",
     v: "0",
     t: "Nada del dispositivo persiste",
-    d: "Ni canvas, ni fuentes instaladas. El hash de sesión que se calcula en el navegador se sustituye en el servidor por un hash con clave y una sal que rota cada día; el valor original no se guarda nunca y no se puede enlazar entre días ni entre webs.",
+    d: "Ni canvas, ni fuentes instaladas. El hash de sesión que se calcula en el navegador se sustituye en el servidor por un hash con clave y una sal que cambia cada día; el valor original no se guarda nunca y no se puede enlazar entre días ni entre webs.",
   },
   {
     k: "Cruces entre webs",
