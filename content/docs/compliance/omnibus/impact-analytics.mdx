@@ -1,6 +1,6 @@
 ---
 title: "Impact on Web Analytics and Tracking"
-description: "How the Digital Omnibus affects web analytics, consent requirements, and consentless tracking solutions"
+description: "How the Digital Omnibus affects web analytics, consent requirements, and cookieless analytics tools"
 ---
 
 :::info[Important Notice]
@@ -54,9 +54,9 @@ Website operators face a difficult choice:
 - Fly blind (no performance data)
 - Cannot optimize conversion, content, or UX
 
-**Option 3: Use consentless analytics**
-- No cookie banner
-- Complete traffic data
+**Option 3: Use cookieless analytics**
+- Nothing is stored on the device by the analytics tool; whether consent is required depends on your authority and on what you measure
+- Measures part of the traffic you lose today to the cookie banner
 - Limited features vs. traditional tools
 - Legal uncertainty (until now)
 
@@ -141,7 +141,7 @@ The European data protection authorities **support** the audience measurement ex
 - Provider doesn't use your data for their purposes
 
 **Example:**
-- **Sealmetrics**: First-party, consentless, data not shared = EXEMPT (our self-assessment)
+- **Sealmetrics**: First-party, cookieless, data not shared = EXEMPT (our self-assessment, not a certification)
 - **Self-hosted Matomo**: First-party, your data only = EXEMPT
 - **Google Analytics 4** (configured for no data sharing): Likely exempt if properly configured
 - **Google Analytics with ads features**: Needs consent (data used for advertising)
@@ -152,7 +152,7 @@ The European data protection authorities **support** the audience measurement ex
 
 ### Winners
 
-#### 1. Consentless Analytics Providers
+#### 1. Cookieless Analytics Providers
 
 Platforms that already operate under privacy-first principles are **advantaged**:
 
@@ -196,15 +196,15 @@ These technologies align perfectly with the "aggregated measurement" exemption.
 #### 4. Website Operators (Small to Medium)
 
 **Small businesses and SMEs:**
-- Can finally get analytics without cookie banner costs
+- If adopted as proposed, audience measurement may no longer carry cookie banner costs
 - No CMP subscription needed (€400-€2,000/year savings)
 - No legal review expenses
 - Simplified compliance
 
 **Content publishers:**
-- Understand audience without consent barriers
+- Understand the audience of the site itself where the exemption applies
 - Optimize content without data lost to consent rejection
-- Improve user experience (no banners)
+- Improve user experience (fewer banners, if adopted as proposed)
 
 **Public sector:**
 - Government websites can measure usage
@@ -280,7 +280,7 @@ These technologies align perfectly with the "aggregated measurement" exemption.
 
 **Impact on exempted analytics:**
 - No impact—exempt is exempt
-- Consentless analytics unaffected by browser signals
+- Cookieless analytics that fall under the exemption are not affected by browser signals
 - Competitive advantage grows larger
 
 ### Media Service Provider Exemption
@@ -306,7 +306,7 @@ Sealmetrics is designed precisely for the exemption criteria (our self-assessmen
 **Aggregated measurement:**
 - No individual user tracking across sessions
 - Privacy-first architecture
-- Minimal, pseudonymised data: nothing stored on the device, no IP, a session identifier that rotates daily and cannot be reconstructed afterwards
+- Minimal, pseudonymised data: nothing stored on the device, no IP, no stored persistent identifier (re-keyed daily)
 
 **First-party data only:**
 - Data belongs to the website owner (controller)
@@ -318,10 +318,10 @@ Sealmetrics is designed precisely for the exemption criteria (our self-assessmen
 - Not sold or monetized by Sealmetrics
 - Used solely for client's audience insights
 
-### No Consent Banner for Its Own Analytics
+### Consent for Its Own Analytics
 
 **Current position, future basis:**
-- On our self-assessment, Sealmetrics already runs without a consent banner for the site's own analytics (in Germany an open question: the DSK does not extend §25(2) TDDDG to audience measurement — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/))
+- On our self-assessment, Sealmetrics already treats the site's own audience measurement as meeting the published exemption criteria (in Germany an open question: the DSK does not extend §25(2) TDDDG to audience measurement — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/))
 - Article 88a(3)(c), once in force, would provide an explicit legal basis
 - Self-assessed, not certified
 
@@ -369,17 +369,17 @@ Create an inventory:
 - **Consent required** (third-party, tracking, profiling)
 - **Uncertain** (need further analysis)
 
-### Evaluate Consentless Alternatives
+### Evaluate Cookieless Alternatives
 
 **For basic analytics needs:**
 
 If you currently use consent-dependent analytics for basic traffic measurement, consider switching to:
-- Consentless platforms such as Sealmetrics
+- Cookieless platforms such as Sealmetrics
 - Self-hosted privacy-focused solutions (Matomo privacy mode)
 - Server-side analytics (custom logging)
 
 **Cost-benefit analysis:**
-- Compare CMP costs + partial data vs. consentless + no data lost to consent rejection
+- Compare CMP costs + partial data vs. cookieless tools, which measure traffic that is lost today to the banner
 - Factor in user experience improvements
 - Consider compliance simplification
 
@@ -464,7 +464,7 @@ If you need individual user tracking, cross-device tracking, or behavioral profi
 
 - [ ] Audit current analytics and tracking tools
 - [ ] Classify tools as exempt vs. consent-required
-- [ ] Evaluate consentless alternatives for basic analytics
+- [ ] Evaluate cookieless alternatives for basic analytics
 - [ ] Update privacy policies to reference Article 88a
 - [ ] Consider removing unnecessary cookie banners
 
@@ -570,11 +570,11 @@ If you need individual user tracking, cross-device tracking, or behavioral profi
 
 1. **First-party, aggregated analytics = no consent needed (if adopted as proposed)** under Article 88a(3)(c)
 2. **Third-party tracking, profiling, ad tech = CONSENT REQUIRED**
-3. **Winners**: Consentless analytics, first-party data, privacy-first platforms
+3. **Winners**: Cookieless analytics, first-party data, privacy-first platforms
 4. **Losers**: Cross-site trackers, third-party cookie networks, consent-dependent models
 5. **Browser signals coming** in 24-48 months will further impact consent-based tracking
 6. **Sealmetrics expects to fall within** the Article 88a(3)(c) exemption once it is in force — our own reading, on a text still under negotiation
 7. **Audit your analytics** to identify what needs consent and what doesn't
 8. **Prepare for first-party future** by reducing consent dependencies now
 
-The Digital Omnibus creates a clear path for privacy-respecting analytics while cracking down on invasive tracking. Website operators who embrace consentless, first-party measurement will gain competitive advantages in data quality, user experience, and compliance simplicity.
+The Digital Omnibus creates a clear path for privacy-respecting analytics while cracking down on invasive tracking. Website operators who embrace cookieless, first-party measurement will gain competitive advantages in data quality, user experience, and compliance simplicity.

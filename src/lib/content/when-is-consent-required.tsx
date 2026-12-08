@@ -128,7 +128,7 @@ const GARANTE_GUIDELINES = "https://www.garanteprivacy.it/home/docweb/-/docweb-d
 const ICO_STORAGE_GUIDANCE = "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/";
 
 export const whyNoConsentEn: WhyNoConsentContent = {
-  route: "/why-no-consent",
+  route: "/when-is-consent-required",
   breadcrumbs: [{ label: "Home", href: "/" }, { label: "Consent and measurement" }],
   eyebrow: "The question customers ask",
   h1: <>What the consent rules ask of analytics, <em>and how Sealmetrics is built</em></>,
@@ -362,7 +362,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
 };
 
 export const whyNoConsentEs: WhyNoConsentContent = {
-  route: "/es/por-que-sin-consentimiento",
+  route: "/es/cuando-hace-falta-consentimiento",
   breadcrumbs: [{ label: "Inicio", href: "/es/" }, { label: "Consentimiento y medición" }],
   eyebrow: "Lo que nos preguntan los clientes",
   h1: <>Qué exige la norma de consentimiento a la analítica <em>y cómo está hecho Sealmetrics</em></>,

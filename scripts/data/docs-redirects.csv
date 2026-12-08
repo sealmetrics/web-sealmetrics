@@ -674,7 +674,7 @@ https://docs.sealmetrics.com/blog/tags/gdpr/,https://sealmetrics.com/blog/,blog-
 https://docs.sealmetrics.com/faq/glossary,https://sealmetrics.com/docs/faq/glossary/,page
 https://docs.sealmetrics.com/faq/product/,https://sealmetrics.com/docs/faq/product/,page
 https://docs.sealmetrics.com/first-steps/reports/definitions/,https://sealmetrics.com/docs/reports/definitions/,alias
-https://docs.sealmetrics.com/first-steps/why-sealmetrics-measures-without-consent/,https://sealmetrics.com/docs/security-privacy/why-no-consent/,alias
+https://docs.sealmetrics.com/first-steps/why-sealmetrics-measures-without-consent/,https://sealmetrics.com/docs/security-privacy/when-consent-is-required/,alias
 https://docs.sealmetrics.com/ga4-migration/,https://sealmetrics.com/docs/ga4-migration/,page
 https://docs.sealmetrics.com/getting-started/migration-from-v1/,https://sealmetrics.com/docs/getting-started/migration-from-v1/,page
 https://docs.sealmetrics.com/getting-started/reports/definitions/,https://sealmetrics.com/docs/reports/definitions/,unknown
@@ -842,7 +842,7 @@ https://docs.sealmetrics.com/security-privacy/adblocker-bypass,https://sealmetri
 https://docs.sealmetrics.com/security-privacy/attribution-without-userid,https://sealmetrics.com/docs/security-privacy/attribution-without-userid/,page
 https://docs.sealmetrics.com/security-privacy/consentless-benefits,https://sealmetrics.com/docs/security-privacy/cookieless-benefits/,page
 https://docs.sealmetrics.com/security-privacy/what-we-track,https://sealmetrics.com/docs/security-privacy/what-we-track/,page
-https://docs.sealmetrics.com/security-privacy/why-no-consent,https://sealmetrics.com/docs/security-privacy/why-no-consent/,page
+https://docs.sealmetrics.com/security-privacy/why-no-consent,https://sealmetrics.com/docs/security-privacy/when-consent-is-required/,page
 https://docs.sealmetrics.com/tracker/setup,https://sealmetrics.com/docs/implementation/tracker/installation/,alias
 https://docs.sealmetrics.com/use-cases/content-media,https://sealmetrics.com/docs/use-cases/content-media/,page
 https://docs.sealmetrics.com/implementation.md,https://sealmetrics.com/docs/implementation.md,markdown-twin
@@ -870,7 +870,7 @@ https://docs.sealmetrics.com/security-privacy/omtrdc-net-requests.md,https://sea
 https://docs.sealmetrics.com/security-privacy/attribution-without-userid.md,https://sealmetrics.com/docs/security-privacy/attribution-without-userid.md,markdown-twin
 https://docs.sealmetrics.com/security-privacy/data-location.md,https://sealmetrics.com/docs/security-privacy/data-location.md,markdown-twin
 https://docs.sealmetrics.com/security-privacy/consentless-analytics.md,https://sealmetrics.com/docs/security-privacy/cookieless-analytics.md,markdown-twin
-https://docs.sealmetrics.com/security-privacy/why-no-consent.md,https://sealmetrics.com/docs/security-privacy/why-no-consent.md,markdown-twin
+https://docs.sealmetrics.com/security-privacy/why-no-consent.md,https://sealmetrics.com/docs/security-privacy/when-consent-is-required.md,markdown-twin
 https://docs.sealmetrics.com/security-privacy/privacy-by-design.md,https://sealmetrics.com/docs/security-privacy/privacy-by-design.md,markdown-twin
 https://docs.sealmetrics.com/security-privacy/how-we-protect-privacy.md,https://sealmetrics.com/docs/security-privacy/how-we-protect-privacy.md,markdown-twin
 https://docs.sealmetrics.com/security-privacy/third-party-analytics-domains.md,https://sealmetrics.com/docs/security-privacy/third-party-analytics-domains.md,markdown-twin
@@ -1171,7 +1171,7 @@ https://docs.sealmetrics.com/docs-raw/security-privacy/content-security-policy.t
 https://docs.sealmetrics.com/docs-raw/security-privacy/how-we-protect-privacy.txt,https://sealmetrics.com/docs-raw/security-privacy/how-we-protect-privacy.txt,docs-raw
 https://docs.sealmetrics.com/docs-raw/security-privacy/attribution-without-userid.txt,https://sealmetrics.com/docs-raw/security-privacy/attribution-without-userid.txt,docs-raw
 https://docs.sealmetrics.com/docs-raw/security-privacy/consentless-benefits.txt,https://sealmetrics.com/docs-raw/security-privacy/cookieless-benefits.txt,docs-raw
-https://docs.sealmetrics.com/docs-raw/security-privacy/why-no-consent.txt,https://sealmetrics.com/docs-raw/security-privacy/why-no-consent.txt,docs-raw
+https://docs.sealmetrics.com/docs-raw/security-privacy/why-no-consent.txt,https://sealmetrics.com/docs-raw/security-privacy/when-consent-is-required.txt,docs-raw
 https://docs.sealmetrics.com/docs-raw/security-privacy/demdex-net-cookies.txt,https://sealmetrics.com/docs-raw/security-privacy/demdex-net-cookies.txt,docs-raw
 https://docs.sealmetrics.com/docs-raw/security-privacy/privacy-by-design.txt,https://sealmetrics.com/docs-raw/security-privacy/privacy-by-design.txt,docs-raw
 https://docs.sealmetrics.com/docs-raw/security-privacy/third-party-analytics-domains.txt,https://sealmetrics.com/docs-raw/security-privacy/third-party-analytics-domains.txt,docs-raw
@@ -1511,8 +1511,8 @@ https://docs.sealmetrics.com/docs-raw/docs/security-privacy/third-party-analytic
 https://docs.sealmetrics.com/docs/security-privacy/third-party-analytics-domains/,https://sealmetrics.com/docs/security-privacy/third-party-analytics-domains/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/security-privacy/privacy-by-design.txt,https://sealmetrics.com/docs-raw/security-privacy/privacy-by-design.txt,mcp-compat
 https://docs.sealmetrics.com/docs/security-privacy/privacy-by-design/,https://sealmetrics.com/docs/security-privacy/privacy-by-design/,mcp-compat
-https://docs.sealmetrics.com/docs-raw/docs/security-privacy/why-no-consent.txt,https://sealmetrics.com/docs-raw/security-privacy/why-no-consent.txt,mcp-compat
-https://docs.sealmetrics.com/docs/security-privacy/why-no-consent/,https://sealmetrics.com/docs/security-privacy/why-no-consent/,mcp-compat
+https://docs.sealmetrics.com/docs-raw/docs/security-privacy/why-no-consent.txt,https://sealmetrics.com/docs-raw/security-privacy/when-consent-is-required.txt,mcp-compat
+https://docs.sealmetrics.com/docs/security-privacy/why-no-consent/,https://sealmetrics.com/docs/security-privacy/when-consent-is-required/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/security-privacy/demdex-net-cookies.txt,https://sealmetrics.com/docs-raw/security-privacy/demdex-net-cookies.txt,mcp-compat
 https://docs.sealmetrics.com/docs/security-privacy/demdex-net-cookies/,https://sealmetrics.com/docs/security-privacy/demdex-net-cookies/,mcp-compat
 https://docs.sealmetrics.com/docs-raw/docs/security-privacy/account-security/ip-allowlist.txt,https://sealmetrics.com/docs-raw/security-privacy/account-security/ip-allowlist.txt,mcp-compat
