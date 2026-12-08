@@ -21,9 +21,9 @@ Plausible facts checked 2026-12-08 on plausible.io; each row links to the page i
 | Vendor's position on consent | No blanket claim: whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/) | "No need for cookie banners or GDPR consent" ([source](https://plausible.io/)) |
 | Cookies / local storage | None | "We do not use cookies, browser cache or local storage" ([source](https://plausible.io/data-policy)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | 2.8 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) |
-| AI assistant access (MCP) | Read-only hosted MCP server on every plan, free tier included ([details](/docs/integrations/mcp-server/)) | MCP server on paid plans: 300 calls/hour on Starter, 600 shared API/MCP calls/hour on Business ([source](https://plausible.io/docs/mcp)) |
+| AI assistant access (MCP) | Read-only hosted MCP server on every plan, free tier included ([details](/docs/integrations/mcp-server/)) | MCP server on paid plans: 300 calls/hour on Starter and Growth, 600 on Business (a shared API and MCP budget) ([source](https://plausible.io/docs/mcp)) |
 | AI referral traffic | Visits from people who click through from an AI assistant are measured; default "AI" channel in channel grouping ([details](/docs/platform/settings/tracking/channel-grouping/)) | "Track AI traffic": see which AI tools such as ChatGPT, Perplexity or Claude send traffic ([source](https://plausible.io/)) |
-| Data export and API | REST API, MCP and BigQuery export on every plan, free tier included ([details](/docs/integrations/bigquery/)) | Stats API and Data Studio connector on Business ([source](https://plausible.io/docs/stats-api)); scheduled raw event exports on Enterprise ([source](https://plausible.io/)) |
+| Data export and API | REST API, MCP and BigQuery export on every plan, free tier included ([details](/docs/integrations/bigquery/)) | Stats API on Business ([source](https://plausible.io/docs/stats-api)); Data Studio connector ([source](https://plausible.io/docs/looker-studio)); scheduled raw event exports on Enterprise ([source](https://plausible.io/)) |
 | Revenue attribution | Revenue by channel, campaign and creative, with item-level eCommerce data; last-click, no ad-cost import ([details](/docs/reports/)) | eCommerce revenue attribution on the Business plan ([source](https://plausible.io/)) |
 | Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | 30-day free trial, no credit card; no free plan — see [pricing](https://plausible.io/) |
 
@@ -38,7 +38,7 @@ Sealmetrics also computes a hash, but not from the IP: the tracker hashes standa
 - You want daily unique visitors and visit duration without cookies, and are comfortable that the identifier is a rotated hash of the IP.
 - You want to self-host under an open-source licence or audit the source before trusting the privacy claims.
 - You want a deliberately minimal dashboard at a low entry price; the Starter plan is the cheapest way in.
-- You want revenue attribution, the Stats API or a Data Studio connector from one vendor on its Business plan; Plausible now offers all three there.
+- You want revenue attribution and the Stats API from one vendor on its Business plan.
 
 ## When Sealmetrics is the better choice
 
