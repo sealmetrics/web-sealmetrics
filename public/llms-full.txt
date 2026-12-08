@@ -268,7 +268,7 @@ Q: Is Sealmetrics ISO 27001 or SOC 2 certified?
 A: Sealmetrics is not currently certified under ISO 27001 or SOC 2. The compliance posture is designed to comply with the GDPR (self-assessed, not certified), ePrivacy, analytics data hosted and processed only in the EU, DPA included and the Security Overview published; further documentation on request.
 
 Q: Where is Sealmetrics data stored?
-A: Visitor analytics data is processed and stored exclusively in the EU. There is a single EU region — no failover to third countries and no sub-processors outside the EU on visitor data. The only non-EU subprocessor is Resend (US), for service emails to account users, under SCCs and the DPF.
+A: Visitor analytics data is hosted and processed only in the EU. There is a single EU region — no failover to third countries and no sub-processors outside the EU on visitor data. The only non-EU subprocessor is Resend (US), for service emails to account users, under SCCs and the DPF.
 
 Q: How long does Sealmetrics take to install?
 A: Approximately 5 minutes of developer time to add a single JavaScript tag (846 bytes) to the website. Real data flows from the first visitor. Side-by-side comparison with GA4 or your existing analytics stack is recommended for the first 30 days. Full calibration (funnels, channels, attribution) is typically complete within one week.

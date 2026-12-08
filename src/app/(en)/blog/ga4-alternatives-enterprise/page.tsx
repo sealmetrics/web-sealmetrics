@@ -530,8 +530,8 @@ export default function GA4AlternativesEnterprisePage() {
               Sealmetrics offers enterprise-grade capabilities at a fraction of
               legacy enterprise pricing. Last-click revenue attribution is built
               on cookieless, aggregate data, not modeled estimates. LENS AI answers
-              analytics questions in plain language, grounded in your own data. Visitor data is processed and
-              stored exclusively in the EU.
+              analytics questions in plain language, grounded in your own data. Visitor data is hosted and
+              processed in the EU.
             </p>
 
             <p>
