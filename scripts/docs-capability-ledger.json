@@ -247,7 +247,7 @@
     },
     {
       "id": "data-centre-not-dublin",
-      "label": "Analytics data hosted outside the EU (Frankfurt / Germany)",
+      "label": "Analytics data placed in a specific city (e.g. Frankfurt)",
       "why": "Customer analytics data lives in EU only (CLAUDE.md). Seal AI Private prompts go to Scaleway in Paris — that is the single deliberate exception and is named Paris, never Frankfurt.",
       "patterns": [
         "\\bFrankfurt\\b",

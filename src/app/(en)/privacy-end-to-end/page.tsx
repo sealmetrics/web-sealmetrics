@@ -44,7 +44,7 @@ const STEPS = [
   {
     n: "02",
     title: "Processing",
-    p: "Events are hosted and processed exclusively in the EU, on EU-owned infrastructure: analytics data is hosted and processed only in the EU. Designed to comply with the GDPR (self-assessed, not certified).",
+    p: "Analytics data is hosted and processed only in the EU, on EU-owned infrastructure. Designed to comply with the GDPR (self-assessed, not certified).",
     tags: ["EU-hosted", "No non-EU sub-processors on visitor data", "DPA included"],
   },
   {

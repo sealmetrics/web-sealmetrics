@@ -513,8 +513,8 @@ export default function GA4AlternativesEnterpriseEsPage() {
               construye sobre dato agregado y sin cookies, no sobre estimaciones
               modeladas. LENS AI responde preguntas sobre tu analítica en
               lenguaje natural, ancladas en tu propio dato. La analítica de agentes, en desarrollo, separará el
-              tráfico de bots de IA de los visitantes humanos. El dato se procesa y
-              almacena exclusivamente en la UE.
+              tráfico de bots de IA de los visitantes humanos. El dato se aloja y
+              se trata en la UE.
             </p>
 
             <p>
