@@ -58,7 +58,7 @@ export const dataStudioEn: ProblemLandingContent = {
   eyebrow: "Integration · Data Studio",
   h1: <>Your Data Studio report<br />shows the visitors<br /><em>who said yes.</em></>,
   heroBody:
-    "A Data Studio report built on GA4 carries only the visitors who accepted the consent banner, and every stakeholder who opens it inherits that gap. The Sealmetrics template is a ready report on data measured without consent loss — traffic, sources, channels, landing pages, pages, countries and devices — copied into your own Data Studio account with one link and your API key.",
+    "A Data Studio report built on GA4 carries only the visitors who accepted the consent banner, and every stakeholder who opens it inherits that gap. The Sealmetrics template is a ready report on data measured without cookies — traffic, sources, channels, landing pages, pages, countries and devices — copied into your own Data Studio account with one link and your API key.",
   heroPrimary: { label: "Open the report in Data Studio", href: DATA_STUDIO_REPORT_URL },
   heroSecondary: { label: "See the setup", href: "#method" },
   heroMicro: "Template with 7 data sources · read-only API key · 5-minute cache · gallery listing pending",
@@ -95,8 +95,8 @@ export const dataStudioEn: ProblemLandingContent = {
       entrances, pageviews, conversions, revenue in the site&apos;s currency and
       bounce rate. The template connects all seven across a summary page and an
       audience and content page, and a date range control filters every chart.
-      Because Sealmetrics measures without cookies, the figures do not lose the
-      visitors who reject a consent banner. The data is aggregate, conversions
+      Sealmetrics measures without cookies and stores nothing on the device.
+      The data is aggregate, conversions
       are credited to the last click of their session, and the connector is
       still pending listing in Google&apos;s Partner Connector Gallery.
     </p>
@@ -142,7 +142,7 @@ export const dataStudioEn: ProblemLandingContent = {
           doesn&apos;t accept cookies; on Incapto&apos;s
           Shopify store, GA4 did not record 29% of visits over 48 days. The
           argument in full is on{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">what GA4 does not record</Link>.
         </>
       )],
       ["02", "The gap is not spread evenly", "On that store, the reconciled view put paid campaigns at 62% of traffic, against 50% in GA4. A channel chart built on GA4 understates paid media in the one line that decides the budget."],
@@ -186,7 +186,7 @@ export const dataStudioEn: ProblemLandingContent = {
     title: <>Same Data Studio.<br /><em>A different base.</em></>,
     body: "The template does not change how your team reports. It changes what the charts are calculated on.",
     items: [
-      { role: "Marketing lead", need: "Report channels and revenue upward.", how: "Entrances, conversions and revenue by channel, source and landing page, measured without consent loss, in the tool stakeholders already open.", link: { label: "One number for marketing and finance", href: "/use-cases/single-source-of-truth/" } },
+      { role: "Marketing lead", need: "Report channels and revenue upward.", how: "Entrances, conversions and revenue by channel, source and landing page, measured without cookies, in the tool stakeholders already open.", link: { label: "One number for marketing and finance", href: "/use-cases/single-source-of-truth/" } },
       { role: "GA4 reports", need: "Can stay, for what depends on GA4.", how: "Reports that join GA4 with Google Ads or Search Console can keep running while the budget view moves to the measured base.", link: { label: "GA4 migration plan", href: "/use-cases/ga4-migration/" } },
       { role: "Data team", need: "Moves to BigQuery for SQL and joins.", how: "When a report needs custom SQL or a join with spend or order tables, the BigQuery connector — included on every plan — writes the same measurement into your own project, and Data Studio reads it as a BigQuery source.", link: { label: "BigQuery connector", href: "/integrations/bigquery/" } },
       { role: "Agencies", need: "Client reports on the client's own data.", how: "A key restricted to the client's site opens that client's own copy of the template, with nothing from other accounts in it.", link: { label: "Analytics for agencies", href: "/for/agencies/" } },
@@ -255,7 +255,7 @@ export const dataStudioEs: ProblemLandingContent = {
   eyebrow: "Integración · Data Studio",
   h1: <>Tu informe de Data Studio<br />enseña a los visitantes<br /><em>que dijeron sí.</em></>,
   heroBody:
-    "Un informe de Data Studio montado sobre GA4 solo contiene a los visitantes que aceptaron el banner de consentimiento, y cada persona que lo abre hereda ese hueco. La plantilla de Sealmetrics es un informe listo sobre datos medidos sin pérdida por consentimiento —tráfico, orígenes, canales, páginas de llegada, páginas, países y dispositivos— que se copia en tu cuenta de Data Studio con un enlace y tu API key.",
+    "Un informe de Data Studio montado sobre GA4 solo contiene a los visitantes que aceptaron el banner de consentimiento, y cada persona que lo abre hereda ese hueco. La plantilla de Sealmetrics es un informe listo sobre datos medidos sin cookies —tráfico, orígenes, canales, páginas de llegada, páginas, países y dispositivos— que se copia en tu cuenta de Data Studio con un enlace y tu API key.",
   heroPrimary: { label: "Abrir el informe en Data Studio", href: DATA_STUDIO_REPORT_URL },
   heroSecondary: { label: "Ver la configuración", href: "#method" },
   heroMicro: "Plantilla con 7 fuentes de datos · API key de solo lectura · caché de 5 minutos · pendiente de la galería de Google",
@@ -291,8 +291,8 @@ export const dataStudioEs: ProblemLandingContent = {
       cada uno una fuente de datos con sus dimensiones y métricas: entradas,
       páginas vistas, conversiones, ingresos en la moneda del sitio y tasa de
       rebote. La plantilla conecta los siete en una página de resumen y otra de
-      audiencia y contenido. Como Sealmetrics mide sin cookies, las cifras no
-      pierden a quien rechaza el banner de consentimiento. Los datos son
+      audiencia y contenido. Sealmetrics mide sin cookies y sin guardar nada en
+      el dispositivo. Los datos son
       agregados, cada conversión se atribuye al último clic de su sesión y el
       conector sigue pendiente de aparecer en la galería de conectores de
       partners de Google.
@@ -336,7 +336,7 @@ export const dataStudioEs: ProblemLandingContent = {
           dice que no. En nuestra experiencia con clientes, entre el 40% y el 60%
           del tráfico no acepta cookies; en la tienda Shopify de Incapto, GA4 no registró el 29% de las
           visitas en 48 días. El argumento completo está en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">lo que GA4 no registra</Link>.
         </>
       )],
       ["02", "El hueco no se reparte por igual", "En esa tienda, la visión conciliada situó las campañas de pago en el 62% del tráfico, frente al 50% en GA4. Un gráfico por canal sobre GA4 infravalora el pago justo en la línea que decide el presupuesto."],
@@ -380,7 +380,7 @@ export const dataStudioEs: ProblemLandingContent = {
     title: <>El mismo Data Studio.<br /><em>Otra base.</em></>,
     body: "La plantilla no cambia cómo informa tu equipo. Cambia sobre qué se calculan los gráficos.",
     items: [
-      { role: "Responsable de marketing", need: "Informar de canales e ingresos hacia arriba.", how: "Entradas, conversiones e ingresos por canal, origen y página de llegada, medidos sin pérdida por consentimiento, en la herramienta que ya abre dirección.", link: { label: "Una cifra para marketing y finanzas", href: "/es/use-cases/single-source-of-truth/" } },
+      { role: "Responsable de marketing", need: "Informar de canales e ingresos hacia arriba.", how: "Entradas, conversiones e ingresos por canal, origen y página de llegada, medidos sin cookies, en la herramienta que ya abre dirección.", link: { label: "Una cifra para marketing y finanzas", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "Informes de GA4", need: "Pueden quedarse, para lo que depende de GA4.", how: "Los informes que cruzan GA4 con Google Ads o Search Console pueden seguir funcionando mientras la visión de presupuesto pasa a la base medida.", link: { label: "Sealmetrics frente a GA4", href: "/es/vs-ga4/" } },
       { role: "Equipo de datos", need: "Pasa a BigQuery para SQL y cruces.", how: "Cuando un informe necesita SQL propio o cruzar con tablas de inversión o pedidos, el conector de BigQuery —incluido en todos los planes— escribe la misma medición en tu propio proyecto, y Data Studio la lee como fuente de BigQuery.", link: { label: "Conector de BigQuery", href: "/es/integrations/bigquery/" } },
       { role: "Agencias", need: "Informes de cliente sobre los datos del cliente.", how: "Una clave limitada al sitio del cliente abre su propia copia de la plantilla, sin nada de otras cuentas.", link: { label: "Analítica para agencias", href: "/es/for/agencies/" } },

@@ -64,7 +64,7 @@ export default function Page() {
           <p>El trade-off es deliberado: renuncias al reparto de crédito modelado entre touchpoints y a cambio obtienes totales agregados por canal, sin dependencia de consentimiento.</p>
         </div>
 
-        <CommercialModule locale="es" hook="No hacemos multi-touch — deliberadamente. Mira lo que el last-click sobre datos completos te dice y los modelos no." />
+        <CommercialModule locale="es" hook="No hacemos multi-touch — deliberadamente. Mira lo que el last-click sobre datos medidos te dice y los modelos no." />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
           <p className="text-[0.85rem] text-text-tertiary">

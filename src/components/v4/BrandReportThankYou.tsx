@@ -50,7 +50,7 @@ const copy = {
     ],
     heroBody:
       "Your report is being written while you read this: six questions, nineteen models, every answer kept whole. It arrives by email in about five minutes, as a page you can open, keep and forward. Keep an eye on your inbox — and on the spam folder, if five minutes pass and nothing has landed.",
-    productTag: "While you wait · Consentless Analytics",
+    productTag: "While you wait · Cookieless Analytics",
     productTitle: (
       <>
         Your analytics is missing
@@ -59,22 +59,22 @@ const copy = {
       </>
     ),
     productBody:
-      "In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview. Those visitors still clicked the ads, still read the pages, still bought. Sealmetrics counts them without cookies, without a banner and without personal data — next to the GA4 you already have, so you can compare both on your own traffic.",
+      "In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview. Those visitors still clicked the ads, still read the pages, still bought. Sealmetrics measures without cookies and without storing anything on the device — next to the GA4 you already have, so you can compare both on your own traffic.",
     productCards: [
       [
         "01",
-        "See the traffic the banner hides",
-        "Nothing is written to the visitor's device, so there is no permission to ask for and nothing to lose when it is refused.",
+        "Measure without cookies",
+        "Nothing is written to the visitor's device, and no persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days.",
       ],
       [
         "02",
         "Know which channel really sells",
-        "The visits a consent-gated tool drops come back with source and medium attached — the part a budget decision actually runs on.",
+        "Sales and visits are reported by source and medium, attributed last-click — the part a budget decision actually runs on.",
       ],
       [
         "03",
-        "Designed for GDPR, hosted in Dublin",
-        "No data that identifies anyone, no cross-site identifier, DPA included. Built into the design — our self-assessment, not a certification.",
+        "Designed with GDPR in mind, hosted in Dublin",
+        "Pseudonymised, not anonymous; no cross-site identifier, DPA included. Visitor data hosted and processed in the EU — our self-assessment, not a certification.",
       ],
     ],
     offerTag: "Free account",
@@ -126,7 +126,7 @@ const copy = {
     ],
     heroBody:
       "Tu informe se está escribiendo mientras lees esto: seis preguntas, diecinueve modelos y cada respuesta entera. Llega por correo en unos cinco minutos, como una página que puedes abrir, guardar y reenviar. No pierdas de vista tu bandeja de entrada — ni la carpeta de spam, si pasan cinco minutos y no ha aparecido nada.",
-    productTag: "Mientras esperas · Consentless Analytics",
+    productTag: "Mientras esperas · Analítica sin cookies",
     productTitle: (
       <>
         A tu analítica le faltan
@@ -135,22 +135,22 @@ const copy = {
       </>
     ),
     productBody:
-      "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y de quienes las aceptan, el 40% no lo hace en la primera página vista. Esas personas hicieron clic en tus anuncios, leyeron tus páginas y compraron igual. Sealmetrics las cuenta sin cookies, sin banner y sin datos que identifiquen a nadie — en paralelo al GA4 que ya tienes, para que compares las dos con tu propio tráfico.",
+      "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y de quienes las aceptan, el 40% no lo hace en la primera página vista. Esas personas hicieron clic en tus anuncios, leyeron tus páginas y compraron igual. Sealmetrics mide sin cookies y sin guardar nada en el dispositivo — en paralelo al GA4 que ya tienes, para que compares las dos con tu propio tráfico.",
     productCards: [
       [
         "01",
-        "Ve el tráfico que el banner esconde",
-        "No se escribe nada en el dispositivo de quien visita, así que no hay permiso que pedir ni nada que perder cuando se deniega.",
+        "Mide sin cookies",
+        "No se escribe nada en el dispositivo de quien visita y no se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos.",
       ],
       [
         "02",
         "Sabe qué canal vende de verdad",
-        "Las visitas que una herramienta sujeta a consentimiento descarta vuelven con su source y su medium — justo la parte sobre la que se decide un presupuesto.",
+        "Ventas y visitas por source y medium, atribuidas a último clic — justo la parte sobre la que se decide un presupuesto.",
       ],
       [
         "03",
-        "Diseñada para el RGPD, alojada en Dublín",
-        "Ningún dato que identifique a nadie, sin identificador entre sitios y con el DPA incluido. Va en el diseño — es nuestra autoevaluación, no una certificación.",
+        "Diseñada para cumplir el RGPD, alojada en Dublín",
+        "Dato seudonimizado, no anónimo; sin identificador entre sitios y con el DPA incluido. Datos de visitantes alojados y procesados en la UE — es nuestra autoevaluación, no una certificación.",
       ],
     ],
     offerTag: "Cuenta gratis",

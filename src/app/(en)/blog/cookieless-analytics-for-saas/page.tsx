@@ -40,7 +40,7 @@ const faqs = [
   {
     question: "What is cookieless analytics for SaaS?",
     answer:
-      "Cookieless analytics for SaaS is aggregate measurement of the marketing site — visit counts, trial signup counts, paid conversion counts — by channel, without cookies, consent banners or personal identifiers. Each trial signup is attributed last-click to the source on that pageview. It complements your in-product analytics tool but does not replace it.",
+      "Cookieless analytics for SaaS is aggregate measurement of the marketing site — visit counts, trial signup counts, paid conversion counts — by channel, without cookies or persistent identifiers. Each trial signup is attributed last-click to the source on that pageview. It complements your in-product analytics tool but does not replace it.",
   },
   {
     question: "Does cookieless analytics track individual visitors or users?",
@@ -58,9 +58,9 @@ const faqs = [
       "Yes, by joining aggregate marketing attribution (from cookieless analytics) with product-side data (from your product database or your product analytics tool). Export marketing attribution to BigQuery or Snowflake at full resolution and join against the authenticated user table. The join happens in the warehouse, not in the marketing-site tracker.",
   },
   {
-    question: "Is cookieless analytics compliant for SaaS marketing sites?",
+    question: "What does a DPO review for cookieless analytics on a SaaS marketing site?",
     answer:
-      "Yes — when the implementation uses no cookies, localStorage or personal identifiers. Most European SaaS companies need a DPO review and a DPA from the analytics provider. Sealmetrics ships a standard DPA and a TPSR (Third-Party Security Review) package for procurement teams.",
+      "Cookieless does not settle it on its own. The review looks at what the tool stores on or reads from the device, whether an identifier persists and what the data is used for. Sealmetrics stores nothing on the device, and no persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days — pseudonymised data, not anonymous. Most European SaaS companies also need a DPA from the analytics provider; Sealmetrics includes one in every plan.",
   },
 ];
 
@@ -90,7 +90,7 @@ export default function Page() {
               SaaS
             </span>
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-              PLG Analytics Without Consent Banners: Trial-to-Paid Measurement in 2026
+              PLG Analytics Without Cookies: Trial-to-Paid Measurement in 2026
             </h1>
             <PostByline
               {...dates}
@@ -193,7 +193,7 @@ export default function Page() {
               <li>Switch channel-level CAC reporting to the new numbers when the side-by-side comparison stabilises.</li>
             </ol>
             <p>
-              No cookie banner for the marketing-site analytics itself (keep the banner for advertising pixels if needed). No migration for in-product analytics. No change to the product team&apos;s workflow. If you want to check which plan includes warehouse export before you start, the <Link href="/pricing/" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">pricing page</Link> lists what&apos;s included at each tier.
+              Whether the marketing-site analytics itself needs consent depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>. Advertising pixels keep their banner. No migration for in-product analytics. No change to the product team&apos;s workflow. If you want to check which plan includes warehouse export before you start, the <Link href="/pricing/" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">pricing page</Link> lists what&apos;s included at each tier.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -208,7 +208,7 @@ export default function Page() {
           </div>
 
           <CommercialModule
-            hook="Top-of-funnel is where PLG measurement breaks first. See trial signups attributed without consent-driven data loss — last-click, no cookies, no consent gate."
+            hook="Top-of-funnel is where PLG measurement breaks first. See trial signups attributed by channel — last-click, in aggregate, no cookies."
           />
 
           <RelatedReading currentSlug="cookieless-analytics-for-saas" />

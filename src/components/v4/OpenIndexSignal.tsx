@@ -66,7 +66,7 @@ export function OpenIndexSignal() {
       <section className="sig-open-chapters" id="chapters">
         <div className="sig-open-section-head">
           <div><p className="sig-open-tag">The public record</p><h2>Read from the problem<br /><em>to the operating model.</em></h2></div>
-          <p>{publishedChapters.length} published chapters move from why complete data matters to the architecture, commercial rules and definitions behind the product.</p>
+          <p>{publishedChapters.length} published chapters move from why measured data matters to the architecture, commercial rules and definitions behind the product.</p>
         </div>
 
         <div className="sig-open-parts">

@@ -11,10 +11,10 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "¿Qué es la atribución de ingresos? — Glosario Sealmetrics",
   description:
-    "La atribución de ingresos asigna cada conversión a la fuente que la generó. Last-click sin huecos de consentimiento es la métrica que más cuadra con el CRM.",
+    "La atribución de ingresos asigna cada conversión a la fuente que la generó. El last-click sin cookies es la métrica que más cuadra con el CRM.",
   openGraph: {
     title: "¿Qué es la atribución de ingresos?",
-    description: "Asigna cada conversión a su fuente. Last-click sin huecos de consentimiento es la métrica que más cuadra con el CRM.",
+    description: "Asigna cada conversión a su fuente. El last-click sin cookies es la métrica que más cuadra con el CRM.",
     type: "article",
     url: "https://sealmetrics.com/es/glossary/revenue-attribution/",
     siteName: "Sealmetrics",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "¿Qué es la atribución de ingresos?",
-    description: "Asigna cada conversión a su fuente. Last-click sin huecos de consentimiento es la métrica que más cuadra con el CRM.",
+    description: "Asigna cada conversión a su fuente. El last-click sin cookies es la métrica que más cuadra con el CRM.",
     images: [ogImage("/es/glossary/revenue-attribution/")],
   },
   alternates: {
@@ -49,11 +49,11 @@ export default function Page() {
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-[1rem] text-text-primary font-medium">
-              La asignación de cada conversión — pedido, reserva, lead — a la fuente de tráfico que la generó. Sealmetrics implementa atribución last-click sin huecos de consentimiento: la conversión se asigna a la fuente de la sesión en la que ocurre; los totales se acumulan por canal.
+              La asignación de cada conversión — pedido, reserva, lead — a la fuente de tráfico que la generó. Sealmetrics implementa atribución last-click sin cookies: la conversión se asigna a la fuente de la sesión en la que ocurre; los totales se acumulan por canal.
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Last-click sin huecos de consentimiento</h2>
+          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Last-click sin cookies, por sesión</h2>
           <p>El modelo de atribución que importa no es el más sofisticado, sino el que se calcula sobre el dato más cercano a la realidad. Last-click sobre las conversiones registradas se puede contrastar con el backend: en la medición en paralelo de Incapto sobre Shopify, Sealmetrics registró el 96% de los pedidos reales y el 97% de la facturación. Eso es más útil que un modelo data-driven calculado sobre el fragmento de tráfico que aceptó cookies.</p>
           <p>La razón: los modelos avanzados (linear, time-decay, position-based, data-driven) aplicados sobre una muestra sesgada producen un sesgo amplificado, no un dato refinado.</p>
 
@@ -74,13 +74,13 @@ export default function Page() {
           </ul>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Lo que no atribuye</h2>
-          <p>Sealmetrics no enlaza touchpoints de visitantes individuales entre sesiones — no hay un identificador persistente. Por eso no soporta <Link href="/es/glossary/multi-touch-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">atribución multi-touch</Link>, ni journeys por usuario, ni reparto de crédito modelado entre touchpoints. El trade-off es deliberado: a cambio mide el tráfico sin depender del consentimiento ni de cookies.</p>
+          <p>Sealmetrics no enlaza touchpoints de visitantes individuales entre sesiones — no hay un identificador persistente. Por eso no soporta <Link href="/es/glossary/multi-touch-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">atribución multi-touch</Link>, ni journeys por usuario, ni reparto de crédito modelado entre touchpoints. El trade-off es deliberado: a cambio mide el tráfico sin cookies y sin un identificador persistente.</p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Cómo se reconcilia con tu CRM</h2>
           <p>Compara los totales con los pedidos exportados de Shopify, WooCommerce o Magento, o con las reservas de tu PMS, para el mismo periodo. En Incapto, Sealmetrics registró el 96% de los pedidos reales de la tienda online y el 97% de la facturación. Deja fuera los pedidos que no pasan por la web (call center, B2B, suscripciones) y ten en cuenta que Sealmetrics cuenta exactamente lo que se dispara: no deduplica ni valida pedidos, así que la conversión debe dispararse una vez por pedido confirmado.</p>
         </div>
 
-        <CommercialModule locale="es" hook="Mira tus ingresos atribuidos last-click sin huecos de consentimiento, no sobre la fracción consentida." />
+        <CommercialModule locale="es" hook="Mira tus ingresos atribuidos last-click, sin cookies y por canal." />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
           <p className="text-[0.85rem] text-text-tertiary">

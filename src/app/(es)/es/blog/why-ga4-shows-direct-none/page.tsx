@@ -75,7 +75,7 @@ const FAQ = [
   {
     question: "¿La analítica sin cookies también tiene tráfico directo?",
     answer:
-      "Sí. Sealmetrics clasifica una visita como directa cuando no hay UTM y el referrer está vacío, así que la pérdida de referrer por redirecciones, apps o una Referrer-Policy estricta sigue generando tráfico directo. Lo que cambia es que el origen se lee en cada página de llegada sin depender del consentimiento, y las visitas que se reanudan pasada la ventana de sesión de dos horas se etiquetan como tráfico reincorporado, no como directo.",
+      "Sí. Sealmetrics clasifica una visita como directa cuando no hay UTM y el referrer está vacío, así que la pérdida de referrer por redirecciones, apps o una Referrer-Policy estricta sigue generando tráfico directo. Lo que cambia es que el origen no depende de una cookie: se lee de las UTM y el referrer de la página de llegada, y las visitas que se reanudan pasada la ventana de sesión de dos horas se etiquetan como tráfico reincorporado, no como directo.",
   },
 ];
 
@@ -157,8 +157,8 @@ export default function WhyGa4ShowsDirectNonePageEs() {
               <Link href="/es/case-studies/palladium-hotel-group" className={link}>Palladium Hotel Group</Link>,
               el 40% del tráfico entrante no tenía source ni medium en el stack
               anterior, y el 35% de las reservas que registraba GA4 no tenía canal. De
-              ese hueco parte el argumento de los{" "}
-              <Link href="/es/complete-data" className={link}>datos completos</Link>;
+              ese hueco parte el argumento del{" "}
+              <Link href="/es/complete-data" className={link}>dato medido, no modelado</Link>;
               este artículo explica de dónde sale.
             </p>
 
@@ -283,9 +283,9 @@ export default function WhyGa4ShowsDirectNonePageEs() {
 
             <h2 className={h2}>Cómo trata las mismas visitas una medición sin cookies</h2>
             <p>
-              Una herramienta sin cookies no depende del consentimiento para leer la
-              página de llegada, así que las causas 1 y 2 dejan de generar tráfico
-              directo. Sealmetrics lee el origen de cada página de llegada —primero las
+              Una herramienta sin cookies no necesita un historial en una cookie para
+              saber de dónde viene una visita. Sealmetrics lee el origen de cada página
+              de llegada —primero las
               UTM, después un referrer reconocido como un buscador o una red social y,
               por último, cualquier otro referrer— y solo registra directo cuando no hay
               UTM y el referrer está vacío. Las visitas que se reanudan pasada la
@@ -334,7 +334,7 @@ export default function WhyGa4ShowsDirectNonePageEs() {
               </div>
               <div>
                 <Link href="/es/blog/cookieless-analytics-for-ecommerce" className={`text-[0.95rem] ${link}`}>
-                  Cómo mide el eCommerce europeo sus ingresos sin esperar al banner de cookies
+                  Cómo mide el eCommerce europeo sus ingresos sin cookies
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">10 min de lectura</p>
               </div>

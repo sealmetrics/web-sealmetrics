@@ -71,17 +71,17 @@ export default function LegitimateInterestAnalyticsPage() {
             <p>The common mistake: assuming a Art. 6(1)(f) DPIA replaces the cookie banner. It does not. <Link href="/glossary/eprivacy-directive" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">ePrivacy Article 5(3)</Link> applies independently of GDPR&rsquo;s lawful basis. Storing a cookie or reading localStorage requires consent regardless of how the data is processed afterward. Legitimate interest unlocks GDPR; ePrivacy still requires the banner.</p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">When it does work</h2>
-            <p>Art. 6(1)(f) becomes the right basis when paired with an architecture that does not trigger ePrivacy: no cookie, no localStorage, no device storage. Server-side aggregate measurement falls in this category — GDPR scope may or may not engage (if no personal data is processed, it does not), and ePrivacy explicitly does not. This is the legal foundation of <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consentless analytics</Link>: the analytics is designed to comply by architecture, not by paperwork.</p>
+            <p>Art. 6(1)(f) is the GDPR basis Sealmetrics relies on: its session identifier is pseudonymised, not anonymous, and it is processed under legitimate interest, not consent. ePrivacy is a separate question. Sealmetrics stores nothing on the device, but its tracker reads standard browser properties to compute that identifier, and reading is an access under Art. 5(3). Whether consent is required depends on your authority and on what you measure; see <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics and consent</Link>.</p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Authority guidance</h2>
             <p>The CNIL, German DSK, AEPD, Italian Garante and UK ICO have all published guidance accepting legitimate interest for analytics — provided the architecture meets the exemption criteria (no per-user identification, no cross-site tracking, aggregate reporting, EU-only processing). The convergence makes legitimate interest the cleaner-than-consent path for analytics that is built correctly.</p>
           </div>
-          <CommercialModule hook="Sealmetrics stores nothing on the device and no data that identifies anyone, and its reports are always aggregated. See how that works on your own site." />
+          <CommercialModule hook="Sealmetrics stores nothing on the device and keeps no persistent identifier, and its reports are always aggregated. See how that works on your own site." />
 
           <RelatedGlossaryTerms slug="legitimate-interest-analytics" />
           <div className="mt-10 pt-6 border-t border-warm-100">
             <p className="text-[0.85rem] text-text-tertiary">
-              Learn more: <Link href="/blog/gdpr-analytics-without-consent" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">GDPR Analytics Without Consent</Link>
+              Learn more: <Link href="/blog/gdpr-analytics-without-consent" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">GDPR Analytics and Consent</Link>
             </p>
           </div>
 

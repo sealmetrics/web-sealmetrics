@@ -75,7 +75,7 @@ const FAQ = [
   {
     question: "¿Sealmetrics envía conversiones de vuelta a Meta?",
     answer:
-      "No. Sealmetrics no envía conversiones a las plataformas publicitarias, así que el píxel o la API de conversiones de Meta siguen alimentando sus pujas. Sealmetrics mide, sin pérdida por consentimiento, las conversiones y los ingresos de las visitas que llegaron desde anuncios de Meta, identificadas por sus UTM, y ese total es el que pones junto al CRM.",
+      "No. Sealmetrics no envía conversiones a las plataformas publicitarias, así que el píxel o la API de conversiones de Meta siguen alimentando sus pujas. Sealmetrics mide, sin cookies, las conversiones y los ingresos de las visitas que llegaron desde anuncios de Meta, identificadas por sus UTM, y ese total es el que pones junto al CRM.",
   },
 ];
 
@@ -126,7 +126,7 @@ export default function MetaAdsConversionsVsCrmPageEs() {
             configuración de atribución y en parte modeladas; el CRM cuenta los leads y
             pedidos que existen. Se concilian sobre totales semanales con una tercera
             cifra en medio: las conversiones medidas en tu web desde tráfico de Meta, sin
-            pérdida por consentimiento.
+            cookies.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
@@ -166,7 +166,7 @@ export default function MetaAdsConversionsVsCrmPageEs() {
                   <tr>
                     <th className={th}></th>
                     <th className={th}>Administrador de anuncios de Meta</th>
-                    <th className={th}>Analítica web, sin pérdida por consentimiento</th>
+                    <th className={th}>Analítica web sin cookies</th>
                     <th className={th}>CRM o sistema de pedidos</th>
                   </tr>
                 </thead>
@@ -258,8 +258,8 @@ export default function MetaAdsConversionsVsCrmPageEs() {
             <p>
               Sealmetrics tampoco lo hace, por diseño: no identifica usuarios ni guarda IDs
               de pedido. Lo que aporta es la columna central de la tabla: conversiones e
-              ingresos de las sesiones que llegaron desde anuncios de Meta, medidos en cada
-              sesión haya aceptado o no el visitante el banner, y acreditados a último clic
+              ingresos de las sesiones que llegaron desde anuncios de Meta, medidos sin
+              cookies y acreditados a último clic
               dentro de la sesión. Esa columna es la que convierte dos cifras incompatibles
               en tres comparables. Cómo se atribuyen esos ingresos se explica en{" "}
               <Link href="/es/glossary/revenue-attribution" className={link}>atribución de ingresos</Link>.
@@ -317,7 +317,7 @@ export default function MetaAdsConversionsVsCrmPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Meta dice una cifra y tu CRM otra? Medimos las conversiones del tráfico de Meta sin pérdida por consentimiento y las ponemos entre las dos, semana a semana."
+            hook="¿Meta dice una cifra y tu CRM otra? Medimos las conversiones del tráfico de Meta sin cookies y las ponemos entre las dos, semana a semana."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
@@ -338,8 +338,8 @@ export default function MetaAdsConversionsVsCrmPageEs() {
                 <p className="text-[0.8rem] text-text-tertiary mt-1">9 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/consentless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
-                  Cómo miden las marcas DTC los ingresos de paid media sin esperar al banner
+                <Link href="/es/blog/cookieless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
+                  Cómo miden las marcas DTC los ingresos de paid media sin cookies
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">7 min de lectura</p>
               </div>

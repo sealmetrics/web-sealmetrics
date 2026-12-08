@@ -393,7 +393,7 @@ export default function AnalyticsHttpRequestsPage() {
 
           <p>
             Your analytics tool should measure your site, not slow it down.
-            Two requests totaling 2.4 KB to one first-party domain measures traffic without depending on consent through{" "}
+            Two requests totaling 2.4 KB to one first-party domain measures traffic through{" "}
             <Link
               href="/how-it-works"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"

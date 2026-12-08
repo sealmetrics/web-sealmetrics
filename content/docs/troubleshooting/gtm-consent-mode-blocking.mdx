@@ -1,12 +1,12 @@
 ---
 title: Sealmetrics Tag Not Firing in GTM (Consent Mode)
 sidebar_label: Tag Not Firing in GTM
-description: "Why gating the Sealmetrics tag behind a consent platform silently drops most of your data, how to diagnose it in GTM Preview, and how to configure the tag."
+description: "How to tell whether a consent setting is holding back the Sealmetrics tag in GTM, how to diagnose it in GTM Preview, and how to configure the tag."
 ---
 
 The single most common cause of "Sealmetrics is missing data" is a Google Tag Manager container where the Sealmetrics tag is **gated behind consent** — either by GTM Consent Mode settings on the tag or by a consent management platform (Cookiebot, OneTrust, Usercentrics, Didomi, etc.) that blocks Custom HTML tags until the visitor clicks "Accept".
 
-Sealmetrics is **cookieless and consentless by design**: it sets no cookies and uses no persistent identifiers, so, in our self-assessment, it does not require consent for its own analytics (in Germany an open question — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/)). Gating it behind a consent banner does not add any compliance benefit — it only removes from your reports every visitor who ignores or declines the banner, a share that is specific to each site.
+Sealmetrics is **cookieless**: it sets no cookies, stores nothing on the device and keeps no stored persistent identifier (re-keyed daily). Whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/) and, for Germany, [the German self-assessment](/docs/compliance/germany-ttdsg-self-assessment/). Decide with your DPO where the tag belongs. Where to load Sealmetrics relative to your consent manager depends on your assessment: if you rely on the audience-measurement exemption, load it outside the CMP; if you decide to require consent (for example in Germany), place it in the CMP's analytics category. If it is gated behind the banner, your reports only include visitors who accept it, a share that is specific to each site — so make sure the gating is a deliberate decision and not a side effect of a default setting.
 
 ---
 
@@ -32,9 +32,9 @@ Sealmetrics is **cookieless and consentless by design**: it sets no cookies and 
 
 ## Solution
 
-### 1. Remove the consent gate from the Sealmetrics tag
+### 1. If the tag should not wait for consent, configure the exception
 
-In GTM:
+If your assessment is that the Sealmetrics tag does not need to wait for the banner, set it up in GTM as follows:
 
 1. Open the Sealmetrics tag (Custom HTML or template tag).
 2. Go to **Advanced Settings → Consent Settings**.
@@ -43,7 +43,7 @@ In GTM:
 5. If your CMP has its own "auto-blocking" feature that rewrites or blocks scripts by domain, add `t.sealmetrics.com` (or your [first-party tracker domain](/docs/implementation/tracker/first-party/)) to its allowlist of non-consent-required vendors.
 6. Publish the container.
 
-This is the configuration recommended in the [Google Tag Manager integration guide](/docs/integrations/google-tag-manager/): Sealmetrics is cookieless and consentless by design, so a CMP should not block it.
+The [Google Tag Manager integration guide](/docs/integrations/google-tag-manager/) covers the same settings.
 
 ### 2. Use the canonical GTM pattern (stub + `?auto=0`)
 
@@ -62,9 +62,9 @@ The stub queues any call made before the library loads and the library drains th
 
 ## What NOT to do
 
-- **Do not fire the Sealmetrics tag on your CMP's "consent granted" event.** That trigger structurally excludes everyone who declines or ignores the banner, and it fires late — after the pageview context you wanted to measure.
-- **Do not require `analytics_storage` consent for the tag.** Sealmetrics does not use cookies or any storage, so that consent signal is irrelevant to it.
-- **Do not delete the tag from GTM to "fix" a CMP conflict.** Configure the exception instead — otherwise you keep the banner problem and lose all measurement.
+- **Do not let a CMP default decide for you.** A tag fired on your CMP's "consent granted" event only measures visitors who accept the banner, and it fires late — after the pageview context you wanted to measure. If that is the setup you chose, know what it leaves out of your reports.
+- **Do not treat `analytics_storage` as describing Sealmetrics.** That signal governs cookies and storage, which Sealmetrics does not use; whatever you decide for the tag, decide it for Sealmetrics itself.
+- **Do not delete the tag from GTM to "fix" a CMP conflict.** Configure the tag deliberately instead — otherwise you lose all measurement.
 
 ---
 
@@ -72,5 +72,5 @@ The stub queues any call made before the library loads and the library drains th
 
 - [Google Tag Manager integration](/docs/integrations/google-tag-manager/) — standard setup, including the recommended consent settings.
 - [Advanced GTM Integration](/docs/integrations/google-tag-manager-advanced/) — the stub + `?auto=0` canonical pattern in full detail.
-- [What is Consentless Analytics?](/docs/security-privacy/consentless-analytics/) — why Sealmetrics does not need a consent gate.
+- [How Sealmetrics measures without cookies](/docs/security-privacy/cookieless-analytics/) — what the tracker reads and what it stores.
 - [Fixing `ReferenceError: sealmetrics is not defined`](/docs/troubleshooting/sealmetrics-is-not-defined/) — protecting direct `sealmetrics.*` calls in GTM tags.

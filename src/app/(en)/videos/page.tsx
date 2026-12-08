@@ -35,7 +35,7 @@ const videosForSchema = [
 export const metadata: Metadata = {
   title: "Videos — Sealmetrics",
   description:
-    "Watch product demos and step-by-step tutorials. See how Sealmetrics measures traffic without cookies or consent gaps.",
+    "Watch product demos and step-by-step tutorials. See how Sealmetrics measures traffic without cookies or anything stored on the device.",
   openGraph: {
     title: "Videos — Sealmetrics",
     description:
@@ -110,13 +110,13 @@ export default function VideosPage() {
           <h2 className="headline-section mb-6">Where to start</h2>
           <p className="text-[1.05rem] leading-[1.8] text-ink">
             If you are evaluating, watch the platform overview first: it shows
-            what the reports look like when the traffic consent-based tools lose
-            is counted too — on one Shopify store we measured, GA4 missed 29%
-            of visits — which is the difference
+            what the reports look like side by side with a consent-based tool —
+            on one Shopify store we measured, GA4 missed 29% of visits — which
+            is the difference
             most teams want to see before they believe the number. If you have
             already decided and want the tag live, the getting-started walkthrough
-            covers installation end to end — one script, no cookie banner
-            dependency, no tag manager gymnastics.
+            covers installation end to end — one script, no cookies, no tag
+            manager gymnastics.
           </p>
           <p className="text-[1.05rem] leading-[1.8] text-ink mt-6">
             Video is the fastest way to see the interface, but it is the slowest

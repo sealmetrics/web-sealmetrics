@@ -49,7 +49,7 @@ export const metaAdsEn: ProblemLandingContent = {
   eyebrow: "Integration · Meta Ads",
   h1: <>Meta reports<br />what it credits.<br /><em>Measure what arrived.</em></>,
   heroBody:
-    "Sealmetrics does not send conversions to Meta and does not replace the pixel or the Conversions API: bidding keeps running on them. What it does is read the UTMs of every Meta ad click from the landing page, whether or not the visitor accepts the banner, and credit conversions and revenue to the campaign, ad set and ad that brought the session, so Meta's reported results can be set beside a figure Meta does not produce.",
+    "Sealmetrics does not send conversions to Meta and does not replace the pixel or the Conversions API: bidding keeps running on them. What it does is read the UTMs of Meta ad clicks from the landing page, without cookies, and credit conversions and revenue to the campaign, ad set and ad that brought the session, so Meta's reported results can be set beside a figure Meta does not produce.",
   heroPrimary: { label: "See the setup", href: "#method" },
   heroSecondary: { label: "See the parameters", href: "#examples" },
   heroMicro: "URL parameters with UTMs · Facebook and Instagram · no conversions sent to Meta · no cookies",
@@ -181,7 +181,7 @@ export const metaAdsEn: ProblemLandingContent = {
     body: "Nothing in the Meta account is replaced. What changes is which figure decides how much Meta gets against the other channels.",
     items: [
       { role: "Pixel and Conversions API", need: "Stay: conversions for Meta's delivery.", how: "Meta keeps optimising on the events it receives, behind your consent setup. Sealmetrics does not send it any.", link: { label: "Meta Ads conversions vs CRM", href: "/blog/meta-ads-conversions-vs-crm/" } },
-      { role: "Paid social manager", need: "Ad sets and creatives on measured revenue.", how: "utm_term and utm_content carry the ad set and the ad, so revenue per creative can be read without consent loss.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
+      { role: "Paid social manager", need: "Ad sets and creatives on measured revenue.", how: "utm_term and utm_content carry the ad set and the ad, so revenue per creative can be read on cookieless, aggregate data.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
       { role: "CMO and finance", need: "Meta against every other channel.", how: "One last-click rule for all traffic, checked against real orders, instead of each platform's own credit.", link: { label: "One number for marketing and finance", href: "/use-cases/single-source-of-truth/" } },
       { role: "Analysts", need: "Spend and revenue in one table.", how: "Join Meta spend with Sealmetrics revenue on utm_campaign in BigQuery, or ask an AI assistant connected to both.", link: { label: "BigQuery export", href: "/integrations/bigquery/" } },
     ],
@@ -199,7 +199,7 @@ export const metaAdsEn: ProblemLandingContent = {
     figures: [
       { value: "15–20%", label: "more sales attributed than the previous tool; Meta and Google were the first budgets moved", client: "Dreamplace Hotels", href: "/case-studies/dreamplace-hotels/" },
       { value: "+133%", label: "more organic social traffic recorded by Sealmetrics than by GA4 over the same days", client: "Incapto", href: "/case-studies/incapto/" },
-      { value: "62%", label: "paid campaigns' share of traffic measured without consent loss, against 50% in GA4", client: "Incapto", href: "/case-studies/incapto/" },
+      { value: "62%", label: "paid campaigns' share of traffic in Sealmetrics, against 50% in GA4", client: "Incapto", href: "/case-studies/incapto/" },
     ],
     readCase: "Read the case",
   },
@@ -227,7 +227,7 @@ export const metaAdsEn: ProblemLandingContent = {
   faqTitle: <>Before you tag<br /><em>your ads.</em></>,
   faq: [
     { question: "How do I track Meta Ads campaigns in Sealmetrics?", answer: "Add UTM parameters to every ad in Meta Ads Manager's URL Parameters field: utm_source facebook or instagram, utm_medium paidsocial or cpc, utm_campaign for the campaign, and utm_term and utm_content for the ad set and ad. Check the resolved URL, load it on your site and confirm the values in the Sources report." },
-    { question: "Does Sealmetrics send conversions to Meta or replace the Conversions API?", answer: "No. Sealmetrics does not send conversions to Meta, so it does not affect delivery or optimisation. Keep the Meta pixel and the Conversions API for Meta, and use Sealmetrics to measure revenue by campaign, ad set and ad without consent loss when you decide budget between channels." },
+    { question: "Does Sealmetrics send conversions to Meta or replace the Conversions API?", answer: "No. Sealmetrics does not send conversions to Meta, so it does not affect delivery or optimisation. Keep the Meta pixel and the Conversions API for Meta, and use Sealmetrics to measure revenue by campaign, ad set and ad, without cookies, when you decide budget between channels." },
     { question: "Why does Meta report more conversions than Sealmetrics?", answer: "Meta credits results under each ad set's attribution setting, which can include conversions after a view or engagement, and it models part of what it cannot observe. Duplicate pixel and server events inflate it further when they do not share an event ID. Sealmetrics counts conversions in sessions that arrived from the ad." },
     { question: "Can Sealmetrics tell paid from organic Facebook and Instagram traffic?", answer: "Yes, when the ads carry UTMs. Meta traffic often arrives with little referrer information, and Meta also adds click identifiers to organic links, so without UTMs Sealmetrics cannot reliably separate an ad click from an organic post." },
     { question: "Can I see revenue by ad set and creative?", answer: "Yes, if utm_term and utm_content carry the ad set and the ad or creative. Sealmetrics reports conversions and revenue by those values, and the BigQuery export includes utm_term and utm_content on every conversion row." },
@@ -255,7 +255,7 @@ export const metaAdsEs: ProblemLandingContent = {
   eyebrow: "Integración · Meta Ads",
   h1: <>Meta reporta<br />lo que se acredita.<br /><em>Mide lo que llegó.</em></>,
   heroBody:
-    "Sealmetrics no envía conversiones a Meta ni sustituye al píxel o a la API de conversiones: la entrega de anuncios sigue funcionando con ellos. Lo que hace es leer las UTM de cada clic en un anuncio de Meta en la página de llegada, acepte o no el visitante el banner, y acreditar conversiones e ingresos a la campaña, el conjunto de anuncios y el anuncio que trajeron la sesión, para poner los resultados de Meta junto a una cifra que Meta no produce.",
+    "Sealmetrics no envía conversiones a Meta ni sustituye al píxel o a la API de conversiones: la entrega de anuncios sigue funcionando con ellos. Lo que hace es leer las UTM de los clics en anuncios de Meta en la página de llegada, sin cookies, y acreditar conversiones e ingresos a la campaña, el conjunto de anuncios y el anuncio que trajeron la sesión, para poner los resultados de Meta junto a una cifra que Meta no produce.",
   heroPrimary: { label: "Ver la configuración", href: "#method" },
   heroSecondary: { label: "Ver los parámetros", href: "#examples" },
   heroMicro: "Parámetros de URL con UTM · Facebook e Instagram · sin conversiones enviadas a Meta · sin cookies",
@@ -386,7 +386,7 @@ export const metaAdsEs: ProblemLandingContent = {
     body: "No se sustituye nada en la cuenta de Meta. Lo que cambia es qué cifra decide cuánto recibe Meta frente a los demás canales.",
     items: [
       { role: "Píxel y API de conversiones", need: "Se quedan: conversiones para la entrega de Meta.", how: "Meta sigue optimizando con los eventos que recibe, detrás de tu configuración de consentimiento. Sealmetrics no le envía ninguno.", link: { label: "Meta Ads frente al CRM", href: "/es/blog/meta-ads-conversions-vs-crm/" } },
-      { role: "Responsable de paid social", need: "Conjuntos y creatividades con ingresos medidos.", how: "utm_term y utm_content llevan el conjunto y el anuncio, así que los ingresos por creatividad se leen sin pérdida por consentimiento.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
+      { role: "Responsable de paid social", need: "Conjuntos y creatividades con ingresos medidos.", how: "utm_term y utm_content llevan el conjunto y el anuncio, así que los ingresos por creatividad se leen sobre datos agregados y sin cookies.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
       { role: "CMO y finanzas", need: "Meta frente a todos los demás canales.", how: "Una sola regla de último clic para todo el tráfico, contrastada con pedidos reales, en lugar del mérito que se atribuye cada plataforma.", link: { label: "Una cifra para marketing y finanzas", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "Analistas", need: "Inversión e ingresos en una tabla.", how: "Cruza la inversión de Meta con los ingresos de Sealmetrics por utm_campaign en BigQuery, o pregúntaselo a un asistente de IA conectado a los dos.", link: { label: "Exportación a BigQuery", href: "/es/integrations/bigquery/" } },
     ],
@@ -404,7 +404,7 @@ export const metaAdsEs: ProblemLandingContent = {
     figures: [
       { value: "15–20%", label: "más ventas atribuidas que la herramienta anterior; Meta y Google fueron los primeros presupuestos en moverse", client: "Dreamplace Hotels", href: "/es/case-studies/dreamplace-hotels/" },
       { value: "+133%", label: "más tráfico social orgánico registrado por Sealmetrics que por GA4 en los mismos días", client: "Incapto", href: "/es/case-studies/incapto/" },
-      { value: "62%", label: "del tráfico eran campañas de pago medidas sin pérdida por consentimiento, frente al 50% en GA4", client: "Incapto", href: "/es/case-studies/incapto/" },
+      { value: "62%", label: "del tráfico eran campañas de pago en Sealmetrics, frente al 50% en GA4", client: "Incapto", href: "/es/case-studies/incapto/" },
     ],
     readCase: "Leer el caso",
   },
@@ -432,7 +432,7 @@ export const metaAdsEs: ProblemLandingContent = {
   faqTitle: <>Antes de etiquetar<br /><em>tus anuncios.</em></>,
   faq: [
     { question: "¿Cómo mido las campañas de Meta Ads en Sealmetrics?", answer: "Añade parámetros UTM a cada anuncio en el campo Parámetros de URL del Administrador de anuncios: utm_source facebook o instagram, utm_medium paidsocial o cpc, utm_campaign para la campaña, y utm_term y utm_content para el conjunto y el anuncio. Comprueba la URL resuelta, cárgala en tu web y confirma los valores en el informe Sources." },
-    { question: "¿Sealmetrics envía conversiones a Meta o sustituye a la API de conversiones?", answer: "No. Sealmetrics no envía conversiones a Meta, así que no afecta a la entrega ni a la optimización. Mantén el píxel de Meta y la API de conversiones para Meta, y usa Sealmetrics para medir los ingresos por campaña, conjunto y anuncio sin pérdida por consentimiento cuando decidas el presupuesto entre canales." },
+    { question: "¿Sealmetrics envía conversiones a Meta o sustituye a la API de conversiones?", answer: "No. Sealmetrics no envía conversiones a Meta, así que no afecta a la entrega ni a la optimización. Mantén el píxel de Meta y la API de conversiones para Meta, y usa Sealmetrics para medir los ingresos por campaña, conjunto y anuncio, sin cookies, cuando decidas el presupuesto entre canales." },
     { question: "¿Por qué Meta reporta más conversiones que Sealmetrics?", answer: "Meta acredita resultados según la configuración de atribución de cada conjunto de anuncios, que puede incluir conversiones tras una visualización o una interacción, y modela parte de lo que no puede observar. Los eventos duplicados de píxel y servidor la inflan todavía más cuando no comparten ID de evento. Sealmetrics cuenta las conversiones en sesiones que llegaron desde el anuncio." },
     { question: "¿Sealmetrics distingue el tráfico de pago del orgánico de Facebook e Instagram?", answer: "Sí, cuando los anuncios llevan UTM. El tráfico de Meta llega a menudo con poca información de referrer, y Meta también añade identificadores de clic a los enlaces orgánicos, así que sin UTM Sealmetrics no puede separar con fiabilidad un clic en un anuncio de una publicación orgánica." },
     { question: "¿Puedo ver los ingresos por conjunto de anuncios y creatividad?", answer: "Sí, si utm_term y utm_content llevan el conjunto y el anuncio o la creatividad. Sealmetrics reporta conversiones e ingresos por esos valores, y la exportación a BigQuery incluye utm_term y utm_content en cada fila de conversión." },

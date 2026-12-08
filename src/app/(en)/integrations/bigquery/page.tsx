@@ -14,7 +14,7 @@ const TITLE = "BigQuery Export for Cookieless Analytics — Sealmetrics";
 const DESCRIPTION =
   "Export Sealmetrics to BigQuery: traffic, conversions and revenue by channel in your own project, hourly or daily, with the schema and example SQL.";
 const SOCIAL =
-  "A GA4 export copies consent-gated data into your warehouse. The Sealmetrics connector writes channel and revenue tables measured without consent loss.";
+  "A GA4 export copies consent-gated data into your warehouse. The Sealmetrics connector writes channel and revenue tables measured without cookies.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

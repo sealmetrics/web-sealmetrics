@@ -78,7 +78,7 @@ Generate a complete blog post for the Sealmetrics website.
 - Authoritative, editorial tone
 - No emojis
 - **Never claim multi-touch attribution, customer journeys, session
-  reconstruction or user-level analysis.** Sealmetrics is aggregate, anonymous
+  reconstruction or user-level analysis.** Sealmetrics is aggregate and pseudonymised (not anonymous)
   event measurement with last-click attribution. A post shipped in September
   2026 promised readers "the full customer journey, from the first click to the
   final checkout" and had to be corrected in production

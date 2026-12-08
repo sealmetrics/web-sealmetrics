@@ -12,9 +12,9 @@ import { V5Page } from "@/components/v5";
 const URL = "/for/multi-brand-retailers";
 const TITLE = "Analytics for Multi-Brand Retailers — Sealmetrics";
 const DESCRIPTION =
-  "Compare brands on one basis: every brand site measured without consent loss, one channel taxonomy, brand teams scoped and a group total in BigQuery.";
+  "Compare brands on one basis: every brand site measured the same cookieless way, one channel taxonomy, brand teams scoped and a group total in BigQuery.";
 const SOCIAL =
-  "Each brand runs its own banner, GA4 and agency, so brand reports compare configurations. Measure every brand site on one method, without consent loss.";
+  "Each brand runs its own banner, GA4 and agency, so brand reports compare configurations. Measure every brand site on one cookieless method.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

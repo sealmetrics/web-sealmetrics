@@ -125,7 +125,7 @@ export default function Page() {
           <div className="grid md:grid-cols-2 gap-3 mt-10">
             {[
               { n: "Analítica sin cookies", d: "Conteo de eventos server-side first-party — sin cookies, sin identificadores persistentes, sin journeys por usuario." },
-              { n: "Atribución de ingresos", d: "Last-click sobre datos completos — por qué la atribución modelada se rompe en Europa." },
+              { n: "Atribución de ingresos", d: "Last-click sobre datos medidos — por qué la atribución modelada se rompe en Europa." },
               { n: "Arquitectura RGPD", d: "Cómo diseñar analítica que evita la recolección de datos personales por arquitectura, no por capas de consentimiento." },
               { n: "Analítica eCommerce", d: "Lo que los equipos DTC y retail europeos realmente necesitan de un stack analítico." },
               { n: "Schrems II & residencia de datos", d: "Por qué UE-hosted importa y cómo las cadenas de sub-procesadores comprometen compliance." },

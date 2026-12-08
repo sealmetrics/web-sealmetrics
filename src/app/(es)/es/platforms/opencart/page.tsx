@@ -14,7 +14,7 @@ const TITLE = "Analítica para OpenCart sin cookies — Sealmetrics";
 const DESCRIPTION =
   "Analítica sin cookies para OpenCart 4.x, y 3.x con modificaciones: una extensión que mide fichas, carrito, checkout y compras en cada tienda.";
 const SOCIAL =
-  "Una etiqueta con consentimiento pierde a quien rechaza el banner. Instala la extensión de Sealmetrics y ve los canales detrás de cada pedido de OpenCart.";
+  "Sin cookies y sin guardar nada en el dispositivo. Instala la extensión de Sealmetrics y ve qué canales hay detrás de tus pedidos de OpenCart.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

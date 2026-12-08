@@ -77,7 +77,7 @@ const copy = {
       ["Commercial event", "Conversion and revenue totals", "Defined metric", "No payment details"],
       ["Country + device class", "Operational breakdown", "Coarse aggregate", "No IP address stored"],
       ["Persistent identifier", "Not collected", "—", "Prohibited by design"],
-      ["Browser fingerprint", "Session hash, re-keyed daily", "Never stored raw", "Not linkable across days or sites"],
+      ["Browser fingerprint", "Session hash, re-keyed daily on our servers", "Never stored raw", "Not linkable across days or sites"],
     ],
     implementationTag: "Implementation sequence",
     implementationTitle: <>Compare first.<br /><em>Change later.</em></>,

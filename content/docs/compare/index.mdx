@@ -11,7 +11,7 @@ Every competitor fact on these pages was read on the vendor's own documentation 
 
 Most privacy comparisons collapse into "cookieless or not". That is the wrong axis: every tool below except GA4 can run without cookies. The differences that matter for a DPO or a procurement review are these:
 
-1. **What identifier links two pageviews together?** A cookie, a hash that includes the IP address, a hash of device characteristics re-keyed daily, or nothing at all.
+1. **What identifier links two pageviews together?** A cookie, a hash that includes the IP address, a hash of device characteristics re-keyed daily on the server, or nothing at all.
 2. **Is the visitor's IP address an input to that identifier, or to geolocation?** A hashed IP is still derived from personal data; a discarded IP is not.
 3. **Where is the data stored?** One region, a choice of regions, or the vendor's global infrastructure.
 4. **Does the vendor say a consent banner is needed?** Reported here as the vendor's own position, not our judgement.
@@ -24,7 +24,7 @@ Vendor facts checked 2026-09-04.
 
 | Tool | Identifier between pageviews | Visitor IP used | Data residency | Vendor's position on consent banner | Open source / self-host | Script (uncompressed, 3 Dec 2026) |
 |---|---|---|---|---|---|---|
-| **Sealmetrics** | Hash of standard device characteristics computed in the browser, not derived from IP, never written to the device; re-keyed server-side with a daily salt destroyed on rotation; live session ~2 h ([details](/docs/security-privacy/what-we-track/)) | Never stored; country from browser timezone | Dublin, Ireland only | Not needed for its own analytics (self-assessed; Germany: open question — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/)) | No — cloud only | 2.2 KB ([measured](/docs/guides/tracker-performance-report/)) |
+| **Sealmetrics** | Hash of standard device characteristics computed in the browser, not derived from IP, never written to the device; re-keyed server-side with a daily salt destroyed on rotation; live session ~2 h ([details](/docs/security-privacy/what-we-track/)) | Never stored; country from browser timezone | Dublin, Ireland only | No blanket claim: whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/) (Germany: [open question](/docs/compliance/germany-ttdsg-self-assessment/)) | No — cloud only | 2.2 KB ([measured](/docs/guides/tracker-performance-report/)) |
 | [Google Analytics 4](/docs/compare/google-analytics-4/) | First-party cookie `_ga`, 2-year default ([source](https://support.google.com/analytics/answer/11397207)) | Used for geolocation, then discarded for EU/UK/CH traffic ([source](https://support.google.com/analytics/answer/12017362)) | Collected on EU servers, then forwarded to Analytics servers; final location not stated ([source](https://support.google.com/analytics/answer/12017362)) | Consent required for cookies where legally required ([EU User Consent Policy](https://www.google.com/about/company/user-consent-policy/)) | No | ~437 KB (Sealmetrics measurement) |
 | [Matomo](/docs/compare/matomo/) | Cookie by default; cookieless mode uses `config_id`, a daily-rotated hash of OS, browser, plugins, IP and language ([source](https://matomo.org/faq/general/how-is-the-visitor-config_id-processed/)) | Yes — input to `config_id`; masking optional ([source](https://matomo.org/faq/general/faq_18254/)) | Cloud: Frankfurt, Germany; On-Premise: anywhere ([source](https://matomo.org/pricing/)) | "No need for cookie consent screens" when anonymisation is configured ([source](https://matomo.org/gdpr-analytics/)) | Yes — GPLv3 ([source](https://matomo.org/free-software/)) | ~222 KB (Sealmetrics measurement) |
 | [Plausible](/docs/compare/plausible/) | Daily hash of salt + domain + IP + user agent ([source](https://plausible.io/data-policy)) | Yes — hash input and geolocation; not stored ([source](https://plausible.io/data-policy)) | Hetzner, Falkenstein, Germany ([source](https://plausible.io/privacy-focused-web-analytics)) | "No need for cookie banners or GDPR consent" ([source](https://plausible.io/)) | Yes — AGPLv3 Community Edition ([source](https://plausible.io/docs/self-hosting)) | 2.8 KB (Sealmetrics measurement) |
@@ -39,20 +39,20 @@ Script sizes are uncompressed and were measured by Sealmetrics on 3 December 202
 - **Consent positions are the vendors' own.** No supervisory authority certifies analytics tools, and Sealmetrics' own pages under [compliance](/docs/compliance/) are self-assessments. Read the vendors' claims the same way.
 - **Certifications.** Sealmetrics holds no ISO 27001 or SOC 2 certification. Where a vendor states that it holds one, the individual page says so.
 - **Prices.** Prices drift, so the pages link to each vendor's pricing page rather than quoting figures. Sealmetrics plans are on the [billing page](/docs/billing/).
-- **Feature parity.** Sealmetrics does not report unique visitors, session duration, exit pages or user journeys, because each requires an identifier that persists across pageviews. Every page states this plainly; it is the trade-off that removes the consent requirement.
+- **Feature parity.** Sealmetrics does not report unique visitors, session duration, exit pages or user journeys, because each requires an identifier that persists across pageviews. Every page states this plainly; it is the trade-off of having no persistent identifier.
 
 ## Pages in this section
 
-- [Sealmetrics vs Google Analytics 4](/docs/compare/google-analytics-4/) — consent-based data loss versus consentless measurement
+- [Sealmetrics vs Google Analytics 4](/docs/compare/google-analytics-4/) — cookie-based measurement versus cookieless, aggregate measurement
 - [Sealmetrics vs Matomo](/docs/compare/matomo/) — self-hosted open source versus a managed EU cloud
 - [Sealmetrics vs Plausible](/docs/compare/plausible/) — two cookieless tools, one hashes the IP
 - [Sealmetrics vs Fathom](/docs/compare/fathom/) — EU Isolation versus EU-only storage
-- [Sealmetrics vs Piwik PRO](/docs/compare/piwik-pro/) — enterprise suite with consent manager versus consentless by design
+- [Sealmetrics vs Piwik PRO](/docs/compare/piwik-pro/) — enterprise suite with consent manager versus cookieless by design
 - [Sealmetrics vs Simple Analytics](/docs/compare/simple-analytics/) — the closest architecture, different depth
 
 ## Related documentation
 
-- [What is Consentless Analytics?](/docs/security-privacy/consentless-analytics/)
+- [Cookieless analytics and consent](/docs/security-privacy/cookieless-analytics/)
 - [What We Track vs What We Don't](/docs/security-privacy/what-we-track/)
 - [Data Location & Retention](/docs/security-privacy/data-location/)
 - [Tracker Performance Report](/docs/guides/tracker-performance-report/)

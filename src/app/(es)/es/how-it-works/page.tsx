@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Cómo funciona Sealmetrics — Sin cookies y UE",
     description:
-      "Tres capas. Un pipeline. Cómo Sealmetrics cuenta tu tráfico de forma agregada y sin depender del consentimiento, sin cookies ni seguimiento de usuarios.",
+      "Tres capas. Un pipeline. Cómo Sealmetrics cuenta tu tráfico de forma agregada, sin cookies, sin identificador persistente y sin seguimiento de usuarios.",
     type: "website",
     images: [ogImage("/es/how-it-works/")],
     locale: "es_ES",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Cómo funciona Sealmetrics — Sin cookies y UE",
-    description: "Tres capas. Un pipeline. Cómo Sealmetrics cuenta tu tráfico de forma agregada y sin depender del consentimiento, sin cookies ni seguimiento de usuarios.",
+    description: "Tres capas. Un pipeline. Cómo Sealmetrics cuenta tu tráfico de forma agregada, sin cookies, sin identificador persistente y sin seguimiento de usuarios.",
     images: [ogImage("/es/how-it-works/")],
   },
   alternates: {

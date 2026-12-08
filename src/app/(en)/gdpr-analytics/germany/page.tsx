@@ -52,7 +52,7 @@ const criteria = [
   },
   {
     n: "02",
-    title: "No data that identifies anyone",
+    title: "Nothing that identifies a person directly",
     requirement: "DSK orientation paper: if no personal data is processed, GDPR's material scope does not apply.",
     us: "Reports are always aggregated. No IP address stored, no persistent identifier, no per-visitor profile. The session identifier is a pseudonym that rotates daily; once rotated, not even we can reconstruct it.",
   },
@@ -66,14 +66,14 @@ const criteria = [
     n: "04",
     title: "EU-only processing",
     requirement: "DSK and BfDI positions emphasise EU residency to avoid Schrems II transfer concerns layered on top of TDDDG questions.",
-    us: "Processing exclusively in Dublin, Ireland — within the GDPR adequacy zone. No transfer impact assessment required because no transfer occurs.",
+    us: "Visitor data is hosted and processed in the EU (Dublin, Ireland), so no third-country transfer of visitor data occurs.",
   },
 ];
 
 const faqs = [
   {
     q: "Does the §25 TDDDG exemption apply to all analytics?",
-    a: "No. §25(2) exempts storage or access that is strictly necessary for a service the user requested, and the DSK does not extend that exemption to audience measurement. Cookie-based analytics with a visitor ID needs consent. Our reading is that no banner is needed for Sealmetrics, which stores nothing on the device and no data that identifies anyone, but it is not settled in Germany: the tracker reads device properties via JavaScript, which may count as access under §25(1). Check with your DPO.",
+    a: "No. §25(2) exempts storage or access that is strictly necessary for a service the user requested, and the DSK does not extend that exemption to audience measurement. Cookie-based analytics with a visitor ID needs consent. Sealmetrics stores nothing on the device, but whether it needs consent in Germany is not settled: the tracker reads device properties via JavaScript, which may count as access under §25(1). Check with your DPO.",
   },
   {
     q: "What is the DSK orientation paper?",
@@ -85,11 +85,11 @@ const faqs = [
   },
   {
     q: "What about Google Analytics on a German site?",
-    a: "Google Analytics still requires consent under §25 TDDDG because it sets cookies and processes personal data through Google infrastructure (transfer to the US). The Garante Italian ban on GA4 in 2022 was followed by similar concerns from German authorities. Consent Mode v2 reduces the cookie load but does not change the fundamental processing nature. Sealmetrics sets no cookies and keeps visitor data in the EU; on the §25 question, see our reading above.",
+    a: "Google Analytics still requires consent under §25 TDDDG because it sets cookies and processes personal data through Google infrastructure (transfer to the US). The Garante Italian ban on GA4 in 2022 was followed by similar concerns from German authorities. Consent Mode v2 reduces the cookie load but does not change the fundamental processing nature. Sealmetrics sets no cookies and keeps visitor data in the EU; on the §25 question, see the first answer above.",
   },
   {
     q: "Do I still need a Datenschutzerklärung?",
-    a: "Yes. The privacy policy (Datenschutzerklärung) is required under GDPR Art. 13/14 regardless of consent mechanism. It must mention the analytics tool, its purpose, data categories (aggregated reports and a pseudonymised session identifier that rotates daily), retention period (24 months for Sealmetrics, fixed and non-configurable), and the lawful basis (Art. 6(1)(f) legitimate interest). A template ships with the TPSR package.",
+    a: "Yes. The privacy policy (Datenschutzerklärung) is required under GDPR Art. 13/14 regardless of consent mechanism. It must mention the analytics tool, its purpose, data categories (aggregated reports and a pseudonymised session identifier that rotates daily), retention period (24 months for Sealmetrics, fixed and non-configurable), and the lawful basis (Art. 6(1)(f) legitimate interest). We publish a privacy policy template you can adapt.",
   },
   {
     q: "What's the position on the proposed Digital Omnibus?",
@@ -141,9 +141,8 @@ export default function GdprAnalyticsGermanyPage() {
           <p className="text-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
             §25 TDDDG governs cookie consent in Germany, and the DSK
             does not extend its §25(2) exemption to audience
-            measurement. Our reading is that no banner is needed for
-            Sealmetrics, but it is not settled in Germany — check with
-            your DPO. This is the reasoning and where it can be challenged.
+            measurement. Whether Sealmetrics needs consent in Germany
+            is not settled — check with your DPO. This is the reasoning and where it can be challenged.
           </p>
         </div>
       </section>
@@ -157,14 +156,12 @@ export default function GdprAnalyticsGermanyPage() {
             the user&rsquo;s terminal device, unless §25(2) applies, and
             the Datenschutzkonferenz (DSK) does not extend that
             exemption to audience measurement. Sealmetrics stores
-            nothing on the device and no data that identifies anyone,
-            but its tracker reads device properties via JavaScript,
-            which may count as access under §25(1). Our reading is that
-            no banner is needed for Sealmetrics, but it is not settled
-            in Germany — check with your DPO. German
-            rejection rates against standard cookie banners run
-            60–70% — the highest in Europe — so the exemption matters
-            more here than anywhere else.
+            nothing on the device, but its tracker reads device
+            properties via JavaScript, which may count as access under
+            §25(1). Whether Sealmetrics needs consent in Germany is not
+            settled — check with your DPO. German rejection rates
+            against standard cookie banners run 60–70% — the highest
+            in Europe.
           </>
         }
         bullets={[
@@ -293,11 +290,11 @@ export default function GdprAnalyticsGermanyPage() {
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-12">
             <Link
-              href="/consentless-analytics"
+              href="/cookieless-analytics"
               className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Consentless analytics</h3>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Cookieless analytics</h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 The full legal framework — GDPR + ePrivacy + 6 EU authorities aligned.
               </p>
@@ -317,7 +314,7 @@ export default function GdprAnalyticsGermanyPage() {
               className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Blog</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">GDPR analytics without consent</h3>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">GDPR analytics and consent</h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 The Art. 6 / Art. 5(3) reasoning — equally relevant for §25 TDDDG.
               </p>
@@ -350,8 +347,8 @@ export default function GdprAnalyticsGermanyPage() {
         locale="en"
         titleEn={<>One <em className="italic-accent">DSK review</em>. With your DPO.</>}
         titleEs={<>Una <em className="italic-accent">revisión DSK</em>. Con tu DPO.</>}
-        ledeEn="Book with the founder. Bring your DPO. We walk through the §25 TDDDG criteria live and ship the DPA + TPSR on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Repasamos §25 TDDDG en directo y enviamos DPA + TPSR en la llamada."
+        ledeEn="Book with the founder. Bring your DPO. We walk through the §25 TDDDG criteria live and go through the DPA and Security Overview on the call."
+        ledeEs="Reserva con el founder. Trae a tu DPO. Repasamos §25 TDDDG en directo, y también el DPA y el Security Overview."
       />
     </V5Page>
   );

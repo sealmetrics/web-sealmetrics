@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Regulatory Gap Analysis for Web Analytics — GDPR, ePrivacy, AEPD",
     description:
-      "Map your analytics stack against every requirement it has to meet, find the gaps, and see how a cookieless architecture closes them.",
+      "Map your analytics stack against every requirement it has to meet, find the gaps, and see how a cookieless architecture addresses them.",
     type: "website",
     images: [ogImage("/reg-gap-analysis/")],
     url: "https://sealmetrics.com/reg-gap-analysis/",
@@ -54,42 +54,42 @@ const requirements = [
     title: "Consent for device storage",
     demand: "Any non-essential cookie, localStorage entry or fingerprint needs prior consent before it is set.",
     gap: "GA4 and Adobe set cookies, so a consent banner is mandatory — and roughly a third of EU visitors decline it.",
-    close: "No cookies, no localStorage — nothing is stored on the device. The session identifier is ephemeral and rotates daily, and measurement fits the audience-measurement exemption.",
+    close: "No cookies, no localStorage — nothing is stored on the device. The session identifier is ephemeral and rotates daily. The tracker still reads browser properties, so whether consent is required depends on your authority and on what you measure.",
   },
   {
     reg: "GDPR · Art 6",
     title: "Lawful basis for personal data",
     demand: "Processing an IP address or online identifier needs a valid lawful basis — consent or a defensible legitimate interest.",
     gap: "Cookie-based tools lean on consent that is often withheld, or a legitimate interest that regulators increasingly contest.",
-    close: "Legitimate interest (Art. 6(1)(f)) for a pseudonymised session identifier that rotates daily; no data that identifies anyone is kept.",
+    close: "Legitimate interest (Art. 6(1)(f)) for a session identifier that rotates daily; it is pseudonymised, not anonymous.",
   },
   {
     reg: "GDPR · Art 5(1)(c)",
     title: "Data minimisation",
     demand: "Collect only the data necessary for the purpose — no more.",
     gap: "Client IDs, device graphs and behavioural profiles collect far more than measurement requires.",
-    close: "Aggregate events only — the minimum needed to count what happened, nothing that identifies a person.",
+    close: "Aggregate events only — the minimum needed to count what happened, with no persistent identifier.",
   },
   {
     reg: "GDPR · Chapter V",
     title: "International data transfers (Schrems II)",
     demand: "Personal data may not be transferred to a third country without adequate protection.",
     gap: "GA4 and Adobe are US processors; specific deployments were ruled unlawful by EU regulators over US transfers.",
-    close: "Hosted end-to-end in Dublin, Ireland. No transfer to the US, no reliance on contested transfer mechanisms.",
+    close: "Visitor data hosted and processed in the EU (Dublin, Ireland). No transfer of visitor data to the US.",
   },
   {
     reg: "GDPR · Art 15 & 17",
     title: "Data subject rights (access, erasure)",
     demand: "Individuals can request access to, and erasure of, their personal data.",
     gap: "Per-user analytics data creates a standing obligation to locate, disclose and delete it on request.",
-    close: "No data that identifies anyone is stored, and once the daily identifier rotates not even we can reconstruct it, so there is nothing to match to a request.",
+    close: "No persistent identifier is stored, and once the daily identifier rotates not even we can reconstruct it, so after rotation there is nothing to match to a request.",
   },
   {
     reg: "AEPD · cookie guidance",
     title: "Valid consent UX (Spain)",
     demand: "Rejecting must be as easy as accepting, with no cookie walls and granular, unbundled choices.",
     gap: "Dark-pattern banners that nudge acceptance are a frequent source of AEPD complaints and fines.",
-    close: "With no cookies in scope for measurement, there is no banner to design, and no dark pattern to defend.",
+    close: "Sealmetrics sets no cookies, so it adds no cookie category to your banner. Whether you need a banner at all depends on your other tools and on your authority.",
   },
   {
     reg: "GDPR · Art 28",
@@ -103,17 +103,17 @@ const requirements = [
     title: "Analytics consent exemption",
     demand: "Analytics can run without consent in the UK only if it meets the DUAA 2025 / PECR exemption criteria.",
     gap: "Cookie-based, cross-site or personal-data analytics does not qualify for the exemption.",
-    close: "Cookieless, first-party, nothing that identifies anyone — the profile the exemption was written for. See our PECR self-assessment.",
+    close: "Cookieless, first-party, aggregate, no persistent identifier. Our PECR self-assessment sets out how it reads against the criteria (not a certification).",
   },
 ];
 
 const scoreQuestions = [
   "Does your analytics set any cookie, or store anything on the visitor's device?",
-  "Do you show a consent banner in order to measure traffic?",
+  "Does your analytics reuse identifiers across sites or for advertising?",
   "Does your tool process IP addresses or persistent identifiers?",
   "Is your analytics data processed in the US, or by a US-headquartered company?",
   "Would fulfilling an erasure request for analytics data be difficult?",
-  "Do you lose EU visitors from your reporting when they reject the banner?",
+  "Would your DPO struggle to name every processor that touches your analytics data?",
 ];
 
 const faqs = [
@@ -123,19 +123,19 @@ const faqs = [
   },
   {
     q: "Which regulations should an analytics compliance audit cover?",
-    a: "At minimum: the ePrivacy Directive (Article 5(3), the consent trigger for device storage); the GDPR (lawful basis, data minimisation, international transfers, and data-subject rights); national supervisory-authority guidance where you operate — for Spain, the AEPD's cookie guidance; and, for UK traffic, PECR as amended by the Data (Use and Access) Act 2025. Cookie-based analytics typically has to clear all of these; cookieless, first-party analytics that keeps no data that identifies anyone clears most of them by architecture.",
+    a: "At minimum: the ePrivacy Directive (Article 5(3), the consent trigger for device storage); the GDPR (lawful basis, data minimisation, international transfers, and data-subject rights); national supervisory-authority guidance where you operate — for Spain, the AEPD's cookie guidance; and, for UK traffic, PECR as amended by the Data (Use and Access) Act 2025. Cookie-based analytics typically has to clear all of these; cookieless, first-party analytics with no persistent identifier has fewer of them to clear, though whether it needs consent still depends on the authority and on what it measures.",
   },
   {
     q: "Does GA4 pass a GDPR and ePrivacy gap analysis?",
     a: "Not without a consent banner. GA4 sets cookies (triggering ePrivacy Article 5(3)) and processes personal data such as IP-derived location and a client ID (engaging GDPR), and Google is a US company, which raised Schrems II transfer questions that led several EU regulators to rule specific GA deployments unlawful in 2022. Google has since added EU data options and Consent Mode, but the architecture remains cookie-based and consent-dependent — so in an EU gap analysis it shows open gaps on device storage, lawful basis, and transfers.",
   },
   {
-    q: "How does Sealmetrics close the common analytics compliance gaps?",
-    a: "By architecture rather than configuration. Sealmetrics is cookieless and stores nothing on the device (closing the ePrivacy gap), keeps no data that identifies anyone and reports only aggregate events (closing the lawful-basis, minimisation and data-subject-rights gaps), and is hosted end-to-end in Dublin, Ireland (closing the international-transfer gap). A DPA is included, and attribution is last-click on traffic without consent gaps. Note Sealmetrics does not claim ISO 27001 or SOC 2 certification — the compliance case rests on how it is built: designed for GDPR (self-assessed), ePrivacy, analytics data hosted only in the EU.",
+    q: "How does Sealmetrics address the common analytics compliance gaps?",
+    a: "Through how it is built. Sealmetrics is cookieless and stores nothing on the device, keeps no stored persistent identifier (the device hash is re-keyed daily on our servers with a key that is then destroyed; pseudonymised, not anonymous), reports only aggregate events, and hosts and processes visitor data in the EU (Dublin, Ireland). A DPA is included, and attribution is last-click. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics. Sealmetrics does not claim ISO 27001 or SOC 2 certification, and its GDPR position is a self-assessment, not a certification.",
   },
   {
     q: "Can analytics run without a consent banner after a gap analysis?",
-    a: "Yes, when the analysis confirms two things: nothing is stored on the visitor's device and what is read serves only the site's own audience statistics, with no persistent identifier (fitting the audience-measurement exemption from ePrivacy Article 5(3)), and nothing that identifies anyone is kept, with any pseudonymised identifier covered by a lawful basis such as legitimate interest. Regulators have converged on this reading — France's CNIL maintains an analytics exemption, and the UK's DUAA 2025 introduced one under PECR. A tool that meets both conditions can measure lawfully with no banner and, as a result, without the EU data loss a banner causes.",
+    a: "Sometimes, and it depends on the authority. Several regulators exempt audience measurement under conditions: nothing stored on the visitor's device, what is read serves only the site's own audience statistics, no persistent identifier, aggregate output, and a lawful basis such as legitimate interest for any pseudonymised identifier. France's CNIL maintains such an exemption and the UK's DUAA 2025 introduced one under PECR, while Germany's DSK does not extend it to audience measurement. A gap analysis shows whether a tool meets those conditions; whether your deployment can drop the banner is for your DPO to conclude.",
   },
 ];
 
@@ -164,7 +164,7 @@ export default function RegGapAnalysisPage() {
               &ldquo;GDPR-compliant&rdquo; is a claim, not an audit. A gap analysis maps your analytics stack
               against every requirement it actually has to meet — ePrivacy, GDPR, the Spanish AEPD, UK PECR —
               and shows exactly where it falls short. Below is the framework, requirement by requirement, and
-              how a cookieless architecture closes each gap.
+              how a cookieless architecture addresses each gap.
             </p>
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
@@ -193,13 +193,13 @@ export default function RegGapAnalysisPage() {
             A regulatory gap analysis maps analytics against <strong>ePrivacy</strong>,{" "}
             <strong>GDPR</strong>, <strong>AEPD</strong> and <strong>UK PECR</strong> to find where it
             falls short. Cookie-based tools open gaps on device storage, lawful basis, transfers and
-            data-subject rights. A <strong>cookieless, EU-hosted architecture that keeps nothing that identifies anyone</strong> architecture closes
-            them by design.
+            data-subject rights. A <strong>cookieless architecture with no persistent identifier and visitor data hosted in the EU</strong>{" "}
+            narrows them, and your DPO judges what remains.
           </>
         }
         bullets={[
           <>The recurring gaps: cookies (ePrivacy), personal data (GDPR), US transfers (Schrems II), banner UX (AEPD).</>,
-          <>Cookieless + nothing that identifies anyone + EU hosting in Dublin clears most requirements structurally.</>,
+          <>Cookieless + no persistent identifier + visitor data hosted in Dublin narrows most of them; whether consent is still required depends on your authority.</>,
           <>Read the legal reasoning in our <Link href="/blog/gdpr-eprivacy-analytics-legal-assessment" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">GDPR &amp; ePrivacy legal assessment</Link>.</>,
         ]}
       />
@@ -222,9 +222,9 @@ export default function RegGapAnalysisPage() {
             </h2>
             <p className="mt-6 text-[17px] leading-[1.6] text-muted-light">
               For each requirement: what the law demands, where a typical GA4 or Adobe stack opens a gap,
-              and the architectural change that closes it. This is the compliance layer behind{" "}
+              and how Sealmetrics addresses it. This is the compliance layer behind{" "}
               <Link href="/glossary/gdpr-analytics-compliance" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
-                GDPR-compliant analytics
+                GDPR compliance in analytics
               </Link>
               .
             </p>
@@ -246,7 +246,7 @@ export default function RegGapAnalysisPage() {
                   </div>
                   <div className="flex gap-3 text-[14px] leading-[1.5]">
                     <span className="font-mono text-[10px] uppercase tracking-[0.1em] font-semibold text-brand pt-0.5 w-[52px] shrink-0">
-                      Closed
+                      Sealmetrics
                     </span>
                     <span className="text-ink font-medium">{r.close}</span>
                   </div>
@@ -278,8 +278,8 @@ export default function RegGapAnalysisPage() {
                 <br />
                 <strong className="text-ink">1–2 gaps</strong> — configuration risk; worth a formal review.{" "}
                 <br />
-                <strong className="text-ink">3+ gaps</strong> — you are relying on consent and losing EU data
-                to it. A cookieless architecture closes the set at once.
+                <strong className="text-ink">3+ gaps</strong> — your analytics depends on cookies and on
+                processors you do not fully control. Review it with your DPO before the next audit.
               </p>
             </div>
             <div className="mt-8">
@@ -321,16 +321,16 @@ export default function RegGapAnalysisPage() {
               <Link href="/blog/cnil-self-assessment-published" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 CNIL self-assessment
               </Link>{" "}
-              showing how the architecture meets France&apos;s technical criteria, the{" "}
+              setting out how the architecture reads against France&apos;s technical criteria (not a certification), the{" "}
               <Link href="/security" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 security &amp; compliance
               </Link>{" "}
-              posture (EU hosting in Dublin, Schrems II, the TPSR package), the DPA included as standard, and
+              posture (EU hosting in Dublin, Schrems II, the published Security Overview), the DPA included as standard, and
               the underlying{" "}
               <Link href="/cookieless-analytics" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 cookieless architecture
               </Link>{" "}
-              that makes the gaps close by design rather than by configuration.
+              behind it.
             </p>
           </div>
         </div>
@@ -344,7 +344,7 @@ export default function RegGapAnalysisPage() {
             The <em>questions</em> a compliance review raises.
           </>
         }
-        ledeEn="Honest answers about analytics gap analysis, which regulations to cover, and what it takes to measure lawfully without a consent banner."
+        ledeEn="Honest answers about analytics gap analysis, which regulations to cover, and when analytics may run without a consent banner."
       />
 
       <FinalCtaSharedV3
@@ -365,8 +365,8 @@ export default function RegGapAnalysisPage() {
             </em>
           </>
         }
-        ledeEn="Run Sealmetrics alongside your current analytics for 30 days. See the gaps close and the EU data you were losing come back. If the gap isn't real, you owe us nothing."
-        ledeEs="Corre Sealmetrics junto a tu analítica actual durante 30 días. Verás cerrarse las brechas y volver el dato UE que perdías. Si la brecha no es real, no nos debes nada."
+        ledeEn="Run Sealmetrics alongside your current analytics for 30 days. Compare the two side by side and see what each one records. If the gap isn't real, you owe us nothing."
+        ledeEs="Corre Sealmetrics junto a tu analítica actual durante 30 días. Compáralas en paralelo y mira qué registra cada una. Si la brecha no es real, no nos debes nada."
         primaryTextEn="Get a free audit →"
         primaryTextEs="Consigue una auditoría gratis →"
       />

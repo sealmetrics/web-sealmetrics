@@ -31,8 +31,8 @@ export const ROAS_STEPS_EN = [
     text: "Add UTMs to every paid link: an account-level tracking template with ValueTrack parameters in Google Ads, and utm_source, utm_medium, utm_campaign and utm_content for the creative in Meta. Load a live ad URL and check the parameters survive every redirect to the landing page.",
   },
   {
-    name: "Record revenue without waiting for consent",
-    text: "Send each purchase with its value to a measurement layer that does not wait for the cookie banner, so consenting and non-consenting visitors are counted on the same base. The campaign comes from the UTMs of the landing page, not from a cookie.",
+    name: "Record revenue without cookies",
+    text: "Send each purchase with its value to a measurement layer that does not rely on cookies, so the campaign comes from the UTMs of the landing page rather than from a cookie. Attribution with revenue is a purpose of its own: whether it needs consent depends on your authority and on what you measure.",
   },
   {
     name: "Reconcile revenue with your orders first",
@@ -62,8 +62,8 @@ export const ROAS_STEPS_ES = [
     text: "Añade UTM a todos los enlaces de pago: una plantilla de seguimiento a nivel de cuenta con parámetros ValueTrack en Google Ads, y utm_source, utm_medium, utm_campaign y utm_content para la creatividad en Meta. Abre la URL de un anuncio real y comprueba que los parámetros sobreviven a cada redirección hasta la página de llegada.",
   },
   {
-    name: "Registra los ingresos sin esperar al consentimiento",
-    text: "Envía cada compra con su importe a una capa de medición que no espere al banner de cookies, para que quienes aceptan y quienes no se cuenten sobre la misma base. La campaña sale de las UTM de la página de llegada, no de una cookie.",
+    name: "Registra los ingresos sin cookies",
+    text: "Envía cada compra con su importe a una capa de medición que no dependa de cookies, para que la campaña salga de las UTM de la página de llegada y no de una cookie. La atribución con importe es una finalidad propia: si necesita consentimiento depende de tu autoridad y de lo que midas.",
   },
   {
     name: "Concilia primero los ingresos con tus pedidos",
@@ -87,7 +87,7 @@ export const ROAS_FAQ_EN = [
   {
     question: "How do you measure ROAS after cookie consent?",
     answer:
-      "Calculate it twice with the same spend: once with the revenue each ad platform reports, and once with revenue measured independently of the banner, and reconciled with your real orders. Use the platform figure to bid inside that platform and the measured figure to allocate budget between channels.",
+      "Calculate it twice with the same spend: once with the revenue each ad platform reports, and once with revenue measured without cookies and reconciled with your real orders. Use the platform figure to bid inside that platform and the measured figure to allocate budget between channels.",
   },
   {
     question: "Why is my Google Ads ROAS higher than in GA4?",
@@ -120,7 +120,7 @@ export const ROAS_FAQ_ES = [
   {
     question: "¿Cómo se mide el ROAS después del consentimiento de cookies?",
     answer:
-      "Calculándolo dos veces con la misma inversión: una con los ingresos que reporta cada plataforma publicitaria y otra con ingresos medidos sin depender del banner, y conciliados con tus pedidos reales. Usa la cifra de la plataforma para pujar dentro de ella y la cifra medida para repartir presupuesto entre canales.",
+      "Calculándolo dos veces con la misma inversión: una con los ingresos que reporta cada plataforma publicitaria y otra con ingresos medidos sin cookies y conciliados con tus pedidos reales. Usa la cifra de la plataforma para pujar dentro de ella y la cifra medida para repartir presupuesto entre canales.",
   },
   {
     question: "¿Por qué el ROAS de Google Ads es más alto que el de GA4?",
