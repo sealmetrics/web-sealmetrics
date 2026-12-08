@@ -188,7 +188,7 @@ export default function SealmetricsVsPlausiblePage() {
               <li>Proprietary (closed-source), cloud-hosted only</li>
               <li>No IP-derived identifiers anywhere in the pipeline</li>
               <li>Country from browser timezone, not IP</li>
-              <li>Analytics data hosted and processed only in the EU (Dublin, Ireland)</li>
+              <li>Analytics data hosted and processed only in the EU</li>
               <li>Attribution, funnels and revenue as first-class features</li>
               <li>Built-in AI layer (LENS) and an MCP server for AI assistants</li>
             </ul>
@@ -401,7 +401,7 @@ export default function SealmetricsVsPlausiblePage() {
             <p><strong>B2B SaaS with long sales cycles</strong> — 24 months of aggregated history, with micro-conversions and custom properties measured without identifying a person.</p>
             <p><strong>Agencies and multi-brand groups</strong> — unlimited sites and users, organizations with per-site scoping and audit logs. Note the trade-off: Plausible offers shared links and embedded dashboards from its Growth plan as a finished feature. Sealmetrics exposes shared-dashboard endpoints in the API but ships no UI for them, so client-facing reporting in practice means Data Studio, the API, or giving the client a login.</p>
             <p><strong>Teams that want AI over their analytics</strong> — LENS for natural-language questions and reports, the MCP server so your existing AI assistant reads live data, and EU-hosted inference if sending prompts to a US provider is not acceptable.</p>
-            <p><strong>Enterprises with a strict DPO</strong> — a legal basis that never touches an IP-derived identifier, published self-assessments against five regulators, analytics data hosted and processed only in the EU (Dublin), IP allowlists and audit logs.</p>
+            <p><strong>Enterprises with a strict DPO</strong> — a legal basis that never touches an IP-derived identifier, published self-assessments against five regulators, analytics data hosted and processed only in the EU, IP allowlists and audit logs.</p>
             <h2 className={h2}>Migration Guide</h2>
             <h3 className={h3}>From Google Analytics to Either Tool</h3>
             <p><strong>Parallel tracking period</strong>: 30 days recommended.</p>

@@ -99,7 +99,7 @@ const FAQ = [
   },
   {
     "question": "Can I self-host Sealmetrics?",
-    "answer": "No. Sealmetrics is cloud-only, with analytics data hosted and processed only in the EU (Dublin)."
+    "answer": "No. Sealmetrics is cloud-only, with analytics data hosted and processed only in the EU."
   },
   {
     "question": "How does Sealmetrics handle GDPR data subject rights?",

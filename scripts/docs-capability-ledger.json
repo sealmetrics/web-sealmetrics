@@ -160,7 +160,7 @@
     {
       "id": "self-hosting",
       "label": "Self-hosting",
-      "why": "Cloud-only, Dublin. docs/security-privacy/data-location.mdx.",
+      "why": "Cloud-only, EU. docs/security-privacy/data-location.mdx.",
       "patterns": [
         "self[ -]host"
       ],
@@ -247,8 +247,8 @@
     },
     {
       "id": "data-centre-not-dublin",
-      "label": "Analytics data hosted outside Dublin (Frankfurt / Germany)",
-      "why": "Customer analytics data lives in Dublin, Ireland only (CLAUDE.md). Seal AI Private prompts go to Scaleway in Paris — that is the single deliberate exception and is named Paris, never Frankfurt.",
+      "label": "Analytics data hosted outside the EU (Frankfurt / Germany)",
+      "why": "Customer analytics data lives in EU only (CLAUDE.md). Seal AI Private prompts go to Scaleway in Paris — that is the single deliberate exception and is named Paris, never Frankfurt.",
       "patterns": [
         "\\bFrankfurt\\b",
         "hosted in Germany",

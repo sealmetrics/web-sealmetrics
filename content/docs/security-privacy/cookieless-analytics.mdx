@@ -90,7 +90,7 @@ For a full legal analysis, see [GDPR and Cookieless Analytics](/docs/compliance/
 | **Personal data** | Yes (client ID, IP) | Only a pseudonymised session identifier that rotates daily and becomes unrecoverable |
 | **Cross-session tracking** | Yes | No |
 | **User-level profiles** | Yes | No |
-| **Data hosting** | Often US-based | Analytics data hosted and processed only in the EU (Dublin) |
+| **Data hosting** | Often US-based | Analytics data hosted and processed only in the EU |
 | **Script size** | ~69–437 KB (uncompressed, Piwik PRO to GA4, measured 3 Dec 2026) | 2.2 KB (uncompressed, measured 3 Dec 2026) |
 
 The trade-off is clear: cookie-based tools offer user-level metrics (unique visitors, session duration, cohort analysis) but lose a large share of their data to consent rejection. Sealmetrics reports aggregate behaviour rather than individual journeys.
@@ -152,7 +152,7 @@ Server-side events, such as Shopify order webhooks, arrive without a session ide
 3. **Processing** — each hit is processed on its own. Hits are not joined to a person, and are not linked across sessions.
 4. **Aggregation and reporting** — dashboards report statistical patterns. The per-hit log, which holds the daily pseudonym, is purged after 1 day; hourly aggregates are kept 90 days; daily aggregates and conversion and microconversion events (one row per event, with no session identifier) 24 months. Retention is fixed for every plan and enforced by database TTLs — see [Data Location & Retention](/docs/security-privacy/data-location/).
 
-All processing and storage of customer analytics data happens in **Dublin, Ireland**.
+All processing and storage of customer analytics data happens in **the EU**.
 
 ### Practical effects of having no persistent identifiers
 

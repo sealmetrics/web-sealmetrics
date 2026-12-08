@@ -76,7 +76,7 @@ const faqs = [
   },
   {
     q: "¿Escala para tráfico enterprise?",
-    a: "Sí. El píxel maneja miles de millones de eventos al mes en un servicio Go horizontalmente escalable respaldado por ClickHouse. Entre los clientes hay grupos hoteleros europeos y otras marcas enterprise multipropiedad. Hosted en la UE (Dublín) por defecto.",
+    a: "Sí. El píxel maneja miles de millones de eventos al mes en un servicio Go horizontalmente escalable respaldado por ClickHouse. Entre los clientes hay grupos hoteleros europeos y otras marcas enterprise multipropiedad. Hosted en la UE por defecto.",
   },
 ];
 
@@ -119,7 +119,7 @@ const pillars = [
   {
     eyebrow: "Cumplimiento",
     title: "Diseñada para el RGPD",
-    body: "Sin cookies. Sin localStorage. Sin identificador persistente. Seudonimizado, no anónimo. Datos de visitantes alojados y procesados en la UE (Dublín). Diseñado para cumplir el RGPD (autoevaluación, no certificación).",
+    body: "Sin cookies. Sin localStorage. Sin identificador persistente. Seudonimizado, no anónimo. Datos de visitantes alojados y procesados en la UE. Diseñado para cumplir el RGPD (autoevaluación, no certificación).",
     metric: "0 cookies",
     metricLabel: "nada guardado en el dispositivo",
   },
@@ -135,7 +135,7 @@ const comparisonRows: Array<{ feature: string; legacy: string; modern: string }>
   { feature: "Detalle de conversion items", legacy: "Agregado", modern: "1 fila por ítem, denormalizado" },
   { feature: "Propiedades custom", legacy: "Claves limitadas, sampleadas", modern: "Map(String, String), sin sampling" },
   { feature: "Acceso MCP / agente IA", legacy: "No", modern: "Sí — 40+ tools" },
-  { feature: "Residencia de datos", legacy: "Mayoritariamente US", modern: "UE (Dublín)" },
+  { feature: "Residencia de datos", legacy: "Mayoritariamente US", modern: "UE" },
   { feature: "Modelo de pricing", legacy: "Gratis (tú eres el producto)", modern: "Transparente, con tope" },
 ];
 

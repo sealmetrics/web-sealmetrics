@@ -77,7 +77,7 @@ export const educationEn: ProblemLandingContent = {
     "Universities, business schools and EdTech platforms need to know which channels bring programme enquiries and applications, and the people reading course pages include teenagers. A tool that sets cookies and identifiers applies them to every one of those visitors, and a consent banner removes part of the traffic anyway. Sealmetrics measures enquiries and applications by channel in aggregate, without cookies or stored identifiers, and documents what it stores so your counsel can assess it.",
   heroPrimary: { label: "See the deployment path", href: "#method" },
   heroSecondary: { label: "Read the DPA", href: "/dpa/" },
-  heroMicro: "Aggregate counts · no cookies · no age, name or email collected · EU-hosted in Dublin · not legal advice",
+  heroMicro: "Aggregate counts · no cookies · no age, name or email collected · EU-hosted · not legal advice",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -93,7 +93,7 @@ export const educationEn: ProblemLandingContent = {
       ["Cookie or device storage", "None"],
       ["Age, name or email", "Not collected"],
       ["Cross-session identifier", "None"],
-      ["Processing", "Dublin, Ireland"],
+      ["Processing", "EU"],
     ],
     foot: "Enquiries and applications as aggregate conversions · event rows purged after 1 day",
   },
@@ -110,7 +110,7 @@ export const educationEn: ProblemLandingContent = {
       are judged on part of the traffic. Sealmetrics sets no cookies, stores no IP
       addresses, user IDs or cross-session identifiers, collects no age, name or
       email, and keeps page views and conversions as aggregate counts processed in
-      Dublin. Whether rules on children&apos;s data apply to your site, and whether
+      EU. Whether rules on children&apos;s data apply to your site, and whether
       your deployment needs consent, is for your counsel to decide, and what you
       send in URLs and properties is part of that assessment.
     </p>
@@ -126,7 +126,7 @@ export const educationEn: ProblemLandingContent = {
       ["An identifier linking visits", "A client ID that recognises the visitor on the next visit", "No cross-session identifier; the session marker expires after 2 hours of inactivity", "What we track · DPA Annex 1"],
       ["Age, name or contact details", "Available to the tool when forms or user IDs are wired into it", "Not collected; conversions carry only the generic properties you choose to send", "DPA Annex 1 · clause 5"],
       ["The enquiry or application", "An event tied to the visitor's identifier", "An aggregate conversion credited to the last click of its session", "Conversion tracking"],
-      ["Where it is processed", "Often a US provider, relying on a transfer framework", "Dublin, Ireland; no non-EU sub-processor receives visitor data", "DPA clause 7 · Annex 3"],
+      ["Where it is processed", "Often a US provider, relying on a transfer framework", "EU; no non-EU sub-processor receives visitor data", "DPA clause 7 · Annex 3"],
     ],
     note: (
       <>
@@ -243,7 +243,7 @@ export const educationEn: ProblemLandingContent = {
     { question: "How do we measure enquiries and applications?", answer: "Send each completed programme enquiry, open-day registration or application as a conversion with generic properties such as programme or campus. Each one is credited to the last click of its session. If the application continues on an external admissions or payment portal, register that domain as a passthrough referrer through the API so the original channel is kept." },
     { question: "Should Sealmetrics run on student portals or learning platforms?", answer: "Only after your DPO has reviewed that deployment. Logged-in areas are where URLs and events are most likely to carry student information, and Sealmetrics does not analyse individual users in any case. The acquisition questions sit on public programme pages and admissions flows." },
     { question: "What should never be sent in properties or URLs?", answer: "Names, emails, phone numbers, dates of birth, student or applicant numbers, and anything else that identifies a person. The DPA makes keeping direct personal data out of properties, URL parameters and campaign names the controller's obligation, and properties can be read back by anyone with access to the site's reports." },
-    { question: "Where is the data processed, and what documentation is available?", answer: "Visitor data is stored and processed in Dublin, Ireland; the only non-EU sub-processor sends service emails to account users and receives no visitor data. The Article 28 DPA covers the data inventory, retention, security measures and sub-processors. DPA and Security Overview published; further documentation on request. Sealmetrics assists with impact assessments under clause 4.6 of the DPA." },
+    { question: "Where is the data processed, and what documentation is available?", answer: "Visitor data is hosted and processed in the EU; the only non-EU sub-processor sends service emails to account users and receives no visitor data. The Article 28 DPA covers the data inventory, retention, security measures and sub-processors. DPA and Security Overview published; further documentation on request. Sealmetrics assists with impact assessments under clause 4.6 of the DPA." },
     { question: "How long should we run it next to our current analytics?", answer: "At least one recruitment campaign or open-day period, with your current tools still running. Compare measured enquiries and applications with the totals in your CRM or admissions system by period and channel before moving budget." },
   ],
 
@@ -269,7 +269,7 @@ export const educationEs: ProblemLandingContent = {
     "Universidades, escuelas de negocio y plataformas EdTech necesitan saber qué canales traen peticiones de información y solicitudes de admisión, y entre quienes leen las páginas de los programas hay adolescentes. Una herramienta que instala cookies e identificadores los aplica a cada uno de esos visitantes, y el banner de consentimiento se lleva además parte del tráfico. Sealmetrics mide peticiones y solicitudes por canal en agregado, sin cookies ni identificadores guardados, y documenta qué guarda para que tu asesoría jurídica lo evalúe.",
   heroPrimary: { label: "Ver el recorrido de implantación", href: "#method" },
   heroSecondary: { label: "Leer el DPA", href: "/es/dpa/" },
-  heroMicro: "Recuentos agregados · sin cookies · sin edad, nombre ni email · alojado en Dublín · no es asesoramiento jurídico",
+  heroMicro: "Recuentos agregados · sin cookies · sin edad, nombre ni email · alojado en la UE · no es asesoramiento jurídico",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -285,7 +285,7 @@ export const educationEs: ProblemLandingContent = {
       ["Cookie o almacenamiento en el dispositivo", "Ninguno"],
       ["Edad, nombre o email", "No se recogen"],
       ["Identificador entre sesiones", "Ninguno"],
-      ["Tratamiento", "Dublín, Irlanda"],
+      ["Tratamiento", "UE"],
     ],
     foot: "Peticiones y solicitudes como conversiones agregadas · filas de evento purgadas al día",
   },
@@ -303,7 +303,7 @@ export const educationEs: ProblemLandingContent = {
       juzgan con una parte del tráfico. Sealmetrics no instala cookies, no guarda
       direcciones IP, identificadores de usuario ni identificadores entre
       sesiones, no recoge edad, nombre ni email, y conserva páginas vistas y
-      conversiones como recuentos agregados tratados en Dublín. Si las normas sobre
+      conversiones como recuentos agregados tratados en la UE. Si las normas sobre
       datos de menores se aplican a tu web, y si tu implantación necesita
       consentimiento, lo decide tu asesoría jurídica, y lo que envías en URLs y
       propiedades forma parte de esa evaluación.
@@ -320,7 +320,7 @@ export const educationEs: ProblemLandingContent = {
       ["Un identificador que une visitas", "Un identificador de cliente que reconoce al visitante en la siguiente visita", "Ningún identificador entre sesiones; el marcador de sesión caduca tras 2 horas de inactividad", "What we track · Anexo 1 del DPA"],
       ["Edad, nombre o datos de contacto", "Al alcance de la herramienta cuando se le conectan formularios o identificadores de usuario", "No se recogen; las conversiones llevan solo las propiedades genéricas que decidas enviar", "Anexo 1 y cláusula 5 del DPA"],
       ["La petición o la solicitud", "Un evento ligado al identificador del visitante", "Una conversión agregada atribuida al último clic de su sesión", "Seguimiento de conversiones"],
-      ["Dónde se trata", "A menudo en un proveedor de EE. UU., apoyado en un marco de transferencias", "Dublín, Irlanda; los datos de analítica se alojan y procesan solo en la UE", "Cláusula 7 y Anexo 3 del DPA"],
+      ["Dónde se trata", "A menudo en un proveedor de EE. UU., apoyado en un marco de transferencias", "UE; los datos de analítica se alojan y procesan solo en la UE", "Cláusula 7 y Anexo 3 del DPA"],
     ],
     note: (
       <>
@@ -438,7 +438,7 @@ export const educationEs: ProblemLandingContent = {
     { question: "¿Cómo medimos peticiones de información y solicitudes?", answer: "Envía cada petición de información, inscripción a una jornada de puertas abiertas o solicitud completada como una conversión con propiedades genéricas como el programa o el campus. Cada una se atribuye al último clic de su sesión. Si la solicitud continúa en un portal externo de admisiones o de pago, registra ese dominio por API como passthrough referrer para conservar el canal de origen." },
     { question: "¿Debe funcionar Sealmetrics en portales de alumnos o plataformas de aprendizaje?", answer: "Solo después de que tu DPO haya revisado esa implantación. Las áreas con login son donde es más probable que las URLs y los eventos lleven información de alumnos, y Sealmetrics tampoco analiza usuarios individuales. Las preguntas de captación están en las páginas públicas de programas y en los flujos de admisión." },
     { question: "¿Qué no debe enviarse nunca en propiedades o URLs?", answer: "Nombres, emails, teléfonos, fechas de nacimiento, números de alumno o de solicitante y cualquier otra cosa que identifique a una persona. El DPA fija como obligación del responsable mantener los datos personales directos fuera de las propiedades, los parámetros de URL y los nombres de campaña, y cualquiera con acceso a los informes de la web puede leer las propiedades." },
-    { question: "¿Dónde se tratan los datos y qué documentación hay?", answer: "El dato de visitante se almacena y trata en Dublín, Irlanda; el único subencargado fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante. El contrato de encargo del artículo 28 recoge el inventario de datos, la conservación, las medidas de seguridad y los subencargados. DPA y Security Overview publicados; más documentación a petición. Sealmetrics asiste con las evaluaciones de impacto según la cláusula 4.6 del DPA." },
+    { question: "¿Dónde se tratan los datos y qué documentación hay?", answer: "El dato de visitante se aloja y trata en la UE; el único subencargado fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante. El contrato de encargo del artículo 28 recoge el inventario de datos, la conservación, las medidas de seguridad y los subencargados. DPA y Security Overview publicados; más documentación a petición. Sealmetrics asiste con las evaluaciones de impacto según la cláusula 4.6 del DPA." },
     { question: "¿Cuánto tiempo conviene medir junto a nuestra analítica actual?", answer: "Al menos una campaña de captación o un periodo de jornadas de puertas abiertas, con tus herramientas actuales funcionando. Compara las peticiones y solicitudes medidas con los totales de tu CRM o de tu sistema de admisiones por periodo y canal antes de mover presupuesto." },
   ],
 

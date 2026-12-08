@@ -75,7 +75,7 @@ const requirements = [
     title: "Transferencias internacionales (Schrems II)",
     demand: "El dato personal no puede transferirse a un tercer país sin protección adecuada.",
     gap: "GA4 y Adobe son encargados de EE. UU.; autoridades UE declararon ilícitos despliegues concretos por las transferencias a EE. UU.",
-    close: "Datos de visitantes alojados y procesados en la UE (Dublín, Irlanda). Sin transferencia de datos de visitantes a EE. UU.",
+    close: "Datos de visitantes alojados y procesados en la UE. Sin transferencia de datos de visitantes a EE. UU.",
   },
   {
     reg: "RGPD · Art. 15 y 17",
@@ -131,7 +131,7 @@ const faqs = [
   },
   {
     q: "¿Cómo aborda Sealmetrics las brechas de cumplimiento habituales de la analítica?",
-    a: "Por cómo está construido. Sealmetrics es cookieless y no almacena nada en el dispositivo, no guarda ningún identificador persistente (el hash del dispositivo se vuelve a cifrar cada día en nuestros servidores con una clave que después se destruye; es un dato seudonimizado, no anónimo), informa solo con eventos agregados y aloja y procesa los datos de visitantes en la UE (Dublín, Irlanda). Se incluye un DPA, y la atribución es a último clic. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics. Sealmetrics no reclama certificación ISO 27001 ni SOC 2, y su posición sobre el RGPD es una autoevaluación, no una certificación.",
+    a: "Por cómo está construido. Sealmetrics es cookieless y no almacena nada en el dispositivo, no guarda ningún identificador persistente (el hash del dispositivo se vuelve a cifrar cada día en nuestros servidores con una clave que después se destruye; es un dato seudonimizado, no anónimo), informa solo con eventos agregados y aloja y procesa los datos de visitantes en la UE. Se incluye un DPA, y la atribución es a último clic. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics. Sealmetrics no reclama certificación ISO 27001 ni SOC 2, y su posición sobre el RGPD es una autoevaluación, no una certificación.",
   },
   {
     q: "¿Puede la analítica funcionar sin banner tras un análisis de brechas?",
@@ -200,7 +200,7 @@ export default function RegGapAnalysisEsPage() {
         }
         bullets={[
           <>Las brechas recurrentes: cookies (ePrivacy), dato personal (RGPD), transferencias a EE. UU. (Schrems II), UX de banner (AEPD).</>,
-          <>Cookieless + sin identificador persistente + datos de visitantes alojados en Dublín reduce la mayoría; si aún hace falta consentimiento depende de tu autoridad.</>,
+          <>Cookieless + sin identificador persistente + datos de visitantes alojados en la UE reduce la mayoría; si aún hace falta consentimiento depende de tu autoridad.</>,
           <>Lee el razonamiento legal en nuestro <Link href="/es/blog/gdpr-eprivacy-analytics-legal-assessment" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">análisis legal de RGPD y ePrivacy</Link>.</>,
         ]}
       />
@@ -322,7 +322,7 @@ export default function RegGapAnalysisEsPage() {
               <Link href="/es/security" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 seguridad y cumplimiento
               </Link>{" "}
-              (alojamiento UE en Dublín, Schrems II, el Security Overview publicado), el razonamiento en el{" "}
+              (alojamiento en la UE, Schrems II, el Security Overview publicado), el razonamiento en el{" "}
               <Link href="/es/blog/gdpr-analytics-without-consent" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 análisis de cuándo hace falta banner
               </Link>

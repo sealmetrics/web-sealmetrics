@@ -75,7 +75,7 @@ const requirements = [
     title: "International data transfers (Schrems II)",
     demand: "Personal data may not be transferred to a third country without adequate protection.",
     gap: "GA4 and Adobe are US processors; specific deployments were ruled unlawful by EU regulators over US transfers.",
-    close: "Visitor data hosted and processed in the EU (Dublin, Ireland). No transfer of visitor data to the US.",
+    close: "Visitor data hosted and processed in the EU. No transfer of visitor data to the US.",
   },
   {
     reg: "GDPR · Art 15 & 17",
@@ -131,7 +131,7 @@ const faqs = [
   },
   {
     q: "How does Sealmetrics address the common analytics compliance gaps?",
-    a: "Through how it is built. Sealmetrics is cookieless and stores nothing on the device, keeps no stored persistent identifier (the device hash is re-keyed daily on our servers with a key that is then destroyed; pseudonymised, not anonymous), reports only aggregate events, and hosts and processes visitor data in the EU (Dublin, Ireland). A DPA is included, and attribution is last-click. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics. Sealmetrics does not claim ISO 27001 or SOC 2 certification, and its GDPR position is a self-assessment, not a certification.",
+    a: "Through how it is built. Sealmetrics is cookieless and stores nothing on the device, keeps no stored persistent identifier (the device hash is re-keyed daily on our servers with a key that is then destroyed; pseudonymised, not anonymous), reports only aggregate events, and hosts and processes visitor data in the EU. A DPA is included, and attribution is last-click. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics. Sealmetrics does not claim ISO 27001 or SOC 2 certification, and its GDPR position is a self-assessment, not a certification.",
   },
   {
     q: "Can analytics run without a consent banner after a gap analysis?",
@@ -199,7 +199,7 @@ export default function RegGapAnalysisPage() {
         }
         bullets={[
           <>The recurring gaps: cookies (ePrivacy), personal data (GDPR), US transfers (Schrems II), banner UX (AEPD).</>,
-          <>Cookieless + no persistent identifier + visitor data hosted in Dublin narrows most of them; whether consent is still required depends on your authority.</>,
+          <>Cookieless + no persistent identifier + visitor data hosted in the EU narrows most of them; whether consent is still required depends on your authority.</>,
           <>Read the legal reasoning in our <Link href="/blog/gdpr-eprivacy-analytics-legal-assessment" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">GDPR &amp; ePrivacy legal assessment</Link>.</>,
         ]}
       />
@@ -325,7 +325,7 @@ export default function RegGapAnalysisPage() {
               <Link href="/security" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 security &amp; compliance
               </Link>{" "}
-              posture (EU hosting in Dublin, Schrems II, the published Security Overview), the DPA included as standard, and
+              posture (EU hosting in the EU, Schrems II, the published Security Overview), the DPA included as standard, and
               the underlying{" "}
               <Link href="/cookieless-analytics" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 cookieless architecture

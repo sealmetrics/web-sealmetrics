@@ -92,7 +92,7 @@ export default function Page() {
             <p>
               Elige Piwik PRO si necesitas análisis por visitante, su suite de activación o
               flexibilidad de despliegue. Evalúa Sealmetrics si priorizas medición agregada
-              alojada en Dublín y atribución last-click de campañas e ingresos sin mantener
+              alojada en la UE y atribución last-click de campañas e ingresos sin mantener
               un modo de identificadores. La finalidad, la implementación y la jurisdicción
               determinan la base legal; elegir un proveedor no garantiza por sí solo el
               cumplimiento del RGPD.

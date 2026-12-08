@@ -76,7 +76,7 @@ export const mcpPromptsEn: PromptLibraryContent = {
     "Copy a prompt into Claude, ChatGPT or any assistant connected to the Sealmetrics MCP server and get the answer from your own cookieless analytics. Each prompt is grouped by the problem it solves, lists the tools it calls and says what it cannot answer.",
   heroPrimary: { label: "Browse the prompts", href: "#problem-a" },
   heroSecondary: { label: "Read the MCP reference", href: "/docs/mcp/" },
-  heroMicro: "Remote MCP endpoint · read-only analytics tools · every plan, Agentic included · data hosted in Dublin",
+  heroMicro: "Remote MCP endpoint · read-only analytics tools · every plan, Agentic included · data hosted in the EU",
   module: {
     title: "Prompt library · by problem",
     status: "12 prompts",
@@ -397,7 +397,7 @@ export const mcpPromptsEs: PromptLibraryContent = {
     "Copia un prompt en Claude, ChatGPT o cualquier asistente conectado al servidor MCP de Sealmetrics y obtén la respuesta de tu propia analítica sin cookies. Cada prompt está agrupado por el problema que resuelve, indica las herramientas que usa y dice qué no puede responder.",
   heroPrimary: { label: "Ver los prompts", href: "#problem-a" },
   heroSecondary: { label: "Leer la referencia del MCP", href: "/docs/mcp/" },
-  heroMicro: "Endpoint MCP remoto · herramientas de analítica de solo lectura · todos los planes, también Agentic · datos alojados en Dublín",
+  heroMicro: "Endpoint MCP remoto · herramientas de analítica de solo lectura · todos los planes, también Agentic · datos alojados en la UE",
   module: {
     title: "Biblioteca de prompts · por problema",
     status: "12 prompts",

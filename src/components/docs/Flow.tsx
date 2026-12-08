@@ -4,7 +4,7 @@
  * Docusaurus mermaid flowcharts without a diagram library, and stays readable
  * in the Markdown twin and to answer engines (a mermaid SVG is not).
  *
- *   <Flow title="Dublin, Ireland (EU)"
+ *   <Flow title="EU"
  *     steps={["Hit received", ["Hourly: 90 days", "Daily: 24 months"], "Purge"]}
  *     notes={["Nothing stored on the device"]} />
  */

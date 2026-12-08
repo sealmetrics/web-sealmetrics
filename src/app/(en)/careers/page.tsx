@@ -175,7 +175,7 @@ export default function CareersPage() {
                 Open — how we work, documented in public
               </Link>
               . Founded in 2024, headquartered in Barcelona, EU-hosted in
-              Dublin.
+              EU.
             </p>
           </div>
         </div>

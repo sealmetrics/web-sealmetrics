@@ -71,7 +71,7 @@ const criteria = [
     title: "Residencia en la UE",
     requirement:
       "Las autoridades españolas insisten en el tratamiento exclusivamente en la UE para dejar fuera del análisis las transferencias y el problema Schrems II.",
-    us: "Los datos de visitantes se alojan y procesan en la UE (Dublín, Irlanda). No hay transferencia de datos de visitantes a terceros países.",
+    us: "Los datos de visitantes se alojan y procesan en la UE. No hay transferencia de datos de visitantes a terceros países.",
   },
 ];
 
@@ -86,7 +86,7 @@ const faqs = [
   },
   {
     q: "¿Sirve para webs del sector público español?",
-    a: "Puede servir. La contratación pública en España suele exigir tratamiento de la analítica solo en la UE (sin transferencia del dato de visitante a EE. UU.), un DPA firmado bajo el art. 28 del RGPD, y o bien consentimiento explícito o bien una exención. Sealmetrics aporta los datos de visitantes alojados y procesados en la UE (Dublín) y un DPA precumplimentado. Si la excepción del art. 22.2 de la LSSI-CE se aplica depende de tu despliegue y de lo que midas, y le corresponde valorarlo a tu DPO. Conviene decir también lo que no tenemos: no estamos certificados en ISO 27001 ni SOC 2 a día de hoy, y documentamos por escrito los controles que sí operamos.",
+    a: "Puede servir. La contratación pública en España suele exigir tratamiento de la analítica solo en la UE (sin transferencia del dato de visitante a EE. UU.), un DPA firmado bajo el art. 28 del RGPD, y o bien consentimiento explícito o bien una exención. Sealmetrics aporta los datos de visitantes alojados y procesados en la UE y un DPA precumplimentado. Si la excepción del art. 22.2 de la LSSI-CE se aplica depende de tu despliegue y de lo que midas, y le corresponde valorarlo a tu DPO. Conviene decir también lo que no tenemos: no estamos certificados en ISO 27001 ni SOC 2 a día de hoy, y documentamos por escrito los controles que sí operamos.",
   },
   {
     q: "¿Qué tiene que seguir diciendo la política de privacidad?",
@@ -241,7 +241,7 @@ export default function Page() {
 
           <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-muted-light list-none pl-0">
             {[
-              "Los datos de analítica de visitante se alojan y procesan solo en la UE (Dublín). El único subencargado en EE. UU., Resend, envía emails de cuenta con CCT + DPF.",
+              "Los datos de analítica de visitante se alojan y procesan solo en la UE. El único subencargado en EE. UU., Resend, envía emails de cuenta con CCT + DPF.",
               "DPA firmado bajo el art. 28 del RGPD, disponible precumplimentado para contrafirma.",
               "DPA y Security Overview publicados; más documentación a petición.",
               "Postura ENS / ISO documentada (no estamos certificados en ISO 27001 ni SOC 2 a día de hoy — la hoja de ruta y los controles que sí operamos están documentados por completo).",

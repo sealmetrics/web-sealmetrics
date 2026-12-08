@@ -1,14 +1,14 @@
 ---
 title: "Switzerland FADP Self-Assessment: Sealmetrics Compliance"
 sidebar_label: "Switzerland FADP Auto-Evaluation"
-description: "Self-assessment against the revised Swiss FADP and Art. 45c TCA: no data that identifies anyone, nothing on the device, a rotating session ID, EU-only, Dublin."
+description: "Self-assessment against the revised Swiss FADP and Art. 45c TCA: no data that identifies anyone, nothing on the device, a rotating session ID, EU-only, EU."
 last_update:
   date: 2026-10-08
 heading: "Switzerland FADP Self-Assessment: Sealmetrics"
 ---
 
 *Reviewed: 12 August 2026. This is a self-assessment; no supervisory authority certifies analytics tools.*\
-Sealmetrics stores no data that identifies a visitor — its only per-visitor value is a session identifier that rotates daily and, once rotated, cannot be reconstructed even by Sealmetrics — and treats that identifier conservatively as personal data under the revised **Swiss Federal Act on Data Protection** (**nFADP / revDSG**, in force since 1 September 2023). It stores nothing on the device and meets the information-and-refusal duties of **Article 45c(b) of the Swiss Telecommunications Act (TCA/FMG)** for the browser properties its tracker reads, and processes data only in Dublin, Ireland — adequate territory under the Federal Council's country list. This self-assessment reviews each FADP duty and the Swiss terminal-equipment rule against that architecture.
+Sealmetrics stores no data that identifies a visitor — its only per-visitor value is a session identifier that rotates daily and, once rotated, cannot be reconstructed even by Sealmetrics — and treats that identifier conservatively as personal data under the revised **Swiss Federal Act on Data Protection** (**nFADP / revDSG**, in force since 1 September 2023). It stores nothing on the device and meets the information-and-refusal duties of **Article 45c(b) of the Swiss Telecommunications Act (TCA/FMG)** for the browser properties its tracker reads, and processes data only in the EU — adequate territory under the Federal Council's country list. This self-assessment reviews each FADP duty and the Swiss terminal-equipment rule against that architecture.
 
 :::info[Important Notice]
 
@@ -124,12 +124,12 @@ The nFADP made privacy by design and by default a statutory duty — one of the 
 
 | Aspect | Compliance |
 |--------|------------|
-| Processing location of analytics data | Dublin, Ireland (EU) |
+| Processing location of analytics data | EU |
 | Ireland / EU on the Federal Council's adequacy list | Yes — EU/EEA states are recognized as providing adequate protection |
 | Transfers of analytics data to the US or other non-adequate countries | None |
 | Additional safeguards needed (SCCs, etc.) | Not required — disclosure is only to adequate territory |
 
-**Assessment:** For Swiss publishers, data leaving Switzerland for the EU is a disclosure to an adequate jurisdiction. Analytics data is hosted and processed only in the EU (Dublin), so it is not transferred outside EU/CH-adequate territory. Service emails to account users go through Resend (US) under SCCs. See [Subprocessors](/docs/compliance/subprocessors/) for the (short) processing chain.
+**Assessment:** For Swiss publishers, data leaving Switzerland for the EU is a disclosure to an adequate jurisdiction. Analytics data is hosted and processed only in the EU, so it is not transferred outside EU/CH-adequate territory. Service emails to account users go through Resend (US) under SCCs. See [Subprocessors](/docs/compliance/subprocessors/) for the (short) processing chain.
 
 ---
 
@@ -171,7 +171,7 @@ serverseitig täglich neu verschlüsselt wird. Diese Sitzungskennung ist
 flüchtig: Sie wechselt täglich und kann danach nicht einmal von
 Sealmetrics rekonstruiert werden. Die Berichte sind stets aggregiert.
 Die Daten werden
-ausschliesslich in der EU (Dublin, Irland) verarbeitet — einem Land mit
+ausschliesslich in der EU verarbeitet — einem Land mit
 angemessenem Datenschutzniveau gemäss Verordnung des Bundesrates.
 Sie können das Analyse-Skript jederzeit über Ihre Browser-Einstellungen
 blockieren.
@@ -202,7 +202,7 @@ Sealmetrics declares that:
 
 1. Stored visitor analytics data **contains no data that identifies anyone** — no persistent identifiers are kept; the only per-visitor value is a session pseudonym re-keyed daily and purged after 1 day, treated as personal data and unrecoverable after rotation
 2. Its architecture satisfies the FADP's processing principles, **privacy by design and by default** (Art. 7), and data security (Art. 8) requirements
-3. Customer analytics data is processed **exclusively in Dublin, Ireland (EU)** — adequate territory under the Federal Council's country list — with **no transfers outside EU/CH-adequate jurisdictions**
+3. Customer analytics data is processed **exclusively in EU** — adequate territory under the Federal Council's country list — with **no transfers outside EU/CH-adequate jurisdictions**
 4. Nothing is stored on the visitor's device; the browser properties read to compute the session identifier are covered by the information/refusal duties of the Swiss terminal-equipment rule (Art. 45c(b) TCA), which imposes no consent or banner obligation
 5. On this self-assessment, Swiss publishers can use Sealmetrics for their own analytics **without a consent banner** when configured per this document
 
@@ -236,7 +236,7 @@ Publishers **cannot** claim Sealmetrics is "certified" or "approved" by the FDPI
 
 - Under the nFADP (in force 1 September 2023) stored visitor records identify no one: no persistent identifiers, no stored IP, country-level geo from the browser timezone, and a session identifier re-keyed daily (live session ~2 hours) that is treated as personal data and becomes unrecoverable after rotation.
 - Analytics data is retained 24 months; account data is deleted on request after the contract ends (Terms §16.5, DPA clause 4.8) and backups expire within 30 days; encryption is TLS 1.2+ in transit, and application secrets are encrypted at rest.
-- Processing in Dublin, Ireland is a disclosure to adequate territory under the Federal Council's list, and Art. 45c(b) TCA imposes no consent obligation: nothing is stored on the device and its information/refusal duties are met; this is not an FDPIC certification.
+- Processing in the EU is a disclosure to adequate territory under the Federal Council's list, and Art. 45c(b) TCA imposes no consent obligation: nothing is stored on the device and its information/refusal duties are met; this is not an FDPIC certification.
 
 :::
 
@@ -246,4 +246,4 @@ Publishers **cannot** claim Sealmetrics is "certified" or "approved" by the FDPI
 - [Germany TDDDG Self-Assessment](/docs/compliance/germany-ttdsg-self-assessment/) — the equivalent self-assessment for Germany
 - [Italy Garante Self-Assessment](/docs/compliance/italy-garante-self-assessment/) — the equivalent self-assessment for Italy
 - [Data Subject Rights (DSAR)](/docs/compliance/data-subject-rights/) — how access requests work with identifier-free data
-- [Data Location & Retention](/docs/security-privacy/data-location/) — Dublin hosting and retention schedules
+- [Data Location & Retention](/docs/security-privacy/data-location/) — EU hosting and retention schedules

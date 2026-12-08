@@ -79,7 +79,7 @@ const FAQ = [
   {
     question: "¿Sealmetrics es server-side tracking?",
     answer:
-      "En parte. Un pequeño script en el navegador envía cada hit a Sealmetrics, si quieres a través de un subdominio propio, y el procesamiento se hace en servidores en Dublín; en Shopify, las compras llegan en servidor por webhook. No instala cookies ni guarda nada en el dispositivo, y no conserva direcciones IP ni identificadores de usuario. Que esa configuración quede exenta de consentimiento en tu mercado depende de los criterios de tu autoridad nacional.",
+      "En parte. Un pequeño script en el navegador envía cada hit a Sealmetrics, si quieres a través de un subdominio propio, y el procesamiento se hace en servidores en la UE; en Shopify, las compras llegan en servidor por webhook. No instala cookies ni guarda nada en el dispositivo, y no conserva direcciones IP ni identificadores de usuario. Que esa configuración quede exenta de consentimiento en tu mercado depende de los criterios de tu autoridad nacional.",
   },
 ];
 
@@ -296,7 +296,7 @@ export default function ServerSideTrackingGdprPageEs() {
             <p>
               Sealmetrics no es un contenedor de servidor para otros proveedores. Un pequeño
               script en el navegador envía cada hit a Sealmetrics, si quieres a través de un
-              subdominio propio, y el procesamiento se hace en servidores en Dublín; en Shopify,
+              subdominio propio, y el procesamiento se hace en servidores en la UE; en Shopify,
               las compras llegan en servidor por el webhook de la tienda. No instala cookies ni
               usa almacenamiento local o de sesión. No conserva direcciones IP —se usan solo en
               memoria— ni identificadores de usuario; un marcador de sesión vive en memoria unas

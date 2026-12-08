@@ -353,7 +353,7 @@ export default function CookieBannerGhostingDataLossPage() {
               <li>No IP addresses stored (not even hashed)</li>
               <li>No cross-site tracking and no third-party data sharing</li>
               <li>Session identifiers re-keyed daily on the server, never written to the device</li>
-              <li>Analytics data hosted and processed only in the EU (Dublin)</li>
+              <li>Analytics data hosted and processed only in the EU</li>
             </ul>
             <p><strong>With your DPO</strong>: share the Sealmetrics privacy documentation and DPA, and review the reasoning above.</p>
             <p><strong>Update your privacy policy</strong>, for example:</p>

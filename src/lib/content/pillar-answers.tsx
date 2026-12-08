@@ -36,7 +36,7 @@ export const productAnswer: Record<Locale, ReactNode> = {
       click, under one declared model your team can name and defend.
       Four layers run on the same defined inputs: collection, attribution, nine
       reporting surfaces, and activation through the REST API, the MCP server
-      and BigQuery. Visitor data is processed and stored in Dublin only. What
+      and BigQuery. Visitor data is processed and stored in EU only. What
       the platform does not do is equally definite: no per-user profiles, no
       cohorts, no session replay, no multi-touch attribution.
     </p>
@@ -55,7 +55,7 @@ export const productAnswer: Record<Locale, ReactNode> = {
       equipo puede nombrar y defender. Cuatro capas trabajan sobre las mismas
       entradas definidas: recogida, atribución, nueve superficies de reporting y
       activación por API REST, servidor MCP y BigQuery. El dato de visitante se
-      procesa y almacena solo en Dublín. Lo que la plataforma no hace es igual
+      aloja y procesa solo en la UE. Lo que la plataforma no hace es igual
       de taxativo: sin perfiles por usuario, sin cohortes, sin session replay y
       sin atribución multi-touch.
     </p>
@@ -112,7 +112,7 @@ export const securityAnswer: Record<Locale, ReactNode> = {
       breach or to hand over. What remains is aggregate
       event data — encrypted in transit (TLS 1.2+), isolated per account and
       deleted on a fixed retention schedule. Visitor data is processed and stored in
-      Dublin, Ireland only, so no visitor-data transfer leaves the EU, GDPR
+      EU only, so no visitor-data transfer leaves the EU, GDPR
       Chapter V is never triggered for it, and there are no Standard Contractual
       Clauses or Transfer Impact Assessment to maintain on visitor data. DPA and Security Overview published; further documentation on request.
       The case rests on architecture rather than on a certificate, and that cuts
@@ -132,7 +132,7 @@ export const securityAnswer: Record<Locale, ReactNode> = {
       entregar. Lo que queda es dato de evento agregado —
       cifrado en tránsito (TLS 1.2+), aislado por cuenta y borrado según un
       calendario de retención fijo. El dato de visitante se trata y almacena
-      solo en Dublín, Irlanda, así que ninguna transferencia de ese dato sale de
+      solo en la UE, así que ninguna transferencia de ese dato sale de
       la UE, el Capítulo V del RGPD nunca se activa para él y no hay Cláusulas
       Contractuales Tipo ni Transfer Impact Assessment que mantener sobre él. DPA y Security Overview
       publicados; más documentación a petición. El argumento se sostiene en la arquitectura y no en un
@@ -202,7 +202,7 @@ export const homeAnswer: ReactNode = (
     over 48 days, GA4 did not record 29% of visits, and the size of that gap
     depends on the store and the channel.
     Revenue is attributed on last click, and collection is first-party and server-side, processed and stored in
-    Dublin only. It is built to be checked rather than believed: run it beside
+    EU only. It is built to be checked rather than believed: run it beside
     your current analytics and compare both totals against the revenue your
     backend recorded. What it is not is a per-user tool — no profiles, no
     cohorts, no session replay, no multi-touch attribution.

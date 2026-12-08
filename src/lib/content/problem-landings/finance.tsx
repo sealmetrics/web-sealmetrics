@@ -84,7 +84,7 @@ export const financeEn: ProblemLandingContent = {
     "A bank, insurer or lender sees every application in its own systems. The channel behind it comes from analytics that loses visitors at the consent banner, and every new tag has to pass a vendor review first. Sealmetrics measures lead forms and applications by channel and campaign without cookies or stored identifiers, and publishes the DPA, the data inventory and the security measures so the review starts from documents.",
   heroPrimary: { label: "See the review path", href: "#method" },
   heroSecondary: { label: "Read the DPA", href: "/dpa/" },
-  heroMicro: "EU-hosted in Dublin · DPA included · last click per session · no ISO 27001 or SOC 2 claimed · not legal advice",
+  heroMicro: "EU-hosted · DPA included · last click per session · no ISO 27001 or SOC 2 claimed · not legal advice",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -99,7 +99,7 @@ export const financeEn: ProblemLandingContent = {
     rows: [
       ["Device storage", "None"],
       ["Visitor IP", "In memory · not stored"],
-      ["Visitor data location", "Dublin, Ireland"],
+      ["Visitor data location", "EU"],
       ["Security certifications", "None claimed"],
     ],
     foot: "Sub-processors in DPA Annex 3 · audit rights in clause 4.7 · Security Overview published",
@@ -115,7 +115,7 @@ export const financeEn: ProblemLandingContent = {
       the banner, so channels are judged on part of the traffic. And every new tag
       reopens a vendor review, so measurement stops being added. Sealmetrics
       counts visits without cookies or device storage, stores no IP addresses or
-      cross-session identifiers, processes visitor data in Dublin and credits each
+      cross-session identifiers, processes visitor data in the EU and credits each
       conversion to the last click of its session. The DPA lists the fields,
       retention periods, security measures and sub-processors. Whether a
       deployment needs consent still depends on its configuration and the
@@ -253,7 +253,7 @@ export const financeEn: ProblemLandingContent = {
     { question: "Does Sealmetrics need a cookie banner on a bank or insurer's website?", answer: "For the analytics itself, Sealmetrics sets no cookie, stores nothing on the visitor's device and stores no IP address or cross-session identifier. Whether a specific deployment is exempt from consent depends on its configuration, the purposes you enable and your national authority's criteria. The site's other tags, such as advertising pixels, keep their own consent requirements, so a banner may still be needed for them." },
     { question: "What documentation can procurement and the DPO get?", answer: "The Article 28 DPA with its annexes: data processed and retention, security measures, sub-processors and the transfer framework. Also the public field list in the documentation. DPA and Security Overview published; further documentation on request. Sealmetrics assists with DPIAs under clause 4.6 of the DPA, and customers have audit rights under clause 4.7." },
     { question: "Which certifications does Sealmetrics hold, including ISO 27001 and SOC 2?", answer: "None. Sealmetrics holds no ISO 27001 or SOC 2 certification and claims no financial-sector certification. Its security measures are listed in Annex 2 of the DPA: encryption in transit and at rest, server-side pseudonymisation of the session marker, per-client isolation, retention enforced by database TTLs, and role-based access with multi-factor authentication." },
-    { question: "Where is visitor data processed, and are there sub-processors outside the EU?", answer: "Visitor data is stored and processed in Dublin, Ireland. Annex 3 of the DPA lists the sub-processors: infrastructure hosting in Ireland, AI inference in Paris, and Resend in the US for service emails to account users, under SCCs and the Data Privacy Framework. That US sub-processor receives no visitor data." },
+    { question: "Where is visitor data processed, and are there sub-processors outside the EU?", answer: "Visitor data is hosted and processed in the EU. Annex 3 of the DPA lists the sub-processors: infrastructure hosting in the EU, AI inference in Paris, and Resend in the US for service emails to account users, under SCCs and the Data Privacy Framework. That US sub-processor receives no visitor data." },
     { question: "Can we measure lead forms and applications without sending personal data?", answer: "Yes. Send each completed form or application as a conversion, for example a lead with a form name and a product line, and never the applicant's name, email, account number or any other personal data. The same applies to URLs and campaign names. There is no server-side list of allowed properties and they can be read back by anyone with access to the site's reports, so what you send is your responsibility as controller." },
     { question: "Who can access the data, and is that access logged?", answer: "Access follows the roles in your organization, and two-factor authentication is available to every user. On Scale and Enterprise, audit logs record logins, user and invitation changes, conversion and settings changes, and API token activity, with the actor, the time and the IP address. Viewing a report is not among the logged actions. IP allowlists and isolated processing are available on Enterprise." },
     { question: "How is an application credited when it finishes on another domain?", answer: "Sealmetrics credits each conversion to the last click of its session, which closes after 2 hours of inactivity. If the application moves to an external onboarding, identity-verification or payment domain, register that domain as a passthrough referrer through the API; otherwise the returning visit is credited to that domain as a referral. There is no attribution across sessions." },
@@ -281,7 +281,7 @@ export const financeEs: ProblemLandingContent = {
     "Un banco, una aseguradora o una financiera ve cada solicitud en sus propios sistemas. El canal que hay detrás sale de una analítica que pierde visitas en el banner de consentimiento, y cada etiqueta nueva tiene que pasar antes una revisión de proveedor. Sealmetrics mide formularios de contacto y solicitudes por canal y campaña sin cookies ni identificadores guardados, y publica el DPA, el inventario de datos y las medidas de seguridad para que la revisión empiece por los documentos.",
   heroPrimary: { label: "Ver el recorrido de la revisión", href: "#method" },
   heroSecondary: { label: "Leer el DPA", href: "/es/dpa/" },
-  heroMicro: "Alojado en Dublín · DPA incluido · último clic por sesión · sin ISO 27001 ni SOC 2 declarados · no es asesoramiento jurídico",
+  heroMicro: "Alojado en la UE · DPA incluido · último clic por sesión · sin ISO 27001 ni SOC 2 declarados · no es asesoramiento jurídico",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -296,7 +296,7 @@ export const financeEs: ProblemLandingContent = {
     rows: [
       ["Almacenamiento en el dispositivo", "Ninguno"],
       ["IP del visitante", "En memoria · no se guarda"],
-      ["Ubicación del dato de visitante", "Dublín, Irlanda"],
+      ["Ubicación del dato de visitante", "UE"],
       ["Certificaciones de seguridad", "Ninguna declarada"],
     ],
     foot: "Subencargados en el Anexo 3 del DPA · derecho de auditoría en la cláusula 4.7 · Security Overview publicado",
@@ -313,7 +313,7 @@ export const financeEs: ProblemLandingContent = {
       juzgan con una parte del tráfico. Y cada etiqueta nueva reabre la revisión
       de proveedor, así que se deja de añadir medición. Sealmetrics cuenta visitas
       sin cookies ni almacenamiento en el dispositivo, no guarda direcciones IP ni
-      identificadores entre sesiones, trata el dato de visitante en Dublín y
+      identificadores entre sesiones, trata el dato de visitante en la UE y
       atribuye cada conversión al último clic de su sesión. El DPA enumera los
       campos, los plazos de conservación, las medidas de seguridad y los
       subencargados. Que una implantación necesite consentimiento sigue
@@ -454,7 +454,7 @@ export const financeEs: ProblemLandingContent = {
     { question: "¿Necesita Sealmetrics un banner de cookies en la web de un banco o una aseguradora?", answer: "Para la analítica en sí, Sealmetrics no instala cookies, no guarda nada en el dispositivo del visitante y no almacena direcciones IP ni identificadores entre sesiones. Que una implantación concreta quede exenta de consentimiento depende de su configuración, de las finalidades que actives y de los criterios de tu autoridad nacional. Las demás etiquetas de la web, como los píxeles publicitarios, mantienen sus propios requisitos de consentimiento, así que puede seguir haciendo falta un banner para ellas." },
     { question: "¿Qué documentación pueden obtener compras y el DPO?", answer: "El contrato de encargo del artículo 28 con sus anexos: datos tratados y conservación, medidas de seguridad, subencargados y marco de transferencias. Además, la lista pública de campos de la documentación. DPA y Security Overview publicados; más documentación a petición. Sealmetrics asiste con las evaluaciones de impacto según la cláusula 4.6 del DPA, y los clientes tienen derecho de auditoría según la cláusula 4.7." },
     { question: "¿Qué certificaciones tiene Sealmetrics, incluidas ISO 27001 y SOC 2?", answer: "Ninguna. Sealmetrics no tiene certificación ISO 27001 ni SOC 2 y no declara ninguna certificación del sector financiero. Sus medidas de seguridad están en el Anexo 2 del DPA: cifrado en tránsito y en reposo, seudonimización en servidor del marcador de sesión, aislamiento por cliente, conservación aplicada por TTL de base de datos y acceso por roles con autenticación multifactor." },
-    { question: "¿Dónde se trata el dato de visitante y hay subencargados fuera de la UE?", answer: "El dato de visitante se almacena y trata en Dublín, Irlanda. El Anexo 3 del DPA enumera los subencargados: alojamiento de infraestructura en Irlanda, inferencia de IA en París y Resend, en EE. UU., para los emails de servicio a los usuarios de la cuenta, con cláusulas contractuales tipo y el Data Privacy Framework. Ese subencargado estadounidense no recibe dato de visitante." },
+    { question: "¿Dónde se trata el dato de visitante y hay subencargados fuera de la UE?", answer: "El dato de visitante se aloja y trata en la UE. El Anexo 3 del DPA enumera los subencargados: alojamiento de infraestructura en la UE, inferencia de IA en París y Resend, en EE. UU., para los emails de servicio a los usuarios de la cuenta, con cláusulas contractuales tipo y el Data Privacy Framework. Ese subencargado estadounidense no recibe dato de visitante." },
     { question: "¿Podemos medir formularios y solicitudes sin enviar datos personales?", answer: "Sí. Envía cada formulario o solicitud completados como una conversión, por ejemplo un lead con el nombre del formulario y la línea de producto, y nunca el nombre, el email, el número de cuenta ni ningún otro dato personal del solicitante. Lo mismo vale para las URLs y los nombres de campaña. No existe una lista de propiedades permitidas en servidor y cualquiera con acceso a los informes de la web puede leerlas, así que lo que envías es responsabilidad tuya como responsable del tratamiento." },
     { question: "¿Quién puede acceder a los datos y queda registrado ese acceso?", answer: "El acceso sigue los roles de tu organización, y el doble factor de autenticación está disponible para todos los usuarios. En Scale y Enterprise, los logs de auditoría registran inicios de sesión, cambios de usuarios e invitaciones, cambios de conversiones y ajustes y la actividad de los tokens de API, con el autor, la hora y la dirección IP. Consultar un informe no está entre las acciones registradas. La lista de IP permitidas y el procesamiento aislado están disponibles en Enterprise." },
     { question: "¿Cómo se atribuye una solicitud que termina en otro dominio?", answer: "Sealmetrics atribuye cada conversión al último clic de su sesión, que se cierra tras 2 horas de inactividad. Si la solicitud pasa a un dominio externo de alta, verificación de identidad o pago, registra ese dominio por API como passthrough referrer; si no, la visita que vuelve se atribuye a ese dominio como referral. No hay atribución entre sesiones." },

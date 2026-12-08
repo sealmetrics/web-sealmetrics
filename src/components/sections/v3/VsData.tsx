@@ -34,7 +34,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               measurement layer for a published{" "}
               <strong>€10,788/year</strong> at Scale — a fraction of
               any GA360 contract — measures in aggregate without cookies and
-              keeps visitor data in Dublin.
+              keeps visitor data in the EU.
             </>
           ),
           bullets: [
@@ -70,8 +70,8 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Sampling", them: "Above thresholds", us: "Zero sampling" },
           ]},
           { category: "Infrastructure", block: "technical", rows: [
-            { feature: "Data residency", them: "US · Google infra", us: "EU · Dublin, Ireland" },
-            { feature: "EU–US transfers", them: "Yes · SCCs + EU-US DPF (Google, checked Nov 2026)", us: "Analytics data stays in the EU (Dublin)" },
+            { feature: "Data residency", them: "US · Google infra", us: "EU" },
+            { feature: "EU–US transfers", them: "Yes · SCCs + EU-US DPF (Google, checked Nov 2026)", us: "Analytics data stays in the EU" },
             { feature: "BigQuery export", them: "Included · raised daily export limit over free GA4", us: "Full resolution · no limits" },
           ]},
           { category: "AI & modern stack", block: "reporting", rows: [
@@ -135,7 +135,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               de medición por <strong>10.788€/año</strong> publicados
               en Scale — una fracción de cualquier contrato GA360 —,
               mide en agregado sin cookies y mantiene el dato de visitante en
-              Dublín.
+              UE.
             </>
           ),
           bullets: [
@@ -171,8 +171,8 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Muestreo", them: "Sobre umbrales", us: "Cero muestreo" },
           ]},
           { category: "Infraestructura", block: "technical", rows: [
-            { feature: "Residencia de datos", them: "US · infra Google", us: "UE · Dublín, Irlanda" },
-            { feature: "Transferencias UE–EE. UU.", them: "Sí · CCT + EU-US DPF (Google, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE (Dublín)" },
+            { feature: "Residencia de datos", them: "US · infra Google", us: "UE" },
+            { feature: "Transferencias UE–EE. UU.", them: "Sí · CCT + EU-US DPF (Google, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE" },
             { feature: "Export BigQuery", them: "Incluido · límite diario de export más alto que GA4 gratis", us: "Resolución completa · sin límites" },
           ]},
           { category: "IA y stack moderno", block: "reporting", rows: [
@@ -274,8 +274,8 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Hit transport", them: "Image GET · canceled if the visitor leaves early", us: "sendBeacon · survives page close" },
           ]},
           { category: "Infrastructure", block: "technical", rows: [
-            { feature: "Data residency", them: "Configurable but complex", us: "EU-only · Dublin" },
-            { feature: "EU–US transfers", them: "May transfer to the US · SCCs + DPF (Adobe, checked Nov 2026)", us: "Analytics data stays in the EU (Dublin)" },
+            { feature: "Data residency", them: "Configurable but complex", us: "EU-only" },
+            { feature: "EU–US transfers", them: "May transfer to the US · SCCs + DPF (Adobe, checked Nov 2026)", us: "Analytics data stays in the EU" },
           ]},
           { category: "Modern stack", block: "reporting", rows: [
             { feature: "MCP / AI-native", them: "Official MCP servers for Adobe Analytics and CJA", us: "Native · managed · all plans" },
@@ -374,8 +374,8 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Transporte del hit", them: "Image GET · se cancela si el visitante se va", us: "sendBeacon · sobrevive al cierre" },
           ]},
           { category: "Infraestructura", block: "technical", rows: [
-            { feature: "Residencia", them: "Configurable pero compleja", us: "Solo UE · Dublín" },
-            { feature: "Transferencias UE–EE. UU.", them: "Puede transferir a EE. UU. · CCT + DPF (Adobe, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE (Dublín)" },
+            { feature: "Residencia", them: "Configurable pero compleja", us: "Solo UE" },
+            { feature: "Transferencias UE–EE. UU.", them: "Puede transferir a EE. UU. · CCT + DPF (Adobe, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE" },
           ]},
           { category: "Stack moderno", block: "reporting", rows: [
             { feature: "MCP / IA nativa", them: "Servidores MCP oficiales para Adobe Analytics y CJA", us: "Nativo · gestionado · todos los planes" },
@@ -437,7 +437,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ),
           bullets: [
             <>Piwik PRO: configurable identifiers, consent tooling and broader product scope.</>,
-            <>Sealmetrics: aggregate collection without persistent identifiers, hosted in Dublin.</>,
+            <>Sealmetrics: aggregate collection without persistent identifiers, hosted in the EU.</>,
             <>Validate the legal basis and reporting trade-offs for your actual implementation.</>,
           ],
         },
@@ -454,7 +454,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { n: "3 modes", label: "Identifier choices", detail: "Visitor cookies, a 30-minute session hash, or neither." },
           { n: "7 models", label: "Attribution with identifiers", detail: "Piwik PRO lists seven attribution models in its richest identifier mode." },
           { n: "1 event", label: "Privacy-maximized sessions", detail: "With cookies and the session hash off, each event is treated as a new session." },
-          { n: "Dublin", label: "Sealmetrics hosting", detail: "Sealmetrics processes analytics data in Ireland using a fixed aggregate model." },
+          { n: "EU", label: "Sealmetrics hosting", detail: "Sealmetrics hosts and processes analytics data in the EU using a fixed aggregate model." },
         ],
         comparison: [
           { category: "Operating model", block: "commercial", rows: [
@@ -468,7 +468,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Consent handling", them: "Built-in or third-party; behavior depends on configuration", us: "No persistent identifier; legal assessment still depends on purpose and implementation" },
           ]},
           { category: "Infrastructure", block: "technical", rows: [
-            { feature: "Data residency", them: "Multiple public and private cloud locations, including EU options", us: "Dublin, Ireland" },
+            { feature: "Data residency", them: "Multiple public and private cloud locations, including EU options", us: "EU" },
             { feature: "Deployment flexibility", them: "Public cloud and private cloud options", us: "Managed EU-hosted service" },
           ]},
           { category: "Attribution and reporting", block: "reporting", rows: [
@@ -528,7 +528,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ),
           bullets: [
             <>Piwik PRO: identificadores configurables, gestión de consentimiento y mayor alcance.</>,
-            <>Sealmetrics: recogida agregada sin identificadores persistentes, alojada en Dublín.</>,
+            <>Sealmetrics: recogida agregada sin identificadores persistentes, alojada en la UE.</>,
             <>Valida la base legal y los límites del reporting de tu implementación real.</>,
           ],
         },
@@ -545,7 +545,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { n: "3 modos", label: "Opciones de identificador", detail: "Cookies, hash de sesión de 30 minutos o ninguno." },
           { n: "7 modelos", label: "Atribución con identificadores", detail: "Piwik PRO enumera siete modelos en su configuración con más identificadores." },
           { n: "1 evento", label: "Sesiones con máxima privacidad", detail: "Sin cookies ni hash, cada evento se trata como una sesión nueva." },
-          { n: "Dublín", label: "Hosting Sealmetrics", detail: "Sealmetrics procesa el dato en Irlanda con un modelo agregado fijo." },
+          { n: "UE", label: "Hosting Sealmetrics", detail: "Sealmetrics aloja y trata el dato en la UE con un modelo agregado fijo." },
         ],
         comparison: [
           { category: "Modelo operativo", block: "commercial", rows: [
@@ -559,7 +559,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Consentimiento", them: "Integrado o externo; depende de la configuración", us: "Sin identificadores persistentes; la valoración legal depende de finalidad e implementación" },
           ]},
           { category: "Infraestructura", block: "technical", rows: [
-            { feature: "Residencia", them: "Varias ubicaciones públicas y privadas, incluidas opciones UE", us: "Dublín, Irlanda" },
+            { feature: "Residencia", them: "Varias ubicaciones públicas y privadas, incluidas opciones UE", us: "UE" },
             { feature: "Flexibilidad de despliegue", them: "Cloud pública y privada", us: "Servicio gestionado alojado en la UE" },
           ]},
           { category: "Atribución y reporting", block: "reporting", rows: [
@@ -629,7 +629,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               in operations once you account for servers, security
               patches, plugin maintenance and on-call. Sealmetrics is
               cookieless across the entire product, fully managed,
-              EU-hosted in Dublin, with native MCP and BigQuery — from
+              EU-hosted, with native MCP and BigQuery — from
               €499/mo, no devops required. We wrote up the full legal
               picture in{" "}
               <Link href="/blog/is-matomo-gdpr-compliant" className="underline underline-offset-2">
@@ -674,8 +674,8 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Compliance", block: "technical", rows: [
             { feature: "GDPR posture", them: "Compliant by configuration · must be maintained and evidenced", us: "Designed with GDPR in mind (self-assessed, not certified) · one fixed configuration" },
-            { feature: "Data residency (Cloud)", them: "EU options · paid plans", us: "EU-only · Dublin · all plans" },
-            { feature: "EU–US transfers", them: "Cloud stored in Frankfurt (Matomo, checked Nov 2026)", us: "Analytics data stays in the EU (Dublin)" },
+            { feature: "Data residency (Cloud)", them: "EU options · paid plans", us: "EU-only · all plans" },
+            { feature: "EU–US transfers", them: "Cloud stored in Frankfurt (Matomo, checked Nov 2026)", us: "Analytics data stays in the EU" },
           ]},
           { category: "Pricing & operations", block: "commercial", rows: [
             { feature: "Entry cost", them: "Cloud from $23 / ~€29 per month (50K hits) · self-hosted 'free' + ops", us: "€499/mo · all-inclusive · no ops" },
@@ -695,7 +695,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Where Matomo is the better choice", block: "commercial", rows: [
             { feature: "Source code", them: "Open source · fully auditable · self-hostable", us: "Closed source · EU-hosted · DPA and Security Overview published" },
-            { feature: "Data ownership", them: "Your server, your database, direct SQL access", us: "Managed in Dublin · BigQuery export for raw access" },
+            { feature: "Data ownership", them: "Your server, your database, direct SQL access", us: "Managed in the EU · BigQuery export for raw access" },
             { feature: "Product scope", them: "Suite: Tag Manager, heatmaps, session recording, A/B testing", us: "Analytics only — no heatmaps, no session recording by design" },
           ]},
           { category: "Reporting parity", block: "reporting", rows: [
@@ -753,7 +753,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               <strong>15–40K€/año</strong> en operaciones una vez
               cuentas servidores, parches de seguridad, mantenimiento
               de plugins y on-call. Sealmetrics es cookieless en todo
-              el producto, totalmente gestionado, alojado en Dublín, con
+              el producto, totalmente gestionado, alojado en la UE, con
               MCP nativo y BigQuery — desde €499/mes, cero devops.
             </>
           ),
@@ -794,8 +794,8 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Compliance", block: "technical", rows: [
             { feature: "Postura RGPD", them: "Cumplimiento por configuración · hay que mantenerlo y demostrarlo", us: "Diseñada para cumplir el RGPD (autoevaluado, no certificado) · una sola configuración fija" },
-            { feature: "Residencia (Cloud)", them: "Opciones UE · planes de pago", us: "Solo UE · Dublín · todos los planes" },
-            { feature: "Transferencias UE–EE. UU.", them: "Cloud alojado en Fráncfort (Matomo, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE (Dublín)" },
+            { feature: "Residencia (Cloud)", them: "Opciones UE · planes de pago", us: "Solo UE · todos los planes" },
+            { feature: "Transferencias UE–EE. UU.", them: "Cloud alojado en Fráncfort (Matomo, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE" },
           ]},
           { category: "Precio y operación", block: "commercial", rows: [
             { feature: "Coste de entrada", them: "Cloud desde $23 / ~29€ al mes (50K hits) · self-hosted 'gratis' + ops", us: "€499/mes · todo incluido · sin ops" },
@@ -815,7 +815,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Dónde Matomo es la mejor opción", block: "commercial", rows: [
             { feature: "Código fuente", them: "Open source · auditable · self-hostable", us: "Código cerrado · alojado en UE · DPA y Security Overview publicados" },
-            { feature: "Propiedad del dato", them: "Tu servidor, tu base de datos, acceso SQL directo", us: "Gestionado en Dublín · export BigQuery para el dato crudo" },
+            { feature: "Propiedad del dato", them: "Tu servidor, tu base de datos, acceso SQL directo", us: "Gestionado en la UE · export BigQuery para el dato crudo" },
             { feature: "Alcance de producto", them: "Suite: Tag Manager, mapas de calor, grabación de sesión, tests A/B", us: "Solo analítica — sin mapas de calor ni grabación de sesión, por diseño" },
           ]},
           { category: "Paridad de reporting", block: "reporting", rows: [
@@ -895,8 +895,8 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Compliance", block: "technical", rows: [
             { feature: "GDPR posture", them: "Consent banner required", us: "Designed with GDPR in mind (self-assessed, not certified)" },
-            { feature: "EU–US transfers", them: "Yes · SCCs + EU-US DPF (Google, checked Nov 2026)", us: "Analytics data stays in the EU (Dublin)" },
-            { feature: "Data residency", them: "US", us: "EU · Dublin" },
+            { feature: "EU–US transfers", them: "Yes · SCCs + EU-US DPF (Google, checked Nov 2026)", us: "Analytics data stays in the EU" },
+            { feature: "Data residency", them: "US", us: "EU" },
           ]},
           { category: "Modern stack", block: "reporting", rows: [
             { feature: "MCP for AI agents", them: "Official server · experimental, read-only", us: "Native · managed · read-only" },
@@ -986,8 +986,8 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           ]},
           { category: "Compliance", block: "technical", rows: [
             { feature: "Postura RGPD", them: "Banner de consentimiento requerido", us: "Diseñada para cumplir el RGPD (autoevaluado, no certificado) · sin identificador persistente" },
-            { feature: "Transferencias UE–EE. UU.", them: "Sí · CCT + EU-US DPF (Google, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE (Dublín)" },
-            { feature: "Residencia de datos", them: "US", us: "UE · Dublín" },
+            { feature: "Transferencias UE–EE. UU.", them: "Sí · CCT + EU-US DPF (Google, revisado nov 2026)", us: "Los datos de analítica permanecen en la UE" },
+            { feature: "Residencia de datos", them: "US", us: "UE" },
           ]},
           { category: "Stack moderno", block: "reporting", rows: [
             { feature: "MCP para agentes IA", them: "Servidor oficial · experimental, solo lectura", us: "Nativo · gestionado · solo lectura" },

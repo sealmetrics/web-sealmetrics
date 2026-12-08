@@ -243,7 +243,7 @@ export default function ResidencyIsNotSovereigntyPageEs() {
 
             <CommercialModule
               locale="es"
-              hook="¿Tu proveedor de IA te vende «región UE» como si fuera soberanía? En una demo ves la diferencia sobre tu propio caso: gpt-oss-120b operado por Scaleway en París y el dato analítico en Dublín, sin matriz extranjera en la cadena."
+              hook="¿Tu proveedor de IA te vende «región UE» como si fuera soberanía? En una demo ves la diferencia sobre tu propio caso: gpt-oss-120b operado por Scaleway en París y el dato analítico en la UE, sin matriz extranjera en la cadena."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">

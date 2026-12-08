@@ -138,7 +138,7 @@ const requisitos = [
     id: "req-11",
     title: "Privacidad en la arquitectura",
     bar: "Sin cookies, sin identificador persistente, ubicación UE nombrada, DPA incluido, certificaciones verificables",
-    seal: "Sin cookies, sin identificador persistente, datos de visitantes alojados y procesados en la UE (Dublín), DPA en contrato estándar. Sin certificación ISO 27001 ni SOC 2",
+    seal: "Sin cookies, sin identificador persistente, datos de visitantes alojados y procesados en la UE, DPA en contrato estándar. Sin certificación ISO 27001 ni SOC 2",
     score: 1,
   },
   {
@@ -1170,7 +1170,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
                   Requisito 11 — Sealmetrics no está certificado en ISO 27001 ni
                   SOC 2. Todo lo demás de esa fila se cumple: sin cookies,
                   sin identificador persistente, datos de visitantes alojados y
-                  procesados en la UE (Dublín), DPA en el contrato
+                  procesados en la UE, DPA en el contrato
                   estándar, sin medidas suplementarias de transferencia. Pero un
                   certificado es un estado auditado con fecha, y no lo tenemos.
                   En procesos de compra que lo exigen es un bloqueo, y conviene

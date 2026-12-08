@@ -85,7 +85,7 @@ export default function VsGA4PageEs() {
         }
         bullets={[
           <>GA4: limitado por consentimiento, muestreado, US-hosted, propiedad de Google — ideal como conducto a Google Ads.</>,
-          <>Sealmetrics: sin cookies, sin muestreo, datos de visitantes alojados y procesados en la UE (Dublín) — ideal para decidir con ingresos.</>,
+          <>Sealmetrics: sin cookies, sin muestreo, datos de visitantes alojados y procesados en la UE — ideal para decidir con ingresos.</>,
           <>Sin migración — instala el pixel junto a GA4 y compara con tus propios números.</>,
         ]}
       />

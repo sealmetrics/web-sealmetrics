@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Data Residency Analytics Europe: How EU Storage Works",
   description:
-    "Data residency analytics for Europe: keep visitor data stored on EU servers (e.g. Dublin), avoiding cross-border transfers and Schrems II risk.",
+    "Data residency analytics for Europe: keep visitor data kept on EU servers, avoiding cross-border transfers and Schrems II risk.",
   openGraph: {
     title: "What Is Analytics Data Residency?",
     description: "Data residency defines where analytics data is stored. EU residency is key for GDPR compliance.",
@@ -92,7 +92,7 @@ export default function AnalyticsDataResidencyPage() {
           </p>
         </div>
 
-        <CommercialModule hook="Your analytics data can live in Dublin, under EU jurisdiction, full stop. See what EU-resident measurement looks like on your own traffic." />
+        <CommercialModule hook="Your analytics data can live in the EU, under EU jurisdiction, full stop. See what EU-resident measurement looks like on your own traffic." />
 
         <RelatedGlossaryTerms slug="analytics-data-residency" />
 

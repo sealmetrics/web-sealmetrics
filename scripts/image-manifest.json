@@ -1853,12 +1853,12 @@
     },
     "public/og/security.avif": {
       "source": "public/og/security.png",
-      "sourceHash": "4f965185b94891d064169d634e808713d67711a2432fba3e743fa368f474c0e4",
+      "sourceHash": "50d45b9cef649b37337e7998dbe764f316fabe99baa83e7d82e97a361cbd9518",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/security.webp": {
       "source": "public/og/security.png",
-      "sourceHash": "4f965185b94891d064169d634e808713d67711a2432fba3e743fa368f474c0e4",
+      "sourceHash": "50d45b9cef649b37337e7998dbe764f316fabe99baa83e7d82e97a361cbd9518",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/sla.avif": {

@@ -64,7 +64,7 @@ export const opencartEn: ProblemLandingContent = {
     "A consent-gated analytics tag does not see the shoppers who reject the banner, so the channel behind their orders disappears from your reports. The Sealmetrics extension for OpenCart 4.x tracks the funnel from product view to purchase, store by store, without setting a cookie or storing anything on the device.",
   heroPrimary: { label: "See the install", href: "#method" },
   heroSecondary: { label: "Compare with PrestaShop", href: "/platforms/prestashop/" },
-  heroMicro: "OpenCart 4.x · 3.x with modifications · PHP 7.4+ · no cookies · EU-hosted in Dublin",
+  heroMicro: "OpenCart 4.x · 3.x with modifications · PHP 7.4+ · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -250,7 +250,7 @@ export const opencartEs: ProblemLandingContent = {
     "Una etiqueta de analítica que espera al consentimiento no ve a los compradores que rechazan el banner, así que el canal detrás de sus pedidos desaparece de tus informes. La extensión de Sealmetrics para OpenCart 4.x mide el funnel desde la ficha de producto hasta la compra, tienda a tienda, sin instalar cookies ni guardar nada en el dispositivo.",
   heroPrimary: { label: "Ver la instalación", href: "#method" },
   heroSecondary: { label: "Comparar con PrestaShop", href: "/es/platforms/prestashop/" },
-  heroMicro: "OpenCart 4.x · 3.x con modificaciones · PHP 7.4+ · sin cookies · alojado en Dublín",
+  heroMicro: "OpenCart 4.x · 3.x con modificaciones · PHP 7.4+ · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

@@ -332,7 +332,7 @@ export default function AuditYourAnalyticsAiPrivacyPageEs() {
 
             <CommercialModule
               locale="es"
-              hook="¿Quieres oír estas cinco respuestas en directo en lugar de leerlas en un PDF? Haznos las cinco preguntas del checklist en una demo: modelo abierto gpt-oss-120b en Scaleway París, dato en Dublín, nada entrena modelos de terceros."
+              hook="¿Quieres oír estas cinco respuestas en directo en lugar de leerlas en un PDF? Haznos las cinco preguntas del checklist en una demo: modelo abierto gpt-oss-120b en Scaleway París, dato en la UE, nada entrena modelos de terceros."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">

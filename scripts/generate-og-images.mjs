@@ -157,7 +157,7 @@ const HUB_OVERRIDES = {
   product: { eyebrow: "Product", title: "Enterprise analytics that doesn’t depend on consent" },
   "how-it-works": { eyebrow: "How it works", title: "No cookies, no consent banner, no blind spot" },
   pricing: { eyebrow: "Pricing", title: "Enterprise analytics at a fraction of GA360 and Adobe" },
-  security: { eyebrow: "Security", title: "Designed for GDPR, EU-hosted in Dublin" },
+  security: { eyebrow: "Security", title: "Designed for GDPR, EU-hosted" },
   open: { eyebrow: "Open", title: "How Sealmetrics works, written down in public" },
   blog: { eyebrow: "Blog", title: "Measurement, attribution and privacy for eCommerce" },
   "what-ai-says": { eyebrow: "Free · no signup · 0 to 100", title: "Your brand's AI visibility score" },

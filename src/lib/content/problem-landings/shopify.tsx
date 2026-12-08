@@ -41,7 +41,7 @@ export const shopifyEn: ProblemLandingContent = {
     "On Incapto's Shopify store, GA4 did not record 29% of visits over 48 days, and the visitors it missed browsed twice as deep. Sealmetrics installs from the Shopify App Store with no theme code, confirms every purchase server-side through Shopify's webhook, and recorded 96% of Incapto's real online-store orders.",
   heroPrimary: { label: "See the install", href: "#method" },
   heroSecondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
-  heroMicro: "Shopify App Store · no theme code · no cookies · purchases by webhook · EU-hosted in Dublin",
+  heroMicro: "Shopify App Store · no theme code · no cookies · purchases by webhook · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -223,7 +223,7 @@ export const shopifyEs: ProblemLandingContent = {
     "En la tienda Shopify de Incapto, GA4 no registró el 29% de las visitas en 48 días, y quienes se le escaparon navegaban el doble. Sealmetrics se instala desde la Shopify App Store sin tocar el código del tema, confirma cada compra en servidor con el webhook de Shopify y registró el 96% de los pedidos reales de la tienda online de Incapto.",
   heroPrimary: { label: "Ver la instalación", href: "#method" },
   heroSecondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
-  heroMicro: "Shopify App Store · sin código en el tema · sin cookies · compras por webhook · alojado en Dublín",
+  heroMicro: "Shopify App Store · sin código en el tema · sin cookies · compras por webhook · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

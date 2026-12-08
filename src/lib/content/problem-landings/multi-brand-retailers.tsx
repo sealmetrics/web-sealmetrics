@@ -55,7 +55,7 @@ export const multiBrandRetailersEn: ProblemLandingContent = {
     "Your brands run different consent banners, GA4 properties, agencies and channel names, so a brand-against-brand report compares configurations as much as results. Sealmetrics measures every brand site on the same cookieless method, inside one group organization, with brand teams scoped to their own sites and one BigQuery dataset for the group.",
   heroPrimary: { label: "See the group setup", href: "#method" },
   heroSecondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
-  heroMicro: "One site per brand domain · per-site currency and timezone · shared channel rules · EU-hosted in Dublin",
+  heroMicro: "One site per brand domain · per-site currency and timezone · shared channel rules · EU-hosted",
   module: {
     title: "Group organization · brand sites",
     status: "Scoped per site",
@@ -156,7 +156,7 @@ export const multiBrandRetailersEn: ProblemLandingContent = {
       { role: "Group CMO / eCommerce director", need: "Allocate budget between brands on figures that can be compared.", how: "Revenue by brand and channel on the same method, reconciled with each brand's orders before it is added up.", link: { label: "Single source of truth", href: "/use-cases/single-source-of-truth/" } },
       { role: "Brand manager", need: "Run the brand's own channels without seeing other brands' data.", how: "Member access limited to the brand's sites, with the same reports and channel rules as every other brand.", link: { label: "Analytics for eCommerce", href: "/for/ecommerce/" } },
       { role: "Group data and BI", need: "One dataset for every brand, in the group's warehouse.", how: "Brand sites writing to one BigQuery dataset, with site, timezone and currency on every row's account.", link: { label: "BigQuery connector", href: "/integrations/bigquery/" } },
-      { role: "Group DPO", need: "One analytics setup to assess, not one per brand.", how: "No cookies, no IP stored, processing in Dublin and a DPA. Exemption from consent still depends on configuration and each national authority.", link: { label: "GDPR analytics", href: "/gdpr-analytics/" } },
+      { role: "Group DPO", need: "One analytics setup to assess, not one per brand.", how: "No cookies, no IP stored, processing in the EU and a DPA. Exemption from consent still depends on configuration and each national authority.", link: { label: "GDPR analytics", href: "/gdpr-analytics/" } },
     ],
   },
 
@@ -231,7 +231,7 @@ export const multiBrandRetailersEs: ProblemLandingContent = {
     "Tus marcas usan banners de consentimiento, propiedades de GA4, agencias y nombres de canal distintos, así que un informe que compara marcas compara configuraciones tanto como resultados. Sealmetrics mide cada web de marca con el mismo método sin cookies, dentro de una organización de grupo, con cada equipo limitado a sus sitios y un único dataset de BigQuery para el grupo.",
   heroPrimary: { label: "Ver cómo se configura un grupo", href: "#method" },
   heroSecondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
-  heroMicro: "Un sitio por dominio de marca · moneda y zona horaria por sitio · reglas de canal comunes · alojado en Dublín",
+  heroMicro: "Un sitio por dominio de marca · moneda y zona horaria por sitio · reglas de canal comunes · alojado en la UE",
   module: {
     title: "Organización de grupo · sitios de marca",
     status: "Acceso por sitio",
@@ -332,7 +332,7 @@ export const multiBrandRetailersEs: ProblemLandingContent = {
       { role: "CMO o director de eCommerce del grupo", need: "Repartir el presupuesto entre marcas con cifras comparables.", how: "Ingresos por marca y canal con el mismo método, conciliados con los pedidos de cada marca antes de sumarlos.", link: { label: "Fuente única de verdad", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "Responsable de marca", need: "Gestionar los canales de su marca sin ver los datos de las demás.", how: "Acceso como Member limitado a los sitios de su marca, con los mismos informes y reglas de canal que el resto.", link: { label: "Analítica para eCommerce", href: "/es/for/ecommerce/" } },
       { role: "Datos y BI del grupo", need: "Un único dataset con todas las marcas en el warehouse del grupo.", how: "Los sitios de marca escriben en un mismo dataset de BigQuery, con sitio, zona horaria y moneda asociados a cada fila.", link: { label: "Conector de BigQuery", href: "/es/integrations/bigquery/" } },
-      { role: "DPO del grupo", need: "Evaluar una configuración de analítica, no una por marca.", how: "Sin cookies, sin guardar la IP, procesamiento en Dublín y un DPA. La exención de consentimiento sigue dependiendo de la configuración y de cada autoridad nacional.", link: { label: "Analítica y RGPD", href: "/es/gdpr-analytics/" } },
+      { role: "DPO del grupo", need: "Evaluar una configuración de analítica, no una por marca.", how: "Sin cookies, sin guardar la IP, procesamiento en la UE y un DPA. La exención de consentimiento sigue dependiendo de la configuración y de cada autoridad nacional.", link: { label: "Analítica y RGPD", href: "/es/gdpr-analytics/" } },
     ],
   },
 
