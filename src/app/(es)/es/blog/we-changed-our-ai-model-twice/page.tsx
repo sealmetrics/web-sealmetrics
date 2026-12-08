@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/we-changed-our-ai-model-twice/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/we-changed-our-ai-model-twice.png"],
+    images: ["https://sealmetrics.com/og/es/blog/we-changed-our-ai-model-twice.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Cambiamos de modelo de IA dos veces en tres semanas",
     description: "Gemma 4, Mistral Small 3.2, gpt-oss-120b — cómo falló realmente cada uno, y por qué cada cambio salió de la evidencia en producción y no de una nota de prensa.",
-    images: ["https://sealmetrics.com/og/blog/we-changed-our-ai-model-twice.png"],
+    images: ["https://sealmetrics.com/og/es/blog/we-changed-our-ai-model-twice.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

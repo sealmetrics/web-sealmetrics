@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { QuickAnswer } from "@/components/ui/QuickAnswer";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/is-matomo-gdpr-compliant/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: [ogImage("/es/blog/is-matomo-gdpr-compliant/")],
+    images: [ogImageEs("/es/blog/is-matomo-gdpr-compliant/")],
   },
   twitter: {
     card: "summary_large_image",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "¿Matomo cumple el RGPD?",
     description:
       "Sí, bajo seis condiciones acumulativas — y la exención es francesa, no europea. Lo que la configuración de exención te cuesta en medición.",
-    images: [ogImage("/es/blog/is-matomo-gdpr-compliant/")],
+    images: [ogImageEs("/es/blog/is-matomo-gdpr-compliant/")],
   },
   alternates: {
     canonical: "https://sealmetrics.com/es/blog/is-matomo-gdpr-compliant/",

@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/best-llm-for-data-analytics/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/best-llm-for-data-analytics.png"],
+    images: ["https://sealmetrics.com/og/es/blog/best-llm-for-data-analytics.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "El mejor LLM para analítica de datos no es el que te imaginas",
     description: "162 consultas en vivo, datos reales y una verdad de referencia sacada de la base de datos. Así elegimos de verdad el modelo que va dentro de Sealmetrics.",
-    images: ["https://sealmetrics.com/og/blog/best-llm-for-data-analytics.png"],
+    images: ["https://sealmetrics.com/og/es/blog/best-llm-for-data-analytics.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

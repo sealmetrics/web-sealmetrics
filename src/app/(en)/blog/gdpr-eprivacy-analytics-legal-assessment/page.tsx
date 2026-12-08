@@ -12,11 +12,11 @@ import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "Is Your Analytics GDPR-Compliant? A Legal Assessment",
+  title: "Is Your Analytics GDPR-Compliant? A Practical Checklist",
   description:
     "A plain-language legal assessment of web analytics under GDPR and ePrivacy — with a per-tool verdict for GA4, Matomo, Plausible, Piwik PRO and Sealmetrics.",
   openGraph: {
-    title: "Is Your Analytics GDPR-Compliant? A Legal Assessment of GA4, Matomo, Plausible and Sealmetrics",
+    title: "Is Your Analytics GDPR-Compliant? A Practical Checklist of GA4, Matomo, Plausible and Sealmetrics",
     description:
       "GDPR and ePrivacy are two different laws. Analytics has to clear both to run without a consent banner. Here is the legal test, and where each major tool lands.",
     type: "article",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Is Your Analytics GDPR-Compliant? A Legal Assessment of GA4, Matomo, Plausible and Sealmetrics",
+    title: "Is Your Analytics GDPR-Compliant? A Practical Checklist of GA4, Matomo, Plausible and Sealmetrics",
     description: "GDPR and ePrivacy are two different laws. Analytics has to clear both to run without a consent banner. Here is the legal test, and where each major tool lands.",
     images: [ogImage("/blog/gdpr-eprivacy-analytics-legal-assessment/")],
   },
@@ -165,7 +165,7 @@ export default function Page() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Is Your Analytics GDPR-Compliant?" }]} />
       <JsonLd
         data={articleSchema({
-          headline: "Is Your Analytics Actually GDPR-Compliant? A Legal Assessment",
+          headline: "Is Your Analytics Actually GDPR-Compliant? A Practical Checklist",
           description:
             "GDPR and ePrivacy are two different laws. Analytics has to clear both to run without a consent banner. Here is the legal test, and where GA4, Matomo, Plausible, Piwik PRO and Sealmetrics each land.",
           ...dates,

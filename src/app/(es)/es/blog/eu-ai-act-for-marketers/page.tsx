@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/eu-ai-act-for-marketers/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/eu-ai-act-for-marketers.png"],
+    images: ["https://sealmetrics.com/og/es/blog/eu-ai-act-for-marketers.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "El Reglamento Europeo de IA para marketers, sin jerga",
     description: "¿Proveedor o responsable del despliegue? Qué exige realmente la transparencia del artículo 50, qué recae en quien publica el modelo y un checklist para el 2 de agosto de 2026.",
-    images: ["https://sealmetrics.com/og/blog/eu-ai-act-for-marketers.png"],
+    images: ["https://sealmetrics.com/og/es/blog/eu-ai-act-for-marketers.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 /** Spanish edition of /blog/why-ga4-shows-direct-none; sources listed there. */
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "Por qué GA4 muestra tanto tráfico (direct) / (none)",
     description: SOCIAL,
     type: "article",
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
     url: `https://sealmetrics.com${URL}/`,
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Por qué GA4 muestra tanto tráfico (direct) / (none)",
     description: SOCIAL,
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
   },
   alternates: {
     canonical: `https://sealmetrics.com${URL}/`,

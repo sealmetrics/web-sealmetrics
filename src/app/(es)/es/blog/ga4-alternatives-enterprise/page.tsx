@@ -11,7 +11,7 @@ import {
 } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description:
       "En una tienda medida, GA4 no registró el 29% de las visitas. Compara 7 alternativas por completitud del dato, precio y features.",
     type: "article",
-    images: [ogImage("/es/blog/ga4-alternatives-enterprise/")],
+    images: [ogImageEs("/es/blog/ga4-alternatives-enterprise/")],
     url: "https://sealmetrics.com/es/blog/ga4-alternatives-enterprise/",
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "7 alternativas a GA4 para equipos de eCommerce en 2026",
     description: "En una tienda medida, GA4 no registró el 29% de las visitas. Compara 7 alternativas por completitud del dato, precio y features.",
-    images: [ogImage("/es/blog/ga4-alternatives-enterprise/")],
+    images: [ogImageEs("/es/blog/ga4-alternatives-enterprise/")],
   },
   alternates: {
     canonical: "https://sealmetrics.com/es/blog/ga4-alternatives-enterprise/",

@@ -281,7 +281,7 @@ export default function AnalyticsScriptsPage() {
               href="/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              How Consent Banners Destroy Your Analytics Data
+              How Consent Banners Reduce What Your Analytics Measures
             </Link>
           </div>
         </div>

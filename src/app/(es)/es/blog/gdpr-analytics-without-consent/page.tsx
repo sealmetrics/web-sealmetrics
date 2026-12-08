@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/gdpr-analytics-without-consent/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/gdpr-analytics-without-consent.png"],
+    images: ["https://sealmetrics.com/og/es/blog/gdpr-analytics-without-consent.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Cuándo necesita banner la analítica: RGPD y ePrivacy",
     description: "En ciertas condiciones, el RGPD y ePrivacy permiten medir audiencia sin consentimiento. Te explicamos cuáles.",
-    images: ["https://sealmetrics.com/og/blog/gdpr-analytics-without-consent.png"],
+    images: ["https://sealmetrics.com/og/es/blog/gdpr-analytics-without-consent.png"],
   },
   alternates: {
     languages: getAlternates("/blog/gdpr-analytics-without-consent"),

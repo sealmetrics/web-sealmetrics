@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/consent-banner-impact-on-analytics/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/consent-banner-impact-on-analytics.png"],
+    images: ["https://sealmetrics.com/og/es/blog/consent-banner-impact-on-analytics.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Cómo los banners de consentimiento destruyen tus datos de analítica",
     description: "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies. Esto es lo que le hace a tu analítica.",
-    images: ["https://sealmetrics.com/og/blog/consent-banner-impact-on-analytics.png"],
+    images: ["https://sealmetrics.com/og/es/blog/consent-banner-impact-on-analytics.png"],
   },
   alternates: {
     languages: getAlternates("/blog/consent-banner-impact-on-analytics"),

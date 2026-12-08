@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/our-ai-got-it-wrong-in-production/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/our-ai-got-it-wrong-in-production.png"],
+    images: ["https://sealmetrics.com/og/es/blog/our-ai-got-it-wrong-in-production.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Nuestra IA se equivocó en producción",
     description: "Un campo mal formado en un gráfico tumbó una respuesta entera. Lo que encontramos en 1 de 162 consultas del benchmark, cómo lo arreglamos en dos capas y qué nos enseñó sobre la salida estructurada de los LLM.",
-    images: ["https://sealmetrics.com/og/blog/our-ai-got-it-wrong-in-production.png"],
+    images: ["https://sealmetrics.com/og/es/blog/our-ai-got-it-wrong-in-production.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

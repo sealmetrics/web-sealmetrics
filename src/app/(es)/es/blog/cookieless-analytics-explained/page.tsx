@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/cookieless-analytics-explained/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/cookieless-analytics-explained.png"],
+    images: ["https://sealmetrics.com/og/es/blog/cookieless-analytics-explained.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Analítica cookieless explicada",
     description: "Cómo funciona la analítica sin cookies, qué cambia en tus datos y qué le toca evaluar a tu DPO.",
-    images: ["https://sealmetrics.com/og/blog/cookieless-analytics-explained.png"],
+    images: ["https://sealmetrics.com/og/es/blog/cookieless-analytics-explained.png"],
   },
   alternates: {
     languages: getAlternates("/blog/cookieless-analytics-explained"),

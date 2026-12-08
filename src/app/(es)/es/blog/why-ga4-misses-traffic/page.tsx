@@ -23,14 +23,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/why-ga4-misses-traffic/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/why-ga4-misses-traffic.png"],
+    images: ["https://sealmetrics.com/og/es/blog/why-ga4-misses-traffic.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: TITLE,
     description: "Consentimiento, bloqueadores y navegador esconden a GA4 parte de tu tráfico. El tamaño del hueco es de cada tienda: en Incapto, el 29% de las visitas.",
-    images: ["https://sealmetrics.com/og/blog/why-ga4-misses-traffic.png"],
+    images: ["https://sealmetrics.com/og/es/blog/why-ga4-misses-traffic.png"],
   },
   alternates: {
     languages: getAlternates("/blog/why-ga4-misses-traffic"),

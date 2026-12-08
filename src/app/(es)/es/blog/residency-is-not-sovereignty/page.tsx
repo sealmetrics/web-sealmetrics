@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/residency-is-not-sovereignty/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/residency-is-not-sovereignty.png"],
+    images: ["https://sealmetrics.com/og/es/blog/residency-is-not-sovereignty.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Residencia no es soberanía",
     description: "Una región europea no pone tus datos fuera del alcance legal de Estados Unidos. La diferencia, y cómo auditar a tu proveedor de analítica con IA.",
-    images: ["https://sealmetrics.com/og/blog/residency-is-not-sovereignty.png"],
+    images: ["https://sealmetrics.com/og/es/blog/residency-is-not-sovereignty.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

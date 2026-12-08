@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/how-we-benchmark-our-own-ai/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/how-we-benchmark-our-own-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/how-we-benchmark-our-own-ai.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Cómo hacemos el benchmark de nuestra propia IA",
     description: "Endpoint real, verdad de referencia en vivo, evaluadores deterministas, trampas adversarias, intervalos de confianza — y la tanda descartada que publicamos igualmente. Una metodología que otros equipos pueden copiar.",
-    images: ["https://sealmetrics.com/og/blog/how-we-benchmark-our-own-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/how-we-benchmark-our-own-ai.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

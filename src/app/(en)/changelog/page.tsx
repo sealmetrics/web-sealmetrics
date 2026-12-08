@@ -68,9 +68,9 @@ const entries = [
         desc: "A visit is engaged when it sees more than one page, and from August 31, 2026 only real page views count toward that. Microconversions (CTA clicks, scroll, pricing views) and conversions are still recorded and keep their full attribution — campaign, landing page, device — but no longer take part in how a visit is counted, and no longer restart a session when fired on a URL that still carries utm_* parameters. Expect your bounce rate to drop by around 9% on that date: the traffic is the same, the engaged visits are now counted properly. Historical data is not recalculated, so there is a step in the series. No action required.",
       },
       {
-        title: "Ephemeral session identifiers — rotated every day",
+        title: "No stored persistent identifier — re-keyed daily",
         type: "Improved",
-        desc: "The session identifier we use to count visits without cookies is now ephemeral: it expires and regenerates daily, and the key material behind each rotation is destroyed immediately afterwards. Activity from the same device can no longer be linked across days or across sites — by anyone, ourselves included. Your reports are unaffected and no action is required.",
+        desc: "We count visits without cookies and with no stored persistent identifier: the session key is re-keyed daily. Your reports are unaffected and no action is required.",
       },
       {
         title: "Click IDs are no longer stored",

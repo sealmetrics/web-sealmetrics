@@ -7,7 +7,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description:
       "Dato medido sin cookies, un MCP semántico que el modelo no puede malinterpretar, un playbook de analista codificado y guardarraíles arquitectónicos. Cómo Sealmetrics lo integra como LENS AI.",
     type: "article",
-    images: [ogImage("/es/blog/self-service-analytics-lens-ai/")],
+    images: [ogImageEs("/es/blog/self-service-analytics-lens-ai/")],
     url: "https://sealmetrics.com/es/blog/self-service-analytics-lens-ai/",
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Qué hace falta para que la analítica self-service funcione de verdad",
     description: "Dato medido sin cookies, un MCP semántico que el modelo no puede malinterpretar, un playbook de analista codificado y guardarraíles arquitectónicos. Cómo Sealmetrics lo integra como LENS AI.",
-    images: [ogImage("/es/blog/self-service-analytics-lens-ai/")],
+    images: [ogImageEs("/es/blog/self-service-analytics-lens-ai/")],
   },
   alternates: {
     canonical: "https://sealmetrics.com/es/blog/self-service-analytics-lens-ai/",
