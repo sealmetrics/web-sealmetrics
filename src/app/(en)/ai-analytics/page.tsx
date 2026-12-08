@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: "Is there AI analytics designed with GDPR in mind?",
-    a: "Sealmetrics is AI analytics designed with GDPR in mind from the architecture up; this is our self-assessment, not a certification. The measurement layer is cookieless and keeps no persistent identifier (data is pseudonymised, not anonymous), and the AI layer runs on private, EU-hosted infrastructure. With LENS private AI, inference runs on an open-weight model (gpt-oss-120b, Apache 2.0) hosted by Scaleway in Paris, while your analytics data stays in Dublin — both in the EU. Analytics data is hosted and processed only in the EU, is never shared with any company, and is never used to train third-party models.",
+    a: "Sealmetrics is AI analytics designed with GDPR in mind from the architecture up; this is our self-assessment, not a certification. The measurement layer is cookieless and keeps no persistent identifier (data is pseudonymised, not anonymous), and the AI layer runs on private, EU-hosted infrastructure. With LENS private AI, inference runs on an open-weight model (gpt-oss-120b, Apache 2.0) hosted by Scaleway in Paris, while your analytics data stays in the EU. Analytics data is hosted and processed only in the EU, is never shared with any company, and is never used to train third-party models.",
   },
   {
     q: "Can I connect ChatGPT or Claude to my analytics?",
@@ -96,7 +96,7 @@ const pillars = [
   {
     eyebrow: "The algorithm",
     title: "Private AI, in the EU",
-    body: "LENS private AI runs inference on an open-weight model (gpt-oss-120b) hosted by Scaleway in Paris, while your data stays in Dublin. Processed only in the EU, never shared, never trains third-party models.",
+    body: "LENS private AI runs inference on an open-weight model (gpt-oss-120b) hosted by Scaleway in Paris, while your data stays in the EU. Processed only in the EU, never shared, never trains third-party models.",
     metric: "EU-only",
     metricLabel: "inference + storage",
   },
@@ -129,7 +129,7 @@ const comparisonRows: Array<{ feature: string; generic: string; native: string }
   { feature: "Wrong-but-plausible answers", generic: "High — a staging column looks real", native: "Structurally constrained" },
   { feature: "Personal data exposure", generic: "Possible — raw rows carry PII", native: "No direct identifiers stored; the session identifier is pseudonymised and short-lived" },
   { feature: "Where inference runs", generic: "Warehouse creds to a US model", native: "Private AI in the EU, or your key" },
-  { feature: "Data residency", generic: "Mostly US", native: "EU — Dublin + Paris" },
+  { feature: "Data residency", generic: "Mostly US", native: "EU, with AI inference in Paris" },
   { feature: "Attribution", generic: "Whatever the schema encodes", native: "Last-click per session" },
   { feature: "Time to first answer", generic: "Build pipelines + dashboards", native: "Connect MCP, ask in words" },
 ];
@@ -338,7 +338,7 @@ export default function AiAnalyticsPage() {
                 cookieless analytics
               </Link>
               . Inference runs on an open-weight model (gpt-oss-120b) hosted by Scaleway in Paris; your analytics
-              data stays in Dublin. Both in the EU — never shared, never used to train third-party models.
+              data stays in the EU. Never shared, never used to train third-party models.
               Prefer your own stack? Bring your Anthropic, OpenAI or Gemini key instead.
             </p>
             <ul className="mt-7 space-y-3">
@@ -419,7 +419,7 @@ export default function AiAnalyticsPage() {
           </div>
           <p className="mt-10 text-[15px] leading-[1.6] text-ink-soft max-w-[720px]">
             The privacy case rests on architecture, not a certificate — designed with GDPR in mind (self-assessed, not certified),
-            visitor data hosted and processed in the EU (Dublin), DPA included. For the full posture, see{" "}
+            visitor data hosted and processed in the EU, DPA included. For the full posture, see{" "}
             <Link href="/security" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
               security &amp; compliance
             </Link>{" "}
@@ -445,7 +445,7 @@ export default function AiAnalyticsPage() {
             </h2>
             <p className="mt-6 text-[16.5px] leading-[1.65] text-ink-soft">
               Four steps, about two minutes. What makes this different from every other analytics MCP
-              is what sits behind it: the visitor data path is EU-only, hosted in Dublin; the model
+              is what sits behind it: the visitor data path is EU-only, hosted in the EU; the model
               runs on Scaleway in Paris or on your own key; and the measurement is aggregated and
               stores no direct identifier; the session identifier is pseudonymised and short-lived, so there is no persistent personal identifier to hand a model in the first place.
               Attribution is last-click on measured, unmodelled data — see{" "}

@@ -61,7 +61,7 @@ const preconditions = [
   {
     aspect: "Data residency",
     them: "Varies by configuration",
-    us: "EU-hosted, Dublin",
+    us: "EU-hosted",
   },
 ];
 
@@ -133,7 +133,7 @@ const FAQ = [
   {
     question: "Is AI analytics GDPR compliant?",
     answer:
-      "It depends on what the AI reads. Sealmetrics is cookieless and measures in aggregate, and visitor data is hosted and processed in the EU, in Dublin; that data is pseudonymised, not anonymous. The MCP server runs locally and stores no analytics data on the machine, authenticating over an API key the customer generates from their own dashboard.",
+      "It depends on what the AI reads. Sealmetrics is cookieless and measures in aggregate, and visitor data is hosted and processed in the EU; that data is pseudonymised, not anonymous. The MCP server runs locally and stores no analytics data on the machine, authenticating over an API key the customer generates from their own dashboard.",
   },
   {
     question: "Do I need a data team to use it?",
@@ -432,7 +432,7 @@ export default function Page() {
                 href="/security"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
-                hosted and processed in the EU, in Dublin
+                hosted and processed in the EU
               </Link>
               .
             </p>

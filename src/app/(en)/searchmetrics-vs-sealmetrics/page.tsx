@@ -70,7 +70,7 @@ export default function SearchmetricsVsSealmetricsPage() {
             platform based in Berlin. Conductor announced its acquisition in
             February 2023; searchmetrics.com now returns a permanent redirect to
             conductor.com. Sealmetrics is a cookieless web analytics
-            platform for eCommerce, founded in 2024 and hosted in Dublin, Ireland.
+            platform for eCommerce, founded in 2024 and hosted in the EU.
             It measures what visitors do on a site and attributes revenue using
             last-click, in aggregate. It does not measure keyword rankings,
             search visibility, or competitor SEO. If you are looking for
@@ -231,7 +231,7 @@ export default function SearchmetricsVsSealmetricsPage() {
               </Link>
               . It measures in aggregate — no individual profiles, no session
               reconstruction — and visitor data is hosted and processed in the
-              EU, in Dublin, Ireland.
+              EU, in the EU.
             </p>
             <p>
               The tools it genuinely competes with are the enterprise analytics

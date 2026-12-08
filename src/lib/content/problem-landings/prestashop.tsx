@@ -56,7 +56,7 @@ export const prestashopEn: ProblemLandingContent = {
     "A consent-gated analytics tag does not see the shoppers who reject the banner, so the channel behind their orders disappears from your reports. The Sealmetrics module for PrestaShop 1.7+ and 8.x tracks the funnel from product view to purchase, in every store language, without setting a cookie or collecting customer data.",
   heroPrimary: { label: "See the install", href: "#method" },
   heroSecondary: { label: "Compare with Magento", href: "/platforms/magento/" },
-  heroMicro: "PrestaShop 1.7+ and 8.x · PHP 7.2+ · no cookies · EU-hosted in Dublin",
+  heroMicro: "PrestaShop 1.7+ and 8.x · PHP 7.2+ · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -240,7 +240,7 @@ export const prestashopEs: ProblemLandingContent = {
     "Una etiqueta de analítica que espera al consentimiento no ve a los compradores que rechazan el banner, así que el canal detrás de sus pedidos desaparece de tus informes. El módulo de Sealmetrics para PrestaShop 1.7+ y 8.x mide el funnel desde la ficha de producto hasta la compra, en todos los idiomas de la tienda, sin instalar cookies ni recoger datos de clientes.",
   heroPrimary: { label: "Ver la instalación", href: "#method" },
   heroSecondary: { label: "Comparar con Magento", href: "/es/platforms/magento/" },
-  heroMicro: "PrestaShop 1.7+ y 8.x · PHP 7.2+ · sin cookies · alojado en Dublín",
+  heroMicro: "PrestaShop 1.7+ y 8.x · PHP 7.2+ · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

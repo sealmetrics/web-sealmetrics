@@ -503,7 +503,7 @@ export default function HowWeBenchmarkOurOwnAiPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Montando la evaluación de tu propio asistente de IA? Ve primero en una demo cómo responde LENS sobre tu tráfico real — gpt-oss-120b en Scaleway París, con el dato en Dublín."
+            hook="¿Montando la evaluación de tu propio asistente de IA? Ve primero en una demo cómo responde LENS sobre tu tráfico real — gpt-oss-120b en Scaleway París, con el dato en la UE."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

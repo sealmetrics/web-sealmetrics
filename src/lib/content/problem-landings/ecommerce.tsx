@@ -57,7 +57,7 @@ export const ecommerceEn: ProblemLandingContent = {
     "Shopify, WooCommerce or Magento records every order. The channel behind it comes from analytics that loses visitors at the consent banner and from ad platforms that credit themselves. Sealmetrics measures channels, the purchase funnel and the products each channel sells without cookies, checked against your store's own orders before you move budget.",
   heroPrimary: { label: "See how to read the store", href: "#method" },
   heroSecondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
-  heroMicro: "Shopify · WooCommerce · Magento 2 · last click per session · no cookies · EU-hosted in Dublin",
+  heroMicro: "Shopify · WooCommerce · Magento 2 · last click per session · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -243,7 +243,7 @@ export const ecommerceEs: ProblemLandingContent = {
     "Shopify, WooCommerce o Magento registran cada pedido. El canal que hay detrás sale de una analítica que pierde visitas en el banner de consentimiento y de unas plataformas publicitarias que se atribuyen las ventas. Sealmetrics mide canales, embudo de compra y productos vendidos por canal sin cookies, contrastados con los pedidos de tu tienda antes de mover presupuesto.",
   heroPrimary: { label: "Ver cómo leer la tienda", href: "#method" },
   heroSecondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
-  heroMicro: "Shopify · WooCommerce · Magento 2 · último clic por sesión · sin cookies · alojado en Dublín",
+  heroMicro: "Shopify · WooCommerce · Magento 2 · último clic por sesión · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

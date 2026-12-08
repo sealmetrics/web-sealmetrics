@@ -63,7 +63,7 @@ export default function FirstPartyDataCollectionPage() {
           <p>A share of EU users, larger on desktop and in technical audiences, run ad blockers that specifically target third-party analytics requests. First-party data collection avoids most of this loss — not through deception, but by fundamentally changing the data path to be genuinely first-party.</p>
           <p>Combined with <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>, first-party collection eliminates two of the three major <Link href="/glossary/data-loss-in-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data loss</Link> vectors: ad blocker blocking and browser cookie restrictions.</p>
         </div>
-        <CommercialModule hook="Sealmetrics is first-party by design: your domain, your data, EU-hosted in Dublin. See what that changes in your numbers." />
+        <CommercialModule hook="Sealmetrics is first-party by design: your domain, your data, EU-hosted. See what that changes in your numbers." />
 
         <RelatedGlossaryTerms slug="first-party-data-collection" />
         <div className="mt-10 pt-6 border-t border-warm-100">

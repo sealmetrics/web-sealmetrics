@@ -57,7 +57,7 @@ export const agenciesEn: ProblemLandingContent = {
     "Your results come from the platforms you run and the client's GA4, and the client knows both have a stake in the answer. Sealmetrics gives agency and client one measured layer, cookieless and checked against the client's orders. The client owns the organization; your team works inside it with one login across every client.",
   heroPrimary: { label: "See the client setup", href: "#method" },
   heroSecondary: { label: "Read the Palladium case", href: "/case-studies/palladium-hotel-group/" },
-  heroMicro: "One organization per client · one login across clients · last click per session · EU-hosted in Dublin",
+  heroMicro: "One organization per client · one login across clients · last click per session · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -244,7 +244,7 @@ export const agenciesEs: ProblemLandingContent = {
     "Tus resultados salen de las plataformas que gestionas y del GA4 del cliente, y el cliente sabe que ambos tienen interés en la respuesta. Sealmetrics da a agencia y cliente una misma capa medida, sin cookies y contrastada con los pedidos del cliente. El cliente es dueño de la organización; tu equipo trabaja dentro con un solo acceso para todos los clientes.",
   heroPrimary: { label: "Ver cómo se configura un cliente", href: "#method" },
   heroSecondary: { label: "Leer el caso Palladium", href: "/es/case-studies/palladium-hotel-group/" },
-  heroMicro: "Una organización por cliente · un acceso para todos · último clic por sesión · alojado en Dublín",
+  heroMicro: "Una organización por cliente · un acceso para todos · último clic por sesión · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

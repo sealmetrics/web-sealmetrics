@@ -86,7 +86,7 @@ const FAQ = [
   },
   {
     "question": "What happens to my data with cookieless analytics?",
-    "answer": "Sealmetrics analytics data is hosted and processed only in the EU (Dublin, Ireland), with 24-month retention of aggregated reports. No IP addresses are stored, there are no persistent identifiers, and reports are always aggregated. The architecture is designed to comply with the GDPR (self-assessed, not certified)."
+    "answer": "Sealmetrics analytics data is hosted and processed only in the EU, with 24-month retention of aggregated reports. No IP addresses are stored, there are no persistent identifiers, and reports are always aggregated. The architecture is designed to comply with the GDPR (self-assessed, not certified)."
   },
   {
     "question": "How do I explain cookieless analytics to my DPO?",

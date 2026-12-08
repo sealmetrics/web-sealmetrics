@@ -17,7 +17,7 @@ Plausible facts checked 2026-09-04 on plausible.io; each row links to the page i
 | Licence | Proprietary | AGPLv3 ([source](https://plausible.io/about)) |
 | Identifier between pageviews | Hash of standard device characteristics computed in the browser, not derived from IP, never written to the device; re-keyed server-side with a daily salt destroyed on rotation; live session ~2 h ([details](/docs/security-privacy/what-we-track/)) | `hash(daily_salt + website_domain + ip_address + user_agent)`, salt rotated every 24 h ([source](https://plausible.io/data-policy)) |
 | Visitor IP address | Never stored; country from browser timezone ([details](/docs/security-privacy/country-detection/)) | Input to the hash and to geolocation; raw IP not stored ([source](https://plausible.io/data-policy)) |
-| Data residency | Dublin, Ireland only ([details](/docs/security-privacy/data-location/)) | Hetzner servers in Falkenstein, Germany ([source](https://plausible.io/privacy-focused-web-analytics)) |
+| Data residency | EU only ([details](/docs/security-privacy/data-location/)) | Hetzner servers in Falkenstein, Germany ([source](https://plausible.io/privacy-focused-web-analytics)) |
 | Vendor's position on consent | No blanket claim: whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/) | "No need for cookie banners or GDPR consent" ([source](https://plausible.io/)) |
 | Cookies / local storage | None | "We do not use cookies, browser cache or local storage" ([source](https://plausible.io/data-policy)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | 2.8 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) |

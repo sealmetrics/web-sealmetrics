@@ -42,7 +42,7 @@ const copy = {
       "Sealmetrics connects aggregate traffic, recorded revenue, decision-ready reports and AI supervision in one EU-hosted platform. No stitched-together evidence. No modeled fill-ins presented as observation.",
     heroLink: "Inspect the four layers",
     howLink: "See how measurement works",
-    heroProof: "Cookieless capture · declared last-click attribution · EU-hosted in Dublin",
+    heroProof: "Cookieless capture · declared last-click attribution · EU-hosted",
     boardTop: "Platform signal map",
     boardLive: "Defined inputs",
     boardLayers: [
@@ -147,7 +147,7 @@ const copy = {
       "Sealmetrics conecta tráfico agregado, ingresos registrados, reporting para decidir y supervisión de IA en una plataforma alojada en la UE. Sin evidencias pegadas a posteriori. Sin presentar estimaciones como observación.",
     heroLink: "Revisa las cuatro capas",
     howLink: "Mira cómo funciona la medición",
-    heroProof: "Captura sin cookies · atribución last-click declarada · alojado en Dublín",
+    heroProof: "Captura sin cookies · atribución last-click declarada · alojado en la UE",
     boardTop: "Mapa de señales de la plataforma",
     boardLive: "Inputs definidos",
     boardLayers: [

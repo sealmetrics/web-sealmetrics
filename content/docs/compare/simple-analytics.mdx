@@ -4,7 +4,7 @@ description: "Both skip cookies and IPs and get country from timezone. Simple An
 heading: "Sealmetrics vs Simple Analytics"
 ---
 
-Sealmetrics and Simple Analytics are the two tools in this section with the most similar privacy architecture: neither sets cookies, neither stores IP addresses, and both derive the visitor's country from the browser timezone rather than from the IP. The main difference is scope — Simple Analytics is a deliberately minimal dashboard hosted in the Netherlands, while Sealmetrics is built around conversion attribution, eCommerce data and an AI layer, hosted in Dublin.
+Sealmetrics and Simple Analytics are the two tools in this section with the most similar privacy architecture: neither sets cookies, neither stores IP addresses, and both derive the visitor's country from the browser timezone rather than from the IP. The main difference is scope — Simple Analytics is a deliberately minimal dashboard hosted in the Netherlands, while Sealmetrics is built around conversion attribution, eCommerce data and an AI layer, hosted in the EU.
 
 ## Side-by-side
 
@@ -17,7 +17,7 @@ Simple Analytics facts checked 2026-09-04 on simpleanalytics.com and docs.simple
 | Licence | Proprietary | Not published |
 | Identifier between pageviews | Hash of standard device characteristics computed in the browser, not derived from IP, never written to the device; re-keyed server-side with a daily salt destroyed on rotation; live session ~2 h ([details](/docs/security-privacy/what-we-track/)) | None; a visit is counted unique when the Referer hostname differs from the current domain ([source](https://docs.simpleanalytics.com/what-we-collect)) |
 | Visitor IP address | Never stored; country from browser timezone ([details](/docs/security-privacy/country-detection/)) | "We do NOT collect or store IP addresses"; country from the visitor's timezone ([source](https://docs.simpleanalytics.com/what-we-collect)) |
-| Data residency | Dublin, Ireland only ([details](/docs/security-privacy/data-location/)) | The Netherlands ([source](https://docs.simpleanalytics.com/compliance)) |
+| Data residency | EU only ([details](/docs/security-privacy/data-location/)) | The Netherlands ([source](https://docs.simpleanalytics.com/compliance)) |
 | Vendor's position on consent | No blanket claim: whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/) | No consent needed, citing ICO guidance on techniques that do not store or access information on the device ([source](https://docs.simpleanalytics.com/compliance)) |
 | Cookies | None | "We do NOT set any cookies (or use similar technologies)" ([source](https://docs.simpleanalytics.com/what-we-collect)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | 9.4 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) |
@@ -33,7 +33,7 @@ Sealmetrics collects URL, referrer, timestamp and browser timezone per hit (the 
 
 - You want a free plan for a small site and a dashboard you can read in ten seconds.
 - You want time on page and scroll depth reported on every page out of the box.
-- Hosting in the Netherlands specifically fits your review better than hosting in Ireland.
+- Your review requires hosting in the Netherlands specifically.
 
 ## When Sealmetrics is the better choice
 

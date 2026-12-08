@@ -323,7 +323,7 @@ export default function CookielessAnalyticsGuidePage() {
               <li>ePrivacy Article 5(3): nothing written to the device; reading browser properties for the session identifier is assessed against the audience-measurement criteria</li>
               <li>Designed to meet the CNIL&apos;s exemption criteria (self-assessed)</li>
               <li>Data minimisation as the starting point</li>
-              <li>Analytics data hosted and processed only in the EU (Dublin)</li>
+              <li>Analytics data hosted and processed only in the EU</li>
             </ul>
             <h3 className={h3}>4. Better Performance</h3>
             <p><strong>Technical advantages</strong>:</p>
@@ -348,7 +348,7 @@ export default function CookielessAnalyticsGuidePage() {
             <p><strong>Sealmetrics approach</strong>: we don&apos;t track users across sessions. Each visit is independent.</p>
             <h3 className={h3}>Question 5: Where is data processed?</h3>
             <p><strong>GDPR concern</strong>: transfers to the US or other third countries need additional safeguards, a question the Schrems II ruling made central.</p>
-            <p><strong>Sealmetrics answer</strong>: analytics data is hosted and processed only in the EU (Dublin). Service emails go through Resend (US) under SCCs.</p>
+            <p><strong>Sealmetrics answer</strong>: analytics data is hosted and processed only in the EU. Service emails go through Resend (US) under SCCs.</p>
             <h3 className={h3}>Question 6: How complex is implementation?</h3>
             <p><strong>Time consideration</strong>: some tools need configuration to run without cookies.</p>
             <p><strong>Sealmetrics reality</strong>: cookieless by default; installation takes 5 to 30 minutes depending on the platform.</p>
@@ -376,7 +376,7 @@ export default function CookielessAnalyticsGuidePage() {
             <h3 className={h3}>Step 5: Update Privacy Policy</h3>
             <p>Replace the analytics part of your cookie section with something like:</p>
             <blockquote className={quote}>
-              <p>&quot;We use Sealmetrics, a cookieless analytics platform, to understand how visitors use our website. Sealmetrics does not use cookies, does not store IP addresses, stores nothing on your device, and cannot track you across different websites or visits. No persistent identifier is stored: the device hash computed in your browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are always aggregated. Analytics data is retained for 24 months and hosted and processed only in the EU (Dublin, Ireland).&quot;</p>
+              <p>&quot;We use Sealmetrics, a cookieless analytics platform, to understand how visitors use our website. Sealmetrics does not use cookies, does not store IP addresses, stores nothing on your device, and cannot track you across different websites or visits. No persistent identifier is stored: the device hash computed in your browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are always aggregated. Analytics data is retained for 24 months and hosted and processed only in the EU.&quot;</p>
             </blockquote>
             <h2 className={h2}>Common Misconceptions About Cookieless Analytics</h2>
             <h3 className={h3}>Misconception 1: &quot;Cookieless means less accurate data&quot;</h3>
@@ -428,7 +428,7 @@ export default function CookielessAnalyticsGuidePage() {
               <li><strong>No stored persistent identifier</strong>: the device hash is re-keyed daily on our servers with a key that is then destroyed</li>
               <li><strong>No IP storage</strong></li>
               <li><strong>Cookieless by default</strong></li>
-              <li><strong>EU-hosted</strong>: analytics data is hosted and processed only in the EU (Dublin)</li>
+              <li><strong>EU-hosted</strong>: analytics data is hosted and processed only in the EU</li>
             </ul>
             <p>The broader case is set out in <Link href="/cookieless-analytics" className={link}>cookieless analytics and consent</Link>.</p>
           </div>

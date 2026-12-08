@@ -66,7 +66,7 @@ const criteria = [
     n: "04",
     title: "EU-only processing",
     requirement: "DSK and BfDI positions emphasise EU residency to avoid Schrems II transfer concerns layered on top of TDDDG questions.",
-    us: "Visitor data is hosted and processed in the EU (Dublin, Ireland), so no third-country transfer of visitor data occurs.",
+    us: "Visitor data is hosted and processed in the EU, so no third-country transfer of visitor data occurs.",
   },
 ];
 

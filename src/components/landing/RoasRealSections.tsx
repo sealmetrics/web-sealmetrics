@@ -352,9 +352,9 @@ const PBD = [
   },
   {
     k: "Región del dato",
-    v: "Dublín",
-    t: "El dato analítico no sale de Irlanda",
-    d: "Alojamiento, base de datos y backups en Dublín. Sin transferencias internacionales que dependan de un marco de adecuación en discusión política y judicial.",
+    v: "UE",
+    t: "El dato analítico se aloja y trata en la UE",
+    d: "Alojamiento, base de datos y backups en la UE. Sin transferencias internacionales que dependan de un marco de adecuación en discusión política y judicial.",
   },
   {
     k: "Documentos públicos",

@@ -533,7 +533,7 @@ function ChapterOneBody() {
             </h3>
             <p className="text-[1rem] leading-[1.7] text-ink m-0">
               No cookies, no localStorage, no persistent identifier. Visitor
-              data hosted and processed in the EU (Dublin). Designed with GDPR
+              data hosted and processed in the EU. Designed with GDPR
               and ePrivacy in mind (self-assessed, not certified); whether
               consent is required depends on your authority and on what you
               measure. The legal grounding lives at{" "}
@@ -623,7 +623,7 @@ function ChapterFiveBody() {
       </h2>
       <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
         All event processing runs in owned infrastructure in{" "}
-        <strong className="font-semibold text-ink">Dublin, Ireland</strong> —
+        <strong className="font-semibold text-ink">EU</strong> —
         European Union, no traffic transiting the United States, no
         sub-processors outside the EEA in the visitor data path. This includes
         pixel ingestion, validation, attribution, and storage. The only
@@ -639,7 +639,7 @@ function ChapterFiveBody() {
       <div className="my-12 rounded-[14px] border border-warm-100 bg-white overflow-hidden">
         <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-warm-100">
           {[
-            { label: "Region", value: "Dublin, IE", sub: "EU-West" },
+            { label: "Region", value: "EU", sub: "EU-West" },
             { label: "Edge POPs", value: "12", sub: "Global CDN" },
             { label: "Non-EEA sub-processors on visitor data", value: "0", sub: "Resend (US) only for account emails" },
           ].map((m) => (
@@ -1615,7 +1615,7 @@ function ChapterSixBody() {
         Sealmetrics avoids this entirely. All visitor-data processing — pixel
         ingestion, validation, attribution, storage — runs in owned
         infrastructure in{" "}
-        <strong className="font-semibold text-ink">Dublin, Ireland</strong>.
+        <strong className="font-semibold text-ink">EU</strong>.
         Zero US sub-processors for the data plane. No AWS, no Google Cloud,
         no Snowflake. CDN edge sits on EU/UK PoPs operated by EU providers.
         See{" "}
@@ -2288,7 +2288,7 @@ function ChapterElevenBody() {
         <>
           Court of Justice EU ruling, July 2020, that invalidated the
           Privacy Shield framework for US data transfers. The reason our
-          infrastructure runs in Dublin with zero US sub-processors for the
+          infrastructure runs in the EU with zero US sub-processors for the
           data plane.
         </>
       ),
@@ -2683,7 +2683,7 @@ function ChapterSevenBody() {
   const includedAlways = [
     "No cookies · no sampling, ever",
     "Session-scoped last-click revenue attribution",
-    "EU-hosted in Dublin · no US sub-processors on visitor data",
+    "EU-hosted · no US sub-processors on visitor data",
     "Designed with GDPR in mind · DPA included",
     "MCP server + BigQuery export + full API",
     "Unlimited sites and users",
@@ -2765,7 +2765,7 @@ function ChapterSevenBody() {
     },
     {
       label: "Default data residency",
-      us: "EU · Dublin",
+      us: "EU",
       ga360: "US (regional options)",
       adobe: "US (regional options)",
       piwik: "EU",

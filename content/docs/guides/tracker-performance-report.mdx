@@ -5,7 +5,7 @@ description: "Sealmetrics t.js is 2.2 KB uncompressed (3 Dec 2026) — ~6× ligh
 date: 2026-07-24
 ---
 
-The current Sealmetrics tracker is **2.2 KB uncompressed** (measured 3 December 2026; every figure in this report that compares scripts is uncompressed) — about 6× less than the legacy Sealmetrics v1 tracker and roughly 202× less than GA4's `gtag.js`. The two open-source-lineage alternatives sit in between and much closer to GA4 than to Sealmetrics: Piwik PRO's `ppms.js` is ~32× larger than `t.js`, Matomo's `matomo.js` ~103× larger. That weight, combined with a single-step dispatch chain and an ingestion pipeline rebuilt from scratch (Go → RabbitMQ → ClickHouse), translates into more hits captured: dual-tagged sites (running both Sealmetrics trackers in parallel) measure **25–30% more traffic on average with the current tracker than with v1**, with the gain concentrated in mobile traffic and in visitors geographically far from our Dublin servers.
+The current Sealmetrics tracker is **2.2 KB uncompressed** (measured 3 December 2026; every figure in this report that compares scripts is uncompressed) — about 6× less than the legacy Sealmetrics v1 tracker and roughly 202× less than GA4's `gtag.js`. The two open-source-lineage alternatives sit in between and much closer to GA4 than to Sealmetrics: Piwik PRO's `ppms.js` is ~32× larger than `t.js`, Matomo's `matomo.js` ~103× larger. That weight, combined with a single-step dispatch chain and an ingestion pipeline rebuilt from scratch (Go → RabbitMQ → ClickHouse), translates into more hits captured: dual-tagged sites (running both Sealmetrics trackers in parallel) measure **25–30% more traffic on average with the current tracker than with v1**, with the gain concentrated in mobile traffic and in visitors geographically far from our EU servers.
 
 **Key numbers at a glance:**
 
@@ -124,7 +124,7 @@ This is a **script-weight measurement only**. The delivery-chain, latency, time-
 |---|---|---|---|
 | Protocol | HTTP/2 | HTTP/1.1 | HTTP/2 + HTTP/3 |
 | Compression | none (served uncompressed as of 3 Dec 2026) | none | gzip |
-| Origin | Dedicated Go service (Dublin) | nginx (Dublin) | Google global anycast CDN |
+| Origin | Dedicated Go service (EU) | nginx (EU) | Google global anycast CDN |
 | Requests until first hit | 1 script → immediate beacon | loader + script + hit (2 steps) | gtag script + collect on a 2nd domain |
 | Hit transport | `sendBeacon` — survives page close | standard request after tracker loads | beacon/fetch after evaluating ~437 KB |
 | Data pipeline | Go → RabbitMQ → ClickHouse (columnar, real time) | legacy monolithic stack | batch processing; reports lag 24–48 h with thresholds |
@@ -140,7 +140,7 @@ Median of 3 samples with warm DNS. Even in the best possible network scenario, t
 | Time to first byte | ~110 ms | ~190–280 ms | ~110–140 ms |
 | Script fully downloaded | **~110 ms** | ~190–340 ms | ~210–290 ms |
 
-GA4 wins on network proximity (a Google edge in every city) but loses it all on volume: even with a better RTT, downloading the gtag.js payload took about twice as long as downloading `t.js` from Dublin in the July 2026 latency run — and after that, ~437 KB of JavaScript still has to be parsed on the visitor's device.
+GA4 wins on network proximity (a Google edge in every city) but loses it all on volume: even with a better RTT, downloading the gtag.js payload took about twice as long as downloading `t.js` from the EU in the July 2026 latency run — and after that, ~437 KB of JavaScript still has to be parsed on the visitor's device.
 
 ## Time to first hit: four network scenarios
 
@@ -152,7 +152,7 @@ They model the technical chain from the moment the tag fires — a visitor with 
 
 :::
 
-**Fiber / fast 4G · Spain** (RTT ~30 ms to Dublin, ~15 ms to Google edge, fast CPU):
+**Fiber / fast 4G · Spain** (RTT ~30 ms to the EU, ~15 ms to Google edge, fast CPU):
 
 | | Connection | Download | CPU | Hit dispatch | Total |
 |---|---|---|---|---|---|
@@ -162,7 +162,7 @@ They model the technical chain from the moment the tag fires — a visitor with 
 
 GA4's connection phase is the shortest of the three — its edge is 15 ms away. It still finishes last: download and CPU consume the advantage twenty times over.
 
-**Mid 4G · mobile** (RTT ~80 ms to Dublin, ~50 ms to edge, 8 Mbps, mid-range CPU):
+**Mid 4G · mobile** (RTT ~80 ms to the EU, ~50 ms to edge, 8 Mbps, mid-range CPU):
 
 | | Connection | Download | CPU | Hit dispatch | Total |
 |---|---|---|---|---|---|
@@ -182,7 +182,7 @@ On a mid-range phone, CPU becomes GA4's largest phase: parsing ~437 KB costs mor
 
 At 1.5 Mbps, GA4 spends ~3.4 s just downloading and parsing. The current tracker has had the hit delivered for 3 seconds by the time gtag is still downloading.
 
-**Remote visitor · e.g. LATAM → Dublin** (RTT ~220 ms to Dublin, ~30 ms to local Google edge, 10 Mbps):
+**Remote visitor · e.g. LATAM → EU** (RTT ~220 ms to the EU, ~30 ms to local Google edge, 10 Mbps):
 
 | | Connection | Download | CPU | Hit dispatch | Total |
 |---|---|---|---|---|---|
@@ -190,7 +190,7 @@ At 1.5 Mbps, GA4 spends ~3.4 s just downloading and parsing. The current tracker
 | Sealmetrics v1 | ~680 ms | ~500 ms | ~40 ms | ~250 ms | ~1.4–1.9 s |
 | GA4 | ~80 ms | ~330 ms | ~450 ms | ~140 ms | ~0.9–1.4 s |
 
-The most illustrative case: GA4 has its best connection here (an edge in the visitor's own city) and Sealmetrics its worst (2 round-trips of ~220 ms to Dublin). Even with that network disadvantage, **the current tracker delivers the hit first**: its download and CPU phases are so small that distance is the only thing it pays for. GA4 wins the connection and loses the race on volume and CPU.
+The most illustrative case: GA4 has its best connection here (an edge in the visitor's own city) and Sealmetrics its worst (2 round-trips of ~220 ms to the EU). Even with that network disadvantage, **the current tracker delivers the hit first**: its download and CPU phases are so small that distance is the only thing it pays for. GA4 wins the connection and loses the race on volume and CPU.
 
 ### Round-trips and bytes
 
@@ -254,7 +254,7 @@ GA4 also uses beacon-style transport — its problem is not the transport but th
 
 | Comparison | Traffic difference | Where it comes from |
 |---|---|---|
-| Current vs legacy v1 | **+25–30% on average** | Observed on dual-tagged accounts (both trackers in parallel on the same site). Gain concentrated in mobile traffic, slow connections, and visitors far from Dublin: earlier fire, race-free chain, `sendBeacon`, HTTP/2, and HTTP/2. |
+| Current vs legacy v1 | **+25–30% on average** | Observed on dual-tagged accounts (both trackers in parallel on the same site). Gain concentrated in mobile traffic, slow connections, and visitors far from the EU: earlier fire, race-free chain, `sendBeacon`, HTTP/2, and HTTP/2. |
 | Current vs GA4 (EU markets) | **Specific to each site** | GA4 loses visitors who reject or ignore the consent banner, and two more the Sealmetrics tracker does not share: blocking of Google domains by browsers and filter lists (partially overlapping), and abandonment before gtag fires. How large these losses are depends on the site — measure it side by side; in the [Incapto case](https://sealmetrics.com/case-studies/incapto/) (one store, not a benchmark), GA4 did not record 29% of real visits. |
 
 ### Session window change ("Rejoined Traffic"): 6 h → 2 h

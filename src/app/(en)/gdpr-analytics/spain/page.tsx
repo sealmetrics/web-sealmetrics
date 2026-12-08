@@ -66,7 +66,7 @@ const criteria = [
     n: "04",
     title: "EU residency",
     requirement: "Spanish authorities emphasise EU-only processing to keep Schrems II transfer concerns out of the analysis.",
-    us: "Visitor data is hosted and processed in the EU (Dublin, Ireland). No third-country transfer of visitor data occurs.",
+    us: "Visitor data is hosted and processed in the EU. No third-country transfer of visitor data occurs.",
   },
 ];
 
@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: "Is Sealmetrics suitable for Spanish public-sector sites?",
-    a: "It can be. Public-sector procurement in Spain typically requires processing with no US transfer, a signed DPA under GDPR Art. 28, and either explicit consent or an exemption. Sealmetrics provides visitor data hosted and processed in the EU (Dublin) and a pre-filled DPA. Whether the LSSI-CE 22.2 exemption applies depends on your deployment and on what you measure, and is for your DPO to assess.",
+    a: "It can be. Public-sector procurement in Spain typically requires processing with no US transfer, a signed DPA under GDPR Art. 28, and either explicit consent or an exemption. Sealmetrics provides visitor data hosted and processed in the EU and a pre-filled DPA. Whether the LSSI-CE 22.2 exemption applies depends on your deployment and on what you measure, and is for your DPO to assess.",
   },
   {
     q: "What does the privacy policy still need to say?",
@@ -215,7 +215,7 @@ export default function GdprAnalyticsSpainPage() {
 
           <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-muted-light list-none pl-0">
             {[
-              "Analytics data hosted and processed only in the EU (Dublin); the only US sub-processor, Resend, sends account emails under SCCs + DPF.",
+              "Analytics data hosted and processed only in the EU; the only US sub-processor, Resend, sends account emails under SCCs + DPF.",
               "Signed DPA under GDPR Art. 28, available pre-filled for counter-signature.",
               "DPA and Security Overview published; further documentation on request.",
               "ENS / ISO posture documented (we are not currently ISO 27001 or SOC 2 certified — the roadmap and controls operated today are documented in full).",

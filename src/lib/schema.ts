@@ -231,7 +231,7 @@ export function verticalSoftwareApplicationSchema(props: {
       "No cookies and nothing stored on the device",
       "Designed with the GDPR in mind (self-assessed, not certified)",
       "Last-click revenue attribution",
-      "EU-hosted in Dublin, Ireland",
+      "EU-hosted",
     ],
   };
 }

@@ -1,6 +1,6 @@
 ---
 title: "Sealmetrics vs GA4: cookie-based vs cookieless measurement"
-description: "GA4 relies on a first-party cookie and on visitor consent in the EU. Sealmetrics sets no cookies, stores no IPs and keeps visitor data in Dublin, Ireland."
+description: "GA4 relies on a first-party cookie and on visitor consent in the EU. Sealmetrics sets no cookies, stores no IPs and keeps visitor data in the EU."
 heading: "Sealmetrics vs Google Analytics 4"
 ---
 
@@ -16,7 +16,7 @@ Google facts checked 2026-09-04 on Google's own help pages; each row links to th
 | Hosting model | Managed cloud only | Managed cloud only ([source](https://support.google.com/analytics/answer/6004245)) |
 | Identifier between pageviews | Device-characteristics hash computed in the browser, not derived from IP, never written to the device (no cookies or localStorage); re-keyed server-side with a daily salt; live session ~2 h ([details](/docs/security-privacy/what-we-track/)) | First-party cookie `_ga` with a 2-year default expiry, used "to distinguish users" ([source](https://support.google.com/analytics/answer/11397207)) |
 | Visitor IP address | Never stored; country derived from browser timezone ([details](/docs/security-privacy/country-detection/)) | Not logged or stored for EU/UK/CH users; used for geolocation and then discarded ([source](https://support.google.com/analytics/answer/12017362)) |
-| Data residency | Dublin, Ireland only ([details](/docs/security-privacy/data-location/)) | EU device data collected on EU servers "before forwarding traffic to Analytics servers for processing"; final location not stated ([source](https://support.google.com/analytics/answer/12017362)) |
+| Data residency | EU only ([details](/docs/security-privacy/data-location/)) | EU device data collected on EU servers "before forwarding traffic to Analytics servers for processing"; final location not stated ([source](https://support.google.com/analytics/answer/12017362)) |
 | Vendor's position on consent | No blanket claim; see the introduction above | Consent required for cookies "where legally required" under Google's EU User Consent Policy ([source](https://www.google.com/about/company/user-consent-policy/)) |
 | Behaviour when consent is denied | Depends on your deployment and your authority; see the introduction above | Tags send cookieless pings; gaps filled by conversion and behavioural modelling ([source](https://support.google.com/analytics/answer/9976101)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | Not published; Sealmetrics measured ~437 KB on 3 Dec 2026 ([method](/docs/guides/tracker-performance-report/)) |
@@ -62,7 +62,7 @@ For anything that requires following an individual — unique visitors, session 
 :::note[In short]
 
 - GA4's identifier is a 2-year cookie, so EU measurement depends on the banner; Sealmetrics uses no cookie and stores nothing on the device.
-- GA4 discards EU IPs after geolocation; Sealmetrics never uses the IP for geolocation and hosts and processes analytics data only in the EU (Dublin).
+- GA4 discards EU IPs after geolocation; Sealmetrics never uses the IP for geolocation and hosts and processes analytics data only in the EU.
 - GA4 offers user-level analysis and Google Ads audience sync; Sealmetrics trades those for cookieless, aggregate measurement.
 
 :::

@@ -84,7 +84,7 @@ export default function VsGA4Page() {
         }
         bullets={[
           <>GA4: consent-gated, sampled, US-hosted, Google-owned — best for Google Ads conduit.</>,
-          <>Sealmetrics: cookieless, unsampled, visitor data hosted and processed in the EU (Dublin) — best for revenue decisions.</>,
+          <>Sealmetrics: cookieless, unsampled, visitor data hosted and processed in the EU — best for revenue decisions.</>,
           <>No migration required — drop the pixel alongside GA4 and compare your own numbers.</>,
         ]}
       />

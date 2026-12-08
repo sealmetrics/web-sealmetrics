@@ -59,7 +59,7 @@ const facts: { label: string; value: React.ReactNode }[] = [
   { label: "Client registration", value: "Dynamic — no client ID to request" },
   { label: "Scopes", value: <code>analytics:read · offline_access</code> },
   { label: "Identity", value: "Each user authorises with their own Sealmetrics account" },
-  { label: "Data residency", value: "Dublin, Ireland" },
+  { label: "Data residency", value: "EU" },
   {
     label: "Local alternative",
     value: (
@@ -323,7 +323,7 @@ export default function McpDocsPage() {
           </p>
           <ul className="mt-8 space-y-3 text-[16px] leading-[1.65] text-ink max-w-[70ch] list-none p-0">
             {[
-              "Data is collected and stored in the European Union, in Dublin, Ireland.",
+              "Data is collected and hosted in the European Union.",
               "Designed to comply with the GDPR (self-assessed, not certified) and with the ePrivacy Directive in mind; visitor data is hosted and processed in the EU and not transferred outside it, so no Schrems II transfer arises for it.",
               "A DPA is included with every account. DPA and Security Overview published; further documentation on request.",
               "The connector inherits those terms. It adds a reader, not a new collection.",

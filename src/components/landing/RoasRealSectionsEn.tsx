@@ -353,9 +353,9 @@ const PBD = [
   },
   {
     k: "Data region",
-    v: "Dublin",
-    t: "Analytics data never leaves Ireland",
-    d: "Hosting, database and backups in Dublin. No international transfers depending on an adequacy framework that is currently under political and judicial dispute.",
+    v: "EU",
+    t: "Analytics data is hosted and processed in the EU",
+    d: "Hosting, database and backups in the EU. No international transfers depending on an adequacy framework that is currently under political and judicial dispute.",
   },
   {
     k: "Public documents",

@@ -38,7 +38,7 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
     "A cookie banner, a vendor badge or an exemption quoted second-hand does not survive a DPO review or a regulator's question. Sealmetrics is European analytics built to be checked: no cookies, no persistent identifier, visitor data hosted and processed in the EU — with the DPA, the data inventory and a regulator-by-regulator analysis published so your team can verify each claim.",
   heroPrimary: { label: "See the review checklist", href: "#method" },
   heroSecondary: { label: "Read the DPA", href: "/dpa/" },
-  heroMicro: "EU-hosted in Dublin · DPA included · no ISO 27001 or SOC 2 claimed · not legal advice",
+  heroMicro: "EU-hosted · DPA included · no ISO 27001 or SOC 2 claimed · not legal advice",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -54,7 +54,7 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
       ["Device storage", "None"],
       ["IP address", "Transient · not stored"],
       ["Session marker", "Pseudonymised · 2 h"],
-      ["Processing", "Dublin, Ireland"],
+      ["Processing", "EU"],
     ],
     foot: "Retention by database TTL · sub-processors in Annex 3 · audit rights in clause 4.7",
   },
@@ -70,7 +70,7 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
       country transposed it. Sealmetrics is built to answer both with evidence:
       it sets no cookies and writes nothing to the device, stores no IP
       addresses or cross-session identifiers, pseudonymises a short-lived session
-      marker server-side and processes visitor data in Dublin. The DPA lists the
+      marker server-side and processes visitor data in the EU. The DPA lists the
       fields, retention periods and sub-processors, and the France, Germany and
       Spain analyses map the architecture to each regulator&apos;s published
       criteria. Whether a specific deployment is exempt from consent still
@@ -211,7 +211,7 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
     { question: "Do I need a cookie banner for Sealmetrics?", answer: "For the analytics itself, Sealmetrics sets no cookies, stores nothing on the device and keeps aggregate audience statistics for the site's own use. Whether consent is required depends on your authority and on what you measure: the CNIL, the DSK and the AEPD each publish their own conditions, in Germany the DSK does not extend the exemption to audience measurement, and marketing attribution is a separate purpose assessed on its own terms. Advertising pixels, chat widgets and other tools keep their own consent requirements. Check your deployment with your DPO." },
     { question: "Is Google Analytics legal in the EU?", answer: "It can be used lawfully with consent, which is how most EU sites run it: GA4 sets cookies and processes personal data, so it needs prior consent and a transfer assessment because Google is a US provider. Several European authorities found Google Analytics deployments unlawful in 2022 over transfers to the US; those transfers now rely on the EU-US Data Privacy Framework adopted in 2023. The practical cost is the traffic lost to the banner." },
     { question: "Does Sealmetrics process IP addresses?", answer: "Only in flight. We don't store IPs: to filter bots we check the IP in flight against a public list of automated-traffic IPs, and don't keep it. The country is derived from the browser time zone, not from the IP address, and the session marker is pseudonymised server-side with a daily salt that is destroyed on rotation." },
-    { question: "Where is visitor data hosted, and who are the sub-processors?", answer: "Visitor data is stored and processed in Dublin, Ireland, with the default AI inference in Paris. Annex 3 of the DPA lists the sub-processors; the only one outside the EU sends service emails to account users and receives no visitor data." },
+    { question: "Where is visitor data hosted, and who are the sub-processors?", answer: "Visitor data is hosted and processed in the EU, with the default AI inference in Paris. Annex 3 of the DPA lists the sub-processors; the only one outside the EU sends service emails to account users and receives no visitor data." },
     { question: "What documentation can we get for a DPO review?", answer: "The Article 28 DPA with its annexes (data processed, retention, security measures, sub-processors, transfer framework), the public field list in the documentation, the country analyses for France, Germany and Spain, the published Security Overview (further documentation on request), and assistance with impact assessments under clause 4.6 of the DPA." },
     { question: "Which security certifications does Sealmetrics hold?", answer: "No. Sealmetrics does not hold ISO 27001 or SOC 2 certification and does not claim either. The security measures it applies are listed in Annex 2 of the DPA, and customers have audit rights under clause 4.7." },
   ],
@@ -234,7 +234,7 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
     "Un banner de cookies, un sello del proveedor o una exención citada de segunda mano no aguantan la revisión de un DPO ni la pregunta de una autoridad. Sealmetrics es analítica europea hecha para ser comprobada: sin cookies, sin identificador persistente y con los datos de visitantes alojados y procesados en la UE, y con el DPA, el inventario de datos y el análisis regulador a regulador publicados para que tu equipo verifique cada afirmación.",
   heroPrimary: { label: "Ver la lista de revisión", href: "#method" },
   heroSecondary: { label: "Leer el DPA", href: "/es/dpa/" },
-  heroMicro: "Alojado en Dublín · DPA incluido · sin ISO 27001 ni SOC 2 declarados · no es asesoramiento jurídico",
+  heroMicro: "Alojado en la UE · DPA incluido · sin ISO 27001 ni SOC 2 declarados · no es asesoramiento jurídico",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -250,7 +250,7 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
       ["Almacenamiento en el dispositivo", "Ninguno"],
       ["Dirección IP", "En tránsito · no se guarda"],
       ["Marcador de sesión", "Seudonimizado · 2 h"],
-      ["Tratamiento", "Dublín, Irlanda"],
+      ["Tratamiento", "UE"],
     ],
     foot: "Retención por TTL de base de datos · subencargados en el Anexo 3 · derecho de auditoría en la cláusula 4.7",
   },
@@ -267,7 +267,7 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
       ambas con evidencia: no instala cookies ni escribe nada en el dispositivo,
       no guarda direcciones IP ni identificadores entre sesiones, seudonimiza en
       servidor un marcador de sesión de corta duración y trata el dato de
-      visitante en Dublín. El DPA enumera los campos, los plazos de conservación
+      visitante en la UE. El DPA enumera los campos, los plazos de conservación
       y los subencargados, y los análisis de España, Francia y Alemania contrastan
       la arquitectura con los criterios publicados por cada autoridad. Que una
       implantación concreta quede exenta de consentimiento sigue dependiendo de su
@@ -407,7 +407,7 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
     { question: "¿Necesito un banner de cookies para Sealmetrics?", answer: "Para la analítica en sí, Sealmetrics no instala cookies, no guarda nada en el dispositivo y conserva estadísticas agregadas de audiencia para uso de la propia web. Si hace falta consentimiento depende de tu autoridad y de lo que midas: la AEPD, la CNIL y la DSK publican sus propias condiciones, en Alemania la DSK no extiende la exención a la medición de audiencia y la atribución de marketing es una finalidad distinta que se evalúa por separado. Los píxeles publicitarios, los chats y las demás herramientas mantienen sus propios requisitos de consentimiento. Revisa tu implantación con tu DPO." },
     { question: "¿Es legal Google Analytics en la UE?", answer: "Puede usarse de forma lícita con consentimiento, que es como lo usan la mayoría de webs europeas: GA4 instala cookies y trata datos personales, así que necesita consentimiento previo y una evaluación de transferencias, porque Google es un proveedor de EE. UU. Varias autoridades europeas declararon ilícitas implantaciones de Google Analytics en 2022 por las transferencias a EE. UU.; esas transferencias se apoyan hoy en el Data Privacy Framework UE-EE. UU. adoptado en 2023. El coste práctico es el tráfico que se pierde con el banner." },
     { question: "¿Sealmetrics trata direcciones IP?", answer: "Solo al vuelo. No guardamos IPs: para filtrar bots comparamos al vuelo la IP con una lista pública de IPs de tráfico automatizado, y no la guardamos. El país se obtiene de la zona horaria del navegador, no de la IP, y el marcador de sesión se seudonimiza en servidor con una sal diaria que se destruye al rotar." },
-    { question: "¿Dónde se aloja el dato de visitante y quiénes son los subencargados?", answer: "El dato de visitante se almacena y trata en Dublín, Irlanda, con la inferencia de IA por defecto en París. El Anexo 3 del DPA enumera los subencargados; el único fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante." },
+    { question: "¿Dónde se aloja el dato de visitante y quiénes son los subencargados?", answer: "El dato de visitante se aloja y trata en la UE, con la inferencia de IA por defecto en París. El Anexo 3 del DPA enumera los subencargados; el único fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante." },
     { question: "¿Qué documentación podemos obtener para una revisión del DPO?", answer: "El contrato de encargo del artículo 28 con sus anexos (datos tratados, conservación, medidas de seguridad, subencargados, marco de transferencias), la lista pública de campos de la documentación, los análisis de España, Francia y Alemania, el Security Overview publicado (más documentación a petición) y asistencia con las evaluaciones de impacto según la cláusula 4.6 del DPA." },
     { question: "¿Qué certificaciones de seguridad tiene Sealmetrics?", answer: "No. Sealmetrics no tiene certificación ISO 27001 ni SOC 2 y no declara ninguna. Las medidas de seguridad que aplica están en el Anexo 2 del DPA, y los clientes tienen derecho de auditoría según la cláusula 4.7." },
   ],

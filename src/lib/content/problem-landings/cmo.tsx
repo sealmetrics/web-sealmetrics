@@ -41,7 +41,7 @@ export const cmoEn: ProblemLandingContent = {
     "The ad platforms, GA4 and finance each bring a different revenue figure to the budget review, and the channel mix changes depending on which one you read. Sealmetrics gives marketing one measured total, counted without cookies and reconciled with the orders the business recorded, so the meeting moves from whose number is right to where the next euro goes.",
   heroPrimary: { label: "See how to defend the budget", href: "#method" },
   heroSecondary: { label: "Read the Dreamplace case", href: "/case-studies/dreamplace-hotels/" },
-  heroMicro: "Reconciled with your orders · last click per session · no cookies · EU-hosted in Dublin",
+  heroMicro: "Reconciled with your orders · last click per session · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -221,7 +221,7 @@ export const cmoEs: ProblemLandingContent = {
     "Las plataformas publicitarias, GA4 y finanzas llevan cada una una cifra de ingresos distinta a la revisión de presupuesto, y el mix de canales cambia según cuál leas. Sealmetrics da a marketing un total medido sin cookies y conciliado con los pedidos que registró el negocio, para que la reunión pase de discutir de quién es la cifra buena a decidir dónde va el siguiente euro.",
   heroPrimary: { label: "Ver cómo defender el presupuesto", href: "#method" },
   heroSecondary: { label: "Leer el caso Dreamplace", href: "/es/case-studies/dreamplace-hotels/" },
-  heroMicro: "Conciliado con tus pedidos · último clic por sesión · sin cookies · alojado en Dublín",
+  heroMicro: "Conciliado con tus pedidos · último clic por sesión · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

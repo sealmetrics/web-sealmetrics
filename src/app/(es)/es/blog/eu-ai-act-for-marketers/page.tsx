@@ -443,7 +443,7 @@ export default function EuAiActForMarketersPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Preparando el expediente antes del 2 de agosto de 2026? Ve en una demo qué preguntas del AI Act responde por ti una analítica con IA sobre modelo abierto — gpt-oss-120b en Scaleway París — con el dato en Dublín."
+            hook="¿Preparando el expediente antes del 2 de agosto de 2026? Ve en una demo qué preguntas del AI Act responde por ti una analítica con IA sobre modelo abierto — gpt-oss-120b en Scaleway París — con el dato en la UE."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

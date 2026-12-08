@@ -234,7 +234,7 @@ export default function CookielessAnalyticsForDtcPageEs() {
               <li>¿Qué lee del dispositivo y para qué? Sealmetrics lee propiedades estándar del navegador para calcular el identificador de sesión; según ePrivacy esa lectura es un acceso al dispositivo, así que pregunta cómo la cubre la exención en tu país.</li>
               <li>¿Guarda direcciones IP, IDs de dispositivo o cualquier identificador que vincule vistas entre sesiones? Tiene que ser que no. Un marcador de sesión efímero, en memoria, que caduca con la inactividad es otra cosa: pregunta cómo se calcula y cuánto dura.</li>
               <li>¿Para qué se usan los datos? Las estadísticas de audiencia y la atribución de ingresos son finalidades distintas; evalúa cada una.</li>
-              <li>¿Dónde se tratan y se almacenan los datos? Para una marca europea, en la UE; los datos de visitantes de Sealmetrics se alojan en Dublín.</li>
+              <li>¿Dónde se tratan y se almacenan los datos? Para una marca europea, en la UE; los datos de visitantes de Sealmetrics se alojan en la UE.</li>
               <li>¿Hay un DPA firmado con el proveedor? Debe haberlo; Sealmetrics lo incluye.</li>
               <li>¿Publica documentación de seguridad (un DPA y un resumen de seguridad) y ofrece más a petición? Debería, para una compra enterprise.</li>
             </ol>
