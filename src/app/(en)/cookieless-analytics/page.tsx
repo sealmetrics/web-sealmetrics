@@ -1,31 +1,47 @@
 import type { Metadata } from "next";
-import { ComparisonByline } from "@/components/sections/v3/ComparisonByline";
 import Link from "next/link";
+import { ComparisonByline } from "@/components/sections/v3/ComparisonByline";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { TldrBlock } from "@/components/ui/TldrBlock";
-import {
-  articleSchema,
-  breadcrumbSchema,
-  speakableWebPageSchema,
-} from "@/lib/schema";
+import { FaqSection } from "@/components/ui/FaqSection";
+import { categoryPageSchemas } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
-import { V5Page } from "@/components/v5";
+import {
+  V5Page,
+  Section,
+  Container,
+  Eyebrow,
+  H1,
+  H2,
+  H3,
+  Lede,
+  Button,
+  Actions,
+  Card,
+} from "@/components/v5";
 
 const PILLAR_DATE_PUBLISHED = "2026-05-28";
-const PILLAR_DATE_MODIFIED = "2026-09-21";
+// Full rewrite as a commercial category page (brief 04, 7 Dec 2026): a real
+// content revision, so the visible "Updated" date and the schema move with it.
+const PILLAR_DATE_MODIFIED = "2026-12-07";
+
+const TITLE = "Cookieless analytics platform for eCommerce and hotels";
+const DESCRIPTION =
+  "Cookieless web analytics for eCommerce and hotel teams: last-click revenue by channel, nothing stored on the device, EU-hosted. Free to start.";
+const H1_TEXT = "Cookieless web analytics that attributes revenue";
 
 export const metadata: Metadata = {
-  title: "Cookieless analytics, explained — Sealmetrics",
-  description:
-    "Cookieless analytics measures traffic in aggregate via first-party server-side collection — no cookies, nothing on the device, no sampling.",
+  // String literal on purpose: scripts/generate-og-images.mjs reads the page's
+  // title from source with a regex, and a constant here hides it from the card.
+  title: "Cookieless analytics platform for eCommerce and hotels",
+  description: DESCRIPTION,
   openGraph: {
-    title: "Cookieless analytics, explained",
-    description:
-      "What cookieless analytics is, why cookies fail in 2026, what you measure, and where it fits in your stack.",
-    type: "article",
+    title: H1_TEXT,
+    description: DESCRIPTION,
+    type: "website",
     images: [ogImage("/cookieless-analytics/")],
     url: "https://sealmetrics.com/cookieless-analytics/",
     siteName: "Sealmetrics",
@@ -34,8 +50,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Cookieless analytics, explained",
-    description: "What cookieless analytics is, why cookies fail in 2026, what you measure, and where it fits in your stack.",
+    title: H1_TEXT,
+    description: DESCRIPTION,
     images: [ogImage("/cookieless-analytics/")],
   },
   alternates: {
@@ -44,599 +60,636 @@ export const metadata: Metadata = {
   },
 };
 
-const faqs = [
+const FAQ = [
   {
-    q: "Is cookieless analytics legal under GDPR?",
-    a: "It can be designed for it, but nothing makes it automatic. When nothing is stored on the device, no persistent identifier is kept and measurement serves only the site's own audience statistics, GDPR applies to a session identifier that is pseudonymised, not anonymous, processed with a lawful basis. ePrivacy is a separate question: reading standard browser properties is an access, and whether a given deployment needs consent depends on its configuration and on the national regulator's criteria — the CNIL, the German DSK and the UK ICO each publish their own, and they are not identical. Sealmetrics ships with a DPA, EU-only processing in Dublin, and a published Security Overview for legal review; further documentation on request.",
+    question: "Is cookieless analytics GDPR compliant?",
+    answer:
+      "Not automatically. Removing cookies deals with storage on the device, but the GDPR still applies to pseudonymised data, and session data in Sealmetrics is pseudonymised, not anonymous. Sealmetrics is designed with GDPR in mind (self-assessed, not certified): no persistent identifier is stored, visitor data is hosted and processed in the EU, and a DPA is included in every plan. Compliance is a property of your deployment: its configuration, its purposes and the rules of your national authority.",
   },
   {
-    q: "How accurate is cookieless tracking compared with GA4?",
-    a: "It captures more, not the same. Cookie-based tools lose data three times in Europe: in our experience with clients, between 40% and 60% of traffic doesn't accept cookies, ad blockers strip the script for a share of visitors that varies by audience, and Safari/Firefox cap first-party cookies at 7 days. Cookieless collection avoids the cookie-expiry loss, and served from your own subdomain it is far less exposed to ad blockers. Measured cases: Dreamplace Hotels sees roughly 30% more traffic than Google Analytics and attributes 15–20% more sales against its CRM; on Incapto's Shopify store, GA4 missed 29% of visits while Sealmetrics recorded 96% of real orders.",
+    question: "How does cookieless tracking work?",
+    answer:
+      "A small script sends each pageview and conversion to the analytics server without writing anything to the browser. To group pageviews into sessions, the 2.2 KB Sealmetrics tracker reads a few standard browser properties (screen, languages, time zone, device capabilities) and computes a hash. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. In Shopify stores, the session value is also attached to the cart to attribute the order.",
   },
   {
-    q: "Can I run it alongside Google Analytics 4?",
-    a: "Yes — we recommend it for the first 30 days. Most teams keep GA4 running for Google Ads conversion import and BigQuery legacy, and use Sealmetrics as the source of truth for board-level decisions. There is no migration. One script tag, runs in parallel.",
+    question: "Can GA4 work without cookies?",
+    answer:
+      "Partly. With Consent Mode v2 in advanced mode, Google tags send cookieless pings when consent is denied, and GA4 models users and sessions for those visitors once the property meets Google's thresholds. In basic mode, a refusal sends nothing at all. Either way, the gap is filled with an estimate rather than a measurement. GA4 remains the better tool for Google Ads bidding and for user-level analysis, which is why many teams run both.",
   },
   {
-    q: "What can cookieless analytics not do?",
-    a: "It cannot identify a returning visitor. It cannot follow a single person across pages or sessions. It does not build per-user behavioural profiles. If your use case requires user-level identification (logged-in product analytics, CRM triggers based on individual browsing), you need a different category of tool — likely Mixpanel, Amplitude or a CDP. Sealmetrics counts events in aggregate and attributes conversions to the channel that drove them, at aggregate scale.",
+    question: "Is cookieless analytics accurate?",
+    answer:
+      "It is measured, not modelled: Sealmetrics counts the sessions and conversions it receives, without sampling. It is not total coverage: ad blockers, disabled JavaScript and bot filtering all remove traffic, and the result depends on the implementation. The way to judge accuracy is to compare it with your own orders or bookings. On Incapto's Shopify store, measured side by side for 48 days, GA4 missed 29% of the visits.",
   },
   {
-    q: "What about Google Consent Mode v2?",
-    a: "Consent Mode is a modelling layer: when visitors reject cookies, Google estimates the missing data statistically. It is still cookie-based at heart. Part of what you see in GA4 with Consent Mode is a model of the traffic you cannot measure. Cookieless analytics is a measurement layer: it counts what it receives, with no cookie and no model. The two answer different questions.",
+    question: "Does cookieless analytics need a consent banner?",
+    answer:
+      "It depends. Whether consent is required depends on your authority and on what you measure: audience measurement and revenue attribution are assessed separately, national authorities set different conditions, and in Germany the question is not settled. Any other tags on the page, such as GA4, ad pixels or a third-party chat, still need consent of their own. Our self-assessment and the reasoning behind it are set out on our page on consent.",
   },
   {
-    q: "How fast is implementation?",
-    a: "5 to 30 minutes to install the 846-byte first-party pixel, depending on the platform — any CMS, SPA or headless setup. First data in the first hour. Full calibration within a week. Side-by-side with GA4 from day one — no rip-and-replace.",
+    question: "How much does a cookieless analytics platform cost?",
+    answer:
+      "It depends on what the tool does. Lightweight privacy tools are priced for counting pageviews; platforms that attribute revenue cost more. Sealmetrics starts free up to 1 million human events in total, with no card. Growth is €499 a month billed annually or €599 monthly, Scale is €899 or €1,079, and Enterprise is priced on request. Prices exclude VAT, and every plan includes unlimited users and sites, the API, the MCP server, BigQuery export and the DPA.",
   },
 ];
 
-export default function CookielessAnalyticsPillar() {
+const link = "text-acid-ink underline decoration-1 underline-offset-2";
+const linkDark = "text-acid underline decoration-1 underline-offset-2";
+const body = "mt-5 text-[17px] leading-[1.7] text-muted-light max-w-[72ch]";
+const bodyDark = "mt-4 text-[16px] leading-[1.7] text-muted-dark max-w-[72ch]";
+
+const MEASURE_ROWS: [string, string, string][] = [
+  [
+    "Traffic",
+    "Entrances (sessions), pageviews, bounce and engagement rate, pages per session",
+    "Unique users, returning visitors, session duration",
+  ],
+  [
+    "Sources",
+    "Channel, source, medium, campaign, term, content and referrer, each with its revenue",
+    "Cross-device journeys",
+  ],
+  [
+    "Revenue",
+    "Conversions with their value, revenue, average order value and revenue per entrance, credited by last click within the session",
+    "Multi-touch or data-driven attribution across sessions",
+  ],
+  [
+    "Funnels",
+    "A fixed five-step eCommerce funnel in the dashboard; custom funnels of 2 to 10 steps through the API",
+    "Individual paths through the site, session replay, cohorts",
+  ],
+  [
+    "Freshness",
+    "The previous day is complete before 06:00; a “Last hit” indicator refreshes every minute",
+    "Real-time reports or counts of active visitors",
+  ],
+  [
+    "Ad spend",
+    "Revenue per campaign and creative, ready to divide by the spend your ad platforms report",
+    "Cost import or a ROAS report of its own",
+  ],
+];
+
+const GA4_ROWS: [string, string, string][] = [
+  [
+    "A visitor declines cookies",
+    "Basic mode: nothing is sent. Advanced mode: cookieless pings, modelled into users and sessions above Google's thresholds",
+    "No cookie is involved; the sessions it receives are recorded, not modelled",
+  ],
+  [
+    "Stored on the device",
+    "First-party cookies once consent is granted",
+    "Nothing: no cookies, localStorage, sessionStorage or IndexedDB",
+  ],
+  [
+    "Attribution",
+    "Data-driven or last click, on observed plus modelled data",
+    "Last click within the session, on measured data only",
+  ],
+  [
+    "Retention of detailed data",
+    "Event-level data for explorations and funnels: 2 or 14 months on standard properties",
+    "Daily aggregates and conversions: 24 months on every plan",
+  ],
+];
+
+export default function CookielessAnalyticsCategory() {
+  const schemas = categoryPageSchemas({
+    url: "/cookieless-analytics",
+    name: TITLE,
+    description: DESCRIPTION,
+    datePublished: PILLAR_DATE_PUBLISHED,
+    dateModified: PILLAR_DATE_MODIFIED,
+    breadcrumbName: "Cookieless analytics",
+    author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" },
+    software: {
+      description:
+        "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants.",
+      featureList: [
+        "Cookieless measurement: no cookies and nothing stored on the device",
+        "No stored persistent identifier (re-keyed daily)",
+        "Last-click revenue attribution by channel, campaign and creative",
+        "Designed with GDPR in mind (self-assessed, not certified)",
+        "Visitor data hosted and processed in the EU",
+        "REST API, BigQuery export and a read-only MCP server",
+      ],
+    },
+    faq: FAQ,
+  });
+
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Cookieless analytics" }]} />
-      <JsonLd
-        data={breadcrumbSchema([
-          { name: "Cookieless analytics", url: "/cookieless-analytics" },
-        ])}
-      />
-      <JsonLd
-        data={speakableWebPageSchema({
-          url: "/cookieless-analytics",
-          name: "Cookieless analytics — what it is and what it captures",
-        })}
-      />
-      <JsonLd
-        data={articleSchema({
-          headline:
-            "Cookieless analytics, explained — what it is, what it captures, and what it doesn't",
-          description:
-            "A definitive guide to cookieless web analytics: architecture, accuracy, GDPR basis, and where it fits in an eCommerce stack.",
-          datePublished: PILLAR_DATE_PUBLISHED,
-          dateModified: PILLAR_DATE_MODIFIED,
-          url: "/cookieless-analytics",
-          category: "Analytics",
-          author: {
-            name: "Rafa Jiménez",
-            url: "/authors/rafa-jimenez",
-            jobTitle: "Founder, Sealmetrics",
-          },
-        })}
-      />
+      {schemas.map((s) => (
+        <JsonLd key={String(s["@id"])} data={s} />
+      ))}
 
       {/* HERO */}
-      <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
-          <span
-            className="eyebrow mb-5"
-            style={{ display: "inline-flex", justifyContent: "center" }}
-          >
-            Pillar — Cookieless analytics
-          </span>
-          <h1
-            className="h-display mx-auto mt-5"
-            style={{ maxWidth: "22ch" }}
-          >
-            Analytics without cookies.{" "}
-            <em className="italic-accent">
-              Observed data, by architecture.
-            </em>
-          </h1>
+      <Section ground="paper" className="pt-0 sm:pt-0 pb-4 sm:pb-6">
+        <Breadcrumbs items={[{ label: "Cookieless analytics" }]} />
+        <Container className="pt-10 text-center">
+          <Eyebrow>Cookieless analytics platform</Eyebrow>
+          <H1 className="mx-auto max-w-[18ch]">{H1_TEXT}</H1>
           <ComparisonByline dateModified={PILLAR_DATE_MODIFIED} locale="en" />
-          <p
-            className="text-muted-light mt-8 mx-auto max-w-[64ch] leading-[1.55]"
-            style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
-          >
-            In 2026, cookie-based analytics misses a large and uneven share of
-            European traffic: on Incapto&apos;s Shopify store, measured over 48
-            days, GA4 did not record 29% of visits, and the size of the gap is
-            different on every site. This is a guide to the alternative — what cookieless
-            analytics is, what it counts, what it deliberately doesn&apos;t,
-            and where it fits beside the rest of your stack.
-          </p>
+          <Lede className="mx-auto">
+            Your consent banner decides what a cookie-based tool can see, and
+            Safari decides how long it can remember it. Sealmetrics measures
+            traffic, conversions and revenue without cookies and without storing
+            anything on the visitor&apos;s device, then credits each sale to the
+            channel and campaign that brought it. It is built for eCommerce and
+            hotel teams in Europe.
+          </Lede>
+        </Container>
+        <div className="mt-14">
+          <TldrBlock
+            label="Quick answer"
+            answer={
+              <>
+                Cookieless analytics is web analytics that measures visits,
+                conversions and revenue without setting cookies or storing
+                anything on the visitor&apos;s device. Sealmetrics is a
+                cookieless web analytics platform for eCommerce and hotel teams
+                that need to attribute revenue and query their data with AI
+                assistants. Reports are aggregate, and attribution is last click
+                within the session.
+              </>
+            }
+            bullets={[
+              <>
+                <strong>No cookies, nothing stored on the device</strong> and no
+                stored persistent identifier (re-keyed daily).
+              </>,
+              <>
+                <strong>Revenue by channel, campaign and creative</strong>, last
+                click within the session, unsampled, kept for 24 months.
+              </>,
+              <>
+                <strong>Designed with GDPR in mind</strong> (self-assessed, not
+                certified). Pseudonymised, not anonymous. Hosted and processed
+                in the EU.
+              </>,
+              <>
+                <strong>Not built for</strong> returning visitors, multi-touch,
+                cross-device journeys or real-time dashboards.
+              </>,
+            ]}
+          />
         </div>
-      </section>
+      </Section>
 
-      <TldrBlock
-        answer={
-          <>
-            Cookieless analytics is web analytics that captures pageviews,
-            events and conversions{" "}
-            <strong>in aggregate, on the server side</strong>, optionally from
-            a subdomain of your own domain — without cookies or persistent
-            identifiers. It doesn&apos;t lose visitors to cookie expiry
-            because there is no cookie for browsers to expire, and served first-party it is far less exposed
-            to ad blockers. The
-            trade-off is honest: you measure channels and conversions at
-            aggregate scale, not individual people across sessions. For an
-            eCommerce or media business making investment decisions on traffic
-            mix, that trade-off is usually the correct one.
-          </>
-        }
-        bullets={[
-          <>
-            <strong>No cookies</strong> and nothing stored on the device — no
-            7-day cookie expiry, and far less ad-blocker drop-off when served first-party.
-          </>,
-          <>
-            <strong>Designed with GDPR in mind</strong> (self-assessed, not certified) — no cookies, no
-            cross-session identifiers, pseudonymised rather than anonymous. Visitor data hosted and processed in the EU.
-          </>,
-          <>
-            <strong>Last-click revenue attribution</strong> at channel and
-            campaign level, scoped to the session.
-          </>,
-          <>
-            <strong>What it doesn&apos;t do</strong> — identify returning
-            visitors, follow individuals across sessions, or build per-user
-            profiles. If you need that, use a CDP.
-          </>,
-        ]}
-      />
-
-      {/* WHY COOKIES FAIL */}
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[840px] mx-auto px-5 sm:px-8">
-          <h2 className="h-section">
-            Why cookie-based analytics fails in 2026
-          </h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
-            The cookie was designed in 1994 for session continuity — keeping
-            you logged in, holding a shopping cart. Its use for analytics was
-            a later adaptation that depended on conditions that no longer
-            exist. Three structural shifts have made the cookie an unreliable
-            measurement primitive in Europe, and they compound:
-          </p>
-
-          <div className="mt-10 space-y-8">
-            <div>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
-                1. Consent rejection — 40 to 60% of traffic, in our experience
-              </h3>
-              <p className="text-[16px] leading-[1.7] text-muted-light">
-                Since the 2019 CNIL and ICO guidance hardened, a consent
-                banner is required before any non-essential cookie is set.
-                In our experience with clients, between 40% and 60% of
-                traffic doesn&apos;t accept cookies, and of those who do, 40%
-                don&apos;t accept on the first pageview. Those visitors are
-                still on your site, still buying, still leaving — but
-                invisible to your analytics.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
-                2. Ad blockers — a share that varies by audience
-              </h3>
-              <p className="text-[16px] leading-[1.7] text-muted-light">
-                uBlock, AdBlock Plus and the Brave browser ship rule lists
-                that strip third-party analytics scripts before they
-                execute. The visitor never registers in your GA4 property at
-                all — there is no consent to reject because there is no
-                request. This loss is silent. It does not appear as a missed
-                opt-in; it appears as missing sessions.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
-                3. Safari ITP and Firefox ETP — 7-day cap on first-party
-                cookies
-              </h3>
-              <p className="text-[16px] leading-[1.7] text-muted-light">
-                Even when the visitor consents, Safari&apos;s Intelligent
-                Tracking Prevention caps first-party analytics cookies at 7
-                days. Firefox does the same. A user who browses on Tuesday
-                and converts on Thursday next week shows up as a new
-                visitor. Attribution windows collapse. Returning-visitor
-                identification stops working at scale.
-              </p>
-            </div>
-          </div>
-
-          <p className="mt-10 text-[17px] leading-[1.75] text-muted-light">
-            Stack those losses and{" "}
-            <Link
-              href="/blog/why-ga4-misses-traffic"
-              className="text-brand underline decoration-1 underline-offset-2"
-            >
-              GA4 doesn&apos;t see part of your traffic
-            </Link>
-            : it is rejected, blocked or expired before measurement begins.
-            How much depends on the store and the channel, so it has to be
-            measured, not assumed. Google&apos;s answer — Consent Mode v2 — is
-            to model the missing data statistically. That is a useful
-            estimate for some questions. It is not a measurement.
-          </p>
-        </div>
-      </section>
-
-      {/* HOW IT WORKS */}
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[840px] mx-auto px-5 sm:px-8">
-          <h2 className="h-section">How analytics works without cookies</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
-            The architecture removes the cookie as a tracking primitive and
-            replaces it with aggregate, first-party event counting. Three
-            layers, one pipeline:
-          </p>
-
-          <ol className="mt-10 space-y-6 list-none pl-0 counter-reset:step">
-            <li className="pl-12 relative">
-              <span className="absolute left-0 top-0 font-mono text-[13px] font-semibold text-brand">
-                01
-              </span>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
-                First-party pixel on your own subdomain
-              </h3>
-              <p className="text-[16px] leading-[1.7] text-muted-light">
-                A small JavaScript tag (846 bytes in our case) sends each
-                pageview to{" "}
-                <code className="font-mono text-[14px] bg-line-light px-1.5 py-0.5 rounded-chip">
-                  pixel.yourdomain.com
-                </code>
-                — a subdomain of your own domain, not a third-party host,
-                once first-party tracking is configured (the default
-                install loads from t.sealmetrics.com). Because the request
-                leaves the page from the first-party origin, ad-block rule
-                lists are far less likely to match it. No cookie is set or
-                read, and nothing is stored on the device.
-              </p>
-            </li>
-
-            <li className="pl-12 relative">
-              <span className="absolute left-0 top-0 font-mono text-[13px] font-semibold text-brand">
-                02
-              </span>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
-                Aggregate server-side event counting
-              </h3>
-              <p className="text-[16px] leading-[1.7] text-muted-light">
-                The pixel endpoint runs in Dublin and counts events at
-                channel, campaign and landing-page level. No persistent user identifier
-                is created. No fingerprint of IP plus User-Agent is stored.
-                The system knows that 142 pageviews arrived from Google CPC
-                on a specific landing page; it does not know that visitor
-                A and visitor B were the same person.
-              </p>
-            </li>
-
-            <li className="pl-12 relative">
-              <span className="absolute left-0 top-0 font-mono text-[13px] font-semibold text-brand">
-                03
-              </span>
-              <h3 className="text-[18px] font-semibold text-ink mb-2">
-                Last-click attribution and aggregate reporting
-              </h3>
-              <p className="text-[16px] leading-[1.7] text-muted-light">
-                Each conversion event is attributed to the source of the
-                session in which it happened — last-click, scoped to the
-                session, with no lookback window across sessions. Aggregates flow into
-                dashboards, BigQuery, and an MCP server for AI agents. The
-                output is channel performance: which sources drove revenue
-                this week, and by how much.
-              </p>
-            </li>
-          </ol>
-
-          <p className="mt-10 text-[17px] leading-[1.75] text-muted-light">
-            The full architecture — pixel, pipeline, reporting layer — is
-            documented on{" "}
-            <Link
-              href="/how-it-works"
-              className="text-brand underline decoration-1 underline-offset-2"
-            >
-              How it works
-            </Link>
-            . The technical glossary entry is at{" "}
-            <Link
-              href="/glossary/cookieless-analytics"
-              className="text-brand underline decoration-1 underline-offset-2"
-            >
+      {/* WHAT IT MEASURES */}
+      <Section ground="paper-white" labelledBy="measures">
+        <Container>
+          <Eyebrow>The trade-off</Eyebrow>
+          <H2 id="measures" className="max-w-[22ch]">
+            What cookieless analytics measures, and what it can&apos;t
+          </H2>
+          <p className={body}>
+            A cookie lets a tool recognise the same browser next week. Take it
+            away and measurement no longer depends on a cookie being accepted,
+            kept by Safari or left to expire. What you give up is everything
+            that depends on recognising a person over time. That is the
+            definition of{" "}
+            <Link href="/glossary/cookieless-analytics" className={link}>
               cookieless analytics
-            </Link>
-            .
-          </p>
-        </div>
-      </section>
-
-      {/* WHAT IT CAPTURES / DOESN'T */}
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[1000px] mx-auto px-5 sm:px-8">
-          <h2 className="h-section text-center">
-            What you measure — and what you don&apos;t
-          </h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light text-center max-w-[64ch] mx-auto">
-            The honesty matters. Anyone who tells you cookieless analytics
-            does everything cookie-based did is selling, not informing.
+            </Link>{" "}
+            in practice, and here is how the trade looks in Sealmetrics.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
-            <div className="border border-line-light rounded-card p-7 bg-paper-white">
-              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-4">
-                What it captures
-              </h3>
-              <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
-                {[
-                  "Pageviews, sessions and conversion events — cookieless.",
-                  "Channel, campaign, source and medium for every event.",
-                  "Last-click revenue attribution at channel level.",
-                  "Funnel step counts — how many visitors reached step 1, step 2, step 3.",
-                  "Landing-page performance, geographic distribution (country level), device class.",
-                  "Conversion events from Shopify, WooCommerce, Magento, PrestaShop and custom checkouts via dataLayer.",
-                ].map((s) => (
-                  <li key={s} className="flex gap-3">
-                    <span className="text-brand" aria-hidden>—</span>
-                    <span>{s}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="border border-line-light rounded-card p-7 bg-paper-white">
-              <h3
-                className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] mb-4"
-                style={{ color: "var(--color-negative-light)" }}
-              >
-                What it does not
-              </h3>
-              <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
-                {[
-                  "Identify a returning visitor across sessions.",
-                  "Build per-user behavioural profiles.",
-                  "Reconstruct an individual's path through your site.",
-                  "Power user-level CRM triggers based on browsing history.",
-                  "Replace a CDP for logged-in product analytics.",
-                  "Provide individual-level retargeting audiences (use Google/Meta pixels for that, run in parallel).",
-                ].map((s) => (
-                  <li key={s} className="flex gap-3">
-                    <span style={{ color: "var(--color-negative-light)" }} aria-hidden>—</span>
-                    <span>{s}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          <p className="mt-12 text-[17px] leading-[1.75] text-muted-light max-w-[64ch] mx-auto text-center">
-            For a CMO defending media spend, a CFO reconciling channel
-            revenue against the P&amp;L, or an eCommerce manager whose
-            decisions live or die by traffic mix, the left column is the
-            answer. For product analytics on a logged-in app, the right
-            column is the wrong tool — pair with Mixpanel or Amplitude.
-          </p>
-        </div>
-      </section>
-
-      {/* COMPARISON TABLE */}
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[960px] mx-auto px-5 sm:px-8">
-          <h2 className="h-section text-center">
-            Cookie-based vs first-party server-side
-          </h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light text-center max-w-[60ch] mx-auto">
-            The architectural difference shows up in six places that matter
-            for measurement decisions.
-          </p>
-
-          <div className="mt-12 overflow-x-auto">
-            <table className="w-full text-[15px] border-collapse">
+          <div className="mt-10 overflow-x-auto">
+            <table className="w-full min-w-[640px] border-collapse text-left text-[15px]">
               <thead>
                 <tr className="border-b border-line-light-2">
-                  <th className="text-left py-3 pr-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-light font-semibold">
-                    Dimension
+                  <th scope="col" className="py-3 pr-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-muted-light">
+                    Area
                   </th>
-                  <th className="text-left py-3 px-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-light font-semibold">
-                    Cookie-based (GA4, GA360, Adobe)
+                  <th scope="col" className="py-3 px-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-acid-ink">
+                    Sealmetrics measures
                   </th>
-                  <th className="text-left py-3 pl-4 font-mono text-[11px] uppercase tracking-[0.14em] text-brand font-semibold">
-                    First-party server-side
+                  <th scope="col" className="py-3 pl-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-negative-light">
+                    It does not measure
                   </th>
                 </tr>
               </thead>
               <tbody className="text-ink">
-                {[
-                  ["Traffic captured (EU)", "Consent-dependent — lost to consent, ad-block and ITP (GA4 missed 29% of visits on a measured store)", "Does not rely on cookies — no expiry"],
-                  ["Consent banner", "Required before any tracking", "Depends on your authority and on what you measure; see /gdpr-analytics"],
-                  ["Ad-blocker impact", "Script stripped for a share of visits that varies by audience", "First-party request — not in rule lists"],
-                  ["Cookie lifespan", "Safari ITP caps at 7 days", "No cookie — irrelevant"],
-                  ["Returning-visitor ID", "Possible (when cookie survives)", "Not possible by design"],
-                  ["Attribution model", "Data-driven or last-click on consented traffic", "Session-scoped last-click, cookieless"],
-                  ["Data residency", "US default (GA), EU optional (Adobe, Piwik)", "EU-only (Dublin)"],
-                ].map(([dim, cookie, server]) => (
-                  <tr key={dim} className="border-b border-line-light">
-                    <td className="py-3 pr-4 font-medium">{dim}</td>
-                    <td className="py-3 px-4 text-muted-light">{cookie}</td>
-                    <td className="py-3 pl-4">{server}</td>
+                {MEASURE_ROWS.map(([area, yes, no]) => (
+                  <tr key={area} className="border-b border-line-light align-top">
+                    <th scope="row" className="py-4 pr-4 font-semibold">{area}</th>
+                    <td className="py-4 px-4 leading-[1.6]">{yes}</td>
+                    <td className="py-4 pl-4 leading-[1.6] text-muted-light">{no}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
 
-          <p className="mt-10 text-[15px] leading-[1.7] text-muted-light text-center">
-            For the full feature-by-feature comparison against GA4, see{" "}
-            <Link
-              href="/vs-ga4"
-              className="text-brand underline decoration-1 underline-offset-2"
-            >
-              Sealmetrics vs Google Analytics 4
-            </Link>
-            . The enterprise tier (GA360, Adobe Analytics, Piwik PRO) is
-            covered on{" "}
-            <Link
-              href="/vs"
-              className="text-brand underline decoration-1 underline-offset-2"
-            >
-              Comparisons
+          <p className={body}>
+            If you need user-level analysis, such as logged-in product
+            analytics, cohort retention or CRM triggers based on one
+            person&apos;s browsing, a cookieless platform is the wrong tool:
+            pair it with a product analytics tool or a CDP. For return on ad
+            spend, divide Sealmetrics revenue by the spend that Google Ads or
+            Meta report. Sealmetrics imports no costs, so ROAS is a calculation
+            you make with its revenue, not a report it produces.
+          </p>
+        </Container>
+      </Section>
+
+      {/* HOW IT MEASURES */}
+      <Section ground="night" labelledBy="how">
+        <Container>
+          <Eyebrow onDark>How it works</Eyebrow>
+          <H2 id="how" className="max-w-[20ch]">
+            How Sealmetrics measures without cookies
+          </H2>
+          <p className={bodyDark}>
+            Collection is a small script in the browser and, on Shopify, an
+            order webhook. Five facts describe it.
+          </p>
+
+          <div className="mt-10 grid gap-4 md:grid-cols-2">
+            <Card ground="night">
+              <H3 className="text-[19px] text-white">A 2.2 KB JavaScript tracker</H3>
+              <p className={bodyDark}>
+                The tag weighs 2.2 KB uncompressed (measured on 3 December
+                2026) and installs in 5 to 30 minutes on Shopify, WooCommerce,
+                PrestaShop, Magento 2, OpenCart, WordPress or Google Tag
+                Manager. Like any script, an ad blocker or disabled JavaScript
+                can stop it, so coverage depends on the implementation.
+              </p>
+            </Card>
+            <Card ground="night">
+              <H3 className="text-[19px] text-white">Nothing stored on the device</H3>
+              <p className={bodyDark}>
+                No cookies, localStorage, sessionStorage or IndexedDB. To tell
+                sessions apart, the tracker reads a few standard browser
+                properties (screen, languages, time zone, device capabilities)
+                and computes a hash. Reading is still access under ePrivacy,
+                which is why the consent question below gets a real answer.
+              </p>
+            </Card>
+            <Card ground="night">
+              <H3 className="text-[19px] text-white">A daily key that is destroyed</H3>
+              <p className={bodyDark}>
+                No persistent identifier is stored: the device hash computed in
+                the browser is re-keyed on our servers with a daily key that is
+                then destroyed, so visits cannot be linked across days. A
+                session closes after two hours of inactivity.
+              </p>
+            </Card>
+            <Card ground="night">
+              <H3 className="text-[19px] text-white">Shopify orders by webhook</H3>
+              <p className={bodyDark}>
+                In Shopify stores, the session value is also attached to the
+                cart to attribute the order, and the purchase reaches
+                Sealmetrics through Shopify&apos;s order webhook, from server to
+                server. On other platforms, the tracker sends the conversion
+                and its value from the confirmation page.
+              </p>
+            </Card>
+            <Card ground="night" className="md:col-span-2">
+              <H3 className="text-[19px] text-white">Pseudonymised data, hosted in the EU</H3>
+              <p className={bodyDark}>
+                What Sealmetrics processes is pseudonymised, not anonymous,
+                personal data, and the DPA included in every plan says so.
+                Visitor data is hosted and processed in the EU. Reports are
+                aggregate and unsampled, and daily aggregates and conversions
+                are kept for 24 months.
+              </p>
+            </Card>
+          </div>
+
+          <p className={`${bodyDark} mt-10`}>
+            For a step-by-step explanation without the sales pitch, read{" "}
+            <Link href="/blog/what-is-cookieless-tracking" className={linkDark}>
+              what cookieless tracking is and how it works
+            </Link>{" "}
+            and{" "}
+            <Link href="/blog/cookieless-analytics-explained" className={linkDark}>
+              cookieless analytics explained
             </Link>
             .
           </p>
-        </div>
-      </section>
+        </Container>
+      </Section>
+
+      {/* VS GA4 CONSENT MODE */}
+      <Section ground="paper" labelledBy="ga4">
+        <Container>
+          <Eyebrow>GA4 cookieless?</Eyebrow>
+          <H2 id="ga4" className="max-w-[22ch]">
+            Cookieless analytics vs GA4 with Consent Mode
+          </H2>
+          <p className={body}>
+            GA4 can run partly without cookies. With Consent Mode v2 in advanced
+            mode, Google tags load with consent denied and send cookieless
+            pings; GA4 then estimates users and sessions for the visitors who
+            declined, but only once the property collects at least 1,000 events
+            a day with analytics storage denied for at least 7 days, and at
+            least 1,000 daily users with it granted on 7 of the previous 28
+            days (
+            <a
+              href="https://support.google.com/analytics/answer/11161109"
+              className={link}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Analytics Help
+            </a>
+            ). In basic mode, a refusal sends nothing. In both cases, the part
+            of the report that covers people who said no is modelled, not
+            measured.
+          </p>
+          <p className={body}>
+            Sealmetrics answers a different question. It records the sessions
+            and conversions it receives and models nothing, so what you see is
+            what was measured. How far the two numbers drift apart has to be
+            measured site by site: on Incapto&apos;s Shopify store, run side by
+            side for 48 days, GA4 missed 29% of the visits that Sealmetrics
+            recorded. That is one case, not a benchmark. The full difference
+            between the two approaches is in{" "}
+            <Link href="/blog/consent-mode-measured-vs-modelled" className={link}>
+              Consent Mode: measured vs modelled data
+            </Link>
+            .
+          </p>
+
+          <div className="mt-10 overflow-x-auto">
+            <table className="w-full min-w-[640px] border-collapse text-left text-[15px]">
+              <thead>
+                <tr className="border-b border-line-light-2">
+                  <th scope="col" className="py-3 pr-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-muted-light">
+                    Question
+                  </th>
+                  <th scope="col" className="py-3 px-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-muted-light">
+                    GA4 with Consent Mode v2
+                  </th>
+                  <th scope="col" className="py-3 pl-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-acid-ink">
+                    Sealmetrics
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="text-ink">
+                {GA4_ROWS.map(([q, ga4, sm]) => (
+                  <tr key={q} className="border-b border-line-light align-top">
+                    <th scope="row" className="py-4 pr-4 font-semibold">{q}</th>
+                    <td className="py-4 px-4 leading-[1.6] text-muted-light">{ga4}</td>
+                    <td className="py-4 pl-4 leading-[1.6]">{sm}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-[14px] leading-[1.6] text-muted-light">
+            GA4 retention:{" "}
+            <a
+              href="https://support.google.com/analytics/answer/7667196"
+              className={link}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Analytics Help, data retention
+            </a>
+            . Checked on 7 December 2026.
+          </p>
+          <p className={body}>
+            GA4 is still the better tool for Google Ads bidding and for
+            user-level analysis. The practical route is to run both for 30 days
+            and compare each one with your orders or bookings.
+          </p>
+        </Container>
+      </Section>
+
+      {/* CHOOSING */}
+      <Section ground="paper-white" labelledBy="choosing">
+        <Container>
+          <Eyebrow>Buying guide</Eyebrow>
+          <H2 id="choosing" className="max-w-[22ch]">
+            Choosing a cookieless analytics platform
+          </H2>
+          <p className={body}>
+            &ldquo;Cookieless&rdquo; describes how the data is collected, not
+            what you can do with it. Four questions separate the options.
+          </p>
+
+          <div className="mt-10 grid gap-4 md:grid-cols-2">
+            <Card>
+              <H3 className="text-[19px]">1. Does it attribute revenue?</H3>
+              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+                Pageviews will not settle a budget meeting. Check that
+                conversions carry a value, that revenue splits by channel,
+                campaign and creative, and how the order reaches the tool.
+                Sealmetrics credits revenue by last click within the session,
+                receives Shopify orders by webhook and has integrations for
+                WooCommerce, PrestaShop, Magento 2 and OpenCart.
+              </p>
+            </Card>
+            <Card>
+              <H3 className="text-[19px]">2. Where is the data processed?</H3>
+              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+                Ask where processing happens, which sub-processors are involved
+                and whether a DPA is included. Sealmetrics hosts and processes
+                visitor data in the EU and includes the DPA in every plan. One
+                sub-processor outside the EU, Resend in the US, sends account
+                emails; it never receives visitor data.
+              </p>
+            </Card>
+            <Card>
+              <H3 className="text-[19px]">3. Can you get the data out?</H3>
+              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+                A tool you cannot query is a dashboard you rent. Sealmetrics
+                includes a REST API, BigQuery export and a read-only MCP server
+                that Claude, ChatGPT or Cursor can query, on every plan,
+                including the free start.
+              </p>
+            </Card>
+            <Card>
+              <H3 className="text-[19px]">4. What does it cost at your volume?</H3>
+              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+                If you only need pageviews, referrers and simple goals, a
+                lightweight privacy tool will cost less and may be the better
+                choice. Sealmetrics is priced for teams that defend revenue
+                decisions: free up to 1 million human events in total, then
+                Growth from €499 a month billed annually. See{" "}
+                <Link href="/pricing" className={link}>
+                  pricing
+                </Link>
+                .
+              </p>
+            </Card>
+          </div>
+
+          <p className={body}>
+            If you are moving off Google Analytics, compare the options side by
+            side in{" "}
+            <Link href="/alternatives/google-analytics" className={link}>
+              Google Analytics alternatives
+            </Link>
+            . To plan the rollout, follow the{" "}
+            <Link href="/docs/guides/complete-guide-cookieless-analytics/" className={link}>
+              complete guide to cookieless analytics
+            </Link>{" "}
+            in our documentation.
+          </p>
+
+          <Actions>
+            <Button href="/free-account" variant="acid">
+              Open my free account
+            </Button>
+            <Button href="/demo" variant="ghost-light">
+              Book a demo
+            </Button>
+          </Actions>
+        </Container>
+      </Section>
 
       {/* BY SECTOR */}
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[960px] mx-auto px-5 sm:px-8">
-          <h2 className="h-section text-center">By your sector</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light text-center max-w-[60ch] mx-auto">
-            The architecture is the same. The reconciliation patterns, KPIs
-            and integration shape change with the model.
+      <Section ground="paper" labelledBy="sector">
+        <Container>
+          <Eyebrow>By sector</Eyebrow>
+          <H2 id="sector" className="max-w-[22ch]">
+            Cookieless analytics for eCommerce and hotels
+          </H2>
+          <p className={body}>
+            The measurement is the same. What changes is where the revenue is
+            recorded and what it has to be reconciled against.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-12">
-            {[
-              {
-                href: "/blog/cookieless-analytics-for-ecommerce",
-                tag: "eCommerce",
-                title: "Cookieless analytics for eCommerce",
-                lede: "Shopify, WooCommerce and Magento reconciliation. Revenue, attribution, conversion — without cookies.",
-              },
-              {
-                href: "/blog/cookieless-analytics-for-hotels",
-                tag: "Hotels",
-                title: "Cookieless analytics for hotels",
-                lede: "Direct-booking attribution. Meta-search revenue. Reconciliation against the PMS total, whichever PMS you run.",
-              },
-              {
-                href: "/blog/cookieless-analytics-for-saas",
-                tag: "SaaS",
-                title: "Cookieless analytics for SaaS",
-                lede: "PLG funnels without cookies. Works alongside Mixpanel and Amplitude. BigQuery export.",
-              },
-              {
-                href: "/blog/consentless-analytics-for-dtc",
-                tag: "DTC",
-                title: "Cookieless analytics for DTC brands",
-                lede: "How direct-to-consumer brands measure paid social, influencer revenue and email last-click without cookies.",
-              },
-            ].map((s) => (
-              <Link
-                key={s.href}
-                href={s.href}
-                className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
-              >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">
-                  {s.tag}
-                </span>
-                <h3 className="mt-3 text-[20px] font-semibold tracking-[-0.01em] text-ink leading-[1.25] group-hover:text-acid-ink transition-colors">
-                  {s.title}
-                </h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-muted-light">
-                  {s.lede}
-                </p>
-                <span className="inline-flex items-center gap-1.5 mt-5 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">
-                  Read →
-                </span>
-              </Link>
-            ))}
+          <div className="mt-10 grid gap-4 md:grid-cols-2">
+            <Card>
+              <p className="m-0 font-mono text-[12px] uppercase tracking-[0.06em] text-acid-ink">eCommerce</p>
+              <H3 className="mt-3 text-[19px]">Revenue by channel, checked against your orders</H3>
+              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+                Sealmetrics records each purchase with its value and credits it
+                to the source of the session. Incapto ran GA4 and Sealmetrics
+                side by side on its Shopify store for 48 days, and GA4 missed
+                29% of the visits.{" "}
+                <Link href="/case-studies/incapto" className={link}>
+                  Read the Incapto case
+                </Link>{" "}
+                or see{" "}
+                <Link href="/for/ecommerce" className={link}>
+                  cookieless analytics for eCommerce
+                </Link>
+                .
+              </p>
+            </Card>
+            <Card>
+              <p className="m-0 font-mono text-[12px] uppercase tracking-[0.06em] text-acid-ink">Hotels</p>
+              <H3 className="mt-3 text-[19px]">Direct bookings that keep their channel</H3>
+              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+                A booking can lose its origin on the way from the website to the
+                booking engine and the payment gateway. Palladium Hotel Group
+                found that 35% of the bookings GA4 recorded had no channel.{" "}
+                <Link href="/case-studies/palladium-hotel-group" className={link}>
+                  Read the Palladium case
+                </Link>{" "}
+                or see{" "}
+                <Link href="/for/hotels" className={link}>
+                  cookieless analytics for hotels
+                </Link>
+                .
+              </p>
+            </Card>
           </div>
-        </div>
-      </section>
+        </Container>
+      </Section>
 
-      {/* WHERE IT FITS */}
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[840px] mx-auto px-5 sm:px-8">
-          <h2 className="h-section">Where it fits in your analytics stack</h2>
-          <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
-            Cookieless analytics is not a replacement for every tool. It is
-            the measurement layer — the source of truth for &ldquo;how much
-            traffic came in, where from, and what did it do.&rdquo; The rest
-            of the stack stays:
+      {/* CONSENT */}
+      <Section ground="paper-white" labelledBy="consent">
+        <Container>
+          <Eyebrow>Consent</Eyebrow>
+          <H2 id="consent" className="max-w-[22ch]">
+            Consent: what we can and can&apos;t claim
+          </H2>
+          <p className={body}>
+            Cookieless does not mean consent-free by definition. The ePrivacy
+            rule covers reading information from a device, not only storing
+            cookies, and the Sealmetrics tracker reads browser properties. So
+            the honest answer comes in four parts.
           </p>
-
-          <div className="mt-10 space-y-6">
+          <div className="mt-8 space-y-6 max-w-[72ch]">
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">
-                Alongside GA4 (for Google Ads conversion import)
-              </h3>
-              <p className="text-[15px] leading-[1.7] text-muted-light">
-                Keep GA4 running for the integrations Google reserves for
-                its own product: Ads conversion import, the Search Console
-                join. Use Sealmetrics as the number you make decisions on.
-                Two tools, two purposes.
+              <H3 className="text-[19px]">The general rule</H3>
+              <p className="mt-2 text-[17px] leading-[1.7] text-muted-light">
+                Whether consent is required{" "}
+                <Link href="/gdpr-analytics" className={link}>
+                  depends on your authority and on what you measure
+                </Link>
+                . Audience measurement and revenue attribution are separate
+                purposes, and each is assessed on its own.
               </p>
             </div>
-
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">
-                Alongside Mixpanel / Amplitude (for product analytics)
-              </h3>
-              <p className="text-[15px] leading-[1.7] text-muted-light">
-                Product analytics needs user-level identification — logged-in
-                event streams, cohort retention, feature usage by account.
-                That is a different tool category. Run it after authentication;
-                run Sealmetrics on the marketing surface.
+              <H3 className="text-[19px]">Our self-assessment</H3>
+              <p className="mt-2 text-[17px] leading-[1.7] text-muted-light">
+                In France: according to our self-assessment, Sealmetrics&apos; audience
+                measurement meets the{" "}
+                <a
+                  href="https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience"
+                  className={link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  CNIL criteria
+                </a>{" "}
+                and can be used without consent when correctly configured.
+                Attribution features are assessed separately. Not a
+                certification.
+                Elsewhere, whether consent is required depends on your authority
+                and on what you measure.
               </p>
             </div>
-
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">
-                Alongside BigQuery (for warehouse modelling)
-              </h3>
-              <p className="text-[15px] leading-[1.7] text-muted-light">
-                Full-resolution event and conversion counts export to
-                BigQuery on every plan, the free Agentic tier included — no ETL, no sampling.
-                Marketing-mix modelling, finance reconciliation and custom
-                attribution windows live in the warehouse.
+              <H3 className="text-[19px]">Country by country</H3>
+              <p className="mt-2 text-[17px] leading-[1.7] text-muted-light">
+                Spain, France, Italy and the UK provide for an exemption for
+                audience measurement, each with its own conditions. Germany is
+                not settled: the guidance of the German data protection
+                authorities (DSK) treats reading device properties to compute a
+                hash as access to the device, so check with your DPO before you
+                decide.
               </p>
             </div>
-
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">
-                Not a replacement for Meta or Google ad pixels
-              </h3>
-              <p className="text-[15px] leading-[1.7] text-muted-light">
-                Retargeting audiences and on-platform optimisation still
-                need their respective pixels. They serve the bidder, not the
-                measurement. Keep them; measure their actual contribution
-                with Sealmetrics.
+              <H3 className="text-[19px]">The rest of your tags</H3>
+              <p className="mt-2 text-[17px] leading-[1.7] text-muted-light">
+                If your site also loads GA4, a Meta pixel, remarketing tags or a
+                third-party chat, those still need consent of their own,
+                whatever you decide about Sealmetrics.
               </p>
             </div>
           </div>
-        </div>
-      </section>
+          <p className={body}>
+            The reasoning in full, with a by-country table and text you can
+            hand to your DPO, is in{" "}
+            <Link href="/why-no-consent" className={link}>
+              how Sealmetrics approaches consent
+            </Link>
+            .
+          </p>
+        </Container>
+      </Section>
 
       {/* FAQ */}
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[840px] mx-auto px-5 sm:px-8">
-          <h2 className="h-section text-center">Common questions</h2>
-          <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
-            {faqs.map((f) => (
-              <div key={f.q} className="py-7">
-                <dt className="text-[17px] font-semibold text-ink mb-3">
-                  {f.q}
-                </dt>
-                <dd
-                  data-speakable
-                  className="faq-answer text-[15.5px] leading-[1.7] text-muted-light max-w-[68ch]"
-                >
-                  {f.a}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
+      <Section ground="paper" className="pt-0 sm:pt-0">
+        <Container narrow>
+          <FaqSection items={FAQ} locale="en" />
+        </Container>
+      </Section>
 
       <FinalCtaSharedV3
         locale="en"
-        titleEn={
-          <>
-            See your <em className="italic-accent">
-              measured data
-            </em> in 30 minutes.
-          </>
-        }
-        titleEs={
-          <>
-            Ve tus <em className="italic-accent">
-              datos medidos
-            </em> en 30 minutos.
-          </>
-        }
-        ledeEn="Book a walkthrough with the founder. We run the gap calculator on your real traffic and show you what GA4 is missing this month."
-        ledeEs="Reserva 30 min con el founder. Pasamos tu tráfico real por la calculadora y te enseñamos lo que GA4 no ve este mes."
+        titleEn="Measure revenue without cookies."
+        titleEs="Mide tus ingresos sin cookies."
+        ledeEn="Open a free account and install the 2.2 KB tracker in 5 to 30 minutes, or book a demo and we will set it up next to GA4 on your own store or hotel site."
+        ledeEs="Abre una cuenta gratis e instala el tracker de 2,2 KB en 5 a 30 minutos, o reserva una demo y lo montamos junto a GA4 en tu tienda o en la web de tu hotel."
+        primaryHref="/free-account"
+        primaryTextEn="Open my free account"
+        primaryTextEs="Abrir mi cuenta gratis"
+        secondaryHref="/demo"
+        secondaryTextEn="Book a demo"
+        secondaryTextEs="Reserva una demo"
       />
     </V5Page>
   );
