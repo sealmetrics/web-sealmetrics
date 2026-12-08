@@ -14,7 +14,7 @@ const TITLE = "Magento Analytics Without Cookies — Sealmetrics";
 const DESCRIPTION =
   "Cookieless Magento 2 analytics: a module that tracks the full funnel per store view, with content groups and configurable options, and no cookies.";
 const SOCIAL =
-  "A consent-gated tag loses the shoppers who reject the banner. Install the Sealmetrics module and see the channels behind every Magento order.";
+  "No cookies and nothing stored on the device. Install the Sealmetrics module and see the channels behind your Magento orders.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

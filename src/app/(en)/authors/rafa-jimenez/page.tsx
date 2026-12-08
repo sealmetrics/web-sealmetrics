@@ -80,7 +80,7 @@ export default function Page() {
             Rafa Jiménez — <em>founder-led analytics for Europe.</em>
           </h1>
           <p className="text-muted-light mt-8 max-w-[68ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
-            Two decades in European eCommerce analytics. Founder &amp; CEO of Sealmetrics. Writes about GDPR-compliant attribution, cookieless infrastructure and why reconciling three sets of numbers is not a job.
+            Two decades in European eCommerce analytics. Founder &amp; CEO of Sealmetrics. Writes about privacy-first attribution, cookieless infrastructure and why reconciling three sets of numbers is not a job.
           </p>
         </div>
       </section>
@@ -109,7 +109,7 @@ export default function Page() {
               After founding an agency and advising retail groups, the pattern became impossible to ignore. The problem wasn&apos;t the analysts. It was the architecture. Every tool optimised for its own reporting. Consent rejection hid a large share of traffic: in our experience with clients, between 40% and 60% of it doesn&apos;t accept cookies. Sub-processor chains stretched across three continents. Teams spent more time reconciling numbers than acting on them.
             </p>
             <p>
-              Sealmetrics was built to replace reconciliation with a single neutral layer — first-party, cookieless, EU-hosted. Compliance-by-architecture, not by a banner layer bolted on afterwards.
+              Sealmetrics was built to replace reconciliation with a single neutral layer — first-party, cookieless, EU-hosted. Privacy designed into the architecture, not bolted on afterwards.
             </p>
           </div>
         </div>
@@ -122,8 +122,8 @@ export default function Page() {
           <div className="grid md:grid-cols-2 gap-3 mt-10">
             {[
               { n: "Cookieless analytics", d: "First-party event counting on the server side — no cookies, no persistent identifiers, no per-user journeys." },
-              { n: "Revenue attribution", d: "Last-click attribution on complete data — why modelled attribution breaks in Europe." },
-              { n: "GDPR architecture", d: "How to design analytics that avoids personal-data collection by architecture rather than by consent layers." },
+              { n: "Revenue attribution", d: "Cookieless last-click attribution — why modelled attribution breaks in Europe." },
+              { n: "GDPR architecture", d: "How to design analytics that minimises personal data by architecture: no cookies, no persistent identifiers." },
               { n: "eCommerce analytics", d: "What European DTC and retail teams actually need from an analytics stack." },
               { n: "Schrems II & data residency", d: "Why EU-hosted matters and how sub-processor chains compromise compliance." },
               { n: "AI-native analytics", d: "MCP servers and LLM-ready data warehouses." },
@@ -149,7 +149,7 @@ export default function Page() {
               — <Link href="/glossary" className="text-brand hover:underline">Sealmetrics glossary</Link> — technical definitions curated for EU eCommerce teams
             </li>
             <li>
-              — <Link href="/case-studies" className="text-brand hover:underline">Customer case studies</Link> — how teams replaced or complemented GA4 with complete data
+              — <Link href="/case-studies" className="text-brand hover:underline">Customer case studies</Link> — how teams replaced or complemented GA4 with measured, unmodelled data
             </li>
             <li>
               — <a href="https://www.linkedin.com/in/rafajimenez/" className="text-brand hover:underline">LinkedIn</a> — 20+ years of eCommerce analytics discussion

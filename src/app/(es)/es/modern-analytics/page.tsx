@@ -14,7 +14,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Analítica Web Moderna — Datos limpios para IA",
   description:
-    "Analítica web moderna vs. legacy: sin pérdida por consentimiento, sin sampling, agnóstica de canal, diseñada para el RGPD (autoevaluación) y lista para IA.",
+    "Analítica web moderna vs. legacy: sin cookies, sin sampling, agnóstica de canal, diseñada para cumplir el RGPD (autoevaluación) y lista para IA.",
   openGraph: {
     title: "Analítica Web Moderna — Datos limpios para IA",
     description:
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "¿Qué significa exactamente \"analítica moderna\"?",
-    a: "La analítica moderna es la nueva generación de medición web: cookieless por arquitectura, mide eventos en servidor sin depender de banners de consentimiento, nunca samplea, nunca modela datos faltantes y expone datos limpios a nivel de evento a humanos y agentes IA mediante estándares como MCP. Sealmetrics es la implementación production-grade de ese enfoque.",
+    a: "La analítica moderna es la nueva generación de medición web: cookieless por arquitectura, mide eventos en servidor sin cookies y sin guardar nada en el dispositivo, nunca samplea, nunca modela datos faltantes y expone datos limpios a nivel de evento a humanos y agentes IA mediante estándares como MCP. Sealmetrics es la implementación production-grade de ese enfoque.",
   },
   {
     q: "¿En qué se diferencia de herramientas cookieless como Plausible o Fathom?",
@@ -60,15 +60,15 @@ const faqs = [
   },
   {
     q: "¿Por qué importa el \"sin modelado\"?",
-    a: "GA4 rellena los huecos por consentimiento rechazado con modelos estadísticos. El output parece completo pero es una estimación sintética, no medición. Cuando optimizas inversión publicitaria sobre datos modelados, el algoritmo persigue fantasmas. La analítica moderna mide cada evento real, así cada decisión se basa en comportamiento observado.",
+    a: "GA4 rellena los huecos por consentimiento rechazado con modelos estadísticos. El output parece completo pero es una estimación sintética, no medición. Cuando optimizas inversión publicitaria sobre datos modelados, el algoritmo persigue fantasmas. La analítica moderna solo reporta eventos observados, así cada decisión se basa en comportamiento observado.",
   },
   {
     q: "¿Qué quiere decir lista para agentes IA?",
     a: "Significa que un LLM o agente autónomo (Claude, ChatGPT Operator, copilots internos) puede conectar a la plataforma analítica mediante el Model Context Protocol (MCP) y consultar revenue, conversiones, embudos y propiedades en lenguaje natural — sin que tengas que construir dashboards. Sealmetrics incluye un servidor MCP con 40+ herramientas listas.",
   },
   {
-    q: "¿Es realmente compatible con GDPR y ePrivacy?",
-    a: "Está diseñada para serlo; es nuestra autoevaluación, no una certificación. No hay datos que identifiquen a nadie, ni cookies, ni localStorage, ni identificador persistente. Los eventos se agregan en totales por canal en servidor. El marco de la AEPD y el artículo 6(1)(f) del GDPR (interés legítimo) cubren este enfoque. No se requiere banner de consentimiento para medición.",
+    q: "¿Cómo encaja este enfoque con el RGPD y ePrivacy?",
+    a: "Está diseñada para cumplir el RGPD; es nuestra autoevaluación, no una certificación. Sin cookies, sin localStorage, sin guardar nada en el dispositivo y sin identificador persistente guardado: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos. El dato está seudonimizado, no es anónimo, y los eventos se agregan en totales por canal en servidor. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics.",
   },
   {
     q: "¿Cómo migro desde mi analítica actual?",
@@ -82,11 +82,11 @@ const faqs = [
 
 const pillars = [
   {
-    eyebrow: "Sin pérdida por consentimiento",
+    eyebrow: "Sin cookies",
     title: "Datos limpios",
-    body: "Visitantes y eventos contados acepten o no el banner. Ningún banner de consentimiento bloqueando la medición, ningún ad-blocker borrando tráfico, ningún bloqueador de JS limpiando datos. Conteo first-party en servidor que captura la verdad.",
+    body: "Sin cookies y sin guardar nada en el dispositivo. El conteo first-party en servidor reduce mucho lo que borran los ad-blockers y los bloqueadores de JS.",
     metric: "40–60%",
-    metricLabel: "del tráfico no acepta cookies, en nuestra experiencia con clientes",
+    metricLabel: "del tráfico no acepta cookies en las herramientas que las usan, en nuestra experiencia con clientes",
   },
   {
     eyebrow: "Agnóstica de fuente",
@@ -119,16 +119,16 @@ const pillars = [
   {
     eyebrow: "Cumplimiento",
     title: "Diseñada para el RGPD",
-    body: "Sin cookies. Sin localStorage. Sin identificador persistente. Ningún dato que identifique a nadie. Hosted en la UE (Dublín). Diseñado para cumplir el RGPD (autoevaluación, no certificación).",
+    body: "Sin cookies. Sin localStorage. Sin identificador persistente. Seudonimizado, no anónimo. Datos de visitantes alojados y procesados en la UE (Dublín). Diseñado para cumplir el RGPD (autoevaluación, no certificación).",
     metric: "0 cookies",
-    metricLabel: "0 banners requeridos",
+    metricLabel: "nada guardado en el dispositivo",
   },
 ];
 
 const comparisonRows: Array<{ feature: string; legacy: string; modern: string }> = [
   { feature: "Cookies / identificadores persistentes", legacy: "Requerido", modern: "Ninguno" },
-  { feature: "Banner de consentimiento", legacy: "Sí", modern: "No" },
-  { feature: "Tráfico UE capturado", legacy: "No ve a quien rechaza el consentimiento (el 40–60% del tráfico, en nuestra experiencia con clientes)", modern: "Sin pérdida por consentimiento" },
+  { feature: "Guardado en el dispositivo", legacy: "Cookies", modern: "Nada" },
+  { feature: "Aceptación de cookies", legacy: "Necesaria para medir la visita (el 40–60% del tráfico no acepta cookies, en nuestra experiencia con clientes)", modern: "No depende de cookies" },
   { feature: "Sampling en queries pesadas", legacy: "Sí (Card-2 / umbrales)", modern: "No" },
   { feature: "Datos modelados / sintéticos", legacy: "Sí, % no revelado", modern: "Nunca" },
   { feature: "Modelo de atribución", legacy: "Data-driven (caja negra)", modern: "Last-click sobre eventos crudos" },
@@ -143,7 +143,7 @@ const useCases = [
   {
     role: "CMO",
     headline: "Decisiones sobre la verdad, no sobre estimaciones",
-    body: "Deja de redistribuir presupuesto sobre conversiones modeladas. Mira el ROAS real por canal y dónde se fuga el spend antes del cierre de trimestre.",
+    body: "Deja de redistribuir presupuesto sobre conversiones modeladas. Mira los ingresos por canal, a último clic, y cuádralos con los pedidos de tu tienda antes del cierre de trimestre.",
   },
   {
     role: "eCommerce Manager",
@@ -187,9 +187,9 @@ export default function ModernAnalyticsPageEs() {
               </em>
             </h1>
             <p className="mt-8 text-[19px] leading-[1.6] text-muted-light max-w-[68ch]">
-              La analítica legacy depende de cookies, consentimiento, sampling y modelado. La analítica
-              moderna mide cada evento real en servidor, atribuye revenue last-click sobre datos crudos
-              y los expone a humanos y agentes IA mediante MCP. Sin estimaciones, sin pérdida por consentimiento, sin puntos ciegos.
+              La analítica legacy depende de cookies, sampling y modelado. La analítica
+              moderna mide eventos observados en servidor, atribuye revenue last-click sobre datos crudos
+              y los expone a humanos y agentes IA mediante MCP. Sin cookies, sin estimaciones, sin sampling.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
@@ -216,7 +216,7 @@ export default function ModernAnalyticsPageEs() {
         label="TL;DR"
         answer={
           <>
-            La analítica web moderna mide el tráfico <strong>sin depender del consentimiento</strong> ni de cookies, nunca
+            La analítica web moderna mide el tráfico <strong>de forma agregada y sin cookies</strong>, nunca
             samplea, nunca modela, y expone datos limpios a nivel de evento a agentes IA mediante el{" "}
             <strong>Model Context Protocol</strong>. Sealmetrics es esa plataforma — production-grade,
             hosted en UE y lista para la era post-cookie y first-AI.
@@ -224,7 +224,7 @@ export default function ModernAnalyticsPageEs() {
         }
         bullets={[
           <>Analítica legacy con cookies: ciega ante quien rechaza el consentimiento (en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies), huecos modelados, hosted en US.</>,
-          <>Analítica moderna: sin pérdida por consentimiento, last-click sobre datos crudos, hosted en UE, lista para agentes IA.</>,
+          <>Analítica moderna: medición agregada y sin cookies, last-click sobre datos crudos, hosted en UE, lista para agentes IA.</>,
           <>Sin migración. Corre las dos durante 30 días. Decide con tus propios números.</>,
         ]}
       />

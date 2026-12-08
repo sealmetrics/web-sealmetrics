@@ -265,8 +265,8 @@ export default function SealAiVsByokPage() {
             </ul>
             <p>
               There is one more property worth naming, because it is upstream of
-              everything above. Sealmetrics is consentless analytics: it never
-              collects IP addresses or cookies and keeps no persistent visitor
+              everything above. Sealmetrics is cookieless analytics: it stores
+              no IP addresses, sets no cookies and keeps no persistent visitor
               identifier, only an ephemeral one that rotates daily. There is no personal identifier in the dataset
               to send to a model in the first place. The prompt is born clean.
             </p>

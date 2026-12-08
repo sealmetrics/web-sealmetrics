@@ -64,22 +64,24 @@ export function homeCopy(l: Locale) {
         ),
       },
       roas: {
-        eyebrow: "ROAS",
-        h2: "Conoce el ROAS ",
-        h2Soft: "real de tus campañas.",
+        eyebrow: "Ingresos por campaña",
+        h2: "Contrasta lo que atribuye cada plataforma ",
+        h2Soft: "con lo que registró tu tienda.",
         sub: (
           <>
             Cada plataforma informa de los ingresos que atribuye a cada campaña. Sealmetrics{" "}
-            <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos que registra tu tienda</A>. Compáralos con el
-            mismo coste.
+            <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos que registra tu tienda</A>. Compara las dos cifras,
+            campaña a campaña, a último clic.
           </>
         ),
         note: (
           <>
-            Datos de ejemplo. ROAS = ingresos / coste. Delta = ROAS Sealmetrics − ROAS plataforma. Rojo: la plataforma
-            atribuye más de lo que registra tu tienda. Verde: atribuye menos. El coste y los ingresos de plataforma vienen
-            de las conexiones de <A to={h("/integrations/google-ads/")}>Google Ads</A> y{" "}
-            <A to={h("/integrations/meta-ads/")}>Meta Ads</A>.
+            Datos de ejemplo. Diferencia = ingresos según Sealmetrics − ingresos según la plataforma. Rojo: la plataforma
+            atribuye más de lo que registra tu tienda. Verde: atribuye menos. Los ingresos de plataforma salen de los
+            informes de <A to={h("/integrations/google-ads/")}>Google Ads</A> y{" "}
+            <A to={h("/integrations/meta-ads/")}>Meta Ads</A>. Sealmetrics no importa costes: para obtener el ROAS,
+            divide los ingresos de Sealmetrics entre el gasto que
+            informa cada plataforma.
           </>
         ),
       },
@@ -282,22 +284,24 @@ export function homeCopy(l: Locale) {
       ),
     },
     roas: {
-      eyebrow: "ROAS",
-      h2: "Know the real ROAS ",
-      h2Soft: "of your campaigns.",
+      eyebrow: "Revenue by campaign",
+      h2: "Check what each platform credits ",
+      h2Soft: "against what your store recorded.",
       sub: (
         <>
           Your platforms report the revenue they credit to each campaign. Sealmetrics{" "}
-          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue your store records</A>. Compare both against
-          the same cost.
+          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue your store records</A>. Compare the two figures,
+          campaign by campaign, last-click.
         </>
       ),
       note: (
         <>
-          Example data. <A to={h("/glossary/return-on-ad-spend/")}>ROAS</A> = revenue / cost. Delta = Sealmetrics ROAS −
-          platform ROAS. Red: the platform credits more than your store records. Green: it credits less. Cost and platform
-          revenue come from the <A to={h("/integrations/google-ads/")}>Google Ads</A> and{" "}
-          <A to={h("/integrations/meta-ads/")}>Meta Ads</A> connections.
+          Example data. Difference = revenue per Sealmetrics − revenue per platform. Red: the platform credits more than
+          your store records. Green: it credits less. Platform revenue comes from the{" "}
+          <A to={h("/integrations/google-ads/")}>Google Ads</A> and <A to={h("/integrations/meta-ads/")}>Meta Ads</A>{" "}
+          reports. Sealmetrics does not import ad costs: to get{" "}
+          <A to={h("/glossary/return-on-ad-spend/")}>ROAS</A>, divide Sealmetrics revenue by the spend each platform
+          reports.
         </>
       ),
     },
@@ -464,24 +468,24 @@ export function homeCopy(l: Locale) {
 
 export type HomeCopy = ReturnType<typeof homeCopy>;
 
-/* ROAS table: example data, same figures as the mockup. */
+/* Revenue-by-campaign table: example data, same revenue figures as the mockup (no cost or ROAS: Sealmetrics does not import ad costs). */
 export const ROAS_TABLE: Record<Locale, { head: string[]; rows: { cells: string[]; delta: "up" | "dn" }[] }> = {
   en: {
-    head: ["Source", "Cost", "Revenue per platform", "Revenue per Sealmetrics", "Platform ROAS", "Sealmetrics ROAS", "ROAS delta"],
+    head: ["Source", "Revenue per platform", "Revenue per Sealmetrics", "Difference"],
     rows: [
-      { cells: ["Google Ads › Shopping", "€6,200", "€24,800", "€19,100", "4.00", "3.08", "−0.92"], delta: "dn" },
-      { cells: ["Meta Ads › TOFU", "€3,400", "€9,520", "€10,880", "2.80", "3.20", "+0.40"], delta: "up" },
-      { cells: ["TikTok Ads › Brand Awareness", "€1,800", "€3,600", "€2,250", "2.00", "1.25", "−0.75"], delta: "dn" },
-      { cells: ["Total", "€11,400", "€37,920", "€32,230", "3.33", "2.83", "−0.50"], delta: "dn" },
+      { cells: ["Google Ads › Shopping", "€24,800", "€19,100", "−€5,700"], delta: "dn" },
+      { cells: ["Meta Ads › TOFU", "€9,520", "€10,880", "+€1,360"], delta: "up" },
+      { cells: ["TikTok Ads › Brand Awareness", "€3,600", "€2,250", "−€1,350"], delta: "dn" },
+      { cells: ["Total", "€37,920", "€32,230", "−€5,690"], delta: "dn" },
     ],
   },
   es: {
-    head: ["Fuente", "Coste", "Ingresos según plataforma", "Ingresos según Sealmetrics", "ROAS plataforma", "ROAS Sealmetrics", "Delta de ROAS"],
+    head: ["Fuente", "Ingresos según plataforma", "Ingresos según Sealmetrics", "Diferencia"],
     rows: [
-      { cells: ["Google Ads › Shopping", "6.200 €", "24.800 €", "19.100 €", "4,00", "3,08", "−0,92"], delta: "dn" },
-      { cells: ["Meta Ads › TOFU", "3.400 €", "9.520 €", "10.880 €", "2,80", "3,20", "+0,40"], delta: "up" },
-      { cells: ["TikTok Ads › Brand Awareness", "1.800 €", "3.600 €", "2.250 €", "2,00", "1,25", "−0,75"], delta: "dn" },
-      { cells: ["Total", "11.400 €", "37.920 €", "32.230 €", "3,33", "2,83", "−0,50"], delta: "dn" },
+      { cells: ["Google Ads › Shopping", "24.800 €", "19.100 €", "−5.700 €"], delta: "dn" },
+      { cells: ["Meta Ads › TOFU", "9.520 €", "10.880 €", "+1.360 €"], delta: "up" },
+      { cells: ["TikTok Ads › Brand Awareness", "3.600 €", "2.250 €", "−1.350 €"], delta: "dn" },
+      { cells: ["Total", "37.920 €", "32.230 €", "−5.690 €"], delta: "dn" },
     ],
   },
 };

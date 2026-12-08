@@ -10,10 +10,10 @@ import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Calculadora de crecimiento — Sealmetrics",
-  description: "¿Cuánto ingreso podrías escalar con datos completos? Mete tus números y ve el potencial de crecimiento que tu analítica actual no puede mostrarte.",
+  description: "¿Cuánto ingreso podrías escalar con datos medidos? Mete tus números y ve el potencial de crecimiento que tu analítica actual no puede mostrarte.",
   openGraph: {
     title: "Calculadora de crecimiento — Sealmetrics",
-    description: "¿Cuánto ingreso podrías escalar con datos completos? Mete tus números y ve el potencial de crecimiento que tu analítica actual no puede mostrarte.",
+    description: "¿Cuánto ingreso podrías escalar con datos medidos? Mete tus números y ve el potencial de crecimiento que tu analítica actual no puede mostrarte.",
     type: "website",
     images: [ogImage("/es/growth-calculator/")],
     url: "https://sealmetrics.com/es/growth-calculator/",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Calculadora de crecimiento — Sealmetrics",
-    description: "¿Cuánto ingreso podrías escalar con datos completos? Mete tus números y ve el potencial de crecimiento que tu analítica actual no puede mostrarte.",
+    description: "¿Cuánto ingreso podrías escalar con datos medidos? Mete tus números y ve el potencial de crecimiento que tu analítica actual no puede mostrarte.",
     images: [ogImage("/es/growth-calculator/")],
   },
   alternates: { canonical: "https://sealmetrics.com/es/growth-calculator/", languages: getAlternatesEs("/growth-calculator") },
@@ -35,7 +35,7 @@ export default function Page() {
     <V5Page>
       <Breadcrumbs items={[{ label: "Calculadora de crecimiento" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Calculadora de crecimiento", url: "/es/growth-calculator" }])} />
-      <JsonLd data={webApplicationSchema({ name: "Calculadora de crecimiento", description: "Estima el crecimiento potencial al cambiar a analítica completa.", url: "/es/growth-calculator" })} />
+      <JsonLd data={webApplicationSchema({ name: "Calculadora de crecimiento", description: "Estima el crecimiento potencial al cambiar a una analítica medida, no modelada.", url: "/es/growth-calculator" })} />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-10">
         <div className="max-w-[900px] mx-auto px-5 sm:px-8 text-center">
@@ -44,7 +44,7 @@ export default function Page() {
             ¿Cuánto crecimiento <em>se esconde</em> en tu tráfico sin medir?
           </h1>
           <p className="text-ink-soft mt-8 mx-auto max-w-[58ch] leading-[1.55]" style={{ fontSize: "clamp(16px, 1.3vw, 19px)" }}>
-            Tu analítica captura una fracción del tráfico real. Mete tus números y ve dónde el dato completo te dice que escales.
+            Tu analítica captura una fracción del tráfico real. Mete tus números y ve dónde el dato medido te dice que escales.
           </p>
         </div>
       </section>

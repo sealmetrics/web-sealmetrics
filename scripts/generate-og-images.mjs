@@ -152,7 +152,7 @@ const HUB_OVERRIDES = {
   "use-cases": { eyebrow: "Use cases", title: "What teams do with data without consent gaps" },
   platforms: { eyebrow: "Platforms", title: "Install on the eCommerce platform you already use" },
   integrations: { eyebrow: "Integrations", title: "Plugs into the stack you already run" },
-  glossary: { eyebrow: "Glossary", title: "The vocabulary of cookieless, consentless measurement" },
+  glossary: { eyebrow: "Glossary", title: "The vocabulary of cookieless measurement" },
   "case-studies": { eyebrow: "Case studies", title: "Named European teams, inspectable figures" },
   product: { eyebrow: "Product", title: "Enterprise analytics that doesn’t depend on consent" },
   "how-it-works": { eyebrow: "How it works", title: "No cookies, no consent banner, no blind spot" },

@@ -14,7 +14,7 @@ const TITLE = "Analítica para PrestaShop sin cookies — Sealmetrics";
 const DESCRIPTION =
   "Analítica sin cookies para PrestaShop 1.7+ y 8.x: un módulo que mide fichas, carrito, checkout y compras, con grupos de contenido y combinaciones.";
 const SOCIAL =
-  "Una etiqueta con consentimiento pierde a quien rechaza el banner. Instala el módulo de Sealmetrics y ve los canales detrás de cada pedido de PrestaShop.";
+  "Sin cookies y sin guardar nada en el dispositivo. Instala el módulo de Sealmetrics y ve qué canales hay detrás de tus pedidos de PrestaShop.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

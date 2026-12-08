@@ -11,11 +11,11 @@ import { CommercialModule } from "@/components/ui/CommercialModule";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "GDPR-Compliant Analytics Without Consent Banners",
+  title: "When Analytics Needs a Consent Banner: GDPR and ePrivacy",
   description:
-    "Analytics without consent banners is legally possible under GDPR and ePrivacy. Learn the legal basis, CNIL criteria, and technical requirements.",
+    "When can analytics run without a consent banner under GDPR and ePrivacy? The legal basis, the CNIL criteria and the technical conditions.",
   openGraph: {
-    title: "GDPR-Compliant Analytics Without Consent Banners",
+    title: "When Analytics Needs a Consent Banner: GDPR and ePrivacy",
     description:
       "Under specific conditions, GDPR and ePrivacy allow analytics without consent. Here is how.",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "GDPR-Compliant Analytics Without Consent Banners",
+    title: "When Analytics Needs a Consent Banner: GDPR and ePrivacy",
     description: "Under specific conditions, GDPR and ePrivacy allow analytics without consent. Here is how.",
     images: ["https://sealmetrics.com/og/blog/gdpr-analytics-without-consent.png"],
   },
@@ -42,10 +42,10 @@ export default function GDPRAnalyticsWithoutConsentPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "GDPR Analytics Without Consent" }]} />
-      <JsonLd data={articleSchema({ headline: "GDPR-Compliant Analytics Without Consent Banners: How It Works", description: "Analytics without consent banners is legally possible under GDPR and ePrivacy.", ...dates, url: "/blog/gdpr-analytics-without-consent", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
+      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "When Analytics Needs a Consent Banner" }]} />
+      <JsonLd data={articleSchema({ headline: "When Analytics Needs a Consent Banner: What GDPR and ePrivacy Say", description: "When can analytics run without a consent banner under GDPR and ePrivacy? The legal basis, the CNIL criteria and the technical conditions.", ...dates, url: "/blog/gdpr-analytics-without-consent", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "GDPR Analytics Without Consent", url: "/blog/gdpr-analytics-without-consent" }])} />
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Sealmetrics", applicationCategory: "Web analytics", operatingSystem: "Web", url: "https://sealmetrics.com", description: "Sealmetrics is a consentless analytics platform for EU eCommerce and hotels that lose traffic to consent banners." }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Sealmetrics", applicationCategory: "Web analytics", operatingSystem: "Web", url: "https://sealmetrics.com", description: "Sealmetrics is a cookieless analytics platform for EU eCommerce and hotel teams, with visitor data hosted and processed in the EU." }} />
       <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
 
@@ -54,15 +54,16 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             Regulation
           </span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-            GDPR-Compliant Analytics Without Consent Banners: How It Works
+            When Analytics Needs a Consent Banner: What GDPR and ePrivacy Say
           </h1>
           <p className="text-[1.05rem] leading-[1.7] text-text-secondary mb-6">
-            Analytics can run without a consent banner when nothing is stored
-            on the visitor&apos;s device, no persistent identifier is kept,
-            measurement is limited to the site&apos;s own audience statistics,
-            and the deployment meets your regulator&apos;s exemption criteria. Sealmetrics is built to that design for EU
-            eCommerce and hotel teams, with last-click revenue attribution on
-            every visit it records.
+            Some regulators let audience measurement run without a consent
+            banner when nothing is stored on the visitor&apos;s device, no
+            persistent identifier is kept, measurement is limited to the
+            site&apos;s own audience statistics, and the deployment meets their
+            exemption conditions. This piece explains those conditions, and
+            where Sealmetrics stands: cookieless, with nothing stored on the
+            device and no stored persistent identifier (re-keyed daily).
           </p>
           <PostByline
               {...dates}
@@ -77,11 +78,11 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             Key Takeaways
           </h2>
           <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
-            <li>Consent-free analytics is legally possible under both GDPR (Article 6(1)(f) legitimate interest) and ePrivacy (Article 5(3) does not apply when nothing is stored on the user's device).</li>
+            <li>Analytics without consent can be possible under conditions: the GDPR offers legitimate interest (Article 6(1)(f)), and under ePrivacy Article 5(3) reading device information is still access, so the outcome depends on the audience-measurement exemption your authority applies.</li>
             <li>The CNIL has published specific criteria for consent-exempt analytics: anonymous statistical output only, no cross-site tracking, no advertising use, and IP anonymization at minimum.</li>
-            <li>Six technical requirements must all be met: no cookies, no localStorage, no persistent identifier, no data that identifies anyone, first-party only, and EU data residency — any single failure invalidates the approach.</li>
-            <li>The EU Digital Omnibus would create a harmonized EU-wide framework explicitly authorizing first-party analytics without consent, replacing the current patchwork of national DPA interpretations.</li>
-            <li>Sealmetrics was built from the ground up for consent-free operation — no cookies, no data that identifies anyone, EU-only infrastructure — designed to meet CNIL, ePrivacy and GDPR requirements (self-assessed, not certified).</li>
+            <li>Six technical requirements must all be met: no cookies, no localStorage, no persistent identifier, nothing that identifies a person directly, first-party only, and EU data residency — any single failure invalidates the approach.</li>
+            <li>The Commission&apos;s Digital Omnibus proposal (COM(2025) 837) would add an EU-wide exemption for aggregate audience measurement. It is still being negotiated and it is not law.</li>
+            <li>Sealmetrics is cookieless analytics: nothing stored on the device, no persistent identifier, aggregate measurement, and visitor data hosted and processed in the EU. Its data is pseudonymised, not anonymous.</li>
           </ul>
         </div>
 
@@ -110,16 +111,16 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             framework — including country-by-country authority guidance —
             lives on the{" "}
             <Link
-              href="/consentless-analytics"
+              href="/cookieless-analytics"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
-              consentless analytics pillar
+              consent and analytics pillar
             </Link>
             ; this piece focuses on the GDPR-side reasoning.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
-            The legal basis for consent-free analytics
+            The legal basis for analytics without consent
           </h2>
 
           <p>
@@ -181,11 +182,10 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           </p>
 
           <p>
-            This is the architectural foundation of consent-free
-            analytics. It is not about finding an exemption to the
-            consent requirement. It is about building analytics in a way
-            that the consent requirement never applies in the first
-            place.
+            This is why architecture matters, and also why no tool can
+            promise the outcome: the exemption is conditional, each
+            authority applies it in its own way, and in Germany the
+            question is not settled.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -249,7 +249,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           <CommercialModule hook="Want the legal architecture applied to your setup? Walk through it with the person who signs the DPA." />
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
-            Technical requirements for consent-free analytics
+            Technical requirements for analytics without consent
           </h2>
 
           <p>
@@ -273,7 +273,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             </li>
             <li className="flex items-start gap-3 text-[0.95rem]">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
-              <strong className="font-semibold text-text-primary">No data that identifies anyone</strong> &mdash; no IP addresses stored, no user-level profiles created
+              <strong className="font-semibold text-text-primary">Nothing that identifies a person directly</strong> &mdash; no IP addresses stored, no user-level profiles created
             </li>
             <li className="flex items-start gap-3 text-[0.95rem]">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
@@ -306,21 +306,17 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           </h2>
 
           <p>
-            The proposed EU Digital Omnibus Directive would strengthen
-            the legal foundation for consent-free analytics
-            significantly. The draft regulation explicitly authorizes
-            first-party analytics without consent under GDPR, provided
-            the analytics are limited to audience measurement and do not
-            involve cross-site tracking.
+            The Commission&apos;s Digital Omnibus proposal (COM(2025) 837),
+            a regulation and not a directive, would add an EU-wide
+            exemption for aggregate audience measurement. It is still
+            being negotiated: Council texts during 2026 have changed or
+            deleted this article. It is not law.
           </p>
 
           <p>
-            If adopted as proposed, the Omnibus would create a
-            harmonized EU-wide framework replacing the current patchwork
-            of national DPA interpretations. Analytics tools that meet
-            the technical criteria outlined above would have explicit
-            legal authorization rather than relying on the legitimate
-            interest argument and CNIL-style exemption guidance.
+            Until a final text is adopted, the national rules described
+            above still apply, and each authority reads the exemption its
+            own way.
           </p>
 
           <p>
@@ -337,12 +333,12 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
-            How Sealmetrics is designed to run without consent
+            How Sealmetrics is built
           </h2>
 
           <p>
-            Sealmetrics was built from the ground up to operate without
-            consent. This is not a feature added to an existing
+            Sealmetrics was built cookieless from the ground up. This is
+            not a feature added to an existing
             cookie-based platform &mdash; it is the architectural
             foundation.
           </p>
@@ -365,32 +361,29 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           </p>
 
           <p>
-            All visitor data is processed and stored in EU-based infrastructure.
-            No data that identifies anyone is kept. No individual profiles are
+            Visitor data is hosted and processed in the EU. It is
+            pseudonymised, not anonymous, and no individual profiles are
             created. The output is aggregate audience measurement &mdash;
-            page views, sessions, traffic sources, conversion events
-            &mdash; with no traffic lost to consent because no consent
-            barrier exists.
+            page views, sessions, traffic sources, conversion events.
           </p>
 
           <p>
-            This architecture is designed to meet the CNIL exemption criteria, the
-            ePrivacy Article 5(3) requirements, and the GDPR legitimate
-            interest basis simultaneously. Sealmetrics keeps nothing that
-            identifies anyone, is cookieless, and designed for GDPR from the architecture up
-            (self-assessed).
-          </p>
-
-          <p>
-            The result: enterprise analytics with no consent-driven data loss,
-            zero{" "}
+            Sealmetrics has published self-assessments against the CNIL
+            criteria and other national frameworks. None is a
+            certification: no supervisory authority certifies analytics
+            tools. Whether consent is required depends on your authority
+            and on what you measure; see{" "}
             <Link
-              href="/glossary/consent-management-platform"
+              href="/gdpr-analytics"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
-              consent management
-            </Link>{" "}
-            complexity, and full regulatory compliance. You can{" "}
+              GDPR analytics by country
+            </Link>
+            .
+          </p>
+
+          <p>
+            You can{" "}
             <Link
               href="/security"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
@@ -408,7 +401,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           </p>
         </div>
 
-        <CommercialModule hook="Consentless measurement is an architecture decision, not a checkbox. See it running — and take the DPA questions to the source." />
+        <CommercialModule hook="Cookieless measurement is an architecture decision, not a checkbox. See it running — and take the DPA questions to the source." />
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">

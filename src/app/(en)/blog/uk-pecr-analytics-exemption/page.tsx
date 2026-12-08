@@ -12,11 +12,11 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "UK Analytics Exemption — PECR Self-Assessment",
   description:
-    "The DUAA 2025 exempts certain analytics from consent requirements in the UK. We published our self-assessment showing how Sealmetrics qualifies.",
+    "The DUAA 2025 exempts certain analytics from consent requirements in the UK. We published our self-assessment of Sealmetrics against its conditions.",
   openGraph: {
     title: "UK Analytics Exemption — PECR Self-Assessment",
     description:
-      "The DUAA 2025 changes UK analytics consent requirements. Here is how Sealmetrics qualifies.",
+      "The DUAA 2025 changes UK analytics consent requirements. Here is our self-assessment of Sealmetrics against it.",
     type: "article",
     url: "https://sealmetrics.com/blog/uk-pecr-analytics-exemption/",
     siteName: "Sealmetrics",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "UK Analytics Exemption — PECR Self-Assessment",
-    description: "The DUAA 2025 changes UK analytics consent requirements. Here is how Sealmetrics qualifies.",
+    description: "The DUAA 2025 changes UK analytics consent requirements. Here is our self-assessment of Sealmetrics against it.",
     images: ["https://sealmetrics.com/og/blog/uk-pecr-analytics-exemption.png"],
   },
   alternates: {
@@ -68,7 +68,7 @@ export default function UkPecrPage() {
           <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>The UK Data Use and Access Act 2025 (effective February 5, 2026) creates a new analytics exemption under PECR — certain analytics no longer require consent.</li>
             <li>Four conditions must be met: sole purpose is aggregate statistics, users are informed, a free opt-out exists, and data is not used for advertising.</li>
-            <li>Sealmetrics meets all four conditions in its standard configuration, allowing UK websites to run analytics without consent banners.</li>
+            <li>We published a self-assessment of Sealmetrics against the four conditions. It is a self-assessment, not a certification: no supervisory authority certifies analytics tools.</li>
             <li>Penalties for non-compliance are up to 17.5 million pounds or 4% of worldwide turnover — documentation matters.</li>
           </ul>
         </div>
@@ -88,9 +88,10 @@ export default function UkPecrPage() {
             with narrow exceptions for strictly necessary functionality.
             Analytics did not qualify. That meant every UK website needed a
             consent banner to run analytics — and every rejection meant lost
-            data. The DUAA 2025 changes that; the broader framework for{" "}
-            <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consentless analytics</Link>{" "}
-            (with equivalent CNIL/DSK/AEPD guidance) sits on the pillar.
+            data. The DUAA 2025 changes that; the broader framework, with the
+            equivalent CNIL, DSK and AEPD guidance, sits on our{" "}
+            <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless measurement</Link>{" "}
+            pillar.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -168,15 +169,14 @@ export default function UkPecrPage() {
           </h2>
 
           <p>
-            If you use Sealmetrics with the standard configuration, you can
-            operate without consent requests for analytics. Four practical
-            steps:
+            If you use Sealmetrics in the UK, the exemption depends on how you
+            deploy it, not only on the tool. Four practical steps:
           </p>
 
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">1.</span>{" "}
-              Operate without consent for analytics (standard configuration)
+              Check your own configuration and purposes against the four conditions
             </p>
             <p>
               <span className="font-medium text-text-primary">2.</span>{" "}
@@ -194,9 +194,12 @@ export default function UkPecrPage() {
 
           <p>
             Cookie banners remain necessary if you use other tools that
-            require consent (GA4, advertising pixels, etc.). But for{" "}
+            require consent (GA4, advertising pixels, etc.). For{" "}
             <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>{" "}
-            alone, the exemption is clear. Learn more about{" "}
+            alone, whether consent is required depends on your authority and on
+            what you measure; see{" "}
+            <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>
+            . Learn more about{" "}
             <Link
               href="/how-it-works"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"

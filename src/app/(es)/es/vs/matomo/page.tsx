@@ -15,7 +15,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Sealmetrics vs Matomo — lo que cuesta la exención CNIL",
   description:
-    "Matomo puede quitar el banner en Francia bajo los criterios CNIL — a cambio de tus UTMs, del eCommerce y del dato a nivel de visita. Sealmetrics los mantiene.",
+    "Matomo puede quitar el banner en Francia con los criterios CNIL, a cambio de tus UTMs, el eCommerce y el dato por visita. Sealmetrics no usa cookies.",
   openGraph: {
     title: "Sealmetrics vs Matomo — lo que cuesta la exención CNIL",
     description:
@@ -48,7 +48,7 @@ export default function Page() {
         data={comparisonPageSchema({
           name: "Sealmetrics vs Matomo",
           description:
-            "Comparativa lado a lado: Sealmetrics vs Matomo sobre la configuración de exención y lo que cuesta (parámetros UTM, tracking de eCommerce, dato a nivel de visita), su alcance bajo los criterios CNIL y el §25 de la TDDDG alemana, exposición al art. 5(3) de ePrivacy, coste de self-hosting y compliance UE.",
+            "Comparativa lado a lado: Sealmetrics vs Matomo sobre la configuración de exención y lo que cuesta (parámetros UTM, tracking de eCommerce, dato a nivel de visita), su alcance bajo los criterios CNIL y el §25 de la TDDDG alemana, exposición al art. 5(3) de ePrivacy, coste de self-hosting y hosting en la UE.",
           url: "/es/vs/matomo",
           competitor: competitor("matomo"),
           datePublished: "2026-05-06",
@@ -56,8 +56,8 @@ export default function Page() {
           author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez" },
           criteria: [
             "Alcance de la exención (criterios CNIL vs §25 de la TDDDG alemana)",
-            "Parámetros UTM y de campaña conservados sin consentimiento",
-            "Tracking de eCommerce disponible sin consentimiento",
+            "Parámetros UTM y de campaña conservados en la configuración exenta",
+            "Tracking de eCommerce disponible en la configuración exenta",
             "Disponibilidad de informes a nivel de visita y export crudo",
             "Identificador usado sin cookies (config_id vs ninguno)",
             "Exposición al art. 5(3) de ePrivacy",
@@ -83,10 +83,10 @@ export default function Page() {
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <QuickAnswer label="Respuesta rápida">
             <p>
-              Sealmetrics vs Matomo: Matomo es una plataforma de analítica open-source que puede operar sin banner en Francia bajo los criterios de exención de la CNIL, con las cookies aún activas y con un coste operativo real de self-hosting. Sealmetrics es una plataforma cookieless totalmente gestionada que mide el tráfico entrante sin banner ni pérdida por consentimiento en todos los mercados UE y atribuye cada conversión last-click sobre eventos observados, alojada en la UE (Dublín), desde 499€/mes con facturación anual.
+              Sealmetrics vs Matomo: Matomo es una plataforma de analítica open-source que puede operar sin banner en Francia bajo los criterios de exención de la CNIL, con las cookies aún activas y con un coste operativo real de self-hosting. Sealmetrics es una plataforma cookieless totalmente gestionada que mide el tráfico entrante sin cookies y sin guardar nada en el dispositivo, y atribuye cada conversión last-click sobre eventos observados, alojada en la UE (Dublín), desde 499€/mes con facturación anual.
             </p>
             <p>
-              El trade-off es lo que cuesta la exención. Matomo opera sin banner solo bajo una configuración de exención — permitida por los criterios de la CNIL en Francia, no por el &sect;25 de la TDDDG alemana — y esa configuración elimina los parámetros UTM y de campaña, reduce el referrer al dominio, deshabilita informes y APIs a nivel de visita y recomienda apagar el tracking de eCommerce. Fuera de ella, el banner pierde a todo visitante que rechaza, y la infraestructura la sigues llevando tú. Sealmetrics no pierde a quien rechaza: mide con un píxel first-party ligero, nada que self-hostear, y un stack IA-nativo — LENS AI y un servidor MCP — sobre datos completos.
+              El trade-off es lo que cuesta la exención. Matomo opera sin banner solo bajo una configuración de exención — permitida por los criterios de la CNIL en Francia, no por el &sect;25 de la TDDDG alemana — y esa configuración elimina los parámetros UTM y de campaña, reduce el referrer al dominio, deshabilita informes y APIs a nivel de visita y recomienda apagar el tracking de eCommerce. Fuera de ella, el banner pierde a todo visitante que rechaza, y la infraestructura la sigues llevando tú. Sealmetrics no usa cookies y conserva los parámetros UTM y de campaña: mide con un píxel first-party ligero, sin nada que self-hostear, y con un stack IA-nativo — LENS AI y un servidor MCP.
             </p>
           </QuickAnswer>
         </div>

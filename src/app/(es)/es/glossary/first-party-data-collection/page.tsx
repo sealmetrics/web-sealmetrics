@@ -85,10 +85,10 @@ export default function FirstPartyDataCollectionEsPage() {
         <div className="mt-12">
           <QuickAnswer label="Respuesta rápida">
             <p>
-              La recolección de datos first-party enruta las peticiones de analítica por tu propio dominio (por ejemplo pixel.tudominio.com) en lugar de un host de terceros como google-analytics.com. Para el navegador, para las listas de reglas de los bloqueadores y para las barreras de consentimiento, la petición es indistinguible de cualquier otro recurso de tu sitio: no se elimina, no se bloquea y no queda sujeta a las restricciones de cookies de terceros que imponen Safari ITP o Firefox ETP.
+              La recolección de datos first-party enruta las peticiones de analítica por tu propio dominio (por ejemplo pixel.tudominio.com) en lugar de un host de terceros como google-analytics.com. Para el navegador y para las listas de reglas de los bloqueadores, la petición es indistinguible de cualquier otro recurso de tu sitio: no se elimina, no se bloquea y no queda sujeta a las restricciones de cookies de terceros que imponen Safari ITP o Firefox ETP.
             </p>
             <p>
-              Para el eCommerce europeo esto importa porque los bloqueadores descartan en silencio parte de las llamadas de analítica de terceros antes de que se ejecuten, y Safari limita las cookies de terceros por completo. La recolección first-party reduce la primera pérdida y elimina la segunda. Combinada con no almacenar ninguna cookie ni identificador en el dispositivo, forma la base arquitectónica de la analítica sin consentimiento: el mismo camino del dato que contemplan el RGPD y los criterios de exención de la CNIL al describir una analítica que no requiere banner.
+              Para el eCommerce europeo esto importa porque los bloqueadores descartan en silencio parte de las llamadas de analítica de terceros antes de que se ejecuten, y Safari limita las cookies de terceros por completo. La recolección first-party reduce la primera pérdida y elimina la segunda. Combinada con no almacenar ninguna cookie ni identificador en el dispositivo, forma la base arquitectónica de la analítica sin cookies. Si esa medición necesita consentimiento es otra cuestión: depende de tu autoridad y de lo que midas.
             </p>
           </QuickAnswer>
         </div>

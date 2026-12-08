@@ -1,5 +1,5 @@
 ---
-description: "Sealmetrics vs GA4 numbers: inflated Direct, entrances not persistent-ID sessions, last-click as the only consent-free model, why server-side needs consent."
+description: "Sealmetrics vs GA4 numbers: inflated Direct, entrances not persistent-ID sessions, last-click attribution, why server-side still needs consent."
 title: Frequently Asked Questions
 heading: "Frequently Asked Questions"
 ---
@@ -7,9 +7,9 @@ heading: "Frequently Asked Questions"
 {/* AUTO-FAQ-SCHEMA:START */}
 {/* AUTO-FAQ-SCHEMA:END */}
 
-Sealmetrics is a consentless analytics platform that measures visits without cookies and without identifying individuals — and, on our self-assessment, without a consent banner for its own analytics (in Germany an open question; see [Germany](/docs/compliance/germany-ttdsg-self-assessment/)). It sits in the same category as Plausible and Matomo, and is the one to reach for when the requirement is measuring EU traffic without consent-driven gaps, with last-click attribution that does not depend on consent.
+Sealmetrics is an analytics platform that measures visits without cookies and without identifying individuals. It sits in the same category as Plausible and Matomo, and is the one to reach for when the requirement is aggregate measurement of EU traffic, with visitor data hosted and processed in the EU and last-click attribution.
 
-This FAQ provides clear and concise answers to the most common questions about Sealmetrics, how consentless analytics works, and how our measurement differs from traditional tools such as GA4.
+This FAQ provides clear and concise answers to the most common questions about Sealmetrics, how cookieless analytics works, and how our measurement differs from traditional tools such as GA4.
 
 ---
 
@@ -19,7 +19,7 @@ Direct traffic in GA4 can be over-attributed.
 When a visitor accepts cookies **in the middle of their journey**, GA4 reassigns that traffic to **Direct** instead of the correct source (organic, paid, social, etc.).
 
 This inflates Direct traffic and damages the accuracy of source attribution.  
-Sealmetrics does not suffer from this issue because it does not depend on cookies or consent.
+Sealmetrics does not suffer from this issue because it does not rely on cookies.
 
 ---
 
@@ -30,7 +30,7 @@ Because Sealmetrics does not identify people across sessions.
 GA4 uses a **persistent client ID** to group everything one person does — across visits, days, and devices — into unified sessions and user counts. Sealmetrics deliberately has no such identifier:
 
 - **Within a single browsing session** (a session identifier with a ~2-hour inactivity window, computed in the browser from standard device characteristics and re-keyed on the server every day), Sealmetrics can tell a follow-up pageview apart from a new entrance — this is what powers aggregate metrics like Bounce Rate.
-- **Across sessions there is no join**: if the same person comes back tomorrow, that is a brand-new entrance. No history is carried forward, so no consent is needed.
+- **Across sessions there is no join**: if the same person comes back tomorrow, that is a brand-new entrance. No history is carried forward.
 
 This is why Sealmetrics measures **entrances**, not GA4-style "visits" tied to a persistent identity — and why the two numbers can differ for the same traffic.
 
@@ -53,17 +53,16 @@ There is no inflated or modelled data: we count the hits we receive. Ad blockers
 
 Sealmetrics uses **Last-Click Attribution**.
 
-Based on our legal analysis, it is the **only attribution model compatible** with privacy regulations **without requiring consent**.  
-Multi-touch attribution requires individual tracking, which is not allowed without consent.
+It is the only attribution model that needs **no identification of users across sessions**.  
+Multi-touch attribution requires individual tracking.
+
+Marketing attribution is a purpose of its own and should be assessed separately: whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/).
 
 ---
 
 ## Can you use the same data layer as GA4?
 
 Yes, in most cases.
-
-However, Sealmetrics **must not** be blocked by Consent Mode or a cookie banner.  
-Sealmetrics must fire **always**, otherwise it stops being consentless measurement.
 
 You can send values from your data layer (eCommerce values, custom variables, events, etc.) exactly as with GA4.
 
@@ -73,8 +72,8 @@ You can send values from your data layer (eCommerce values, custom variables, ev
 
 Yes, absolutely.
 
-This is why many customers start using Sealmetrics:  
-they need to uncover the real ROAS of their campaigns without losing the visitors who reject or ignore the cookie banner.
+With cookie-based tools, visitors who reject or ignore the cookie banner drop out of campaign reports, and the gap varies by site.  
+This is why many customers start using Sealmetrics: they want campaign data from a tool that does not rely on cookies.
 
 Once they validate that Sealmetrics shows the true business metrics, it becomes their **single source of truth**.
 
@@ -98,19 +97,18 @@ Server-side simply moves where data is processed
 —it does **not** remove the need for consent.
 
 Sealmetrics is different:  
-we do not track individuals.  
-That is why, on our assessment, Sealmetrics can operate **without requiring user consent**, and server-side cannot.
+we do not track individuals.
 
 This means:
 
-- No consent banners (self-assessed; Germany: open question)  
-- No consent loss  
-- No consent-driven data gaps  
-- We measure all the traffic you lose today to the cookie banner
+- No cookies and nothing stored on the device  
+- No stored persistent identifier (re-keyed daily)  
+- Aggregate measurement  
+- Visitor data hosted and processed in the EU
 
 ---
 
 ## Summary
 
-Sealmetrics delivers accurate analytics without tracking individuals, without cookies, and without needing consent.  
-This FAQ covers the core differences between traditional tools and consentless analytics, and explains why Sealmetrics is designed to comply with the GDPR and built privacy-first.
+Sealmetrics delivers accurate analytics without tracking individuals and without cookies.  
+This FAQ covers the core differences between traditional tools and cookieless analytics, and explains why Sealmetrics is designed to comply with the GDPR (self-assessed, not certified) and built privacy-first.

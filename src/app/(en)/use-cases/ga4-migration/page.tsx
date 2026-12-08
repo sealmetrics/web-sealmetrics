@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     q: "How does the EU consent banner change?",
-    a: "If Sealmetrics replaces the analytics layer entirely, the analytics-specific reason for the banner disappears. The banner may still be required for other tools — Meta pixel, Google Ads remarketing, A/B testing platforms that set cookies. Many teams reduce the banner scope (or remove it on pages without ad pixels) once analytics moves to a cookieless layer. The full legal walk-through lives on the consentless analytics pillar.",
+    a: "Moving analytics to a cookieless layer takes the analytics cookies out of your banner. Whether consent is required for Sealmetrics itself depends on your authority and on what you measure; see /gdpr-analytics. The banner is still required for other tools — Meta pixel, Google Ads remarketing, A/B testing platforms that set cookies.",
   },
   {
     q: "Will my paid agency push back?",
@@ -159,7 +159,7 @@ export default function Ga4MigrationPage() {
         bullets={[
           <><strong>No rip-and-replace</strong> — parallel run from day one, decide per use case at day 30.</>,
           <><strong>Keep GA4</strong> for Google Ads conversion import and Search Console join.</>,
-          <><strong>Replace the decision layer</strong> — revenue, channel mix, paid ROAS.</>,
+          <><strong>Replace the decision layer</strong> — revenue, channel mix, conversions and revenue by source.</>,
           <><strong>30-day calibration</strong> against your CRM tells you the real gap on your real traffic.</>,
         ]}
       />
@@ -191,7 +191,7 @@ export default function Ga4MigrationPage() {
                   href="/complete-data"
                   className="text-brand underline decoration-1 underline-offset-2"
                 >
-                  complete data
+                  measured, unmodelled data
                 </Link>{" "}
                 begins.
               </p>
@@ -207,13 +207,13 @@ export default function Ga4MigrationPage() {
                 transfer and the Consent Mode v2 modelling all need
                 defending in writing. GA4&rsquo;s compliance defence is
                 always &ldquo;here are the layers we added on top.&rdquo;
-                Cookieless EU-hosted is the answer for teams that prefer
-                compliance designed into the architecture over compliance by paperwork. See the{" "}
+                Cookieless measurement, with visitor data hosted and processed
+                in the EU, gives the DPO a simpler architecture to document. See the{" "}
                 <Link
-                  href="/consentless-analytics"
+                  href="/cookieless-analytics"
                   className="text-brand underline decoration-1 underline-offset-2"
                 >
-                  consentless analytics pillar
+                  cookieless analytics and consent pillar
                 </Link>{" "}
                 for the framework.
               </p>
@@ -302,7 +302,7 @@ export default function Ga4MigrationPage() {
               {
                 week: "Day 30",
                 title: "Decide what stays where",
-                body: "One meeting, one decision. Most teams settle on: GA4 stays for Google Ads conversion import and Search Console join. Sealmetrics becomes the source of truth for revenue, channel mix, paid ROAS, board reporting. Update the dashboards stakeholders see; close the GA4-only views.",
+                body: "One meeting, one decision. Most teams settle on: GA4 stays for Google Ads conversion import and Search Console join. Sealmetrics becomes the source of truth for revenue, channel mix, conversions by source and board reporting. Update the dashboards stakeholders see; close the GA4-only views.",
               },
             ].map((item) => (
               <li key={item.week} className="flex gap-6">
@@ -359,7 +359,7 @@ export default function Ga4MigrationPage() {
               <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
                 {[
                   "Revenue and conversion reporting (the number you decide on).",
-                  "Channel mix and paid ROAS for board-level reporting.",
+                  "Channel mix and revenue by source, reconciled with your backend, for board-level reporting.",
                   "Reconciliation against CRM / Shopify / PMS — the source of truth.",
                   "EU compliance posture — GDPR / ePrivacy by architecture, EU-only processing.",
                   "AI-agent and MCP integration for the rest of the analytics stack.",
@@ -381,7 +381,7 @@ export default function Ga4MigrationPage() {
             >
               Sealmetrics vs Google Analytics 4
             </Link>
-            . For the architecture of how consent-independent capture is possible, see{" "}
+            . For the architecture of how cookieless capture works, see{" "}
             <Link
               href="/cookieless-analytics"
               className="text-brand underline decoration-1 underline-offset-2"

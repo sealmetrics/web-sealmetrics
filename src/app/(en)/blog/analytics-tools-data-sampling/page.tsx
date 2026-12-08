@@ -316,7 +316,7 @@ export default function DataSamplingComparedPage() {
             >
               cookieless first-party collection
             </Link>
-            , and full funnel analysis — all unsampled, with no consent-driven data loss.
+            , and full funnel analysis — all unsampled.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -375,7 +375,7 @@ export default function DataSamplingComparedPage() {
               href="/product"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
-              Sealmetrics measures without consent gaps
+              Sealmetrics measures without cookies
             </Link>{" "}
             or sampling, or{" "}
             <Link

@@ -338,7 +338,7 @@ export default function ServerSideTrackingGdprPage() {
               publish criteria for audience measurement that can be used without consent;
               whether a deployment meets them is for you and your DPO to assess. The concept is
               explained in{" "}
-              <Link href="/consentless-analytics" className={link}>consentless analytics</Link>.
+              <Link href="/cookieless-analytics" className={link}>cookieless analytics and consent</Link>.
             </p>
           </div>
 

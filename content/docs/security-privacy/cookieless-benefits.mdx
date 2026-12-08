@@ -1,0 +1,37 @@
+---
+title: Benefits of Cookieless Tracking
+sidebar_label: Benefits of Cookieless Tracking
+description: "What you gain by measuring without cookies: nothing stored on the device, far less for ad blockers to strip, a light tracker and UTMs read on arrival."
+---
+
+The practical case for cookieless tracking is that **Sealmetrics does not rely on cookies**: nothing is stored on the device and there is no stored persistent identifier (re-keyed daily). Cookie-based analytics typically lose the visitors who reject or ignore the cookie banner — the range depends on sector, brand strength and traffic mix — because a tool that only fires after consent records nothing from visitors who decline. Whether consent is required for Sealmetrics depends on your authority and on what you measure; see [/gdpr-analytics](/gdpr-analytics/).
+
+## What do you gain by measuring without cookies?
+
+Three benefits follow from having no cookies and no persistent identifiers.
+
+**Much less for privacy tooling to block.** Ad blockers and browser protections such as [Safari's ITP](https://webkit.org/blog/7675/intelligent-tracking-prevention/) target identifiers, third-party cookies and known tracking domains. Sealmetrics stores nothing on the device, keeps no persistent identifier and serves from its own domain, so measurement stays far more consistent across browsers and browser versions. A custom filter rule can still block it.
+
+**Cleaner attribution.** UTM values are read when the visitor arrives, so the original source is kept for the visit. Attribution is last-click at channel level — the model that works without linking touchpoints to a person. Multi-touch attribution is not available for exactly that reason.
+
+**A light tracker.** The tracker is 2.2 KB uncompressed, loads asynchronously and does not block rendering.
+
+## What is the trade-off?
+
+The trade-off is real and worth stating plainly: cookieless, aggregate measurement gives up user-level metrics. There are no unique visitors, no session duration, no cross-session journeys and no cohorts, because each of those requires a persistent identifier. See [what the model can and cannot measure](/docs/security-privacy/cookieless-analytics/#what-consentless-analytics-can-and-cannot-measure).
+
+:::note[In short]
+
+- Sealmetrics does not rely on cookies: nothing is stored on the device and there is no stored persistent identifier (re-keyed daily).
+- No cookies and no persistent identifiers leave far less for ad blockers or Safari ITP to strip; the tracker is light and UTMs are read on arrival.
+- The trade-off: no unique visitors, session duration, cross-session journeys or cohorts — attribution is last-click at channel level.
+
+:::
+
+## Related documentation
+
+- [What is Cookieless Analytics?](/docs/security-privacy/cookieless-analytics/) — the concept, how the consent rules apply, and full comparison with cookie-based tools
+- [What We Track vs What We Don't](/docs/security-privacy/what-we-track/) — every field recorded, with retention
+- [GA4 vs Sealmetrics](/docs/faq/ga4-vs-sealmetrics/) — feature-by-feature comparison
+- [Cookie Banner Ghosting: Why Data Disappears](/blog/cookie-banner-ghosting-data-loss/) — the consent problem behind the data loss
+- [Cookieless vs Cookie-Based Analytics](/blog/cookieless-analytics-vs-cookie-based/) — technical comparison of both approaches

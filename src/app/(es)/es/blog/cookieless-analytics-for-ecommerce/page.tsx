@@ -13,7 +13,7 @@ import { V5Page } from "@/components/v5";
 
 const SLUG = "cookieless-analytics-for-ecommerce";
 const URL = `/es/blog/${SLUG}`;
-const HEADLINE = "Cómo mide el eCommerce europeo sus ingresos sin esperar al banner de cookies";
+const HEADLINE = "Cómo mide el eCommerce europeo sus ingresos sin cookies";
 const DESCRIPTION =
   "Cómo mide un eCommerce europeo visitas, pedidos e ingresos por canal sin cookies ni seguimiento de usuarios, y cómo lo contrasta con Shopify, WooCommerce o Magento.";
 const SOCIAL =
@@ -49,12 +49,12 @@ const FAQ = [
   {
     question: "¿Qué es la analítica sin cookies para eCommerce?",
     answer:
-      "Es una forma de medir visitas, añadidos al carrito, inicios de checkout y compras sin cookies, sin almacenamiento en el dispositivo y sin identificadores personales. Cada conversión se atribuye a último clic al origen de la sesión en la que se produce, y los totales agregados se contrastan con los pedidos de Shopify, WooCommerce o Magento, sin seguir a ningún usuario.",
+      "Es una forma de medir visitas, añadidos al carrito, inicios de checkout y compras sin cookies, sin almacenamiento en el dispositivo y sin identificadores persistentes. Cada conversión se atribuye a último clic al origen de la sesión en la que se produce, y los totales agregados se contrastan con los pedidos de Shopify, WooCommerce o Magento, sin seguir a ningún usuario.",
   },
   {
     question: "¿Sigue a cada cliente entre sesiones?",
     answer:
-      "No. Sealmetrics no identifica visitantes, no une páginas vistas en recorridos individuales ni construye perfiles de comportamiento. La medición es agregada: recuentos por canal, campaña, página de llegada y país. Evitar los datos personales desde la arquitectura acorta la revisión legal, pero conviene confirmarla con tu DPO; Sealmetrics incluye un DPA y un paquete TPSR para esa revisión.",
+      "No. Sealmetrics no identifica visitantes, no une páginas vistas en recorridos individuales ni construye perfiles de comportamiento. La medición es agregada: recuentos por canal, campaña, página de llegada y país. El identificador de sesión está seudonimizado, no es anónimo, y se vuelve a cifrar cada día en nuestros servidores con una clave que después se destruye, lo que acorta la revisión legal; aun así, conviene confirmarla con tu DPO. Sealmetrics incluye un DPA para esa revisión.",
   },
   {
     question: "¿Cómo atribuye ingresos sin recorridos de usuario?",
@@ -123,9 +123,9 @@ export default function CookielessAnalyticsForEcommercePageEs() {
           </header>
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
-            Un eCommerce europeo pierde a los visitantes que rechazan el banner de
-            cookies y, con ellos, la foto por canal de la que depende su
-            presupuesto. La analítica sin cookies cuenta visitas y pedidos sin
+            Las herramientas basadas en cookies pierden a los visitantes que
+            rechazan el banner y, con ellos, la foto por canal de la que depende el
+            presupuesto de un eCommerce. La analítica sin cookies cuenta visitas y pedidos sin
             guardar nada en el dispositivo, atribuye los ingresos a último clic por
             canal y se puede contrastar con los pedidos de la propia tienda: en la
             tienda Shopify de Incapto, GA4 no registró el 29% de las visitas y
@@ -137,7 +137,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>El rechazo del consentimiento, los ad-blockers y las restricciones de Safari se suman. Cuánto se llevan depende de la tienda y del canal. Medido en la tienda Shopify de Incapto durante 48 días, GA4 no registró el 29% de las visitas ni el 45% de las páginas vistas.</li>
               <li>La analítica sin cookies cuenta eventos de forma agregada, sin identificadores persistentes ni seguimiento individual, y atribuye cada conversión a último clic por canal.</li>
-              <li>Como no guarda nada en el dispositivo, no conserva identificadores persistentes y solo sirve para las estadísticas de audiencia de la propia web, puede encajar en la exención de medición de audiencia de la regla de ePrivacy sobre almacenamiento y acceso. Que tu analítica quede exenta de consentimiento depende de tu configuración y de los criterios de tu autoridad nacional.</li>
+              <li>No guarda nada en el dispositivo y no hay identificador persistente guardado (se vuelve a cifrar cada día en nuestros servidores). Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver{" "}<Link href="/es/gdpr-analytics" className={link}>analítica y RGPD</Link>.</li>
               <li>La prueba que importa es el backend: en la medición en paralelo de Incapto, Sealmetrics registró el 96% de los pedidos reales de Shopify y el 97% de la facturación.</li>
               <li>Se instala junto a GA4 y se compara durante un ciclo comercial completo, sin migración.</li>
             </ul>
@@ -208,9 +208,9 @@ export default function CookielessAnalyticsForEcommercePageEs() {
               de pago perdieron entre tres y cinco veces más tráfico que el directo.
             </p>
 
-            <h2 className={h2}>Cómo lo resuelve la analítica sin cookies, sin seguir a nadie</h2>
+            <h2 className={h2}>Cómo funciona la analítica sin cookies, sin seguir a nadie</h2>
             <p>
-              La analítica sin cookies sustituye esa cascada por otra arquitectura.
+              La analítica sin cookies parte de otra arquitectura.
               Conviene decir primero lo que <em>no</em> hace: no identifica
               visitantes, no une páginas vistas en recorridos individuales y no
               construye perfiles. Cuenta eventos, y nada más.
@@ -240,22 +240,22 @@ export default function CookielessAnalyticsForEcommercePageEs() {
               misma y lo que se agrega son los totales por canal.
             </p>
             <p>
-              <strong>4. Nada en el dispositivo que consentir.</strong> Como no se
-              guarda nada en el dispositivo del visitante, no persiste ningún
-              identificador y la medición solo sirve para las estadísticas de
-              audiencia de la propia web, puede encajar en la exención de medición
-              de audiencia de la regla de la Directiva ePrivacy sobre
-              almacenamiento y acceso. Que tu configuración quede exenta de consentimiento depende
-              de los criterios de tu autoridad; donde lo está, el hueco del rechazo
-              desaparece porque no hay nada que rechazar.
+              <strong>4. Sin cookies y sin guardar nada en el dispositivo.</strong>{" "}
+              No se escribe nada en el dispositivo del visitante ni se guarda
+              ningún identificador persistente: el hash del dispositivo que calcula
+              el navegador se vuelve a cifrar en nuestros servidores con una clave
+              diaria que después se destruye, así que no se pueden enlazar visitas
+              de días distintos. Eso quita la cookie, no la pregunta
+              legal: si hace falta consentimiento sigue dependiendo de tu autoridad
+              y de lo que midas, como se dice en las conclusiones clave.
             </p>
 
             <h2 className={h2}>Qué cambia para el equipo de eCommerce</h2>
             <ul className={dashList}>
               <li><strong>Los totales cuadran con el backend.</strong> En los 48 días de medición en paralelo de Incapto, Sealmetrics registró el 96% de los pedidos reales de Shopify y el 97% de la facturación, así que el reparto por canal que se construye encima es fiable.</li>
               <li><strong>Sin muestreo en Black Friday.</strong> Sealmetrics no muestrea a partir de umbrales de volumen, así que las decisiones del día pico se toman con recuentos reales.</li>
-              <li><strong>Microconversiones visibles.</strong> Añadidos al carrito, inicios de checkout y envíos de formularios se cuentan en cada sesión que carga el tracker, no solo en las que aceptaron el banner.</li>
-              <li><strong>Cifras que finanzas puede firmar.</strong> Una arquitectura sin datos que identifiquen a nadie ni identificadores persistentes y unos ingresos agregados que cuadran con el backend permiten cerrar el reparto por canal sin una reunión de tres horas. Es el mismo razonamiento que en{" "}<Link href="/es/use-cases/single-source-of-truth" className={link}>una sola cifra para marketing y finanzas</Link>.</li>
+              <li><strong>Microconversiones visibles.</strong> Añadidos al carrito, inicios de checkout y envíos de formularios se cuentan de forma agregada, sin ninguna cookie de por medio.</li>
+              <li><strong>Cifras que finanzas puede firmar.</strong> Una arquitectura sin cookies ni identificadores persistentes y unos ingresos agregados que cuadran con el backend permiten cerrar el reparto por canal sin una reunión de tres horas. Es el mismo razonamiento que en{" "}<Link href="/es/use-cases/single-source-of-truth" className={link}>una sola cifra para marketing y finanzas</Link>.</li>
             </ul>
 
             <h2 className={h2}>A qué renuncias, a propósito</h2>
@@ -269,7 +269,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             <p>
               El intercambio es deliberado: se renuncia a la ilusión del detalle por
               usuario, que GA4 solo ofrece sobre la parte de tu tráfico que aceptó las
-              cookies, a cambio de totales defendibles que no dependen del consentimiento.
+              cookies, a cambio de totales agregados defendibles que cuadran con tu backend.
             </p>
 
             <h2 className={h2}>Implantación: lo que de verdad lleva</h2>
@@ -314,8 +314,8 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             </h2>
             <div className="space-y-4">
               <div>
-                <Link href="/es/blog/consentless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
-                  Cómo miden las marcas DTC los ingresos de paid media sin esperar al banner
+                <Link href="/es/blog/cookieless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
+                  Cómo miden las marcas DTC los ingresos de paid media sin cookies
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">7 min de lectura</p>
               </div>

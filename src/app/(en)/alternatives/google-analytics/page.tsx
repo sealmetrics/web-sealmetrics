@@ -454,7 +454,7 @@ export default function Page() {
               }
               watchOut={
                 <>
-                  Without consent there is no permanent recognition and sessions last at
+                  If the visitor declines consent, there is no permanent recognition and sessions last at
                   most 24 hours. eCommerce and campaign reports start at Pro, contracts run
                   12 months minimum, and raw data access is extra.
                 </>

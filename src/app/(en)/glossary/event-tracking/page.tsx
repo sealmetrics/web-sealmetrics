@@ -94,14 +94,14 @@ export default function EventTrackingPage() {
             Client-side event tracking relies on JavaScript running in the visitor&rsquo;s browser. This creates three failure points: ad blockers prevent the script from loading, <Link href="/glossary/consent-management-platform" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consent banners</Link> prevent it from firing, and <Link href="/glossary/intelligent-tracking-prevention" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">browser restrictions</Link> limit cookie duration.
           </p>
           <p>
-            Server-side event tracking moves data collection to the server layer. Events are captured as HTTP requests process through your infrastructure, before the response reaches the browser. There is no client-side script to block, no cookie to restrict, and no consent dependency for privacy-compliant analytics.
+            Server-side event tracking moves data collection to the server layer. Events are captured as HTTP requests process through your infrastructure, before the response reaches the browser. There is no client-side script to block and no cookie to restrict.
           </p>
           <p>
-            <Link href="/glossary/first-party-data-collection" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">First-party</Link>, <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link> event tracking captures interactions without consent gaps &mdash; providing the complete behavioral dataset that metrics like <Link href="/glossary/bounce-rate" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">bounce rate</Link>, engagement rate, and conversion rate depend on.
+            <Link href="/glossary/first-party-data-collection" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">First-party</Link>, <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link> event tracking captures interactions without cookies and without storing anything on the device &mdash; the behavioral data that metrics like <Link href="/glossary/bounce-rate" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">bounce rate</Link>, engagement rate, and conversion rate depend on.
           </p>
         </div>
 
-        <CommercialModule hook="See your key events — signups, carts, checkouts — counted without consent gaps, not just on the consented visits." />
+        <CommercialModule hook="See your key events — signups, carts, checkouts — counted cookieless, in aggregate." />
 
         <RelatedGlossaryTerms slug="event-tracking" />
 

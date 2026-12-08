@@ -28,7 +28,7 @@ import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "The Best Web Analytics Tool: 12 Requirements",
-  description: "Not a vendor list. The 12 requirements a web analytics platform must meet — pixel weight, real time, consent-independent data, API, MCP — and how to test each.",
+  description: "Not a vendor list. The 12 requirements a web analytics platform must meet — pixel weight, real time, cookieless data, API, MCP — and how to test each.",
   openGraph: {
     title: "The Best Web Analytics Tool: 12 Requirements That Decide It",
     description:
@@ -64,9 +64,9 @@ const requirements = [
   {
     n: 2,
     id: "req-2",
-    title: "Consent-independent data",
-    bar: "Every page load observed, consent-independent, not blocklisted, no sampling",
-    seal: "Cookieless by architecture. In a 48-day parallel run on Shopify, GA4 missed 29% of visits while Sealmetrics recorded 96% of real orders",
+    title: "Cookieless, unsampled data",
+    bar: "No cookies or device storage, no persistent identifier, not blocklisted, no sampling",
+    seal: "Cookieless; nothing stored on the device. In a 48-day parallel run on Shopify, GA4 missed 29% of visits while Sealmetrics recorded 96% of real orders",
     score: 2,
   },
   {
@@ -122,7 +122,7 @@ const requirements = [
     id: "req-9",
     title: "Honest attribution",
     bar: "Model stated plainly, applied consistently, observed and modelled never blended",
-    seal: "Last-click at channel level over conversions without consent gaps. No modelled conversions. No multi-touch, permanently",
+    seal: "Last-click at channel level over cookieless conversions. No modelled conversions. No multi-touch, permanently",
     score: 2,
   },
   {
@@ -136,9 +136,9 @@ const requirements = [
   {
     n: 11,
     id: "req-11",
-    title: "Compliance by architecture",
-    bar: "No data that identifies anyone, named EU location, DPA included, certifications verifiable",
-    seal: "No data that identifies anyone, EU-hosted in Dublin, DPA in the standard contract. Not ISO 27001 or SOC 2 certified",
+    title: "Privacy in the architecture",
+    bar: "No cookies, no persistent identifier, named EU location, DPA included, certifications verifiable",
+    seal: "No cookies, no persistent identifier, visitor data hosted and processed in the EU (Dublin), DPA in the standard contract. Not ISO 27001 or SOC 2 certified",
     score: 1,
   },
   {
@@ -155,7 +155,7 @@ const faqs = [
   {
     question: "What is the most important requirement in a web analytics tool?",
     answer:
-      "Data completeness. A platform that observes page loads without depending on consent is the prerequisite for every other requirement: perfect real-time dashboards over 40% of reality are a faster route to a wrong decision, not a better one. Score completeness first, and if a platform fails it, stop evaluating.",
+      "Data completeness. A platform whose figures are not shaped by cookie loss, sampling or modelling is the prerequisite for every other requirement: perfect real-time dashboards over 40% of reality are a faster route to a wrong decision, not a better one. Score completeness first, and if a platform fails it, stop evaluating.",
   },
   {
     question: "How light should an analytics pixel be?",
@@ -175,7 +175,7 @@ const faqs = [
   {
     question: "Is last-click attribution worse than multi-touch?",
     answer:
-      "Not when the alternative is a sophisticated model applied to partial data. Last-click over conversions without consent gaps is a defensible instrument. A multi-touch model over the 40% of sessions that accepted cookies is a story about a sample wearing the clothes of a measurement. What matters is that the platform states its model and never blends observed and modelled figures in the same number.",
+      "Not when the alternative is a sophisticated model applied to partial data. Last-click over cookieless conversions is a defensible instrument. A multi-touch model over the 40% of sessions that accepted cookies is a story about a sample wearing the clothes of a measurement. What matters is that the platform states its model and never blends observed and modelled figures in the same number.",
   },
 ];
 
@@ -200,7 +200,7 @@ export default function BestWebAnalyticsToolPage() {
         data={articleSchema({
           headline: "The Best Web Analytics Tool: 12 Requirements That Decide It",
           description:
-            "The 12 technical requirements a web analytics platform must meet — pixel weight, real time, consent-independent data, API, MCP — each with the failure it prevents and a test you can run.",
+            "The 12 technical requirements a web analytics platform must meet — pixel weight, real time, cookieless unsampled data, API, MCP — each with the failure it prevents and a test you can run.",
           ...dates,
           url: "/blog/best-web-analytics-tool",
           category: "Comparisons",
@@ -263,7 +263,7 @@ export default function BestWebAnalyticsToolPage() {
                 scope.
               </li>
               <li>
-                Requirement 2 — consent-independent data — is not one of
+                Requirement 2 — cookieless, unsampled data — is not one of
                 twelve. Fail it
                 and the other eleven are decoration.
               </li>
@@ -407,7 +407,7 @@ export default function BestWebAnalyticsToolPage() {
             </TestBox>
 
             <ReqHeading n={2} id="req-2">
-              Consent-independent data
+              Cookieless, unsampled data
             </ReqHeading>
 
             <div className="space-y-4">
@@ -488,13 +488,16 @@ export default function BestWebAnalyticsToolPage() {
               </p>
               <Chip tone="req">The requirement</Chip>
               <p>
-                The platform must observe page loads without depending
-                on the visitor accepting anything, and without being classified
-                as a tracker by blocklists. That is only achievable if it stores
-                nothing on the device and nothing that identifies anyone —
-                because otherwise consent would be legally required and you would be back at 40%. Completeness and privacy
-                are the same requirement stated twice, not a trade-off, which is
-                the whole argument for{" "}
+                The platform must not rely on cookies or anything stored on
+                the device, must keep no persistent identifier, must not be
+                classified as a tracker by blocklists, and must not sample.
+                Whether that lets you measure without consent depends on your
+                authority and on what you measure; see{" "}
+                <Link href="/gdpr-analytics" className={linkClass}>
+                  /gdpr-analytics
+                </Link>
+                . Completeness and privacy point in the same direction here,
+                not against each other, which is the argument for{" "}
                 <Link href="/glossary/cookieless-analytics" className={linkClass}>
                   cookieless analytics
                 </Link>
@@ -863,7 +866,7 @@ export default function BestWebAnalyticsToolPage() {
             <div className="my-8 rounded-card border-l-2 border-quote bg-paper-white p-6">
               <p className="text-[1.02rem] leading-[1.75] text-text-body">
                 A stated, simple, complete model beats a sophisticated model
-                applied to partial data — every time. Last-click over conversions without consent gaps is a defensible instrument. A{" "}
+                applied to partial data — every time. Last-click over cookieless conversions is a defensible instrument. A{" "}
                 <Link
                   href="/glossary/multi-touch-attribution"
                   className={linkClass}
@@ -918,7 +921,7 @@ export default function BestWebAnalyticsToolPage() {
             </TestBox>
 
             <ReqHeading n={11} id="req-11">
-              Compliance by architecture, not by configuration
+              Privacy in the architecture, not in a configuration
             </ReqHeading>
 
             <div className="space-y-4">
@@ -932,19 +935,20 @@ export default function BestWebAnalyticsToolPage() {
               </p>
               <Chip tone="req">The requirement</Chip>
               <p>
-                No{" "}
+                Minimal{" "}
                 <Link
                   href="/glossary/personal-data-in-analytics"
                   className={linkClass}
                 >
-                  data that identifies anyone
-                </Link>{" "}
-                kept, no cookies, no persistent device identifier, no client-side
-                storage. This is not a stricter version of compliance — it is a
-                different mechanism. A platform that stores nothing on the
-                device and keeps nothing that identifies anyone can rely on the
-                audience-measurement exemption instead of a consent dialog, and
-                that difference is what removes the consent banner and with it the 60% loss.
+                  personal data
+                </Link>
+                : no cookies, no persistent device identifier, no client-side
+                storage, aggregate reports. This is not a stricter version of
+                compliance — it is a different mechanism. A platform that
+                stores nothing on the device and keeps no persistent identifier
+                is built around the conditions some authorities set for
+                audience measurement; whether it still needs consent is for
+                your authority to decide, and depends on what you measure.
               </p>
               <p>
                 Then the operational layer: data hosted in your jurisdiction
@@ -1143,8 +1147,9 @@ export default function BestWebAnalyticsToolPage() {
                 </p>
                 <p className="mt-3 text-[0.95rem] leading-[1.7] text-text-body">
                   Requirement 11 — Sealmetrics is not ISO 27001 or SOC 2
-                  certified. Everything else in that row is met: no personal
-                  data, EU-hosted in Dublin, DPA in the standard contract, no
+                  certified. Everything else in that row is met: no cookies,
+                  no persistent identifier, visitor data hosted and processed
+                  in the EU (Dublin), DPA in the standard contract, no
                   supplementary transfer measures on visitor data. But a certificate is an
                   audited state with a date on it, and we don&rsquo;t have one.
                   For procurement processes that gate on it, that is a hard stop,

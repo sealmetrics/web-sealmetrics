@@ -248,8 +248,8 @@ export const ALTERNATIVES: Record<AlternativeKey, Alternative> = {
     competitor: "etracker",
     name: "etracker Analytics",
     consent: {
-      en: "Cookie-less by default; without consent there is no permanent recognition and sessions last at most 24 hours",
-      es: "Sin cookies por defecto; sin consentimiento no hay reconocimiento permanente y las sesiones duran como máximo 24 horas",
+      en: "Cookie-less by default; if the visitor declines consent, there is no permanent recognition and sessions last at most 24 hours",
+      es: "Sin cookies por defecto; si el visitante rechaza el consentimiento, no hay reconocimiento permanente y las sesiones duran como máximo 24 horas",
     },
     location: { en: "Germany (Hamburg)", es: "Alemania (Hamburgo)" },
     sampling: { en: "Not stated on current pages", es: "No lo indican sus páginas actuales" },

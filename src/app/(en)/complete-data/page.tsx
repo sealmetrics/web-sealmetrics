@@ -10,7 +10,7 @@ import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 const URL = "/complete-data";
-const TITLE = "Complete Data — When GA4 Doesn't Reflect Reality";
+const TITLE = "Measured, Not Modelled — When GA4 Doesn't Reflect Reality";
 const DESCRIPTION =
   "GA4 misses a large, uneven share of EU traffic. What a Shopify store measured over 48 days showed, why it happens and how to measure your own gap.";
 const SOCIAL =
@@ -18,7 +18,7 @@ const SOCIAL =
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.
-  title: "Complete Data — When GA4 Doesn't Reflect Reality",
+  title: "Measured, Not Modelled — When GA4 Doesn't Reflect Reality",
   description: DESCRIPTION,
   openGraph: {
     title: TITLE,
@@ -45,11 +45,11 @@ export const metadata: Metadata = {
 export default function CompleteDataPillar() {
   return (
     <V5Page>
-      <JsonLd data={breadcrumbSchema([{ name: "Complete data", url: URL }])} />
+      <JsonLd data={breadcrumbSchema([{ name: "Measured data", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
         data={articleSchema({
-          headline: "GA4 is not showing you what really happened: complete data, measured",
+          headline: "GA4 is not showing you what really happened: data measured, not modelled",
           description: DESCRIPTION,
           datePublished: COMPLETE_DATA_PUBLISHED,
           dateModified: COMPLETE_DATA_MODIFIED,

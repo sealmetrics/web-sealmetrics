@@ -195,12 +195,10 @@ export default function ConsentModeV2PageEs() {
             <h2 className={h2}>En qué se diferencia la medición sin cookies</h2>
             <p>
               La <Link href="/es/glossary/cookieless-analytics" className={link}>analítica sin cookies</Link> elimina esa dependencia en lugar de modelar a su alrededor. Sealmetrics no usa Consent Mode: no instala cookies ni guarda nada en el dispositivo del visitante, así que no hay almacenamiento que un tipo de consentimiento pueda conceder o denegar. Lee el origen de cada página de llegada a partir de sus UTM o su referrer, de modo que las visitas que registra llevan su canal en lugar de una estimación. La arquitectura se explica en{" "}
-              <Link href="/es/complete-data" className={link}>datos completos</Link>.
+              <Link href="/es/complete-data" className={link}>medido, no modelado</Link>.
             </p>
             <p>
-              Los límites van en sentido contrario. Sealmetrics no identifica a nadie, así que no hay informes de retención por usuario, cohortes ni recorridos entre sesiones. No envía conversiones a Google Ads, así que no sustituye a Consent Mode para pujar. Los bloqueadores pueden seguir deteniendo el tracker salvo que se sirva desde un subdominio de tu propio dominio. Y que una implantación sin cookies quede exenta de consentimiento depende de su configuración y de los criterios de tu autoridad nacional. Si esa evaluación concluye que lo está, el error habitual está en Google Tag Manager: una etiqueta de Sealmetrics que se queda detrás de una condición de consentimiento solo registra a quienes aceptan, y la{" "}
-              <a href="/docs/troubleshooting/gtm-consent-mode-blocking/" className={link}>documentación de Sealmetrics</a>{" "}
-              lo señala como la causa más frecuente de dato ausente.
+              Los límites van en sentido contrario. Sealmetrics no guarda nada que identifique directamente a una persona ni ningún identificador persistente, así que no hay informes de retención por usuario, cohortes ni recorridos entre sesiones. No envía conversiones a Google Ads, así que no sustituye a Consent Mode para pujar. Los bloqueadores pueden seguir deteniendo el tracker salvo que se sirva desde un subdominio de tu propio dominio. Y que una implantación sin cookies quede exenta de consentimiento depende de su configuración y de los criterios de tu autoridad nacional.
             </p>
           </div>
 

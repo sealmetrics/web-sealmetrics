@@ -10,7 +10,7 @@ import { ogImage } from "@/lib/seo/og";
 const faqs = [
   {
     question: "Does Sealmetrics connect to Google Ads for conversion import?",
-    answer: "Sealmetrics tracks Google Ads campaigns end-to-end via UTM parameters and click IDs and reports ROAS on them. It does not push audiences back to Google Ads for automated bidding — that needs GA4 with consented users. Most teams keep GA4 as the Ads conduit and use Sealmetrics as the source of truth for decisions.",
+    answer: "Sealmetrics tracks Google Ads campaigns end-to-end via UTM parameters and click IDs and reports the conversions and revenue they bring. It does not push audiences back to Google Ads for automated bidding — that needs GA4 with consented users. Most teams keep GA4 as the Ads conduit and use Sealmetrics as the source of truth for decisions.",
   },
   {
     question: "Which eCommerce CMS does Sealmetrics work with?",
@@ -106,9 +106,8 @@ export default function Page() {
             leaves through a REST API, webhooks, a{" "}
             <Link href="/integrations/bigquery" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">BigQuery connector</Link>,{" "}
             <Link href="/data-studio" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">Data Studio</Link>, and an MCP server that lets Claude, ChatGPT, Cursor or Codex
-            query it in plain language. None of it asks for a cookie or a visitor
-            identifier, so adding Sealmetrics adds no consent obligation to a
-            stack that already carries one.
+            query it in plain language. None of it sets a cookie or keeps a
+            persistent visitor identifier.
           </SignalAnswer>
         </div>
       </section>

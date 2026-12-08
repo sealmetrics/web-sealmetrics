@@ -314,7 +314,7 @@ export default function ServerSideTrackingGdprPageEs() {
               ellas la CNIL, publican criterios para la medición de audiencia que puede usarse
               sin consentimiento; valorar si una implantación los cumple te corresponde a ti y a
               tu DPO. El concepto se explica en{" "}
-              <Link href="/es/consentless-analytics" className={link}>analítica sin consentimiento</Link>.
+              <Link href="/es/cookieless-analytics" className={link}>analítica sin cookies y consentimiento</Link>.
             </p>
           </div>
 

@@ -446,7 +446,7 @@ export default function Page() {
               }
               watchOut={
                 <>
-                  Sin consentimiento no hay reconocimiento permanente y las sesiones duran
+                  Si el visitante rechaza el consentimiento, no hay reconocimiento permanente y las sesiones duran
                   como máximo 24 horas. Los informes de eCommerce y campañas empiezan en Pro,
                   el contrato mínimo es de 12 meses y el acceso a datos en bruto se paga
                   aparte.

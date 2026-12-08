@@ -272,8 +272,8 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
                 : `Not "${competitor} is broken".`}
             </b>{" "}
             {locale === "es"
-              ? "Funciona para su caso de uso original. Para decidir con datos completos en el contexto europeo actual, se queda corto. "
-              : "It works for its original use case. For deciding with complete data in today's European context, it falls short. "}
+              ? "Funciona para su caso de uso original. Para decidir con datos medidos en el contexto europeo actual, se queda corto. "
+              : "It works for its original use case. For deciding with measured data in today's European context, it falls short. "}
             <em className="italic-accent">
               {locale === "es" ? "Corre ambos 30 días y decide." : "Run both 30 days and decide."}
             </em>

@@ -10,15 +10,15 @@ import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 const URL = "/why-no-consent";
-const TITLE = "Why Sealmetrics Measures Without Consent";
+const TITLE = "Consent Rules and Analytics: How Sealmetrics Is Built";
 const DESCRIPTION =
-  "Why Sealmetrics measures without a consent banner and cookie tools cannot: nothing on the device, a daily-rotating identifier, no IP stored, aggregate reports.";
+  "How Sealmetrics measures: cookieless, nothing stored on the device, no stored persistent identifier, aggregate reports. Consent rules vary by country.";
 const SOCIAL =
-  "The law does not forbid measuring. It forbids storing or reading on the device without permission, unless it is audience measurement for the site itself. Here is the difference, drawn.";
+  "Cookieless, nothing stored on the device, no stored persistent identifier (re-keyed daily). What the CNIL and the AEPD say about audience measurement, and what changes by country.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.
-  title: "Why Sealmetrics Measures Without Consent",
+  title: "Consent Rules and Analytics: How Sealmetrics Is Built",
   description: DESCRIPTION,
   openGraph: {
     title: TITLE,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 export default function WhyNoConsentPage() {
   return (
     <V5Page>
-      <JsonLd data={breadcrumbSchema([{ name: "Why no consent", url: URL }])} />
+      <JsonLd data={breadcrumbSchema([{ name: "Consent and Sealmetrics", url: URL }])} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
         data={articleSchema({

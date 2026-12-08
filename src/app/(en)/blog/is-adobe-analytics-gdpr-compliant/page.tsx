@@ -211,8 +211,7 @@ export default function Page() {
               Adobe with Adobe firing <em>without</em> a consent gate at all — the
               gap coming from privacy filter lists blocking its collection
               endpoints and a pageview that fires roughly three seconds into the
-              load, so any visit that bounces earlier never existed. Put the
-              consent banner back in front and the gap widens from there.
+              load, so any visit that bounces earlier never existed.
             </p>
 
             <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
@@ -221,20 +220,24 @@ export default function Page() {
             <p>
               There is a second route, and it is the one European regulators have
               been signposting. If a tool sets nothing on the device, ePrivacy
-              Article 5(3) is not engaged by storage, and if it also keeps no data
-              that identifies anyone, the GDPR side shrinks to a pseudonymised
-              identifier with a lawful basis. Compliance stops being
-              a configuration you maintain and becomes a property of the
-              architecture.
+              Article 5(3) is not engaged by storage — although reading device
+              properties can still count as access — and if it also keeps no
+              persistent identifier, the GDPR side shrinks to a pseudonymised,
+              short-lived identifier with a lawful basis. Whether consent is
+              still required then depends on your authority and on what you
+              measure; see{" "}
+              <Link href="/gdpr-analytics" className={linkCls}>
+                /gdpr-analytics
+              </Link>
+              .
             </p>
             <p>
               That is the basis for{" "}
-              <Link href="/consentless-analytics" className={linkCls}>
-                consentless analytics
-              </Link>
-              , and the reason the coverage problem disappears with it: there is no
-              banner to reject, so those visitors never go missing in the first
-              place. The trade is real and worth stating plainly — you give up
+              <Link href="/cookieless-analytics" className={linkCls}>
+                the audience-measurement exemption
+              </Link>{" "}
+              that some authorities apply, with conditions. The trade is real
+              and worth stating plainly — you give up
               individual-level analysis, cross-session stitching and audience
               activation, because those are exactly the capabilities that require
               the identifiers you are no longer collecting.
@@ -278,7 +281,7 @@ export default function Page() {
           </div>
 
           <CommercialModule
-            hook="If the expensive part is making Adobe compliant, the alternative is an architecture designed for compliance from the start: no cookies, no consent dependency, EU-hosted. Compare the two costs."
+            hook="If the expensive part is making Adobe compliant, look at a cookieless architecture: nothing stored on the device, no persistent identifier, visitor data hosted in the EU. Compare the two costs."
           />
 
           <RelatedReading currentSlug="is-adobe-analytics-gdpr-compliant" />

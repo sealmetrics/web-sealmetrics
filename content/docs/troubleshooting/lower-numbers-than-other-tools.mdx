@@ -26,16 +26,16 @@ A tool with weaker (or different) bot filtering will report that traffic as visi
 
 **What to check:** in the other tool, look at the traffic Sealmetrics doesn't show — hostnames, user agents, datacenter-heavy geographies, sessions with zero engagement. Bot traffic usually concentrates in obvious pockets.
 
-## 3. No sampling, no consent loss — the gap can point the other way
+## 3. No sampling, no cookies — the gap can point the other way
 
-Sealmetrics processes **every hit** it receives: reports are never sampled or modeled. And because it is consentless, it also measures the visitors who decline or ignore a consent banner — traffic that consent-gated tools structurally lose. On sites with a consent banner, Sealmetrics typically reports **more** traffic than GA4, not less.
+Sealmetrics processes **every hit** it receives: reports are never sampled or modeled. Cookie-based tools work differently: GA4 only measures the visitors who accept its cookies and, with Consent Mode, models the rest. Sealmetrics does not rely on cookies, and what it counts depends on your implementation — including how your consent setup loads the tag. That is why Sealmetrics can report **more** traffic than GA4, not less.
 
 So the *direction* of the gap is diagnostic:
 
 | Observation | Likely explanation |
 |---|---|
 | Sealmetrics moderately below the other tool, stable ratio over time | Definition differences (entrances vs sessions) and bot filtering — expected |
-| Sealmetrics above the other tool | Consent loss and ad blockers hitting the other tool — expected |
+| Sealmetrics above the other tool | Cookie consent and ad blockers reducing the other tool's count — expected |
 | Sealmetrics drastically below, or the ratio suddenly changed | A real tracking problem — go to the checklist below |
 
 The full side-by-side comparison of both measurement models is in [GA4 vs Sealmetrics](/docs/faq/ga4-vs-sealmetrics/).

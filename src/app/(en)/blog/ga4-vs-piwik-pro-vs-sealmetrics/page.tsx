@@ -45,7 +45,7 @@ const SLUG = "ga4-vs-piwik-pro-vs-sealmetrics";
 const URL = `/blog/${SLUG}`;
 const HEADLINE = "GA4 vs Piwik PRO vs Sealmetrics: Which One Fits an EU Marketing Team";
 const DESCRIPTION =
-  "Three architectures, not three versions of one tool. Price, identifiers, behaviour without consent, attribution, retention and where each one wins.";
+  "Three architectures, not three versions of one tool. Price, identifiers, consent, attribution, retention and where each one wins.";
 
 export const metadata: Metadata = {
   title: "GA4 vs Piwik PRO vs Sealmetrics: Compared for the EU",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "GA4 vs Piwik PRO vs Sealmetrics",
     description:
-      "A free Google suite, a configurable privacy suite and an identifier-free measurement layer. What each does when a visitor rejects the banner, and where each one is the right choice.",
+      "A free Google suite, a configurable privacy suite and a cookieless measurement layer. What each stores on the device, and where each one is the right choice.",
     type: "article",
     images: [ogImage(`${URL}/`)],
     url: `https://sealmetrics.com${URL}/`,
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "GA4 vs Piwik PRO vs Sealmetrics",
     description:
-      "A free Google suite, a configurable privacy suite and an identifier-free measurement layer. What each does when a visitor rejects the banner, and where each one is the right choice.",
+      "A free Google suite, a configurable privacy suite and a cookieless measurement layer. What each stores on the device, and where each one is the right choice.",
     images: [ogImage(`${URL}/`)],
   },
   alternates: {
@@ -78,7 +78,7 @@ const FAQ = [
   {
     question: "GA4 vs Piwik PRO vs Sealmetrics: which is better for EU eCommerce?",
     answer:
-      "It depends on the decision you need the data for. GA4 fits teams that live in Google Ads and accept consent-dependent data. Piwik PRO fits teams that want analytics, tag manager, consent manager and activation from one vendor, with configurable privacy modes. Sealmetrics fits teams whose main question is which channels and campaigns produce revenue, measured without consent loss.",
+      "It depends on the decision you need the data for. GA4 fits teams that live in Google Ads and accept consent-dependent data. Piwik PRO fits teams that want analytics, tag manager, consent manager and activation from one vendor, with configurable privacy modes. Sealmetrics fits teams whose main question is which channels and campaigns produce revenue, measured without cookies.",
   },
   {
     question: "Can Piwik PRO track visitors without consent?",
@@ -119,7 +119,7 @@ const ROWS: [string, string, string, string][] = [
   ["Price", "Standard GA4 free; Analytics 360 quote-based", "Business from €36/month; Enterprise from €366/month billed annually (listed 14 Sep 2026)", "Agentic free to 1M human events in total; Growth €499/month, Scale €899/month on annual billing; Enterprise custom"],
   ["Product scope", "Analytics, integrated with Google Ads and the Google marketing stack", "Analytics, Tag Manager, Consent Manager and Data Activation", "Aggregate analytics: channels, campaigns, conversions, revenue, funnels"],
   ["Identifiers", "First-party cookies; optional User-ID", "Configurable: visitor cookies, a session hash lasting 30 minutes after the last event, or neither", "None; a short-lived session marker that is not stored in the browser"],
-  ["When a visitor rejects the banner", "Basic mode: nothing. Advanced mode: cookieless pings, with users and sessions modelled above Google's thresholds", "Depends on configuration; with both identifiers off, each event is a new session and returning visitors are not recognised", "Same measurement as for every other visit; nothing is stored on the device"],
+  ["When a visitor rejects the banner", "Basic mode: nothing. Advanced mode: cookieless pings, with users and sessions modelled above Google's thresholds", "Depends on configuration; with both identifiers off, each event is a new session and returning visitors are not recognised", "Nothing is stored on the device; whether consent is required is covered below"],
   ["Attribution", "Data-driven, paid and organic last click, Google paid channels last click", "Several models with visitor cookies; last click with the session hash only", "Session-scoped last click only"],
   ["Retention", "2 or 14 months for explorations and funnels; up to 50 months on 360", "25 months on Business; flexible on Enterprise", "24 months"],
   ["Hosting", "Google infrastructure", "Public cloud in Germany, the Netherlands, the US, Sweden, Hong Kong or UAE North; private cloud on Enterprise", "Dublin, Ireland"],
@@ -165,8 +165,8 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
             free Google suite whose data depends on consent. Piwik PRO is a paid suite
             with analytics, tag manager, consent manager and activation, where each
             identifier you switch off for privacy removes reports. Sealmetrics is a
-            narrower, identifier-free measurement layer that credits revenue by last
-            click whether or not the visitor accepts the banner. Choose by the decision you need to make.
+            narrower, cookieless measurement layer that credits revenue by last
+            click, with nothing stored on the device. Choose by the decision you need to make.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
@@ -174,7 +174,7 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 is the default for teams built around Google Ads. Without consent it measures nothing in basic mode and models users and sessions in advanced mode above Google&apos;s thresholds.</li>
               <li>Piwik PRO is the broadest of the three. Its privacy is configurable, and its own documentation is clear about the trade-off: with both identifiers off, each event is a new session.</li>
-              <li>Sealmetrics does less, on purpose: no user identifiers, no tag manager, no consent manager, last click only. In exchange it measures visitors who accept and reject the banner the same way and reconciles with orders.</li>
+              <li>Sealmetrics does less, on purpose: no user identifiers, no tag manager, no consent manager, last click only. In exchange it stores nothing on the device and reconciles with orders.</li>
               <li>On Incapto&apos;s Shopify store, GA4 with Consent Mode did not record 29% of the visits Sealmetrics recorded over the same 48 days.</li>
               <li>Evaluate with the configuration you would actually deploy, side by side, against your real orders.</li>
             </ul>
@@ -238,7 +238,7 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
               modelled data does not reach the BigQuery export. On{" "}
               <Link href="/case-studies/incapto" className={link}>Incapto&apos;s Shopify store</Link>,
               GA4 with Consent Mode did not record 29% of visits or 45% of pageviews over
-              48 days, and paid campaigns fell from 62% of traffic measured without consent loss
+              48 days, and paid campaigns fell from 62% of traffic measured by Sealmetrics
               to 50% in GA4.
             </p>
             <p>
@@ -255,10 +255,9 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
               <strong>Sealmetrics</strong> has no such setting, because it has no
               identifier to switch off. It stores nothing on the device, groups a visit
               with a short-lived marker that is not kept in the browser, and credits each
-              conversion to the source of the session in which it happens. The visitor who
-              rejects the banner is measured the same way as the one who accepts it.
-              Whether analytics without cookies is exempt from consent in your market still
-              depends on your configuration and your national authority.
+              conversion to the source of the session in which it happens. Whether consent
+              is required depends on your authority and on what you measure; see{" "}
+              <Link href="/gdpr-analytics" className={link}>GDPR analytics</Link>.
             </p>
 
             <h2 className={h2}>Where GA4 is the right choice</h2>
@@ -277,8 +276,8 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
 
             <h2 className={h2}>Where Sealmetrics is the right choice</h2>
             <ul className={dashList}>
-              <li><strong>The decision is budget between channels and campaigns.</strong> Revenue by channel, campaign and creative, credited without consent loss, and checkable against orders.</li>
-              <li><strong>You do not want to govern an identifier configuration.</strong> There is no privacy mode to choose per site, because there is nothing to identify.</li>
+              <li><strong>The decision is budget between channels and campaigns.</strong> Revenue by channel, campaign and creative, credited by last click without cookies, and checkable against orders.</li>
+              <li><strong>You do not want to govern an identifier configuration.</strong> There is no privacy mode to choose per site, because there is no persistent identifier to configure.</li>
               <li><strong>Page weight matters.</strong> The tracker is about 2.2 KB uncompressed.</li>
             </ul>
 
