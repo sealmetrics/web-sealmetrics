@@ -430,7 +430,7 @@ export default function CookielessAnalyticsGuidePage() {
               <li><strong>Cookieless by default</strong></li>
               <li><strong>EU-hosted</strong>: analytics data is hosted and processed only in the EU (Dublin)</li>
             </ul>
-            <p>The broader case is set out in <Link href="/consentless-analytics" className={link}>cookieless analytics and consent</Link>.</p>
+            <p>The broader case is set out in <Link href="/cookieless-analytics" className={link}>cookieless analytics and consent</Link>.</p>
           </div>
 
           <CommercialModule hook="Ready to see cookieless, aggregate measurement on your own site? Install the tracker and compare it with your current analytics." />

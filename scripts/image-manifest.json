@@ -21,6 +21,26 @@
       "sourceHash": "651c641cf4adcc4f5b28f16b89f146d68782edc944d899606c937d1bcf53cb64",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/docs/img/first-party-tracker-code.avif": {
+      "source": "public/docs/img/first-party-tracker-code.png",
+      "sourceHash": "20042d398b3ac8946a5fa7e21521a938f29d3c4bfbad40c7435e5ba45f15668b",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/docs/img/first-party-tracker-code.webp": {
+      "source": "public/docs/img/first-party-tracker-code.png",
+      "sourceHash": "20042d398b3ac8946a5fa7e21521a938f29d3c4bfbad40c7435e5ba45f15668b",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/docs/img/first-party-tracker-navigation.avif": {
+      "source": "public/docs/img/first-party-tracker-navigation.png",
+      "sourceHash": "a2b134ff2f25bb6522a3e866bc9f9c32e27e077d17c0e63a8bc5a82371d55155",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/docs/img/first-party-tracker-navigation.webp": {
+      "source": "public/docs/img/first-party-tracker-navigation.png",
+      "sourceHash": "a2b134ff2f25bb6522a3e866bc9f9c32e27e077d17c0e63a8bc5a82371d55155",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/favicon.avif": {
       "source": "public/favicon.png",
       "sourceHash": "81290297fca8a80cbe60a6054d5f17cf87cd22f6458eecb728a07fc748e640eb",
@@ -143,12 +163,12 @@
     },
     "public/og/ai-analytics.avif": {
       "source": "public/og/ai-analytics.png",
-      "sourceHash": "2d8ef0e79fe89f79cad5f1ba1ee48b11c65dc912c26482514c9a113c8a223b1d",
+      "sourceHash": "508609151b600ef0b0e94ac29f1b49c141d8620a28a9738765a65d1c04824fd9",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/ai-analytics.webp": {
       "source": "public/og/ai-analytics.png",
-      "sourceHash": "2d8ef0e79fe89f79cad5f1ba1ee48b11c65dc912c26482514c9a113c8a223b1d",
+      "sourceHash": "508609151b600ef0b0e94ac29f1b49c141d8620a28a9738765a65d1c04824fd9",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/ai-analytics/prompts.avif": {
@@ -183,12 +203,12 @@
     },
     "public/og/alternatives/google-analytics.avif": {
       "source": "public/og/alternatives/google-analytics.png",
-      "sourceHash": "69765a7e82af10ec956c88cc773d80bab8177c72a15b572b634e30b026ac9b8f",
+      "sourceHash": "bf88fb2ebf9ba88d459831016710822e59f084b4ca464987a1fe45ec4332bc33",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/alternatives/google-analytics.webp": {
       "source": "public/og/alternatives/google-analytics.png",
-      "sourceHash": "69765a7e82af10ec956c88cc773d80bab8177c72a15b572b634e30b026ac9b8f",
+      "sourceHash": "bf88fb2ebf9ba88d459831016710822e59f084b4ca464987a1fe45ec4332bc33",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/audit.avif": {
@@ -351,14 +371,14 @@
       "sourceHash": "3ae2375feea99af7c02ce87b844df8c306427049c7071b03ecca396f9fa470d2",
       "signature": "webp:{\"quality\":78}"
     },
-    "public/og/blog/consentless-analytics-for-dtc.avif": {
-      "source": "public/og/blog/consentless-analytics-for-dtc.png",
-      "sourceHash": "c887f90a4991e1f30b586b77d84b8f680690813fad4aa2e03369530e3d2b8a19",
+    "public/og/blog/cookie-banner-ghosting-data-loss.avif": {
+      "source": "public/og/blog/cookie-banner-ghosting-data-loss.png",
+      "sourceHash": "b60265939b1d4d0f11e39c6e713ff2e8b9529694cfc633fa12a6ac3e806f1cc6",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
-    "public/og/blog/consentless-analytics-for-dtc.webp": {
-      "source": "public/og/blog/consentless-analytics-for-dtc.png",
-      "sourceHash": "c887f90a4991e1f30b586b77d84b8f680690813fad4aa2e03369530e3d2b8a19",
+    "public/og/blog/cookie-banner-ghosting-data-loss.webp": {
+      "source": "public/og/blog/cookie-banner-ghosting-data-loss.png",
+      "sourceHash": "b60265939b1d4d0f11e39c6e713ff2e8b9529694cfc633fa12a6ac3e806f1cc6",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/cookieless-analytics-explained.avif": {
@@ -369,6 +389,16 @@
     "public/og/blog/cookieless-analytics-explained.webp": {
       "source": "public/og/blog/cookieless-analytics-explained.png",
       "sourceHash": "a8efabc8d0390667bc74acc19b78bd75a859b18f5f15040752aa2ddaa8d6c112",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/blog/cookieless-analytics-for-dtc.avif": {
+      "source": "public/og/blog/cookieless-analytics-for-dtc.png",
+      "sourceHash": "08f0e28329d2494c4b6fd6c184da8d5811d7ba65c5f2cd64bd3768e0d06f4720",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/cookieless-analytics-for-dtc.webp": {
+      "source": "public/og/blog/cookieless-analytics-for-dtc.png",
+      "sourceHash": "08f0e28329d2494c4b6fd6c184da8d5811d7ba65c5f2cd64bd3768e0d06f4720",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/cookieless-analytics-for-ecommerce.avif": {
@@ -393,12 +423,42 @@
     },
     "public/og/blog/cookieless-analytics-for-saas.avif": {
       "source": "public/og/blog/cookieless-analytics-for-saas.png",
-      "sourceHash": "b2f226f32b5f1f2044348644f9846eff85de5e8a77d22ae439bbe7c550bbb668",
+      "sourceHash": "69429ddfcd194fd14e7e93284a4be3fbf433534cc6a5b72a68b8f82a76a6794d",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/blog/cookieless-analytics-for-saas.webp": {
       "source": "public/og/blog/cookieless-analytics-for-saas.png",
-      "sourceHash": "b2f226f32b5f1f2044348644f9846eff85de5e8a77d22ae439bbe7c550bbb668",
+      "sourceHash": "69429ddfcd194fd14e7e93284a4be3fbf433534cc6a5b72a68b8f82a76a6794d",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/blog/cookieless-analytics-guide.avif": {
+      "source": "public/og/blog/cookieless-analytics-guide.png",
+      "sourceHash": "be33f94750ca41fb995b9c41c94d7fe941172a71b4c541623f7006aa089edacb",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/cookieless-analytics-guide.webp": {
+      "source": "public/og/blog/cookieless-analytics-guide.png",
+      "sourceHash": "be33f94750ca41fb995b9c41c94d7fe941172a71b4c541623f7006aa089edacb",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/blog/cookieless-analytics-vs-cookie-based.avif": {
+      "source": "public/og/blog/cookieless-analytics-vs-cookie-based.png",
+      "sourceHash": "e26248d5d431f02acf207f144d37043fce893cdd6ca4ca704688e9e63930309d",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/cookieless-analytics-vs-cookie-based.webp": {
+      "source": "public/og/blog/cookieless-analytics-vs-cookie-based.png",
+      "sourceHash": "e26248d5d431f02acf207f144d37043fce893cdd6ca4ca704688e9e63930309d",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/blog/cookieless-tracking-technical-deep-dive.avif": {
+      "source": "public/og/blog/cookieless-tracking-technical-deep-dive.png",
+      "sourceHash": "a1f21386a95901ed7ef23b45cbb5baaf1be6bef318da72707223441860edb2ab",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/cookieless-tracking-technical-deep-dive.webp": {
+      "source": "public/og/blog/cookieless-tracking-technical-deep-dive.png",
+      "sourceHash": "a1f21386a95901ed7ef23b45cbb5baaf1be6bef318da72707223441860edb2ab",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/data-breach-france-travail-fined-5-million.avif": {
@@ -461,6 +521,16 @@
       "sourceHash": "6c0e54fddf7eb9ee28dc6073fd17431d833b10e30a83e1839e23e9bcb5c6a0e4",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/blog/eu-digital-omnibus-regulation-cookie-consent-changes.avif": {
+      "source": "public/og/blog/eu-digital-omnibus-regulation-cookie-consent-changes.png",
+      "sourceHash": "c8f2c6f51b256b43a486ce381dcd18c3b92966e437cf98d9f56cbb38835618eb",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/eu-digital-omnibus-regulation-cookie-consent-changes.webp": {
+      "source": "public/og/blog/eu-digital-omnibus-regulation-cookie-consent-changes.png",
+      "sourceHash": "c8f2c6f51b256b43a486ce381dcd18c3b92966e437cf98d9f56cbb38835618eb",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/blog/ftc-personalized-pricing-enforcement-compliance-guide.avif": {
       "source": "public/og/blog/ftc-personalized-pricing-enforcement-compliance-guide.png",
       "sourceHash": "c91d453e72ff918615401739b05f61d6396ab3f674141cf82d7d8fb4157a614e",
@@ -513,12 +583,22 @@
     },
     "public/og/blog/gdpr-analytics-without-consent.avif": {
       "source": "public/og/blog/gdpr-analytics-without-consent.png",
-      "sourceHash": "40196c2e6bdf5ecc409b268ad12a8fce69866995a4ca54ec616df6190429a801",
+      "sourceHash": "82cdc1393ab18ecce029bc7016613cc62b3e55f0493b98fd88849f9ae5f8d853",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/blog/gdpr-analytics-without-consent.webp": {
       "source": "public/og/blog/gdpr-analytics-without-consent.png",
-      "sourceHash": "40196c2e6bdf5ecc409b268ad12a8fce69866995a4ca54ec616df6190429a801",
+      "sourceHash": "82cdc1393ab18ecce029bc7016613cc62b3e55f0493b98fd88849f9ae5f8d853",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/blog/gdpr-compliant-analytics-framework.avif": {
+      "source": "public/og/blog/gdpr-compliant-analytics-framework.png",
+      "sourceHash": "b49c3ae63a26e2f2a5acbfa6fe762de168d882e71ed04d052aed31fa2c80e6db",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/gdpr-compliant-analytics-framework.webp": {
+      "source": "public/og/blog/gdpr-compliant-analytics-framework.png",
+      "sourceHash": "b49c3ae63a26e2f2a5acbfa6fe762de168d882e71ed04d052aed31fa2c80e6db",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/gdpr-eprivacy-analytics-legal-assessment.avif": {
@@ -529,6 +609,16 @@
     "public/og/blog/gdpr-eprivacy-analytics-legal-assessment.webp": {
       "source": "public/og/blog/gdpr-eprivacy-analytics-legal-assessment.png",
       "sourceHash": "856645bed789a0b59f402b5334c7bfedcf581a92704dd3287345dcee0eb66d0e",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/blog/google-analytics-vs-sealmetrics.avif": {
+      "source": "public/og/blog/google-analytics-vs-sealmetrics.png",
+      "sourceHash": "6a1241e875404494002b0b618d078d7b22b080909bb4a8949e99dfb276e4d823",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/google-analytics-vs-sealmetrics.webp": {
+      "source": "public/og/blog/google-analytics-vs-sealmetrics.png",
+      "sourceHash": "6a1241e875404494002b0b618d078d7b22b080909bb4a8949e99dfb276e4d823",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/grounding-analytics-ai.avif": {
@@ -579,6 +669,16 @@
     "public/og/blog/last-click-vs-modelled-attribution.webp": {
       "source": "public/og/blog/last-click-vs-modelled-attribution.png",
       "sourceHash": "288f74cd288bcbf42c729d9b5b386e541fb0ea3e11267bb79178e120fbc9cef3",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/blog/long-term-analytics-data-retention.avif": {
+      "source": "public/og/blog/long-term-analytics-data-retention.png",
+      "sourceHash": "985281e24e7a4b4d8a08600869b93452dd3989029f48f406060e2322b34c8702",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/long-term-analytics-data-retention.webp": {
+      "source": "public/og/blog/long-term-analytics-data-retention.png",
+      "sourceHash": "985281e24e7a4b4d8a08600869b93452dd3989029f48f406060e2322b34c8702",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/measure-roas-after-cookie-consent.avif": {
@@ -641,6 +741,16 @@
       "sourceHash": "ae9f95edacc981b4214c202073334bae8841e9eaa73252248a577ddaf43e692d",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/blog/privacy-first-analytics-2025.avif": {
+      "source": "public/og/blog/privacy-first-analytics-2025.png",
+      "sourceHash": "a0f157f1bcd68fffcfe436a7c2a7351a055e567423bd9c527df9b7488cef885b",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/privacy-first-analytics-2025.webp": {
+      "source": "public/og/blog/privacy-first-analytics-2025.png",
+      "sourceHash": "a0f157f1bcd68fffcfe436a7c2a7351a055e567423bd9c527df9b7488cef885b",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/blog/prompt-injection-is-language-dependent.avif": {
       "source": "public/og/blog/prompt-injection-is-language-dependent.png",
       "sourceHash": "99806f50c231b0cd68e0367cbb0802d88842ac3ac7c81359bdc050ba51628a61",
@@ -681,6 +791,16 @@
       "sourceHash": "56646a62e425b4288e24e8dd68c70f5bcf9072d819f0984384fa153b5a4db381",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/blog/seal-ai-private-launch.avif": {
+      "source": "public/og/blog/seal-ai-private-launch.png",
+      "sourceHash": "38fcf46fca5fc7c9bc12e52949fa5d9db89510f4d46504d7c775503cdc61a8e5",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/seal-ai-private-launch.webp": {
+      "source": "public/og/blog/seal-ai-private-launch.png",
+      "sourceHash": "38fcf46fca5fc7c9bc12e52949fa5d9db89510f4d46504d7c775503cdc61a8e5",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/blog/seal-ai-vs-bring-your-own-key.avif": {
       "source": "public/og/blog/seal-ai-vs-bring-your-own-key.png",
       "sourceHash": "4fb085551895d21998651bfd443fe8bc3fee2155d31c9d39120a4177bc9e04c2",
@@ -689,6 +809,16 @@
     "public/og/blog/seal-ai-vs-bring-your-own-key.webp": {
       "source": "public/og/blog/seal-ai-vs-bring-your-own-key.png",
       "sourceHash": "4fb085551895d21998651bfd443fe8bc3fee2155d31c9d39120a4177bc9e04c2",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/blog/sealmetrics-vs-plausible.avif": {
+      "source": "public/og/blog/sealmetrics-vs-plausible.png",
+      "sourceHash": "46acda30346caf1ce79df52a95e9758a759d80ebaf20be3b9e3fce44bb3749b6",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/sealmetrics-vs-plausible.webp": {
+      "source": "public/og/blog/sealmetrics-vs-plausible.png",
+      "sourceHash": "46acda30346caf1ce79df52a95e9758a759d80ebaf20be3b9e3fce44bb3749b6",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/self-service-analytics-for-marketing-teams.avif": {
@@ -723,12 +853,12 @@
     },
     "public/og/blog/the-prompt-is-born-clean.avif": {
       "source": "public/og/blog/the-prompt-is-born-clean.png",
-      "sourceHash": "7c6f17e1a17c3d2c5b269157987e1a746f19053f92a45c51c495ba1f36e10ba9",
+      "sourceHash": "675da251196c92f7e2ae17635ba1dedd8eb0b44f66d513a15eb58bd8ab93cca5",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/blog/the-prompt-is-born-clean.webp": {
       "source": "public/og/blog/the-prompt-is-born-clean.png",
-      "sourceHash": "7c6f17e1a17c3d2c5b269157987e1a746f19053f92a45c51c495ba1f36e10ba9",
+      "sourceHash": "675da251196c92f7e2ae17635ba1dedd8eb0b44f66d513a15eb58bd8ab93cca5",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/three-questions-to-ask-seal-ai.avif": {
@@ -793,12 +923,12 @@
     },
     "public/og/blog/why-ga4-misses-traffic.avif": {
       "source": "public/og/blog/why-ga4-misses-traffic.png",
-      "sourceHash": "e59b19f61c271e346b7cbeee670ebc0680976b84a11060a9ef7ddfe924438bd2",
+      "sourceHash": "7211e1bb4d0f09a3a33c570205be3f313b976b2371c119cff84bc8fc7ed2a782",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/blog/why-ga4-misses-traffic.webp": {
       "source": "public/og/blog/why-ga4-misses-traffic.png",
-      "sourceHash": "e59b19f61c271e346b7cbeee670ebc0680976b84a11060a9ef7ddfe924438bd2",
+      "sourceHash": "7211e1bb4d0f09a3a33c570205be3f313b976b2371c119cff84bc8fc7ed2a782",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/blog/why-ga4-shows-13pct-eu-traffic.avif": {
@@ -883,32 +1013,22 @@
     },
     "public/og/complete-data.avif": {
       "source": "public/og/complete-data.png",
-      "sourceHash": "5e077ebcfa4899f808c6eb3c7103e326cf8fa5cd83b0cb107fe703c788e565ae",
+      "sourceHash": "a2ee1615c353012f8a954585cc51a29c0aa09c7f167d34ca77d0edb0a77cca94",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/complete-data.webp": {
       "source": "public/og/complete-data.png",
-      "sourceHash": "5e077ebcfa4899f808c6eb3c7103e326cf8fa5cd83b0cb107fe703c788e565ae",
-      "signature": "webp:{\"quality\":78}"
-    },
-    "public/og/consentless-analytics.avif": {
-      "source": "public/og/consentless-analytics.png",
-      "sourceHash": "c3b99f389ffd0049f13b2099d05958a46bab209e40545c7ea655d82f5eb13456",
-      "signature": "avif:{\"quality\":60,\"effort\":4}"
-    },
-    "public/og/consentless-analytics.webp": {
-      "source": "public/og/consentless-analytics.png",
-      "sourceHash": "c3b99f389ffd0049f13b2099d05958a46bab209e40545c7ea655d82f5eb13456",
+      "sourceHash": "a2ee1615c353012f8a954585cc51a29c0aa09c7f167d34ca77d0edb0a77cca94",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/cookieless-analytics.avif": {
       "source": "public/og/cookieless-analytics.png",
-      "sourceHash": "b3d5eafbffaf25d0ce93ab453a6181fd9351b60ff447c66fc8adb4f78911ff68",
+      "sourceHash": "7251f6378da66923fd4caf6bac182ea4d85609ccecc3fe53f3c77f83e0e844c1",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/cookieless-analytics.webp": {
       "source": "public/og/cookieless-analytics.png",
-      "sourceHash": "b3d5eafbffaf25d0ce93ab453a6181fd9351b60ff447c66fc8adb4f78911ff68",
+      "sourceHash": "7251f6378da66923fd4caf6bac182ea4d85609ccecc3fe53f3c77f83e0e844c1",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/data-loss-calculator.avif": {
@@ -923,12 +1043,12 @@
     },
     "public/og/data-studio.avif": {
       "source": "public/og/data-studio.png",
-      "sourceHash": "8a6568f162d97ee13df73be77c6f2599e136fdd1e67e859807fc88f1730ab15c",
+      "sourceHash": "9e18c9852b39b9fe9029e40f2965006285165198c6f9601196a33f6384c56cbb",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/data-studio.webp": {
       "source": "public/og/data-studio.png",
-      "sourceHash": "8a6568f162d97ee13df73be77c6f2599e136fdd1e67e859807fc88f1730ab15c",
+      "sourceHash": "9e18c9852b39b9fe9029e40f2965006285165198c6f9601196a33f6384c56cbb",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/demo.avif": {
@@ -993,12 +1113,12 @@
     },
     "public/og/for/cto.avif": {
       "source": "public/og/for/cto.png",
-      "sourceHash": "6ebf7897994e0b8b3dd5e9fb94369dfbd38e6a4260d0e49ff7d8e32edbba7c36",
+      "sourceHash": "10621aa85e95c70a003ed62154380d7d501113b789a17d62a72413aa7be1b1b4",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/for/cto.webp": {
       "source": "public/og/for/cto.png",
-      "sourceHash": "6ebf7897994e0b8b3dd5e9fb94369dfbd38e6a4260d0e49ff7d8e32edbba7c36",
+      "sourceHash": "10621aa85e95c70a003ed62154380d7d501113b789a17d62a72413aa7be1b1b4",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/for/dpo.avif": {
@@ -1063,12 +1183,12 @@
     },
     "public/og/for/media.avif": {
       "source": "public/og/for/media.png",
-      "sourceHash": "a5cf331a96987542cbf3c9ecc2e95087b7821c4108902797b9461727acc90291",
+      "sourceHash": "9049a1cd6dfa41d39e2bb3c6104bf65bc924cbbb70716190f81e6f2bb8e035bd",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/for/media.webp": {
       "source": "public/og/for/media.png",
-      "sourceHash": "a5cf331a96987542cbf3c9ecc2e95087b7821c4108902797b9461727acc90291",
+      "sourceHash": "9049a1cd6dfa41d39e2bb3c6104bf65bc924cbbb70716190f81e6f2bb8e035bd",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/for/multi-brand-retailers.avif": {
@@ -1083,12 +1203,12 @@
     },
     "public/og/for/saas.avif": {
       "source": "public/og/for/saas.png",
-      "sourceHash": "751eabf4c9f06d0f9c283dcb81424b800502fc962aa7aa2779d59f9bcd4d6ea0",
+      "sourceHash": "816126883fc714cdcffc59825ced10e61ebf0a82f66b1d49f1422fe7122af4f4",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/for/saas.webp": {
       "source": "public/og/for/saas.png",
-      "sourceHash": "751eabf4c9f06d0f9c283dcb81424b800502fc962aa7aa2779d59f9bcd4d6ea0",
+      "sourceHash": "816126883fc714cdcffc59825ced10e61ebf0a82f66b1d49f1422fe7122af4f4",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/free-audit.avif": {
@@ -1143,12 +1263,12 @@
     },
     "public/og/glossary.avif": {
       "source": "public/og/glossary.png",
-      "sourceHash": "8d1974ea839495c7e7544544fe67b4c1b47dcb39561117409031cc9776b38f06",
+      "sourceHash": "da18a3d6aa00b1781d825b46515fe6cf44a1756d59e0ab6c83f5b86996b565fe",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/glossary.webp": {
       "source": "public/og/glossary.png",
-      "sourceHash": "8d1974ea839495c7e7544544fe67b4c1b47dcb39561117409031cc9776b38f06",
+      "sourceHash": "da18a3d6aa00b1781d825b46515fe6cf44a1756d59e0ab6c83f5b86996b565fe",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/glossary/ad-blocker-analytics-impact.avif": {
@@ -1513,12 +1633,12 @@
     },
     "public/og/open/gdpr-by-architecture.avif": {
       "source": "public/og/open/gdpr-by-architecture.png",
-      "sourceHash": "cded3741f6fa97e8a311cda6a6caa7a022ffe5243d6586073c1542d3c3983280",
+      "sourceHash": "4bfd5975f22e0665bfc9414f8c5ff923b76e2e1ff06c97e51dc70ede3472f4fc",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/open/gdpr-by-architecture.webp": {
       "source": "public/og/open/gdpr-by-architecture.png",
-      "sourceHash": "cded3741f6fa97e8a311cda6a6caa7a022ffe5243d6586073c1542d3c3983280",
+      "sourceHash": "4bfd5975f22e0665bfc9414f8c5ff923b76e2e1ff06c97e51dc70ede3472f4fc",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/open/glossary.avif": {
@@ -1543,12 +1663,12 @@
     },
     "public/og/open/what-complete-data-means.avif": {
       "source": "public/og/open/what-complete-data-means.png",
-      "sourceHash": "2283a0dc9b653a8461a4f294f976670724eb00adfe029c868f3d93bbe73c614f",
+      "sourceHash": "1733cc450b0a726e0b8e3017c0420855ea3262166fad56df51d6c3730003fff0",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/open/what-complete-data-means.webp": {
       "source": "public/og/open/what-complete-data-means.png",
-      "sourceHash": "2283a0dc9b653a8461a4f294f976670724eb00adfe029c868f3d93bbe73c614f",
+      "sourceHash": "1733cc450b0a726e0b8e3017c0420855ea3262166fad56df51d6c3730003fff0",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/open/what-we-wont-do.avif": {
@@ -1603,22 +1723,22 @@
     },
     "public/og/platforms/opencart.avif": {
       "source": "public/og/platforms/opencart.png",
-      "sourceHash": "f12ab0c807f4ed207d27f27a1ad63ea7d837d5ea9c022333322d78bce2d9e22d",
+      "sourceHash": "4ebb769840bfeec13487d85ca1d3ddc371c9ad053e9e2755aaad918f3a9f965e",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/platforms/opencart.webp": {
       "source": "public/og/platforms/opencart.png",
-      "sourceHash": "f12ab0c807f4ed207d27f27a1ad63ea7d837d5ea9c022333322d78bce2d9e22d",
+      "sourceHash": "4ebb769840bfeec13487d85ca1d3ddc371c9ad053e9e2755aaad918f3a9f965e",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/platforms/prestashop.avif": {
       "source": "public/og/platforms/prestashop.png",
-      "sourceHash": "a0c76d7df1bcb8dbeed78ebce3182398bc6d2ec93fe1a1f4367ac7baeed6c72a",
+      "sourceHash": "84d2ca1d1820f1cc2ececf773b60111e01cc749ee7b9e87747861ce34457f359",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/platforms/prestashop.webp": {
       "source": "public/og/platforms/prestashop.png",
-      "sourceHash": "a0c76d7df1bcb8dbeed78ebce3182398bc6d2ec93fe1a1f4367ac7baeed6c72a",
+      "sourceHash": "84d2ca1d1820f1cc2ececf773b60111e01cc749ee7b9e87747861ce34457f359",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/platforms/shopify.avif": {
@@ -1713,12 +1833,12 @@
     },
     "public/og/searchmetrics-vs-sealmetrics.avif": {
       "source": "public/og/searchmetrics-vs-sealmetrics.png",
-      "sourceHash": "f728130fca1270f902da99415b9b7bee5815d35b793a479ee417132ad9d825a2",
+      "sourceHash": "caa42490217032e9e268848d56ab8d680ed6ed1b614b8bb504a408847dc4241d",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/searchmetrics-vs-sealmetrics.webp": {
       "source": "public/og/searchmetrics-vs-sealmetrics.png",
-      "sourceHash": "f728130fca1270f902da99415b9b7bee5815d35b793a479ee417132ad9d825a2",
+      "sourceHash": "caa42490217032e9e268848d56ab8d680ed6ed1b614b8bb504a408847dc4241d",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/security.avif": {
@@ -1823,12 +1943,12 @@
     },
     "public/og/vs-ga4.avif": {
       "source": "public/og/vs-ga4.png",
-      "sourceHash": "c51bf94954ae30ba439095bdbd919bc6b752f0d5af3fa1cdbe739696d2fe8eee",
+      "sourceHash": "2475e9fd14c2394893296212c82ec70fce3df5ece799491b66a19144b3909f81",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/vs-ga4.webp": {
       "source": "public/og/vs-ga4.png",
-      "sourceHash": "c51bf94954ae30ba439095bdbd919bc6b752f0d5af3fa1cdbe739696d2fe8eee",
+      "sourceHash": "2475e9fd14c2394893296212c82ec70fce3df5ece799491b66a19144b3909f81",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/vs.avif": {
@@ -1893,12 +2013,12 @@
     },
     "public/og/why-no-consent.avif": {
       "source": "public/og/why-no-consent.png",
-      "sourceHash": "38cb3de396cb284cc7964a2c84369ad46ed5479f2b67b5c9fe552297d0914588",
+      "sourceHash": "d925a48c30dbaf40a6f255b5239bf1b3007568ce3558227601b0d8a5ed3f4915",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/why-no-consent.webp": {
       "source": "public/og/why-no-consent.png",
-      "sourceHash": "38cb3de396cb284cc7964a2c84369ad46ed5479f2b67b5c9fe552297d0914588",
+      "sourceHash": "d925a48c30dbaf40a6f255b5239bf1b3007568ce3558227601b0d8a5ed3f4915",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/why-sealmetrics.avif": {

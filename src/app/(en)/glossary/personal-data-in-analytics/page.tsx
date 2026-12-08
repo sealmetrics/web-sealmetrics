@@ -220,7 +220,7 @@ export default function PersonalDataInAnalyticsPage() {
             </p>
             <p>
               This is the architecture behind{" "}
-              <Link href="/consentless-analytics" className={linkCls}>
+              <Link href="/cookieless-analytics" className={linkCls}>
                 cookieless analytics
               </Link>
               : no persistent identifiers, no device storage, aggregate event

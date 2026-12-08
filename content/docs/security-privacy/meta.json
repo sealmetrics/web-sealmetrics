@@ -1,6 +1,6 @@
 {
   "pages": [
-    "consentless-analytics",
+    "cookieless-analytics",
     "country-detection",
     "how-we-protect-privacy",
     "adblocker-bypass",
@@ -9,8 +9,8 @@
     "why-no-consent",
     "bot-detection",
     "data-location",
-    "consentless-benefits",
-    "how-consentless-works",
+    "cookieless-benefits",
+    "how-cookieless-works",
     "privacy-by-design",
     "what-we-track",
     "third-party-analytics-domains",

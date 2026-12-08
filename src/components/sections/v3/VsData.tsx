@@ -736,7 +736,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
               Dos realidades arquitectónicas: cookies activadas por
               defecto, y operar sin banner exige adoptar una configuración
               de exención — permitida por los{" "}
-              <Link href="/es/consentless-analytics" className="underline underline-offset-2">
+              <Link href="/es/cookieless-analytics" className="underline underline-offset-2">
                 criterios de la CNIL francesa
               </Link>
               , no por el §25 de la TDDDG alemana. Y esa configuración

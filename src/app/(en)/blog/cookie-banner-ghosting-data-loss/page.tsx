@@ -372,7 +372,7 @@ export default function CookieBannerGhostingDataLossPage() {
             <p>The finding is rarely the headline difference. It is which channels, devices and pages rise more than the average — those are the ones your old reports undervalued. Re-run channel budgets on the new numbers and see which decisions flip.</p>
             <h2 className={h2}>Conclusion</h2>
             <p><strong>Ghosting, more than rejection, is the quiet cause of analytics data loss.</strong> Combined with explicit rejection, it produces a real gap whose size depends on your sector, the strength of your brand and where your traffic comes from. The missing visitors aren&apos;t privacy extremists running ad blockers; they&apos;re ordinary people avoiding a decision, which is exactly why they go missing in a systematic pattern rather than an even one.</p>
-            <p>Cookie-based analytics cannot remove that, because the banner causes it. Cookieless analytics changes what the tool collects: no cookies, nothing stored on the device and no persistent identifier. The broader case is set out in our guide to <Link href="/consentless-analytics" className={link}>cookieless analytics</Link>.</p>
+            <p>Cookie-based analytics cannot remove that, because the banner causes it. Cookieless analytics changes what the tool collects: no cookies, nothing stored on the device and no persistent identifier. The broader case is set out in our guide to <Link href="/cookieless-analytics" className={link}>cookieless analytics</Link>.</p>
           </div>
 
           <CommercialModule hook="How many of your visitors ghost the banner? Run Sealmetrics alongside your current tool and see which channels move most." />

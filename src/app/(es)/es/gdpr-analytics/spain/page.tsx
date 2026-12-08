@@ -321,7 +321,7 @@ export default function Page() {
           <h2 className="h-section text-center">Para seguir leyendo</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
             <Link
-              href="/es/consentless-analytics"
+              href="/es/cookieless-analytics"
               className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pilar</span>

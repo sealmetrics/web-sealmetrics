@@ -314,7 +314,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             </h2>
             <div className="space-y-4">
               <div>
-                <Link href="/es/blog/consentless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/cookieless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
                   Cómo miden las marcas DTC los ingresos de paid media sin cookies
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">7 min de lectura</p>

@@ -303,7 +303,7 @@ export default function Page() {
             </p>
             <p>
               Así se plantea{" "}
-              <Link href="/es/consentless-analytics" className={linkCls}>
+              <Link href="/es/cookieless-analytics" className={linkCls}>
                 la exención de medición de audiencia
               </Link>{" "}
               desde la arquitectura y no desde la configuración. Los

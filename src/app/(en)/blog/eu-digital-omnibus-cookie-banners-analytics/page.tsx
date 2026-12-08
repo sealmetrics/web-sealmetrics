@@ -87,7 +87,7 @@ export default function OmnibusShortPage() {
             privacy law and data completeness, this matters. Here is what
             the proposal says, what it changes, and what it means for your
             analytics setup. For the post-Omnibus framework for{" "}
-            <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>,
+            <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>,
             see the pillar.
           </p>
 

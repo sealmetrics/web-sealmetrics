@@ -302,7 +302,7 @@ export default function Page() {
             </p>
             <p>
               That is how{" "}
-              <Link href="/consentless-analytics" className={linkCls}>
+              <Link href="/cookieless-analytics" className={linkCls}>
                 the audience-measurement exemption
               </Link>{" "}
               is approached by architecture rather than by configuration. The

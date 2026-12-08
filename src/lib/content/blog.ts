@@ -103,7 +103,7 @@ export const blogPosts: BlogPost[] = [
     category: "Attribution",
     readTime: "9 min",
     author: AUTHORS.rafa,
-    related: ["measure-roas-after-cookie-consent", "why-ga4-shows-direct-none", "consentless-analytics-for-dtc"],
+    related: ["measure-roas-after-cookie-consent", "why-ga4-shows-direct-none", "cookieless-analytics-for-dtc"],
   },
   {
     slug: "measure-roas-after-cookie-consent",
@@ -114,7 +114,7 @@ export const blogPosts: BlogPost[] = [
     category: "Attribution",
     readTime: "10 min",
     author: AUTHORS.rafa,
-    related: ["why-ga4-shows-direct-none", "consentless-analytics-for-dtc", "cookieless-analytics-for-ecommerce"],
+    related: ["why-ga4-shows-direct-none", "cookieless-analytics-for-dtc", "cookieless-analytics-for-ecommerce"],
   },
   {
     slug: "why-ga4-shows-direct-none",
@@ -298,7 +298,7 @@ export const blogPosts: BlogPost[] = [
     related: [
       "why-ga4-misses-traffic",
       "cookieless-analytics-explained",
-      "consentless-analytics-for-dtc",
+      "cookieless-analytics-for-dtc",
     ],
   },
   {
@@ -336,7 +336,7 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "consentless-analytics-for-dtc",
+    slug: "cookieless-analytics-for-dtc",
     title: "Cookieless Analytics for DTC: What It Is and Why It Matters in 2026",
     description:
       "Cookieless analytics measures DTC traffic with nothing stored on the device. How it works under GDPR and ePrivacy, and what European DTC teams get from it.",

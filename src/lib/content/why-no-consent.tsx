@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 /**
  * "Why can Sealmetrics measure without consent and the others cannot?" — the
  * question customers ask by Slack, answered for the marketer rather than for
- * the DPO (the DPO already has /consentless-analytics and /gdpr-analytics).
+ * the DPO (the DPO already has /cookieless-analytics and /gdpr-analytics).
  *
  * Every product fact follows the claims approved by the founder on
  * 2026-10-08: nothing is stored on the device; the session identifier is

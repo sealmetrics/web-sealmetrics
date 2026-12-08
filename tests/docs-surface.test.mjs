@@ -173,7 +173,7 @@ test("docs JSON-LD", { skip }, async (t) => {
     return [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
   };
   await t.test("FAQ pages carry FAQPage built from their visible questions", () => {
-    for (const rel of ["faq/attribution", "billing/faq", "security-privacy/consentless-analytics"]) {
+    for (const rel of ["faq/attribution", "billing/faq", "security-privacy/cookieless-analytics"]) {
       const page = pages.find((p) => p.rel === rel);
       const faq = jsonld(page.route).find((j) => j["@type"] === "FAQPage");
       assert.ok(faq, `${page.route} has no FAQPage`);

@@ -21,8 +21,8 @@ export const metadata: Metadata = {
     description:
       "No cookies. Nothing stored on the device. Aggregate channel totals for DTC teams.",
     type: "article",
-    images: [ogImage("/blog/consentless-analytics-for-dtc/")],
-    url: "https://sealmetrics.com/blog/consentless-analytics-for-dtc/",
+    images: [ogImage("/blog/cookieless-analytics-for-dtc/")],
+    url: "https://sealmetrics.com/blog/cookieless-analytics-for-dtc/",
     siteName: "Sealmetrics",
     locale: "en_US",
   },
@@ -31,22 +31,22 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Cookieless Analytics for DTC — 2026 Guide",
     description: "No cookies. Nothing stored on the device. Aggregate channel totals for DTC teams.",
-    images: [ogImage("/blog/consentless-analytics-for-dtc/")],
+    images: [ogImage("/blog/cookieless-analytics-for-dtc/")],
   },
   alternates: {
-    canonical: "https://sealmetrics.com/blog/consentless-analytics-for-dtc/",
-    languages: getAlternates("/blog/consentless-analytics-for-dtc"),
+    canonical: "https://sealmetrics.com/blog/cookieless-analytics-for-dtc/",
+    languages: getAlternates("/blog/cookieless-analytics-for-dtc"),
   },
 };
 
 const faqs = [
   {
-    question: "What does \u201cconsentless analytics\u201d mean?",
+    question: "Does cookieless analytics mean no consent is needed?",
     answer:
-      "It is an industry label for web measurement designed around the audience-measurement exemption in the ePrivacy rules: nothing stored on the visitor's device, no persistent identifier and use limited to the site's own audience statistics. The label overstates it. Regulators such as the CNIL and the AEPD exempt audience measurement only under conditions, each authority applies them its own way, and the exemption does not automatically extend to revenue attribution.",
+      "Not automatically. Cookieless analytics is designed around the audience-measurement exemption in the ePrivacy rules: nothing stored on the visitor's device, no persistent identifier and use limited to the site's own audience statistics. Whether consent is required depends on your authority and on what you measure. Regulators such as the CNIL and the AEPD exempt audience measurement only under conditions, each authority applies them its own way, and the exemption does not automatically extend to revenue attribution.",
   },
   {
-    question: "Is \u201cconsentless\u201d the same as cookieless?",
+    question: "Is cookieless the same as not needing consent?",
     answer:
       "No. Cookieless is a technical fact: no cookies. Whether consent is needed is a legal conclusion that depends on the deployment: what is stored on or read from the device, whether an identifier persists and what the data is used for. Sealmetrics is cookieless: no cookies, no localStorage and nothing stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Whether that settles the consent question for your site is for your DPO to assess against your authority's criteria.",
   },
@@ -73,7 +73,7 @@ const faqs = [
 ];
 
 export default function Page() {
-  const dates = postDates("consentless-analytics-for-dtc");
+  const dates = postDates("cookieless-analytics-for-dtc");
 
   return (
     <V5Page>
@@ -83,14 +83,14 @@ export default function Page() {
           headline: "Cookieless Analytics for DTC — 2026 Guide",
           description: "Cookieless analytics measures DTC traffic in aggregate at channel level, with no cookies and nothing stored on the device.",
           ...dates,
-          url: "/blog/consentless-analytics-for-dtc",
+          url: "/blog/cookieless-analytics-for-dtc",
           category: "eCommerce",
           author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" },
         })}
       />
-      <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Cookieless Analytics for DTC", url: "/blog/consentless-analytics-for-dtc" }])} />
-      <JsonLd data={faqPageSchema(faqs, "/blog/consentless-analytics-for-dtc")} />
-      <JsonLd data={speakableWebPageSchema({ url: "/blog/consentless-analytics-for-dtc", name: "How DTC Brands Measure Paid-Media Revenue Without Cookies", selectors: [".key-takeaways"] })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Cookieless Analytics for DTC", url: "/blog/cookieless-analytics-for-dtc" }])} />
+      <JsonLd data={faqPageSchema(faqs, "/blog/cookieless-analytics-for-dtc")} />
+      <JsonLd data={speakableWebPageSchema({ url: "/blog/cookieless-analytics-for-dtc", name: "How DTC Brands Measure Paid-Media Revenue Without Cookies", selectors: [".key-takeaways"] })} />
 
       <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
@@ -112,7 +112,7 @@ export default function Page() {
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
-              <li>Cookieless analytics = no cookies, no localStorage, nothing stored on the device, no persistent identifier, no cross-site tracking. &ldquo;Consentless&rdquo; is a legal conclusion on top of that, and it depends on your authority and on what you measure.</li>
+              <li>Cookieless analytics = no cookies, no localStorage, nothing stored on the device, no persistent identifier, no cross-site tracking. Whether consent is required is a legal conclusion on top of that, and it depends on your authority and on what you measure.</li>
               <li>For DTC brands, consent-gated tools miss part of the channel picture in Europe — on Incapto&apos;s Shopify store, GA4 did not record 29% of visits.</li>
               <li>It works alongside advertising pixels (Meta, Google Ads), which stay consent-gated.</li>
               <li>Totals can be checked against the backend: in Incapto&apos;s 48-day parallel run on Shopify, Sealmetrics recorded 96% of real orders and 97% of revenue.</li>
@@ -125,7 +125,7 @@ export default function Page() {
               For European DTC brands, the measurement problem is specific: paid media is the growth engine, and paid-media ROAS is measured against conversions the system actually observes. Visitors who reject the cookie banner never become observable to consent-gated analytics, and the ones who accept are partly lost again to ad blockers and ITP. The loss is not even: on <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto&apos;s Shopify store</Link>, Sealmetrics recorded 37–52% more paid-campaign traffic than GA4, against 11% more direct traffic.
             </p>
             <p>
-              &ldquo;Consentless&rdquo; is the industry term often used for the fix. It is better read as a design goal than as a guarantee: an architecture where nothing is stored on the device, no persistent identifier exists and the data serves only the site&apos;s own audience statistics — the conditions regulators such as the CNIL and the AEPD set for exempting audience measurement. Whether a given deployment meets them depends on the authority and on what is measured; revenue attribution, for example, is a separate purpose. The country-by-country authority guidance lives on the <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analytics and consent guide</Link>; the architecture sits on <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>.
+              The fix is often described as an exemption from consent. It is better read as a design goal than as a guarantee: an architecture where nothing is stored on the device, no persistent identifier exists and the data serves only the site&apos;s own audience statistics — the conditions regulators such as the CNIL and the AEPD set for exempting audience measurement. Whether a given deployment meets them depends on the authority and on what is measured; revenue attribution, for example, is a separate purpose. The country-by-country authority guidance lives on the <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analytics and consent guide</Link>; the architecture sits on <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -201,7 +201,7 @@ export default function Page() {
             hook="See your DTC channels in aggregate, without cookies: run Sealmetrics in parallel with GA4 and compare paid-campaign totals."
           />
 
-          <RelatedReading currentSlug="consentless-analytics-for-dtc" />
+          <RelatedReading currentSlug="cookieless-analytics-for-dtc" />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
             <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
