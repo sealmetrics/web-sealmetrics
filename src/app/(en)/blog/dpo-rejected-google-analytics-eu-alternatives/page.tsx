@@ -179,7 +179,9 @@ export default function DpoRejectedGoogleAnalyticsPage() {
           </p>
 
           <p>
-            If you are asking, &ldquo;Our DPO rejected Google Analytics. What analytics can we use in the EU?&rdquo;, your choice depends on whether you want to manage infrastructure or just manage your growth.
+            If you are asking, &ldquo;Our DPO rejected Google Analytics. What analytics can we use in the EU?&rdquo;, your choice depends on whether you want to manage infrastructure or just manage
+            <Link href="/alternatives/google-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Google Analytics alternatives</Link>{" "}
+            comparison.
           </p>
 
           <h3 className="font-serif text-[1.25rem] font-medium text-text-primary mt-8 mb-4">

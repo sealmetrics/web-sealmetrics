@@ -207,7 +207,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
               integrado con Google Ads. Pero para equipos de eCommerce que
               gestionan atribución de revenue, optimización de campañas y
               asignación de presupuesto en mercados europeos, GA4 crea un conjunto
-              específico de problemas que ninguna configuración resuelve.
+              específico de problemas que ninguna configuración resuelve. Esta guía
+              trata el caso del eCommerce; para la categoría completa, herramientas
+              ligeras sin cookies incluidas, consulta nuestra comparativa de{" "}
+              <Link href="/es/alternatives/google-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">alternativas a Google Analytics</Link>.
             </p>
 
             <p>
@@ -915,7 +918,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                 href="/es/alternatives/google-analytics"
                 className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
-                Alternativas a Google Analytics: 8 herramientas comparadas
+                Alternativas a Google Analytics: 9 opciones comparadas
               </Link>
             </div>
           </div>

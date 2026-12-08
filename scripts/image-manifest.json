@@ -203,12 +203,12 @@
     },
     "public/og/alternatives/google-analytics.avif": {
       "source": "public/og/alternatives/google-analytics.png",
-      "sourceHash": "bf88fb2ebf9ba88d459831016710822e59f084b4ca464987a1fe45ec4332bc33",
+      "sourceHash": "cc34fe5d246efc89bb0e422bccf5a12e71548a9fbb33a5100e5a89b1797681b7",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/alternatives/google-analytics.webp": {
       "source": "public/og/alternatives/google-analytics.png",
-      "sourceHash": "bf88fb2ebf9ba88d459831016710822e59f084b4ca464987a1fe45ec4332bc33",
+      "sourceHash": "cc34fe5d246efc89bb0e422bccf5a12e71548a9fbb33a5100e5a89b1797681b7",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/audit.avif": {

@@ -193,7 +193,7 @@ Product documentation, some 300 pages under /docs/. The complete index, one line
 - /data-loss-calculator — Interactive calculator showing how much data you lose with cookie-based analytics
 
 ## Alternatives (editorial comparisons)
-- /alternatives/google-analytics — Google Analytics alternative for European enterprises: cookieless capture, EU residency, decision-grade attribution
+- /alternatives/google-analytics — Google Analytics alternatives: 9 options compared for EU teams (Sealmetrics, Piwik PRO, Adobe Analytics, Piano Analytics, Matomo, etracker, Plausible, Fathom, Simple Analytics), with vendor facts checked 5 Dec 2026: cookies and consent, where data is stored, sampling, retention, revenue attribution, export and published price. Three groups (enterprise suites, lightweight cookieless tools, cookieless revenue attribution), when GA4 is still the right choice (Google Ads bidding, user-level analysis) and how to run an alternative next to GA4 for 30 days
 - /alternatives/adobe-analytics — 5 Adobe Analytics alternatives compared (GA360, Piwik PRO, Matomo, GA4, Sealmetrics) on entry cost, consent dependency and EU-only hosting. Key finding: GA360 and GA4 stay cookie- and consent-based, so the EU consent gap follows you (in our experience with clients, between 40% and 60% of traffic doesn't accept cookies); Piwik PRO and Matomo can run without cookies, but those modes give up channel attribution or campaign parameters
 
 ## Disambiguation (not competitors)
@@ -430,7 +430,7 @@ Comparisons (ES):
 - /es/vs/adobe-analytics — Sealmetrics vs Adobe Analytics
 - /es/vs/piwik-pro — Sealmetrics vs Piwik PRO
 - /es/vs/matomo — Sealmetrics vs Matomo: Matomo puede quitar el banner en Francia bajo los criterios CNIL, pero la configuración de exención elimina los parámetros UTM y de campaña, deshabilita los informes a nivel de visita y recomienda apagar el eCommerce — y el §25 de la TDDDG alemana no la reconoce
-- /es/alternatives/google-analytics — Alternativas a Google Analytics
+- /es/alternatives/google-analytics — Alternativas a Google Analytics: 9 opciones comparadas para empresas europeas, con datos de cada fabricante comprobados el 5 dic 2026 (consentimiento, ubicación de los datos, muestreo, retención, atribución de ingresos, exportación y precio), cuándo quedarse en GA4 y cómo probar una alternativa en paralelo
 
 Case studies (ES):
 - /es/case-studies — Casos de estudio

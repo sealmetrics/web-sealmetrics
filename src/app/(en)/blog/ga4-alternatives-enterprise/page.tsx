@@ -232,7 +232,11 @@ export default function GA4AlternativesEnterprisePage() {
               with Google Ads. But for eCommerce teams managing revenue
               attribution, campaign optimization, and budget allocation across
               European markets, GA4 creates a specific set of problems that no
-              amount of configuration can solve.
+              amount of configuration can solve. This guide covers the eCommerce
+              case; for the whole category, including lightweight cookieless tools,
+              see our{" "}
+              <Link href="/alternatives/google-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Google Analytics alternatives</Link>{" "}
+              comparison.
             </p>
 
             <p>
@@ -929,7 +933,7 @@ export default function GA4AlternativesEnterprisePage() {
                 href="/alternatives/google-analytics"
                 className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
-                Google Analytics Alternatives: 8 Tools Compared
+                Google Analytics Alternatives: 9 Options Compared for EU Teams
               </Link>
             </div>
           </div>

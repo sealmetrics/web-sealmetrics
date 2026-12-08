@@ -160,6 +160,11 @@ export default function VsGA4PageEs() {
               Para el eCommerce europeo el gap es estructural: GA4 no ve a quien rechaza el consentimiento — en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies — y reconstruye parte de ese hueco con modelado estadístico, mientras la ITP de Safari y los ad blockers erosionan más. Sealmetrics mide con un píxel first-party ligero — sin cookies, sin muestreo, con los datos de visitantes alojados y procesados en la UE — y puedes contrastar el revenue de sus informes con Shopify. La mayoría corre ambos en paralelo 30 días, concilia con su CRM y mueve las decisiones de revenue a Sealmetrics manteniendo GA4 como conducto de Google Ads.
             </p>
           </QuickAnswer>
+          <p className="mt-6 text-[15.5px] leading-[1.65] text-ink">
+            ¿Comparas más de dos herramientas? Mira las{" "}
+            <Link href="/es/alternatives/google-analytics" className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors">alternativas a Google Analytics</Link>:
+            nueve opciones comparadas para empresas europeas, con los datos de cada fabricante fechados.
+          </p>
         </div>
       </section>
     </V5Page>
