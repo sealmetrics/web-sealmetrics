@@ -355,7 +355,7 @@ export const hub: Record<L, Page> = {
         paras: ["Each pillar is a criterion from the definition. The ones already published are linked; the others will be linked as they come out."],
         cards: [
           { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data" },
-          { title: "Real-time data", text: "Aggregated data the agent can read minutes after each hit, and how to check how fresh it is.", href: "/ai-agents/real-time" },
+          { title: "Real-time data", text: "Aggregated data the agent can read as hits are processed, and how to check how fresh it is.", href: "/ai-agents/real-time" },
           { title: "Data that explains itself", text: "Definitions and limits published next to the figures. In preparation." },
           { title: "Connects in minutes", text: "Hosted MCP server, REST API and BigQuery export. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics" },
           { title: "Safe access", text: "Read-only access and one site per query. In preparation." },
@@ -456,7 +456,7 @@ export const hub: Record<L, Page> = {
         paras: ["Cada pilar es un criterio de la definición. Los ya publicados llevan enlace; los demás se enlazarán a medida que salgan."],
         cards: [
           { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos" },
-          { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer minutos después de cada hit, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real" },
+          { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer según se procesan los hits, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real" },
           { title: "Un dato que se explica solo", text: "Definiciones y límites publicados junto a las cifras. En preparación." },
           { title: "Se conecta en minutos", text: "Servidor MCP alojado, API REST y exportación a BigQuery. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics" },
           { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación." },
@@ -749,7 +749,7 @@ export const pillar2: Record<L, Page> = {
         h2: "Why does an AI agent need current data?",
         paras: [
           "An agent that queries your analytics every hour decides with whatever it reads at that moment. If the figure is a day old, the agent works on yesterday, which is of little use when a campaign is running or traffic is moving fast.",
-          "The agents are yours: they act, Sealmetrics does not. What we provide is the data they read, with no daily batch in between.",
+          "The agents are yours: they act, Sealmetrics does not. What we provide is the data they read, with no daily batch in between. See how it works without cookies in our [cookieless analytics guide](/cookieless-analytics/).",
         ],
       },
       {
@@ -764,6 +764,13 @@ export const pillar2: Record<L, Page> = {
         },
         after: [
           "The three read the same aggregated, pseudonymised data, hosted in the EU. Steps to connect an assistant are in [connect your agent](/ai-analytics).",
+        ],
+      },
+      {
+        h2: "What happens on peak days?",
+        paras: [
+          "**It holds up on Black Friday.** Real-time data held up through Black Friday and Cyber Monday: reports, the API and the MCP server kept reading hits as they were processed while traffic peaked.",
+          "We publish no figure for it on this page: a number appears here only once it has been verified.",
         ],
       },
       {
@@ -853,7 +860,7 @@ export const pillar2: Record<L, Page> = {
         h2: "¿Por qué necesita un agente de IA datos actuales?",
         paras: [
           "Un agente que consulta tu analítica cada hora decide con lo que lee en ese momento. Si la cifra tiene un día, el agente trabaja con lo de ayer, que sirve de poco cuando hay una campaña en marcha o el tráfico se mueve rápido.",
-          "Los agentes son tuyos: actúan ellos, Sealmetrics no. Lo que ponemos es el dato que leen, sin un lote diario por medio.",
+          "Los agentes son tuyos: actúan ellos, Sealmetrics no. Lo que ponemos es el dato que leen, sin un lote diario por medio. Mira cómo funciona sin cookies en nuestra [guía de analítica sin cookies](/es/cookieless-analytics/).",
         ],
       },
       {
@@ -868,6 +875,13 @@ export const pillar2: Record<L, Page> = {
         },
         after: [
           "Las tres leen los mismos datos agregados y seudonimizados, alojados en la UE. Los pasos para conectar un asistente están en [conecta tu agente](/es/ai-analytics).",
+        ],
+      },
+      {
+        h2: "¿Qué pasa en los días de pico?",
+        paras: [
+          "**Aguanta el Black Friday.** Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday: los informes, la API y el servidor MCP siguieron leyendo los hits según se procesaban mientras el tráfico se disparaba.",
+          "En esta página no publicamos ninguna cifra: un número solo aparecerá aquí cuando esté verificado.",
         ],
       },
       {
