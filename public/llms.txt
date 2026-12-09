@@ -338,7 +338,7 @@ Seal AI is the managed model behind LENS, Sealmetrics' natural-language analytic
 - /glossary/utm-parameters — UTM Parameters: the five query-string tags behind campaign attribution, and why they work without cookies
 - /glossary/return-on-ad-spend — ROAS: attributed revenue over ad spend; full spend divided by partial revenue understates the ratio and misdirects budget
 - /glossary/customer-lifetime-value — Customer Lifetime Value: computed from order data, not web analytics — the browser has no identity that survives years
-- /glossary/funnel — Conversion Funnel: step-by-step drop-off measurement, trustworthy only when every step is counted without consent gaps, as aggregate step counts
+- /glossary/funnel — Conversion Funnel: step-by-step drop-off measurement, trustworthy only when every step is measured the same way (where audience measurement needs no consent, visits that reject the banner count too), as aggregate step counts
 - /glossary/cohort — Cohort Analysis: groups compared over time; per-user behavioural cohorts need persistent identifiers Sealmetrics deliberately doesn't have
 
 ## Enterprise positioning
