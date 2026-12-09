@@ -46,7 +46,7 @@ If your goal is *"keep our office traffic out of the reports"*, this is the righ
 When a visit arrives from an excluded IP:
 
 - The pixel returns a **204 No Content** and rejects the hit before it is processed: no page view, conversion, session or location is recorded, and the hit counts in no report.
-- Like every rejected hit (unauthorized domain, invalid token, bot), it leaves one line in the internal per-hit log with the rejection reason (`blocklist_ip`), the page's origin, the user agent and the daily-rotating session pseudonym — **not the IP**. That log is used for diagnostics and purged after 1 day.
+- Like every rejected hit (unauthorized domain, invalid token, bot), it leaves one line in the internal per-hit log with the rejection reason (`blocklist_ip`), the page's origin, the user agent and the session pseudonym re-keyed daily — **not the IP**. That log is used for diagnostics and purged after 1 day.
 - The visitor's browser is unaffected: they still see your website normally, ads still fire, your other analytics tools (if any) still capture them.
 
 Because the discard is total, **you can't "un-exclude" past traffic**. Removing an IP from the list doesn't recover historical hits — it only affects future traffic.

@@ -1,5 +1,5 @@
 ---
-title: "How Sealmetrics Blocks Bot Traffic (And Stays Consentless)"
+title: "How Sealmetrics Blocks Bot Traffic (And Stays Cookieless)"
 description: "How Sealmetrics filters bots with layered, privacy-safe defenses, and why ephemeral, in-memory IP use fits a platform designed to comply with GDPR and ePrivacy."
 category: "Legal"
 subcategory: "Compliance Overview"
@@ -25,7 +25,7 @@ Transient use of an IP is still "processing" under GDPR — we don't pretend oth
 
 The visitor analytics data rests on the same basis. It holds no IP, no persistent identifier and nothing that identifies anyone; its only per-visitor value is a session identifier that is pseudonymised data while the daily salt exists, processed under legitimate interest (Art. 6(1)(f)) and unrecoverable once the salt rotates. Reports are always aggregated.
 
-What makes Sealmetrics consentless is not a claim that IPs never exist in our infrastructure — it's that they are **never stored with analytics data, never used for tracking, and never used for analytics**.
+What keeps visitor IPs out of the analytics data is not a claim that IPs never exist in our infrastructure — it's that they are **never stored with analytics data, never used for tracking, and never used for analytics**.
 
 ---
 
@@ -59,9 +59,9 @@ Automated clients frequently send request headers that are inconsistent with the
 
 ## Why this approach is privacy-compliant
 
-- **User agents** are used in flight as device-category signals — the raw string is never written to storage; only the derived browser/OS/device categories persist, in aggregates, for up to 24 months — never linked to any personal or persistent identifier (the only identifier is a session pseudonym that rotates daily), and never used to reconstruct anyone's history.
+- **User agents** are used in flight as device-category signals — the raw string is never written to storage; only the derived browser/OS/device categories persist, in aggregates, for up to 24 months — never linked to any personal or persistent identifier (the only identifier is a session pseudonym that is re-keyed daily), and never used to reconstruct anyone's history.
 - **IPs** are processed transiently on the server for security only, under legitimate interest (Recital 49), and never stored with analytics data.
-- **No persistent or cross-site identifiers** are created or used at any layer — the session identifier is ephemeral, scoped to one site and rotates daily.
+- **No persistent or cross-site identifiers** are created or used at any layer — the session identifier is ephemeral, scoped to one site and re-keyed daily.
 - **No profiling of individuals** — classification targets bot vs. human traffic, at session level, based on software signals.
 
 This is why, on our assessment, bot filtering adds **no consent requirement of its own** and **stores no IP addresses**.
