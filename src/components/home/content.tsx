@@ -31,8 +31,8 @@ export function homeCopy(l: Locale) {
     return {
       hero: {
         announce: "Nuevo · Conecta Sealmetrics a Claude o ChatGPT",
-        h1: "Analítica web sin cookies ",
-        h1Glow: "que atribuye ingresos.",
+        h1: "Analítica verificada ",
+        h1Glow: "para agentes de IA.",
         sub: "Sealmetrics es una plataforma de analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA.",
         proof: (
           <>
@@ -259,8 +259,8 @@ export function homeCopy(l: Locale) {
   return {
     hero: {
       announce: "New · Connect Sealmetrics to Claude or ChatGPT",
-      h1: "Cookieless web analytics ",
-      h1Glow: "that attributes revenue.",
+      h1: "Verified analytics ",
+      h1Glow: "for AI agents.",
       sub: "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants.",
       proof: (
         <>
