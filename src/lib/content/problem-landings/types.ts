@@ -108,5 +108,6 @@ export type ProblemLandingContent = {
     body: string;
     primary: { label: string; href: string };
     secondary: { label: string; href: string };
+    register?: { label: string; href: string };
   };
 };
