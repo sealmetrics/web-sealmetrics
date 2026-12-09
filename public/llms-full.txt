@@ -123,7 +123,7 @@ It is designed to comply with the GDPR, and this is our self-assessment rather t
 Visitor analytics data is hosted and processed only in the EU. The only non-EU subprocessor is Resend (US), which sends service emails to account users under SCCs and the DPF (see /dpa).
 
 **What happens if I exceed my event limit?**
-Tracking is never blocked. At 80% you get an email alert, at 100% a dashboard notification, at 120% we contact you to discuss upgrading. Hits are not dropped for exceeding the plan.
+On a paid plan, collection does not stop, throttle or start sampling when you exceed the limit. You get an email at 80%, an email and a dashboard alert at 100%, and an email at 120%; a single month at 120% does not trigger an upgrade. On Growth, two consecutive months over the limit (not counting the one free overage month per calendar year) move the plan to Scale, and you are notified before it happens. On the free start, measurement pauses when the 1M events are used, and nothing is charged automatically.
 
 **Is there a Data Processing Agreement?**
 Yes. A DPA is available for all clients, documenting data processing practices, security measures, and sub-processor list.
