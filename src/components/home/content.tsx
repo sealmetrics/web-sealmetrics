@@ -70,7 +70,7 @@ export function homeCopy(l: Locale) {
         sub: (
           <>
             Cada plataforma informa de los ingresos que atribuye a cada campaña. Sealmetrics{" "}
-            <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos que registra tu tienda</A>. Compara las dos cifras,
+            <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos de cada campaña tal como se miden en tu tienda</A>. Compara las dos cifras,
             campaña a campaña, a último clic.
           </>
         ),
@@ -290,8 +290,7 @@ export function homeCopy(l: Locale) {
       sub: (
         <>
           Your platforms report the revenue they credit to each campaign. Sealmetrics{" "}
-          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue of each campaign</A>, as Sealmetrics measures it
-          on your store. Compare the two figures,
+          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue of each campaign as measured on your store</A>. Compare the two figures,
           campaign by campaign, last-click.
         </>
       ),
