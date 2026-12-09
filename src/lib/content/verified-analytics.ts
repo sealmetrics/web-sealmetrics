@@ -1018,7 +1018,7 @@ export const pillar3: Record<L, Page> = {
         h2: "When is Sealmetrics not the right tool?",
         paras: ["Choose something else if you need any of these:"],
         list: [
-          "To rebuild the journey of a single user: Sealmetrics reports aggregated, pseudonymised data and keeps no persistent user identifier.",
+          "To rebuild the journey of a single user: Sealmetrics reports aggregated, pseudonymised data and does not rebuild the journey of an individual user across visits.",
           "A generic semantic layer over your own data warehouse: the definitions here describe Sealmetrics data only.",
           "A replacement for a BI tool: Sealmetrics reports web analytics, it does not model your whole business.",
         ],
@@ -1120,7 +1120,7 @@ export const pillar3: Record<L, Page> = {
         h2: "¿Cuándo no somos la herramienta adecuada?",
         paras: ["Elige otra si necesitas alguna de estas cosas:"],
         list: [
-          "Reconstruir el recorrido de un usuario concreto: Sealmetrics informa de datos agregados y seudonimizados y no guarda un identificador de usuario persistente.",
+          "Reconstruir el recorrido de un usuario concreto: Sealmetrics informa de datos agregados y seudonimizados y no reconstruye el recorrido de un usuario concreto entre visitas.",
           "Una capa semántica genérica sobre tu propio almacén de datos: las definiciones de aquí describen solo los datos de Sealmetrics.",
           "Sustituir una herramienta de BI: Sealmetrics informa de analítica web, no modela todo tu negocio.",
         ],
