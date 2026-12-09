@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 const ES_TRANSLATIONS: Record<string, { title: string; description: string; category: string; readTime: string }> = {
   "from-cookieless-to-verified-analytics": {
     title: "De cookieless a analítica verificada para agentes de IA",
-    description: "Los equipos consultan su analítica con agentes de IA y necesitan cifras que puedan comprobar con sus ventas. Por qué Sealmetrics cambia de categoría y qué sigue igual.",
+    description: "Los equipos consultan su analítica con agentes de IA y necesitan cifras que puedan comprobar con sus ventas. Por qué Sealmetrics cambia de enfoque y qué sigue igual.",
     category: "Producto",
     readTime: "6 min",
   },

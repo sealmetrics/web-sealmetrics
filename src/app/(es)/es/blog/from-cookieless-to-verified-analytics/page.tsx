@@ -17,9 +17,9 @@ const SLUG = "from-cookieless-to-verified-analytics";
 const URL = `/es/blog/${SLUG}`;
 const HEADLINE = "Por qué Sealmetrics pasó de la analítica sin cookies a la analítica verificada para agentes de IA";
 const DESCRIPTION =
-  "Los equipos consultan su analítica con agentes de IA y necesitan cifras que puedan comprobar con sus ventas. Por qué Sealmetrics cambia de categoría y qué sigue igual.";
+  "Los equipos consultan su analítica con agentes de IA y necesitan cifras que puedan comprobar con sus ventas. Por qué Sealmetrics cambia de enfoque y qué sigue igual.";
 const SOCIAL =
-  "Medido, no modelado: por qué la categoría pasa de analítica sin cookies a analítica verificada para agentes de IA, y por qué la privacidad es ahora la base del producto.";
+  "Medido, no modelado: por qué el enfoque pasa de analítica sin cookies a analítica verificada para agentes de IA, y por qué la privacidad es ahora la base del producto.";
 
 export const metadata: Metadata = {
   title: "De cookieless a analítica verificada para agentes de IA",
@@ -53,9 +53,9 @@ const FAQ = [
       "Es una analítica cuyas cifras puedes comparar con lo que registra tu propio negocio, como los pedidos del backend de tu tienda o las reservas de tu sistema hotelero. En Sealmetrics, verificada significa comparable con tus propios registros. No es una certificación ni una comprobación de un tercero.",
   },
   {
-    question: "¿Por qué Sealmetrics dejó de llamarse «cookieless analytics»?",
+    question: "¿Por qué Sealmetrics pone ahora en primer plano la analítica verificada para agentes de IA?",
     answer:
-      "Cookieless describe cómo se recogen los datos, no lo que obtienes con ellos. Sealmetrics sigue midiendo sin cookies y sin guardar nada en el dispositivo. Pero la pregunta de los equipos ahora es si pueden fiarse de la cifra que un agente de IA lee en su analítica, así que la categoría pasa a hablar de datos verificados para agentes de IA.",
+      "Cookieless describe cómo se recogen los datos, no lo que obtienes con ellos. Sealmetrics sigue midiendo sin cookies y sin guardar nada en el dispositivo. Pero la pregunta de los equipos ahora es si pueden fiarse de la cifra que un agente de IA lee en su analítica, así que Sealmetrics pone en primer plano los datos verificados para agentes de IA, y «sin cookies» sigue describiendo cómo recoge los datos.",
   },
   {
     question: "¿Sealmetrics sigue siendo privacy-first?",
@@ -116,7 +116,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
             <Link href="/es" className={link}>Sealmetrics, analítica verificada para agentes de IA</Link>, cambió su
-            categoría en diciembre de 2026. Los equipos consultan ahora su analítica con asistentes de
+            enfoque en diciembre de 2026. Los equipos consultan ahora su analítica con asistentes de
             IA y necesitan cifras medidas que puedan comprobar con sus propias ventas. La privacidad no desaparece: pasa
             a ser la base del producto, no el argumento para comprarlo.
           </p>
@@ -127,7 +127,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               <li>«Sin cookies» dice cómo se recogen los datos. No dice si puedes fiarte de la cifra.</li>
               <li>Un agente de IA es tan bueno como los datos que lee, así que esos datos deben ser medidos, no modelados.</li>
               <li>Verificada significa que puedes comparar las cifras con tus propios registros. No es una certificación.</li>
-              <li>Sealmetrics sigue siendo privacy-first: sin cookies, sin nada guardado en el dispositivo y con los datos alojados y procesados en la UE.</li>
+              <li>Sealmetrics sigue siendo privacy-first: sin cookies, sin nada guardado en el dispositivo y con los datos de analítica alojados y procesados en la UE.</li>
             </ul>
           </div>
 
@@ -169,7 +169,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             <p>
               <strong>Un caso, con sus límites.</strong> En Incapto, una tienda Shopify, Sealmetrics y GA4 midieron en
               paralelo durante 48 días (del 14 de junio al 31 de julio de 2026). Sealmetrics registró el 96,53 % de los
-              ingresos y el 95,71 % de los pedidos de Shopify, y en esos mismos 48 días GA4 no registró el 29 % de las
+              ingresos y el 95,71 % de los pedidos del canal Online Store de Shopify, y en esos mismos 48 días GA4 no registró el 29 % de las
               visitas que midió Sealmetrics. Es una tienda y un periodo, no una media del mercado. Las cifras completas
               están en el <Link href="/es/case-studies/incapto" className={link}>caso de Incapto</Link>.
             </p>
@@ -189,9 +189,9 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             </p>
             <p>
               <strong>Qué cambió y por qué.</strong> El cambio es de enfoque, no de funciones: la API y el MCP ya
-              existían, y lo nuevo es que ponemos a los agentes en el centro. Nuestros clientes más sofisticados hacen un
-              uso intensivo de la API y del MCP, no solo para su propio uso, sino también para crear automatizaciones
-              con sus agentes de marketing. Los agentes necesitan datos en los que confiar. Un agente que toma
+              existían, y lo nuevo es que ponemos a los agentes en el centro. Algunos de nuestros clientes usan mucho la API
+              y el MCP, no solo para su propio uso, sino también para crear automatizaciones con sus agentes de
+              marketing. Los agentes necesitan datos en los que confiar. Un agente que toma
               decisiones cada hora con datos incorrectos se desvía mucho al final de la semana (es un ejemplo, no una
               cifra medida). Queremos ser punta de lanza en la analítica verificada para agentes de IA.
             </p>
@@ -207,7 +207,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               pone cookies ni guarda nada en el dispositivo. Donde la medición de audiencia no exige consentimiento, se
               cuentan también las visitas que rechazan el banner; que eso se aplique a ti depende de tu autoridad y de lo
               que midas, y la página sobre{" "}
-              <Link href="/es/gdpr-analytics" className={link}>cómo abordamos el RGPD</Link> lo explica. Los datos son
+              <Link href="/es/gdpr-analytics" className={link}>cómo abordamos el RGPD</Link> lo explica. Los datos de analítica son
               seudonimizados, no anónimos, y se alojan y procesan en la UE. Sealmetrics está diseñado pensando en el
               RGPD. Es una autoevaluación, no una certificación, y esto no es asesoramiento jurídico.
             </p>
@@ -224,6 +224,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
                 Los mismos <Link href="/es/pricing" className={link}>precios</Link> y el mismo plan Agentic gratis: 1
                 millón de eventos humanos en total, sin tarjeta.
               </li>
+              <li>Sealmetrics sigue siendo analítica web sin cookies para eCommerce y hoteles.</li>
               <li>El público sigue siendo eCommerce y hoteles.</li>
             </ul>
           </div>

@@ -39,9 +39,9 @@ const SLUG = "from-cookieless-to-verified-analytics";
 const URL = `/blog/${SLUG}`;
 const HEADLINE = "Why Sealmetrics went from cookieless analytics to verified analytics for AI agents";
 const DESCRIPTION =
-  "Teams now query their analytics through AI agents and need figures they can check against their sales. Why Sealmetrics changed its category, and what stays.";
+  "Teams now query their analytics through AI agents and need figures they can check against their sales. Why Sealmetrics changed its focus, and what stays.";
 const SOCIAL =
-  "Measured, not modelled: why the category moves from cookieless analytics to verified analytics for AI agents, and why privacy is now the base of the product.";
+  "Measured, not modelled: why the focus moves from cookieless analytics to verified analytics for AI agents, and why privacy is now the base of the product.";
 
 export const metadata: Metadata = {
   title: "From Cookieless to Verified Analytics for AI Agents",
@@ -75,9 +75,9 @@ const FAQ = [
       "Analytics whose figures you can compare with what your own business records, such as the orders in your store backend or the bookings in your hotel system. At Sealmetrics, verified means comparable with your own records. It is not a certification and not a check by a third party.",
   },
   {
-    question: "Why did Sealmetrics stop calling itself cookieless analytics?",
+    question: "Why does Sealmetrics now lead with verified analytics for AI agents?",
     answer:
-      "Cookieless describes how data is collected, not what you get from it. Sealmetrics still measures without cookies and without storing anything on the device. But the question teams now ask is whether they can trust the figure an AI agent reads from their analytics, so the category now leads with verified data for AI agents.",
+      "Cookieless describes how data is collected, not what you get from it. Sealmetrics still measures without cookies and without storing anything on the device. But the question teams now ask is whether they can trust the figure an AI agent reads from their analytics, so Sealmetrics now leads with verified data for AI agents, and cookieless still describes how it collects data.",
   },
   {
     question: "Is Sealmetrics still privacy-first?",
@@ -137,7 +137,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
           </header>
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
-            <Link href="/" className={link}>Sealmetrics, verified analytics for AI agents</Link>, changed its category
+            <Link href="/" className={link}>Sealmetrics, verified analytics for AI agents</Link>, changed its focus
             in December 2026. Teams now query their analytics with AI assistants, and they need
             figures that are measured and can be checked against their own sales. Privacy does not go away: it becomes
             the base of the product, not the argument for buying it.
@@ -149,7 +149,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               <li>Cookieless says how data is collected. It does not say whether you can trust the figure.</li>
               <li>An AI agent is only as good as the data it reads, so the data has to be measured, not modelled.</li>
               <li>Verified means you can compare the figures with your own records. It is not a certification.</li>
-              <li>Sealmetrics is still privacy-first: no cookies, nothing stored on the device, data hosted and processed in the EU.</li>
+              <li>Sealmetrics is still privacy-first: no cookies, nothing stored on the device, analytics data hosted and processed in the EU.</li>
             </ul>
           </div>
 
@@ -188,8 +188,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             </p>
             <p>
               <strong>One case, with its limits.</strong> At Incapto, a Shopify store, Sealmetrics and GA4 ran side by
-              side for 48 days (14 June to 31 July 2026). Sealmetrics recorded 96.53% of Shopify revenue and 95.71% of
-              orders, and over the same 48 days GA4 did not record 29% of the visits Sealmetrics measured. This is one
+              side for 48 days (14 June to 31 July 2026). Sealmetrics recorded 96.53% of the revenue and 95.71% of the orders in Shopify&apos;s Online Store channel, and over the same 48 days GA4 did not record 29% of the visits Sealmetrics measured. This is one
               store and one period, not a market average. The full figures are in the{" "}
               <Link href="/case-studies/incapto" className={link}>Incapto case</Link>.
             </p>
@@ -209,9 +208,9 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             </p>
             <p>
               <strong>What changed, and why.</strong> The change is one of focus, not of features: the API and the MCP
-              server already existed, and what is new is that we put agents at the centre. Our most sophisticated
-              customers make heavy use of the API and MCP, not only for their own use but also to build automations
-              with their marketing agents. Agents need data they can trust. An agent that makes decisions every hour
+              server already existed, and what is new is that we put agents at the centre. Some of our customers
+              use the API and the MCP server heavily, not only for their own use but also to build automations with
+              their marketing agents. Agents need data they can trust. An agent that makes decisions every hour
               on wrong data drifts a long way by the end of the week (an illustration, not a measured figure). We want
               to lead in verified analytics for AI agents.
             </p>
@@ -227,7 +226,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               Sealmetrics sets no cookies and stores nothing on the device. Where audience measurement does not require
               consent, visits that reject the banner are counted too; whether that applies to you depends on your
               authority and on what you measure, and the page on{" "}
-              <Link href="/gdpr-analytics" className={link}>how we approach the GDPR</Link> explains it. The data is
+              <Link href="/gdpr-analytics" className={link}>how we approach the GDPR</Link> explains it. Analytics data is
               pseudonymised, not anonymous, and it is hosted and processed in the EU. Sealmetrics is designed with GDPR
               in mind. That is a self-assessment, not a certification, and this is not legal advice.
             </p>
@@ -244,6 +243,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
                 Same <Link href="/pricing" className={link}>pricing</Link> and the same free Agentic plan: 1 million
                 human events in total, with no card.
               </li>
+              <li>Sealmetrics is still cookieless web analytics for eCommerce and hotels.</li>
               <li>The audience is still eCommerce and hotels.</li>
             </ul>
           </div>

@@ -54,7 +54,7 @@ export const blogPosts: BlogPost[] = [
     slug: "from-cookieless-to-verified-analytics",
     title: "Why Sealmetrics went from cookieless analytics to verified analytics for AI agents",
     description:
-      "Teams now query their analytics through AI agents and need figures they can check against their sales. Why Sealmetrics changed its category, and what stays.",
+      "Teams now query their analytics through AI agents and need figures they can check against their sales. Why Sealmetrics changed its focus, and what stays.",
     date: "2026-12-09",
     category: "Product",
     readTime: "6 min",
