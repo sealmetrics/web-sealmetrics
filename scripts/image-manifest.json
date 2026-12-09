@@ -1221,6 +1221,16 @@
       "sourceHash": "22b0c5ff44f131d7e9578f9f8eb1406a8af79623a87b18d6fe3b1a98ca521c16",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/es/blog/from-cookieless-to-verified-analytics.avif": {
+      "source": "public/og/es/blog/from-cookieless-to-verified-analytics.png",
+      "sourceHash": "138d0d720c729e28d50c27eda5894c143304910f8efe464ce6d4145cdb9e7e28",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/from-cookieless-to-verified-analytics.webp": {
+      "source": "public/og/es/blog/from-cookieless-to-verified-analytics.png",
+      "sourceHash": "138d0d720c729e28d50c27eda5894c143304910f8efe464ce6d4145cdb9e7e28",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/es/blog/ga4-alternatives-enterprise.avif": {
       "source": "public/og/es/blog/ga4-alternatives-enterprise.png",
       "sourceHash": "a80775d3688968298ca44eea689985f49ed74b3e4a5a51167c0a0be29049946e",
