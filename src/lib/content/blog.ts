@@ -57,7 +57,7 @@ export const blogPosts: BlogPost[] = [
       "Teams now query their analytics through AI agents and need figures they can check against their sales. Why Sealmetrics changed its focus, and what stays.",
     date: "2026-12-09",
     category: "Product",
-    readTime: "6 min",
+    readTime: "7 min",
     author: AUTHORS.sealmetrics,
     related: ["consent-mode-measured-vs-modelled", "last-click-vs-modelled-attribution", "best-enterprise-analytics-platforms"],
   },
