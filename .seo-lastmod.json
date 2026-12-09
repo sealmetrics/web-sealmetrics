@@ -156,8 +156,8 @@
     "date": "2026-12-08"
   },
   "/vs-ga4/": {
-    "hash": "d1488bfac8ef2329",
-    "date": "2026-12-08"
+    "hash": "e21991b7d4b23502",
+    "date": "2026-12-09"
   },
   "/modern-analytics/": {
     "hash": "5f3f29fc284cc0ee",
@@ -188,7 +188,7 @@
     "date": "2026-08-13"
   },
   "/cookieless-analytics/": {
-    "hash": "cb593969f7b300ea",
+    "hash": "aa5e600c0503cf20",
     "date": "2026-12-09"
   },
   "/open/what-we-wont-do/": {
@@ -328,8 +328,8 @@
     "date": "2026-12-08"
   },
   "/es/vs-ga4/": {
-    "hash": "f1005d3a47c730a0",
-    "date": "2026-12-08"
+    "hash": "967205d92aac1900",
+    "date": "2026-12-09"
   },
   "/es/modern-analytics/": {
     "hash": "7d622e474693b6bb",
@@ -348,7 +348,7 @@
     "date": "2026-08-13"
   },
   "/es/cookieless-analytics/": {
-    "hash": "f5394af38cef4ac8",
+    "hash": "173fe46a58d09120",
     "date": "2026-12-09"
   },
   "/es/alternatives/google-analytics/": {
@@ -1548,8 +1548,8 @@
     "date": "2026-12-08"
   },
   "/docs/api/for-agents/": {
-    "hash": "9bff3669a0280154",
-    "date": "2026-12-08"
+    "hash": "79632f1a771d518b",
+    "date": "2026-12-09"
   },
   "/docs/api/": {
     "hash": "c1ace44f82c2cc37",
@@ -1572,8 +1572,8 @@
     "date": "2026-12-08"
   },
   "/docs/api/oauth/": {
-    "hash": "f62845adc8853a21",
-    "date": "2026-12-08"
+    "hash": "9c261a126f203ed3",
+    "date": "2026-12-09"
   },
   "/docs/api/organizations/": {
     "hash": "203b21f6bd60ee76",
@@ -1592,8 +1592,8 @@
     "date": "2026-12-08"
   },
   "/docs/api/rate-limits/": {
-    "hash": "8b5bb7a1c4412e65",
-    "date": "2026-12-08"
+    "hash": "fb766488c336b9b8",
+    "date": "2026-12-09"
   },
   "/docs/api/referrer-mappings/": {
     "hash": "199ecdac64226b65",
@@ -1836,8 +1836,8 @@
     "date": "2026-12-08"
   },
   "/docs/faq/ga4-vs-sealmetrics/": {
-    "hash": "f6cb782dca735677",
-    "date": "2026-12-08"
+    "hash": "bbfb6fdf27f72786",
+    "date": "2026-12-09"
   },
   "/docs/faq/glossary/": {
     "hash": "c2bb2de1765ec99c",
@@ -2120,8 +2120,8 @@
     "date": "2026-12-08"
   },
   "/docs/intro/": {
-    "hash": "57afe9e7410eda1b",
-    "date": "2026-12-08"
+    "hash": "159371c089e0223f",
+    "date": "2026-12-09"
   },
   "/docs/lens/ai-assistant/best-practices/": {
     "hash": "44359500b2b8693e",
@@ -2320,8 +2320,8 @@
     "date": "2026-12-08"
   },
   "/docs/reports/date-range/": {
-    "hash": "558fa110ac0e4a79",
-    "date": "2026-12-08"
+    "hash": "7f2ab2a77cd68614",
+    "date": "2026-12-09"
   },
   "/docs/reports/definitions/": {
     "hash": "a86841dad99c1eed",
