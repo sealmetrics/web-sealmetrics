@@ -151,7 +151,7 @@ export const verifiedAnalytics: Record<L, Page> = {
           head: ["Criterion", "How the agent checks it", "Limit"],
           rows: [
             ["1. Measured, not modeled", "Asks for orders and revenue for a closed period and compares them with the store export.", "Measured is not complete: some visits are not recorded (see the Incapto figures below)."],
-            ["2. Fresh data (real time)", "Queries the current day and compares it with the orders the store shows at that moment.", "We do not publish a latency figure."],
+            ["2. Fresh data (real time)", "Queries the current day and compares it with the orders the store shows at that moment.", "New hits normally appear in reports within 2 minutes; this is a typical figure, not a guaranteed latency. Reports are aggregated: there is no live view of individual visitors."],
             ["3. Published definitions and limits", "Reads the documentation and this page before using a figure.", "Attribution is last-click by session; there is no user-level data."],
             ["4. Direct connection for agents", "Connects through the hosted MCP server, the REST API or the BigQuery export.", "The hosted server is read-only. BigQuery storage and queries are paid to Google."],
             ["5. Read-only access, one site per query", "Reads with a read-only key or token and asks one site per call on the hosted server.", "Writing exists only in channel rules, with an API key."],
@@ -252,7 +252,7 @@ export const verifiedAnalytics: Record<L, Page> = {
           head: ["Criterio", "Cómo lo comprueba el agente", "Límite"],
           rows: [
             ["1. Medido, no modelado", "Pide pedidos e ingresos de un periodo cerrado y los compara con la exportación de la tienda.", "Medido no es completo: algunas visitas no se registran (mira las cifras de Incapto más abajo)."],
-            ["2. Datos frescos (tiempo real)", "Consulta el día en curso y lo compara con los pedidos que muestra la tienda en ese momento.", "No publicamos una cifra de latencia."],
+            ["2. Datos frescos (tiempo real)", "Consulta el día en curso y lo compara con los pedidos que muestra la tienda en ese momento.", "Los hits nuevos aparecen normalmente en los informes en menos de 2 minutos; es una cifra habitual, no una latencia garantizada. Los informes son agregados: no hay vista en vivo de visitantes individuales."],
             ["3. Definiciones y límites publicados", "Lee la documentación y esta página antes de usar una cifra.", "La atribución es last-click por sesión; no hay datos a nivel de usuario."],
             ["4. Conexión directa para agentes", "Se conecta por el servidor MCP alojado, la API REST o la exportación a BigQuery.", "El servidor alojado es de solo lectura. El almacenamiento y las consultas de BigQuery se pagan a Google."],
             ["5. Acceso de solo lectura, un sitio por consulta", "Lee con una clave o un token de solo lectura y consulta un sitio por llamada en el servidor alojado.", "Solo se puede escribir en las reglas de canal, con una API key."],
@@ -355,7 +355,7 @@ export const hub: Record<L, Page> = {
         paras: ["Each pillar is a criterion from the definition. The ones already published are linked; the others will be linked as they come out."],
         cards: [
           { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data" },
-          { title: "Real-time data", text: "Data the agent can read as it happens. In preparation." },
+          { title: "Real-time data", text: "Aggregated data the agent can read minutes after each hit. In preparation." },
           { title: "Data that explains itself", text: "Definitions and limits published next to the figures. In preparation." },
           { title: "Connects in minutes", text: "Hosted MCP server, REST API and BigQuery export. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics" },
           { title: "Safe access", text: "Read-only access and one site per query. In preparation." },
@@ -445,7 +445,7 @@ export const hub: Record<L, Page> = {
     readTime: "5 min de lectura",
     sections: [
       {
-        h2: "Un humano duda de un dato raro. Un agente lo ejecuta.",
+        h2: "Un humano duda de un dato raro. Un agente actúa con él.",
         paras: [
           "Una persona que ve una cifra extraña se detiene y pregunta. Un agente que consulta tu analítica cada hora sigue trabajando con lo que lee. Si esa cifra está modelada, el agente repite la estimación hora tras hora (una ilustración, no una cifra medida). Los agentes son tuyos: actúan ellos, Sealmetrics no.",
           "Tus agentes serán tan buenos como los datos con los que los alimentes. Por eso describimos los datos en términos que un agente y una persona pueden comprobar: [analítica verificada](/es/analitica-verificada). Por qué cambió el foco: [de analítica sin cookies a analítica verificada](/es/blog/from-cookieless-to-verified-analytics).",
@@ -456,7 +456,7 @@ export const hub: Record<L, Page> = {
         paras: ["Cada pilar es un criterio de la definición. Los ya publicados llevan enlace; los demás se enlazarán a medida que salgan."],
         cards: [
           { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos" },
-          { title: "Datos en tiempo real", text: "Datos que el agente puede leer según ocurren. En preparación." },
+          { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer minutos después de cada hit. En preparación." },
           { title: "Un dato que se explica solo", text: "Definiciones y límites publicados junto a las cifras. En preparación." },
           { title: "Se conecta en minutos", text: "Servidor MCP alojado, API REST y exportación a BigQuery. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics" },
           { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación." },
@@ -782,7 +782,7 @@ export const glossary = {
         },
         {
           h2: "Why it matters for verified analytics",
-          paras: ["An agent that reads through MCP reads the same figures you can check in your store backend. See [verified analytics](/verified-analytics) for the criteria."],
+          paras: ["An agent that reads through MCP reads figures you can compare with your store backend. See [verified analytics](/verified-analytics) for the criteria."],
         },
       ] as Section[],
       learn: { prefix: "Connect an agent:", label: "Connect your agent to Sealmetrics", href: "/ai-analytics" },
@@ -802,7 +802,7 @@ export const glossary = {
         },
         {
           h2: "Por qué importa para la analítica verificada",
-          paras: ["Un agente que lee por MCP lee las mismas cifras que puedes comprobar en el backend de tu tienda. Mira [analítica verificada](/es/analitica-verificada) para los criterios."],
+          paras: ["Un agente que lee por MCP lee cifras que puedes cotejar con el backend de tu tienda. Mira [analítica verificada](/es/analitica-verificada) para los criterios."],
         },
       ] as Section[],
       learn: { prefix: "Conectar un agente:", label: "Conecta tu agente a Sealmetrics", href: "/es/ai-analytics" },
