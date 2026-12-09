@@ -133,64 +133,68 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               Product
             </span>
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">{HEADLINE}</h1>
-            <PostByline {...dates} readTime="6 min read" authorName="Sealmetrics" authorUrl="/about" />
+            <PostByline {...dates} readTime="7 min read" authorName="Sealmetrics" authorUrl="/about" />
           </header>
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
             <Link href="/" className={link}>Sealmetrics, verified analytics for AI agents</Link>, changed its focus
-            in December 2026. Teams now query their analytics with AI assistants, and they need
-            figures that are measured and can be checked against their own sales. Privacy does not go away: it becomes
-            the base of the product, not the argument for buying it.
+            in December 2026. We are betting that the next reader of your analytics is an agent that decides on it
+            every hour, and that an agent is only as good as the data it trusts. So we build for that: measured, not
+            modelled, and checkable against your own sales. Privacy does not go away. It becomes the core of the product.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
-              <li>Cookieless says how data is collected. It does not say whether you can trust the figure.</li>
-              <li>An AI agent is only as good as the data it reads, so the data has to be measured, not modelled.</li>
+              <li>Our bet: the next reader of your analytics is an agent that decides on it, hour after hour.</li>
+              <li>An agent that acts on wrong data drifts further with every decision. It needs data it can trust: measured, not modelled.</li>
               <li>Verified means you can compare the figures with your own records. It is not a certification.</li>
               <li>Sealmetrics is still privacy-first: no cookies, nothing stored on the device, analytics data hosted and processed in the EU.</li>
+              <li>You can test it today: connect your assistant for free and check its answer against your own orders.</li>
             </ul>
           </div>
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <h2 className={h2}>The problem with &ldquo;cookieless&rdquo; as a label</h2>
-            <p>
-              We described Sealmetrics as <Link href="/cookieless-analytics" className={link}>cookieless analytics</Link>.
-              It is accurate: Sealmetrics sets no cookies and stores nothing on the visitor&apos;s device. But it
-              describes how the data is collected, not what you get from it.
-            </p>
-            <p>
-              Tools that call themselves cookieless can still behave very differently when a visitor declines tracking.
-              Some stop counting that visitor. Some estimate them. The label does not tell you which, and a team
-              comparing two dashboards cannot tell either. What a team really needs to know is whether it can trust the
-              figure.
-            </p>
-
-            <h2 className={h2}>Teams now ask their analytics through AI agents</h2>
+            <h2 className={h2}>The next reader of your analytics is an agent</h2>
             <p>
               A team no longer has to open a dashboard to find an answer. It can ask an AI assistant which campaign
-              brought the most revenue last week, where the funnel loses people, or what changed since Monday. Sealmetrics offers a hosted, <Link href="/docs/integrations/mcp-server" className={link}>read-only MCP server</Link>{" "}
-              that works with Claude, ChatGPT, Cursor, Codex and VS Code, and Sealmetrics is in the Claude connectors
+              brought the most revenue last week, where the funnel loses people, or what changed since Monday. And the
+              step after asking is acting: agents that adjust, report and trigger work on their own. We are betting that
+              this is where analytics is going, and we want Sealmetrics to be the data those agents stand on. It is
+              already within reach: Sealmetrics has a hosted, <Link href="/docs/integrations/mcp-server" className={link}>read-only MCP server</Link>{" "}
+              that works with Claude, ChatGPT, Cursor, Codex and VS Code, and it has been in the Claude connectors
               directory since October 2026. The hosted server cannot write anything.
             </p>
+
+            <h2 className={h2}>An agent that decides every hour multiplies every error</h2>
             <p>
-              An agent gives answers that are only as good as the data it queries. If that data is estimated, the agent
-              will repeat the estimate with the same confidence as a real figure. That is why we say it on our home page:
-              your agents will be only as good as the data you feed them.
+              A person who reads a wrong number once makes one wrong decision. An agent that makes a decision every hour
+              on wrong data drifts a long way by the end of the week (an illustration, not a measured figure). The
+              question stops being how nice the dashboard is and becomes whether the agent can trust what it reads.
+              Your agents will be only as good as the data you feed them.
+            </p>
+
+            <h2 className={h2}>Cookieless was the right answer to the last problem</h2>
+            <p>
+              We described Sealmetrics as <Link href="/cookieless-analytics" className={link}>cookieless analytics</Link>,
+              and it still is: no cookies and nothing stored on the visitor&apos;s device. But the label describes how
+              data is collected, not what you can trust. Tools that call themselves cookieless can behave very
+              differently when a visitor declines tracking: some stop counting that visitor, some estimate them. The
+              label does not tell you which, and an agent cannot tell either.
             </p>
 
             <h2 className={h2}>Verified data vs modelled data</h2>
             <p>
               <strong>What verified means.</strong> The figures can be compared with what your store or hotel backend
               recorded. Verified is not an audit by a third party and it is not a certification. The comparison is
-              yours to run, and we think that is the point: you can check its figures against what your store records.
+              yours to run, and that is the point: you can check its figures against what your store records.
             </p>
             <p>
               <strong>One case, with its limits.</strong> At Incapto, a Shopify store, Sealmetrics and GA4 ran side by
-              side for 48 days (14 June to 31 July 2026). Sealmetrics recorded 96.53% of the revenue and 95.71% of the orders in Shopify&apos;s Online Store channel, and over the same 48 days GA4 did not record 29% of the visits Sealmetrics measured. This is one
-              store and one period, not a market average. The full figures are in the{" "}
-              <Link href="/case-studies/incapto" className={link}>Incapto case</Link>.
+              side for 48 days (14 June to 31 July 2026). Sealmetrics recorded 96.53% of the revenue and 95.71% of the
+              orders in Shopify&apos;s Online Store channel, and over the same 48 days GA4 did not record 29% of the
+              visits Sealmetrics measured. This is one store and one period, not a market average. The full figures are
+              in the <Link href="/case-studies/incapto" className={link}>Incapto case</Link>.
             </p>
             <p>
               <strong>What modelled means.</strong> Take GA4 with Consent Mode. According to Google&apos;s own help
@@ -202,23 +206,20 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               <Link href="/vs-ga4" className={link}>how Sealmetrics compares with GA4</Link> and the{" "}
               <Link href="/alternatives/google-analytics" className={link}>Google Analytics alternatives</Link>.
             </p>
+
+            <h2 className={h2}>What changed, and why</h2>
             <p>
-              <strong>What exists today.</strong> A REST API, a read-only MCP server, BigQuery export in every plan
-              (you pay Google for storage and queries) and 9 reports.
-            </p>
-            <p>
-              <strong>What changed, and why.</strong> The change is one of focus, not of features: the API and the MCP
-              server already existed, and what is new is that we put agents at the centre. Some of our customers
-              use the API and the MCP server heavily, not only for their own use but also to build automations with
-              their marketing agents. Agents need data they can trust. An agent that makes decisions every hour
-              on wrong data drifts a long way by the end of the week (an illustration, not a measured figure). We want
-              to lead in verified analytics for AI agents.
+              The change is one of focus, not of features: the API and the MCP server already existed, and what is new is
+              that we put agents at the centre. Some of our customers use the API and the MCP server heavily, not only
+              for their own use but also to build automations with their marketing agents. Agents need data they can
+              trust. We want to lead in verified analytics for AI agents. Today that means a REST API, a read-only MCP
+              server, BigQuery export in every plan (you pay Google for storage and queries) and 9 reports.
             </p>
 
             <h2 className={h2}>Privacy is no longer our engine. It&apos;s our core.</h2>
             <blockquote className="border-l-2 border-warm-200 pl-5 font-serif italic text-text-secondary">
-              &ldquo;We will never stop being privacy-first. We always will be. But
-              privacy is no longer our engine. It&apos;s our core.&rdquo;
+              &ldquo;We will never stop being privacy-first. We always will be. But privacy is no longer our engine.
+              It&apos;s our core.&rdquo;
               <footer className="mt-2 text-[0.9rem] not-italic text-text-tertiary">Rafa Jiménez, founder</footer>
             </blockquote>
             <p>
@@ -229,6 +230,21 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               <Link href="/gdpr-analytics" className={link}>how we approach the GDPR</Link> explains it. Analytics data is
               pseudonymised, not anonymous, and it is hosted and processed in the EU. Sealmetrics is designed with GDPR
               in mind. That is a self-assessment, not a certification, and this is not legal advice.
+            </p>
+
+            <h2 className={h2}>Test it against your own orders</h2>
+            <p>Do not take our word for it. Run the check yourself, with your own store:</p>
+            <ol className="space-y-2 list-decimal pl-6">
+              <li>
+                <a href="https://my.sealmetrics.com/register" className={link}>Open a free account</a>. The first million
+                human events are free, in total, with no card.
+              </li>
+              <li>Connect Claude, ChatGPT or your own agent through the read-only MCP server.</li>
+              <li>Ask it for last week&apos;s revenue by campaign, then compare the answer with what your store recorded.</li>
+            </ol>
+            <p>
+              If the numbers hold, you have a data base your agents can stand on. If they do not, you will know before
+              an agent has decided anything with them.
             </p>
 
             <h2 className={h2}>What does not change</h2>
@@ -249,7 +265,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
           </div>
 
           <CommercialModule
-            hook="Connect your assistant and check the figures against your own orders. The first million human events are free, in total, with no card."
+            hook="Before an agent decides anything on your data, check the data. Open a free account, connect your assistant and check its answers against your own orders. The first million human events are free, in total, with no card."
             primaryHref="https://my.sealmetrics.com/register"
             primaryLabel="Open my free account"
           />

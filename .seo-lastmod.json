@@ -104,7 +104,7 @@
     "date": "2026-12-08"
   },
   "/blog/": {
-    "hash": "0f0ebdbbdc23746c",
+    "hash": "2dd49e1a70be2e9f",
     "date": "2026-12-09"
   },
   "/growth/": {
@@ -288,7 +288,7 @@
     "date": "2026-12-08"
   },
   "/es/blog/": {
-    "hash": "7401152a0d7e09ce",
+    "hash": "db92b608b16c38ee",
     "date": "2026-12-09"
   },
   "/es/case-studies/": {
@@ -2732,11 +2732,11 @@
     "date": "2026-12-08"
   },
   "/blog/from-cookieless-to-verified-analytics/": {
-    "hash": "e05ed2e0975979c4",
+    "hash": "a87b88a009694a49",
     "date": "2026-12-09"
   },
   "/es/blog/from-cookieless-to-verified-analytics/": {
-    "hash": "39c39c848d447d2c",
+    "hash": "29206e5a5f67d220",
     "date": "2026-12-09"
   }
 }

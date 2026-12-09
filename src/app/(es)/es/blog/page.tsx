@@ -37,7 +37,7 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
     title: "De cookieless a analítica verificada para agentes de IA",
     description: "Los equipos consultan su analítica con agentes de IA y necesitan cifras que puedan comprobar con sus ventas. Por qué Sealmetrics cambia de enfoque y qué sigue igual.",
     category: "Producto",
-    readTime: "6 min",
+    readTime: "7 min",
   },
   "best-web-analytics-tool": {
     title: "La mejor herramienta de analítica web: los 12 requisitos que de verdad deciden",
