@@ -136,6 +136,7 @@ const localizedSlugs: Record<string, string> = {
   "/verified-analytics": "/analitica-verificada",
   "/ai-agents": "/agentes-ia",
   "/ai-agents/measured-data": "/agentes-ia/datos-medidos",
+  "/ai-agents/real-time": "/agentes-ia/datos-en-tiempo-real",
   "/when-is-consent-required": "/cuando-hace-falta-consentimiento",
 };
 const englishForSpanishSlug: Record<string, string> = Object.fromEntries(
