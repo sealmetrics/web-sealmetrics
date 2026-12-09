@@ -207,7 +207,7 @@ Open is our public transparency hub: numbered chapters on how we run the company
 - /open/who-we-build-for — Chapter 2 (Audience): the operator we build for, the personas who push the change internally, and when we are not a fit
 - /open/what-complete-data-means — Chapter 3 (Definition): where the measurement gap comes from and what the measured Incapto case showed, sampling vs complete measurement, modeling vs measuring, and where Sealmetrics sits
 - /open/architecture-and-performance — Chapter 5 (Infrastructure): where the pixel runs, the latency and client footprint it adds, how it scales, and what we don't measure
-- /open/gdpr-by-architecture — Chapter 6 (Compliance): how we meet GDPR, ePrivacy and Schrems II without creative legal interpretations — and what we explicitly do not claim
+- /open/gdpr-by-architecture — Chapter 6 (Compliance): how we design for GDPR, ePrivacy and Schrems II without creative legal interpretations — a self-assessment, not a certification — and what we explicitly do not claim
 - /open/how-we-price — Chapter 7 (Commercial): we charge for human events, not bots; one architecture across plans; honest comparison against the enterprise tier we replace
 - /open/what-we-wont-do — Chapter 9 (Limits): no multi-touch attribution, no session reconstruction, no individual identification, no persistent device identifier — why this is a position, not a limitation
 - /open/glossary — Chapter 11 (Reference): opinionated definitions of the terms used across Open, flagging where we use a word differently from the rest of the industry
@@ -338,7 +338,7 @@ Seal AI is the managed model behind LENS, Sealmetrics' natural-language analytic
 - /glossary/utm-parameters — UTM Parameters: the five query-string tags behind campaign attribution, and why they work without cookies
 - /glossary/return-on-ad-spend — ROAS: attributed revenue over ad spend; full spend divided by partial revenue understates the ratio and misdirects budget
 - /glossary/customer-lifetime-value — Customer Lifetime Value: computed from order data, not web analytics — the browser has no identity that survives years
-- /glossary/funnel — Conversion Funnel: step-by-step drop-off measurement, trustworthy only when every step is counted on 100% of sessions
+- /glossary/funnel — Conversion Funnel: step-by-step drop-off measurement, trustworthy only when every step is measured the same way (where audience measurement needs no consent, visits that reject the banner count too), as aggregate step counts
 - /glossary/cohort — Cohort Analysis: groups compared over time; per-user behavioural cohorts need persistent identifiers Sealmetrics deliberately doesn't have
 
 ## Enterprise positioning
@@ -498,7 +498,7 @@ Glossary (ES):
 - /es/glossary/data-sampling — Muestreo: cuándo GA4 extrapola desde un subconjunto y qué error introduce en las decisiones
 - /es/glossary/event-tracking — Tracking de eventos, el modelo de GA4 y su punto de fallo: si el script no se ejecuta, no hay ningún evento
 - /es/glossary/attribution-model — First-touch, last-touch, lineal, time-decay y data-driven; por qué todos necesitan el dato completo
-- /es/glossary/analytics-data-residency — Residencia del dato: qué marco legal aplica, Schrems II y por qué la residencia UE elimina la cuestión de la transferencia
+- /es/glossary/analytics-data-residency — Residencia del dato: qué marco legal aplica, Schrems II y por qué alojar la analítica en la UE evita la transferencia internacional de esos datos
 
 ## Contact
 - Demo: https://sealmetrics.com/demo
