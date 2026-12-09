@@ -144,8 +144,8 @@
     "date": "2026-12-05"
   },
   "/glossary/": {
-    "hash": "56832e016a0c9786",
-    "date": "2026-12-05"
+    "hash": "6f02f113bd4b72e1",
+    "date": "2026-12-09"
   },
   "/trust/": {
     "hash": "9ee256f9afb0bb07",
@@ -316,8 +316,8 @@
     "date": "2026-12-03"
   },
   "/es/glossary/": {
-    "hash": "2768ea8728ac05b3",
-    "date": "2026-12-05"
+    "hash": "1a3f2e22f07f412a",
+    "date": "2026-12-09"
   },
   "/es/trust/": {
     "hash": "7685f2955a0d3c41",
@@ -2737,6 +2737,46 @@
   },
   "/es/blog/from-cookieless-to-verified-analytics/": {
     "hash": "e270849c7492ddad",
+    "date": "2026-12-09"
+  },
+  "/ai-agents/": {
+    "hash": "49d3ae5d947fcede",
+    "date": "2026-12-09"
+  },
+  "/ai-agents/measured-data/": {
+    "hash": "9a038e877e0eb150",
+    "date": "2026-12-09"
+  },
+  "/es/agentes-ia/datos-medidos/": {
+    "hash": "4ef4ad85e8b0816a",
+    "date": "2026-12-09"
+  },
+  "/es/agentes-ia/": {
+    "hash": "3766d4f844c27395",
+    "date": "2026-12-09"
+  },
+  "/es/analitica-verificada/": {
+    "hash": "63786f484fc3f98d",
+    "date": "2026-12-09"
+  },
+  "/es/glossary/mcp/": {
+    "hash": "0e3473bcbb138b13",
+    "date": "2026-12-09"
+  },
+  "/es/glossary/verified-analytics/": {
+    "hash": "0e3314db94e462e7",
+    "date": "2026-12-09"
+  },
+  "/glossary/mcp/": {
+    "hash": "aa30a4c106da317d",
+    "date": "2026-12-09"
+  },
+  "/glossary/verified-analytics/": {
+    "hash": "37bb69386697ffe7",
+    "date": "2026-12-09"
+  },
+  "/verified-analytics/": {
+    "hash": "73f5b04727e46a5a",
     "date": "2026-12-09"
   }
 }
