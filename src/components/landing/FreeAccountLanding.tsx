@@ -218,7 +218,7 @@ export function FreeAccountLanding({ locale }: { locale: FreeAccountLocale }) {
 
       <div className="reality-faq reality-wrap"><FaqSection items={faqs} locale={locale} heading={t.faqTitle} /></div>
 
-      <section className="reality-final"><div className="reality-wrap"><p className="reality-kicker">{t.final.tag}</p><Title start={t.final.start} end={t.final.end} /><p>{t.final.body}</p><div data-md="skip" className="reality-actions"><Cta>{t.cta}</Cta></div><p className="reality-free"><strong>{t.free}</strong><span>{t.noCard}</span></p><p className="reality-final-line">{t.final.line}</p><Link className="reality-text-link" href={`${prefix}/demo/`} data-lp-event="lp_demo_click">{t.final.demo}<Arrow /></Link></div></section>
+      <section className="reality-final"><div className="reality-wrap"><p className="reality-kicker">{t.final.tag}</p><Title start={t.final.start} end={t.final.end} /><p>{t.final.body}</p><div data-md="skip" className="reality-actions"><Cta>{t.cta}</Cta><a className="reality-text-link" href="https://my.sealmetrics.com/register" data-lp-event="lp_register_click">{t.final.register}<Arrow /></a></div><p className="reality-free"><strong>{t.free}</strong><span>{t.noCard}</span></p><p className="reality-final-line">{t.final.line}</p><Link className="reality-text-link" href={`${prefix}/demo/`} data-lp-event="lp_demo_click">{t.final.demo}<Arrow /></Link></div></section>
     </V5Page>
 </main>
 

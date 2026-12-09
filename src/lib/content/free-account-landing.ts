@@ -87,7 +87,7 @@ export interface FreeAccountCopy {
   onboarding: { tag: string; start: string; end: string; intro: string; optionalLabel: string; assistants: AssistantGuide[]; chatgptLive: AssistantGuide; verifyLabel: string; verify: string; verifyQuestion: string; copy: string; copied: string };
   letter: { tag: string; paragraphs: string[]; sign: string; role: string };
   faqTitle: string; faqs: { question: string; answer: string }[];
-  final: { tag: string; start: string; end: string; body: string; line: string; demo: string };
+  final: { tag: string; start: string; end: string; body: string; line: string; demo: string; register: string };
   footer: string; privacy: string; terms: string; company: string;
 }
 
@@ -282,7 +282,7 @@ const en: FreeAccountCopy = {
   final: {
     tag: "THE NEXT COMPARISON IS YOURS", start: "Measure in parallel.", end: "One number to reconcile.",
     body: "Incapto, Dreamplace and Palladium ran the test. Open the free account today and you will have the comparison before Black Friday, and the Enterprise SLA through Christmas if you sign.",
-    line: "Investing on the visitors who clicked Accept has a cost too.", demo: "Prefer to talk first? Book a demo",
+    line: "Investing on the visitors who clicked Accept has a cost too.", demo: "Prefer to talk first? Book a demo", register: "Or sign up directly on the web",
   },
   footer: "Cookieless analytics. Unsampled data. Decisions you can reconcile.", privacy: "Privacy", terms: "Terms", company: "Sealmetrics · Esfera Marketing SL · Barcelona",
 };
@@ -478,7 +478,7 @@ const es: FreeAccountCopy = {
   final: {
     tag: "LA SIGUIENTE COMPARACIÓN ES LA TUYA", start: "Mide en paralelo.", end: "Un número que conciliar.",
     body: "Incapto, Dreamplace y Palladium ya hicieron la prueba. Abre la cuenta gratis hoy y tendrás la comparación antes del Black Friday, y el SLA de Enterprise durante la Navidad si contratas.",
-    line: "Invertir sobre los visitantes que pulsaron Aceptar también tiene un coste.", demo: "¿Prefieres hablarlo antes? Reserva una demo",
+    line: "Invertir sobre los visitantes que pulsaron Aceptar también tiene un coste.", demo: "¿Prefieres hablarlo antes? Reserva una demo", register: "O regístrate directamente en la web",
   },
   footer: "Analítica sin cookies. Datos sin muestreo. Decisiones que puedes conciliar.", privacy: "Privacidad", terms: "Términos", company: "Sealmetrics · Esfera Marketing SL · Barcelona",
 };
