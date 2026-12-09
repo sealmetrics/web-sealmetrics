@@ -46,7 +46,7 @@ const faqs = [
   {
     question: "¿Qué dice la AEPD sobre las cookies de analítica?",
     answer:
-      "La AEPD (guía de cookies, actualizada en 2024) considera que las cookies de analítica requieren consentimiento previo, con una exención práctica: las herramientas que hacen medición de audiencia anónima y agregada — sin cruzar datos entre sitios ni identificar al visitante — pueden operar sin consentimiento. Rechazar debe ser tan fácil como aceptar, y los muros de cookies no son válidos. La base legal está en el artículo 22.2 de la LSSI-CE, la transposición española de la Directiva ePrivacy.",
+      "La AEPD (guía de cookies, actualizada en 2024) considera que las cookies de analítica requieren consentimiento previo, con una exención práctica: la medición de audiencia agregada, sin cruzar datos entre sitios ni identificar al visitante, puede acogerse a ella. Una herramienta pensada para no necesitar banner de cookies solo entra si su configuración cumple las condiciones; la exención depende de la configuración y de cada autoridad. Rechazar debe ser tan fácil como aceptar, y los muros de cookies no son válidos. La base legal está en el artículo 22.2 de la LSSI-CE, la transposición española de la Directiva ePrivacy.",
   },
   {
     question: "¿Es legal usar Google Analytics 4 en España?",
@@ -56,7 +56,7 @@ const faqs = [
   {
     question: "¿Qué analítica respetuosa con la privacidad puede usar un pequeño negocio?",
     answer:
-      "Depende de lo que decidas con el dato. Para una web pequeña sin inversión publicitaria, una herramienta ligera privacy-first (Plausible, Fathom, Umami — desde unos 9 €/mes) cumple y es suficiente. Cuando inviertes en campañas y asignas presupuesto con el dato — típicamente a partir de unos miles de euros al mes en ads — importa más el revenue por canal y campaña que el recuento de visitas: ahí encaja una plataforma sin cookies con atribución de revenue como Sealmetrics (desde 599 €/mes).",
+      "Depende de lo que decidas con el dato. Para una web pequeña sin inversión publicitaria, una herramienta ligera privacy-first (Plausible, Fathom, Umami — desde unos 9 €/mes) suele bastar. Cuando inviertes en campañas y asignas presupuesto con el dato — típicamente a partir de unos miles de euros al mes en ads — importa más el revenue por canal y campaña que el recuento de visitas: ahí encaja una plataforma sin cookies con atribución de revenue como Sealmetrics (desde 599 €/mes).",
   },
   {
     question: "¿Puedo medir conversiones y campañas sin cookies?",
@@ -134,7 +134,7 @@ export default function GdprAnalyticsSpainFaqEsPage() {
               El patrón detrás de las siete respuestas
             </h2>
             <p>
-              Todas las respuestas se reducen al mismo test en dos partes: ¿la herramienta almacena algo en el dispositivo del visitante? y ¿trata datos personales? Falla cualquiera de las dos y necesitas banner — con la pérdida de dato que trae consigo: quien lo rechaza nunca se mide, y cuántos son depende del sector, la fuerza de la marca y el mix de tráfico. Supera las dos, como hace la medición anónima y agregada bajo la guía de la AEPD, y no se requiere banner para la analítica. Si quieres auditar tu stack actual contra todos los requisitos — no solo los españoles — recorre el <Link href="/es/reg-gap-analysis" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">análisis de brechas regulatorias</Link>, y cuantifica lo que te cuesta el banner con la <Link href="/es/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">calculadora de pérdida de datos</Link>.
+              Todas las respuestas se reducen al mismo test en dos partes: ¿la herramienta almacena algo en el dispositivo del visitante? y ¿trata datos personales? Falla cualquiera de las dos y necesitas banner — con la pérdida de dato que trae consigo: quien lo rechaza nunca se mide, y cuántos son depende del sector, la fuerza de la marca y el mix de tráfico. Supera las dos y la herramienta está pensada para no necesitar banner de cookies; la exención depende de la configuración y de cada autoridad. Si quieres auditar tu stack actual contra todos los requisitos — no solo los españoles — recorre el <Link href="/es/reg-gap-analysis" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">análisis de brechas regulatorias</Link>, y cuantifica lo que te cuesta el banner con la <Link href="/es/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">calculadora de pérdida de datos</Link>.
             </p>
 
             <p className="text-[0.85rem] text-text-tertiary mt-10 italic">
