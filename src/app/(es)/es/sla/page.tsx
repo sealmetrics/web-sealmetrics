@@ -8,7 +8,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Acuerdo de Nivel de Servicio (SLA) — Sealmetrics",
   description:
-    "SLA de Sealmetrics (v1.1): compromisos de disponibilidad por plano de servicio, créditos y tiempos de respuesta de soporte para los planes Scale y Enterprise.",
+    "SLA de Sealmetrics (v1.2): compromisos de disponibilidad por plano de servicio, créditos y tiempos de respuesta de soporte para los planes Scale y Enterprise.",
   openGraph: {
     title: "Acuerdo de Nivel de Servicio (SLA) — Sealmetrics",
     description:
@@ -79,7 +79,7 @@ export default function SlaPageEs() {
           </span>
           <h1 className="headline-hero mb-4">Acuerdo de Nivel de Servicio</h1>
           <p className="text-[0.9rem] text-text-tertiary mb-10">
-            Versión 1.1 · Última actualización: 24 de agosto de 2026 ·{" "}
+            Versión 1.2 · Última actualización: 10 de diciembre de 2026 ·{" "}
             <a href="/sla/" className="underline">
               English version
             </a>{" "}
@@ -154,9 +154,42 @@ export default function SlaPageEs() {
               que el plano correspondiente no responde o devuelve errores para
               el conjunto de los clientes, confirmado por la monitorización de
               Sealmetrics. La degradación parcial que no impida la función
-              esencial del plano (p. ej. latencia elevada con ingesta
-              correcta) no constituye Indisponibilidad. Las interrupciones
+              esencial del plano no constituye Indisponibilidad, salvo el
+              Retraso de datos definido en §2 bis (c). Las interrupciones
               inferiores a 15 minutos consecutivos no computan.
+            </p>
+
+            {/* BORRADOR legal, pendiente de Rafa y del abogado. CTO confirma que la monitorización detecta un parón de 15 minutos. */}
+            <H>2 bis. Datos en tiempo real</H>
+            <p>
+              <strong className="text-text-primary">(a) Garantía.</strong>{" "}
+              Sealmetrics garantiza que el Servicio procesa los datos en
+              tiempo real: los eventos aceptados por el plano de medición se
+              procesan de forma continua, sin esperar a un cierre diario, y se
+              incorporan a los informes, a la API y al servidor MCP. El tiempo
+              real está activo por defecto en todas las cuentas.
+            </p>
+            <p>
+              <strong className="text-text-primary">(b) Objetivo orientativo.</strong>{" "}
+              Los eventos nuevos aparecen normalmente en los informes en menos
+              de 2 minutos. Este plazo es un objetivo de servicio, no un
+              compromiso con créditos.
+            </p>
+            <p>
+              <strong className="text-text-primary">(c) Retraso de datos.</strong>{" "}
+              Se considera Indisponibilidad del plano de consulta, a efectos
+              de §2 y de los créditos de §4, todo periodo continuo de 15
+              minutos o más durante el cual los eventos aceptados por el plano
+              de medición no se incorporen a los informes para los clientes en
+              general, según la monitorización de Sealmetrics. Cuenta desde el
+              minuto 15 de retraso del último evento procesado.
+            </p>
+            <p>
+              <strong className="text-text-primary">(d) Alcance.</strong>{" "}
+              Los informes son siempre agregados. El Servicio no ofrece una
+              vista en vivo de visitantes individuales ni un recuento de
+              visitantes activos, y esta sección no los garantiza. Las
+              exclusiones de §3 se aplican también a esta sección.
             </p>
 
             <H>3. Exclusiones</H>

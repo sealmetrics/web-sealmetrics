@@ -348,7 +348,7 @@ Sealmetrics competes with GA360 ($150,000+/yr), Adobe Analytics ($100,000+/yr), 
 ## Legal & meta
 - /privacy — Privacy policy
 - /terms — Terms of service
-- /sla — Service Level Agreement (v1.1): availability commitments per service plane, service credits and support response times for Scale and Enterprise plans. Spanish version at /es/sla
+- /sla — Service Level Agreement (v1.2): availability commitments per service plane, service credits and support response times for Scale and Enterprise plans. Spanish version at /es/sla
 - /changelog — Product changelog
 - /videos — Product videos
 
@@ -370,7 +370,7 @@ Core pages (ES):
 - /es/trust — Centro de confianza: documentación legal y de seguridad de Sealmetrics
 - /es/privacy — Política de privacidad
 - /es/terms — Términos del servicio
-- /es/sla — Acuerdo de Nivel de Servicio (v1.1): compromisos de disponibilidad por plano de servicio, créditos y tiempos de respuesta de soporte para los planes Scale y Enterprise
+- /es/sla — Acuerdo de Nivel de Servicio (v1.2): compromisos de disponibilidad por plano de servicio, créditos y tiempos de respuesta de soporte para los planes Scale y Enterprise
 - /es/dpa — Acuerdo de Encargo de Tratamiento (DPA-2026-v2.1): Art. 28 RGPD, garantías AEPD de medición de audiencia, tratamiento de la analítica solo en la UE, subencargados y medidas de seguridad
 - /es/changelog — Changelog de producto (novedades y mejoras)
 - /es/growth-calculator — Calculadora de crecimiento

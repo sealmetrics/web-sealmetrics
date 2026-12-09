@@ -8,7 +8,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Service Level Agreement — Sealmetrics",
   description:
-    "Sealmetrics SLA (v1.1): availability commitments per service plane, service credits and support response times for Scale and Enterprise plans.",
+    "Sealmetrics SLA (v1.2): availability commitments per service plane, service credits and support response times for Scale and Enterprise plans.",
   openGraph: {
     title: "Service Level Agreement — Sealmetrics",
     description:
@@ -79,7 +79,7 @@ export default function SlaPage() {
           </span>
           <h1 className="headline-hero mb-4">Service Level Agreement</h1>
           <p className="text-[0.9rem] text-text-tertiary mb-10">
-            Version 1.1 · Last updated: August 24, 2026 ·{" "}
+            Version 1.2 · Last updated: December 10, 2026 ·{" "}
             <a href="/es/sla/" className="underline">
               Versión en español
             </a>{" "}
@@ -154,10 +154,43 @@ export default function SlaPage() {
               minute) during which the relevant plane fails to respond or
               returns errors for customers generally, as confirmed by
               Sealmetrics&rsquo; monitoring. Partial degradation that does not
-              prevent the essential function of the plane (e.g. elevated
-              latency with correct ingestion) does not constitute
-              Unavailability. Interruptions shorter than 15 consecutive
+              prevent the essential function of the plane does not constitute
+              Unavailability, except for a Data delay as defined in §2a (c).
+              Interruptions shorter than 15 consecutive
               minutes do not count.
+            </p>
+
+            {/* DRAFT legal text, pending Rafa and lawyer review. CTO to confirm monitoring detects a 15-minute processing stop. */}
+            <H>2a. Real-time data</H>
+            <p>
+              <strong className="text-text-primary">(a) Guarantee.</strong>{" "}
+              Sealmetrics guarantees that the Service processes data in real
+              time: events accepted by the measurement plane are processed
+              continuously, without waiting for a daily close, and are made
+              available in reports, the API and the MCP server. Real-time
+              processing is on by default for all accounts.
+            </p>
+            <p>
+              <strong className="text-text-primary">(b) Indicative target.</strong>{" "}
+              New events normally appear in reports within 2 minutes. This is
+              a service target, not a commitment that gives rise to credits.
+            </p>
+            <p>
+              <strong className="text-text-primary">(c) Data delay.</strong>{" "}
+              Any continuous period of 15 minutes or longer during which
+              events accepted by the measurement plane are not reflected in
+              reports for customers generally, as measured by
+              Sealmetrics&rsquo; monitoring, counts as Unavailability of the
+              query plane for the purposes of §2 and the service credits in
+              §4. It runs from the 15th minute of delay of the last processed
+              event.
+            </p>
+            <p>
+              <strong className="text-text-primary">(d) Scope.</strong>{" "}
+              Reports are always aggregated. The Service does not provide a
+              live view of individual visitors or a count of active visitors,
+              and this section does not guarantee them. The exclusions in §3
+              also apply to this section.
             </p>
 
             <H>3. Exclusions</H>
