@@ -51,6 +51,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "from-cookieless-to-verified-analytics",
+    title: "Why Sealmetrics went from cookieless analytics to verified analytics for AI agents",
+    description:
+      "Teams now query their analytics through AI agents and need figures they can check against their sales. Why Sealmetrics changed its category, and what stays.",
+    date: "2026-12-09",
+    category: "Product",
+    readTime: "6 min",
+    author: AUTHORS.sealmetrics,
+    related: ["consent-mode-measured-vs-modelled", "last-click-vs-modelled-attribution", "best-enterprise-analytics-platforms"],
+  },
+  {
     slug: "server-side-tracking-gdpr",
     title: "Server-Side Tracking and GDPR: What It Changes, and What It Does Not",
     description:

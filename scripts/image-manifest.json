@@ -541,6 +541,16 @@
       "sourceHash": "c8f2c6f51b256b43a486ce381dcd18c3b92966e437cf98d9f56cbb38835618eb",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/blog/from-cookieless-to-verified-analytics.avif": {
+      "source": "public/og/blog/from-cookieless-to-verified-analytics.png",
+      "sourceHash": "a81697ae4e51e4705cd0c6dc2bd41ae12dd87e893a117c670f5613d6f1fc487c",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/from-cookieless-to-verified-analytics.webp": {
+      "source": "public/og/blog/from-cookieless-to-verified-analytics.png",
+      "sourceHash": "a81697ae4e51e4705cd0c6dc2bd41ae12dd87e893a117c670f5613d6f1fc487c",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/blog/ftc-personalized-pricing-enforcement-compliance-guide.avif": {
       "source": "public/og/blog/ftc-personalized-pricing-enforcement-compliance-guide.png",
       "sourceHash": "c91d453e72ff918615401739b05f61d6396ab3f674141cf82d7d8fb4157a614e",

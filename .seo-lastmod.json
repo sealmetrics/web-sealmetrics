@@ -104,8 +104,8 @@
     "date": "2026-12-08"
   },
   "/blog/": {
-    "hash": "9342348ff551b21d",
-    "date": "2026-12-08"
+    "hash": "b44ff8bb597e68e9",
+    "date": "2026-12-09"
   },
   "/growth/": {
     "hash": "bb8c17252ae2672c",
@@ -288,8 +288,8 @@
     "date": "2026-12-08"
   },
   "/es/blog/": {
-    "hash": "07015cb3acb5e58e",
-    "date": "2026-12-08"
+    "hash": "ef9a7cb6c59e0f40",
+    "date": "2026-12-09"
   },
   "/es/case-studies/": {
     "hash": "88ddedafd810a690",
@@ -2730,5 +2730,13 @@
   "/when-is-consent-required/": {
     "hash": "fdb6ca73a7764632",
     "date": "2026-12-08"
+  },
+  "/blog/from-cookieless-to-verified-analytics/": {
+    "hash": "ee862b80f2f59d81",
+    "date": "2026-12-09"
+  },
+  "/es/blog/from-cookieless-to-verified-analytics/": {
+    "hash": "4ff111f621be12ae",
+    "date": "2026-12-09"
   }
 }
