@@ -160,8 +160,8 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               A team no longer has to open a dashboard to find an answer. It can ask an AI assistant which campaign
               brought the most revenue last week, where the funnel loses people, or what changed since Monday. And the
               step after asking is acting: agents that adjust, report and trigger work on their own. We are betting that
-              this is where analytics is going, and we want Sealmetrics to be the data those agents stand on. It is
-              already within reach: Sealmetrics has a hosted, <Link href="/docs/integrations/mcp-server" className={link}>read-only MCP server</Link>{" "}
+              this is where analytics is going, and we want Sealmetrics to be the data those agents stand on.
+              The data side is already here: Sealmetrics has a hosted, <Link href="/docs/integrations/mcp-server" className={link}>read-only MCP server</Link>{" "}
               that works with Claude, ChatGPT, Cursor, Codex and VS Code, and it has been in the Claude connectors
               directory since October 2026. The hosted server cannot write anything.
             </p>
@@ -243,8 +243,8 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               <li>Ask it for last week&apos;s revenue by campaign, then compare the answer with what your store recorded.</li>
             </ol>
             <p>
-              If the numbers hold, you have a data base your agents can stand on. If they do not, you will know before
-              an agent has decided anything with them.
+              If the numbers hold, your agents have data they can stand on, and you can repeat the check whenever you
+              want. If they do not, you will know before an agent has decided anything with them.
             </p>
 
             <h2 className={h2}>What does not change</h2>

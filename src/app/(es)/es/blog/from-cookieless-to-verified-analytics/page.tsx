@@ -140,7 +140,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               IA qué campaña trajo más ingresos la semana pasada, dónde pierde gente el embudo o qué cambió desde el
               lunes. Y el paso siguiente a preguntar es actuar: agentes que ajustan, informan y lanzan trabajo por su
               cuenta. Apostamos a que la analítica va hacia ahí, y queremos que Sealmetrics sea el dato sobre el que se
-              apoyen esos agentes. Ya está al alcance: Sealmetrics tiene un{" "}
+              apoyen esos agentes. La parte de los datos ya existe: Sealmetrics tiene un{" "}
               <Link href="/docs/integrations/mcp-server" className={link}>servidor MCP de solo lectura</Link> alojado,
               que funciona con Claude, ChatGPT, Cursor, Codex y VS Code, y está en el directorio de conectores de Claude
               desde octubre de 2026. El servidor alojado no puede escribir nada.
@@ -226,8 +226,8 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
               <li>Pídele los ingresos de la semana pasada por campaña y compara la respuesta con lo que registró tu tienda.</li>
             </ol>
             <p>
-              Si las cifras cuadran, tienes una base de datos sobre la que apoyar a tus agentes. Si no cuadran, lo sabrás
-              antes de que un agente haya decidido nada con ellas.
+              Si las cifras cuadran, tus agentes tienen datos sobre los que apoyarse, y puedes repetir la comprobación
+              cuando quieras. Si no cuadran, lo sabrás antes de que un agente haya decidido nada con ellos.
             </p>
 
             <h2 className={h2}>Lo que no cambia</h2>
