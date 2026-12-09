@@ -7,7 +7,7 @@ export const metadata = categoryMetadata({
   locale: "en",
   url: page.url,
   enPath: "/ai-agents/measured-data",
-  title: 'Measured, not modeled: analytics data an AI agent can trust | Sealmetrics',
+  title: 'Measured, not modeled: data an AI agent can trust',
   description: page.description,
   social: 'What happens when an AI agent decides with modeled data, how measured data differs, one real store and how to check the figures against your orders.',
 });

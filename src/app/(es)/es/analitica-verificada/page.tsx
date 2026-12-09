@@ -7,7 +7,7 @@ export const metadata = categoryMetadata({
   locale: "es",
   url: page.url,
   enPath: "/verified-analytics",
-  title: 'Analítica verificada para agentes de IA: definición y criterios',
+  title: 'Analítica verificada para agentes de IA: criterios',
   description: page.description,
   social: 'Analítica verificada para agentes de IA: datos web medidos, no modelados, con definiciones y límites publicados, cotejables con tus pedidos.',
 });
