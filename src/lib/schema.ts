@@ -259,14 +259,14 @@ export function softwareApplicationSchema(opts?: { locale?: "en" | "es" }) {
             "Sin identificador persistente guardado",
             "Diseñada pensando en el RGPD y ePrivacy (autoevaluada, no certificada)",
             "Atribución de ingresos a último clic",
-            "Servidor MCP de solo lectura para asistentes de IA",
+            "Servidor MCP alojado de solo lectura para asistentes de IA",
           ]
         : [
       "Cookieless tracking",
       "No stored persistent identifier",
       "Designed with the GDPR and ePrivacy in mind (self-assessed, not certified)",
       "Revenue attribution",
-      "Read-only MCP server for AI assistants",
+      "Hosted read-only MCP server for AI assistants",
     ],
     offers: {
       "@type": "AggregateOffer",
