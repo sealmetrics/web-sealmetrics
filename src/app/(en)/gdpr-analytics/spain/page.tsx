@@ -95,6 +95,10 @@ const faqs = [
     q: "Does the AEPD position align with the CNIL?",
     a: "Yes, on the exemption itself. Both authorities accept anonymous aggregate audience measurement without consent provided the architecture meets specific conditions. The AEPD guide is less prescriptive than the CNIL's 14-point self-assessment but converges on the same outcome: no identifier on the device, no cross-site tracking, no personal data, EU residency.",
   },
+  {
+    q: "Does real-time data fit the AEPD guide?",
+    a: "It is aggregated statistics updated continuously, not tracking of individuals. That is how we read it against the 2024 guide: the guide speaks of daily aggregation per page, and we understand that as the level of detail of the statistic, not as waiting a day to see it. This is our interpretation and the AEPD has not validated it.",
+  },
 ];
 
 export default function GdprAnalyticsSpainPage() {
@@ -200,6 +204,11 @@ export default function GdprAnalyticsSpainPage() {
               </div>
             ))}
           </div>
+
+          {/* BORRADOR legal: [revisión del abogado] */}
+          <p className="mt-10 text-[16px] leading-[1.75] text-muted-light">
+            <strong className="text-ink">Real-time data.</strong> In Sealmetrics, real-time data is on by default. What updates in real time are aggregated statistics per page and per channel. There is no view of individual visitors and no count of active visitors. The AEPD guide on audience measurement tools (January 2024, section II) describes statistics per page aggregated daily, and load time per hour. We read this as setting the granularity of the statistic, not a minimum delay before it is shown. This is our reading, not a published AEPD criterion. If your DPO applies a stricter interpretation, you can use the reports at daily level.
+          </p>
         </div>
       </section>
 
@@ -234,6 +243,12 @@ export default function GdprAnalyticsSpainPage() {
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Spanish primary sources</h2>
           <ul className="mt-8 space-y-3 text-[15.5px] leading-[1.7] text-muted-light list-none pl-0">
+            <li className="flex gap-3">
+              <span className="text-brand" aria-hidden>—</span>
+              <a href="https://www.aepd.es/guias/guia-cookies-analiticas-externas.pdf" target="_blank" rel="noopener noreferrer" className="text-brand underline decoration-1 underline-offset-2">
+                AEPD — Guía sobre cookies analíticas y herramientas de medición de audiencia (January 2024, PDF, Spanish)
+              </a>
+            </li>
             <li className="flex gap-3">
               <span className="text-brand" aria-hidden>—</span>
               <a href="https://www.aepd.es/guias/guia-cookies.pdf" target="_blank" rel="noopener noreferrer" className="text-brand underline decoration-1 underline-offset-2">

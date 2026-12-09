@@ -104,6 +104,10 @@ const faqs = [
     q: "¿Y si mi herramienta actual solo desactiva las cookies?",
     a: "Desactivar la cookie no es lo mismo que dejar de leer el dispositivo. Varias herramientas sustituyen la cookie por un hash derivado de IP, sistema operativo, navegador e idioma para seguir reconociendo visitas, y las Directrices 2/2023 del EDPB sitúan esas técnicas sin cookie dentro del ámbito del art. 5(3) de ePrivacy igualmente. La pregunta que hay que hacerle a tu proveedor no es si usa cookies, sino si escribe o lee algo en el equipo del visitante. Si la respuesta es que sí, la excepción del art. 22.2 hay que argumentarla; si es que no, no llega a activarse.",
   },
+  {
+    q: "¿Los datos en tiempo real encajan con la guía de la AEPD?",
+    a: "Son estadísticas agregadas que se actualizan en continuo, no un seguimiento de personas. Así lo leemos frente a la guía de 2024: la guía habla de agregación diaria por página, y entendemos que se refiere al nivel de detalle de la estadística, no a esperar un día para verla. Es nuestra interpretación y no la ha validado la AEPD.",
+  },
 ];
 
 export default function Page() {
@@ -226,6 +230,11 @@ export default function Page() {
               </div>
             ))}
           </div>
+
+          {/* BORRADOR legal: [revisión del abogado] */}
+          <p className="mt-10 text-[16px] leading-[1.75] text-muted-light">
+            <strong className="text-ink">Tiempo real.</strong> En Sealmetrics los datos en tiempo real están activos por defecto. Lo que se actualiza en tiempo real son estadísticas agregadas por página y por canal. No hay vista de visitantes individuales ni recuento de visitantes activos. La guía de la AEPD sobre herramientas de medición de audiencia (enero de 2024, apdo. II) describe estadísticas por página agregadas diariamente, y el tiempo de carga por hora. Entendemos que eso fija la granularidad de la estadística, no un retraso mínimo antes de mostrarla. Es nuestra lectura, no un criterio publicado por la AEPD. Si tu DPO aplica una interpretación más estricta, puedes consultar los informes a nivel diario.
+          </p>
         </div>
       </section>
 
@@ -260,6 +269,17 @@ export default function Page() {
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">Fuentes primarias españolas</h2>
           <ul className="mt-8 space-y-3 text-[15.5px] leading-[1.7] text-muted-light list-none pl-0">
+            <li className="flex gap-3">
+              <span className="text-brand" aria-hidden>—</span>
+              <a
+                href="https://www.aepd.es/guias/guia-cookies-analiticas-externas.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-brand underline decoration-1 underline-offset-2"
+              >
+                AEPD — Guía sobre cookies analíticas y herramientas de medición de audiencia (enero de 2024, PDF)
+              </a>
+            </li>
             <li className="flex gap-3">
               <span className="text-brand" aria-hidden>—</span>
               <a
