@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { SignalAnswer } from "@/components/v4/SignalAnswer";
 import { CopyParagraph } from "@/components/v4/CopyParagraph";
-import type { WhyNoConsentContent } from "@/lib/content/why-no-consent";
+import type { WhyNoConsentContent } from "@/lib/content/when-is-consent-required";
 
 /**
  * Native Signal (v4) page on consent and Sealmetrics: how it measures and what

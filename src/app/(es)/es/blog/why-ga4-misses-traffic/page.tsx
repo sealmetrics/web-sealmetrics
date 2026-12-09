@@ -23,14 +23,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/why-ga4-misses-traffic/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/why-ga4-misses-traffic.png"],
+    images: ["https://sealmetrics.com/og/es/blog/why-ga4-misses-traffic.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: TITLE,
     description: "Consentimiento, bloqueadores y navegador esconden a GA4 parte de tu tráfico. El tamaño del hueco es de cada tienda: en Incapto, el 29% de las visitas.",
-    images: ["https://sealmetrics.com/og/blog/why-ga4-misses-traffic.png"],
+    images: ["https://sealmetrics.com/og/es/blog/why-ga4-misses-traffic.png"],
   },
   alternates: {
     languages: getAlternates("/blog/why-ga4-misses-traffic"),
@@ -396,7 +396,7 @@ export default function WhyGA4MissesTrafficPageEs() {
               href="/es/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              Cómo los banners de consentimiento destruyen tus datos de analítica
+              Cómo los banners de consentimiento reducen lo que mide tu analítica
             </Link>
             <Link
               href="/es/blog/ga4-data-sampling-problem"

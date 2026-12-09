@@ -91,7 +91,7 @@ const faqs = [
   },
   {
     q: "What if my analytics is hosted in another EU country?",
-    a: "The exemption applies as long as the processing happens in the EU (no third-country transfer). Sealmetrics hosts and processes visitor data in the EU (Dublin, Ireland), so there is no third-country transfer of visitor data.",
+    a: "The exemption applies as long as the processing happens in the EU (no third-country transfer). Sealmetrics hosts and processes visitor data in the EU, so there is no third-country transfer of visitor data.",
   },
   {
     q: "Would the proposed Digital Omnibus change the CNIL position?",
@@ -182,7 +182,7 @@ export default function GdprAnalyticsFrancePage() {
           <><strong>5 CNIL criteria</strong> defined in 2020, reaffirmed 2024, aligned with EDPB Opinion 5/2019.</>,
           <><strong>14 technical points</strong> in the 2025 auto-évaluation tool — each documented publicly.</>,
           <><strong>Other tools still need consent</strong> — ad pixels, A/B testing and anything else that sets cookies.</>,
-          <><strong>Dublin processing</strong> keeps the implementation inside the GDPR adequacy zone — no Schrems II transfer.</>,
+          <><strong>EU processing</strong> keeps the implementation inside the GDPR adequacy zone — no Schrems II transfer.</>,
         ]}
       />
 
@@ -401,7 +401,7 @@ export default function GdprAnalyticsFrancePage() {
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-12">
             <Link
-              href="/consentless-analytics"
+              href="/cookieless-analytics"
               className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>

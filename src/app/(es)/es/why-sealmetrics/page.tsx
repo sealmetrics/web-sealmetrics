@@ -81,7 +81,7 @@ function Hero() {
         <DualCTA locale="es" className="justify-center mt-8" />
 
         <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 mt-6 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
-          {["Arquitectura orientada a privacidad", "Sin identificadores persistentes", "Proceso UE", "Alojado en UE · Dublín"].map((b) => (
+          {["Arquitectura orientada a privacidad", "Sin identificadores persistentes", "Proceso UE", "Alojado en UE"].map((b) => (
             <span key={b} className="inline-flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
               {b}
@@ -699,7 +699,7 @@ function Mechanism() {
 
         <div className="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-line-light">
           <div className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
-            {["Diseñada para el RGPD", "ePrivacy", "Analítica solo en la UE", "Alojado en UE · Dublín", "DPA incluido", "Security Overview publicado"].map((b) => (
+            {["Diseñada para el RGPD", "ePrivacy", "Analítica solo en la UE", "Alojado en UE", "DPA incluido", "Security Overview publicado"].map((b) => (
               <span key={b} className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
                 {b}
@@ -795,10 +795,10 @@ function ComparisonAnchor() {
   const rows: { label: string; ga4: string; ga360: string; adobe: string; seal: string }[] = [
     { label: "Recogida de tráfico UE", ga4: "Con gate", ga360: "Con gate", adobe: "Con gate de consentimiento", seal: "Sin cookies ni identificador persistente guardado" },
     { label: "Atribución", ga4: "Modelada", ga360: "Modelada + muestreada", adobe: "Solo datos consentidos", seal: "Last-click sobre eventos agregados observados" },
-    { label: "Transferencias UE–EE. UU.", ga4: "Sí · CCT + DPF (Google, nov 2026)", ga360: "Sí · CCT + DPF (Google, nov 2026)", adobe: "Puede transferir a EE. UU. · CCT + DPF (Adobe, nov 2026)", seal: "Los datos de analítica permanecen en Dublín" },
+    { label: "Transferencias UE–EE. UU.", ga4: "Sí · CCT + DPF (Google, nov 2026)", ga360: "Sí · CCT + DPF (Google, nov 2026)", adobe: "Puede transferir a EE. UU. · CCT + DPF (Adobe, nov 2026)", seal: "Los datos de analítica permanecen en la UE" },
     { label: "Tus datos e IA", ga4: "Ecosistema Google", ga360: "Ecosistema Google", adobe: "Ecosistema Adobe", seal: "IA privada o BYOK" },
     { label: "Setup", ga4: "Plan de etiquetado + CMP", ga360: "Meses", adobe: "Meses", seal: "5–30 minutos según plataforma" },
-    { label: "Coste", ga4: "Gratis", ga360: "~50–175K$/año", adobe: "~50–200K$/año", seal: "Desde 499 €/mes" },
+    { label: "Coste", ga4: "Gratis", ga360: "~50–175K$/año", adobe: "~50–200K$/año", seal: "Desde 499 €/mes en anual" },
   ];
 
   return (
@@ -907,7 +907,7 @@ function PrivateAI() {
                 <div className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-muted-light font-semibold mb-2">
                   Tus datos de analítica
                 </div>
-                <div className="text-[19px] font-semibold text-ink">Dublín, Irlanda</div>
+                <div className="text-[19px] font-semibold text-ink">UE</div>
               </div>
               <div className="text-muted-light text-[22px] text-center rotate-90 sm:rotate-0" aria-hidden>
                 ⇄
@@ -1068,7 +1068,7 @@ export default function WhySealmetricsPageEs() {
               Elige Plausible para un panel sencillo y transparente, código abierto y
               reporting ligero de tráfico y objetivos. Evalúa Sealmetrics para un modelo
               operativo enterprise centrado en decisiones de campaña e ingresos, proceso
-              alojado en Dublín y flujos analíticos supervisados. Ningún producto registra
+              alojado en la UE y flujos analíticos supervisados. Ningún producto registra
               cada interacción ni garantiza todo el tráfico: bloqueadores, errores de
               implementación, recorridos offline y requisitos legales afectan a la medición.
               Compáralos por los eventos observables, los informes que necesita tu equipo,

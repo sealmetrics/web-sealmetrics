@@ -310,8 +310,8 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       category: "Infrastructure",
       block: "technical",
       rows: [
-        { feature: "Data residency", ga4: "US · Google infra", seal: "EU · Dublin, Ireland" },
-        { feature: "EU–US transfers", ga4: "Yes · SCCs + EU-US DPF (Google, checked Nov 2026)", seal: "Analytics data stays in the EU (Dublin)" },
+        { feature: "Data residency", ga4: "US · Google infra", seal: "EU" },
+        { feature: "EU–US transfers", ga4: "Yes · SCCs + EU-US DPF (Google, checked Nov 2026)", seal: "Analytics data stays in the EU" },
         { feature: "Sub-processors outside EU (visitor data)", ga4: "Yes", seal: "None" },
       ],
     },
@@ -387,8 +387,8 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
       category: "Infraestructura",
       block: "technical",
       rows: [
-        { feature: "Residencia de datos", ga4: "US · infra Google", seal: "UE · Dublín, Irlanda" },
-        { feature: "Transferencias UE–EE. UU.", ga4: "Sí · CCT + EU-US DPF (Google, revisado nov 2026)", seal: "Los datos de analítica permanecen en la UE (Dublín)" },
+        { feature: "Residencia de datos", ga4: "US · infra Google", seal: "UE" },
+        { feature: "Transferencias UE–EE. UU.", ga4: "Sí · CCT + EU-US DPF (Google, revisado nov 2026)", seal: "Los datos de analítica permanecen en la UE" },
         { feature: "Sub-procesadores fuera UE (dato de visitante)", ga4: "Sí", seal: "Ninguno" },
       ],
     },

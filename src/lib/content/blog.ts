@@ -103,7 +103,7 @@ export const blogPosts: BlogPost[] = [
     category: "Attribution",
     readTime: "9 min",
     author: AUTHORS.rafa,
-    related: ["measure-roas-after-cookie-consent", "why-ga4-shows-direct-none", "consentless-analytics-for-dtc"],
+    related: ["measure-roas-after-cookie-consent", "why-ga4-shows-direct-none", "cookieless-analytics-for-dtc"],
   },
   {
     slug: "measure-roas-after-cookie-consent",
@@ -114,7 +114,7 @@ export const blogPosts: BlogPost[] = [
     category: "Attribution",
     readTime: "10 min",
     author: AUTHORS.rafa,
-    related: ["why-ga4-shows-direct-none", "consentless-analytics-for-dtc", "cookieless-analytics-for-ecommerce"],
+    related: ["why-ga4-shows-direct-none", "cookieless-analytics-for-dtc", "cookieless-analytics-for-ecommerce"],
   },
   {
     slug: "why-ga4-shows-direct-none",
@@ -253,7 +253,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "gdpr-eprivacy-analytics-legal-assessment",
-    title: "Is Your Analytics Actually GDPR-Compliant? A Legal Assessment",
+    title: "Is Your Analytics Actually GDPR-Compliant? A Practical Checklist",
     description:
       "GDPR and ePrivacy are two different laws, and analytics has to clear both to run without a consent banner. The legal test, plus a per-tool verdict for GA4, Matomo, Plausible, Piwik PRO and Sealmetrics.",
     date: "2026-07-06",
@@ -298,7 +298,7 @@ export const blogPosts: BlogPost[] = [
     related: [
       "why-ga4-misses-traffic",
       "cookieless-analytics-explained",
-      "consentless-analytics-for-dtc",
+      "cookieless-analytics-for-dtc",
     ],
   },
   {
@@ -336,7 +336,7 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "consentless-analytics-for-dtc",
+    slug: "cookieless-analytics-for-dtc",
     title: "Cookieless Analytics for DTC: What It Is and Why It Matters in 2026",
     description:
       "Cookieless analytics measures DTC traffic with nothing stored on the device. How it works under GDPR and ePrivacy, and what European DTC teams get from it.",
@@ -557,7 +557,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "consent-banner-impact-on-analytics",
-    title: "How Consent Banners Destroy Your Analytics Data",
+    title: "How Consent Banners Reduce What Your Analytics Measures",
     description:
       "In our experience with clients, 40–60% of traffic doesn't accept cookies, and many accept too late. The impact on attribution, conversions and revenue.",
     date: "2026-01-25",
@@ -581,7 +581,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "multi-touch-attribution-complete-data",
-    title: "Why Multi-Touch Attribution Fails Without Complete Data",
+    title: "Why Multi-Touch Attribution Fails When Data Is Missing",
     description:
       "Your attribution model is only as good as the data feeding it. When a large, uneven share of touchpoints is missing, attribution conclusions tilt.",
     date: "2026-01-10",
@@ -631,7 +631,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ga4-google-ads-separation",
-    title: "GA4 y Google Ads: la separacion que nadie vio venir",
+    title: "GA4 y Google Ads: la separación que nadie vio venir",
     description:
       "Google elimina Google Signals como control de datos GA4 a Google Ads en junio 2026. Analisis del impacto real en datos y riesgo legal para anunciantes europeos.",
     date: "2026-04-16",

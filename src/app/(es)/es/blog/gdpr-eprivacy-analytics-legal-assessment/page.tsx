@@ -7,19 +7,19 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "¿Tu analítica cumple el RGPD? Análisis legal",
+  title: "¿Tu analítica cumple el RGPD? Lista de comprobación práctica",
   description:
     "Análisis legal en lenguaje claro de la analítica web bajo RGPD y ePrivacy, con veredicto por herramienta: GA4, Matomo, Plausible, Piwik PRO y Sealmetrics.",
   openGraph: {
-    title: "¿Tu analítica cumple el RGPD? Análisis legal de GA4, Matomo, Plausible y Sealmetrics",
+    title: "¿Tu analítica cumple el RGPD? Lista de comprobación práctica de GA4, Matomo, Plausible y Sealmetrics",
     description:
       "RGPD y ePrivacy son dos leyes distintas. La analítica tiene que superar las dos para funcionar sin banner de consentimiento. Aquí está el test legal y dónde cae cada herramienta.",
     type: "article",
-    images: [ogImage("/es/blog/gdpr-eprivacy-analytics-legal-assessment/")],
+    images: [ogImageEs("/es/blog/gdpr-eprivacy-analytics-legal-assessment/")],
     url: "https://sealmetrics.com/es/blog/gdpr-eprivacy-analytics-legal-assessment/",
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "¿Tu analítica cumple el RGPD? Análisis legal de GA4, Matomo, Plausible y Sealmetrics",
+    title: "¿Tu analítica cumple el RGPD? Lista de comprobación práctica de GA4, Matomo, Plausible y Sealmetrics",
     description: "RGPD y ePrivacy son dos leyes distintas. La analítica tiene que superar las dos para funcionar sin banner de consentimiento. Aquí está el test legal y dónde cae cada herramienta.",
-    images: [ogImage("/es/blog/gdpr-eprivacy-analytics-legal-assessment/")],
+    images: [ogImageEs("/es/blog/gdpr-eprivacy-analytics-legal-assessment/")],
   },
   alternates: {
     canonical: "https://sealmetrics.com/es/blog/gdpr-eprivacy-analytics-legal-assessment/",

@@ -103,7 +103,7 @@ export const mediaEn: ProblemLandingContent = {
     "A publisher's audience comes from search, social, newsletters and referrals, and it is counted by analytics that loses readers twice: at the consent banner, and to ad blockers that recognise the tracking domain. Sealmetrics counts pageviews without cookies from a subdomain of your own domain, reads the site by section and credits newsletter and subscription sign-ups to the last click of their session.",
   heroPrimary: { label: "See how to read sections", href: "#method" },
   heroSecondary: { label: "Why the gap is uneven", href: "/complete-data/" },
-  heroMicro: "Content groups · first-party subdomain · newsletter and subscription conversions · last click per session · EU-hosted in Dublin",
+  heroMicro: "Content groups · first-party subdomain · newsletter and subscription conversions · last click per session · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -301,7 +301,7 @@ export const mediaEs: ProblemLandingContent = {
     "La audiencia de un medio llega desde buscadores, redes sociales, newsletters y enlaces de otras webs, y la cuenta una analítica que pierde lectores dos veces: en el banner de consentimiento y en los bloqueadores que reconocen el dominio de medición. Sealmetrics cuenta páginas vistas sin cookies desde un subdominio de tu propio dominio, lee la web por secciones y atribuye las altas a la newsletter y las suscripciones al último clic de su sesión.",
   heroPrimary: { label: "Ver cómo leer las secciones", href: "#method" },
   heroSecondary: { label: "Por qué la pérdida es desigual", href: "/es/complete-data/" },
-  heroMicro: "Grupos de contenido · subdominio propio · conversiones de newsletter y suscripción · último clic por sesión · alojado en Dublín",
+  heroMicro: "Grupos de contenido · subdominio propio · conversiones de newsletter y suscripción · último clic por sesión · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

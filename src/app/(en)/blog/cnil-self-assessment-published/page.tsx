@@ -83,7 +83,7 @@ export default function CnilAssessmentPage() {
             they meet strict technical and operational criteria. Rather than
             simply claiming compliance, we published a comprehensive
             self-assessment. The broader legal framework for{" "}
-            <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">audience measurement</Link>{" "}
+            <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">audience measurement</Link>{" "}
             (with the equivalent guidance from DSK, AEPD, Garante, ICO and AP) lives on the pillar.
           </p>
 

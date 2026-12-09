@@ -172,9 +172,8 @@ export default function FreeAuditPage() {
                 Is this really free?
               </h3>
               <p className="text-[0.9rem] text-text-secondary leading-relaxed">
-                Yes. One audit per email per day. We send the PDF to your inbox
-                and keep your email to occasionally share content on tracking
-                and compliance — you can unsubscribe with one click.
+                Yes. One audit per email per day. We use your email only to send
+                you the audit report. We won&apos;t add you to any mailing list.
               </p>
             </div>
             <div>

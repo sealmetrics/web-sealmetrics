@@ -90,7 +90,7 @@ export default function UkPecrPage() {
             consent banner to run analytics — and every rejection meant lost
             data. The DUAA 2025 changes that; the broader framework, with the
             equivalent CNIL, DSK and AEPD guidance, sits on our{" "}
-            <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless measurement</Link>{" "}
+            <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless measurement</Link>{" "}
             pillar.
           </p>
 

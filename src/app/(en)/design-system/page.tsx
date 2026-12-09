@@ -165,7 +165,7 @@ export default function DesignSystemPage() {
           <H2 className="mb-2">Inside an article</H2>
           <TldrBlock
             answer="Sealmetrics measures traffic, campaigns and sales without analytics cookies, and lets you compare its figures with your store."
-            bullets={["Analytics data hosted and processed only in the EU (Dublin).", "Read-only MCP server for Claude and ChatGPT."]}
+            bullets={["Analytics data hosted and processed only in the EU.", "Read-only MCP server for Claude and ChatGPT."]}
           />
           <QuickAnswer>
             <p>On Incapto&rsquo;s Shopify store it recorded 96.5% of the revenue and 95.7% of the orders Shopify recorded.</p>
@@ -174,7 +174,7 @@ export default function DesignSystemPage() {
           <FaqSection
             items={[
               { question: "Do I have to remove GA4?", answer: "No. Run Sealmetrics beside it and compare both against the same store total." },
-              { question: "Where is the data?", answer: "Analytics data is hosted and processed only in the EU (Dublin)." },
+              { question: "Where is the data?", answer: "Analytics data is hosted and processed only in the EU." },
             ]}
           />
           <RelatedReading currentSlug="server-side-tracking-gdpr" />

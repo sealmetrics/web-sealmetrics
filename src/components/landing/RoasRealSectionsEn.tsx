@@ -227,8 +227,8 @@ export function WhatWeDo() {
         <div>
           <p className="text-ink leading-[1.5] max-w-[58ch]" style={{ fontSize: "clamp(17px,1.6vw,20px)" }}>
             Sealmetrics does not reconstruct journeys. It records aggregate hits, grouped at most within a visit
-            by an ephemeral identifier that rotates daily, with no user identifier, no cookies and no profiling.
-            Visits cannot be linked across days or sites. Whether consent is required depends on your authority
+            by a session identifier that is re-keyed daily, so no persistent identifier is stored, with no user identifier, no cookies and no profiling.
+            Visits cannot be linked across days or sites (in Shopify stores the session value is also attached to the cart to attribute the order). Whether consent is required depends on your authority
             and on what you measure; see{" "}
             <Link href="/gdpr-analytics/" className="underline underline-offset-2">
               /gdpr-analytics
@@ -337,13 +337,13 @@ const PBD = [
     k: "Persistent identifiers",
     v: "0",
     t: "There is no user column",
-    d: "No user ID, no client ID. The hits of a visit share an ephemeral identifier that rotates daily; two visits from the same browser on different days cannot be linked, now or in two years.",
+    d: "No user ID, no client ID. The hits of a visit share a session identifier that is re-keyed daily, so no persistent identifier is stored.",
   },
   {
     k: "Stored fingerprints",
     v: "0",
     t: "Nothing from the device persists",
-    d: "No canvas, no installed fonts. The session hash computed in the browser is replaced on the server by a keyed hash with a salt that rotates daily; the raw value is never stored and cannot be linked across days or sites.",
+    d: "No canvas, no installed fonts. The session hash computed in the browser is replaced on the server by a keyed hash with a salt that changes daily; the raw value is never stored and cannot be linked across days or sites (in Shopify stores the session value is also attached to the cart to attribute the order).",
   },
   {
     k: "Cross-site joins",
@@ -353,9 +353,9 @@ const PBD = [
   },
   {
     k: "Data region",
-    v: "Dublin",
-    t: "Analytics data never leaves Ireland",
-    d: "Hosting, database and backups in Dublin. No international transfers depending on an adequacy framework that is currently under political and judicial dispute.",
+    v: "EU",
+    t: "Analytics data is hosted and processed in the EU",
+    d: "Hosting, database and backups in the EU. No international transfers depending on an adequacy framework that is currently under political and judicial dispute.",
   },
   {
     k: "Public documents",
@@ -861,7 +861,7 @@ export function PriceDoors() {
             <span className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-soft min-w-[250px]">
               Up to 5M events / month
             </span>
-            <span className="text-[24px] font-semibold tracking-[-0.02em] text-ink">€499 per month</span>
+            <span className="text-[24px] font-semibold tracking-[-0.02em] text-ink">€499 per month, billed annually</span>
           </div>
           <div className="flex flex-wrap items-baseline gap-4 py-4">
             <span className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-soft min-w-[250px]">

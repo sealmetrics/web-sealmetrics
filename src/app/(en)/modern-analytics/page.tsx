@@ -76,7 +76,7 @@ const faqs = [
   },
   {
     q: "Does it scale for enterprise traffic?",
-    a: "Yes. The pixel handles billions of events monthly on a horizontally scalable Go service backed by ClickHouse. Customers include Palladium Hotel Group and other multi-property enterprise brands. EU-hosted in Dublin by default.",
+    a: "Yes. The pixel handles billions of events monthly on a horizontally scalable Go service backed by ClickHouse. Customers include Palladium Hotel Group and other multi-property enterprise brands. EU-hosted by default.",
   },
 ];
 
@@ -119,7 +119,7 @@ const pillars = [
   {
     eyebrow: "Compliance",
     title: "Designed for GDPR",
-    body: "No cookies. No localStorage. No persistent identifier. Pseudonymised, not anonymous. Visitor data hosted and processed in the EU, in Dublin. Designed to comply with the GDPR (self-assessed, not certified).",
+    body: "No cookies. No localStorage. No persistent identifier. Pseudonymised, not anonymous. Visitor data hosted and processed in the EU. Designed to comply with the GDPR (self-assessed, not certified).",
     metric: "0 cookies",
     metricLabel: "nothing stored on the device",
   },
@@ -135,7 +135,7 @@ const comparisonRows: Array<{ feature: string; legacy: string; modern: string }>
   { feature: "Conversion items detail", legacy: "Aggregated", modern: "1 row per item, denormalized" },
   { feature: "Custom properties", legacy: "Limited keys, sampled", modern: "Map(String, String), unsampled" },
   { feature: "MCP / AI-agent access", legacy: "No", modern: "Yes — 40+ tools" },
-  { feature: "Data residency", legacy: "Mostly US", modern: "EU (Dublin)" },
+  { feature: "Data residency", legacy: "Mostly US", modern: "EU" },
   { feature: "Pricing model", legacy: "Free (you are the product)", modern: "Transparent, capped" },
 ];
 

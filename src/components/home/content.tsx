@@ -45,7 +45,7 @@ export function homeCopy(l: Locale) {
       source: {
         eyebrow: "Por qué importa la fuente",
         h2: "Alimenta a tus agentes con ",
-        h2Glow: "data limpia, sin modelar y completa.",
+        h2Glow: "datos limpios, propios (first-party), sin modelar y completos.",
         big: "Tus agentes serán tan buenos como los datos con los que los alimentes.",
         b1: (
           <>
@@ -187,7 +187,7 @@ export function homeCopy(l: Locale) {
               <>
                 <A to={h("/glossary/gdpr-analytics-compliance/")}>Datos seudonimizados</A>, nada guardado en el
                 dispositivo, sin IPs. <A to={h("/security/")}>Datos de analítica alojados y procesados solo en la UE
-                (Dublín)</A>. Informes siempre agregados.
+                (UE)</A>. Informes siempre agregados.
               </>
             ),
           },
@@ -234,7 +234,7 @@ export function homeCopy(l: Locale) {
             solo lectura, y a tus propios flujos mediante la API y BigQuery. En{" "}
             <A to={h("/case-studies/incapto/")}>la tienda Shopify de Incapto</A> (canal Online Store, junio y julio de
             2026) registró el 96,5 % de los ingresos y el 95,7 % de los pedidos que registró Shopify. Los datos de analítica
-            se alojan y procesan solo en la UE (Dublín). No es una herramienta para seguir a personas: sin perfiles, sin
+            se alojan y procesan solo en la UE. No es una herramienta para seguir a personas: sin perfiles, sin
             cohortes, sin grabación de sesiones. Las cifras de Incapto describen una tienda, no un promedio de mercado.
           </>
         ),
@@ -265,7 +265,7 @@ export function homeCopy(l: Locale) {
     source: {
       eyebrow: "Why the source matters",
       h2: "Feed your agents ",
-      h2Glow: "clean, unmodeled, complete data.",
+      h2Glow: "clean, unmodeled, first-party, complete data.",
       big: "Your agents will be only as good as the data you feed them.",
       b1: (
         <>
@@ -405,7 +405,7 @@ export function homeCopy(l: Locale) {
           p: (
             <>
               <A to={h("/glossary/personal-data-in-analytics/")}>Pseudonymized data</A>, nothing stored on the device, no
-              IPs. <A to={h("/security/")}>Analytics data hosted and processed only in the EU (Dublin)</A>. Reports always
+              IPs. <A to={h("/security/")}>Analytics data hosted and processed only in the EU</A>. Reports always
               aggregated.
             </>
           ),
@@ -452,7 +452,7 @@ export function homeCopy(l: Locale) {
           assistants such as Claude or ChatGPT through a read-only remote MCP server, and to your own flows through the API
           and BigQuery. On <A to={h("/case-studies/incapto/")}>Incapto&apos;s Shopify store</A> (Online Store channel, June
           to July 2026) it recorded 96.5% of the revenue and 95.7% of the orders Shopify recorded. Analytics data is hosted
-          and processed only in the EU (Dublin). It is not a tool for following people: no profiles, no cohorts,{" "}
+          and processed only in the EU. It is not a tool for following people: no profiles, no cohorts,{" "}
           <A to={h("/use-cases/")}>no session replay</A>. Incapto&apos;s figures describe one store, not a market average.
         </>
       ),
@@ -534,7 +534,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
     {
       question: "Where is the data, and what do you store?",
       answer:
-        "Analytics data is hosted and processed only in the EU (Dublin). We store nothing on the device and no IPs. Data is pseudonymized and reports are always aggregated. Designed to comply with the GDPR (self-assessed, not certified).",
+        "Analytics data is hosted and processed only in the EU. We store nothing on the device and no IPs. Data is pseudonymized and reports are always aggregated. Designed to comply with the GDPR (self-assessed, not certified).",
     },
     {
       question: "How does the 95% guarantee work?",
@@ -584,7 +584,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
     {
       question: "¿Dónde están los datos y qué guardáis?",
       answer:
-        "Los datos de analítica se alojan y procesan solo en la UE (Dublín). No guardamos nada en el dispositivo ni IPs. Los datos están seudonimizados y los informes son siempre agregados. Diseñado para cumplir el RGPD (autoevaluación, no certificación).",
+        "Los datos de analítica se alojan y procesan solo en la UE. No guardamos nada en el dispositivo ni IPs. Los datos están seudonimizados y los informes son siempre agregados. Diseñado para cumplir el RGPD (autoevaluación, no certificación).",
     },
     {
       question: "¿Cómo funciona la garantía del 95 %?",

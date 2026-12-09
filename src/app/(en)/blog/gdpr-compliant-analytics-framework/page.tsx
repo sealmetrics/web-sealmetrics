@@ -213,7 +213,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             <p>Sealmetrics stores nothing on the device, and the browser properties read for its session identifier are assessed against the audience-measurement criteria. Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>/gdpr-analytics</Link> (in Germany an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>).</p>
             <h3 className={h3}>Transfers Outside the EU</h3>
             <p><strong>Schrems II</strong> (CJEU, 2020) invalidated the Privacy Shield framework, holding that US surveillance law did not offer adequate protection for EU personal data. In 2022 the Austrian, French and Italian authorities issued decisions finding specific Google Analytics implementations unlawful on transfer grounds. Those decisions predate the EU-US Data Privacy Framework adopted in July 2023, which US transfers can now rely on. Your DPO will still ask where analytics data is processed and by whom.</p>
-            <p>For Sealmetrics: analytics data is hosted and processed only in the EU (Dublin). Service emails go through Resend (US) under SCCs; the full list of sub-processors is Annex 3 of the <Link href="/dpa" className={link}>DPA</Link>.</p>
+            <p>For Sealmetrics: analytics data is hosted and processed only in the EU. Service emails go through Resend (US) under SCCs; the full list of sub-processors is Annex 3 of the <Link href="/dpa" className={link}>DPA</Link>.</p>
             <h2 className={h2}>How Sealmetrics Handles the GDPR</h2>
             <h3 className={h3}>Device Access and Personal Data</h3>
             <p>The reasoning has two parts. Nothing is stored on the user&apos;s device, but the tracker reads standard browser properties to compute a session identifier, which engages ePrivacy Article 5(3); Sealmetrics assesses that read against the audience-measurement criteria, and whether it is exempt from consent depends on your authority. And no persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are aggregated; that short-lived pseudonymised data, which is not anonymous, is processed under legitimate interest, Article 6(1)(f). This is our self-assessment; in Germany it is an open question.</p>
@@ -228,7 +228,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
               <li>What is retained is aggregate data containing no personal identifiers</li>
             </ul>
             <h3 className={h3}>EU Infrastructure</h3>
-            <p>Analytics data is hosted and processed only in the EU (Dublin). The sub-processor list is short — infrastructure and database hosting in Ireland, managed LLM inference in Paris for the optional Seal AI Private add-on, and a transactional email provider (Resend, US, under SCCs). The authoritative, always-current list is Annex 3 of the <Link href="/dpa" className={link}>DPA</Link>, which also sets out the notification procedure if sub-processors change. If you use LENS with your own LLM key instead, that provider is your contract, not our sub-processor.</p>
+            <p>Analytics data is hosted and processed only in the EU. The sub-processor list is short — infrastructure and database hosting in the EU (Noraina Limited), managed LLM inference in Paris for the optional Seal AI Private add-on, and a transactional email provider (Resend, US, under SCCs). The authoritative, always-current list is Annex 3 of the <Link href="/dpa" className={link}>DPA</Link>, which also sets out the notification procedure if sub-processors change. If you use LENS with your own LLM key instead, that provider is your contract, not our sub-processor.</p>
             <h2 className={h2}>Country-Specific Considerations</h2>
             <h3 className={h3}>Germany (TDDDG)</h3>
             <p>Germany&apos;s TDDDG (renamed from TTDSG in May 2024) regulates storing and reading information on devices in §25, with exemptions in §25(2).</p>
@@ -269,7 +269,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
             </ul>
             <h3 className={h3}>Step 3: Legal Documentation</h3>
             <p><strong>Privacy policy</strong> — add or update your analytics section, for example:</p>
-            <pre className={pre}><code>{"We use Sealmetrics for web analytics. Sealmetrics collects minimal\nusage data (pages viewed, referral sources, aggregate engagement)\nwithout cookies and without storing IP addresses. Nothing is stored\non your device; standard browser properties are read only to compute\na device hash. No persistent identifier is stored: that hash is\nre-keyed on Sealmetrics' servers with a daily key that is then\ndestroyed, so visits cannot be linked across days. This\npseudonymised data is processed on the basis of our legitimate\ninterest (GDPR Art. 6(1)(f)), the per-hit log is kept for one day,\nand reports are aggregated. Analytics data\nis retained for 24 months for trend analysis and hosted and\nprocessed only in the EU (Dublin, Ireland). You can object at\n[link to your objection page]; we will then stop loading the\nanalytics script for you."}</code></pre>
+            <pre className={pre}><code>{"We use Sealmetrics for web analytics. Sealmetrics collects minimal\nusage data (pages viewed, referral sources, aggregate engagement)\nwithout cookies and without storing IP addresses. Nothing is stored\non your device; standard browser properties are read only to compute\na device hash. No persistent identifier is stored: that hash is\nre-keyed on Sealmetrics' servers with a daily key that is then\ndestroyed, so visits cannot be linked across days. This\npseudonymised data is processed on the basis of our legitimate\ninterest (GDPR Art. 6(1)(f)), the per-hit log is kept for one day,\nand reports are aggregated. Analytics data\nis retained for 24 months for trend analysis and hosted and\nprocessed only in the EU. You can object at\n[link to your objection page]; we will then stop loading the\nanalytics script for you."}</code></pre>
             <p><strong>Internal records</strong>:</p>
             <ul className={dashList}>
               <li>What is stored, field by field, and how long (per-hit log one day, aggregated reports 24 months)</li>
@@ -323,7 +323,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
               <li><strong>Cookieless</strong>: nothing stored on the device; the browser properties read for the session identifier are assessed against the audience-measurement criteria</li>
               <li><strong>No IP storage</strong>: IPs are checked in flight for bots and not kept</li>
               <li><strong>Session-based</strong>: no stored persistent identifier (re-keyed daily), with no cross-day or cross-site tracking</li>
-              <li><strong>EU location</strong>: analytics data hosted and processed only in the EU (Dublin)</li>
+              <li><strong>EU location</strong>: analytics data hosted and processed only in the EU</li>
               <li><strong>Purpose limitation</strong>: audience measurement only — no advertising integrations, no data selling</li>
               <li><strong>Documented retention</strong>: 24 months, purged automatically</li>
             </ol>
@@ -338,7 +338,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
               <li><strong>Update your privacy policy</strong> with specific disclosures</li>
               <li><strong>Sign a DPA</strong> with your analytics provider</li>
             </ol>
-            <p>Sealmetrics is designed for that position: nothing stored on the device, no stored persistent identifier (re-keyed daily), no IP storage, analytics data hosted and processed only in the EU (Dublin), and 24-month retention with automatic purging.</p>
+            <p>Sealmetrics is designed for that position: nothing stored on the device, no stored persistent identifier (re-keyed daily), no IP storage, analytics data hosted and processed only in the EU, and 24-month retention with automatic purging.</p>
           </div>
 
           <CommercialModule hook="Preparing the analytics file for your DPO? Start with a setup that stores nothing on the device and no IP addresses." />

@@ -10,11 +10,11 @@ import { CommercialModule } from "@/components/ui/CommercialModule";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "Multi-Touch Attribution Fails Without Complete Data",
+  title: "Multi-Touch Attribution Fails When Data Is Missing",
   description:
     "Your attribution model is only as good as the data feeding it. When a share of touchpoints is missing, and not at random, every conclusion skews.",
   openGraph: {
-    title: "Why Multi-Touch Attribution Fails Without Complete Data",
+    title: "Why Multi-Touch Attribution Fails When Data Is Missing",
     description:
       "Attribution models built on partial data produce misleading results. Here is why the missing share skews every conclusion.",
     type: "article",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Why Multi-Touch Attribution Fails Without Complete Data",
+    title: "Why Multi-Touch Attribution Fails When Data Is Missing",
     description: "Attribution models built on partial data produce misleading results. Here is why the missing share skews every conclusion.",
     images: ["https://sealmetrics.com/og/blog/multi-touch-attribution-complete-data.png"],
   },
@@ -41,7 +41,7 @@ export default function MultiTouchAttributionPage() {
   return (
     <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Multi-Touch Attribution" }]} />
-      <JsonLd data={articleSchema({ headline: "Why Multi-Touch Attribution Fails Without Complete Data", description: "Attribution models need complete data to work.", ...dates, url: "/blog/multi-touch-attribution-complete-data", category: "Attribution", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
+      <JsonLd data={articleSchema({ headline: "Why Multi-Touch Attribution Fails When Data Is Missing", description: "Attribution models need complete data to work.", ...dates, url: "/blog/multi-touch-attribution-complete-data", category: "Attribution", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Multi-Touch Attribution", url: "/blog/multi-touch-attribution-complete-data" }])} />
       <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
@@ -51,7 +51,7 @@ export default function MultiTouchAttributionPage() {
             Attribution
           </span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-            Why Multi-Touch Attribution Fails Without Complete Data
+            Why Multi-Touch Attribution Fails When Data Is Missing
           </h1>
           <PostByline
               {...dates}
@@ -250,7 +250,7 @@ export default function MultiTouchAttributionPage() {
               href="/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              How Consent Banners Destroy Your Analytics Data
+              How Consent Banners Reduce What Your Analytics Measures
             </Link>
             <Link
               href="/blog/ai-agent-traffic-analytics"

@@ -39,7 +39,7 @@ export const woocommerceEn: ProblemLandingContent = {
     "A consent-gated analytics tag loses the shoppers who reject the banner, and the channel behind their orders goes with them. The Sealmetrics plugin tracks the WooCommerce funnel from product view to purchase without writing a cookie or collecting customer data, and installs from your dashboard in a few minutes.",
   heroPrimary: { label: "See the install", href: "#method" },
   heroSecondary: { label: "Compare with Shopify", href: "/platforms/shopify/" },
-  heroMicro: "WordPress 5.8+ · WooCommerce 6.0+ · PHP 7.4+ · no cookies · EU-hosted in Dublin",
+  heroMicro: "WordPress 5.8+ · WooCommerce 6.0+ · PHP 7.4+ · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -221,7 +221,7 @@ export const woocommerceEs: ProblemLandingContent = {
     "Una etiqueta de analítica que espera al consentimiento pierde a los compradores que rechazan el banner, y con ellos el canal que hay detrás de sus pedidos. El plugin de Sealmetrics mide el funnel de WooCommerce desde la ficha de producto hasta la compra sin escribir cookies ni recoger datos de clientes, y se instala desde tu dashboard en pocos minutos.",
   heroPrimary: { label: "Ver la instalación", href: "#method" },
   heroSecondary: { label: "Comparar con Shopify", href: "/es/platforms/shopify/" },
-  heroMicro: "WordPress 5.8+ · WooCommerce 6.0+ · PHP 7.4+ · sin cookies · alojado en Dublín",
+  heroMicro: "WordPress 5.8+ · WooCommerce 6.0+ · PHP 7.4+ · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

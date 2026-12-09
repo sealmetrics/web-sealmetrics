@@ -11,7 +11,7 @@ import {
 } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description:
       "En una tienda medida, GA4 no registró el 29% de las visitas. Compara 7 alternativas por completitud del dato, precio y features.",
     type: "article",
-    images: [ogImage("/es/blog/ga4-alternatives-enterprise/")],
+    images: [ogImageEs("/es/blog/ga4-alternatives-enterprise/")],
     url: "https://sealmetrics.com/es/blog/ga4-alternatives-enterprise/",
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "7 alternativas a GA4 para equipos de eCommerce en 2026",
     description: "En una tienda medida, GA4 no registró el 29% de las visitas. Compara 7 alternativas por completitud del dato, precio y features.",
-    images: [ogImage("/es/blog/ga4-alternatives-enterprise/")],
+    images: [ogImageEs("/es/blog/ga4-alternatives-enterprise/")],
   },
   alternates: {
     canonical: "https://sealmetrics.com/es/blog/ga4-alternatives-enterprise/",
@@ -207,7 +207,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
               integrado con Google Ads. Pero para equipos de eCommerce que
               gestionan atribución de revenue, optimización de campañas y
               asignación de presupuesto en mercados europeos, GA4 crea un conjunto
-              específico de problemas que ninguna configuración resuelve.
+              específico de problemas que ninguna configuración resuelve. Esta guía
+              trata el caso del eCommerce; para la categoría completa, herramientas
+              ligeras sin cookies incluidas, consulta nuestra comparativa de{" "}
+              <Link href="/es/alternatives/google-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">alternativas a Google Analytics</Link>.
             </p>
 
             <p>
@@ -510,8 +513,8 @@ export default function GA4AlternativesEnterpriseEsPage() {
               construye sobre dato agregado y sin cookies, no sobre estimaciones
               modeladas. LENS AI responde preguntas sobre tu analítica en
               lenguaje natural, ancladas en tu propio dato. La analítica de agentes, en desarrollo, separará el
-              tráfico de bots de IA de los visitantes humanos. El dato se procesa y
-              almacena exclusivamente en la UE.
+              tráfico de bots de IA de los visitantes humanos. El dato se aloja y
+              se trata en la UE.
             </p>
 
             <p>
@@ -884,7 +887,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
 
           <CommercialModule
             locale="es"
-            hook="¿Migrando de GA4 este trimestre? Compara tus números de GA4 con Sealmetrics sobre tu propio tráfico en una demo — 499 €/mes frente a los seis dígitos de GA360 o Adobe."
+            hook="¿Migrando de GA4 este trimestre? Compara tus números de GA4 con Sealmetrics sobre tu propio tráfico en una demo — 499 €/mes en anual frente a los seis dígitos de GA360 o Adobe."
           />
 
           {/* Relacionados */}
@@ -915,7 +918,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                 href="/es/alternatives/google-analytics"
                 className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
-                Alternativas a Google Analytics: 8 herramientas comparadas
+                Alternativas a Google Analytics: 9 opciones comparadas
               </Link>
             </div>
           </div>

@@ -29,7 +29,7 @@ export const completeDataEn: ProblemLandingContent = {
     "In Europe, consent banners, ad blockers and browser restrictions remove a large and uneven share of your traffic before GA4 records it. On one Shopify store measured side by side for 48 days, GA4 did not record 29% of visits. Sealmetrics measures without cookies and stores nothing on the device, and its total can be checked against real orders.",
   heroPrimary: { label: "See what the store showed", href: "#method" },
   heroSecondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
-  heroMicro: "Measured, not modelled · no cookies · last click per session · EU-hosted in Dublin",
+  heroMicro: "Measured, not modelled · no cookies · last click per session · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -144,7 +144,7 @@ export const completeDataEn: ProblemLandingContent = {
       { role: "CMO", need: "Allocate budget on the real channel mix.", how: "Channel revenue on every recorded session, counted without cookies, so paid and organic are judged on the same base.", link: { label: "Analytics for CMOs", href: "/for/cmo/" } },
       { role: "eCommerce manager", need: "Attribution that matches what the store recorded.", how: "Revenue per channel checked against the order total, with the purchase confirmed server-side on Shopify.", link: { label: "Analytics for eCommerce", href: "/for/ecommerce/" } },
       { role: "CTO / Analytics", need: "Data you can audit, without sampling or modelling.", how: "A 2.2 KB tracker, full-resolution BigQuery export, REST API and MCP server over the same dataset.", link: { label: "Analytics for CTOs", href: "/for/cto/" } },
-      { role: "DPO", need: "Measurement whose privacy design can be reviewed.", how: "No cookies, nothing stored on the device, no stored persistent identifier (re-keyed daily) and processing in Dublin. The data is pseudonymised, not anonymous.", link: { label: "Cookieless analytics", href: "/consentless-analytics/" } },
+      { role: "DPO", need: "Measurement whose privacy design can be reviewed.", how: "No cookies, nothing stored on the device, no stored persistent identifier (re-keyed daily) and processing in the EU. The data is pseudonymised, not anonymous.", link: { label: "Cookieless analytics", href: "/cookieless-analytics/" } },
     ],
   },
 
@@ -196,7 +196,7 @@ export const completeDataEn: ProblemLandingContent = {
     { question: "What does measured, not modelled, actually mean?", answer: "Analytics whose totals can be checked against something that really happened. Operationally: no cookie to expire, no sampling and no statistical gap-filling, with revenue attributed to the last click of each session. At Incapto that check was against Shopify's orders, where Sealmetrics recorded 96% of them and 97% of revenue." },
     { question: "How do I know my data is incomplete?", answer: "Run the data loss calculator for an estimate, then measure: keep GA4, add Sealmetrics for at least 30 days and compare both against the orders your store recorded. There is no benchmark to compare against: the gap depends on the store and the channel. If your measured gap is below 10%, you probably do not need to switch." },
     { question: "Does measured data mean Sealmetrics ignores privacy?", answer: "No. The architecture stores nothing on the device and stores no persistent identifier: no cookies, no stored IP addresses, and the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous, and the measurement is aggregate. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics." },
-    { question: "Where is this data stored?", answer: "Exclusively in Dublin, Ireland. The dashboard, the BigQuery export, the API and the MCP server all read the same EU-resident dataset." },
+    { question: "Where is this data hosted and processed?", answer: "In the EU. The dashboard, the BigQuery export, the API and the MCP server all read the same EU-resident dataset." },
   ],
 
   final: {
@@ -217,7 +217,7 @@ export const completeDataEs: ProblemLandingContent = {
     "En Europa, los banners de consentimiento, los ad-blockers y las restricciones del navegador eliminan una parte grande y desigual de tu tráfico antes de que GA4 la registre. En una tienda Shopify medida en paralelo durante 48 días, GA4 no registró el 29% de las visitas. Sealmetrics mide sin cookies y sin guardar nada en el dispositivo, y su total se puede contrastar con los pedidos reales.",
   heroPrimary: { label: "Ver lo que mostró la tienda", href: "#method" },
   heroSecondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
-  heroMicro: "Medido, no modelado · sin cookies · último clic por sesión · alojado en Dublín",
+  heroMicro: "Medido, no modelado · sin cookies · último clic por sesión · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -333,7 +333,7 @@ export const completeDataEs: ProblemLandingContent = {
       { role: "CMO", need: "Repartir el presupuesto sobre el mix real de canales.", how: "Ingresos por canal sobre cada sesión registrada, contada sin cookies, para juzgar pago y orgánico sobre la misma base.", link: { label: "Analítica para CMOs", href: "/es/for/cmo/" } },
       { role: "Responsable de eCommerce", need: "Una atribución que cuadre con lo que registró la tienda.", how: "Ingresos por canal contrastados con el total de pedidos, con la compra confirmada en servidor en Shopify.", link: { label: "Analítica para eCommerce", href: "/es/for/ecommerce/" } },
       { role: "CTO / Analítica", need: "Dato auditable, sin muestreo ni modelado.", how: "Un tracker de 2,2 KB, export a BigQuery a resolución completa, API REST y servidor MCP sobre el mismo dataset.", link: { label: "Analítica para CTOs", href: "/es/for/cto/" } },
-      { role: "DPO", need: "Una medición cuyo diseño de privacidad se pueda revisar.", how: "Sin cookies, sin guardar nada en el dispositivo, sin identificador persistente guardado (se vuelve a cifrar cada día) y con procesamiento en Dublín. El dato está seudonimizado, no es anónimo.", link: { label: "Analítica sin cookies", href: "/es/consentless-analytics/" } },
+      { role: "DPO", need: "Una medición cuyo diseño de privacidad se pueda revisar.", how: "Sin cookies, sin guardar nada en el dispositivo, sin identificador persistente guardado (se vuelve a cifrar cada día) y con procesamiento en la UE. El dato está seudonimizado, no es anónimo.", link: { label: "Analítica sin cookies", href: "/es/cookieless-analytics/" } },
     ],
   },
 
@@ -384,7 +384,7 @@ export const completeDataEs: ProblemLandingContent = {
     { question: "¿Qué significa exactamente «medido, no modelado»?", answer: "Analítica cuyos totales se pueden contrastar con algo que ocurrió de verdad. En la práctica: sin cookie que caduque, sin muestreo y sin relleno estadístico, con los ingresos atribuidos al último clic de cada sesión. En Incapto ese contraste se hizo con los pedidos de Shopify, donde Sealmetrics registró el 96% de los pedidos y el 97% de la facturación." },
     { question: "¿Cómo sé si mi dato está incompleto?", answer: "Usa la calculadora de pérdida de datos para una estimación y después mide: mantén GA4, añade Sealmetrics durante al menos 30 días y compara ambos con los pedidos que registró tu tienda. No hay un valor de referencia con el que compararte: la brecha depende de la tienda y del canal. Si tu brecha medida está por debajo del 10%, probablemente no necesitas cambiar." },
     { question: "¿Medir sin modelar significa que Sealmetrics ignora la privacidad?", answer: "No. La arquitectura no guarda nada en el dispositivo ni guarda ningún identificador persistente: sin cookies, sin guardar direcciones IP, y el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos. El dato está seudonimizado, no es anónimo, y la medición es agregada. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics." },
-    { question: "¿Dónde se almacenan estos datos?", answer: "Exclusivamente en Dublín, Irlanda. El dashboard, el export a BigQuery, la API y el servidor MCP leen el mismo dataset residente en la UE." },
+    { question: "¿Dónde se alojan y se tratan estos datos?", answer: "En la UE. El dashboard, el export a BigQuery, la API y el servidor MCP leen el mismo dataset residente en la UE." },
   ],
 
   final: {

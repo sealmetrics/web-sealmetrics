@@ -50,7 +50,7 @@ export default function Page() {
           name: "Rafa Jiménez",
           jobTitle: "Founder & CEO, Sealmetrics",
           description:
-            "20+ years in European eCommerce analytics. Founder of Sealmetrics, a cookieless, first-party analytics platform hosted in Dublin. Former digital marketer, agency founder and advisor to European retail groups.",
+            "20+ years in European eCommerce analytics. Founder of Sealmetrics, a cookieless, first-party analytics platform hosted in the EU. Former digital marketer, agency founder and advisor to European retail groups.",
           url: "/authors/rafa-jimenez",
           sameAs: [
             "https://www.linkedin.com/in/rafajimenez/",
@@ -87,7 +87,7 @@ export default function Page() {
 
       <TldrBlock
         answer={
-          <>Rafa Jiménez is the founder and CEO of <strong>Sealmetrics</strong>, a European cookieless web analytics platform hosted in Dublin. He spent 20+ years in European eCommerce — first as a digital marketer, then as an agency founder, then advising retail groups — before building Sealmetrics to solve the problem he kept seeing: teams making revenue decisions on data that GA4, the pixel and the CRM all reported differently.</>
+          <>Rafa Jiménez is the founder and CEO of <strong>Sealmetrics</strong>, a European cookieless web analytics platform hosted in the EU. He spent 20+ years in European eCommerce — first as a digital marketer, then as an agency founder, then advising retail groups — before building Sealmetrics to solve the problem he kept seeing: teams making revenue decisions on data that GA4, the pixel and the CRM all reported differently.</>
         }
         bullets={[
           <>Founded Sealmetrics in 2024 to give European eCommerce teams a single, defensible source of truth.</>,

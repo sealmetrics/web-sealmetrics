@@ -20,14 +20,14 @@ export function WhatIsV3({ locale = "en", muted = false }: Props) {
         title: "¿Qué es Sealmetrics?",
         definition: (
           <>
-            Sealmetrics es una plataforma de analítica web <strong>sin cookies, server-side y alojada en UE</strong> que mide el tráfico europeo de forma agregada, sin guardar nada en el dispositivo y sin identificador persistente. Fundada en 2024, alojada en Dublín, la usan más de 2.000 equipos eCommerce europeos para decisiones de presupuesto que el CFO firma.
+            Sealmetrics es una plataforma de analítica web <strong>sin cookies, server-side y alojada en UE</strong> que mide el tráfico europeo de forma agregada, sin guardar nada en el dispositivo y sin identificador persistente. Fundada en 2024, alojada en la UE, la usan más de 2.000 equipos eCommerce europeos para decisiones de presupuesto que el CFO firma.
           </>
         ),
         factsTitle: "Hechos clave",
         facts: [
           { k: "Categoría", v: "Analítica web sin cookies para empresas europeas" },
           { k: "Fundada", v: "2024" },
-          { k: "Sede", v: "España · Datos en Dublín, Irlanda" },
+          { k: "Sede", v: "España · Datos en la UE" },
           { k: "Clientes", v: "2.000+ eCommerce europeos (hoteles, DTC, medios)" },
           { k: "Precio", v: "Desde 499€/mes con facturación anual" },
           { k: "Compliance", v: "Diseñado para cumplir el RGPD (autoevaluado, no certificado) · datos de visitantes alojados y procesados en la UE" },
@@ -39,14 +39,14 @@ export function WhatIsV3({ locale = "en", muted = false }: Props) {
         title: "What is Sealmetrics?",
         definition: (
           <>
-            Sealmetrics is a <strong>cookieless, server-side, EU-hosted web analytics</strong> platform that measures European traffic in aggregate, with nothing stored on the device and no persistent identifier. Founded in 2024, hosted in Dublin, used by 2,000+ European eCommerce teams for budget decisions the CFO signs against.
+            Sealmetrics is a <strong>cookieless, server-side, EU-hosted web analytics</strong> platform that measures European traffic in aggregate, with nothing stored on the device and no persistent identifier. Founded in 2024, hosted in the EU, used by 2,000+ European eCommerce teams for budget decisions the CFO signs against.
           </>
         ),
         factsTitle: "Key facts",
         facts: [
           { k: "Category", v: "Cookieless web analytics for European enterprises" },
           { k: "Founded", v: "2024" },
-          { k: "Headquarters", v: "Spain · Data in Dublin, Ireland" },
+          { k: "Headquarters", v: "Spain · Data in the EU" },
           { k: "Customers", v: "2,000+ European eCommerce (hotels, DTC, media)" },
           { k: "Pricing", v: "From €499/month on annual billing" },
           { k: "Compliance", v: "Designed with GDPR in mind · visitor data hosted and processed in the EU" },

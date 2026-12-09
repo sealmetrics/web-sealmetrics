@@ -229,7 +229,7 @@ export default function Page() {
               <Link href="/gdpr-analytics" className={linkCls}>
                 GDPR analytics
               </Link>
-              . From €499/mo, hosted only in Dublin, first
+              . From €499/mo billed annually, hosted only in the EU, first
               decision-ready report inside a week.
               <br />
               <span className="text-muted-light">The catch —</span> it is not
@@ -298,9 +298,9 @@ export default function Page() {
                   </tr>
                   <tr>
                     <td className="py-3 pr-4 font-medium">Sealmetrics</td>
-                    <td className="py-3 pr-4">From €499/mo</td>
+                    <td className="py-3 pr-4">From €499/mo billed annually</td>
                     <td className="py-3 pr-4">Depends on your authority and what you measure · no cookies, nothing stored on the device</td>
-                    <td className="py-3">Yes — Dublin only</td>
+                    <td className="py-3">Yes — EU only</td>
                   </tr>
                 </tbody>
               </table>

@@ -72,7 +72,7 @@ export default function FirstPartyDataCollectionEsPage() {
           </p>
         </div>
 
-        <CommercialModule locale="es" hook="Sealmetrics es first-party por diseño: tu dominio, tus datos, alojados en Dublín. Mira qué cambia eso en tus cifras." />
+        <CommercialModule locale="es" hook="Sealmetrics es first-party por diseño: tu dominio, tus datos, alojados en la UE. Mira qué cambia eso en tus cifras." />
 
         <RelatedGlossaryTerms slug="first-party-data-collection" locale="es" />
 

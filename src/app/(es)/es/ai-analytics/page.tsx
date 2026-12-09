@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: "¿Existe analítica con IA diseñada pensando en el RGPD?",
-    a: "Sealmetrics es analítica con IA diseñada para cumplir el RGPD desde la arquitectura (autoevaluado, no certificado). La capa de medición no usa cookies ni guarda identificadores persistentes (el dato está seudonimizado, no es anónimo), y la capa de IA corre sobre infraestructura privada y alojada en la UE. Con LENS private AI, la inferencia corre sobre un modelo open-weight (gpt-oss-120b, Apache 2.0) alojado por Scaleway en París, mientras tu dato analítico permanece en Dublín — ambos en la UE. Los datos de analítica se alojan y procesan solo en la UE, nunca se comparten con ninguna empresa y nunca se usa para entrenar modelos de terceros.",
+    a: "Sealmetrics es analítica con IA diseñada para cumplir el RGPD desde la arquitectura (autoevaluado, no certificado). La capa de medición no usa cookies ni guarda identificadores persistentes (el dato está seudonimizado, no es anónimo), y la capa de IA corre sobre infraestructura privada y alojada en la UE. Con LENS private AI, la inferencia corre sobre un modelo open-weight (gpt-oss-120b, Apache 2.0) alojado por Scaleway en París, mientras tu dato analítico permanece en la UE. Los datos de analítica se alojan y procesan solo en la UE, nunca se comparten con ninguna empresa y nunca se usa para entrenar modelos de terceros.",
   },
   {
     q: "¿Puedo conectar ChatGPT o Claude a mi analítica?",
@@ -96,7 +96,7 @@ const pillars = [
   {
     eyebrow: "El algoritmo",
     title: "IA privada, en la UE",
-    body: "LENS private AI ejecuta la inferencia sobre un modelo open-weight (gpt-oss-120b) alojado por Scaleway en París, mientras tu dato permanece en Dublín. Procesado solo en la UE, nunca se comparte, nunca entrena modelos de terceros.",
+    body: "LENS private AI ejecuta la inferencia sobre un modelo open-weight (gpt-oss-120b) alojado por Scaleway en París, mientras tu dato permanece en la UE. Procesado solo en la UE, nunca se comparte, nunca entrena modelos de terceros.",
     metric: "Solo UE",
     metricLabel: "inferencia + almacenamiento",
   },
@@ -129,7 +129,7 @@ const comparisonRows: Array<{ feature: string; generic: string; native: string }
   { feature: "Respuestas plausibles pero falsas", generic: "Alto — una columna de staging parece real", native: "Acotado por estructura" },
   { feature: "Exposición de dato personal", generic: "Posible — las filas en bruto llevan PII", native: "No se guardan identificadores directos; el identificador de sesión está seudonimizado y es efímero" },
   { feature: "Dónde corre la inferencia", generic: "Credenciales del warehouse a un modelo de EE. UU.", native: "IA privada en la UE, o tu clave" },
-  { feature: "Ubicación del dato", generic: "Mayormente EE. UU.", native: "UE — Dublín + París" },
+  { feature: "Ubicación del dato", generic: "Mayormente EE. UU.", native: "UE, con inferencia de IA en París" },
   { feature: "Atribución", generic: "Lo que el esquema codifique", native: "Último clic por sesión" },
   { feature: "Tiempo a la primera respuesta", generic: "Construir pipelines + dashboards", native: "Conecta el MCP, pregunta en palabras" },
 ];
@@ -339,7 +339,7 @@ export default function AiAnalyticsEsPage() {
                 analítica cookieless
               </Link>
               . La inferencia corre sobre un modelo open-weight (gpt-oss-120b) alojado por Scaleway en París; tu
-              dato analítico permanece en Dublín. Ambos en la UE — nunca compartido, nunca usado para
+              dato analítico permanece en la UE. Nunca compartido, nunca usado para
               entrenar modelos de terceros. ¿Prefieres tu propia stack? Usa tu clave de Anthropic, OpenAI o
               Gemini.
             </p>
@@ -422,7 +422,7 @@ export default function AiAnalyticsEsPage() {
           </div>
           <p className="mt-10 text-[15px] leading-[1.6] text-ink-soft max-w-[720px]">
             El caso de privacidad se apoya en la arquitectura, no en un certificado — diseñado para cumplir el RGPD (autoevaluado, no certificado),
-            datos de visitantes alojados y procesados en la UE (Dublín), DPA incluido. Para la postura completa, ve{" "}
+            datos de visitantes alojados y procesados en la UE, DPA incluido. Para la postura completa, ve{" "}
             <Link href="/es/security" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
               seguridad y cumplimiento
             </Link>{" "}
@@ -447,7 +447,7 @@ export default function AiAnalyticsEsPage() {
             </h2>
             <p className="mt-6 text-[16.5px] leading-[1.65] text-ink-soft">
               Cuatro pasos, unos dos minutos. Lo que distingue esto de cualquier otro MCP de analítica
-              es lo que hay detrás: el dato de visitante vive solo en la UE, alojado en Dublín; el
+              es lo que hay detrás: el dato de visitante vive solo en la UE; el
               modelo corre en Scaleway en París o con tu propia clave; y la medición es agregada y
               no guarda identificadores directos; el identificador de sesión está seudonimizado y es efímero, así que no hay identificador personal persistente que entregar a un modelo. La atribución
               es a último clic sobre dato medido, no modelado — mira{" "}

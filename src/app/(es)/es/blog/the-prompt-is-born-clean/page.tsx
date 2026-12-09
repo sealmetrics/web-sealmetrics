@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/the-prompt-is-born-clean/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/the-prompt-is-born-clean.png"],
+    images: ["https://sealmetrics.com/og/es/blog/the-prompt-is-born-clean.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "El prompt nace limpio",
     description: "Enmascarar datos, firmar contratos y fijar plazos de retención es limpiar después. La analítica sin cookies y sin identificador persistente lo evita antes: no hay identificador de visitante que enviar al modelo.",
-    images: ["https://sealmetrics.com/og/blog/the-prompt-is-born-clean.png"],
+    images: ["https://sealmetrics.com/og/es/blog/the-prompt-is-born-clean.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

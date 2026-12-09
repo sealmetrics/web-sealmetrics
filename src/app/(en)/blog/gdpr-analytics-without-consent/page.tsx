@@ -111,7 +111,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             framework — including country-by-country authority guidance —
             lives on the{" "}
             <Link
-              href="/consentless-analytics"
+              href="/cookieless-analytics"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
               consent and analytics pillar
@@ -413,7 +413,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
               href="/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              How Consent Banners Destroy Your Analytics Data
+              How Consent Banners Reduce What Your Analytics Measures
             </Link>
             <Link
               href="/blog/eu-digital-omnibus-cookie-banners-analytics"
