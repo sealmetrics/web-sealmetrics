@@ -214,7 +214,7 @@ export default function MeetSealAiPageEs() {
 
             <CommercialModule
               locale="es"
-              hook="¿Quieres ver a Seal AI responder sobre tu tráfico y no sobre capturas de pantalla? En una demo le haces tus propias preguntas, con los datos del día listos antes de las 6 AM y sin que tu dato salga de la UE."
+              hook="¿Quieres ver a Seal AI responder sobre tu tráfico y no sobre capturas de pantalla? En una demo le haces tus propias preguntas, con tus datos en tiempo real y sin que tu dato salga de la UE."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">

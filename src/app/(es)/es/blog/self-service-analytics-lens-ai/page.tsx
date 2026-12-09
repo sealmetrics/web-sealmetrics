@@ -387,7 +387,7 @@ export default function Page() {
 
           <CommercialModule
             locale="es"
-            hook="¿Cuántas preguntas de «sácame los números» encola tu analista cada semana? Trae tres a una demo y ve a LENS resolverlas sobre tu dato real, con los datos del día listos antes de las 6 AM."
+            hook="¿Cuántas preguntas de «sácame los números» encola tu analista cada semana? Trae tres a una demo y ve a LENS resolverlas sobre tu dato real."
           />
 
           <div className="mt-16 pt-10 border-t border-warm-100">
