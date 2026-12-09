@@ -17,8 +17,9 @@ import { V5Page } from "@/components/v5";
  * analytics" to "verified analytics for AI agents". Brand/entity piece, signed
  * by Sealmetrics (Organization author), no search demand in GSC.
  *
- * OPEN GAPS (do not publish with these open): P1 date of the change, P2 what
- * actually changed in the product, P3 EN version of the founder's quote.
+ * Gaps P1-P3 closed by Rafa on 9 Dec 2026: the change dates from 7 Dec 2026
+ * (text says "December 2026"); P2 text follows his own words (focus change,
+ * not new features); P3 EN quote is the proposed version, not corrected.
  *
  * Sources (checked 9 Dec 2026):
  * - Case study /case-studies/incapto (case-studies.tsx): Shopify, 48 days,
@@ -137,7 +138,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
             <Link href="/" className={link}>Sealmetrics, verified analytics for AI agents</Link>, changed its category
-            on [PENDIENTE RAFA: fecha del cambio]. Teams now query their analytics with AI assistants, and they need
+            in December 2026. Teams now query their analytics with AI assistants, and they need
             figures that are measured and can be checked against their own sales. Privacy does not go away: it becomes
             the base of the product, not the argument for buying it.
           </p>
@@ -204,13 +205,20 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             </p>
             <p>
               <strong>What exists today.</strong> A REST API, a read-only MCP server, BigQuery export in every plan
-              (you pay Google for storage and queries) and 9 reports. What changed in the product with the new
-              positioning, and when: [PENDIENTE RAFA: qué cambió de verdad y cuándo].
+              (you pay Google for storage and queries) and 9 reports.
+            </p>
+            <p>
+              <strong>What changed, and why.</strong> The change is one of focus, not of features: the API and the MCP
+              server already existed, and what is new is that we put agents at the centre. Our most sophisticated
+              customers make heavy use of the API and MCP, not only for their own use but also to build automations
+              with their marketing agents. Agents need data they can trust. An agent that makes decisions every hour
+              on wrong data drifts a long way by the end of the week (an illustration, not a measured figure). We want
+              to lead in verified analytics for AI agents.
             </p>
 
             <h2 className={h2}>Privacy is no longer our engine. It&apos;s our core.</h2>
             <blockquote className="border-l-2 border-warm-200 pl-5 font-serif italic text-text-secondary">
-              [PENDIENTE RAFA: validar versión EN] &ldquo;We will never stop being privacy-first. We always will be. But
+              &ldquo;We will never stop being privacy-first. We always will be. But
               privacy is no longer our engine. It&apos;s our core.&rdquo;
               <footer className="mt-2 text-[0.9rem] not-italic text-text-tertiary">Rafa Jiménez, founder</footer>
             </blockquote>

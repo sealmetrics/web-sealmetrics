@@ -116,7 +116,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
             <Link href="/es" className={link}>Sealmetrics, analítica verificada para agentes de IA</Link>, cambió su
-            categoría el [PENDIENTE RAFA: fecha del cambio]. Los equipos consultan ahora su analítica con asistentes de
+            categoría en diciembre de 2026. Los equipos consultan ahora su analítica con asistentes de
             IA y necesitan cifras medidas que puedan comprobar con sus propias ventas. La privacidad no desaparece: pasa
             a ser la base del producto, no el argumento para comprarlo.
           </p>
@@ -185,8 +185,15 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             </p>
             <p>
               <strong>Qué hay hoy.</strong> Una API REST, un servidor MCP de solo lectura, exportación a BigQuery en todos
-              los planes (pagas a Google el almacenamiento y las consultas) y 9 informes. Qué cambió en el producto con
-              el nuevo posicionamiento y cuándo: [PENDIENTE RAFA: qué cambió de verdad y cuándo].
+              los planes (pagas a Google el almacenamiento y las consultas) y 9 informes.
+            </p>
+            <p>
+              <strong>Qué cambió y por qué.</strong> El cambio es de enfoque, no de funciones: la API y el MCP ya
+              existían, y lo nuevo es que ponemos a los agentes en el centro. Nuestros clientes más sofisticados hacen un
+              uso intensivo de la API y del MCP, no solo para su propio uso, sino también para crear automatizaciones
+              con sus agentes de marketing. Los agentes necesitan datos en los que confiar. Un agente que toma
+              decisiones cada hora con datos incorrectos se desvía mucho al final de la semana (es un ejemplo, no una
+              cifra medida). Queremos ser punta de lanza en la analítica verificada para agentes de IA.
             </p>
 
             <h2 className={h2}>La privacidad ya no es nuestro motor. Es nuestro core.</h2>
