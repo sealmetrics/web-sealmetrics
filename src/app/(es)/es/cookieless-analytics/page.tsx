@@ -120,7 +120,7 @@ const MEASURE_ROWS: [string, string, string][] = [
   ],
   [
     "Frescura",
-    "El día anterior está completo antes de las 6:00; los datos son en tiempo real, en minutos desde el hit, y el indicador «Last hit» se actualiza cada minuto",
+    "Los datos son en tiempo real, en minutos desde el hit, y el indicador «Last hit» se actualiza cada minuto",
     "Recuento de visitantes activos",
   ],
   [

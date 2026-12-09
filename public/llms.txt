@@ -98,8 +98,6 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
   than GA4 and 103× smaller than Matomo (uncompressed script size, measured 3 December 2026).
 - LENS AI is deprecated and will be removed. Its automated anomaly detection and
   forecasting were never activated and will not ship.
-- The data SLA is that the previous day is complete before 6 AM. It is not a
-  real-time guarantee.
 
 ## Pillars (start here)
 - /complete-data — Pillar for the problem "GA4 does not reflect reality": the four losses (consent, ad blockers, ITP, sampling), the measured Incapto gap (29% of visits, 45% of pageviews), why there is no universal figure, a five-step method to measure your own gap, and what complete data does not mean
@@ -357,7 +355,7 @@ Sealmetrics is also available in Spanish. The Spanish surface mirrors the Englis
 
 Pillars (ES):
 - /es/complete-data — Pilar del problema «GA4 no refleja la realidad»: las cuatro pérdidas, la brecha medida en Incapto (29% de visitas, 45% de páginas vistas), por qué no hay una cifra universal, un método en cinco pasos para medir la tuya y lo que datos completos no significa
-- /es/cookieless-analytics — Plataforma de analítica sin cookies para eCommerce y hoteles: qué mide y qué no (sin recurrentes, multitoque, multidispositivo ni tiempo real), cómo mide Sealmetrics (tracker JavaScript de 2,2 KB, pedidos de Shopify por webhook, sin identificador persistente guardado, datos seudonimizados alojados en la UE), GA4 con Consent Mode (modelado) frente a datos medidos, cómo elegir plataforma, los casos de Incapto y Palladium, y qué se puede afirmar y qué no sobre el consentimiento
+- /es/cookieless-analytics — Plataforma de analítica sin cookies para eCommerce y hoteles: qué mide y qué no (sin recurrentes, multitoque ni multidispositivo), cómo mide Sealmetrics (tracker JavaScript de 2,2 KB, pedidos de Shopify por webhook, sin identificador persistente guardado, datos seudonimizados alojados en la UE), GA4 con Consent Mode (modelado) frente a datos medidos, cómo elegir plataforma, los casos de Incapto y Palladium, y qué se puede afirmar y qué no sobre el consentimiento
 - /es/cuando-hace-falta-consentimiento — Qué exige la norma de consentimiento a la analítica y cómo está hecho Sealmetrics, contestado para el marketer con dibujos: qué hace una herramienta con cookies en el dispositivo frente al almacenamiento vacío, sin identificador persistente guardado (nueva clave cada día), las tres preguntas de la excepción de medición de audiencia de ePrivacy, las condiciones que comprueba un DPO, qué tienes y qué no (sin recurrentes, sin remarketing), el error de instalación de meter datos personales en las URL, tabla por país, textos listos para el DPO y la política de privacidad, y 30 días en paralelo con GA4. Si hace falta consentimiento depende de cada autoridad; en Alemania no está asentado
 
 Core pages (ES):

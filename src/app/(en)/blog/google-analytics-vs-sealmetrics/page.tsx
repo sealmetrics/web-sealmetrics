@@ -276,7 +276,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
                     <tr><td className={td}>Traffic sources &amp; referrers</td><td className={td}>Yes</td><td className={td}></td></tr>
                     <tr><td className={td}>Device / browser / OS</td><td className={td}>Yes</td><td className={td}></td></tr>
                     <tr><td className={td}>Geolocation</td><td className={td}>City-level</td><td className={td}>Country-level</td></tr>
-                    <tr><td className={td}>Real-time data</td><td className={td}>Yes</td><td className={td}>(under 2 min)</td></tr>
+                    <tr><td className={td}>Data freshness</td><td className={td}>Realtime report available</td><td className={td}>Real-time data, aggregated; no live view of active visitors</td></tr>
                 </tbody>
               </table>
             </div>

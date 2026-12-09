@@ -100,8 +100,8 @@
     "date": "2026-12-08"
   },
   "/how-it-works/": {
-    "hash": "452ebbbf075c5403",
-    "date": "2026-12-08"
+    "hash": "038182c90a020fc9",
+    "date": "2026-12-09"
   },
   "/blog/": {
     "hash": "2dd49e1a70be2e9f",
@@ -188,7 +188,7 @@
     "date": "2026-08-13"
   },
   "/cookieless-analytics/": {
-    "hash": "aa5e600c0503cf20",
+    "hash": "aaab17282b1be120",
     "date": "2026-12-09"
   },
   "/open/what-we-wont-do/": {
@@ -284,8 +284,8 @@
     "date": "2026-12-08"
   },
   "/es/how-it-works/": {
-    "hash": "8b8e9af50c28f046",
-    "date": "2026-12-08"
+    "hash": "3af93b9f71f4bada",
+    "date": "2026-12-09"
   },
   "/es/blog/": {
     "hash": "db92b608b16c38ee",
@@ -348,7 +348,7 @@
     "date": "2026-08-13"
   },
   "/es/cookieless-analytics/": {
-    "hash": "173fe46a58d09120",
+    "hash": "a8d3fc1034a284dd",
     "date": "2026-12-09"
   },
   "/es/alternatives/google-analytics/": {
@@ -520,8 +520,8 @@
     "date": "2026-12-08"
   },
   "/es/blog/best-web-analytics-tool/": {
-    "hash": "7fd4a274daff7ad2",
-    "date": "2026-12-08"
+    "hash": "5d85bcf3b47a4e6e",
+    "date": "2026-12-09"
   },
   "/es/blog/meet-seal-ai/": {
     "hash": "6b7762177c75b4e7",
@@ -600,7 +600,7 @@
     "date": "2026-08-07"
   },
   "/es/vs/matomo/": {
-    "hash": "b271b6839f7a9390",
+    "hash": "a3c9383fc1aa16ab",
     "date": "2026-12-09"
   },
   "/es/demo/thank-you/": {
@@ -860,8 +860,8 @@
     "date": "2026-09-04"
   },
   "/blog/best-web-analytics-tool/": {
-    "hash": "9afa5f59b9a6ce28",
-    "date": "2026-12-08"
+    "hash": "c03c04a02b66e1cb",
+    "date": "2026-12-09"
   },
   "/blog/analytics-tools-http-requests/": {
     "hash": "90172a49d347c718",
@@ -1016,7 +1016,7 @@
     "date": "2026-08-07"
   },
   "/vs/matomo/": {
-    "hash": "db769e15b3ca30d9",
+    "hash": "9cc69600adf98d6c",
     "date": "2026-12-09"
   },
   "/demo/thank-you/": {
@@ -1268,11 +1268,11 @@
     "date": "2026-12-05"
   },
   "/es/cuenta-gratis/": {
-    "hash": "2fdc6b4e862c61eb",
+    "hash": "3f56b983a42c47e6",
     "date": "2026-12-09"
   },
   "/free-account/": {
-    "hash": "96b3a736918f3594",
+    "hash": "004c514499a5c311",
     "date": "2026-12-09"
   },
   "/blog/why-ga4-misses-traffic/": {
@@ -1656,28 +1656,28 @@
     "date": "2026-12-08"
   },
   "/docs/billing/features-comparison/": {
-    "hash": "14b3c7dbe20a683c",
-    "date": "2026-12-08"
+    "hash": "093709c655eca832",
+    "date": "2026-12-09"
   },
   "/docs/billing/": {
-    "hash": "ffd806286ed91674",
-    "date": "2026-12-08"
+    "hash": "953454c9b38fb8ec",
+    "date": "2026-12-09"
   },
   "/docs/billing/invoices/": {
     "hash": "f483369679a5272e",
     "date": "2026-12-08"
   },
   "/docs/billing/plans/enterprise/": {
-    "hash": "a015e9d5418d4a4c",
-    "date": "2026-12-08"
+    "hash": "b84f37e4b6f748a8",
+    "date": "2026-12-09"
   },
   "/docs/billing/plans/growth/": {
-    "hash": "e187907f9e2a5cff",
-    "date": "2026-12-08"
+    "hash": "2c71d00c64adaada",
+    "date": "2026-12-09"
   },
   "/docs/billing/plans/scale/": {
-    "hash": "72bba6446dfa9682",
-    "date": "2026-12-08"
+    "hash": "54d19682edd51203",
+    "date": "2026-12-09"
   },
   "/docs/billing/seal-ai-private/": {
     "hash": "0726cacc4c8b2c78",
@@ -2660,8 +2660,8 @@
     "date": "2026-12-08"
   },
   "/blog/google-analytics-vs-sealmetrics/": {
-    "hash": "2bf21e24aa548003",
-    "date": "2026-12-08"
+    "hash": "9b85545194e91173",
+    "date": "2026-12-09"
   },
   "/blog/long-term-analytics-data-retention/": {
     "hash": "cc9f3d6ebcf1e8b5",
@@ -2676,8 +2676,8 @@
     "date": "2026-12-08"
   },
   "/blog/sealmetrics-vs-plausible/": {
-    "hash": "d2e49427fb354ef4",
-    "date": "2026-12-08"
+    "hash": "b03ec0cca529d1a9",
+    "date": "2026-12-09"
   },
   "/es/privacy-template/": {
     "hash": "378fd6bda7a977c1",

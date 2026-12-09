@@ -121,7 +121,7 @@ const MEASURE_ROWS: [string, string, string][] = [
   ],
   [
     "Freshness",
-    "The previous day is complete before 06:00; data is real-time, within minutes of the hit, and a “Last hit” indicator refreshes every minute",
+    "Data is real-time, within minutes of the hit, and a “Last hit” indicator refreshes every minute",
     "Counts of active visitors",
   ],
   [

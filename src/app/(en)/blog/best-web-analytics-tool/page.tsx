@@ -74,7 +74,7 @@ const requirements = [
     id: "req-3",
     title: "Real time in every dashboard",
     bar: "Sub-minute ingest, same freshness across the full report set, holds at peak",
-    seal: "Real time across all dashboards and funnels. Contractual commitment stated separately: data complete before 6 AM",
+    seal: "Real-time data across all dashboards and funnels",
     score: 2,
   },
   {
