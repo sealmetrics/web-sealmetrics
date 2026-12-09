@@ -355,7 +355,7 @@ export const hub: Record<L, Page> = {
         paras: ["Each pillar is a criterion from the definition. The ones already published are linked; the others will be linked as they come out."],
         cards: [
           { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data" },
-          { title: "Real-time data", text: "Aggregated data the agent can read minutes after each hit. In preparation." },
+          { title: "Real-time data", text: "Aggregated data the agent can read minutes after each hit, and how to check how fresh it is.", href: "/ai-agents/real-time" },
           { title: "Data that explains itself", text: "Definitions and limits published next to the figures. In preparation." },
           { title: "Connects in minutes", text: "Hosted MCP server, REST API and BigQuery export. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics" },
           { title: "Safe access", text: "Read-only access and one site per query. In preparation." },
@@ -456,7 +456,7 @@ export const hub: Record<L, Page> = {
         paras: ["Cada pilar es un criterio de la definición. Los ya publicados llevan enlace; los demás se enlazarán a medida que salgan."],
         cards: [
           { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos" },
-          { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer minutos después de cada hit. En preparación." },
+          { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer minutos después de cada hit, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real" },
           { title: "Un dato que se explica solo", text: "Definiciones y límites publicados junto a las cifras. En preparación." },
           { title: "Se conecta en minutos", text: "Servidor MCP alojado, API REST y exportación a BigQuery. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics" },
           { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación." },
@@ -595,7 +595,7 @@ export const pillar1: Record<L, Page> = {
           "Definition and criteria: [verified analytics](/verified-analytics) and the [category overview](/ai-agents).",
           "Connect an agent: [connect your agent](/ai-analytics).",
           "Related glossary entries: [cookieless analytics](/glossary/cookieless-analytics), [data loss in analytics](/glossary/data-loss-in-analytics), [Verified Analytics](/glossary/verified-analytics) and [MCP](/glossary/mcp).",
-          "Real-time data, data that explains itself, safe access, and EU data with honest limits: in preparation. They will be linked here as they are published.",
+          "Real-time data: [pillar 2](/ai-agents/real-time). Data that explains itself, safe access, and EU data with honest limits: in preparation. They will be linked here as they are published.",
         ],
       },
     ],
@@ -686,7 +686,7 @@ export const pillar1: Record<L, Page> = {
           "Definición y criterios: [analítica verificada](/es/analitica-verificada) y la [visión general de la categoría](/es/agentes-ia).",
           "Conectar un agente: [conecta tu agente](/es/ai-analytics).",
           "Entradas relacionadas del glosario: [analítica sin cookies](/es/glossary/cookieless-analytics), [pérdida de datos en analítica](/es/glossary/data-loss-in-analytics), [Analítica verificada](/es/glossary/verified-analytics) y [MCP](/es/glossary/mcp).",
-          "Datos en tiempo real, un dato que se explica solo, acceso seguro y datos en la UE con límites honestos: en preparación. Se enlazarán aquí a medida que se publiquen.",
+          "Datos en tiempo real: [pilar 2](/es/agentes-ia/datos-en-tiempo-real). Un dato que se explica solo, acceso seguro y datos en la UE con límites honestos: en preparación. Se enlazarán aquí a medida que se publiquen.",
         ],
       },
     ],
@@ -721,6 +721,224 @@ export const pillar1: Record<L, Page> = {
     ownerLine: OWNER.es,
     cta: {
       hook: "No des la diferencia por buena sin más. Abre una cuenta gratis, conecta tu asistente y compara sus totales con la exportación de tu tienda. La cuenta gratuita tiene 1 millón de eventos humanos en total y no pide tarjeta.",
+      secondary: { href: "/es/demo", label: "Reserva una demo" },
+    },
+  },
+};
+
+/* ------------------------------------------------------------------ */
+/* Brief 16: pillar 2, real-time data                                   */
+/* Conditioned (CMO, 9 Dec): no "guaranteed" until the /sla PR is       */
+/* merged; no Black Friday / Cyber Monday until the CTO archives the    */
+/* metrics; no alerts; "no live view" in the same block as the label.   */
+/* ------------------------------------------------------------------ */
+
+export const pillar2: Record<L, Page> = {
+  en: {
+    url: "/ai-agents/real-time",
+    kicker: "Pillar 2 of 6",
+    h1: "Real-time data your agent can act on",
+    description:
+      "Real-time data in Sealmetrics: reports, the API and the hosted MCP server read hits as they are processed, with no daily batch. What it means for an AI agent and how to check it yourself.",
+    citable:
+      "Real-time data: reports, the API and the MCP server read hits as they are processed, with no daily batch to wait for. There is no separate live view. For an AI agent that queries every hour, that means it reads the current aggregated figures, not yesterday's, and you can check them yourself.",
+    caveat: `**What “verified” means here.** ${CAVEAT.en}`,
+    readTime: "5 min read",
+    sections: [
+      {
+        h2: "Why does an AI agent need current data?",
+        paras: [
+          "An agent that queries your analytics every hour decides with whatever it reads at that moment. If the figure is a day old, the agent works on yesterday, which is of little use when a campaign is running or traffic is moving fast.",
+          "The agents are yours: they act, Sealmetrics does not. What we provide is the data they read, with no daily batch in between.",
+        ],
+      },
+      {
+        h2: "How is real-time data available to the agent?",
+        table: {
+          head: ["Where", "What the agent or you read", "Access"],
+          rows: [
+            ["Reports", "Aggregated figures in the dashboard, such as the Overview report.", "Sign in to your account."],
+            ["API", "The same aggregated data, queried by your own code or agent.", "REST API with an API key."],
+            ["Hosted MCP server", "The same aggregated data, queried by an AI assistant.", "42 read-only tools. The hosted server cannot write anything."],
+          ],
+        },
+        after: [
+          "The three read the same aggregated, pseudonymised data, hosted in the EU. Steps to connect an assistant are in [connect your agent](/ai-analytics).",
+        ],
+      },
+      {
+        h2: "How can you check it yourself?",
+        paras: ["You do not need to trust the label. A short test shows how fresh the data is on your own site."],
+        steps: [
+          {
+            name: "Visit your own site",
+            text: "Open a page of your site in a normal browser window and note the time.",
+          },
+          {
+            name: "Look at the Last hit stamp",
+            text: "In the Overview report, the Last hit stamp shows the time of the last hit received. It updates around one minute after a visit is recorded.",
+          },
+          {
+            name: "Ask your agent",
+            text: "Connect the read-only MCP server and ask the agent for today's visits. Compare what it reads with the Overview report.",
+          },
+        ],
+      },
+      {
+        h2: "What does real-time data not include?",
+        paras: ["Knowing the limits matters as much as the label:"],
+        list: [
+          "There is no separate live view, and no live view of individual visitors: reports are aggregated.",
+          "No reconstruction of a single user's journey: Sealmetrics keeps no persistent user identifier.",
+          "No promise of an exact delay: the Last hit stamp is a way to check, not a guaranteed latency.",
+        ],
+      },
+      {
+        h2: "Where do the other pillars go from here?",
+        list: [
+          "Definition and criteria: [verified analytics](/verified-analytics) and the [category overview](/ai-agents).",
+          "Pillar 1: [measured, not modeled](/ai-agents/measured-data).",
+          "Connect an agent: [connect your agent](/ai-analytics).",
+          "Related glossary entries: [cookieless analytics](/glossary/cookieless-analytics), [Verified Analytics](/glossary/verified-analytics) and [MCP](/glossary/mcp).",
+          "Data that explains itself, safe access, and EU data with honest limits: in preparation. They will be linked here as they are published.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "What does real-time data mean in Sealmetrics?",
+        answer: "Reports, the API and the MCP server read hits as they are processed, with no daily batch to wait for. There is no separate live view.",
+      },
+      {
+        question: "Is there a live view of my visitors?",
+        answer: "No. Reports are aggregated, so there is no live view of individual visitors. You see aggregated figures as hits are processed.",
+      },
+      {
+        question: "How can an AI agent read the data?",
+        answer: "Through the hosted MCP server, which has 42 read-only tools, or through the REST API. The hosted server cannot write anything.",
+      },
+      {
+        question: "How can I check how fresh the data is?",
+        answer: "Visit a page of your own site and look at the Last hit stamp in the Overview report. It shows the time of the last hit received and updates around one minute after a visit is recorded. It is a way to check, not a guaranteed latency.",
+      },
+      {
+        question: "Does it show the journey of each user?",
+        answer: "No. Sealmetrics reports aggregated, pseudonymised data and keeps no persistent user identifier, so it does not rebuild a single user's journey.",
+      },
+    ],
+    faqHeading: "Questions about real-time data",
+    crumbs: [{ label: "Verified analytics for AI agents", href: "/ai-agents" }, { label: "Real-time data" }],
+    crumbSchema: [
+      { name: "Verified analytics for AI agents", url: "/ai-agents" },
+      { name: "Real-time data", url: "/ai-agents/real-time" },
+    ],
+    ownerLine: OWNER.en,
+    cta: {
+      hook: "Check the freshness on your own site. Open a free account, visit a page and watch it arrive in the report. The free account has 1 million human events in total and needs no card.",
+      secondary: { href: "/demo", label: "Book a demo" },
+    },
+  },
+  es: {
+    url: "/es/agentes-ia/datos-en-tiempo-real",
+    kicker: "Pilar 2 de 6",
+    h1: "Datos en tiempo real que tu agente puede usar",
+    description:
+      "Datos en tiempo real en Sealmetrics: los informes, la API y el servidor MCP alojado leen los hits según se procesan, sin lote diario. Qué implica para un agente de IA y cómo comprobarlo tú mismo.",
+    citable:
+      "Datos en tiempo real: los informes, la API y el servidor MCP leen los hits según se procesan, sin esperar a un lote diario. No hay una vista en vivo aparte. Para un agente de IA que consulta cada hora, significa que lee las cifras agregadas actuales, no las de ayer, y tú puedes comprobarlas.",
+    caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
+    readTime: "5 min de lectura",
+    sections: [
+      {
+        h2: "¿Por qué necesita un agente de IA datos actuales?",
+        paras: [
+          "Un agente que consulta tu analítica cada hora decide con lo que lee en ese momento. Si la cifra tiene un día, el agente trabaja con lo de ayer, que sirve de poco cuando hay una campaña en marcha o el tráfico se mueve rápido.",
+          "Los agentes son tuyos: actúan ellos, Sealmetrics no. Lo que ponemos es el dato que leen, sin un lote diario por medio.",
+        ],
+      },
+      {
+        h2: "¿Cómo accede el agente a los datos en tiempo real?",
+        table: {
+          head: ["Dónde", "Qué leen el agente o tú", "Acceso"],
+          rows: [
+            ["Informes", "Cifras agregadas en el panel, como el informe Overview.", "Inicia sesión en tu cuenta."],
+            ["API", "Los mismos datos agregados, consultados por tu código o tu agente.", "API REST con una clave de API."],
+            ["Servidor MCP alojado", "Los mismos datos agregados, consultados por un asistente de IA.", "42 herramientas de solo lectura. El servidor alojado no puede escribir nada."],
+          ],
+        },
+        after: [
+          "Las tres leen los mismos datos agregados y seudonimizados, alojados en la UE. Los pasos para conectar un asistente están en [conecta tu agente](/es/ai-analytics).",
+        ],
+      },
+      {
+        h2: "¿Cómo puedes comprobarlo tú mismo?",
+        paras: ["No hace falta fiarse de la etiqueta. Una prueba corta muestra lo fresco que es el dato en tu propia web."],
+        steps: [
+          {
+            name: "Visita tu propia web",
+            text: "Abre una página de tu web en una ventana normal del navegador y anota la hora.",
+          },
+          {
+            name: "Mira la marca Last hit",
+            text: "En el informe Overview, la marca Last hit muestra la hora del último hit recibido. Se actualiza en torno a un minuto después de una visita registrada.",
+          },
+          {
+            name: "Pregunta a tu agente",
+            text: "Conecta el servidor MCP de solo lectura y pide al agente las visitas de hoy. Compara lo que lee con el informe Overview.",
+          },
+        ],
+      },
+      {
+        h2: "¿Qué no incluyen los datos en tiempo real?",
+        paras: ["Conocer los límites importa tanto como la etiqueta:"],
+        list: [
+          "No hay una vista en vivo aparte, ni una vista en vivo de visitantes individuales: los informes son agregados.",
+          "No se reconstruye el recorrido de un usuario concreto: Sealmetrics no guarda un identificador de usuario persistente.",
+          "No se promete un retraso exacto: la marca Last hit sirve para comprobar, no es una latencia garantizada.",
+        ],
+      },
+      {
+        h2: "¿Adónde llevan los demás pilares?",
+        list: [
+          "Definición y criterios: [analítica verificada](/es/analitica-verificada) y la [visión general de la categoría](/es/agentes-ia).",
+          "Pilar 1: [medido, no modelado](/es/agentes-ia/datos-medidos).",
+          "Conectar un agente: [conecta tu agente](/es/ai-analytics).",
+          "Entradas relacionadas del glosario: [analítica sin cookies](/es/glossary/cookieless-analytics), [Analítica verificada](/es/glossary/verified-analytics) y [MCP](/es/glossary/mcp).",
+          "Un dato que se explica solo, acceso seguro y datos en la UE con límites honestos: en preparación. Se enlazarán aquí a medida que se publiquen.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "¿Qué significan los datos en tiempo real en Sealmetrics?",
+        answer: "Los informes, la API y el servidor MCP leen los hits según se procesan, sin esperar a un lote diario. No hay una vista en vivo aparte.",
+      },
+      {
+        question: "¿Hay una vista en vivo de mis visitantes?",
+        answer: "No. Los informes son agregados, así que no hay una vista en vivo de visitantes individuales. Ves cifras agregadas según se procesan los hits.",
+      },
+      {
+        question: "¿Cómo puede leer los datos un agente de IA?",
+        answer: "Por el servidor MCP alojado, que tiene 42 herramientas de solo lectura, o por la API REST. El servidor alojado no puede escribir nada.",
+      },
+      {
+        question: "¿Cómo compruebo lo fresco que es el dato?",
+        answer: "Visita una página de tu propia web y mira la marca Last hit del informe Overview. Muestra la hora del último hit recibido y se actualiza en torno a un minuto después de una visita registrada. Sirve para comprobar, no es una latencia garantizada.",
+      },
+      {
+        question: "¿Muestra el recorrido de cada usuario?",
+        answer: "No. Sealmetrics informa de datos agregados y seudonimizados y no guarda un identificador de usuario persistente, así que no reconstruye el recorrido de un usuario concreto.",
+      },
+    ],
+    faqHeading: "Preguntas sobre datos en tiempo real",
+    crumbs: [{ label: "Analítica verificada para agentes de IA", href: "/es/agentes-ia" }, { label: "Datos en tiempo real" }],
+    crumbSchema: [
+      { name: "Analítica verificada para agentes de IA", url: "/es/agentes-ia" },
+      { name: "Datos en tiempo real", url: "/es/agentes-ia/datos-en-tiempo-real" },
+    ],
+    ownerLine: OWNER.es,
+    cta: {
+      hook: "Comprueba la frescura en tu propia web. Abre una cuenta gratis, visita una página y mírala llegar al informe. La cuenta gratuita tiene 1 millón de eventos humanos en total y no pide tarjeta.",
       secondary: { href: "/es/demo", label: "Reserva una demo" },
     },
   },

@@ -2740,19 +2740,19 @@
     "date": "2026-12-09"
   },
   "/ai-agents/": {
-    "hash": "102d9f10443c5a5f",
+    "hash": "9d885296a444447f",
     "date": "2026-12-09"
   },
   "/ai-agents/measured-data/": {
-    "hash": "9a038e877e0eb150",
+    "hash": "8acc068d49fcb089",
     "date": "2026-12-09"
   },
   "/es/agentes-ia/datos-medidos/": {
-    "hash": "4ef4ad85e8b0816a",
+    "hash": "49fd8367f1f41a73",
     "date": "2026-12-09"
   },
   "/es/agentes-ia/": {
-    "hash": "acb6634304a72707",
+    "hash": "f66fdd840a85ced2",
     "date": "2026-12-09"
   },
   "/es/analitica-verificada/": {
@@ -2777,6 +2777,14 @@
   },
   "/verified-analytics/": {
     "hash": "50671d94f1f6b477",
+    "date": "2026-12-09"
+  },
+  "/ai-agents/real-time/": {
+    "hash": "2682289c7858cfa8",
+    "date": "2026-12-09"
+  },
+  "/es/agentes-ia/datos-en-tiempo-real/": {
+    "hash": "793fea2d17afe79d",
     "date": "2026-12-09"
   }
 }
