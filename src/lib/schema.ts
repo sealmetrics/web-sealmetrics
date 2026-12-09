@@ -80,7 +80,7 @@ export function organizationSchema() {
           height: 32,
         },
         description:
-          "The source of truth for revenue in European eCommerce: measures traffic without cookies, powers revenue decisions with LENS AI, and is designed with the GDPR in mind (self-assessed, not certified). Enterprise-grade alternative to GA360, Adobe Analytics and Piwik PRO.",
+          "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants. Designed with the GDPR in mind (self-assessed, not certified); visitor data hosted and processed in the EU.",
         foundingDate: "2024-03-22",
         // References the canonical Person node emitted by the author page.
         // It used to restate him as "Rafa Jimenez" (no accent) pointing at
@@ -157,6 +157,7 @@ export function organizationSchema() {
         "@id": `${SITE_URL}/#website`,
         name: ORG_NAME,
         url: pageHref(),
+        description: "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants.",
         inLanguage: ["en", "es"],
         publisher: { "@id": `${SITE_URL}/#organization` },
       },
@@ -249,23 +250,23 @@ export function softwareApplicationSchema(opts?: { locale?: "en" | "es" }) {
     inLanguage: locale,
     description:
       locale === "es"
-        ? "La fuente de verdad del revenue para eCommerce europeo. Mide el tráfico sin cookies, sostiene decisiones de inversión con LENS AI y está diseñada pensando en el RGPD (autoevaluada, no certificada). Alternativa a GA360 y Adobe Analytics."
-        : "The source of truth for revenue in European eCommerce. Measures traffic without cookies, powers revenue decisions with LENS AI, and is designed with the GDPR in mind (self-assessed, not certified). Alternative to GA360 and Adobe Analytics.",
+        ? "Sealmetrics es una plataforma de analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA. Diseñada pensando en el RGPD (autoevaluada, no certificada)."
+        : "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants. Designed with the GDPR in mind (self-assessed, not certified).",
     featureList:
       locale === "es"
         ? [
             "Medición sin cookies",
-            "Sin identificador persistente",
+            "Sin identificador persistente guardado",
             "Diseñada pensando en el RGPD y ePrivacy (autoevaluada, no certificada)",
             "Atribución de ingresos a último clic",
-            "LENS AI — pregunta a tus datos en lenguaje natural",
+            "Servidor MCP alojado de solo lectura para asistentes de IA",
           ]
         : [
       "Cookieless tracking",
-      "No persistent identifier",
+      "No stored persistent identifier",
       "Designed with the GDPR and ePrivacy in mind (self-assessed, not certified)",
       "Revenue attribution",
-      "LENS AI — ask your data in plain language",
+      "Hosted read-only MCP server for AI assistants",
     ],
     offers: {
       "@type": "AggregateOffer",
