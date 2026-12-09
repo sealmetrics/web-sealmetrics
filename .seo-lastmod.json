@@ -2740,19 +2740,19 @@
     "date": "2026-12-09"
   },
   "/ai-agents/": {
-    "hash": "ab7e5fcc3800315e",
+    "hash": "ae9431a7c57b6cc7",
     "date": "2026-12-09"
   },
   "/ai-agents/measured-data/": {
-    "hash": "8acc068d49fcb089",
+    "hash": "ce395dd718e89e6c",
     "date": "2026-12-09"
   },
   "/es/agentes-ia/datos-medidos/": {
-    "hash": "49fd8367f1f41a73",
+    "hash": "4917bc53fc640e67",
     "date": "2026-12-09"
   },
   "/es/agentes-ia/": {
-    "hash": "5609d996b593711c",
+    "hash": "f0b409d8696b52f4",
     "date": "2026-12-09"
   },
   "/es/analitica-verificada/": {
@@ -2780,11 +2780,19 @@
     "date": "2026-12-09"
   },
   "/ai-agents/real-time/": {
-    "hash": "70935c109ba68c66",
+    "hash": "c0ebae5b2c883f91",
     "date": "2026-12-09"
   },
   "/es/agentes-ia/datos-en-tiempo-real/": {
-    "hash": "c1d21212b1ce801b",
+    "hash": "843426b3f0e695c4",
+    "date": "2026-12-09"
+  },
+  "/ai-agents/clear-semantics/": {
+    "hash": "5ea14484fd697a11",
+    "date": "2026-12-09"
+  },
+  "/es/agentes-ia/datos-sin-ambiguedad/": {
+    "hash": "1ed5e1a107c1f156",
     "date": "2026-12-09"
   }
 }

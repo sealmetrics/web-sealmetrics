@@ -356,7 +356,7 @@ export const hub: Record<L, Page> = {
         cards: [
           { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data" },
           { title: "Real-time data", text: "Aggregated data the agent can read as hits are processed, and how to check how fresh it is.", href: "/ai-agents/real-time" },
-          { title: "Data that explains itself", text: "Definitions and limits published next to the figures. In preparation." },
+          { title: "Data that explains itself", text: "Definitions, attribution rule and limits published in the docs, readable by an agent.", href: "/ai-agents/clear-semantics" },
           { title: "Connects in minutes", text: "Hosted MCP server, REST API and BigQuery export. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics" },
           { title: "Safe access", text: "Read-only access and one site per query. In preparation." },
           { title: "EU data, and honest limits", text: "Analytics data hosted in the EU and what we do not claim. In preparation." },
@@ -457,7 +457,7 @@ export const hub: Record<L, Page> = {
         cards: [
           { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos" },
           { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer según se procesan los hits, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real" },
-          { title: "Un dato que se explica solo", text: "Definiciones y límites publicados junto a las cifras. En preparación." },
+          { title: "Un dato que se explica solo", text: "Definiciones, regla de atribución y límites publicados en las docs, legibles por un agente.", href: "/es/agentes-ia/datos-sin-ambiguedad" },
           { title: "Se conecta en minutos", text: "Servidor MCP alojado, API REST y exportación a BigQuery. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics" },
           { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación." },
           { title: "Datos en la UE y límites honestos", text: "Datos de analítica alojados en la UE y lo que no afirmamos. En preparación." },
@@ -595,7 +595,7 @@ export const pillar1: Record<L, Page> = {
           "Definition and criteria: [verified analytics](/verified-analytics) and the [category overview](/ai-agents).",
           "Connect an agent: [connect your agent](/ai-analytics).",
           "Related glossary entries: [cookieless analytics](/glossary/cookieless-analytics), [data loss in analytics](/glossary/data-loss-in-analytics), [Verified Analytics](/glossary/verified-analytics) and [MCP](/glossary/mcp).",
-          "Real-time data: [pillar 2](/ai-agents/real-time). Data that explains itself, safe access, and EU data with honest limits: in preparation. They will be linked here as they are published.",
+          "Real-time data: [pillar 2](/ai-agents/real-time). Data that explains itself: [pillar 3](/ai-agents/clear-semantics). Safe access and EU data with honest limits: in preparation. They will be linked here as they are published.",
         ],
       },
     ],
@@ -686,7 +686,7 @@ export const pillar1: Record<L, Page> = {
           "Definición y criterios: [analítica verificada](/es/analitica-verificada) y la [visión general de la categoría](/es/agentes-ia).",
           "Conectar un agente: [conecta tu agente](/es/ai-analytics).",
           "Entradas relacionadas del glosario: [analítica sin cookies](/es/glossary/cookieless-analytics), [pérdida de datos en analítica](/es/glossary/data-loss-in-analytics), [Analítica verificada](/es/glossary/verified-analytics) y [MCP](/es/glossary/mcp).",
-          "Datos en tiempo real: [pilar 2](/es/agentes-ia/datos-en-tiempo-real). Un dato que se explica solo, acceso seguro y datos en la UE con límites honestos: en preparación. Se enlazarán aquí a medida que se publiquen.",
+          "Datos en tiempo real: [pilar 2](/es/agentes-ia/datos-en-tiempo-real). Un dato que se explica solo: [pilar 3](/es/agentes-ia/datos-sin-ambiguedad). Acceso seguro y datos en la UE con límites honestos: en preparación. Se enlazarán aquí a medida que se publiquen.",
         ],
       },
     ],
@@ -804,10 +804,10 @@ export const pillar2: Record<L, Page> = {
         h2: "Where do the other pillars go from here?",
         list: [
           "Definition and criteria: [verified analytics](/verified-analytics) and the [category overview](/ai-agents).",
-          "Pillar 1: [measured, not modeled](/ai-agents/measured-data).",
+          "Pillar 1: [measured, not modeled](/ai-agents/measured-data). Pillar 3: [data that explains itself](/ai-agents/clear-semantics).",
           "Connect an agent: [connect your agent](/ai-analytics).",
           "Related glossary entries: [cookieless analytics](/glossary/cookieless-analytics), [Verified Analytics](/glossary/verified-analytics) and [MCP](/glossary/mcp).",
-          "Data that explains itself, safe access, and EU data with honest limits: in preparation. They will be linked here as they are published.",
+          "Safe access and EU data with honest limits: in preparation. They will be linked here as they are published.",
         ],
       },
     ],
@@ -915,10 +915,10 @@ export const pillar2: Record<L, Page> = {
         h2: "¿Adónde llevan los demás pilares?",
         list: [
           "Definición y criterios: [analítica verificada](/es/analitica-verificada) y la [visión general de la categoría](/es/agentes-ia).",
-          "Pilar 1: [medido, no modelado](/es/agentes-ia/datos-medidos).",
+          "Pilar 1: [medido, no modelado](/es/agentes-ia/datos-medidos). Pilar 3: [un dato que se explica solo](/es/agentes-ia/datos-sin-ambiguedad).",
           "Conectar un agente: [conecta tu agente](/es/ai-analytics).",
           "Entradas relacionadas del glosario: [analítica sin cookies](/es/glossary/cookieless-analytics), [Analítica verificada](/es/glossary/verified-analytics) y [MCP](/es/glossary/mcp).",
-          "Un dato que se explica solo, acceso seguro y datos en la UE con límites honestos: en preparación. Se enlazarán aquí a medida que se publiquen.",
+          "Acceso seguro y datos en la UE con límites honestos: en preparación. Se enlazarán aquí a medida que se publiquen.",
         ],
       },
     ],
@@ -953,6 +953,220 @@ export const pillar2: Record<L, Page> = {
     ownerLine: OWNER.es,
     cta: {
       hook: "Comprueba la frescura en tu propia web. Abre una cuenta gratis, visita una página y mírala llegar al informe. La cuenta gratuita tiene 1 millón de eventos humanos en total y no pide tarjeta.",
+      secondary: { href: "/es/demo", label: "Reserva una demo" },
+    },
+  },
+};
+
+/* ------------------------------------------------------------------ */
+/* Brief 17: pillar 3, data that explains itself                         */
+/* Conditioned (CMO, 9 Dec): attribution sentence checked against        */
+/* content/docs/faq/attribution.mdx; only metrics that exist in the      */
+/* docs; no OSI mention; no alerts; tool names from the mcp repo.        */
+/* ------------------------------------------------------------------ */
+
+export const pillar3: Record<L, Page> = {
+  en: {
+    url: "/ai-agents/clear-semantics",
+    kicker: "Pillar 3 of 6",
+    h1: "Data that explains itself: definitions an agent can read",
+    description:
+      "Each figure should carry its definition, attribution rule and limit. What Sealmetrics publishes and how an agent reads it through the read-only MCP server.",
+    citable:
+      "Data that explains itself has its definition, its attribution rule and its limit published where an agent can read them, so it does not have to guess. Sealmetrics publishes them in its docs, readable through the hosted MCP server, which has 42 read-only tools and cannot write anything.",
+    lead: [`${DISAMBIGUATION.en} The full definition and the criteria are on [verified analytics](/verified-analytics).`],
+    caveat: `**What “verified” means here.** ${CAVEAT.en}`,
+    readTime: "5 min read",
+    sections: [
+      {
+        h2: "Why does an agent need the definition next to the number?",
+        paras: [
+          "A person who sees a figure they do not understand stops and asks what it means. An agent that queries your analytics every hour does not stop: it uses the figure as it reads it. If a figure comes without its definition, its attribution rule or its limit, the agent fills the gap with a guess, and repeats the guess every time it asks.",
+          "The agents are yours: they act, Sealmetrics does not. What we can do is publish the definitions where an agent can read them.",
+        ],
+      },
+      {
+        h2: "What does Sealmetrics publish for each metric?",
+        table: {
+          head: ["What is published", "Where", "Limit"],
+          rows: [
+            ["Metric definitions, one sentence each", "[Report definitions](/docs/reports/definitions/) in the docs.", "Only metrics that exist in the docs. None is invented for this page."],
+            ["The attribution rule", "[Attribution model](/docs/faq/attribution/) in the docs.", "Last-click: conversions are credited to the traffic source of the session in which they fire. No other model is offered."],
+            ["The limits of the data", "This page, the [category overview](/ai-agents) and each pillar.", "Stated plainly, with no superlatives."],
+            ["What “verified” means", "The caveat on every page of the category.", "Not a third-party audit and not a certification."],
+          ],
+        },
+      },
+      {
+        h2: "How does an agent read the definitions?",
+        paras: ["Through the hosted MCP server, which is read-only. These tools exist for it:"],
+        list: [
+          "`search_docs` and `get_doc` search and read the published docs.",
+          "`get_marketing_playbook` and `get_troubleshooting_guide` return guidance for common questions.",
+          "`list_property_keys` and `get_property_values` list the custom properties and their values on a site.",
+          "`list_channel_rules` and `test_channel_rules` show how traffic is assigned to channels. `test_channel_rules` only tests: the hosted server cannot write anything.",
+        ],
+        after: ["The steps to connect an assistant are in [connect your agent](/ai-analytics)."],
+      },
+      {
+        h2: "How is a visit attributed?",
+        paras: [
+          "Sealmetrics uses last-click attribution: a conversion is credited to the traffic source of the session in which it fires, not to a tracked user. This is the rule in the [attribution docs](/docs/faq/attribution/). Multi-touch attribution is not offered.",
+        ],
+      },
+      {
+        h2: "When is Sealmetrics not the right tool?",
+        paras: ["Choose something else if you need any of these:"],
+        list: [
+          "To rebuild the journey of a single user: Sealmetrics reports aggregated, pseudonymised data and does not rebuild the journey of an individual user across visits.",
+          "A generic semantic layer over your own data warehouse: the definitions here describe Sealmetrics data only.",
+          "A replacement for a BI tool: Sealmetrics reports web analytics, it does not model your whole business.",
+        ],
+      },
+      {
+        h2: "Where do the other pillars go from here?",
+        list: [
+          "Definition and criteria: [verified analytics](/verified-analytics) and the [category overview](/ai-agents).",
+          "Pillar 1: [measured, not modeled](/ai-agents/measured-data). Pillar 2: [real-time data](/ai-agents/real-time).",
+          "Connect an agent: [connect your agent](/ai-analytics).",
+          "Related glossary entries: [cookieless analytics](/glossary/cookieless-analytics), [Verified Analytics](/glossary/verified-analytics) and [MCP](/glossary/mcp). See how it works without cookies in our [cookieless analytics guide](/cookieless-analytics/).",
+          "Safe access and EU data with honest limits: in preparation. They will be linked here as they are published.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "What does it mean that data explains itself?",
+        answer: "The definition, the attribution rule and the limit of each figure are published where an agent can read them, so it does not have to guess what it is reading. Sealmetrics publishes them in its docs, readable through the MCP server.",
+      },
+      {
+        question: "Which attribution model does Sealmetrics use?",
+        answer: "Last-click: a conversion is credited to the traffic source of the session in which it fires, not to a tracked user. Multi-touch attribution is not offered.",
+      },
+      {
+        question: "How can an AI agent read the definitions?",
+        answer: "Through the hosted MCP server, which has 42 read-only tools, for example search_docs and get_doc for the docs. The hosted server cannot write anything.",
+      },
+      {
+        question: "Is this a semantic layer for my data warehouse?",
+        answer: "No. The definitions describe Sealmetrics web analytics data only. Sealmetrics is not a generic semantic layer and does not replace a BI tool.",
+      },
+      {
+        question: "Does Sealmetrics measure AI agents?",
+        answer: "No. We don't measure agents. We give your agents measured data.",
+      },
+    ],
+    faqHeading: "Questions about data that explains itself",
+    crumbs: [{ label: "Verified analytics for AI agents", href: "/ai-agents" }, { label: "Data that explains itself" }],
+    crumbSchema: [
+      { name: "Verified analytics for AI agents", url: "/ai-agents" },
+      { name: "Data that explains itself", url: "/ai-agents/clear-semantics" },
+    ],
+    ownerLine: OWNER.en,
+    cta: {
+      hook: "Read the definitions with your own agent. Open a free account, connect your assistant and ask it what a figure means. The free account has 1 million human events in total and needs no card.",
+      secondary: { href: "/demo", label: "Book a demo" },
+    },
+  },
+  es: {
+    url: "/es/agentes-ia/datos-sin-ambiguedad",
+    kicker: "Pilar 3 de 6",
+    h1: "Un dato que se explica solo: definiciones que un agente puede leer",
+    description:
+      "Cada cifra debería llevar su definición, regla de atribución y límite. Qué publica Sealmetrics y cómo lo lee un agente por el servidor MCP de solo lectura.",
+    citable:
+      "Un dato que se explica solo tiene su definición, su regla de atribución y su límite publicados donde un agente puede leerlos, para que no tenga que adivinar. Sealmetrics los publica en sus docs, legibles por el servidor MCP alojado, que tiene 42 herramientas de solo lectura y no puede escribir nada.",
+    lead: [`${DISAMBIGUATION.es} La definición completa y los criterios están en [analítica verificada](/es/analitica-verificada).`],
+    caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
+    readTime: "5 min de lectura",
+    sections: [
+      {
+        h2: "¿Por qué necesita un agente la definición junto al número?",
+        paras: [
+          "Una persona que ve una cifra que no entiende se detiene y pregunta qué significa. Un agente que consulta tu analítica cada hora no se detiene: usa la cifra tal como la lee. Si una cifra llega sin su definición, su regla de atribución o su límite, el agente rellena el hueco con una suposición, y la repite cada vez que pregunta.",
+          "Los agentes son tuyos: actúan ellos, Sealmetrics no. Lo que sí podemos hacer es publicar las definiciones donde un agente pueda leerlas.",
+        ],
+      },
+      {
+        h2: "¿Qué publica Sealmetrics de cada métrica?",
+        table: {
+          head: ["Qué se publica", "Dónde", "Límite"],
+          rows: [
+            ["Definiciones de métricas, una frase cada una", "[Definiciones de los informes](/docs/reports/definitions/) en las docs (en inglés).", "Solo métricas que existen en las docs. Ninguna se inventa para esta página."],
+            ["La regla de atribución", "[Modelo de atribución](/docs/faq/attribution/) en las docs (en inglés).", "Último clic: la conversión se atribuye a la fuente de tráfico de la sesión en la que ocurre. No se ofrece otro modelo."],
+            ["Los límites del dato", "Esta página, la [visión general de la categoría](/es/agentes-ia) y cada pilar.", "Dichos con claridad, sin superlativos."],
+            ["Qué significa «verificada»", "La aclaración que lleva cada página de la categoría.", "No es una auditoría de un tercero ni una certificación."],
+          ],
+        },
+      },
+      {
+        h2: "¿Cómo lee un agente las definiciones?",
+        paras: ["Por el servidor MCP alojado, que es de solo lectura. Existen estas herramientas:"],
+        list: [
+          "`search_docs` y `get_doc` buscan y leen las docs publicadas.",
+          "`get_marketing_playbook` y `get_troubleshooting_guide` devuelven guías para preguntas habituales.",
+          "`list_property_keys` y `get_property_values` listan las propiedades personalizadas de un sitio y sus valores.",
+          "`list_channel_rules` y `test_channel_rules` muestran cómo se asigna el tráfico a los canales. `test_channel_rules` solo prueba: el servidor alojado no puede escribir nada.",
+        ],
+        after: ["Los pasos para conectar un asistente están en [conecta tu agente](/es/ai-analytics)."],
+      },
+      {
+        h2: "¿Cómo se atribuye una visita?",
+        paras: [
+          "Sealmetrics usa atribución por último clic: una conversión se atribuye a la fuente de tráfico de la sesión en la que ocurre, no a un usuario rastreado. Es la regla de las [docs de atribución](/docs/faq/attribution/). No se ofrece atribución multitáctil.",
+        ],
+      },
+      {
+        h2: "¿Cuándo no somos la herramienta adecuada?",
+        paras: ["Elige otra si necesitas alguna de estas cosas:"],
+        list: [
+          "Reconstruir el recorrido de un usuario concreto: Sealmetrics informa de datos agregados y seudonimizados y no reconstruye el recorrido de un usuario concreto entre visitas.",
+          "Una capa semántica genérica sobre tu propio almacén de datos: las definiciones de aquí describen solo los datos de Sealmetrics.",
+          "Sustituir una herramienta de BI: Sealmetrics informa de analítica web, no modela todo tu negocio.",
+        ],
+      },
+      {
+        h2: "¿Adónde llevan los demás pilares?",
+        list: [
+          "Definición y criterios: [analítica verificada](/es/analitica-verificada) y la [visión general de la categoría](/es/agentes-ia).",
+          "Pilar 1: [medido, no modelado](/es/agentes-ia/datos-medidos). Pilar 2: [datos en tiempo real](/es/agentes-ia/datos-en-tiempo-real).",
+          "Conectar un agente: [conecta tu agente](/es/ai-analytics).",
+          "Entradas relacionadas del glosario: [analítica sin cookies](/es/glossary/cookieless-analytics), [Analítica verificada](/es/glossary/verified-analytics) y [MCP](/es/glossary/mcp). Mira cómo funciona sin cookies en nuestra [guía de analítica sin cookies](/es/cookieless-analytics/).",
+          "Acceso seguro y datos en la UE con límites honestos: en preparación. Se enlazarán aquí a medida que se publiquen.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "¿Qué significa que un dato se explica solo?",
+        answer: "La definición, la regla de atribución y el límite de cada cifra están publicados donde un agente puede leerlos, para que no tenga que adivinar lo que lee. Sealmetrics los publica en sus docs, legibles por el servidor MCP.",
+      },
+      {
+        question: "¿Qué modelo de atribución usa Sealmetrics?",
+        answer: "Último clic: una conversión se atribuye a la fuente de tráfico de la sesión en la que ocurre, no a un usuario rastreado. No se ofrece atribución multitáctil.",
+      },
+      {
+        question: "¿Cómo puede un agente de IA leer las definiciones?",
+        answer: "Por el servidor MCP alojado, que tiene 42 herramientas de solo lectura, por ejemplo search_docs y get_doc para las docs. El servidor alojado no puede escribir nada.",
+      },
+      {
+        question: "¿Es una capa semántica para mi almacén de datos?",
+        answer: "No. Las definiciones describen solo los datos de analítica web de Sealmetrics. Sealmetrics no es una capa semántica genérica ni sustituye a una herramienta de BI.",
+      },
+      {
+        question: "¿Mide Sealmetrics a los agentes de IA?",
+        answer: "No. No medimos a los agentes. Damos a tus agentes datos medidos.",
+      },
+    ],
+    faqHeading: "Preguntas sobre un dato que se explica solo",
+    crumbs: [{ label: "Analítica verificada para agentes de IA", href: "/es/agentes-ia" }, { label: "Un dato que se explica solo" }],
+    crumbSchema: [
+      { name: "Analítica verificada para agentes de IA", url: "/es/agentes-ia" },
+      { name: "Un dato que se explica solo", url: "/es/agentes-ia/datos-sin-ambiguedad" },
+    ],
+    ownerLine: OWNER.es,
+    cta: {
+      hook: "Lee las definiciones con tu propio agente. Abre una cuenta gratis, conecta tu asistente y pregúntale qué significa una cifra. La cuenta gratuita tiene 1 millón de eventos humanos en total y no pide tarjeta.",
       secondary: { href: "/es/demo", label: "Reserva una demo" },
     },
   },
