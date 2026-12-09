@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/meet-seal-ai/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/meet-seal-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/meet-seal-ai.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Seal AI: la IA de analítica privada que solo se ejecuta en la UE",
     description: "Respuestas en lenguaje natural sobre tu analítica, con una inferencia que solo se ejecuta en la UE y que no retiene nada.",
-    images: ["https://sealmetrics.com/og/blog/meet-seal-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/meet-seal-ai.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

@@ -44,8 +44,8 @@ const STEPS = [
   {
     n: "02",
     title: "Processing",
-    p: "Events are processed and stored exclusively in Dublin, Ireland, on EU-owned infrastructure: analytics data is hosted and processed only in the EU. Designed to comply with the GDPR (self-assessed, not certified).",
-    tags: ["EU-hosted · Dublin", "No non-EU sub-processors on visitor data", "DPA included"],
+    p: "Analytics data is hosted and processed only in the EU. Designed to comply with the GDPR (self-assessed, not certified).",
+    tags: ["EU-hosted", "No non-EU sub-processors on visitor data", "DPA included"],
   },
   {
     n: "03",
@@ -122,7 +122,7 @@ export default function PrivacyEndToEndPage() {
             </Link>
             , or read how consent rules apply to cookieless measurement in{" "}
             <Link
-              href="/consentless-analytics"
+              href="/cookieless-analytics"
               className="text-brand font-medium border-b border-brand/30 hover:border-brand"
             >
               cookieless analytics and consent

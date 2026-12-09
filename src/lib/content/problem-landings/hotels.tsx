@@ -51,7 +51,7 @@ export const hotelsEn: ProblemLandingContent = {
     "At Palladium Hotel Group, 35% of the bookings GA4 recorded had no channel. Sealmetrics measures the direct-booking path without cookies, keeps the original source when the guest crosses to the booking engine or the payment gateway, and gives the group one channel view it can check against its own booking total.",
   heroPrimary: { label: "Map the booking path", href: "#method" },
   heroSecondary: { label: "Read the Palladium case", href: "/case-studies/palladium-hotel-group/" },
-  heroMicro: "Booking engines and payment gateways · no cookies · one account for every property · EU-hosted in Dublin",
+  heroMicro: "Booking engines and payment gateways · no cookies · one account for every property · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -164,7 +164,7 @@ export const hotelsEn: ProblemLandingContent = {
       { role: "Direct sales", need: "A channel view agencies and brands accept.", how: "Palladium uses Sealmetrics as the neutral reference that brand teams, departments and agencies read the same way.", link: { label: "One number for every team", href: "/use-cases/single-source-of-truth/" } },
       { role: "Revenue management", need: "Booking window and market by channel.", how: "With check-in date sent as a booking property, bookings can be read by days to arrival and by country next to the channel that produced them.", link: { label: "Conversion tracking without cookies", href: "/use-cases/conversion-tracking/" } },
       { role: "Paid media and agencies", need: "Budget moved on reconciled data.", how: "Dreamplace compares attributed sales with the CRM total, then moves investment toward the channels the previous stack undercounted.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
-      { role: "Legal and DPO", need: "Analytics that stores nothing on the guest's device.", how: "No cookies, no device storage and visitor data hosted in Dublin, with the documents a hotel group's DPO asks for.", link: { label: "GDPR analytics", href: "/gdpr-analytics/" } },
+      { role: "Legal and DPO", need: "Analytics that stores nothing on the guest's device.", how: "No cookies, no device storage and visitor data hosted in the EU, with the documents a hotel group's DPO asks for.", link: { label: "GDPR analytics", href: "/gdpr-analytics/" } },
     ],
   },
 
@@ -240,7 +240,7 @@ export const hotelsEs: ProblemLandingContent = {
     "En Palladium Hotel Group, el 35% de las reservas que registraba GA4 no tenía canal. Sealmetrics mide el recorrido de la venta directa sin cookies, conserva el origen cuando el huésped pasa al motor de reservas o a la pasarela de pago y da al grupo una única visión por canal que puede contrastar con su propio total de reservas.",
   heroPrimary: { label: "Mapear el recorrido de reserva", href: "#method" },
   heroSecondary: { label: "Leer el caso Palladium", href: "/es/case-studies/palladium-hotel-group/" },
-  heroMicro: "Motores de reservas y pasarelas de pago · sin cookies · una cuenta para todos los hoteles · alojado en Dublín",
+  heroMicro: "Motores de reservas y pasarelas de pago · sin cookies · una cuenta para todos los hoteles · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -354,7 +354,7 @@ export const hotelsEs: ProblemLandingContent = {
       { role: "Venta directa", need: "Una visión por canal que aceptan agencias y marcas.", how: "Palladium usa Sealmetrics como la referencia neutral que marca, departamentos y agencias leen de la misma forma.", link: { label: "Una cifra para todos los equipos", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "Revenue management", need: "Antelación y mercado por canal.", how: "Si la fecha de entrada viaja como propiedad de la reserva, las reservas se leen por días hasta la llegada y por país junto al canal que las produjo.", link: { label: "Seguimiento de eventos", href: "/es/glossary/event-tracking/" } },
       { role: "Paid media y agencias", need: "Presupuesto movido con datos conciliados.", how: "Dreamplace compara las ventas atribuidas con el total del CRM y mueve la inversión hacia los canales que el stack anterior infravaloraba.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
-      { role: "Legal y DPO", need: "Una analítica que no guarda nada en el dispositivo del huésped.", how: "Sin cookies, sin almacenamiento en el dispositivo y con los datos de visitantes alojados en Dublín, junto a la documentación que pide el DPO de un grupo hotelero.", link: { label: "Analítica y RGPD", href: "/es/gdpr-analytics/" } },
+      { role: "Legal y DPO", need: "Una analítica que no guarda nada en el dispositivo del huésped.", how: "Sin cookies, sin almacenamiento en el dispositivo y con los datos de visitantes alojados en la UE, junto a la documentación que pide el DPO de un grupo hotelero.", link: { label: "Analítica y RGPD", href: "/es/gdpr-analytics/" } },
     ],
   },
 

@@ -14,10 +14,10 @@ import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Sealmetrics vs GA360 — Datos enterprise por menos",
-  description: "GA360 va por presupuesto desde ~50K$/año y sigue sin ver a quien rechaza el consentimiento. Sealmetrics no usa cookies y aloja en la UE, desde 499€/mes.",
+  description: "GA360 va por presupuesto desde ~50K$/año y sigue sin ver a quien rechaza el consentimiento. Sealmetrics no usa cookies y aloja en la UE, desde 499€/mes en pago anual.",
   openGraph: {
     title: "Sealmetrics vs GA360 — Datos enterprise por menos",
-    description: "GA360 va por presupuesto desde ~50K$/año y sigue sin ver a quien rechaza el consentimiento. Sealmetrics no usa cookies y aloja en la UE, desde 499€/mes.",
+    description: "GA360 va por presupuesto desde ~50K$/año y sigue sin ver a quien rechaza el consentimiento. Sealmetrics no usa cookies y aloja en la UE, desde 499€/mes en pago anual.",
     type: "website",
     images: [ogImage("/es/vs/ga360/")],
     url: "https://sealmetrics.com/es/vs/ga360/",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Sealmetrics vs GA360 — Datos enterprise por menos",
-    description: "GA360 va por presupuesto desde ~50K$/año y sigue sin ver a quien rechaza el consentimiento. Sealmetrics no usa cookies y aloja en la UE, desde 499€/mes.",
+    description: "GA360 va por presupuesto desde ~50K$/año y sigue sin ver a quien rechaza el consentimiento. Sealmetrics no usa cookies y aloja en la UE, desde 499€/mes en pago anual.",
     images: [ogImage("/es/vs/ga360/")],
   },
   alternates: { canonical: "https://sealmetrics.com/es/vs/ga360/", languages: getAlternatesEs("/vs/ga360") },
@@ -80,10 +80,10 @@ export default function Page() {
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <QuickAnswer label="Respuesta rápida">
             <p>
-              Google Analytics 360 (GA360) es el tier enterprise de Google Analytics. Va por presupuesto y escala con el volumen de eventos — los contratos de entrada arrancan sobre 50.000$/año y las propiedades mid-market suelen quedar entre 100.000$ y 175.000$ — con contrato anual, alojado en Estados Unidos y requiriendo banner de cookies en toda la UE. Sealmetrics es una plataforma de analítica cookieless alojada en UE que mide el tráfico entrante sin cookies, atribuye last-click sobre eventos observados y arranca en 499€/mes anual sin compromiso anual.
+              Google Analytics 360 (GA360) es el tier enterprise de Google Analytics. Va por presupuesto y escala con el volumen de eventos — los contratos de entrada arrancan sobre 50.000$/año y las propiedades mid-market suelen quedar entre 100.000$ y 175.000$ — con contrato anual, alojado en Estados Unidos y requiriendo banner de cookies en toda la UE. Sealmetrics es una plataforma de analítica cookieless alojada en UE que mide el tráfico entrante sin cookies, atribuye last-click sobre eventos observados y arranca en 499 €/mes en pago anual, o 599 €/mes sin compromiso anual.
             </p>
             <p>
-              Las diferencias arquitectónicas importan para eCommerce UE: GA360 sigue sin ver a quien rechaza el consentimiento — en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies (Consent Mode v2 reconstruye el gap con modelado estadístico, no con medición), y el hosting en US requiere SCCs Schrems II con revisión DPIA trimestral. La infraestructura solo-Dublín de Sealmetrics, sin sub-procesadores fuera de UE en la ruta del dato de visitante, evita transferir el dato de visitante fuera de la UE. Lo típico es correr ambos 30 días, conciliar contra el CRM y migrar las decisiones de ingresos a Sealmetrics manteniendo GA360 como conducto a Google Ads.
+              Las diferencias arquitectónicas importan para eCommerce UE: GA360 sigue sin ver a quien rechaza el consentimiento — en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies (Consent Mode v2 reconstruye el gap con modelado estadístico, no con medición), y el hosting en US requiere SCCs Schrems II con revisión DPIA trimestral. La infraestructura solo-UE de Sealmetrics, sin sub-procesadores fuera de UE en la ruta del dato de visitante, evita transferir el dato de visitante fuera de la UE. Lo típico es correr ambos 30 días, conciliar contra el CRM y migrar las decisiones de ingresos a Sealmetrics manteniendo GA360 como conducto a Google Ads.
             </p>
           </QuickAnswer>
         </div>

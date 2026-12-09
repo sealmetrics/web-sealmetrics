@@ -122,7 +122,7 @@ const ROWS: [string, string, string, string][] = [
   ["When a visitor rejects the banner", "Basic mode: nothing. Advanced mode: cookieless pings, with users and sessions modelled above Google's thresholds", "Depends on configuration; with both identifiers off, each event is a new session and returning visitors are not recognised", "Nothing is stored on the device; whether consent is required is covered below"],
   ["Attribution", "Data-driven, paid and organic last click, Google paid channels last click", "Several models with visitor cookies; last click with the session hash only", "Session-scoped last click only"],
   ["Retention", "2 or 14 months for explorations and funnels; up to 50 months on 360", "25 months on Business; flexible on Enterprise", "24 months"],
-  ["Hosting", "Google infrastructure", "Public cloud in Germany, the Netherlands, the US, Sweden, Hong Kong or UAE North; private cloud on Enterprise", "Dublin, Ireland"],
+  ["Hosting", "Google infrastructure", "Public cloud in Germany, the Netherlands, the US, Sweden, Hong Kong or UAE North; private cloud on Enterprise", "EU"],
   ["Raw data export", "BigQuery: 1M events/day on standard, up to 20B on 360", "API access; check the export options of your plan", "BigQuery connector on every plan, free tier included, hourly or daily"],
   ["Tracker size (uncompressed, measured 3 Dec 2026)", "~437 KB", "~69 KB", "~2.2 KB"],
   ["MCP server for AI assistants", "Official, experimental, read-only", "Beta, runs locally, queries and configures", "Yes"],
@@ -194,7 +194,9 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
               comes from the vendor&apos;s own documentation, is dated, and ends with where
               each product is the better choice. The two-way comparisons go deeper:{" "}
               <Link href="/vs-ga4" className={link}>Sealmetrics vs GA4</Link> and{" "}
-              <Link href="/vs/piwik-pro" className={link}>Sealmetrics vs Piwik PRO</Link>.
+              <Link href="/vs/piwik-pro" className={link}>Sealmetrics vs Piwik PRO</Link>. If you are
+              already on Piwik PRO and weighing a move, the wider list is in{" "}
+              <Link href="/alternatives/piwik-pro" className={link}>Piwik PRO alternatives</Link>.
             </p>
 
             <h2 className={h2}>The comparison, side by side</h2>

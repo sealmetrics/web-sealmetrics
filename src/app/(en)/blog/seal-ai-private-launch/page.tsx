@@ -191,7 +191,7 @@ export default function SealAiPrivateLaunchPage() {
               <li><strong>Growth</strong>: your organization owner can activate the add-on from the billing settings; usage is visible to owners and admins on the Seal AI Usage screen.</li>
             </ul>
             <p>For the full details — quota mechanics, pack purchasing, roles and permissions, and the API endpoints for developers — see the <Link href="/docs/billing/seal-ai-private" className={link}>Seal AI Private documentation</Link>. To see what the AI can actually do with your analytics data, start with the <Link href="/docs/lens" className={link}>LENS AI overview</Link>.</p>
-            <p>Analytics without cookies and with no persistent identifier, with analytics data hosted in Dublin — and now AI processed in Paris.</p>
+            <p>Analytics without cookies and with no persistent identifier, with analytics data hosted in the EU — and now AI processed in Paris.</p>
           </div>
 
           <CommercialModule hook="Want to ask your analytics questions in plain language without sending prompts outside the EU? See LENS and Seal AI Private on your own data." />

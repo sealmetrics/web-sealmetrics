@@ -79,7 +79,7 @@ export default function AnalyticsDataResidencyEsPage() {
           </p>
         </div>
 
-        <CommercialModule locale="es" hook="Tus datos de analítica pueden vivir en Dublín, bajo jurisdicción europea. Mira cómo es la medición con residencia en la UE sobre tu propio tráfico." />
+        <CommercialModule locale="es" hook="Tus datos de analítica pueden vivir en la UE, bajo jurisdicción europea. Mira cómo es la medición con residencia en la UE sobre tu propio tráfico." />
 
         <RelatedGlossaryTerms slug="analytics-data-residency" locale="es" />
 

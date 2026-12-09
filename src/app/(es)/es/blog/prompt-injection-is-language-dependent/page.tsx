@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/prompt-injection-is-language-dependent/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/prompt-injection-is-language-dependent.png"],
+    images: ["https://sealmetrics.com/og/es/blog/prompt-injection-is-language-dependent.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "La resistencia al prompt injection depende del idioma",
     description: "El mismo ataque, el mismo modelo, dos idiomas, dos resultados. Por qué las evaluaciones de seguridad tienen que ser multilingües, y cómo montar una.",
-    images: ["https://sealmetrics.com/og/blog/prompt-injection-is-language-dependent.png"],
+    images: ["https://sealmetrics.com/og/es/blog/prompt-injection-is-language-dependent.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

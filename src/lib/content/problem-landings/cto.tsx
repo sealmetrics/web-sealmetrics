@@ -17,7 +17,7 @@ import type { ProblemLandingContent } from "./types";
  * - security-privacy/what-we-track and data-location: no cookies or device
  *   storage, no persisted IP, session marker in memory ~2 h, event-level rows
  *   1 day, hourly aggregates 90 days, daily aggregates and conversions 24
- *   months, Dublin only
+ *   months, EU only
  * - api/api-tokens: read-only tokens; api/rate-limits: limits per plan
  * - compare pages: managed cloud only (no self-hosting)
  * - PricingSignal.tsx: REST API, MCP and BigQuery on every plan; webhooks and
@@ -75,7 +75,7 @@ export const ctoEn: ProblemLandingContent = {
     "GA4's script is around 437 KB uncompressed, needs consent wiring through a banner and a tag manager, and marketing still asks engineering why the numbers do not match. Sealmetrics is one deferred script of about 2.2 KB that sets no cookies and writes nothing to the device, tracks single-page app routes out of the box, and exposes the same data through a REST API, an MCP server and a BigQuery connector on every plan.",
   heroPrimary: { label: "See the implementation", href: "#method" },
   heroSecondary: { label: "Read the tracker measurement", href: "/blog/we-measured-every-analytics-script/" },
-  heroMicro: "One script tag · no device storage · SPA routes automatic · API, MCP and BigQuery on every plan · Dublin",
+  heroMicro: "One script tag · no device storage · SPA routes automatic · API, MCP and BigQuery on every plan · EU",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -109,7 +109,7 @@ export const ctoEn: ProblemLandingContent = {
       lives in memory for about two hours. History API routers in React, Vue,
       Angular or Next.js are tracked without configuration. The data is available
       through a REST API with read-only tokens, a hosted MCP server and a
-      BigQuery connector, all on every plan. It is a managed service in Dublin:
+      BigQuery connector, all on every plan. It is a managed service in the EU:
       there is no self-hosted version.
     </p>
   ),
@@ -206,7 +206,7 @@ export const ctoEn: ProblemLandingContent = {
     title: <>One dataset,<br /><em>four engineering jobs.</em></>,
     body: "Each role reaches the same data through the interface it already works with.",
     items: [
-      { role: "CTO / engineering lead", need: "A vendor that adds little weight and little upkeep.", how: "One deferred script, no device storage to govern, fixed retention and a managed service in Dublin.", link: { label: "Security overview", href: "/security/" } },
+      { role: "CTO / engineering lead", need: "A vendor that adds little weight and little upkeep.", how: "One deferred script, no device storage to govern, fixed retention and a managed service in the EU.", link: { label: "Security overview", href: "/security/" } },
       { role: "Frontend developer", need: "Correct pageviews in a single-page app without router code.", how: "History API tracking by default, manual mode with auto=0 and spa=0, content groups at load.", link: { label: "Platforms and stacks", href: "/platforms/" } },
       { role: "Data engineer", need: "Analytics data in the warehouse without a sampled export.", how: "A BigQuery connector with a star schema, hourly or daily sync, included on every plan.", link: { label: "BigQuery connector", href: "/integrations/bigquery/" } },
       { role: "AI and internal tools", need: "Assistants that answer from real data, not from a guess.", how: "A hosted MCP endpoint with more than 40 read-only tools, authorised per user.", link: { label: "MCP reference", href: "/docs/mcp/" } },
@@ -235,7 +235,7 @@ export const ctoEn: ProblemLandingContent = {
       </>
     ),
     items: [
-      ["No self-hosted version", "Sealmetrics is a managed service. Analytics data is processed and stored in Dublin, Ireland; isolated processing is available on Enterprise."],
+      ["No self-hosted version", "Sealmetrics is a managed service. Analytics data is hosted and processed in the EU; isolated processing is available on Enterprise."],
       ["No user-level data to export", "Event-level rows are purged after 1 day. What you query and export are aggregates and conversions, kept for 24 months."],
       ["Hash routers need manual pageviews", "Routers based on /#/ paths are not detected automatically. Fire the pageviews yourself in manual mode."],
       ["First-party loading needs a team step", "After the DNS record, the Sealmetrics team completes the server side before you switch snippets."],
@@ -250,9 +250,9 @@ export const ctoEn: ProblemLandingContent = {
     { question: "How much does the Sealmetrics tracker weigh?", answer: "About 2.2 KB (2,213 bytes) uncompressed for the full t.js, in the measurement of 3 December 2026. GA4's gtag.js measured about 437 KB uncompressed the same day, about 202 times larger. The script loads with defer." },
     { question: "Does Sealmetrics work with React, Vue, Angular or Next.js single-page apps?", answer: "Yes. Any router built on the History API is tracked automatically: pushState, replaceState and back or forward navigation each fire a pageview, and duplicates of the same URL are skipped. Hash-based routers are not detected automatically; use manual mode with auto=0 and spa=0." },
     { question: "Can we serve the tracker from our own domain?", answer: "Yes. Create the subdomain shown in the dashboard with an A record, email the team to complete the server side, then replace the default snippet with the one served from your subdomain. Requests from your own domain are far less likely to be blocked by ad blockers than those to t.sealmetrics.com." },
-    { question: "Does Sealmetrics use cookies, local storage or fingerprinting?", answer: "No cookies and no local storage: the tracker writes nothing to the device and keeps no persistent fingerprint. To group the hits of one visit it computes, in the browser, a hash of the site's account ID and a few browser characteristics — technically a device fingerprint, never written to the device; before any use the server replaces it with a keyed hash salted with a random salt that rotates daily, and the previous salt is deleted. The raw value is never stored, and visits cannot be linked across days or across sites." },
+    { question: "Does Sealmetrics use cookies, local storage or fingerprinting?", answer: "No cookies and no local storage: the tracker writes nothing to the device and keeps no persistent fingerprint. To group the hits of one visit it computes, in the browser, a hash of the site's account ID and a few browser characteristics — technically a device fingerprint, never written to the device; before any use the server replaces it with a keyed hash salted with a random salt that changes daily, and the previous salt is deleted. The raw value is never stored, and visits cannot be linked across days or across sites." },
     { question: "Which APIs are available, and on which plans?", answer: "The REST API with read-only tokens, the hosted MCP server and the BigQuery connector are included on every plan, the free Agentic tier among them. Webhooks and audit logs are available from Scale, and isolated processing on Enterprise. Rate limits depend on the plan." },
-    { question: "Can we self-host Sealmetrics?", answer: "No. Sealmetrics runs as a managed service, with analytics data processed and stored in Dublin, Ireland. Enterprise plans add isolated processing." },
+    { question: "Can we self-host Sealmetrics?", answer: "No. Sealmetrics runs as a managed service, with analytics data hosted and processed in the EU. Enterprise plans add isolated processing." },
     { question: "Can it run alongside GA4 and our tag manager?", answer: "Yes. The tracker can be added directly in the HTML or through Google Tag Manager, and it runs next to GA4 without changing its setup. Most teams run both over a full commercial cycle before deciding which one reports to the business." },
   ],
 
@@ -278,7 +278,7 @@ export const ctoEs: ProblemLandingContent = {
     "El script de GA4 pesa unos 437 KB sin comprimir, necesita cablear el consentimiento con un banner y un gestor de etiquetas, y marketing sigue preguntando a ingeniería por qué no cuadran las cifras. Sealmetrics es un único script diferido de alrededor de 2,2 KB que no instala cookies ni escribe nada en el dispositivo, sigue las rutas de las aplicaciones de una sola página sin configurar nada y expone los mismos datos con una API REST, un servidor MCP y un conector de BigQuery en todos los planes.",
   heroPrimary: { label: "Ver la implementación", href: "#method" },
   heroSecondary: { label: "Leer la medición de trackers", href: "/es/blog/best-web-analytics-tool/" },
-  heroMicro: "Un script · sin almacenamiento en el dispositivo · rutas SPA automáticas · API, MCP y BigQuery en todos los planes · Dublín",
+  heroMicro: "Un script · sin almacenamiento en el dispositivo · rutas SPA automáticas · API, MCP y BigQuery en todos los planes · UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -314,7 +314,7 @@ export const ctoEs: ProblemLandingContent = {
       de React, Vue, Angular o Next.js se siguen sin configuración. Los datos
       están disponibles con una API REST de tokens de solo lectura, un servidor
       MCP alojado y un conector de BigQuery, en todos los planes. Es un servicio
-      gestionado en Dublín: no hay versión autoalojada.
+      gestionado en la UE: no hay versión autoalojada.
     </p>
   ),
 
@@ -410,7 +410,7 @@ export const ctoEs: ProblemLandingContent = {
     title: <>Unos mismos datos,<br /><em>cuatro trabajos de ingeniería.</em></>,
     body: "Cada rol llega a los mismos datos por la interfaz con la que ya trabaja.",
     items: [
-      { role: "CTO o responsable de ingeniería", need: "Un proveedor que añada poco peso y poco mantenimiento.", how: "Un script diferido, nada que gobernar en el dispositivo, conservación fija y un servicio gestionado en Dublín.", link: { label: "Seguridad", href: "/es/security/" } },
+      { role: "CTO o responsable de ingeniería", need: "Un proveedor que añada poco peso y poco mantenimiento.", how: "Un script diferido, nada que gobernar en el dispositivo, conservación fija y un servicio gestionado en la UE.", link: { label: "Seguridad", href: "/es/security/" } },
       { role: "Desarrollo frontend", need: "Páginas vistas correctas en una aplicación de una sola página sin código de router.", how: "Seguimiento por History API por defecto, modo manual con auto=0 y spa=0 y grupos de contenido al cargar.", link: { label: "Plataformas y stacks", href: "/es/platforms/" } },
       { role: "Ingeniería de datos", need: "Datos de analítica en el warehouse sin una exportación muestreada.", how: "Un conector de BigQuery con esquema en estrella y sincronización horaria o diaria, incluido en todos los planes.", link: { label: "Conector de BigQuery", href: "/es/integrations/bigquery/" } },
       { role: "IA y herramientas internas", need: "Asistentes que respondan con datos reales, no con suposiciones.", how: "Un endpoint MCP alojado con más de 40 herramientas de solo lectura, autorizado por usuario.", link: { label: "Biblioteca de prompts MCP", href: "/es/ai-analytics/prompts/" } },
@@ -440,7 +440,7 @@ export const ctoEs: ProblemLandingContent = {
       </>
     ),
     items: [
-      ["No hay versión autoalojada", "Sealmetrics es un servicio gestionado. Los datos de analítica se procesan y guardan en Dublín, Irlanda; el procesamiento aislado está disponible en Enterprise."],
+      ["No hay versión autoalojada", "Sealmetrics es un servicio gestionado. Los datos de analítica se alojan y procesan en la UE; el procesamiento aislado está disponible en Enterprise."],
       ["Sin datos por usuario que exportar", "Las filas de evento se eliminan pasado 1 día. Lo que consultas y exportas son agregados y conversiones, que se conservan 24 meses."],
       ["Los routers con hash necesitan páginas vistas manuales", "Las rutas con /#/ no se detectan automáticamente. Lanza las páginas vistas tú mismo en modo manual."],
       ["La carga first-party necesita un paso del equipo", "Después del registro DNS, el equipo de Sealmetrics completa la parte de servidor antes de que cambies de snippet."],
@@ -457,7 +457,7 @@ export const ctoEs: ProblemLandingContent = {
     { question: "¿Podemos servir el tracker desde nuestro propio dominio?", answer: "Sí. Crea el subdominio que indica el panel con un registro A, escribe al equipo para que complete la parte de servidor y sustituye el snippet por defecto por el que se sirve desde tu subdominio. Las peticiones desde tu propio dominio tienen muchas menos probabilidades de bloquearse que las que van a t.sealmetrics.com." },
     { question: "¿Usa Sealmetrics cookies, almacenamiento local o fingerprinting?", answer: "Ni cookies ni almacenamiento local: el tracker no escribe nada en el dispositivo y no conserva ninguna huella persistente. Para agrupar los hits de una visita calcula, en el navegador, un hash del ID de cuenta del sitio y de unas pocas características del navegador —técnicamente una huella del dispositivo, que nunca se escribe en él—; antes de usarlo, el servidor lo sustituye por un hash con clave y una sal aleatoria que rota cada día, y la sal anterior se borra. El valor original no se guarda nunca y las visitas no se pueden enlazar entre días ni entre webs." },
     { question: "¿Qué APIs hay y en qué planes?", answer: "La API REST con tokens de solo lectura, el servidor MCP alojado y el conector de BigQuery están incluidos en todos los planes, también en el Agentic gratuito. Los webhooks y los logs de auditoría están disponibles desde Scale, y el procesamiento aislado en Enterprise. Los límites de peticiones dependen del plan." },
-    { question: "¿Podemos alojar Sealmetrics en nuestros servidores?", answer: "No. Sealmetrics funciona como servicio gestionado, con los datos de analítica procesados y guardados en Dublín, Irlanda. Los planes Enterprise añaden procesamiento aislado." },
+    { question: "¿Podemos alojar Sealmetrics en nuestros servidores?", answer: "No. Sealmetrics funciona como servicio gestionado, con los datos de analítica alojados y procesados en la UE. Los planes Enterprise añaden procesamiento aislado." },
     { question: "¿Puede convivir con GA4 y nuestro gestor de etiquetas?", answer: "Sí. El tracker se puede añadir directamente en el HTML o a través de Google Tag Manager, y funciona junto a GA4 sin cambiar su configuración. La mayoría de los equipos usan los dos durante un ciclo comercial completo antes de decidir cuál reporta al negocio." },
   ],
 

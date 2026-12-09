@@ -73,7 +73,7 @@ const copy = {
       ],
       [
         "03",
-        "Designed with GDPR in mind, hosted in Dublin",
+        "Designed with GDPR in mind, hosted in the EU",
         "Pseudonymised, not anonymous; no cross-site identifier, DPA included. Visitor data hosted and processed in the EU — our self-assessment, not a certification.",
       ],
     ],
@@ -149,7 +149,7 @@ const copy = {
       ],
       [
         "03",
-        "Diseñada para cumplir el RGPD, alojada en Dublín",
+        "Diseñada para cumplir el RGPD, alojada en la UE",
         "Dato seudonimizado, no anónimo; sin identificador entre sitios y con el DPA incluido. Datos de visitantes alojados y procesados en la UE — es nuestra autoevaluación, no una certificación.",
       ],
     ],

@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 /** Spanish edition of /blog/ga4-vs-piwik-pro-vs-sealmetrics; sources and dates listed there. */
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "GA4 vs Piwik PRO vs Sealmetrics",
     description: SOCIAL,
     type: "article",
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
     url: `https://sealmetrics.com${URL}/`,
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "GA4 vs Piwik PRO vs Sealmetrics",
     description: SOCIAL,
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
   },
   alternates: {
     canonical: `https://sealmetrics.com${URL}/`,
@@ -94,7 +94,7 @@ const ROWS: [string, string, string, string][] = [
   ["Cuando un visitante rechaza el banner", "Modo básico: nada. Modo avanzado: pings sin cookies, con usuarios y sesiones modelados por encima de los umbrales de Google", "Depende de la configuración; con los dos identificadores desactivados, cada evento es una sesión nueva y no se reconoce a quien vuelve", "No se guarda nada en el dispositivo; si hace falta consentimiento se explica más abajo"],
   ["Atribución", "Basada en datos, último clic en pago y orgánico, último clic en canales de pago de Google", "Varios modelos con cookies de visitante; último clic solo con el hash de sesión", "Solo último clic dentro de la sesión"],
   ["Retención", "2 o 14 meses para exploraciones y embudos; hasta 50 meses en 360", "25 meses en Business; flexible en Enterprise", "24 meses"],
-  ["Alojamiento", "Infraestructura de Google", "Nube pública en Alemania, Países Bajos, EE. UU., Suecia, Hong Kong o Emiratos (UAE North); nube privada en Enterprise", "Dublín, Irlanda"],
+  ["Alojamiento", "Infraestructura de Google", "Nube pública en Alemania, Países Bajos, EE. UU., Suecia, Hong Kong o Emiratos (UAE North); nube privada en Enterprise", "UE"],
   ["Exportación de datos en bruto", "BigQuery: 1M de eventos al día en estándar, hasta 20.000 M en 360", "Acceso por API; revisa las opciones de exportación de tu plan", "Conector de BigQuery en todos los planes, también el gratuito, cada hora o cada día"],
   ["Tamaño del tracker (sin comprimir, medido el 3 dic 2026)", "~437 KB", "~69 KB", "~2,2 KB"],
   ["Servidor MCP para asistentes de IA", "Oficial, experimental y de solo lectura", "En beta, se ejecuta en local, consulta y configura", "Sí"],
@@ -169,7 +169,9 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
               termina con los casos en que ese producto es la mejor opción. Las
               comparativas a dos entran más a fondo:{" "}
               <Link href="/es/vs-ga4" className={link}>Sealmetrics frente a GA4</Link> y{" "}
-              <Link href="/es/vs/piwik-pro" className={link}>Sealmetrics frente a Piwik PRO</Link>.
+              <Link href="/es/vs/piwik-pro" className={link}>Sealmetrics frente a Piwik PRO</Link>. Si ya
+              usas Piwik PRO y te planteas cambiar, la lista completa está en{" "}
+              <Link href="/es/alternatives/piwik-pro" className={link}>alternativas a Piwik PRO</Link>.
             </p>
 
             <h2 className={h2}>La comparativa, lado a lado</h2>

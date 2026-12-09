@@ -21,7 +21,7 @@ import { V5Page } from "@/components/v5";
 
 /* Landing de conversión para tráfico frío de pago (eCommerce ES).
    noindex/follow por decisión: no targetea keyword, no tiene enlaces
-   entrantes internos y competiría con /es/ y /es/consentless-analytics.
+   entrantes internos y competiría con /es/ y /es/cookieless-analytics.
    Al ir fuera del índice queda exenta de las reglas de cluster e
    interlinking — una sola decisión por página.
 

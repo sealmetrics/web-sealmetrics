@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/analytics-if-data-privacy-framework-falls/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/analytics-if-data-privacy-framework-falls.png"],
+    images: ["https://sealmetrics.com/og/es/blog/analytics-if-data-privacy-framework-falls.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Si cae el Marco de Privacidad de Datos UE-EE. UU.",
     description: "La situación jurídica actual del DPF, el precedente de Safe Harbor y Privacy Shield, y qué stacks de analítica son estructuralmente inmunes al resultado.",
-    images: ["https://sealmetrics.com/og/blog/analytics-if-data-privacy-framework-falls.png"],
+    images: ["https://sealmetrics.com/og/es/blog/analytics-if-data-privacy-framework-falls.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

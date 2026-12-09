@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const criteria = [
   {
     n: "01",
-    title: "Anonymous aggregate measurement",
+    title: "Aggregate, cookieless measurement",
     requirement: "AEPD 2024 cookies guide: tools used only for anonymous audience measurement, with no cross-site tracking, do not require consent.",
     us: "Aggregate channel and conversion counts only. No persistent identifier per visitor, no profile, no cross-site behaviour tracked.",
   },
@@ -54,7 +54,7 @@ const criteria = [
     n: "02",
     title: "Nothing that identifies a person directly",
     requirement: "AEPD aligns with the EDPB Opinion 5/2019: if the processing does not relate to an identified or identifiable person, GDPR material scope does not apply.",
-    us: "No IP address stored: to filter bots we check it in flight against a public list of automated-traffic IPs, and don't keep it. No User-Agent fingerprint stored. No persistent identifier: the session identifier rotates daily and cannot be linked across days. The events are channel-level aggregates from the moment they hit the server. The session identifier is a pseudonym processed under legitimate interest; once rotated, not even we can reconstruct it.",
+    us: "No IP address stored: to filter bots we check it in flight against a public list of automated-traffic IPs, and don't keep it. No User-Agent fingerprint stored. No persistent identifier: the session identifier is re-keyed daily, so no persistent identifier is stored. The events are channel-level aggregates from the moment they hit the server. The session identifier is a pseudonym processed under legitimate interest.",
   },
   {
     n: "03",
@@ -66,7 +66,7 @@ const criteria = [
     n: "04",
     title: "EU residency",
     requirement: "Spanish authorities emphasise EU-only processing to keep Schrems II transfer concerns out of the analysis.",
-    us: "Visitor data is hosted and processed in the EU (Dublin, Ireland). No third-country transfer of visitor data occurs.",
+    us: "Visitor data is hosted and processed in the EU. No third-country transfer of visitor data occurs.",
   },
 ];
 
@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: "Is Sealmetrics suitable for Spanish public-sector sites?",
-    a: "It can be. Public-sector procurement in Spain typically requires processing with no US transfer, a signed DPA under GDPR Art. 28, and either explicit consent or an exemption. Sealmetrics provides visitor data hosted and processed in the EU (Dublin) and a pre-filled DPA. Whether the LSSI-CE 22.2 exemption applies depends on your deployment and on what you measure, and is for your DPO to assess.",
+    a: "It can be. Public-sector procurement in Spain typically requires processing with no US transfer, a signed DPA under GDPR Art. 28, and either explicit consent or an exemption. Sealmetrics provides visitor data hosted and processed in the EU and a pre-filled DPA. Whether the LSSI-CE 22.2 exemption applies depends on your deployment and on what you measure, and is for your DPO to assess.",
   },
   {
     q: "What does the privacy policy still need to say?",
@@ -215,7 +215,7 @@ export default function GdprAnalyticsSpainPage() {
 
           <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-muted-light list-none pl-0">
             {[
-              "Analytics data hosted and processed only in the EU (Dublin); the only US sub-processor, Resend, sends account emails under SCCs + DPF.",
+              "Analytics data hosted and processed only in the EU; the only US sub-processor, Resend, sends account emails under SCCs + DPF.",
               "Signed DPA under GDPR Art. 28, available pre-filled for counter-signature.",
               "DPA and Security Overview published; further documentation on request.",
               "ENS / ISO posture documented (we are not currently ISO 27001 or SOC 2 certified — the roadmap and controls operated today are documented in full).",
@@ -276,7 +276,7 @@ export default function GdprAnalyticsSpainPage() {
         <div className="max-w-[960px] mx-auto px-5 sm:px-8">
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
-            <Link href="/consentless-analytics" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
+            <Link href="/cookieless-analytics" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
               <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Cookieless analytics</h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">

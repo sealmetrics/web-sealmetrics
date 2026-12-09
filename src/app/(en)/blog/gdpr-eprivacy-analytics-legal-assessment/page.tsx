@@ -12,11 +12,11 @@ import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "Is Your Analytics GDPR-Compliant? A Legal Assessment",
+  title: "Is Your Analytics GDPR-Compliant? A Practical Checklist",
   description:
     "A plain-language legal assessment of web analytics under GDPR and ePrivacy — with a per-tool verdict for GA4, Matomo, Plausible, Piwik PRO and Sealmetrics.",
   openGraph: {
-    title: "Is Your Analytics GDPR-Compliant? A Legal Assessment of GA4, Matomo, Plausible and Sealmetrics",
+    title: "Is Your Analytics GDPR-Compliant? A Practical Checklist for GA4, Matomo, Plausible and Sealmetrics",
     description:
       "GDPR and ePrivacy are two different laws. Analytics has to clear both to run without a consent banner. Here is the legal test, and where each major tool lands.",
     type: "article",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Is Your Analytics GDPR-Compliant? A Legal Assessment of GA4, Matomo, Plausible and Sealmetrics",
+    title: "Is Your Analytics GDPR-Compliant? A Practical Checklist for GA4, Matomo, Plausible and Sealmetrics",
     description: "GDPR and ePrivacy are two different laws. Analytics has to clear both to run without a consent banner. Here is the legal test, and where each major tool lands.",
     images: [ogImage("/blog/gdpr-eprivacy-analytics-legal-assessment/")],
   },
@@ -165,7 +165,7 @@ export default function Page() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Is Your Analytics GDPR-Compliant?" }]} />
       <JsonLd
         data={articleSchema({
-          headline: "Is Your Analytics Actually GDPR-Compliant? A Legal Assessment",
+          headline: "Is Your Analytics Actually GDPR-Compliant? A Practical Checklist",
           description:
             "GDPR and ePrivacy are two different laws. Analytics has to clear both to run without a consent banner. Here is the legal test, and where GA4, Matomo, Plausible, Piwik PRO and Sealmetrics each land.",
           ...dates,
@@ -354,7 +354,7 @@ export default function Page() {
               What to actually check before you trust the badge
             </h2>
             <p>
-              When a vendor tells you it&apos;s GDPR-compliant, the useful follow-ups are short and specific. Does it set anything on the device — a cookie, localStorage, a fingerprint? If yes, it needs consent under ePrivacy regardless of how anonymous the data is. Does it process any personal data, including raw IP addresses? If yes, it needs a GDPR lawful basis. Where is the data hosted, and is there a DPA? And — the question the compliance conversation usually forgets — how much of your traffic actually survives the setup, because a compliant tool that only sees the visitors who clicked &ldquo;accept&rdquo; is compliant and blind at the same time. For the full framework, our <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics framework</Link> page walks through each requirement, and if you&apos;re weighing a move off GA4 specifically, the <Link href="/alternatives/google-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Google Analytics alternatives</Link> guide maps the options against exactly these tests.
+              When a vendor tells you it&apos;s GDPR-compliant, the useful follow-ups are short and specific. Does it set anything on the device — a cookie, localStorage, a fingerprint? If yes, it needs consent under ePrivacy regardless of how anonymous the data is. Does it process any personal data, including raw IP addresses? If yes, it needs a GDPR lawful basis. Where is the data hosted, and is there a DPA? And — the question the compliance conversation usually forgets — how much of your traffic actually survives the setup, because a compliant tool that only sees the visitors who clicked &ldquo;accept&rdquo; is compliant and blind at the same time. For the full framework, our <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics framework</Link> page walks through each requirement, and if you&apos;re weighing a move off GA4 specifically, the <Link href="/alternatives/google-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Google Analytics alternatives</Link> guide maps the options against exactly these tests.
             </p>
             <p>
               The short version: compliance and completeness are separate properties, and most of the market makes you choose. The two-part test is how you tell which one a given tool actually gives you — and whether the &ldquo;GDPR-compliant&rdquo; on its homepage means <em>lawful without a banner</em> or just <em>lawful if you ask permission first.</em>
@@ -387,7 +387,7 @@ export default function Page() {
             </h2>
             <ul className="space-y-4">
               <li>
-                <Link href="/consentless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics — the full framework</Link>
+                <Link href="/cookieless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics — the full framework</Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">Every requirement for running analytics lawfully in the EU, in one place.</p>
               </li>
               <li>

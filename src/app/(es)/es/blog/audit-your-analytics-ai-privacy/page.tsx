@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/audit-your-analytics-ai-privacy/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/audit-your-analytics-ai-privacy.png"],
+    images: ["https://sealmetrics.com/og/es/blog/audit-your-analytics-ai-privacy.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Audita la IA de tu analítica: checklist de privacidad en 5 preguntas",
     description: "Un checklist neutral para comprobar si una función de analítica con IA es realmente privada: propiedad, ubicación, retención, entrenamiento y salida.",
-    images: ["https://sealmetrics.com/og/blog/audit-your-analytics-ai-privacy.png"],
+    images: ["https://sealmetrics.com/og/es/blog/audit-your-analytics-ai-privacy.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),
@@ -332,7 +332,7 @@ export default function AuditYourAnalyticsAiPrivacyPageEs() {
 
             <CommercialModule
               locale="es"
-              hook="¿Quieres oír estas cinco respuestas en directo en lugar de leerlas en un PDF? Haznos las cinco preguntas del checklist en una demo: modelo abierto gpt-oss-120b en Scaleway París, dato en Dublín, nada entrena modelos de terceros."
+              hook="¿Quieres oír estas cinco respuestas en directo en lugar de leerlas en un PDF? Haznos las cinco preguntas del checklist en una demo: modelo abierto gpt-oss-120b en Scaleway París, dato en la UE, nada entrena modelos de terceros."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">

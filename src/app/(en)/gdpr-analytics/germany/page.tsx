@@ -48,25 +48,25 @@ const criteria = [
     n: "01",
     title: "No terminal-device storage",
     requirement: "§25 TDDDG requires consent before storing or accessing information on the user's terminal device — cookies, localStorage, fingerprinting.",
-    us: "No cookie is set and no localStorage is written: nothing is stored on the device. The session identifier is ephemeral and rotates daily, and measurement is limited to the site's own audience statistics. To compute that identifier, the tracker reads device properties via JavaScript, which may count as access under §25(1).",
+    us: "No cookie is set and no localStorage is written: nothing is stored on the device. The session identifier is ephemeral and re-keyed daily, with no stored persistent identifier, and measurement is limited to the site's own audience statistics. To compute that identifier, the tracker reads device properties via JavaScript, which may count as access under §25(1).",
   },
   {
     n: "02",
     title: "Nothing that identifies a person directly",
     requirement: "DSK orientation paper: if no personal data is processed, GDPR's material scope does not apply.",
-    us: "Reports are always aggregated. No IP address stored, no persistent identifier, no per-visitor profile. The session identifier is a pseudonym that rotates daily; once rotated, not even we can reconstruct it.",
+    us: "Reports are always aggregated. No IP address stored, no persistent identifier, no per-visitor profile. The session identifier is a pseudonym that is re-keyed daily, so no persistent identifier is stored.",
   },
   {
     n: "03",
     title: "No cross-site or fingerprinting",
     requirement: "BfDI guidance: tools that enable cross-site tracking or device fingerprinting cannot rely on the exemption.",
-    us: "First-party server-side. Pixel runs on a CNAME under the customer's own domain. No third-party identifier, no fingerprint of IP + User-Agent stored. The session identifier is specific to each site and rotates daily, so it cannot be linked across sites or across days.",
+    us: "First-party server-side. Pixel runs on a CNAME under the customer's own domain. No third-party identifier, no fingerprint of IP + User-Agent stored. The session identifier is specific to each site and re-keyed daily.",
   },
   {
     n: "04",
     title: "EU-only processing",
     requirement: "DSK and BfDI positions emphasise EU residency to avoid Schrems II transfer concerns layered on top of TDDDG questions.",
-    us: "Visitor data is hosted and processed in the EU (Dublin, Ireland), so no third-country transfer of visitor data occurs.",
+    us: "Visitor data is hosted and processed in the EU, so no third-country transfer of visitor data occurs.",
   },
 ];
 
@@ -89,7 +89,7 @@ const faqs = [
   },
   {
     q: "Do I still need a Datenschutzerklärung?",
-    a: "Yes. The privacy policy (Datenschutzerklärung) is required under GDPR Art. 13/14 regardless of consent mechanism. It must mention the analytics tool, its purpose, data categories (aggregated reports and a pseudonymised session identifier that rotates daily), retention period (24 months for Sealmetrics, fixed and non-configurable), and the lawful basis (Art. 6(1)(f) legitimate interest). We publish a privacy policy template you can adapt.",
+    a: "Yes. The privacy policy (Datenschutzerklärung) is required under GDPR Art. 13/14 regardless of consent mechanism. It must mention the analytics tool, its purpose, data categories (aggregated reports and a pseudonymised session identifier that is re-keyed daily), retention period (24 months for Sealmetrics, fixed and non-configurable), and the lawful basis (Art. 6(1)(f) legitimate interest). We publish a privacy policy template you can adapt.",
   },
   {
     q: "What's the position on the proposed Digital Omnibus?",
@@ -290,7 +290,7 @@ export default function GdprAnalyticsGermanyPage() {
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-12">
             <Link
-              href="/consentless-analytics"
+              href="/cookieless-analytics"
               className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>

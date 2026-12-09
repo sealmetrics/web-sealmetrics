@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 /** Spanish edition of /blog/meta-ads-conversions-vs-crm; sources listed there. */
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "Conversiones de Meta Ads frente al CRM: por qué nunca cuadran",
     description: SOCIAL,
     type: "article",
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
     url: `https://sealmetrics.com${URL}/`,
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Conversiones de Meta Ads frente al CRM: por qué nunca cuadran",
     description: SOCIAL,
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
   },
   alternates: {
     canonical: `https://sealmetrics.com${URL}/`,
@@ -338,7 +338,7 @@ export default function MetaAdsConversionsVsCrmPageEs() {
                 <p className="text-[0.8rem] text-text-tertiary mt-1">9 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/consentless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/cookieless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
                   Cómo miden las marcas DTC los ingresos de paid media sin cookies
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">7 min de lectura</p>

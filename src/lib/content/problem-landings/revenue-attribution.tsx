@@ -41,7 +41,7 @@ export const revenueAttributionEn: ProblemLandingContent = {
     "Ad platforms grade their own ads, and GA4 only sees the visitors who accept the banner — a loss that hits paid traffic harder than most. Sealmetrics attributes every euro of revenue to channel, campaign and creative on every session it records, without cookies, so budget moves on what actually sold.",
   heroPrimary: { label: "See the setup", href: "#method" },
   heroSecondary: { label: "Read the Dreamplace case", href: "/case-studies/dreamplace-hotels/" },
-  heroMicro: "Channel · campaign · creative · last click per session · no cookies · EU-hosted in Dublin",
+  heroMicro: "Channel · campaign · creative · last click per session · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -230,7 +230,7 @@ export const revenueAttributionEs: ProblemLandingContent = {
     "Las plataformas de anuncios evalúan sus propios anuncios y GA4 solo ve a quien acepta el banner, una pérdida que golpea más al tráfico de pago que a casi ningún otro. Sealmetrics atribuye cada euro de ingresos a canal, campaña y creatividad en cada sesión que registra, sin cookies, para que el presupuesto se mueva según lo que vendió de verdad.",
   heroPrimary: { label: "Ver la configuración", href: "#method" },
   heroSecondary: { label: "Leer el caso Dreamplace", href: "/es/case-studies/dreamplace-hotels/" },
-  heroMicro: "Canal · campaña · creatividad · último clic por sesión · sin cookies · alojado en Dublín",
+  heroMicro: "Canal · campaña · creatividad · último clic por sesión · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

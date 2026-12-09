@@ -43,7 +43,7 @@ export const magentoEn: ProblemLandingContent = {
     "A consent-gated analytics tag does not see the shoppers who reject the banner, so the channel behind their orders disappears from your reports. The Sealmetrics module for Magento 2.4+ tracks the funnel from product view to purchase, per store view and currency, without setting a cookie or collecting customer data.",
   heroPrimary: { label: "See the install", href: "#method" },
   heroSecondary: { label: "Compare with WooCommerce", href: "/platforms/woocommerce/" },
-  heroMicro: "Magento 2.4+ · Adobe Commerce · PHP 7.4+ · no cookies · EU-hosted in Dublin",
+  heroMicro: "Magento 2.4+ · Adobe Commerce · PHP 7.4+ · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -227,7 +227,7 @@ export const magentoEs: ProblemLandingContent = {
     "Una etiqueta de analítica que espera al consentimiento no ve a los compradores que rechazan el banner, así que el canal detrás de sus pedidos desaparece de tus informes. El módulo de Sealmetrics para Magento 2.4+ mide el funnel desde la ficha de producto hasta la compra, por vista de tienda y moneda, sin instalar cookies ni recoger datos de clientes.",
   heroPrimary: { label: "Ver la instalación", href: "#method" },
   heroSecondary: { label: "Comparar con WooCommerce", href: "/es/platforms/woocommerce/" },
-  heroMicro: "Magento 2.4+ · Adobe Commerce · PHP 7.4+ · sin cookies · alojado en Dublín",
+  heroMicro: "Magento 2.4+ · Adobe Commerce · PHP 7.4+ · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

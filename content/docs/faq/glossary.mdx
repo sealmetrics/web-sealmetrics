@@ -79,7 +79,7 @@ The percentage of sessions that resulted in at least one conversion. Calculated 
 
 ### Cookieless Tracking
 
-Analytics without cookies, stored fingerprints, or persistent identifiers. Sealmetrics measures hits, grouped only within a session by a device hash re-keyed on our servers with a daily key that is then destroyed, so nothing it stores can link a device across days. See [Cookieless Analytics FAQ](/docs/faq/consentless-analytics/).
+Analytics without cookies and without a stored persistent identifier. Sealmetrics measures hits, grouped only within a session by a device hash re-keyed on our servers with a daily key that is then destroyed, so nothing it stores can link a device across days. See [Cookieless Analytics FAQ](/docs/faq/cookieless-analytics/).
 
 ### Cookies
 
@@ -179,7 +179,7 @@ A single interaction recorded by Sealmetrics: a pageview, event, or conversion. 
 
 ### Isolated Hits Tracking
 
-An event recorded on its own, with no session identifier and no link to any other hit. In Sealmetrics this applies to server-side events such as Shopify order webhooks; hits from the JavaScript tracker carry an ephemeral session identifier, re-keyed daily on our servers with a key that is then destroyed, so visits cannot be linked across days. In Shopify stores, the session value is also attached to the cart to attribute the order. See [How the tracking works](/docs/security-privacy/how-consentless-works/).
+An event recorded on its own, with no session identifier and no link to any other hit. In Sealmetrics this applies to server-side events such as Shopify order webhooks; hits from the JavaScript tracker carry an ephemeral session identifier, re-keyed daily on our servers with a key that is then destroyed, so visits cannot be linked across days. In Shopify stores, the session value is also attached to the cart to attribute the order. See [How the tracking works](/docs/security-privacy/how-cookieless-works/).
 
 ---
 

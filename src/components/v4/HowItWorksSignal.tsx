@@ -11,7 +11,7 @@ const faqs = {
     ["Is Sealmetrics affected by ad blockers?", "The collection endpoint can run in first-party mode on your own subdomain. This reduces the loss caused by lists that block known third-party analytics domains."],
     ["How long does implementation take?", "The initial script can be installed in minutes. A useful comparison starts on day one; event calibration and revenue reconciliation normally continue through the first week."],
     ["Do I have to remove GA4 first?", "No. Run both systems side by side, define the same commercial events and compare each reported total with the revenue recorded by your backend."],
-    ["Where is visitor data processed and stored?", "The visitor data path is hosted in Dublin, Ireland. Sealmetrics is designed without analytics cookies, persistent visitor IDs or stored fingerprints."],
+    ["Where is visitor data processed and stored?", "The visitor data path is hosted in the EU. Sealmetrics is designed without analytics cookies, persistent visitor IDs or stored fingerprints."],
     ["Does Sealmetrics sample data?", "No. Eligible events are retained at full resolution. Reports state the model being applied instead of presenting sampled or modeled data as direct observation."],
   ],
   es: [
@@ -19,7 +19,7 @@ const faqs = {
     ["¿Afectan los bloqueadores a Sealmetrics?", "El endpoint de captura puede funcionar en modo first-party sobre tu propio subdominio. Así se reduce la pérdida causada por listas que bloquean dominios conocidos de analítica de terceros."],
     ["¿Cuánto tarda la implantación?", "El script inicial se instala en minutos. La comparación útil empieza el primer día; la calibración de eventos y la conciliación de ingresos continúan durante la primera semana."],
     ["¿Tengo que retirar GA4 primero?", "No. Ejecuta ambos sistemas en paralelo, define los mismos eventos comerciales y compara cada total con los ingresos registrados por tu backend."],
-    ["¿Dónde se procesan y almacenan los datos de visitante?", "La ruta del dato de visitante está alojada en Dublín, Irlanda. Sealmetrics está diseñado sin cookies analíticas, identificadores persistentes ni huellas guardadas."],
+    ["¿Dónde se alojan y tratan los datos de visitante?", "La ruta del dato de visitante está alojada y tratada en la UE. Sealmetrics está diseñado sin cookies analíticas, identificadores persistentes ni huellas guardadas."],
     ["¿Sealmetrics muestrea los datos?", "No. Los eventos elegibles se conservan a resolución completa. Los informes declaran el modelo aplicado en vez de presentar datos muestreados o modelados como observación directa."],
   ],
 } as const;
@@ -40,7 +40,7 @@ const copy = {
     heroBody: "Sealmetrics separates collection, processing, attribution and activation. Each stage has a defined input, a visible output and a boundary your technical team can inspect.",
     primary: "Inspect the signal path",
     secondary: "Review the product",
-    micro: "First-party option · aggregate events · full-resolution processing · Dublin hosted",
+    micro: "First-party option · aggregate events · full-resolution processing · EU-hosted",
     diagramLabel: "One event · four declared transformations",
     diagramRows: [
       ["01", "Browser request", "Eligible event"],
@@ -113,7 +113,7 @@ const copy = {
     heroBody: "Sealmetrics separa captura, procesamiento, atribución y activación. Cada etapa tiene un input definido, un output visible y un límite que tu equipo técnico puede revisar.",
     primary: "Revisa la ruta de la señal",
     secondary: "Ver el producto",
-    micro: "Opción first-party · eventos agregados · resolución completa · alojado en Dublín",
+    micro: "Opción first-party · eventos agregados · resolución completa · alojado en la UE",
     diagramLabel: "Un evento · cuatro transformaciones declaradas",
     diagramRows: [
       ["01", "Petición del navegador", "Evento elegible"],

@@ -66,7 +66,6 @@ function getWhyDropdown(t: ReturnType<typeof getDictionary>["header"], locale: L
       {
         items: [
           { href: localizedHref("/cookieless-analytics", locale), label: t.cookielessAnalytics, desc: t.cookielessAnalyticsDesc },
-          { href: localizedHref("/consentless-analytics", locale), label: t.consentlessAnalytics, desc: t.consentlessAnalyticsDesc },
           { href: localizedHref("/complete-data", locale), label: t.completeData, desc: t.completeDataDesc },
           {
             href: "/privacy-end-to-end",

@@ -9,7 +9,7 @@ import { FaqSection } from "@/components/ui/FaqSection";
 import { HowToSteps } from "@/components/ui/HowToSteps";
 import { articleSchema, breadcrumbSchema, faqPageSchema, howToSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { ROAS_FAQ_ES as FAQ, ROAS_STEPS_ES as STEPS } from "@/lib/content/roas-after-consent";
 import { V5Page } from "@/components/v5";
 
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     title: "Cómo medir el ROAS después del consentimiento de cookies",
     description: SOCIAL,
     type: "article",
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
     url: `https://sealmetrics.com${URL}/`,
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Cómo medir el ROAS después del consentimiento de cookies",
     description: SOCIAL,
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
   },
   alternates: {
     canonical: `https://sealmetrics.com${URL}/`,
@@ -268,14 +268,14 @@ export default function MeasureRoasAfterConsentPageEs() {
                 <p className="text-[0.8rem] text-text-tertiary mt-1">9 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/consentless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/cookieless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
                   Cómo miden las marcas DTC los ingresos de paid media sin cookies
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">7 min de lectura</p>
               </div>
               <div>
                 <Link href="/es/blog/consent-banner-impact-on-analytics" className={`text-[0.95rem] ${link}`}>
-                  Cómo los banners de consentimiento destruyen tus datos
+                  Cómo los banners de consentimiento reducen lo que mide tu analítica
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">6 min de lectura</p>
               </div>

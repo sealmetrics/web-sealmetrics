@@ -27,7 +27,6 @@ const translatedPaths = new Set([
   "/ai-brand-monitoring",
   "/reg-gap-analysis",
   "/complete-data",
-  "/consentless-analytics",
   "/gdpr-analytics",
   "/use-cases/single-source-of-truth",
   "/use-cases/revenue-attribution",
@@ -47,6 +46,7 @@ const translatedPaths = new Set([
   "/vs/piwik-pro",
   "/vs/matomo",
   "/alternatives/google-analytics",
+  "/alternatives/piwik-pro",
   "/for",
   "/blog",
   "/blog/gdpr-analytics-spain-faq",
@@ -59,7 +59,7 @@ const translatedPaths = new Set([
   "/blog/ga4-data-sampling-problem",
   "/blog/cookieless-analytics-for-hotels",
   "/blog/cookieless-analytics-for-ecommerce",
-  "/blog/consentless-analytics-for-dtc",
+  "/blog/cookieless-analytics-for-dtc",
   "/blog/why-ga4-shows-direct-none",
   "/blog/measure-roas-after-cookie-consent",
   "/blog/meta-ads-conversions-vs-crm",
@@ -130,7 +130,7 @@ const translatedPaths = new Set([
  */
 const localizedSlugs: Record<string, string> = {
   "/what-ai-says": "/que-dicen-las-ia",
-  "/why-no-consent": "/por-que-sin-consentimiento",
+  "/when-is-consent-required": "/cuando-hace-falta-consentimiento",
 };
 const englishForSpanishSlug: Record<string, string> = Object.fromEntries(
   Object.entries(localizedSlugs).map(([en, es]) => [es, en]),

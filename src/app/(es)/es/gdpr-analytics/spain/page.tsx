@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 const criteria = [
   {
     n: "01",
-    title: "Medición agregada y anónima",
+    title: "Medición agregada y sin cookies",
     requirement:
       "Guía de cookies de la AEPD de 2024: las herramientas usadas únicamente para medición de audiencia anónima, sin seguimiento entre sitios, no requieren consentimiento.",
     us: "Solo recuentos agregados de canal y conversión. Ningún identificador persistente por visitante, ningún perfil, ningún comportamiento cruzado entre sitios.",
@@ -71,7 +71,7 @@ const criteria = [
     title: "Residencia en la UE",
     requirement:
       "Las autoridades españolas insisten en el tratamiento exclusivamente en la UE para dejar fuera del análisis las transferencias y el problema Schrems II.",
-    us: "Los datos de visitantes se alojan y procesan en la UE (Dublín, Irlanda). No hay transferencia de datos de visitantes a terceros países.",
+    us: "Los datos de visitantes se alojan y procesan en la UE. No hay transferencia de datos de visitantes a terceros países.",
   },
 ];
 
@@ -86,7 +86,7 @@ const faqs = [
   },
   {
     q: "¿Sirve para webs del sector público español?",
-    a: "Puede servir. La contratación pública en España suele exigir tratamiento de la analítica solo en la UE (sin transferencia del dato de visitante a EE. UU.), un DPA firmado bajo el art. 28 del RGPD, y o bien consentimiento explícito o bien una exención. Sealmetrics aporta los datos de visitantes alojados y procesados en la UE (Dublín) y un DPA precumplimentado. Si la excepción del art. 22.2 de la LSSI-CE se aplica depende de tu despliegue y de lo que midas, y le corresponde valorarlo a tu DPO. Conviene decir también lo que no tenemos: no estamos certificados en ISO 27001 ni SOC 2 a día de hoy, y documentamos por escrito los controles que sí operamos.",
+    a: "Puede servir. La contratación pública en España suele exigir tratamiento de la analítica solo en la UE (sin transferencia del dato de visitante a EE. UU.), un DPA firmado bajo el art. 28 del RGPD, y o bien consentimiento explícito o bien una exención. Sealmetrics aporta los datos de visitantes alojados y procesados en la UE y un DPA precumplimentado. Si la excepción del art. 22.2 de la LSSI-CE se aplica depende de tu despliegue y de lo que midas, y le corresponde valorarlo a tu DPO. Conviene decir también lo que no tenemos: no estamos certificados en ISO 27001 ni SOC 2 a día de hoy, y documentamos por escrito los controles que sí operamos.",
   },
   {
     q: "¿Qué tiene que seguir diciendo la política de privacidad?",
@@ -241,7 +241,7 @@ export default function Page() {
 
           <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-muted-light list-none pl-0">
             {[
-              "Los datos de analítica de visitante se alojan y procesan solo en la UE (Dublín). El único subencargado en EE. UU., Resend, envía emails de cuenta con CCT + DPF.",
+              "Los datos de analítica de visitante se alojan y procesan solo en la UE. El único subencargado en EE. UU., Resend, envía emails de cuenta con CCT + DPF.",
               "DPA firmado bajo el art. 28 del RGPD, disponible precumplimentado para contrafirma.",
               "DPA y Security Overview publicados; más documentación a petición.",
               "Postura ENS / ISO documentada (no estamos certificados en ISO 27001 ni SOC 2 a día de hoy — la hoja de ruta y los controles que sí operamos están documentados por completo).",
@@ -321,7 +321,7 @@ export default function Page() {
           <h2 className="h-section text-center">Para seguir leyendo</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
             <Link
-              href="/es/consentless-analytics"
+              href="/es/cookieless-analytics"
               className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pilar</span>

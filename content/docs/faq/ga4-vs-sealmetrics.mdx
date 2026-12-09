@@ -63,7 +63,7 @@ How many visitors reject or ignore the banner varies by country, industry, banne
 | Vendor's position on consent | Consent required for cookies "where legally required" under Google's EU User Consent Policy ([source](https://www.google.com/about/company/user-consent-policy/)) | Cookieless, nothing stored on the device; whether consent is required depends on your authority and on what you measure |
 | Designed to comply with the GDPR | Not stated by the vendor | Yes (self-assessed, not certified) |
 | Self-assessments against CNIL, AEPD and UK PECR criteria | None published | Yes ([CNIL](/docs/compliance/cnil-self-assessment/), [UK PECR](/docs/compliance/uk-pecr-self-assessment/); no authority certifies them) |
-| Data hosting | EU device data collected on EU servers "before forwarding traffic to Analytics servers for processing"; final location not stated ([source](https://support.google.com/analytics/answer/12017362)) | Analytics data hosted and processed only in the EU (Dublin) |
+| Data hosting | EU device data collected on EU servers "before forwarding traffic to Analytics servers for processing"; final location not stated ([source](https://support.google.com/analytics/answer/12017362)) | Analytics data hosted and processed only in the EU |
 | Sub-processors | See Google's own documentation | Short list — visitor analytics data processed only in the EU; Resend (US, account emails) is the non-EU sub-processor ([see list](/docs/compliance/subprocessors/)) |
 
 ### Technical Specifications
@@ -130,7 +130,7 @@ Sealmetrics is the better choice if you:
 - Want to **measure with minimal, pseudonymised data** — nothing stored on the device, no IP stored, no stored persistent identifier (re-keyed daily); pseudonymised, not anonymous
 - Need a **lightweight tracker** that does not slow down your site
 - Want to **ask your own AI assistant about your data** through a read-only MCP server
-- Require **analytics data hosted and processed only in the EU** (Dublin)
+- Require **analytics data hosted and processed only in the EU** (EU)
 
 ---
 
@@ -144,7 +144,7 @@ Sealmetrics is the better choice if you:
 | Consent required | Yes | Yes | Depends on authority and use | Depends on authority and use |
 | Overage charges | N/A | Custom | None | None |
 | Support | Not stated | Not stated | Email | Priority |
-| Analytics data hosting | See above | See above | EU (Dublin) | EU (Dublin) |
+| Analytics data hosting | See above | See above | EU | EU |
 
 GA4 Free is technically free but carries hidden costs: CMP platforms (€100-500/mo), legal reviews, lost revenue from missing data, and engineering time for Consent Mode implementation.
 
@@ -199,7 +199,7 @@ Sealmetrics includes built-in [bot filtering](/docs/compliance/compliance-overvi
 | **Best for** | Google Ads optimization, user-level analysis | Cookieless aggregate traffic and conversions |
 | **Data accuracy (EU)** | Only visitors who consent | Measured hits, no modelling; depends on the implementation |
 | **Consent required** | Yes, where legally required | Depends on your authority and on what you measure |
-| **Privacy exposure** | Personal data processed, transferred to the US | Minimal pseudonymised data (no IP, daily-rotating identifier), EU-only storage |
+| **Privacy exposure** | Personal data processed, transferred to the US | Minimal pseudonymised data (visitor IPs not stored, no stored persistent identifier, re-keyed daily), hosted and processed in the EU |
 | **Script size** (uncompressed, 3 Dec 2026) | ~437 KB | 2.2 KB |
 | **Pricing** | Free (with hidden costs) | From €499/mo (annual billing) |
 

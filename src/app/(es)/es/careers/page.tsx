@@ -180,7 +180,7 @@ export default function CareersPageEs() {
                 Open — cómo trabajamos, documentado en público
               </Link>
               . Fundada en 2024, con sede en Barcelona y hosting en la UE, en
-              Dublín.
+              UE.
             </p>
           </div>
         </div>

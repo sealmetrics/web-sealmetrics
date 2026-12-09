@@ -11,8 +11,9 @@ import path from "node:path";
  * impossible: generate a card at `public/og/<route>.png` and the page picks it
  * up on the next build.
  *
- * Spanish routes intentionally resolve to the English card — the artwork is
- * typographic and shared, and there is no `public/og/es/` tree.
+ * Spanish blog posts have their own card at `public/og/es/blog/<slug>.png`
+ * (title in Spanish, see `ogImageEs`); other Spanish routes resolve to the
+ * English card.
  *
  * Runs at build time only (static export), so the filesystem check is free and
  * never reaches a request.
@@ -35,4 +36,21 @@ export function ogImage(route: string): string {
   if (!abs.startsWith(OG_ROOT)) return DEFAULT_OG;
 
   return fs.existsSync(abs) ? `${SITE}/og/${rel}` : DEFAULT_OG;
+}
+
+/**
+ * Card for a Spanish blog post: `public/og/es/<route>.png` when it exists
+ * (generated from the Spanish title), else the English card for the same route.
+ */
+export function ogImageEs(route: string): string {
+  const clean = route
+    .replace(/^https?:\/\/[^/]+/, "")
+    .replace(/^\/(es\/|es$)/, "/")
+    .replace(/^\/+|\/+$/g, "");
+  if (clean) {
+    const rel = `es/${clean}.png`;
+    const abs = path.join(OG_ROOT, rel);
+    if (abs.startsWith(OG_ROOT) && fs.existsSync(abs)) return `${SITE}/og/${rel}`;
+  }
+  return ogImage(route);
 }

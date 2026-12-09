@@ -232,7 +232,7 @@ export function verticalSoftwareApplicationSchema(props: {
       "No cookies and nothing stored on the device",
       "Designed with the GDPR in mind (self-assessed, not certified)",
       "Last-click revenue attribution",
-      "EU-hosted in Dublin, Ireland",
+      "EU-hosted",
     ],
   };
 }
@@ -878,4 +878,95 @@ export function howToSchema(props: {
       url: `${pageHref(props.url)}#step-${i + 1}`,
     })),
   };
+}
+
+/**
+ * Commercial category page (e.g. /cookieless-analytics): WebPage, BreadcrumbList,
+ * SoftwareApplication and FAQPage, linked to each other by `@id`.
+ *
+ * Each node is returned as its own top-level object so that the build's
+ * `faq-schema-not-visible` rule, which reads top-level FAQPage nodes, still
+ * checks the questions against the rendered page. The `@id`s resolve across
+ * the page's script blocks; publisher and provider point at ORG_ID, which
+ * SharedLayout emits on every page.
+ *
+ * The SoftwareApplication `@id` is page-scoped on purpose: the home page's
+ * SoftwareApplication has no `@id` yet, and minting a site-wide one from a
+ * single page would declare an identity no other page shares.
+ */
+export function categoryPageSchemas(props: {
+  url: string;
+  name: string;
+  description: string;
+  datePublished: string;
+  dateModified: string;
+  breadcrumbName: string;
+  author?: { name: string; url?: string; jobTitle?: string };
+  software: { description: string; featureList: string[] };
+  faq: { question: string; answer: string }[];
+}) {
+  const href = pageHref(props.url);
+  const lang = langOf(props.url);
+  const ids = {
+    page: `${href}#webpage`,
+    breadcrumb: `${href}#breadcrumb`,
+    software: `${href}#software`,
+    faq: `${href}#faq`,
+  };
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": ids.page,
+      url: href,
+      name: props.name,
+      description: props.description,
+      inLanguage: lang,
+      isPartOf: { "@id": WEBSITE_ID },
+      about: { "@id": ids.software },
+      breadcrumb: { "@id": ids.breadcrumb },
+      hasPart: { "@id": ids.faq },
+      datePublished: props.datePublished,
+      dateModified: props.dateModified,
+      ...(props.author ? { author: personRef(props.author) } : {}),
+      publisher: orgRef(),
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["[data-speakable]", ".tldr", "h1"],
+      },
+    },
+    {
+      ...breadcrumbSchema([{ name: props.breadcrumbName, url: props.url }], lang),
+      "@id": ids.breadcrumb,
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "@id": ids.software,
+      name: ORG_NAME,
+      applicationCategory: "AnalyticsApplication",
+      applicationSubCategory: lang === "es" ? "Analítica web sin cookies" : "Cookieless web analytics",
+      operatingSystem: "Web",
+      url: lang === "es" ? pageHref("/es") : pageHref(),
+      image: `${SITE_URL}/logos/logo-sealmetrics-negro.png`,
+      inLanguage: lang,
+      description: props.software.description,
+      featureList: props.software.featureList,
+      offers: {
+        "@type": "AggregateOffer",
+        priceCurrency: "EUR",
+        lowPrice: "0",
+        highPrice: String(PRICING.scale.monthly),
+        offerCount: 3,
+        availability: "https://schema.org/InStock",
+        url: lang === "es" ? pageHref("/es/pricing") : pageHref("/pricing"),
+      },
+      provider: orgRef(),
+    },
+    {
+      ...faqPageSchema(props.faq, props.url),
+      "@id": ids.faq,
+      isPartOf: { "@id": ids.page },
+    },
+  ];
 }

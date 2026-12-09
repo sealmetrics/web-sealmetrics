@@ -84,7 +84,7 @@ export default function VsGA4Page() {
         }
         bullets={[
           <>GA4: consent-gated, sampled, US-hosted, Google-owned — best for Google Ads conduit.</>,
-          <>Sealmetrics: cookieless, unsampled, visitor data hosted and processed in the EU (Dublin) — best for revenue decisions.</>,
+          <>Sealmetrics: cookieless, unsampled, visitor data hosted and processed in the EU — best for revenue decisions.</>,
           <>No migration required — drop the pixel alongside GA4 and compare your own numbers.</>,
         ]}
       />
@@ -99,6 +99,11 @@ export default function VsGA4Page() {
               For European eCommerce the gap is structural: GA4 does not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies — and reconstructs part of that gap with statistical modelling, while Safari&rsquo;s ITP and ad blockers erode more. Sealmetrics measures with a lightweight first-party pixel — no cookies, no sampling, visitor data hosted and processed in the EU — and you can check the revenue in its reports against Shopify. Most teams run both side by side for 30 days, reconcile against their CRM, then move revenue decisions to Sealmetrics while keeping GA4 as a Google Ads conduit.
             </p>
           </QuickAnswer>
+          <p className="mt-6 text-[15.5px] leading-[1.65] text-ink">
+            Comparing more than two tools? See{" "}
+            <Link href="/alternatives/google-analytics" className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors">Google Analytics alternatives</Link>:
+            nine options compared for EU teams, with each vendor&rsquo;s facts dated.
+          </p>
         </div>
       </section>
       <VsGA4GapStatsV3 locale="en" />

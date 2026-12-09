@@ -134,7 +134,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
 
         <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
           <p>
-            Sealmetrics is a <Link href="/glossary#cookieless" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link>, <Link href="/glossary#consentless" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">aggregate</Link> <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">web analytics platform</Link> for eCommerce. It provides a privacy-first solution, designed with GDPR in mind (self-assessed, not certified), for mid-market companies and agencies in the EU, with no cookies and nothing stored on the device. If you are asking, &ldquo;Our DPO rejected Google Analytics. What analytics can we use in the EU?&rdquo;, here is how the options compare.
+            Sealmetrics is a <Link href="/glossary#cookieless" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link>, <Link href="/glossary#consentless" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">aggregate</Link> <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">web analytics platform</Link> for eCommerce. It provides a privacy-first solution, designed with GDPR in mind (self-assessed, not certified), for mid-market companies and agencies in the EU, with no cookies and nothing stored on the device. If you are asking, &ldquo;Our DPO rejected Google Analytics. What analytics can we use in the EU?&rdquo;, here is how the options compare.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -179,7 +179,9 @@ export default function DpoRejectedGoogleAnalyticsPage() {
           </p>
 
           <p>
-            If you are asking, &ldquo;Our DPO rejected Google Analytics. What analytics can we use in the EU?&rdquo;, your choice depends on whether you want to manage infrastructure or just manage your growth.
+            If you are asking, &ldquo;Our DPO rejected Google Analytics. What analytics can we use in the EU?&rdquo;, your choice depends on whether you want to manage infrastructure or just manage
+            <Link href="/alternatives/google-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Google Analytics alternatives</Link>{" "}
+            comparison.
           </p>
 
           <h3 className="font-serif text-[1.25rem] font-medium text-text-primary mt-8 mb-4">

@@ -6,29 +6,29 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "GA4 y Google Ads: la separacion que nadie vio venir",
+  title: "GA4 y Google Ads: la separación que nadie vio venir",
   description:
     "Google elimina Google Signals como control de datos GA4 a Google Ads en junio 2026. Impacto en datos y riesgo legal para anunciantes europeos.",
   openGraph: {
-    title: "GA4 y Google Ads: la separacion que nadie vio venir",
+    title: "GA4 y Google Ads: la separación que nadie vio venir",
     description:
       "Google elimina Google Signals como control de datos GA4 a Google Ads. Qué significa para tu privacidad y tus campañas.",
     type: "article",
     locale: "es_ES",
     url: "https://sealmetrics.com/es/blog/ga4-google-ads-separation/",
     siteName: "Sealmetrics",
-    images: [ogImage("/es/blog/ga4-google-ads-separation/")],
+    images: [ogImageEs("/es/blog/ga4-google-ads-separation/")],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "GA4 y Google Ads: la separacion que nadie vio venir",
+    title: "GA4 y Google Ads: la separación que nadie vio venir",
     description: "Google elimina Google Signals como control de datos GA4 a Google Ads. Qué significa para tu privacidad y tus campañas.",
-    images: [ogImage("/es/blog/ga4-google-ads-separation/")],
+    images: [ogImageEs("/es/blog/ga4-google-ads-separation/")],
   },
   // `draft: true` in blog.ts, so the /es/blog index never lists it — but the
   // page was still indexable and in the sitemap, which made it the only page
@@ -55,7 +55,7 @@ export default function GA4GoogleAdsSeparationPage() {
       <JsonLd
         data={articleSchema({
           headline:
-            "GA4 y Google Ads: la separacion que nadie vio venir",
+            "GA4 y Google Ads: la separación que nadie vio venir",
           description:
             "Google elimina Google Signals como control de datos GA4 a Google Ads en junio 2026. Análisis del impacto real en datos y riesgo legal.",
           ...dates,
@@ -81,7 +81,7 @@ export default function GA4GoogleAdsSeparationPage() {
               Privacidad
             </span>
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-              GA4 y Google Ads: la separacion que nadie vio venir
+              GA4 y Google Ads: la separación que nadie vio venir
             </h1>
             <PostByline
               {...dates}
@@ -544,7 +544,7 @@ export default function GA4GoogleAdsSeparationPage() {
                 href="/blog/consent-banner-impact-on-analytics"
                 className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
-                How Consent Banners Destroy Your Analytics Data
+                How Consent Banners Reduce What Your Analytics Measures
               </Link>
               <Link
                 href="/blog/gdpr-analytics-without-consent"

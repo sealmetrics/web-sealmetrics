@@ -95,7 +95,7 @@
     {
       "id": "unique-visitors",
       "label": "Unique visitors",
-      "why": "docs/reports/definitions.mdx states plainly that Sealmetrics does not calculate unique visitors — any persistent per-user identifier would break the consentless basis.",
+      "why": "docs/reports/definitions.mdx states plainly that Sealmetrics does not calculate unique visitors — any persistent per-user identifier would break the cookieless basis.",
       "patterns": [
         "track(?:s|ing)? unique visitors",
         "unique visitor (?:count|tracking|metric)"
@@ -148,7 +148,7 @@
     {
       "id": "session-recording",
       "label": "Session recording / heatmaps",
-      "why": "Never built, and structurally incompatible with consentless operation. Excluded by design, not by roadmap.",
+      "why": "Never built, and structurally incompatible with cookieless operation. Excluded by design, not by roadmap.",
       "patterns": [
         "session recording",
         "session replay",
@@ -160,7 +160,7 @@
     {
       "id": "self-hosting",
       "label": "Self-hosting",
-      "why": "Cloud-only, Dublin. docs/security-privacy/data-location.mdx.",
+      "why": "Cloud-only, EU. docs/security-privacy/data-location.mdx.",
       "patterns": [
         "self[ -]host"
       ],
@@ -247,8 +247,8 @@
     },
     {
       "id": "data-centre-not-dublin",
-      "label": "Analytics data hosted outside Dublin (Frankfurt / Germany)",
-      "why": "Customer analytics data lives in Dublin, Ireland only (CLAUDE.md). Seal AI Private prompts go to Scaleway in Paris — that is the single deliberate exception and is named Paris, never Frankfurt.",
+      "label": "Analytics data placed in a specific city (e.g. Frankfurt)",
+      "why": "Customer analytics data lives in EU only (CLAUDE.md). Seal AI Private prompts go to Scaleway in Paris — that is the single deliberate exception and is named Paris, never Frankfurt.",
       "patterns": [
         "\\bFrankfurt\\b",
         "hosted in Germany",

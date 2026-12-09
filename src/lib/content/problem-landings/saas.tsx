@@ -98,7 +98,7 @@ export const saasEn: ProblemLandingContent = {
     "A self-serve SaaS moves acquisition budget on sign-ups by channel. That count usually comes from analytics that does not record visitors who reject the consent banner, and from ad platforms that credit sign-ups to their own ads. Sealmetrics measures the marketing site and the sign-up flow without cookies and credits each sign-up to the last click of its session. It stops where the account begins.",
   heroPrimary: { label: "See the sign-up setup", href: "#method" },
   heroSecondary: { label: "See what every plan includes", href: "/pricing/" },
-  heroMicro: "Marketing site and app · microconversions per sign-up step · last click per session · no cookies · EU-hosted in Dublin",
+  heroMicro: "Marketing site and app · microconversions per sign-up step · last click per session · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -295,7 +295,7 @@ export const saasEs: ProblemLandingContent = {
     "Un SaaS self-serve reparte su presupuesto de captación según las altas por canal. Esa cifra suele salir de una analítica que no registra a quien rechaza el banner de consentimiento y de unas plataformas publicitarias que se atribuyen las altas. Sealmetrics mide la web comercial y el flujo de alta sin cookies y atribuye cada alta al último clic de su sesión. Se detiene donde empieza la cuenta.",
   heroPrimary: { label: "Ver cómo se mide el alta", href: "#method" },
   heroSecondary: { label: "Ver qué incluye cada plan", href: "/es/pricing/" },
-  heroMicro: "Web comercial y app · microconversiones por paso del alta · último clic por sesión · sin cookies · alojado en Dublín",
+  heroMicro: "Web comercial y app · microconversiones por paso del alta · último clic por sesión · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",

@@ -108,7 +108,7 @@ const FAQ = [
   {
     question: "Is Sealmetrics server-side tracking?",
     answer:
-      "Partly. A small script in the browser sends each hit to Sealmetrics, optionally through a subdomain of your own, and processing happens on servers in Dublin; on Shopify, purchases arrive server-side by webhook. It sets no cookies and stores nothing on the device, and it does not persist IP addresses or user identifiers. Whether that configuration is exempt from consent in your market depends on your national authority's criteria.",
+      "Partly. A small script in the browser sends each hit to Sealmetrics, optionally through a subdomain of your own, and processing happens on servers in the EU; on Shopify, purchases arrive server-side by webhook. It sets no cookies and stores nothing on the device, and it does not persist IP addresses or user identifiers. Whether that configuration is exempt from consent in your market depends on your national authority's criteria.",
   },
 ];
 
@@ -320,7 +320,7 @@ export default function ServerSideTrackingGdprPage() {
             <p>
               Sealmetrics is not a server container for other vendors. A small script in the
               browser sends each hit to Sealmetrics, optionally through a subdomain of your own,
-              and processing happens on servers in Dublin; on Shopify, purchases arrive
+              and processing happens on servers in the EU; on Shopify, purchases arrive
               server-side through the store&apos;s webhook. It sets no cookies and uses no
               local or session storage. It does not persist IP addresses — they are used in
               memory only — or user identifiers; a session marker lives in memory for about two
@@ -338,7 +338,7 @@ export default function ServerSideTrackingGdprPage() {
               publish criteria for audience measurement that can be used without consent;
               whether a deployment meets them is for you and your DPO to assess. The concept is
               explained in{" "}
-              <Link href="/consentless-analytics" className={link}>cookieless analytics and consent</Link>.
+              <Link href="/cookieless-analytics" className={link}>cookieless analytics and consent</Link>.
             </p>
           </div>
 

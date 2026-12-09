@@ -227,7 +227,7 @@ export function WhatWeDo() {
           <p className="text-ink leading-[1.5] max-w-[58ch]" style={{ fontSize: "clamp(17px,1.6vw,20px)" }}>
             Sealmetrics no reconstruye recorridos. Registra hits agregados, agrupados como mucho dentro de
             una visita con un hash que se vuelve a cifrar cada día en nuestros servidores, sin identificador de usuario, sin cookies,
-            sin perfilado. Las visitas no se pueden enlazar entre días ni entre webs. Si hace falta consentimiento
+            sin perfilado. Las visitas no se pueden enlazar entre días ni entre webs (en tiendas Shopify, el valor de sesión también se añade al carrito para atribuir el pedido). Si hace falta consentimiento
             depende de tu autoridad y de lo que midas; ver{" "}
             <Link href="/es/gdpr-analytics/" className="underline underline-offset-2">
               analítica y RGPD
@@ -336,13 +336,13 @@ const PBD = [
     k: "Identificadores persistentes",
     v: "0",
     t: "No existe la columna usuario",
-    d: "No hay user ID ni client ID. Los hits de una visita comparten un hash del dispositivo que se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye; dos visitas del mismo navegador en días distintos no se pueden enlazar, ni ahora ni dentro de dos años.",
+    d: "No hay user ID ni client ID. Los hits de una visita comparten un hash del dispositivo que se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye; dos visitas del mismo navegador en días distintos no se pueden enlazar (en tiendas Shopify, el valor de sesión también se añade al carrito para atribuir el pedido).",
   },
   {
     k: "Huellas guardadas",
     v: "0",
     t: "Nada del dispositivo persiste",
-    d: "Ni canvas, ni fuentes instaladas. El hash de sesión que se calcula en el navegador se sustituye en el servidor por un hash con clave y una sal que rota cada día; el valor original no se guarda nunca y no se puede enlazar entre días ni entre webs.",
+    d: "Ni canvas, ni fuentes instaladas. El hash de sesión que se calcula en el navegador se sustituye en el servidor por un hash con clave y una sal que cambia cada día; el valor original no se guarda nunca y no se puede enlazar entre días ni entre webs (en tiendas Shopify, el valor de sesión también se añade al carrito para atribuir el pedido).",
   },
   {
     k: "Cruces entre webs",
@@ -352,9 +352,9 @@ const PBD = [
   },
   {
     k: "Región del dato",
-    v: "Dublín",
-    t: "El dato analítico no sale de Irlanda",
-    d: "Alojamiento, base de datos y backups en Dublín. Sin transferencias internacionales que dependan de un marco de adecuación en discusión política y judicial.",
+    v: "UE",
+    t: "El dato analítico se aloja y trata en la UE",
+    d: "Alojamiento, base de datos y backups en la UE. Sin transferencias internacionales que dependan de un marco de adecuación en discusión política y judicial.",
   },
   {
     k: "Documentos públicos",
@@ -862,7 +862,7 @@ export function PriceDoors() {
             <span className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-soft min-w-[250px]">
               Hasta 5M de eventos / mes
             </span>
-            <span className="text-[24px] font-semibold tracking-[-0.02em] text-ink">499 € al mes</span>
+            <span className="text-[24px] font-semibold tracking-[-0.02em] text-ink">499 € al mes, facturación anual</span>
           </div>
           <div className="flex flex-wrap items-baseline gap-4 py-4">
             <span className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-soft min-w-[250px]">
