@@ -121,8 +121,8 @@ const MEASURE_ROWS: [string, string, string][] = [
   ],
   [
     "Freshness",
-    "The previous day is complete before 06:00; a “Last hit” indicator refreshes every minute",
-    "Real-time reports or counts of active visitors",
+    "The previous day is complete before 06:00; data is real-time, within minutes of the hit, and a “Last hit” indicator refreshes every minute",
+    "Counts of active visitors",
   ],
   [
     "Ad spend",
@@ -230,7 +230,7 @@ export default function CookielessAnalyticsCategory() {
               </>,
               <>
                 <strong>Not built for</strong> returning visitors, multi-touch,
-                cross-device journeys or real-time dashboards.
+                cross-device journeys.
               </>,
             ]}
           />

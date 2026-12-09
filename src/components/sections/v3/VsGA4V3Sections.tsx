@@ -160,7 +160,7 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
           {
             scenario: "Datos durante picos de tráfico (Black Friday)",
             ga: "Retraso, muestreo por encima del umbral, reconciliaciones modeladas que llegan horas después.",
-            seal: "Sin muestreo ni umbrales, da igual el pico de tráfico. No hay vista en tiempo real: los informes se leen sobre los eventos observados.",
+            seal: "Sin muestreo ni umbrales, da igual el pico de tráfico. Datos en tiempo real: los informes se leen sobre los eventos observados y se actualizan en minutos.",
             con: "El análisis de Black Friday se hace sobre totales observados, no sobre una estimación que se reconcilia horas después.",
           },
           {
@@ -201,7 +201,7 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
           {
             scenario: "Data during peak events (Black Friday)",
             ga: "Delayed, sampled above threshold, modelled reconciliations that land hours later.",
-            seal: "No sampling and no thresholds, regardless of the traffic peak. There is no real-time view: reports read the observed events.",
+            seal: "No sampling and no thresholds, regardless of the traffic peak. Real-time data: reports read the observed events and update within minutes.",
             con: "The Black Friday review runs on observed totals, not an estimate that reconciles hours later.",
           },
           {

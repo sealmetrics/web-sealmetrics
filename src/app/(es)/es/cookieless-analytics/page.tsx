@@ -120,8 +120,8 @@ const MEASURE_ROWS: [string, string, string][] = [
   ],
   [
     "Frescura",
-    "El día anterior está completo antes de las 6:00; el indicador «Last hit» se actualiza cada minuto",
-    "Informes en tiempo real o recuento de visitantes activos",
+    "El día anterior está completo antes de las 6:00; los datos son en tiempo real, en minutos desde el hit, y el indicador «Last hit» se actualiza cada minuto",
+    "Recuento de visitantes activos",
   ],
   [
     "Inversión publicitaria",
@@ -229,8 +229,7 @@ export default function CookielessAnalyticsCategoryEs() {
               </>,
               <>
                 <strong>No sirve para</strong> visitantes recurrentes,
-                atribución multitoque, recorridos entre dispositivos ni paneles
-                en tiempo real.
+                atribución multitoque ni recorridos entre dispositivos.
               </>,
             ]}
           />

@@ -172,7 +172,7 @@ stats = get_stats_batch(site_ids)  # If batch endpoint available
 
 ### 5. Don't Poll for Live Data
 
-There is no real-time feed, so polling a metric every second only spends your rate limit. Query at the cadence your report needs, and use the `export.completed` [webhook](/docs/api/webhooks/) instead of polling an export's status:
+There is no push or streaming feed (data is available within minutes of the hit, not per second), so polling a metric every second only spends your rate limit. Query at the cadence your report needs, and use the `export.completed` [webhook](/docs/api/webhooks/) instead of polling an export's status:
 
 ```python
 # Bad: Polling every second (60 req/min just for one metric)
