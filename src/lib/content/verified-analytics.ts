@@ -356,7 +356,7 @@ export const hub: Record<L, Page> = {
         cards: [
           { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data" },
           { title: "Real-time data", text: "Aggregated data the agent can read as hits are processed, and how to check how fresh it is.", href: "/ai-agents/real-time" },
-          { title: "Data that explains itself", text: "Definitions, attribution rule and limits published next to the figures, readable by an agent.", href: "/ai-agents/clear-semantics" },
+          { title: "Data that explains itself", text: "Definitions, attribution rule and limits published in the docs, readable by an agent.", href: "/ai-agents/clear-semantics" },
           { title: "Connects in minutes", text: "Hosted MCP server, REST API and BigQuery export. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics" },
           { title: "Safe access", text: "Read-only access and one site per query. In preparation." },
           { title: "EU data, and honest limits", text: "Analytics data hosted in the EU and what we do not claim. In preparation." },
@@ -457,7 +457,7 @@ export const hub: Record<L, Page> = {
         cards: [
           { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos" },
           { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer según se procesan los hits, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real" },
-          { title: "Un dato que se explica solo", text: "Definiciones, regla de atribución y límites publicados junto a las cifras, legibles por un agente.", href: "/es/agentes-ia/datos-sin-ambiguedad" },
+          { title: "Un dato que se explica solo", text: "Definiciones, regla de atribución y límites publicados en las docs, legibles por un agente.", href: "/es/agentes-ia/datos-sin-ambiguedad" },
           { title: "Se conecta en minutos", text: "Servidor MCP alojado, API REST y exportación a BigQuery. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics" },
           { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación." },
           { title: "Datos en la UE y límites honestos", text: "Datos de analítica alojados en la UE y lo que no afirmamos. En preparación." },
@@ -973,7 +973,7 @@ export const pillar3: Record<L, Page> = {
     description:
       "Each figure should carry its definition, attribution rule and limit. What Sealmetrics publishes and how an agent reads it through the read-only MCP server.",
     citable:
-      "Data that explains itself carries its definition, its attribution rule and its limit next to each figure, so an agent does not have to guess. Sealmetrics publishes them in its docs and makes them readable through the hosted MCP server, which has 42 read-only tools and cannot write anything.",
+      "Data that explains itself has its definition, its attribution rule and its limit published where an agent can read them, so it does not have to guess. Sealmetrics publishes them in its docs, readable through the hosted MCP server, which has 42 read-only tools and cannot write anything.",
     lead: [`${DISAMBIGUATION.en} The full definition and the criteria are on [verified analytics](/verified-analytics).`],
     caveat: `**What “verified” means here.** ${CAVEAT.en}`,
     readTime: "5 min read",
@@ -1037,7 +1037,7 @@ export const pillar3: Record<L, Page> = {
     faq: [
       {
         question: "What does it mean that data explains itself?",
-        answer: "Each figure comes with its definition, its attribution rule and its limit, so that an agent does not have to guess what it is reading. Sealmetrics publishes them in its docs.",
+        answer: "The definition, the attribution rule and the limit of each figure are published where an agent can read them, so it does not have to guess what it is reading. Sealmetrics publishes them in its docs, readable through the MCP server.",
       },
       {
         question: "Which attribution model does Sealmetrics use?",
@@ -1075,7 +1075,7 @@ export const pillar3: Record<L, Page> = {
     description:
       "Cada cifra debería llevar su definición, regla de atribución y límite. Qué publica Sealmetrics y cómo lo lee un agente por el servidor MCP de solo lectura.",
     citable:
-      "Un dato que se explica solo lleva su definición, su regla de atribución y su límite junto a cada cifra, para que un agente no tenga que adivinar. Sealmetrics los publica en sus docs y los hace legibles por el servidor MCP alojado, que tiene 42 herramientas de solo lectura y no puede escribir nada.",
+      "Un dato que se explica solo tiene su definición, su regla de atribución y su límite publicados donde un agente puede leerlos, para que no tenga que adivinar. Sealmetrics los publica en sus docs, legibles por el servidor MCP alojado, que tiene 42 herramientas de solo lectura y no puede escribir nada.",
     lead: [`${DISAMBIGUATION.es} La definición completa y los criterios están en [analítica verificada](/es/analitica-verificada).`],
     caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
     readTime: "5 min de lectura",
@@ -1139,7 +1139,7 @@ export const pillar3: Record<L, Page> = {
     faq: [
       {
         question: "¿Qué significa que un dato se explica solo?",
-        answer: "Cada cifra viene con su definición, su regla de atribución y su límite, para que un agente no tenga que adivinar lo que lee. Sealmetrics los publica en sus docs.",
+        answer: "La definición, la regla de atribución y el límite de cada cifra están publicados donde un agente puede leerlos, para que no tenga que adivinar lo que lee. Sealmetrics los publica en sus docs, legibles por el servidor MCP.",
       },
       {
         question: "¿Qué modelo de atribución usa Sealmetrics?",
