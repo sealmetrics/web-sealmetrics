@@ -158,12 +158,6 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
             con: "El canal \u201Cdirect\u201D deja de tapar a las campañas que en silencio sostenían el trimestre. La atribución se vuelve defendible en una review de presupuesto.",
           },
           {
-            scenario: "Datos durante picos de tráfico (Black Friday)",
-            ga: "Retraso, muestreo por encima del umbral, reconciliaciones modeladas que llegan horas después.",
-            seal: "Sin muestreo ni umbrales, da igual el pico de tráfico. Datos en tiempo real: los informes se leen sobre los eventos observados y se actualizan en minutos.",
-            con: "El análisis de Black Friday se hace sobre totales observados, no sobre una estimación que se reconcilia horas después.",
-          },
-          {
             scenario: "Atribución de reservas (hoteles y travel)",
             ga: "Dependiente de cookie y consent. Una parte de las reservas reales del CRM simplemente no aparece en los reports de marketing.",
             seal: "Conversiones de reserva contadas server-side a nivel de canal de aterrizaje, sin cookies.",
@@ -197,12 +191,6 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
             ga: "On a measured Shopify store, 14% of GA4 visits had no usable origin, against 0.3% in Sealmetrics. The channel that grew fastest quarter-over-quarter — and you can't assign it.",
             seal: "Real channel attribution preserved server-side. The \u201Cdirect\u201D bucket returns to its actual share.",
             con: "Direct stops masking the campaigns that were secretly carrying the quarter. Attribution becomes defensible in a budget review.",
-          },
-          {
-            scenario: "Data during peak events (Black Friday)",
-            ga: "Delayed, sampled above threshold, modelled reconciliations that land hours later.",
-            seal: "No sampling and no thresholds, regardless of the traffic peak. Real-time data: reports read the observed events and update within minutes.",
-            con: "The Black Friday review runs on observed totals, not an estimate that reconciles hours later.",
           },
           {
             scenario: "Booking attribution (hotels & travel)",
