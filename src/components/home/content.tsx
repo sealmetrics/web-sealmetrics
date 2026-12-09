@@ -95,7 +95,7 @@ export function homeCopy(l: Locale) {
       },
       proof: {
         eyebrow: "Caso real · Incapto",
-        h2: "Tus datos, siempre contrastados con tu negocio.",
+        h2: "Tus datos, listos para contrastar con tu negocio.",
         sub: "En Incapto, contrastamos con Shopify los ingresos y pedidos que registró Sealmetrics durante 48 días.",
         revenue: "96,53 %",
         revenueL: "de los ingresos que registró Shopify",
@@ -149,11 +149,12 @@ export function homeCopy(l: Locale) {
         tiles: [
           {
             icon: "shield",
-            h: "Datos verificados",
+            h: "Datos que puedes contrastar",
             p: (
               <>
-                Cada número <A to={h("/use-cases/single-source-of-truth/")}>se comprueba con tu backend</A>. Incapto: el
-                96,5 % de los ingresos reales.
+                Compara cualquier cifra con <A to={h("/use-cases/single-source-of-truth/")}>tu backend</A>. En Incapto,
+                Sealmetrics registró el 96,5 % de los ingresos de la tienda online en 48 días. Es una tienda, no es una
+                media del mercado.
               </>
             ),
           },
@@ -323,7 +324,7 @@ export function homeCopy(l: Locale) {
     },
     proof: {
       eyebrow: "Real case · Incapto",
-      h2: "Your data, always checked against your business.",
+      h2: "Your data, ready to check against your business.",
       sub: "At Incapto, we set the revenue and orders Sealmetrics recorded against Shopify over 48 days.",
       revenue: "96.53%",
       revenueL: "of the revenue Shopify recorded",
@@ -376,11 +377,11 @@ export function homeCopy(l: Locale) {
       tiles: [
         {
           icon: "shield",
-          h: "Verified data",
+          h: "Data you can check",
           p: (
             <>
-              Every number is <A to={h("/use-cases/single-source-of-truth/")}>checked against your backend</A>. Incapto:
-              96.5% of real revenue.
+              Compare any figure with <A to={h("/use-cases/single-source-of-truth/")}>your backend</A>. At Incapto,
+              Sealmetrics recorded 96.5% of the online store&apos;s revenue over 48 days. One store, not a market average.
             </>
           ),
         },
