@@ -77,7 +77,7 @@ export function homeCopy(l: Locale) {
         sub: (
           <>
             Cada plataforma informa de los ingresos que atribuye a cada campaña. Sealmetrics{" "}
-            <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos que registra tu tienda</A>. Compara las dos cifras,
+            <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos de cada campaña tal como se miden en tu tienda</A>. Compara las dos cifras,
             campaña a campaña, a último clic. El coste lo pone tu plataforma de anuncios; Sealmetrics pone los ingresos
             medidos, y la división para obtener el ROAS la haces tú o tu asistente.
           </>
@@ -305,7 +305,7 @@ export function homeCopy(l: Locale) {
       sub: (
         <>
           Your platforms report the revenue they credit to each campaign. Sealmetrics{" "}
-          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue your store records</A>. Compare the two figures,
+          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue of each campaign as measured on your store</A>. Compare the two figures,
           campaign by campaign, last-click. Your ad platform supplies the cost; Sealmetrics supplies the measured
           revenue, and you or your assistant do the division to get ROAS.
         </>
