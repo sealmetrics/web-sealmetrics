@@ -33,7 +33,7 @@ function connectPrompt(tool: string): string {
     `Connect ${who} to the Sealmetrics MCP for me. If Sealmetrics isn't added as an MCP server yet, ` +
     `prompt me to install it — the hosted server is ${HOSTED_MCP} (setup guide: ${DOCS}). ` +
     `Once connected, create my Sealmetrics account, generate the tracking pixels I need, and build ` +
-    `real-time reports, charts and alerts.`
+    `real-time data, reports and charts.`
   );
 }
 
@@ -50,8 +50,8 @@ const CAPABILITIES = [
   },
   {
     n: "03",
-    t: "Reports, charts, tables — and alerts",
-    d: "Built on data that's genuinely real-time — not yesterday's snapshot.",
+    t: "Reports, charts and tables",
+    d: "Built on real-time data, not yesterday's snapshot.",
   },
 ];
 

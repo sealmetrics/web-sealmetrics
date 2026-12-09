@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     question: "Are there webhooks for real-time events?",
-    answer: "Yes, from the Scale plan up. Webhooks fire on conversions, micro-conversions and LENS alerts so you can pipe signals into ops tools, Slack or your own automations.",
+    answer: "Yes, from the Scale plan up. Webhooks fire on conversions and micro-conversions so you can pipe signals into ops tools, Slack or your own automations.",
   },
 ];
 import { getAlternates } from "@/lib/i18n/navigation";
