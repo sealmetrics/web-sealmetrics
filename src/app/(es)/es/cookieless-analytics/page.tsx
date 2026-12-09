@@ -536,6 +536,9 @@ export default function CookielessAnalyticsCategoryEs() {
             <Button href="/es/demo" variant="ghost-light">
               Reserva una demo
             </Button>
+            <Button href="https://my.sealmetrics.com/register" variant="ghost-light">
+              O regístrate directamente en la web
+            </Button>
           </Actions>
         </Container>
       </Section>
