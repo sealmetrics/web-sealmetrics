@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/analytics-if-data-privacy-framework-falls/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/analytics-if-data-privacy-framework-falls.png"],
+    images: ["https://sealmetrics.com/og/es/blog/analytics-if-data-privacy-framework-falls.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Si cae el Marco de Privacidad de Datos UE-EE. UU.",
     description: "La situación jurídica actual del DPF, el precedente de Safe Harbor y Privacy Shield, y qué stacks de analítica son estructuralmente inmunes al resultado.",
-    images: ["https://sealmetrics.com/og/blog/analytics-if-data-privacy-framework-falls.png"],
+    images: ["https://sealmetrics.com/og/es/blog/analytics-if-data-privacy-framework-falls.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),
@@ -280,7 +280,7 @@ export default function AnalyticsIfDataPrivacyFrameworkFallsPageEs() {
 
             <CommercialModule
               locale="es"
-              hook="¿Tu medición depende de que el Marco de Privacidad de Datos sobreviva a la próxima sentencia? Ve en una demo cómo sería medir sin transferencias a EE. UU. que defender: nada que identifique a nadie, informes agregados y datos procesados en la UE."
+              hook="¿Tu medición depende de que el Marco de Privacidad de Datos sobreviva a la próxima sentencia? Ve en una demo cómo sería medir sin transferencias a EE. UU. que defender: nada que identifique directamente a una persona, informes agregados y datos procesados en la UE."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">

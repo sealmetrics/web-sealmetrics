@@ -4,11 +4,11 @@ description: Plausible identifies visitors with a daily hash of IP and user agen
 heading: "Sealmetrics vs Plausible"
 ---
 
-Sealmetrics and Plausible are both cookieless, EU-hosted analytics tools that state no consent banner is needed. The main difference is how they tell two pageviews apart: Plausible computes a daily unique-visitor hash from the IP address and user agent, while Sealmetrics never derives any identifier from the IP and does not report unique visitors at all.
+Sealmetrics and Plausible are both cookieless, EU-hosted analytics tools. The main difference is how they tell two pageviews apart: Plausible computes a daily unique-visitor hash from the IP address and user agent, while Sealmetrics never derives any identifier from the IP and does not report unique visitors at all.
 
 ## Side-by-side
 
-Plausible facts checked 2026-09-04 on plausible.io; each row links to the page it was read on.
+Plausible facts checked 2026-12-08 on plausible.io; each row links to the page it was read on.
 
 | Criterion | Sealmetrics | Plausible |
 |---|---|---|
@@ -17,10 +17,14 @@ Plausible facts checked 2026-09-04 on plausible.io; each row links to the page i
 | Licence | Proprietary | AGPLv3 ([source](https://plausible.io/about)) |
 | Identifier between pageviews | Hash of standard device characteristics computed in the browser, not derived from IP, never written to the device; re-keyed server-side with a daily salt destroyed on rotation; live session ~2 h ([details](/docs/security-privacy/what-we-track/)) | `hash(daily_salt + website_domain + ip_address + user_agent)`, salt rotated every 24 h ([source](https://plausible.io/data-policy)) |
 | Visitor IP address | Never stored; country from browser timezone ([details](/docs/security-privacy/country-detection/)) | Input to the hash and to geolocation; raw IP not stored ([source](https://plausible.io/data-policy)) |
-| Data residency | Dublin, Ireland only ([details](/docs/security-privacy/data-location/)) | Hetzner servers in Falkenstein, Germany ([source](https://plausible.io/privacy-focused-web-analytics)) |
-| Vendor's position on consent | No banner needed for its own measurement (self-assessed; Germany: open question) | "No need for cookie banners or GDPR consent" ([source](https://plausible.io/)) |
+| Data residency | EU only ([details](/docs/security-privacy/data-location/)) | Hetzner servers in Falkenstein, Germany ([source](https://plausible.io/privacy-focused-web-analytics)) |
+| Vendor's position on consent | No blanket claim: whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/) | "No need for cookie banners or GDPR consent" ([source](https://plausible.io/)) |
 | Cookies / local storage | None | "We do not use cookies, browser cache or local storage" ([source](https://plausible.io/data-policy)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | 2.8 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) |
+| AI assistant access (MCP) | Read-only hosted MCP server on every plan, free tier included ([details](/docs/integrations/mcp-server/)) | MCP server on paid plans: 300 calls/hour on Starter and Growth, 600 on Business (a shared API and MCP budget) ([source](https://plausible.io/docs/mcp)) |
+| AI referral traffic | Visits from people who click through from an AI assistant are measured; default "AI" channel in channel grouping ([details](/docs/platform/settings/tracking/channel-grouping/)) | "Track AI traffic": see which AI tools such as ChatGPT, Perplexity or Claude send traffic ([source](https://plausible.io/)) |
+| Data export and API | REST API, MCP and BigQuery export on every plan, free tier included ([details](/docs/integrations/bigquery/)) | Stats API on Business ([source](https://plausible.io/docs/stats-api)); Data Studio connector ([source](https://plausible.io/docs/looker-studio)); scheduled raw event exports on Enterprise ([source](https://plausible.io/)) |
+| Revenue attribution | Revenue by channel, campaign and creative, with item-level eCommerce data; last-click, no ad-cost import ([details](/docs/reports/)) | eCommerce revenue attribution on the Business plan ([source](https://plausible.io/)) |
 | Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | 30-day free trial, no credit card; no free plan — see [pricing](https://plausible.io/) |
 
 ## How each one measures visitors
@@ -33,12 +37,14 @@ Sealmetrics also computes a hash, but not from the IP: the tracker hashes standa
 
 - You want daily unique visitors and visit duration without cookies, and are comfortable that the identifier is a rotated hash of the IP.
 - You want to self-host under an open-source licence or audit the source before trusting the privacy claims.
-- You run a small site and want a deliberately minimal dashboard at a low entry price.
+- You want a deliberately minimal dashboard at a low entry price; the Starter plan is the cheapest way in.
+- You want revenue attribution and the Stats API from one vendor on its Business plan.
 
 ## When Sealmetrics is the better choice
 
 - Your legal review treats a hashed IP as derived from personal data and you would rather have no IP-derived identifier to explain at all.
-- You need item-level eCommerce data, custom channel grouping, an API on every plan and a read-only [MCP server](/docs/integrations/mcp-server/) for AI assistants.
+- You want to ask Claude or ChatGPT which channels and campaigns drive revenue, with item-level eCommerce data behind the answer. Both tools offer MCP; the difference is what it returns and the plan it needs: Sealmetrics includes the read-only [MCP server](/docs/integrations/mcp-server/), the REST API and BigQuery export on every plan, including the free tier.
+- You need custom channel grouping and revenue by channel, campaign and creative.
 - You want retention that is the same on every plan (24 months for daily aggregates and conversion events), with no per-plan variation to document.
 
 ## Frequently asked questions
@@ -49,7 +55,7 @@ No. Plausible's data policy says raw IPs and user agents are never stored; the I
 
 ### Which tool needs a cookie banner?
 
-Neither, according to each vendor's own documentation. Both set no cookies and use no local storage. Both statements are vendor positions; no supervisory authority certifies analytics tools, and Sealmetrics' compliance pages are [self-assessments](/docs/compliance/).
+Plausible says no for its own product; for Sealmetrics, see the consent row in the table above. Both set no cookies and use no local storage. That is a vendor position; no supervisory authority certifies analytics tools, and Sealmetrics' compliance pages are [self-assessments](/docs/compliance/).
 
 ### Which script is lighter?
 
@@ -61,9 +67,9 @@ Yes. Neither tool interferes with the other, and a parallel run is the simplest 
 
 :::note[In short]
 
-- Both are cookieless and EU-hosted with no banner required per their own docs.
+- Both are cookieless and EU-hosted; Plausible says no banner is required for its product.
 - Plausible's daily identifier includes the IP address; Sealmetrics derives nothing from it.
-- Plausible reports unique visitors and is open source; Sealmetrics reports entrances and adds eCommerce depth and AI.
+- Plausible reports unique visitors and is open source; Sealmetrics reports entrances and adds item-level eCommerce data, with API, MCP and BigQuery on every plan.
 
 :::
 

@@ -55,7 +55,7 @@ export const googleAdsEn: ProblemLandingContent = {
   eyebrow: "Integration · Google Ads",
   h1: <>Google Ads bids<br />on its own number.<br /><em>Budget needs a neutral one.</em></>,
   heroBody:
-    "Sealmetrics does not import conversions into Google Ads and does not feed Smart Bidding: the Google tag keeps that job. What it does is read the ValueTrack UTMs of every Google Ads click from the landing page, whether or not the visitor accepts the banner, and credit conversions and revenue to the campaign and keyword that brought the session — the figure to set beside Google's own before moving budget.",
+    "Sealmetrics does not import conversions into Google Ads and does not feed Smart Bidding: the Google tag keeps that job. What it does is read the ValueTrack UTMs of every Google Ads click from the landing page, without cookies, and credit conversions and revenue to the campaign and keyword that brought the session — the figure to set beside Google's own before moving budget.",
   heroPrimary: { label: "See the setup", href: "#method" },
   heroSecondary: { label: "See the templates", href: "#examples" },
   heroMicro: "ValueTrack UTMs · gclid recognised as paid · no conversion import · no cookies",
@@ -187,7 +187,7 @@ export const googleAdsEn: ProblemLandingContent = {
     body: "Nothing in the Google Ads account is replaced. What changes is which figure decides how much Google Ads gets against the other channels.",
     items: [
       { role: "Google tag and GA4", need: "Stay: conversions for bidding.", how: "Smart Bidding keeps learning from the conversions Google Ads receives, behind your consent setup.", link: { label: "Consent Mode: measured vs modelled", href: "/blog/consent-mode-measured-vs-modelled/" } },
-      { role: "PPC manager", need: "Keywords and placements on measured revenue.", how: "utm_term carries keyword and match type, or placement, so revenue per keyword can be read without consent loss.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
+      { role: "PPC manager", need: "Keywords and placements on measured revenue.", how: "utm_term carries keyword and match type, or placement, so revenue per keyword can be read alongside channel and campaign.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
       { role: "CMO and finance", need: "Google Ads against every other channel.", how: "One last-click rule for all traffic, checked against real orders, instead of each platform's self-credit.", link: { label: "One number for marketing and finance", href: "/use-cases/single-source-of-truth/" } },
       { role: "Analysts", need: "Spend and revenue in one table.", how: "Join Google Ads spend with Sealmetrics revenue by campaign ID in BigQuery, or ask an AI assistant connected to both.", link: { label: "BigQuery export", href: "/integrations/bigquery/" } },
     ],
@@ -205,7 +205,7 @@ export const googleAdsEn: ProblemLandingContent = {
     figures: [
       { value: "+165%", label: "Display Cost-per-Search improvement after rebuilding the DV360 model", client: "Palladium Hotel Group", href: "/case-studies/palladium-hotel-group/" },
       { value: "15–20%", label: "more sales attributed than the previous tool; Google and Meta were the first budgets moved", client: "Dreamplace Hotels", href: "/case-studies/dreamplace-hotels/" },
-      { value: "62%", label: "paid campaigns' share of traffic measured without consent loss, against 50% in GA4", client: "Incapto", href: "/case-studies/incapto/" },
+      { value: "62%", label: "paid campaigns' share of traffic as measured by Sealmetrics, against 50% in GA4", client: "Incapto", href: "/case-studies/incapto/" },
     ],
     readCase: "Read the case",
   },
@@ -233,7 +233,7 @@ export const googleAdsEn: ProblemLandingContent = {
   faqTitle: <>Before you add<br /><em>the template.</em></>,
   faq: [
     { question: "How do I track Google Ads campaigns in Sealmetrics?", answer: "Add a tracking template at account level in Google Ads: {lpurl}?utm_medium=cpc&utm_source=google&utm_campaign={Campaignid}&utm_term={ifsearch:{keyword}\\{matchtype}}{ifcontent:{placement}}. Test it with the Test button, load the resolved URL on your site and check the Sources report for cpc, google, the campaign ID and the keyword." },
-    { question: "Does Sealmetrics import conversions into Google Ads or work with Smart Bidding?", answer: "No. Sealmetrics does not send conversions to Google Ads, so it does not feed Smart Bidding. Keep the Google tag or GA4 conversion import for bidding, and use Sealmetrics to measure revenue by campaign and keyword without consent loss when you decide budget between channels." },
+    { question: "Does Sealmetrics import conversions into Google Ads or work with Smart Bidding?", answer: "No. Sealmetrics does not send conversions to Google Ads, so it does not feed Smart Bidding. Keep the Google tag or GA4 conversion import for bidding, and use Sealmetrics to measure revenue by campaign and keyword when you decide budget between channels." },
     { question: "Why do my campaigns show as numbers in Sealmetrics?", answer: "Because the template passes {Campaignid}, which Google resolves to the campaign's numeric ID rather than its name. It is expected behaviour. The ID is stable when campaigns are renamed, and you can map IDs to names in your own reporting or in BigQuery." },
     { question: "Why does Google Ads report more clicks than Sealmetrics entrances?", answer: "A click is counted before the page loads. Visitors who leave before the tracker fires, redirects that strip the UTMs, and clicks that never reach the site all widen the gap. The Sealmetrics prompt library for Google Ads flags gaps above 20% as worth investigating." },
     { question: "Does Google Ads auto-tagging with gclid work with Sealmetrics?", answer: "Yes. A visit carrying a gclid is recognised as a Google Ads click and never counted as organic, and reloading the same tagged page does not create a second entrance. Keep the UTM template as well, because the gclid alone does not put the campaign and keyword in the URL." },
@@ -262,7 +262,7 @@ export const googleAdsEs: ProblemLandingContent = {
   eyebrow: "Integración · Google Ads",
   h1: <>Google Ads puja<br />con su cifra.<br /><em>El presupuesto, con una neutral.</em></>,
   heroBody:
-    "Sealmetrics no importa conversiones a Google Ads ni alimenta Smart Bidding: ese trabajo lo sigue haciendo la etiqueta de Google. Lo que hace es leer las UTM con ValueTrack de cada clic de Google Ads en la página de llegada, acepte o no el visitante el banner, y acreditar conversiones e ingresos a la campaña y la palabra clave que trajeron la sesión: la cifra que conviene poner junto a la de Google antes de mover presupuesto.",
+    "Sealmetrics no importa conversiones a Google Ads ni alimenta Smart Bidding: ese trabajo lo sigue haciendo la etiqueta de Google. Lo que hace es leer las UTM con ValueTrack de cada clic de Google Ads en la página de llegada, sin cookies, y acreditar conversiones e ingresos a la campaña y la palabra clave que trajeron la sesión: la cifra que conviene poner junto a la de Google antes de mover presupuesto.",
   heroPrimary: { label: "Ver la configuración", href: "#method" },
   heroSecondary: { label: "Ver las plantillas", href: "#examples" },
   heroMicro: "UTM con ValueTrack · gclid reconocido como pago · sin importación de conversiones · sin cookies",
@@ -392,7 +392,7 @@ export const googleAdsEs: ProblemLandingContent = {
     body: "No se sustituye nada en la cuenta de Google Ads. Lo que cambia es qué cifra decide cuánto recibe Google Ads frente a los demás canales.",
     items: [
       { role: "Etiqueta de Google y GA4", need: "Se quedan: conversiones para pujar.", how: "Smart Bidding sigue aprendiendo de las conversiones que recibe Google Ads, detrás de tu configuración de consentimiento.", link: { label: "Consent Mode: qué mide y qué modela", href: "/es/blog/consent-mode-measured-vs-modelled/" } },
-      { role: "Responsable de PPC", need: "Palabras clave y ubicaciones con ingresos medidos.", how: "utm_term lleva la palabra clave y el tipo de concordancia, o la ubicación, así que los ingresos por palabra clave se leen sin pérdida por consentimiento.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
+      { role: "Responsable de PPC", need: "Palabras clave y ubicaciones con ingresos medidos.", how: "utm_term lleva la palabra clave y el tipo de concordancia, o la ubicación, así que los ingresos por palabra clave se leen junto al canal y la campaña.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
       { role: "CMO y finanzas", need: "Google Ads frente a todos los demás canales.", how: "Una sola regla de último clic para todo el tráfico, contrastada con pedidos reales, en lugar del mérito que se atribuye cada plataforma.", link: { label: "Una cifra para marketing y finanzas", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "Analistas", need: "Inversión e ingresos en una tabla.", how: "Cruza la inversión de Google Ads con los ingresos de Sealmetrics por ID de campaña en BigQuery, o pregúntaselo a un asistente de IA conectado a los dos.", link: { label: "Exportación a BigQuery", href: "/es/integrations/bigquery/" } },
     ],
@@ -410,7 +410,7 @@ export const googleAdsEs: ProblemLandingContent = {
     figures: [
       { value: "+165%", label: "de mejora del Coste por Búsqueda de Display tras rehacer el modelo de DV360", client: "Palladium Hotel Group", href: "/es/case-studies/palladium-hotel-group/" },
       { value: "15–20%", label: "más ventas atribuidas que la herramienta anterior; Google y Meta fueron los primeros presupuestos en moverse", client: "Dreamplace Hotels", href: "/es/case-studies/dreamplace-hotels/" },
-      { value: "62%", label: "del tráfico eran campañas de pago medidas sin pérdida por consentimiento, frente al 50% en GA4", client: "Incapto", href: "/es/case-studies/incapto/" },
+      { value: "62%", label: "del tráfico eran campañas de pago según Sealmetrics, frente al 50% en GA4", client: "Incapto", href: "/es/case-studies/incapto/" },
     ],
     readCase: "Leer el caso",
   },
@@ -438,7 +438,7 @@ export const googleAdsEs: ProblemLandingContent = {
   faqTitle: <>Antes de añadir<br /><em>la plantilla.</em></>,
   faq: [
     { question: "¿Cómo mido las campañas de Google Ads en Sealmetrics?", answer: "Añade una plantilla de seguimiento a nivel de cuenta en Google Ads: {lpurl}?utm_medium=cpc&utm_source=google&utm_campaign={Campaignid}&utm_term={ifsearch:{keyword}\\{matchtype}}{ifcontent:{placement}}. Pruébala con el botón Probar, carga la URL resuelta en tu web y revisa en el informe Sources que aparecen cpc, google, el ID de la campaña y la palabra clave." },
-    { question: "¿Sealmetrics importa conversiones a Google Ads o funciona con Smart Bidding?", answer: "No. Sealmetrics no envía conversiones a Google Ads, así que no alimenta Smart Bidding. Mantén la etiqueta de Google o la importación de conversiones de GA4 para las pujas, y usa Sealmetrics para medir los ingresos por campaña y palabra clave sin pérdida por consentimiento cuando decidas el presupuesto entre canales." },
+    { question: "¿Sealmetrics importa conversiones a Google Ads o funciona con Smart Bidding?", answer: "No. Sealmetrics no envía conversiones a Google Ads, así que no alimenta Smart Bidding. Mantén la etiqueta de Google o la importación de conversiones de GA4 para las pujas, y usa Sealmetrics para medir los ingresos por campaña y palabra clave cuando decidas el presupuesto entre canales." },
     { question: "¿Por qué mis campañas aparecen como números en Sealmetrics?", answer: "Porque la plantilla pasa {Campaignid}, que Google resuelve al ID numérico de la campaña y no a su nombre. Es el comportamiento esperado. El ID se mantiene aunque se renombre la campaña, y puedes asignar nombres a los IDs en tus propios informes o en BigQuery." },
     { question: "¿Por qué Google Ads reporta más clics que entradas en Sealmetrics?", answer: "Un clic se cuenta antes de que cargue la página. Los visitantes que se van antes de que se dispare el tracker, las redirecciones que quitan las UTM y los clics que nunca llegan a la web amplían la diferencia. La biblioteca de prompts de Sealmetrics para Google Ads marca como algo a investigar las diferencias superiores al 20%." },
     { question: "¿El etiquetado automático de Google Ads con gclid funciona con Sealmetrics?", answer: "Sí. Una visita con gclid se reconoce como clic de Google Ads y nunca se cuenta como orgánica, y recargar la misma página etiquetada no crea una segunda entrada. Mantén también la plantilla de UTM, porque el gclid por sí solo no pone la campaña ni la palabra clave en la URL." },

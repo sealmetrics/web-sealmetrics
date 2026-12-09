@@ -301,7 +301,7 @@ Includes all pageview fields plus:
 
 ## Session Identification
 
-Session IDs are automatically generated using privacy-preserving browser characteristics. Nothing is stored on the device, and the identifier rotates daily and cannot be reconstructed afterwards.
+Session IDs are automatically generated using privacy-preserving browser characteristics. Nothing is stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. In Shopify stores, the session value is also attached to the cart to attribute the order.
 
 ---
 

@@ -34,14 +34,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/grounding-analytics-ai/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/grounding-analytics-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/grounding-analytics-ai.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Grounding: por qué una buena IA de analítica no debe saber nada",
     description: "Cómo el grounding evita las alucinaciones de la IA en analítica: el modelo narra números que acaba de consultar, en lugar de recordar números que nunca tuvo.",
-    images: ["https://sealmetrics.com/og/blog/grounding-analytics-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/grounding-analytics-ai.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

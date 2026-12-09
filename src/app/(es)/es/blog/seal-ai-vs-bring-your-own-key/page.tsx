@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/seal-ai-vs-bring-your-own-key/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/seal-ai-vs-bring-your-own-key.png"],
+    images: ["https://sealmetrics.com/og/es/blog/seal-ai-vs-bring-your-own-key.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Seal AI o clave propia (BYOK)",
     description: "¿IA gestionada solo en la UE o tu propia clave de OpenAI, Anthropic, Gemini o DeepSeek? Qué te cuesta realmente cada opción y cómo elegir.",
-    images: ["https://sealmetrics.com/og/blog/seal-ai-vs-bring-your-own-key.png"],
+    images: ["https://sealmetrics.com/og/es/blog/seal-ai-vs-bring-your-own-key.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),
@@ -271,9 +271,9 @@ export default function SealAiVsByokPageEs() {
             </ul>
             <p>
               Hay una propiedad más que conviene nombrar, porque está aguas arriba de
-              todo lo anterior. Sealmetrics es analítica sin consentimiento: no recoge
-              direcciones IP ni cookies y no conserva ningún identificador
-              persistente de visitante, solo uno efímero que rota cada día. No hay ningún identificador personal en el conjunto de datos
+              todo lo anterior. Sealmetrics es analítica sin cookies: no guarda
+              direcciones IP, no usa cookies y no conserva ningún identificador
+              persistente de visitante: el hash del dispositivo se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye. No hay ningún identificador personal en el conjunto de datos
               que enviar a un modelo, para empezar. El prompt nace limpio.
             </p>
 

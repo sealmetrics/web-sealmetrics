@@ -9,28 +9,28 @@ Sealmetrics is committed to data sovereignty and transparent retention policies.
 
 ## Data Location
 
-### Customer Analytics Data: Dublin, Ireland
+### Customer Analytics Data: the EU
 
-Visitor hits and the analytics database are stored and processed in **Dublin, Ireland (EU)**. Other flows are listed separately below, as in the [DPA](https://sealmetrics.com/dpa/):
+Visitor hits and the analytics database are hosted and processed in the **EU**. Other flows are listed separately below, as in the [DPA](https://sealmetrics.com/dpa/):
 
 | Component | Location | Provider |
 |-----------|----------|----------|
-| Application servers | Dublin, Ireland | EU data center |
-| Analytics database | Dublin, Ireland | EU data center |
+| Application servers | the EU | EU data center |
+| Analytics database | the EU | EU data center |
 | Backups | EU (see note) | See Annex 3 of the DPA |
 
 **Backups.** Sealmetrics' own encrypted backups are being implemented: daily, encrypted before they leave the server, without the event-level log or the daily salt, kept for at most 30 days and stored in the EU. Where they are stored and who stores them is listed in Annexes 2 and 3 of the [DPA](https://sealmetrics.com/dpa/), which prevails over this page.
 
 ### Why EU?
 
-- **GDPR compliance** — Data stays within EU jurisdiction
+- **EU hosting** — Visitor data hosted and processed in the EU, with no transfers of visitor data outside it
 - **Data sovereignty** — No US CLOUD Act concerns for stored data
 - **Low latency** — Fast response times for European users
 - **Legal clarity** — Single regulatory framework
 
 ### Where Each Flow Is Processed
 
-Visitor analytics data (hits and the analytics database) is hosted and processed only in the EU (Dublin) and is not transferred to any third country. The other flows, each with its own location:
+Visitor analytics data (hits and the analytics database) is hosted and processed only in the EU and is not transferred to any third country. The other flows, each with its own location:
 
 - **Backups** — in the EU; provider and location in Annexes 2 and 3 of the DPA
 - **Seal AI inference** — on aggregated metrics, by Scaleway in Paris, France, with zero data retention
@@ -52,10 +52,10 @@ Retention is **fixed and identical for every plan**, enforced by database TTLs:
 | Daily aggregates | 24 months | Daily/monthly reports |
 | Conversion data | 24 months | Including properties |
 
-From a single hit to the reports you keep, every stage lives in Dublin and expires on its own TTL:
+From a single hit to the reports you keep, every stage lives in the EU and expires on its own TTL:
 
 <Flow
-  title="Dublin, Ireland (EU)"
+  title="EU"
   steps={[
     "Hit received",
     "Event-level detail: purged after 1 day",
@@ -141,7 +141,7 @@ Deleting a site or an organization in the dashboard deactivates it; it does not 
 | Data | Stored | Why |
 |------|--------|-----|
 | IP address | No | Privacy |
-| Cookies | No | Consentless |
+| Cookies | No | Cookieless by design |
 | Email | No | Not collected |
 | Name | No | Not collected |
 | User ID | No | Privacy |
@@ -172,9 +172,9 @@ Deleting a site or an organization in the dashboard deactivates it; it does not 
 | Framework | Status |
 |-----------|--------|
 | GDPR | Designed to comply (self-assessed, not certified) |
-| ePrivacy | No consent needed for its own analytics, on our self-assessment (Germany: open question) |
+| ePrivacy | Nothing stored on the device; whether consent is required depends on your authority and on what you measure — see [/gdpr-analytics](/gdpr-analytics/) (Germany: open question) |
 
-Sealmetrics does not hold third-party security certifications (such as SOC 2 or ISO 27001). Compliance with GDPR and ePrivacy is based on the architecture described above — nothing stored on the device, no data that identifies anyone, a session identifier that rotates daily and cannot be reconstructed, EU-only processing — and is documented in the [compliance self-assessments](/docs/compliance/).
+Sealmetrics does not hold third-party security certifications (such as SOC 2 or ISO 27001). Our self-assessment against GDPR and ePrivacy is based on the architecture described above — nothing stored on the device, no stored persistent identifier (re-keyed daily), EU-only processing — and is documented in the [compliance self-assessments](/docs/compliance/).
 
 ---
 
@@ -212,6 +212,6 @@ Export your data anytime:
 - [What We Track](/docs/security-privacy/what-we-track/)
 - [Subprocessors](/docs/compliance/subprocessors/)
 - [Data Subject Rights (DSAR)](/docs/compliance/data-subject-rights/)
-- [GDPR Compliance](/docs/compliance/compliance-overview/legal-faq/)
-- [Why Sealmetrics Can Measure Without Consent](/docs/security-privacy/why-no-consent/)
+- [GDPR legal FAQ](/docs/compliance/compliance-overview/legal-faq/)
+- [Sealmetrics and Consent: How the Rules Apply](/docs/security-privacy/when-consent-is-required/)
 - [Frequently Asked Questions](/docs/faq/privacy-security/)

@@ -59,7 +59,7 @@ const facts: { label: string; value: React.ReactNode }[] = [
   { label: "Client registration", value: "Dynamic — no client ID to request" },
   { label: "Scopes", value: <code>analytics:read · offline_access</code> },
   { label: "Identity", value: "Each user authorises with their own Sealmetrics account" },
-  { label: "Data residency", value: "Dublin, Ireland" },
+  { label: "Data residency", value: "EU" },
   {
     label: "Local alternative",
     value: (
@@ -122,7 +122,7 @@ const faqs = [
   {
     question: "Does connecting an AI assistant create a new consent obligation?",
     answer:
-      "No. The connector reads aggregate data that was collected without cookies and without data that identifies anyone; the connector adds no new collection. The processing terms are the ones in the DPA you already signed.",
+      "The connector adds no new collection: it reads aggregate data that was collected without cookies and with no persistent identifier. The processing terms are the ones in the DPA you already signed. Whether your measurement itself needs consent depends on your authority and on what you measure; see /gdpr-analytics.",
   },
   {
     question: "Which model or vendor processes my data?",
@@ -232,8 +232,7 @@ export default function McpDocsPage() {
               tools this endpoint does not offer, such as channel-rule drafts, alerts, webhooks,
               segments and bot detection. Attribution is{" "}
               <Link href="/glossary/last-click-attribution">last click</Link> within each session, with
-              no lookback across sessions, measured on traffic without consent gaps rather than the
-              consented fraction. Worked examples, organised
+              no lookback across sessions. Worked examples, organised
               by business problem, are in the{" "}
               <Link href="/ai-analytics/prompts">prompt library</Link>.
             </p>
@@ -314,17 +313,19 @@ export default function McpDocsPage() {
           </h2>
           <p className="mt-6 text-[17px] leading-[1.65] text-muted-light max-w-[70ch]">
             Sealmetrics is{" "}
-            <Link href="/glossary/cookieless-analytics">cookieless analytics</Link>: no cookie, no
-            persistent visitor identifier, and therefore no{" "}
-            <Link href="/glossary/personal-data-in-analytics">personal data</Link> in the store the
-            connector reads. That is what makes an AI assistant safe to point at it — the model cannot
-            leak an identifier that was never collected.
+            <Link href="/glossary/cookieless-analytics">cookieless analytics</Link>: no cookie and no
+            stored persistent visitor identifier — the device hash is re-keyed daily on our servers
+            with a key that is then destroyed. Visitor data is{" "}
+            <Link href="/glossary/personal-data-in-analytics">pseudonymised, not anonymous</Link>, and
+            the store the connector reads holds aggregates, not user-level records. That is what makes
+            an AI assistant safer to point at it — the model cannot leak a persistent identifier that
+            was never stored.
           </p>
           <ul className="mt-8 space-y-3 text-[16px] leading-[1.65] text-ink max-w-[70ch] list-none p-0">
             {[
-              "Data is collected and stored in the European Union, in Dublin, Ireland.",
-              "Designed for GDPR from the architecture up (self-assessed) and aligned with the ePrivacy Directive; visitor data is not transferred outside the EU, so no Schrems II transfer arises for it.",
-              "A DPA is included with every account, and the TPSR package is available for procurement review.",
+              "Data is collected and hosted in the European Union.",
+              "Designed to comply with the GDPR (self-assessed, not certified) and with the ePrivacy Directive in mind; visitor data is hosted and processed in the EU and not transferred outside it, so no Schrems II transfer arises for it.",
+              "A DPA is included with every account. DPA and Security Overview published; further documentation on request.",
               "The connector inherits those terms. It adds a reader, not a new collection.",
             ].map((line) => (
               <li key={line} className="pl-6 relative">

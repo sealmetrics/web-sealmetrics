@@ -84,8 +84,8 @@ function DataGap({ answers }: { answers: QuizAnswers }) {
         Every month, approximately {formatNumber(invisible)} sessions happen on
         your site without any tracking. These are not bots or spam — they are
         real visitors, browsing real pages, making real purchase decisions. The
-        channels that drove them cannot be optimized. Complete data changes
-        that.
+        channels that drove them cannot be optimized. Measured, unmodelled data
+        changes that.
       </p>
       <p className="text-[0.85rem] text-text-body mt-4 leading-relaxed">
         {usesClientRange
@@ -130,7 +130,7 @@ function AdSpendImpact({ answers }: { answers: QuizAnswers }) {
           <span className="font-medium text-text-primary">
             The opportunity cost:
           </span>{" "}
-          Each month without complete data is a month where your best channels
+          Each month without measured data is a month where your best channels
           remain under-invested. Over 12 months, {formatCurrency(misallocated * 12)}{" "}
           in budget could be redirected to the channels actually driving growth.
         </p>

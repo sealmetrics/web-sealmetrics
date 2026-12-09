@@ -18,29 +18,29 @@ import { V5Page } from "@/components/v5";
 const SLUG = "the-prompt-is-born-clean";
 const URL = `/es/blog/${SLUG}`;
 const TITLE =
-  "El prompt nace limpio: por qué la analítica sin consentimiento hace sencilla la IA privada";
+  "El prompt nace limpio: por qué la analítica sin cookies hace sencilla la IA privada";
 const DESCRIPTION =
   "Casi todo el trabajo de privacidad en IA es control de daños sobre datos que ya eran personales de origen. Si tu analítica nunca recogió una IP, una cookie ni un identificador de visitante, no hay nada personal que enmascarar antes de que el modelo lo vea.";
 
 export const metadata: Metadata = {
-  title: "El prompt nace limpio: IA privada sin consentimiento",
+  title: "El prompt nace limpio: IA privada sin cookies",
   description: "Casi toda la privacidad en IA es control de daños sobre datos ya personales. Si nunca recogiste IP ni cookie, no hay nada que enmascarar ante el modelo.",
   openGraph: {
     title: "El prompt nace limpio",
     description:
-      "Enmascarar datos, firmar contratos y fijar plazos de retención es limpiar después. La analítica sin consentimiento elimina el problema antes: no hay identificador de visitante que enviar al modelo.",
+      "Enmascarar datos, firmar contratos y fijar plazos de retención es limpiar después. La analítica sin cookies y sin identificador persistente lo evita antes: no hay identificador de visitante que enviar al modelo.",
     type: "article",
     url: "https://sealmetrics.com/es/blog/the-prompt-is-born-clean/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/the-prompt-is-born-clean.png"],
+    images: ["https://sealmetrics.com/og/es/blog/the-prompt-is-born-clean.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "El prompt nace limpio",
-    description: "Enmascarar datos, firmar contratos y fijar plazos de retención es limpiar después. La analítica sin consentimiento elimina el problema antes: no hay identificador de visitante que enviar al modelo.",
-    images: ["https://sealmetrics.com/og/blog/the-prompt-is-born-clean.png"],
+    description: "Enmascarar datos, firmar contratos y fijar plazos de retención es limpiar después. La analítica sin cookies y sin identificador persistente lo evita antes: no hay identificador de visitante que enviar al modelo.",
+    images: ["https://sealmetrics.com/og/es/blog/the-prompt-is-born-clean.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),
@@ -50,9 +50,9 @@ export const metadata: Metadata = {
 
 const FAQ = [
   {
-    question: "¿Puede una analítica con IA cumplir el RGPD sin consentimiento?",
+    question: "¿Necesita consentimiento una analítica con IA?",
     answer:
-      "Sí, siempre que la analítica de base no recoja datos personales. El consentimiento de la normativa ePrivacy se activa al almacenar o acceder a información en un dispositivo, y las obligaciones del RGPD se activan al tratar datos personales. Una analítica que no instala cookies, no guarda IPs, no conserva identificadores persistentes de visitante y se limita a las estadísticas de audiencia de la propia web puede apoyarse en la exención de medición de audiencia y no tratar datos personales, así que la capa de IA que lee esas métricas agregadas tampoco trata datos personales.",
+      "Depende de la analítica de base, no de la capa de IA. El consentimiento de la normativa ePrivacy se activa al almacenar o acceder a información en un dispositivo, y las obligaciones del RGPD se activan al tratar datos personales. Una analítica que no instala cookies, no guarda IPs, no conserva identificadores persistentes de visitante y se limita a las estadísticas de audiencia de la propia web puede apoyarse, con condiciones, en la exención de medición de audiencia; si hace falta consentimiento depende de tu autoridad y de lo que midas. Una capa de IA que solo lee métricas agregadas no añade identificadores de visitante.",
   },
   {
     question: "¿Qué datos envía realmente al modelo un asistente de analítica con IA?",
@@ -67,7 +67,7 @@ const FAQ = [
   {
     question: "¿Puede un asistente de IA ver visitantes individuales en mi analítica?",
     answer:
-      "En Sealmetrics no puede, porque los visitantes individuales no están identificados en ninguna parte del sistema. No hay cookies, ni direcciones IP, ni identificadores persistentes de visitante que consultar — el identificador de sesión rota cada día y no se puede enlazar entre días —, así que ningún informe y ninguna respuesta de la IA puede resolverse hasta una persona. Es una propiedad del modelo de datos, no un ajuste de permisos.",
+      "En Sealmetrics no puede, porque los visitantes individuales no están identificados en ninguna parte del sistema. No hay cookies, ni direcciones IP almacenadas, ni identificadores persistentes de visitante que consultar — el hash del dispositivo se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos —, así que ningún informe y ninguna respuesta de la IA puede resolverse hasta una persona. Es una propiedad del modelo de datos, no un ajuste de permisos.",
   },
   {
     question: "¿Qué diferencia hay entre privacidad desde el diseño y privacidad por política en la IA?",
@@ -125,7 +125,7 @@ export default function ThePromptIsBornCleanPageEs() {
               Privacidad
             </span>
             <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-              El prompt nace limpio: por qué la analítica sin consentimiento hace sencilla la IA privada
+              El prompt nace limpio: por qué la analítica sin cookies hace sencilla la IA privada
             </h1>
             <PostByline
               {...dates}
@@ -197,9 +197,9 @@ export default function ThePromptIsBornCleanPageEs() {
               La privacidad empieza antes de la IA
             </h2>
             <p>
-              Sealmetrics es analítica sin consentimiento. Eso no es una
-              afirmación sobre lo opcionales que son los banners de cookies; es
-              una afirmación sobre lo que registra el tracker. Nunca guarda
+              Sealmetrics es analítica sin cookies. Eso no es una afirmación
+              sobre los banners; es una afirmación sobre lo que registra el
+              tracker. Nunca guarda
               direcciones IP, nunca instala cookies y nunca asigna un
               identificador persistente de visitante. El único identificador es
               uno de sesión efímero, seudonimizado en el servidor con una sal que
@@ -310,7 +310,7 @@ export default function ThePromptIsBornCleanPageEs() {
 
             <CommercialModule
               locale="es"
-              hook="¿Sabes exactamente qué contiene el prompt que tu analítica le envía a su IA? En una demo ves qué recibe LENS: agregados, nunca datos que identifiquen a nadie."
+              hook="¿Sabes exactamente qué contiene el prompt que tu analítica le envía a su IA? En una demo ves qué recibe LENS: agregados, nunca filas a nivel de visitante."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -386,7 +386,7 @@ export default function ThePromptIsBornCleanPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Tu DPO pregunta qué ve el modelo? Respóndele con una demo: el prompt de LENS nace de dato agregado que no identifica a nadie, y la inferencia no sale de la UE."
+            hook="¿Tu DPO pregunta qué ve el modelo? Respóndele con una demo: el prompt de LENS nace de dato agregado, sin filas a nivel de visitante, y la inferencia no sale de la UE."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

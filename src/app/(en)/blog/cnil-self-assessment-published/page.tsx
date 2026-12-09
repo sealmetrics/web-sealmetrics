@@ -12,11 +12,11 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "We Published Our CNIL Self-Assessment",
   description:
-    "The French CNIL allows certain analytics tools to operate without cookie banners. We documented how Sealmetrics meets all 14 technical criteria.",
+    "The French CNIL exempts some audience measurement from cookie banners. Our self-assessment sets Sealmetrics against its 14 technical criteria.",
   openGraph: {
     title: "We Published Our CNIL Self-Assessment",
     description:
-      "Sealmetrics meets all 14 CNIL technical criteria for consent-exempt analytics in France.",
+      "Our self-assessment of Sealmetrics against the 14 CNIL criteria for audience measurement in France.",
     type: "article",
     url: "https://sealmetrics.com/blog/cnil-self-assessment-published/",
     siteName: "Sealmetrics",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "We Published Our CNIL Self-Assessment",
-    description: "Sealmetrics meets all 14 CNIL technical criteria for consent-exempt analytics in France.",
+    description: "Our self-assessment of Sealmetrics against the 14 CNIL criteria for audience measurement in France.",
     images: ["https://sealmetrics.com/og/blog/cnil-self-assessment-published.png"],
   },
   alternates: {
@@ -41,7 +41,7 @@ export default function CnilAssessmentPage() {
   return (
     <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "CNIL Self-Assessment Published" }]} />
-      <JsonLd data={articleSchema({ headline: "We Published Our CNIL Self-Assessment", description: "Sealmetrics meets all 14 CNIL technical criteria for consent-exempt analytics.", ...dates, url: "/blog/cnil-self-assessment-published", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
+      <JsonLd data={articleSchema({ headline: "We Published Our CNIL Self-Assessment", description: "Our self-assessment of Sealmetrics against the 14 CNIL criteria for audience measurement.", ...dates, url: "/blog/cnil-self-assessment-published", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "CNIL Self-Assessment Published", url: "/blog/cnil-self-assessment-published" }])} />
       <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
@@ -67,8 +67,8 @@ export default function CnilAssessmentPage() {
           </h2>
           <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>The French CNIL allows certain cookieless analytics tools to operate without consent banners if they meet 5 permitted objectives and 14 technical criteria.</li>
-            <li>Sealmetrics meets all 14 CNIL criteria and exceeds several — it does not store IP addresses at all (CNIL only requires last-octet removal) and uses no persistent cookies (CNIL permits up to 13 months).</li>
-            <li>This is compliance documentation, not official CNIL certification — the authority explicitly prohibits such claims, but the self-assessment is publicly available.</li>
+            <li>Our self-assessment sets Sealmetrics against each of the 14 criteria; on two it goes further than the guidance — it does not store IP addresses at all (CNIL only requires last-octet removal) and uses no cookies (CNIL permits up to 13 months).</li>
+            <li>This is a self-assessment, not a CNIL certification — no supervisory authority certifies analytics tools — and it is publicly available.</li>
             <li>The regulatory trend across Europe (France, UK, EU Omnibus) is moving toward consent exemption for first-party, aggregated analytics.</li>
           </ul>
         </div>
@@ -83,7 +83,7 @@ export default function CnilAssessmentPage() {
             they meet strict technical and operational criteria. Rather than
             simply claiming compliance, we published a comprehensive
             self-assessment. The broader legal framework for{" "}
-            <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consentless analytics</Link>{" "}
+            <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">audience measurement</Link>{" "}
             (with the equivalent guidance from DSK, AEPD, Garante, ICO and AP) lives on the pillar.
           </p>
 
@@ -105,8 +105,8 @@ export default function CnilAssessmentPage() {
           </h2>
 
           <p>
-            Sealmetrics meets all 14 technical criteria. In several cases, we
-            exceed the requirements:
+            We assessed Sealmetrics against all 14 technical criteria. On two
+            of them it goes further than the guidance requires:
           </p>
 
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
@@ -120,7 +120,7 @@ export default function CnilAssessmentPage() {
             <p>
               — CNIL permits cookies with a 13-month maximum.{" "}
               <span className="font-medium text-text-primary">
-                We do not use persistent cookies at all.
+                We use no cookies at all, and nothing is stored on the device.
               </span>
             </p>
           </div>
@@ -130,24 +130,26 @@ export default function CnilAssessmentPage() {
           </h2>
 
           <p>
-            If you operate a website targeting French users and use
-            Sealmetrics with the standard configuration, you can measure
-            audiences without requesting consent. Your privacy policy must
-            still mention the analytics tool (transparency is required), but
-            a cookie banner is not necessary for Sealmetrics specifically.
+            If you operate a website targeting French users, read our
+            self-assessment against your own deployment: whether consent is
+            required depends on your authority and on what you measure; see{" "}
+            <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>
+            . Your privacy policy must still mention the analytics tool
+            (transparency is required), and other tools on your site, such as
+            GA4 or advertising pixels, still need consent.
           </p>
 
           <p>
-            To be clear: this is compliance documentation, not official
-            &ldquo;CNIL certification.&rdquo; The authority explicitly
-            prohibits such claims. What we have done is document, criterion
-            by criterion, how Sealmetrics meets the requirements for the
-            consent exemption.
+            To be clear: this is a self-assessment, not a &ldquo;CNIL
+            certification.&rdquo; No supervisory authority certifies analytics
+            tools. What we have done is document, criterion by criterion, how
+            Sealmetrics sets itself against the criteria of the exemption, so
+            you and your DPO can check our reading.
           </p>
 
           <p>
             The approach mirrors what we did for{" "}
-            <Link href="/glossary/gdpr-analytics-compliance" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR compliance</Link>{" "}
+            <Link href="/glossary/gdpr-analytics-compliance" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR</Link>{" "}
             documentation and the{" "}
             <Link
               href="/blog/uk-pecr-analytics-exemption"

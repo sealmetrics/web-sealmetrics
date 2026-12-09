@@ -7,7 +7,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description:
       "¿Necesita tu tienda online un banner de cookies para la analítica? ¿Es legal GA4 en España? ¿Qué permite la AEPD? Respuestas directas, una por pregunta.",
     type: "article",
-    images: [ogImage("/es/blog/gdpr-analytics-spain-faq/")],
+    images: [ogImageEs("/es/blog/gdpr-analytics-spain-faq/")],
     url: "https://sealmetrics.com/es/blog/gdpr-analytics-spain-faq/",
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Analítica RGPD en España: las 7 preguntas que hacen las tiendas online",
     description: "¿Necesita tu tienda online un banner de cookies para la analítica? ¿Es legal GA4 en España? ¿Qué permite la AEPD? Respuestas directas, una por pregunta.",
-    images: [ogImage("/es/blog/gdpr-analytics-spain-faq/")],
+    images: [ogImageEs("/es/blog/gdpr-analytics-spain-faq/")],
   },
   alternates: {
     canonical: "https://sealmetrics.com/es/blog/gdpr-analytics-spain-faq/",
@@ -41,7 +41,7 @@ const faqs = [
   {
     question: "¿Necesita mi tienda online un banner de cookies para la analítica?",
     answer:
-      "No — si la herramienta de analítica no coloca cookies y no trata datos personales. El banner solo es legalmente obligatorio cuando la medición almacena algo en el dispositivo (una cookie, localStorage) o trata datos personales como la dirección IP. La guía de cookies de la AEPD exime la medición de audiencia anónima y agregada sin seguimiento entre sitios. Con analítica cookieless como Sealmetrics no se requiere banner para medir; si además usas cookies de marketing, esas siguen necesitando su propio consentimiento.",
+      "Depende de la herramienta y de lo que midas. Hace falta consentimiento cuando la medición almacena o lee algo en el dispositivo (una cookie, localStorage) o trata datos personales como la dirección IP, salvo que se aplique una exención. La guía de cookies de la AEPD exime la medición de audiencia con condiciones: agregada y sin seguimiento entre sitios. Sealmetrics no usa cookies ni guarda nada en el dispositivo; el hash del dispositivo que calcula el navegador se vuelve a cifrar en sus servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos, y el dato está seudonimizado, no es anónimo. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver sealmetrics.com/es/gdpr-analytics. Las cookies de marketing siguen necesitando su propio consentimiento.",
   },
   {
     question: "¿Qué dice la AEPD sobre las cookies de analítica?",
@@ -54,14 +54,14 @@ const faqs = [
       "Sí, con consentimiento. GA4 coloca cookies y trata datos personales (client ID, localización por IP), así que requiere banner y consentimiento previo bajo la LSSI-CE y el RGPD. La consecuencia práctica: GA4 no ve parte de tu tráfico. El rechazo del consentimiento, los ad blockers y las restricciones del navegador se llevan cada uno una parte, y cuánto depende de la tienda y del canal. En la tienda Shopify de Incapto, medida durante 48 días, GA4 con Consent Mode no registró el 29% de las visitas. Legal con consentimiento, sí; completo, no.",
   },
   {
-    question: "¿Qué analítica RGPD puede usar un pequeño negocio?",
+    question: "¿Qué analítica respetuosa con la privacidad puede usar un pequeño negocio?",
     answer:
-      "Depende de lo que decidas con el dato. Para una web pequeña sin inversión publicitaria, una herramienta ligera privacy-first (Plausible, Fathom, Umami — desde unos 9 €/mes) cumple y es suficiente. Cuando inviertes en campañas y asignas presupuesto con el dato — típicamente a partir de unos miles de euros al mes en ads — lo que pierde una herramienta con banner por el rechazo del consentimiento cuesta más que la propia analítica: ahí una plataforma cookieless con atribución de revenue como Sealmetrics (desde 599 €/mes) se paga sola.",
+      "Depende de lo que decidas con el dato. Para una web pequeña sin inversión publicitaria, una herramienta ligera privacy-first (Plausible, Fathom, Umami — desde unos 9 €/mes) cumple y es suficiente. Cuando inviertes en campañas y asignas presupuesto con el dato — típicamente a partir de unos miles de euros al mes en ads — importa más el revenue por canal y campaña que el recuento de visitas: ahí encaja una plataforma sin cookies con atribución de revenue como Sealmetrics (desde 599 €/mes).",
   },
   {
     question: "¿Puedo medir conversiones y campañas sin cookies?",
     answer:
-      "Sí. La medición cookieless cuenta eventos de forma agregada — visitas, conversiones, revenue por canal y campaña — sin almacenar nada en el dispositivo ni identificar al visitante. La atribución se calcula a último clic sobre tráfico sin huecos de consentimiento. Lo que no hace, por diseño: reconstruir el recorrido individual de un usuario ni atribución multi-touch, que requieren identificadores personales.",
+      "Sí. La medición cookieless cuenta eventos de forma agregada — visitas, conversiones, revenue por canal y campaña — sin almacenar nada en el dispositivo ni identificar al visitante. La atribución se calcula a último clic dentro de cada sesión. Lo que no hace, por diseño: reconstruir el recorrido individual de un usuario ni atribución multi-touch, que requieren identificadores personales.",
   },
   {
     question: "¿Qué sanciones hay por usar cookies de analítica sin consentimiento en España?",
@@ -144,7 +144,7 @@ export default function GdprAnalyticsSpainFaqEsPage() {
 
           <CommercialModule
             locale="es"
-            hook="¿Tu caso no encaja del todo en estas siete respuestas? Tráelo a una demo y ve cómo mediría tu tienda sin banner: ningún dato que identifique a nadie, informes agregados y alojamiento en la UE."
+            hook="¿Tu caso no encaja del todo en estas siete respuestas? Tráelo a una demo y ve cómo mediría tu tienda: sin cookies, informes agregados y datos de visitantes alojados y procesados en la UE."
           />
 
           <div className="mt-16 pt-10 border-t border-warm-100">
@@ -162,7 +162,7 @@ export default function GdprAnalyticsSpainFaqEsPage() {
                 href="/es/blog/gdpr-analytics-without-consent"
                 className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
-                Analítica conforme con RGPD sin banners de consentimiento
+                Analítica web y RGPD: cuándo hace falta el banner
               </Link>
               <Link
                 href="/es/reg-gap-analysis"

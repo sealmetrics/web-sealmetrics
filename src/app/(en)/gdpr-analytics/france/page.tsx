@@ -19,11 +19,11 @@ const DATE_MODIFIED = "2026-05-29";
 export const metadata: Metadata = {
   title: "GDPR analytics in France — CNIL exemption explained",
   description:
-    "How analytics runs lawfully in France without a cookie banner. CNIL exemption criteria, the 14-point self-assessment, and the Digital Omnibus impact.",
+    "How the CNIL audience-measurement exemption works in France: the criteria, the 14-point self-assessment, and the Digital Omnibus impact.",
   openGraph: {
     title: "GDPR analytics in France — CNIL exemption explained",
     description:
-      "The CNIL exemption for analytics: 5 criteria, 14 technical points, and the architectures that meet them by design.",
+      "The CNIL exemption for analytics: 5 criteria, 14 technical points, and how to assess an analytics setup against them.",
     type: "article",
     images: [ogImage("/gdpr-analytics/france/")],
     url: "https://sealmetrics.com/gdpr-analytics/france/",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "GDPR analytics in France — CNIL exemption explained",
-    description: "The CNIL exemption for analytics: 5 criteria, 14 technical points, and the architectures that meet them by design.",
+    description: "The CNIL exemption for analytics: 5 criteria, 14 technical points, and how to assess an analytics setup against them.",
     images: [ogImage("/gdpr-analytics/france/")],
   },
   alternates: {
@@ -60,13 +60,13 @@ const criteria = [
     n: "03",
     title: "IP anonymisation or non-collection",
     cnil: "Last octet of IP addresses must be removed before processing (or IPs not collected at all).",
-    us: "No IP address is stored — it has no column in any analytics database. To filter bots we check the IP in flight against a public list of automated-traffic IPs, and don't keep it. The CNIL requirement is met by exceeding it.",
+    us: "No IP address is stored — it has no column in any analytics database. To filter bots we check the IP in flight against a public list of automated-traffic IPs, and don't keep it.",
   },
   {
     n: "04",
     title: "No merging with other personal data",
     cnil: "Analytics data must not be combined with personal data from other sources.",
-    us: "There is no data that identifies anyone to merge. Aggregate counts are isolated from any CRM, advertising or marketing identifier.",
+    us: "Aggregate counts are isolated from any CRM, advertising or marketing identifier, and Sealmetrics keeps no such identifier to merge with.",
   },
   {
     n: "05",
@@ -79,7 +79,7 @@ const criteria = [
 const faqs = [
   {
     q: "Does the CNIL exemption mean no cookie banner at all?",
-    a: "It means no cookie banner is required for the analytics layer specifically. If your site also runs Google Ads pixels, Meta pixels, A/B testing tools or any tool that sets cookies, those tools still require consent. The banner scope shrinks to the tools that actually need it — often substantially. Many French eCommerce teams reduce the banner scope to one or two products instead of the catch-all banner.",
+    a: "When its conditions are met, the exemption covers the audience-measurement layer only. If your site also runs Google Ads pixels, Meta pixels, A/B testing tools or any tool that sets cookies, those tools still require consent. The banner scope shrinks to the tools that actually need it — often substantially. Many French eCommerce teams reduce the banner scope to one or two products instead of the catch-all banner.",
   },
   {
     q: "Is the CNIL exemption a 'workaround'?",
@@ -91,7 +91,7 @@ const faqs = [
   },
   {
     q: "What if my analytics is hosted in another EU country?",
-    a: "The exemption applies as long as the processing happens in the EU (no third-country transfer). Sealmetrics processes exclusively in Dublin, Ireland — within scope of GDPR adequacy, no Schrems II transfer assessment required.",
+    a: "The exemption applies as long as the processing happens in the EU (no third-country transfer). Sealmetrics hosts and processes visitor data in the EU, so there is no third-country transfer of visitor data.",
   },
   {
     q: "Would the proposed Digital Omnibus change the CNIL position?",
@@ -99,7 +99,7 @@ const faqs = [
   },
   {
     q: "What does the privacy policy still need to say?",
-    a: "Transparency is required even when consent is not. The privacy policy must describe the analytics tool, its purpose, the data categories processed (channel, landing page, aggregate counts), the retention period, and the lawful basis (Art. 6(1)(f) legitimate interest, paired with the ePrivacy Art. 5(3) exemption). A privacy policy template is included in our TPSR package.",
+    a: "Transparency is required even when consent is not. The privacy policy must describe the analytics tool, its purpose, the data categories processed (channel, landing page, aggregate counts), the retention period, and the lawful basis (Art. 6(1)(f) legitimate interest, paired with the ePrivacy Art. 5(3) exemption). We publish a privacy policy template you can adapt.",
   },
 ];
 
@@ -124,7 +124,7 @@ export default function GdprAnalyticsFrancePage() {
           headline:
             "GDPR analytics in France — how the CNIL exemption works in practice",
           description:
-            "The CNIL exemption criteria for analytics, the 14-point self-assessment, the Digital Omnibus proposal, and the architectures that meet the criteria by design.",
+            "The CNIL exemption criteria for analytics, the 14-point self-assessment, the Digital Omnibus proposal, and how to assess an analytics setup against the criteria.",
           datePublished: DATE_PUBLISHED,
           dateModified: DATE_MODIFIED,
           url: "/gdpr-analytics/france",
@@ -149,7 +149,7 @@ export default function GdprAnalyticsFrancePage() {
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Analytics in France.{" "}
             <em className="italic-accent">
-              Without a cookie banner.
+              The CNIL exemption, explained.
             </em>
           </h1>
           <p
@@ -172,18 +172,17 @@ export default function GdprAnalyticsFrancePage() {
             five criteria: a strictly limited audience-measurement
             purpose, no cross-site tracking, anonymised or
             uncollected IPs, no merging with other personal data, and
-            aggregate-only reporting. Sealmetrics meets each criterion
-            by design — no persistent identifier is generated, no cookie is set,
-            no IP is stored, no cross-site data path exists. The
-            architecture sits inside the exemption rather than
-            depending on it.
+            aggregate-only reporting. Sealmetrics is designed around
+            these criteria — no persistent identifier is kept, no cookie is set,
+            no IP is stored, no cross-site data path exists — and our
+            self-assessment against them is public. According to our self-assessment, Sealmetrics&apos; audience measurement meets the CNIL criteria and can be used without consent when correctly configured. Attribution features are assessed separately. Not a certification.
           </>
         }
         bullets={[
           <><strong>5 CNIL criteria</strong> defined in 2020, reaffirmed 2024, aligned with EDPB Opinion 5/2019.</>,
           <><strong>14 technical points</strong> in the 2025 auto-évaluation tool — each documented publicly.</>,
-          <><strong>No cookie banner</strong> required for the analytics layer; other tools (ad pixels) still need consent.</>,
-          <><strong>Dublin processing</strong> keeps the implementation inside the GDPR adequacy zone — no Schrems II transfer.</>,
+          <><strong>Other tools still need consent</strong> — ad pixels, A/B testing and anything else that sets cookies.</>,
+          <><strong>EU processing</strong> keeps the implementation inside the GDPR adequacy zone — no Schrems II transfer.</>,
         ]}
       />
 
@@ -249,7 +248,7 @@ export default function GdprAnalyticsFrancePage() {
               a public blog post
             </Link>{" "}
             — copy patterns directly into your DPO review, or send the
-            link with our DPA and the TPSR package. Two examples of the
+            link with our DPA and Security Overview. Two examples of the
             shape:
           </p>
 
@@ -320,19 +319,19 @@ export default function GdprAnalyticsFrancePage() {
         <div className="max-w-[840px] mx-auto px-5 sm:px-8">
           <h2 className="h-section">What it means for your French site</h2>
           <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
-            Three practical outcomes for an operator running a French
+            Two practical points for an operator running a French
             site with Sealmetrics installed:
           </p>
 
           <div className="mt-10 space-y-6">
             <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">Banner scope shrinks (or disappears)</h3>
+              <h3 className="text-[17px] font-semibold text-ink mb-2">The banner covers the whole stack</h3>
               <p className="text-[15.5px] leading-[1.7] text-muted-light">
-                If Sealmetrics is the only analytics layer and the only
-                tools that set cookies are strictly-necessary (cart,
-                session, fraud), no consent dialog is required. If you
-                also run ad pixels or A/B testing tools, the banner
-                shrinks to those specific consents.
+                Ad pixels, A/B testing tools and anything else that sets
+                cookies still need consent. For Sealmetrics itself, assess
+                each purpose separately: marketing attribution is a purpose
+                of its own and should not be assumed to share the
+                audience-measurement exemption.
               </p>
             </div>
 
@@ -342,17 +341,7 @@ export default function GdprAnalyticsFrancePage() {
                 Transparency obligations apply regardless of consent.
                 The privacy policy must mention the analytics tool, its
                 purpose, data categories, retention, and lawful basis.
-                A template is included in our TPSR package.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-[17px] font-semibold text-ink mb-2">French traffic measured without consent loss</h3>
-              <p className="text-[15.5px] leading-[1.7] text-muted-light">
-                French rejection rates against standard banners run
-                50–60%. With no banner gate, visitors who would reject a
-                banner are counted on the same aggregate basis — no Consent Mode
-                modelling required to fill the gap.
+                We publish a privacy policy template you can adapt.
               </p>
             </div>
           </div>
@@ -412,11 +401,11 @@ export default function GdprAnalyticsFrancePage() {
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-12">
             <Link
-              href="/consentless-analytics"
+              href="/cookieless-analytics"
               className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pillar</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Consentless analytics</h3>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">Cookieless analytics</h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 The full legal framework — GDPR Art. 6, ePrivacy Art. 5(3), six EU authorities aligned.
               </p>
@@ -438,7 +427,7 @@ export default function GdprAnalyticsFrancePage() {
               className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Blog</span>
-              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">GDPR analytics without consent</h3>
+              <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">GDPR analytics and consent</h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 The Art. 6 / Art. 5(3) reasoning that underpins the CNIL exemption — explained for marketers.
               </p>
@@ -485,8 +474,8 @@ export default function GdprAnalyticsFrancePage() {
             </em>. Resuelta.
           </>
         }
-        ledeEn="Book a walkthrough with the founder. Bring your DPO. We answer the 14 self-assessment points live and ship the DPA + TPSR package on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos los 14 puntos en directo y enviamos DPA + TPSR en la llamada."
+        ledeEn="Book a walkthrough with the founder. Bring your DPO. We answer the 14 self-assessment points live and walk you through the DPA and Security Overview on the call."
+        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos los 14 puntos en directo y repasamos contigo el DPA y el Security Overview en la llamada."
       />
     </V5Page>
   );

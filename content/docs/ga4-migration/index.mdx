@@ -24,7 +24,7 @@ Document the following from your current GA4 property:
 |---|---|
 | Session | Entrance / session (cookieless, 2-hour inactivity window) |
 | Engaged session | Engaged session (configurable engagement threshold) |
-| User | No equivalent: no unique visitors, the session identifier rotates daily |
+| User | No equivalent: no unique visitors, no stored persistent identifier (re-keyed daily) |
 | Event | Event (typed: pageview, conversion, micro-conversion, custom) |
 | Conversion | Conversion (native) + Micro-conversion |
 | Audience | Segment |
@@ -37,8 +37,8 @@ Document the following from your current GA4 property:
 1. **Install the Sealmetrics tracker** alongside GA4 — see [Tracker installation](/docs/implementation/tracker/installation/). Both can run in parallel without conflict.
 2. **Map events.** Re-declare your GA4 custom events as Sealmetrics events. See [Conversion tracking](/docs/implementation/ecommerce-conversion-tracking/).
 3. **Configure attribution.** Set up custom [channel rules](/docs/platform/settings/tracking/channel-grouping/) and [passthrough referrers](/docs/platform/tracking-and-attribution-settings/passthrough-referrers/) for external checkouts or SSO. (Referrer mappings are stored but [not yet applied at ingest](/docs/platform/tracking-and-attribution-settings/referrer-mappings/).) There is no attribution window to configure: attribution is session-scoped, with no lookback across sessions.
-4. **Validate in parallel** for 2–4 weeks. Expect Sealmetrics to report more traffic than GA4 in EU markets — consent-based tools lose the visitors who reject or ignore the cookie banner depending on sector, brand strength and traffic mix — so the two will never match 1:1.
-5. **Export GA4 history** you want to keep — raw events via BigQuery, reports via CSV. Sealmetrics retains data for 24 months without consent; GA4 maxes out at 14 months under consent-free operation.
+4. **Validate in parallel** for 2–4 weeks. Expect the two to differ in EU markets — GA4 loses the visitors who reject or ignore the cookie banner, by an amount that depends on sector, brand strength and traffic mix — so the two will never match 1:1.
+5. **Export GA4 history** you want to keep — raw events via BigQuery, reports via CSV. Sealmetrics keeps daily aggregates for 24 months; GA4 keeps event-level data for at most 14 months.
 6. **Update dashboards.** Rebuild Data Studio / BI reports against [Sealmetrics exports](/docs/api/exports/) or the [Batch API](/docs/api/batch/).
 7. **Cut GA4 off** once parallel validation passes your QA.
 
@@ -59,7 +59,7 @@ The steps in order, from the pre-migration inventory to switching GA4 off:
 
 ## What's different
 
-- **No cookies, no consent banner for its own analytics.** Sealmetrics stores nothing on the device and no data that identifies anyone; its session identifier rotates daily and cannot be reconstructed afterwards. On that basis Sealmetrics self-assesses that it fits the ePrivacy audience-measurement exemption. In Germany this is an open question — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/).
+- **No cookies and nothing stored on the device.** No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous, and measurement is aggregate. Whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/).
 - **Google Ads tracking, no audience sync.** Sealmetrics tracks Google Ads campaigns via UTM parameters end-to-end (source, medium, campaign, term, content) and attributes conversions and revenue to them. It does not import ad costs, so it has no ROAS report. What it does **not** do is push audience segments back to Google Ads for automated bidding — that requires GA4 with consented users. Teams commonly run both: GA4 for Ads audience/bidding, Sealmetrics as the source of truth for total traffic and conversions.
 - **No predictive metrics** (purchase probability, churn probability). Sealmetrics reports observed behavior.
 - **Simpler attribution model.** Session-scoped last click: each conversion is credited to the source of the session in which it fires, with no lookback window across sessions and no alternative model to switch to. See [How Sealmetrics attributes conversions](/docs/reports/insights/attribution-model/).

@@ -23,18 +23,18 @@ import {
   ScrollableTable,
 } from "@/components/ui/RequirementBlocks";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "La mejor herramienta de analítica web: 12 requisitos",
-  description: "No es una lista de proveedores. 12 requisitos de una analítica web — píxel, tiempo real, dato sin huecos de consentimiento, API, MCP — y cómo probarlos.",
+  description: "No es una lista de proveedores. 12 requisitos de una analítica web — píxel, tiempo real, dato sin cookies ni muestreo, API, MCP — y cómo probarlos.",
   openGraph: {
     title: "La mejor herramienta de analítica web: los 12 requisitos",
     description:
       "La especificación que una plataforma tiene que cumplir antes de merecer ese nombre. Cada requisito con el fallo que previene y una prueba que puedes ejecutar en la demo.",
     type: "article",
-    images: [ogImage("/es/blog/best-web-analytics-tool/")],
+    images: [ogImageEs("/es/blog/best-web-analytics-tool/")],
     url: "https://sealmetrics.com/es/blog/best-web-analytics-tool/",
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "La mejor herramienta de analítica web: los 12 requisitos",
     description: "La especificación que una plataforma tiene que cumplir antes de merecer ese nombre. Cada requisito con el fallo que previene y una prueba que puedes ejecutar en la demo.",
-    images: [ogImage("/es/blog/best-web-analytics-tool/")],
+    images: [ogImageEs("/es/blog/best-web-analytics-tool/")],
   },
   alternates: {
     canonical: "https://sealmetrics.com/es/blog/best-web-analytics-tool/",
@@ -64,9 +64,9 @@ const requisitos = [
   {
     n: 2,
     id: "req-2",
-    title: "Dato sin huecos de consentimiento",
-    bar: "Cargas de página observadas sin depender del consentimiento, no bloqueadas, sin muestreo",
-    seal: "Sin cookies por arquitectura. En una medición en paralelo de 48 días sobre Shopify, GA4 no vio el 29% de las visitas y Sealmetrics registró el 96% de los pedidos reales",
+    title: "Dato sin cookies y sin muestreo",
+    bar: "Sin cookies ni almacenamiento en el dispositivo, sin identificador persistente, no bloqueado, sin muestreo",
+    seal: "Sin cookies y sin guardar nada en el dispositivo. En una medición en paralelo de 48 días sobre Shopify, GA4 no vio el 29% de las visitas y Sealmetrics registró el 96% de los pedidos reales",
     score: 2,
   },
   {
@@ -122,7 +122,7 @@ const requisitos = [
     id: "req-9",
     title: "Atribución honesta",
     bar: "Modelo enunciado con claridad, aplicado de forma consistente, sin mezclar observado y modelado",
-    seal: "Last-click a nivel de canal sobre conversiones sin huecos de consentimiento. Sin conversiones modeladas. Sin multi-touch, de forma permanente",
+    seal: "Last-click a nivel de canal sobre conversiones medidas sin cookies. Sin conversiones modeladas. Sin multi-touch, de forma permanente",
     score: 2,
   },
   {
@@ -136,9 +136,9 @@ const requisitos = [
   {
     n: 11,
     id: "req-11",
-    title: "Cumplimiento por arquitectura",
-    bar: "Ningún dato que identifique a nadie, ubicación UE nombrada, DPA incluido, certificaciones verificables",
-    seal: "Ningún dato que identifique a nadie, alojado en la UE en Dublín, DPA en contrato estándar. Sin certificación ISO 27001 ni SOC 2",
+    title: "Privacidad en la arquitectura",
+    bar: "Sin cookies, sin identificador persistente, ubicación UE nombrada, DPA incluido, certificaciones verificables",
+    seal: "Sin cookies, sin identificador persistente, datos de visitantes alojados y procesados en la UE, DPA en contrato estándar. Sin certificación ISO 27001 ni SOC 2",
     score: 1,
   },
   {
@@ -156,7 +156,7 @@ const faqs = [
     question:
       "¿Cuál es el requisito más importante en una herramienta de analítica web?",
     answer:
-      "La completitud del dato. Que la plataforma no pierda cargas de página por el consentimiento es el prerrequisito de todos los demás requisitos: dashboards perfectos en tiempo real sobre el 40% de la realidad son una ruta más rápida a una decisión equivocada, no una mejor. Puntúa la completitud primero, y si una plataforma no la cumple, para ahí.",
+      "La completitud del dato. Que las cifras no dependan de cookies, muestreo ni modelos es el prerrequisito de todos los demás requisitos: dashboards perfectos en tiempo real sobre el 40% de la realidad son una ruta más rápida a una decisión equivocada, no una mejor. Puntúa la completitud primero, y si una plataforma no la cumple, para ahí.",
   },
   {
     question: "¿Cuánto debe pesar un píxel de analítica?",
@@ -176,7 +176,7 @@ const faqs = [
   {
     question: "¿Es la atribución last-click peor que la multi-touch?",
     answer:
-      "No cuando la alternativa es un modelo sofisticado aplicado sobre dato parcial. Last-click sobre conversiones sin huecos de consentimiento es un instrumento defendible. Un modelo multi-touch sobre el 40% de sesiones que aceptaron cookies es un relato sobre una muestra disfrazado de medición. Lo que importa es que la plataforma declare su modelo y nunca mezcle cifras observadas y modeladas en el mismo número.",
+      "No cuando la alternativa es un modelo sofisticado aplicado sobre dato parcial. Last-click sobre conversiones medidas sin cookies es un instrumento defendible. Un modelo multi-touch sobre el 40% de sesiones que aceptaron cookies es un relato sobre una muestra disfrazado de medición. Lo que importa es que la plataforma declare su modelo y nunca mezcle cifras observadas y modeladas en el mismo número.",
   },
 ];
 
@@ -202,7 +202,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
           headline:
             "La mejor herramienta de analítica web: los 12 requisitos que de verdad deciden",
           description:
-            "Los 12 requisitos técnicos que debe cumplir una plataforma de analítica web — peso del píxel, tiempo real, dato sin huecos de consentimiento, API, MCP — cada uno con el fallo que previene y una prueba.",
+            "Los 12 requisitos técnicos que debe cumplir una plataforma de analítica web — peso del píxel, tiempo real, dato sin cookies ni muestreo, API, MCP — cada uno con el fallo que previene y una prueba.",
           ...dates,
           url: "/es/blog/best-web-analytics-tool",
           category: "Comparativas",
@@ -266,7 +266,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
                 alcance.
               </li>
               <li>
-                El requisito 2 — el dato sin huecos de consentimiento — no es uno de doce. Si falla,
+                El requisito 2 — el dato sin cookies y sin muestreo — no es uno de doce. Si falla,
                 los otros once son decoración.
               </li>
               <li>
@@ -408,7 +408,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
             </TestBox>
 
             <ReqHeading n={2} id="req-2">
-              Dato sin huecos de consentimiento
+              Dato sin cookies y sin muestreo
             </ReqHeading>
 
             <div className="space-y-4">
@@ -485,13 +485,16 @@ export default function MejorHerramientaAnaliticaWebPage() {
               </p>
               <Chip tone="req">El requisito</Chip>
               <p>
-                La plataforma no debe perder cargas de página porque el visitante
-                no acepte nada, ni porque las listas
-                de bloqueo la clasifiquen como tracker. Eso solo es posible si
-                no guarda nada en el dispositivo ni nada que identifique a nadie —
-                porque si no, el consentimiento sería legalmente exigible y volverías al 40%.
-                Completitud y privacidad son el mismo requisito enunciado dos
-                veces, no un intercambio, y ese es el argumento entero de la{" "}
+                La plataforma no debe depender de cookies ni de nada guardado en
+                el dispositivo, no debe conservar un identificador persistente,
+                las listas de bloqueo no deben clasificarla como tracker y no
+                debe muestrear. Si eso te permite medir sin consentimiento
+                depende de tu autoridad y de lo que midas; ver{" "}
+                <Link href="/es/gdpr-analytics" className={linkClass}>
+                  /es/gdpr-analytics
+                </Link>
+                . Completitud y privacidad apuntan aquí en la misma dirección,
+                no una contra otra, y ese es el argumento de la{" "}
                 <Link
                   href="/es/glossary/cookieless-analytics"
                   className={linkClass}
@@ -880,7 +883,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
               <p className="text-[1.02rem] leading-[1.75] text-text-body">
                 Un modelo declarado, simple y completo gana a un modelo
                 sofisticado aplicado sobre dato parcial — siempre. Last-click
-                sobre conversiones sin huecos de consentimiento es un instrumento defendible.
+                sobre conversiones medidas sin cookies es un instrumento defendible.
                 Un{" "}
                 <Link
                   href="/es/glossary/multi-touch-attribution"
@@ -930,7 +933,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
             </TestBox>
 
             <ReqHeading n={11} id="req-11">
-              Cumplimiento por arquitectura, no por configuración
+              Privacidad en la arquitectura, no en una configuración
             </ReqHeading>
 
             <div className="space-y-4">
@@ -945,20 +948,21 @@ export default function MejorHerramientaAnaliticaWebPage() {
               </p>
               <Chip tone="req">El requisito</Chip>
               <p>
-                Sin{" "}
+                Los mínimos{" "}
                 <Link
                   href="/glossary/personal-data-in-analytics"
                   className={linkClass}
                 >
-                  datos que identifiquen a nadie
-                </Link>{" "}
-                guardados, sin cookies, sin identificador persistente de dispositivo, sin
-                almacenamiento en cliente. Esto no es una versión más estricta
-                del cumplimiento: es un mecanismo distinto. Una plataforma que
-                no guarda nada en el dispositivo ni nada que identifique a nadie
-                puede apoyarse en la exención de medición de audiencia en vez de
-                en un diálogo de consentimiento, y esa diferencia es la que elimina el banner y con él la pérdida del
-                60%.
+                  datos personales
+                </Link>
+                : sin cookies, sin identificador persistente de dispositivo, sin
+                almacenamiento en cliente, informes agregados. Esto no es una
+                versión más estricta del cumplimiento: es un mecanismo distinto.
+                Una plataforma que no guarda nada en el dispositivo ni conserva
+                un identificador persistente está construida en torno a las
+                condiciones que algunas autoridades fijan para la medición de
+                audiencia; si aun así necesita consentimiento lo decide tu
+                autoridad, y depende de lo que midas.
               </p>
               <p>
                 Después, la capa operativa: datos alojados en tu jurisdicción
@@ -1164,8 +1168,9 @@ export default function MejorHerramientaAnaliticaWebPage() {
                 </p>
                 <p className="mt-3 text-[0.95rem] leading-[1.7] text-text-body">
                   Requisito 11 — Sealmetrics no está certificado en ISO 27001 ni
-                  SOC 2. Todo lo demás de esa fila se cumple: sin datos
-                  personales, alojado en la UE en Dublín, DPA en el contrato
+                  SOC 2. Todo lo demás de esa fila se cumple: sin cookies,
+                  sin identificador persistente, datos de visitantes alojados y
+                  procesados en la UE, DPA en el contrato
                   estándar, sin medidas suplementarias de transferencia. Pero un
                   certificado es un estado auditado con fecha, y no lo tenemos.
                   En procesos de compra que lo exigen es un bloqueo, y conviene
@@ -1229,7 +1234,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
 
           <CommercialModule
             locale="es"
-            hook="¿Tu herramienta actual falla en captura, en cumplimiento o en profundidad de eCommerce? Ve en una demo cómo puntúa Sealmetrics sobre tu propio dominio: sin pérdida por consentimiento, nada en el dispositivo y con last-click sobre lo observado."
+            hook="¿Tu herramienta actual falla en captura, en cumplimiento o en profundidad de eCommerce? Ve en una demo cómo puntúa Sealmetrics sobre tu propio dominio: sin cookies, nada en el dispositivo y con last-click sobre lo observado."
           />
 
           <ComparisonLinks locale="es" />

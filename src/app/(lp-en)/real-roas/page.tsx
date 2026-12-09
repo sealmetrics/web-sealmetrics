@@ -30,7 +30,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Your real ROAS is higher than you think — Sealmetrics",
   description:
-    "In our experience with clients, 40–60% of traffic rejects cookies. Measure without consent loss and recover the ROAS you were already generating.",
+    "In our experience with clients, 40–60% of traffic rejects cookies. Cookie-based reports miss the sales those visitors make.",
   robots: { index: false, follow: true },
   openGraph: {
     title: "Your real ROAS is higher than you think",

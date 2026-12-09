@@ -65,6 +65,7 @@ export default function Page() {
         titleEn="See every Sealmetrics comparison"
         titleEs="Ver cada comparativa de Sealmetrics"
         pages={[
+        { href: "/es/alternatives/piwik-pro", title: "Alternativas a Piwik PRO", desc: "Siete opciones, y cuándo Piwik PRO sigue siendo la adecuada." },
         { href: "/es/vs-ga4", title: "vs Google Analytics 4", desc: "El default gratis — y su punto ciego UE." },
         { href: "/es/vs/ga360", title: "vs Google Analytics 360", desc: "Datos enterprise sin la factura de seis cifras." },
         { href: "/es/vs/adobe-analytics", title: "vs Adobe Analytics", desc: "Potencia enterprise, cero overhead." }
@@ -91,7 +92,7 @@ export default function Page() {
             <p>
               Elige Piwik PRO si necesitas análisis por visitante, su suite de activación o
               flexibilidad de despliegue. Evalúa Sealmetrics si priorizas medición agregada
-              alojada en Dublín y atribución last-click de campañas e ingresos sin mantener
+              alojada en la UE y atribución last-click de campañas e ingresos sin mantener
               un modo de identificadores. La finalidad, la implementación y la jurisdicción
               determinan la base legal; elegir un proveedor no garantiza por sí solo el
               cumplimiento del RGPD.

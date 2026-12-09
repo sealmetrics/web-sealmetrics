@@ -150,7 +150,7 @@ export default function EuDigitalOmnibusRegulationCookieConsentChangesPage() {
             </ul>
             <h2 className={h2}>Impact on Web Analytics</h2>
             <h3 className={h3}>Winners</h3>
-            <p><strong>Consentless analytics providers</strong> such as Sealmetrics would benefit. These platforms already operate under privacy-first principles:</p>
+            <p><strong>First-party, aggregate analytics providers</strong> would benefit. These platforms already operate under privacy-first principles:</p>
             <ul className={dashList}>
               <li>No cookies or cookieless design</li>
               <li>First-party data only</li>
@@ -158,7 +158,7 @@ export default function EuDigitalOmnibusRegulationCookieConsentChangesPage() {
               <li>No cross-site tracking</li>
               <li>No data sharing</li>
             </ul>
-            <p><strong>Result</strong>: As proposed, these tools would fall within Article 88a(3)(c) and could run their own analytics without consent banners.</p>
+            <p><strong>Result</strong>: As proposed, tools that meet those conditions would fall within Article 88a(3)(c) and could run their own analytics without consent banners.</p>
             <p><strong>Website operators</strong> using first-party analytics will benefit from:</p>
             <ul className={dashList}>
               <li>No cookie banner costs for their own analytics</li>
@@ -199,19 +199,12 @@ export default function EuDigitalOmnibusRegulationCookieConsentChangesPage() {
             <p><strong>Exception</strong>: Media service providers (news sites, publishers) are exempt and can still ask for consent directly.</p>
             <p><strong>Impact</strong>: consent rates for tracking are likely to fall when browsers offer default-reject settings. First-party analytics within the exemption would not depend on that signal.</p>
             <h2 className={h2}>What Sealmetrics Users Should Know</h2>
-            <p>Sealmetrics is designed precisely for the Article 88a(3)(c) exemption:</p>
+            <p>How Sealmetrics relates to the Article 88a(3)(c) conditions:</p>
             <p><strong>Aggregated measurement</strong>: No individual user tracking across sessions.</p>
             <p><strong>First-party data only</strong>: Data belongs to you, not shared with third parties.</p>
             <p><strong>For your own use</strong>: Sealmetrics acts as your processor; data is used solely for your audience insights.</p>
-            <p><strong>Result</strong>: On our own assessment, Sealmetrics users could run its analytics <strong>without a cookie banner</strong> under the proposed framework (Germany remains an open question today — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>).</p>
-            <p><strong>Advantages if the exemption is adopted as proposed:</strong></p>
-            <ul className={dashList}>
-              <li>An explicit legal basis in the GDPR, instead of national readings of ePrivacy</li>
-              <li>No consent-denial data loss</li>
-              <li>Cost savings (no CMP, no banner for its own analytics)</li>
-              <li>Better UX (no interruptions)</li>
-              <li>Future-proof for browser signals (exempt analytics unaffected)</li>
-            </ul>
+            <p><strong>What it does not settle</strong>: the proposal is not law. Today, whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>/gdpr-analytics</Link>. Germany remains an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>.</p>
+            <p>If the exemption is adopted as proposed, analytics that meets these conditions would get an explicit legal basis in the GDPR, instead of national readings of ePrivacy. Whether a given deployment qualifies will depend on the final text.</p>
             <h2 className={h2}>Timeline and Next Steps</h2>
             <p><strong>Now (November 2025)</strong>: Commission proposal published</p>
             <p><strong>2026</strong>: European Parliament and Council negotiation</p>
@@ -233,13 +226,13 @@ export default function EuDigitalOmnibusRegulationCookieConsentChangesPage() {
             </ul>
             <p><strong>2. Identify consent requirements</strong></p>
             <ul className={dashList}>
-              <li>First-party analytics for own use: No consent</li>
+              <li>First-party, aggregate analytics for own use: possibly exempt, if adopted as proposed</li>
               <li>Third-party tracking, advertising: Consent required</li>
             </ul>
-            <p><strong>3. Consider switching to consentless analytics</strong></p>
+            <p><strong>3. Consider cookieless analytics</strong></p>
             <ul className={dashList}>
-              <li>Evaluate consentless, privacy-first analytics platforms</li>
-              <li>Calculate savings: CMP costs, and the traffic you lose today to the banner</li>
+              <li>Evaluate cookieless, aggregate analytics platforms</li>
+              <li>Check with your DPO what each one needs under your authority&apos;s rules today</li>
             </ul>
             <p><strong>4. Update privacy policies</strong></p>
             <ul className={dashList}>
@@ -278,13 +271,13 @@ export default function EuDigitalOmnibusRegulationCookieConsentChangesPage() {
             <p><strong>First-party audience measurement</strong> for your own use is benign. It helps you understand your visitors, improve your content, and optimize your service. It doesn&apos;t track users across the web or build invasive profiles.</p>
             <p><strong>Third-party tracking and cross-site profiling</strong> is different. It follows users everywhere, builds detailed dossiers, and powers surveillance advertising. That deserves consent.</p>
             <p>By distinguishing between the two, Article 88a(3)(c) promises to eliminate consent fatigue while preserving meaningful privacy protections.</p>
-            <p><strong>For Sealmetrics users</strong>, the proposal describes the model they already use: aggregated, first-party measurement for their own use. If it becomes law as proposed, that model gets an explicit legal basis instead of national readings.</p>
-            <p><strong>For the industry</strong>, this is a turning point. The future belongs to consentless, first-party, privacy-respecting analytics.</p>
+            <p><strong>For Sealmetrics users</strong>, the proposal is close to how Sealmetrics measures: aggregated, first-party, for your own use. Whether a given deployment falls within it will depend on the final text and on what you measure.</p>
+            <p><strong>For the industry</strong>, this is a turning point. The future belongs to first-party, aggregate, privacy-respecting analytics.</p>
             <p>The cookie banner era isn&apos;t ending overnight. But it&apos;s beginning to end.</p>
             <p>The documentation covers the proposal in more depth: the <Link href="/docs/compliance/omnibus/cookies-eprivacy" className={link}>cookie consent reform</Link>, the <Link href="/docs/compliance/omnibus/gdpr-changes" className={link}>GDPR amendments</Link> and the <Link href="/docs/compliance/omnibus/impact-analytics" className={link}>impact on web analytics</Link>.</p>
           </div>
 
-          <CommercialModule hook="Already measuring the way the Omnibus proposal describes, aggregated and for your own use? See the traffic your banner hides today, on your own site." />
+          <CommercialModule hook="Want to see aggregate, first-party measurement for your own use in practice? See how cookieless measurement works on your own site." />
 
           <RelatedReading currentSlug={SLUG} />
         </div>

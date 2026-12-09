@@ -41,7 +41,7 @@ export default function WhatIsCookielessTrackingPage() {
   return (
     <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "What Is Cookieless Tracking?" }]} />
-      <JsonLd data={articleSchema({ headline: "What Is Cookieless Tracking? A Complete Guide for 2026", description: "How cookieless tracking works and why it does not depend on consent.", ...dates, url: "/blog/what-is-cookieless-tracking", category: "Technology", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
+      <JsonLd data={articleSchema({ headline: "What Is Cookieless Tracking? A Complete Guide for 2026", description: "How cookieless tracking works, what it collects and what GDPR still requires.", ...dates, url: "/blog/what-is-cookieless-tracking", category: "Technology", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "What Is Cookieless Tracking?", url: "/blog/what-is-cookieless-tracking" }])} />
       <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
@@ -67,10 +67,10 @@ export default function WhatIsCookielessTrackingPage() {
           </h2>
           <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Cookieless tracking collects analytics data without storing cookies or identifiers on the visitor's browser — it removes the entire tracking chain that modern browsers, regulations, and users resist.</li>
-            <li>Cookie-based tracking doesn&apos;t see part of your traffic, and how much depends on the store: at Incapto, measured on Shopify over 48 days, GA4 did not record 29% of visits; cookieless tracking does not depend on consent because there is no cookie to block, reject, or expire.</li>
+            <li>Cookie-based tracking doesn&apos;t see part of your traffic, and how much depends on the store: at Incapto, measured on Shopify over 48 days, GA4 did not record 29% of visits; cookieless tracking has no cookie to block or expire.</li>
             <li>Cookieless tracking is not persistent fingerprinting — it collects aggregate data points (URLs, referrals, timestamps) and, at most, an ephemeral session identifier that cannot be linked across days.</li>
-            <li>Privacy is designed into the architecture: no cookies stored, no data that identifies anyone, no cross-site tracking — built around CNIL guidance for consent-free analytics (in Germany, where the DSK does not extend the exemption to audience measurement, our reading, not settled), and assessed per deployment.</li>
-            <li>Every downstream analytics function improves when input data goes from the consenting fraction to traffic measured without consent gaps: attribution, A/B testing, campaign optimization, and budget allocation all reflect real audience behavior.</li>
+            <li>Privacy is designed into the architecture: no cookies stored, no persistent identifier, no cross-site tracking. The data is pseudonymised, not anonymous, and whether consent is required is assessed per country and per deployment.</li>
+            <li>Downstream analytics functions — attribution, A/B testing, campaign optimization and budget allocation — stop depending on a cookie surviving in the browser.</li>
           </ul>
         </div>
 
@@ -120,7 +120,7 @@ export default function WhatIsCookielessTrackingPage() {
             return a tracking identifier. Every step in that chain can fail
             &mdash; and in 2026, most of them do. Cookieless tracking removes
             the chain entirely. No identifier is stored on the device, so there
-            is nothing to block, reject, or expire.
+            is no cookie to block or expire.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -164,10 +164,7 @@ export default function WhatIsCookielessTrackingPage() {
             </Link>
             , ad blockers cannot distinguish analytics requests from regular
             page requests. Browser privacy features like ITP and ETP have no
-            cookies to restrict. And consent banners are not required for the
-            analytics itself because nothing that identifies anyone is kept and
-            nothing is stored on the visitor&rsquo;s device (in Germany, our
-            reading, not settled).
+            cookies to restrict.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -210,17 +207,12 @@ export default function WhatIsCookielessTrackingPage() {
                   {
                     aspect: "Consent dependency",
                     cookie: "Required (40–60% don't accept, in our experience with clients)",
-                    cookieless: "Not required (no cookies or PII)",
+                    cookieless: "Assessed per country (see below)",
                   },
                   {
-                    aspect: "EU data capture rate",
-                    cookie: "Consent-dependent (GA4 missed 29% of visits on a measured store)",
-                    cookieless: "Not reduced by consent",
-                  },
-                  {
-                    aspect: "Privacy compliance",
+                    aspect: "Privacy approach",
                     cookie: "Requires consent banner + DPA",
-                    cookieless: "Built to comply with the GDPR (self-assessed)",
+                    cookieless: "Designed with GDPR in mind (self-assessed, not certified)",
                   },
                 ].map((row) => (
                   <tr
@@ -256,33 +248,35 @@ export default function WhatIsCookielessTrackingPage() {
           </p>
 
           <CommercialModule
-            hook="Cookieless is not a workaround — it is measurement that never needed the banner. See the difference on your own traffic, side by side with GA4."
+            hook="Cookieless is not a workaround — it is measurement without cookies. See the difference on your own traffic, side by side with GA4."
           />
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
-            Is cookieless tracking GDPR compliant?
+            What does GDPR require of cookieless tracking?
           </h2>
 
           <p>
-            Yes. And the reason is not a legal workaround &mdash; it is a
-            consequence of the technical architecture.{" "}
+            It depends on the deployment, not on the label.{" "}
             <Link
               href="/glossary/gdpr-analytics-compliance"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
               GDPR analytics compliance
             </Link>{" "}
-            requires consent when a tool collects personal data or stores
-            information on the user&rsquo;s device. Cookieless tracking does
-            neither.
+            applies when a tool processes personal data, and ePrivacy applies
+            when it stores or reads information on the user&rsquo;s device.
+            Cookieless tracking removes the storage. It does not by itself
+            remove the reading or the personal data: a tracker that hashes
+            browser characteristics into a session identifier reads from the
+            device, and that identifier is pseudonymised, not anonymous.
           </p>
 
           <ul className="space-y-2 pl-0 list-none">
             {[
               "No cookies or local storage are written to the visitor\u2019s device",
-              "No personally identifiable information (PII) is collected or processed",
+              "No stored persistent identifier (re-keyed daily)",
               "No cross-site tracking or user profiling occurs",
-              "Data is processed in EU-hosted infrastructure with no third-country transfers",
+              "Visitor data hosted and processed in the EU",
             ].map((item) => (
               <li
                 key={item}
@@ -295,9 +289,17 @@ export default function WhatIsCookielessTrackingPage() {
           </ul>
 
           <p>
-            This aligns with the CNIL (French DPA) exemption criteria for
-            audience measurement tools and the German DSK guidance on
-            consent-free analytics. The{" "}
+            The CNIL (French DPA) exempts audience measurement from consent
+            only under specific conditions, and the German DSK does not extend
+            the exemption to audience measurement. Whether consent is required
+            depends on your authority and on what you measure; see{" "}
+            <Link
+              href="/gdpr-analytics"
+              className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+            >
+              GDPR analytics
+            </Link>
+            . The{" "}
             <Link
               href="/security"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
@@ -312,7 +314,7 @@ export default function WhatIsCookielessTrackingPage() {
           </h2>
 
           <p>
-            Not in the tracking sense. This is a common and important
+            Not in any persistent form. This is a common and important
             misconception to address. Browser fingerprinting collects a combination of device
             characteristics &mdash; screen resolution, installed fonts, browser
             plugins, operating system version &mdash; to create a unique
@@ -326,13 +328,13 @@ export default function WhatIsCookielessTrackingPage() {
             does not keep a persistent fingerprint. It collects aggregate data
             points: page URLs, referral sources, timestamps, and general
             geographic region. Some platforms, Sealmetrics included, also hash
-            a few browser characteristics to group the hits of a single visit,
-            then re-key that value on the server with a salt that rotates
+            a few browser characteristics to group the hits of a single visit
+            &mdash; technically a device fingerprint &mdash; then re-key that value on the server with a salt that rotates
             daily, so it cannot be linked across days or across sites. The
-            distinction is critical: fingerprinting
+            distinction is critical: persistent fingerprinting
             replaces cookies with a different surveillance mechanism,
-            while cookieless tracking eliminates the need for any
-            visitor-level identification.
+            while a session hash re-keyed every day cannot follow a visitor
+            beyond that day.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -341,17 +343,17 @@ export default function WhatIsCookielessTrackingPage() {
 
           <p>
             The practical impact of switching from cookie-based to cookieless
-            tracking is not incremental &mdash; it is transformative. Every
-            downstream analytics function improves when the input data goes
-            from the fraction that consented to measurement without consent gaps.
+            tracking is structural. Every downstream analytics function changes
+            when the input data no longer depends on a cookie surviving in the
+            browser.
           </p>
 
           <ul className="space-y-2 pl-0 list-none">
             {[
-              "Channel attribution finally reflects real traffic, not just the cookie-accepting fraction",
-              "Campaign optimization uses complete traffic data instead of the biased subset that accepted tracking",
-              "Budget allocation decisions are based on actual ROI, not ROI extrapolated from a fraction of visitors",
-              "A/B test results reflect your real audience, eliminating the selection bias of consent-based samples",
+              "Channel attribution no longer breaks when a cookie expires or is blocked",
+              "Campaign optimization works on observed data instead of modelled estimates",
+              "Budget allocation decisions are checked against real orders, not extrapolated",
+              "A/B test results are not skewed by cookies expiring mid-test",
             ].map((item) => (
               <li
                 key={item}
@@ -364,15 +366,13 @@ export default function WhatIsCookielessTrackingPage() {
           </ul>
 
           <p>
-            The businesses making the best marketing decisions in 2026 are
-            those working with complete data. Not because their analysts are
-            better, but because their measurement infrastructure actually
-            captures what is happening on their websites.{" "}
+            The businesses making the best marketing decisions in 2026 measure
+            what they can observe and reconcile it with their orders.{" "}
             <Link
               href="/product"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
-              See how Sealmetrics measures traffic without consent gaps
+              See how Sealmetrics measures traffic without cookies
             </Link>{" "}
             or{" "}
             <Link
@@ -405,7 +405,7 @@ export default function WhatIsCookielessTrackingPage() {
               href="/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              How Consent Banners Destroy Your Analytics Data
+              How Consent Banners Reduce What Your Analytics Measures
             </Link>
           </div>
         </div>

@@ -20,14 +20,14 @@ import { V5Page } from "@/components/v5";
 
 const SLUG = "long-term-analytics-data-retention";
 const URL = `/blog/${SLUG}`;
-const HEADLINE = "Long-Term Analytics: 24-Month Data Retention Without Consent";
+const HEADLINE = "Long-Term Analytics: 24-Month Data Retention Without Cookies";
 const DESCRIPTION =
-  "How cookieless analytics keeps 24 months of aggregated reports without depending on consent, and why that stays inside the CNIL's 25-month ceiling.";
+  "How cookieless analytics keeps 24 months of aggregated reports with nothing stored on the device, and why that stays inside the CNIL's 25-month ceiling.";
 const OG_DESCRIPTION =
-  "How cookieless analytics keeps 24 months of aggregated reports without depending on consent, and why that stays inside the CNIL's 25-month ceiling.";
+  "How cookieless analytics keeps 24 months of aggregated reports with nothing stored on the device, and why that stays inside the CNIL's 25-month ceiling.";
 
 export const metadata: Metadata = {
-  title: "Long-Term Analytics: 24-Month Retention Without Consent",
+  title: "Long-Term Analytics: 24-Month Retention Without Cookies",
   description: DESCRIPTION,
   openGraph: {
     title: HEADLINE,
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     "question": "Is 24-month retention compatible with the GDPR?",
-    "answer": "On our own assessment, yes. What Sealmetrics keeps for 24 months is aggregated, non-identifying reports; the per-hit log is purged after one day, and no IPs or cookies are stored. The 24 months come with automatic deletion — it's proportionate for business analytics and it keeps the retention question uncontroversial in a vendor review."
+    "answer": "We designed it with the GDPR in mind (self-assessed, not certified). What Sealmetrics keeps for 24 months is aggregated, non-identifying reports; the per-hit log is purged after one day, and no IPs or cookies are stored. The 24 months come with automatic deletion — it's proportionate for business analytics and it keeps the retention question uncontroversial in a vendor review."
   },
   {
     "question": "Why not unlimited retention?",
@@ -66,7 +66,7 @@ const FAQ = [
   },
   {
     "question": "Do I need consent banners with 24-month retention?",
-    "answer": "No, on our own assessment — though in Germany it is an open question (see Germany). Nothing is stored on the visitor's device, and the standard browser properties read to compute the session identifier rely on the audience-measurement exemption from ePrivacy Article 5(3) — the rule that mandates cookie banners — rather than on consent. Nothing stored identifies anyone, and the short-lived pseudonymised data relies on legitimate interest, not consent. You don't need cookie banners, consent management platforms, or consent tracking for Sealmetrics. Your privacy policy should mention Sealmetrics usage, but no active user consent is required."
+    "answer": "Retention does not change the consent question. Nothing is stored on the visitor's device, but the tracker reads standard browser properties to compute the session identifier, which engages ePrivacy Article 5(3). The short-lived session identifier is pseudonymised, not anonymous, and is processed under legitimate interest. Whether consent is required depends on your authority and on what you measure; see /gdpr-analytics. Your privacy policy should mention Sealmetrics either way."
   },
   {
     "question": "Can I reduce retention to less than 24 months?",
@@ -140,21 +140,21 @@ export default function LongTermAnalyticsDataRetentionPage() {
           </header>
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
-            Sealmetrics keeps 24 months of aggregated, non-identifying reports without depending on consent; the per-hit log is purged after one day.
+            Sealmetrics keeps 24 months of aggregated, non-identifying reports with no cookies and nothing stored on the device; the per-hit log is purged after one day.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
             <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
-              <li><strong>24-month retention without consent</strong>: Sealmetrics stores aggregated, non-identifying analytics for two years; the per-hit log is purged after one day</li>
-              <li><strong>No dependence on consent renewals</strong>: the history does not break when a visitor&apos;s cookie or consent choice expires</li>
+              <li><strong>24-month retention without cookies</strong>: Sealmetrics stores aggregated, non-identifying analytics for two years; the per-hit log is purged after one day</li>
+              <li><strong>No cookie lifetimes</strong>: the aggregate history is not tied to a cookie that expires</li>
               <li><strong>Two years of aggregated history</strong>: seasonal trends, year-over-year growth and long-tail content, in aggregate</li>
-              <li><strong>Designed to comply with the GDPR</strong>: cookieless tracking and no stored IP addresses, built around data minimisation</li>
+              <li><strong>Designed to comply with the GDPR (self-assessed, not certified)</strong>: cookieless tracking and no stored IP addresses, built around data minimisation</li>
             </ul>
           </div>
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-            <p>Long-term trends are where many marketing decisions are made, but consent-based analytics has a structural limit: it only ever holds the history of the visitors who accepted cookies, and that history is cut every time a cookie expires or consent has to be asked again. Sealmetrics keeps <strong>24 months of aggregated reports without depending on consent</strong>.</p>
+            <p>Long-term trends are where many marketing decisions are made, but consent-based analytics has a structural limit: it only ever holds the history of the visitors who accepted cookies, and that history is cut every time a cookie expires or consent has to be asked again. Sealmetrics keeps <strong>24 months of aggregated reports without cookies</strong>.</p>
             <h2 className={h2}>The Data Retention Problem in Consent-Based Analytics</h2>
             <p>Consent-based analytics does not lose history because of one rule. It loses it through three mechanisms that add up.</p>
             <h3 className={h3}>Why Cookie-Based Analytics Lose Historical Data</h3>
@@ -173,7 +173,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
               <li><strong>Channel comparisons</strong>: channels whose audiences refuse cookies more often look weaker every year</li>
             </ul>
             <h2 className={h2}>How Sealmetrics Enables 24-Month Data Retention</h2>
-            <p>Sealmetrics stores <strong>nothing on the device and no data that identifies anyone</strong>, and what it keeps long-term is aggregated.</p>
+            <p>Sealmetrics stores <strong>nothing on the device and no persistent identifier</strong>, and what it keeps long-term is aggregated.</p>
             <h3 className={h3}>The Legal Position: Short-Lived Pseudonymised Data, Aggregated Reports</h3>
             <p>The only identifier Sealmetrics handles is a session identifier that is pseudonymised data while its key and daily salt exist (GDPR Recital 26). The salt rotates daily and the old one is destroyed, after which not even Sealmetrics can reconstruct the identifier, and the per-hit log is purged after one day. What is kept for 24 months is aggregated reports, which are non-identifying.</p>
             <p>Sealmetrics is in that position because:</p>
@@ -197,7 +197,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
             <ul className={dashList}>
               <li>Each pageview = independent data point</li>
               <li>No IP address storage (not even hashed)</li>
-              <li>No stored device fingerprint (the session hash is re-keyed daily and never stored as sent)</li>
+              <li>No stored device fingerprint (the session hash is re-keyed daily on the server and never stored as sent)</li>
               <li>Aggregate patterns only</li>
             </ul>
             <p>This architecture means the data we retain for 24 months contains <strong>no personal identifiers</strong>: it is aggregated reports, not visitor records.</p>
@@ -217,12 +217,12 @@ export default function LongTermAnalyticsDataRetentionPage() {
                 </thead>
                 <tbody>
                     <tr><td className={td}><strong>Legal basis</strong></td><td className={td}>Legitimate interest, for minimal pseudonymised data; reports are aggregated</td></tr>
-                    <tr><td className={td}><strong>Consent banner for its own analytics</strong></td><td className={td}>No (our self-assessment; Germany is an open question)</td></tr>
+                    <tr><td className={td}><strong>Consent</strong></td><td className={td}>Depends on your authority and on what you measure</td></tr>
                     <tr><td className={td}><strong>Daily aggregates and conversions</strong></td><td className={td}>24 months</td></tr>
                     <tr><td className={td}><strong>Hourly aggregates</strong></td><td className={td}>90 days</td></tr>
                     <tr><td className={td}><strong>Per-hit log</strong></td><td className={td}>1 day</td></tr>
                     <tr><td className={td}><strong>IP addresses stored</strong></td><td className={td}>None</td></tr>
-                    <tr><td className={td}><strong>Cross-session tracking</strong></td><td className={td}>None: the session identifier rotates daily</td></tr>
+                    <tr><td className={td}><strong>Cross-session tracking</strong></td><td className={td}>None: no stored persistent identifier (re-keyed daily)</td></tr>
                 </tbody>
               </table>
             </div>
@@ -231,19 +231,19 @@ export default function LongTermAnalyticsDataRetentionPage() {
             <h3 className={h3}>Step 1: Install Tracking Script</h3>
             <p>Add the Sealmetrics script to your site:</p>
             <pre className={pre}><code>{"<script src=\"https://t.sealmetrics.com/t.js?id=YOUR_SITE_ID\" defer></script>"}</code></pre>
-            <p>That&apos;s it. No consent banner configuration needed for Sealmetrics (our self-assessment).</p>
+            <p>That&apos;s it: retention itself needs no setup.</p>
             <h3 className={h3}>Step 2: Understand the Retention Schedule</h3>
             <p>Sealmetrics retention is fixed and identical for every plan, enforced by database TTLs: daily aggregates and conversions are kept 24 months, hourly aggregates 90 days, and the per-hit log 1 day. There is nothing to configure — and since what is kept for 24 months is aggregated and non-identifying, there&apos;s no compliance reason to shorten it. If you ever need data removed earlier (for example when closing an account), contact support.</p>
             <h3 className={h3}>Step 3: Access Historical Data</h3>
             <p>Query data from the full 24-month period via <Link href="/docs/api/quick-start" className={link}>the API</Link> or the dashboard:</p>
             <pre className={pre}><code>{"curl \"https://my.sealmetrics.com/api/v1/stats/overview?site_id=YOUR_SITE_ID&start_date=2024-12-01&end_date=2026-11-30\" \\\n  -H \"X-API-Key: sm_your_api_key_here\""}</code></pre>
-            <h3 className={h3}>Step 4: Verify Compliance</h3>
+            <h3 className={h3}>Step 4: Update Your Privacy Policy</h3>
             <p>Check your privacy policy includes:</p>
-            <pre className={pre}><code>{"We use Sealmetrics, a cookieless analytics platform, to understand \nhow visitors use our website. Sealmetrics:\n- Does not use cookies or store anything on your device\n- Does not store IP addresses\n- Retains aggregated analytics data for 24 months\n- Stores nothing on your device and no data that identifies anyone;\n  the session identifier rotates daily and cannot be reconstructed\n\nThis minimal pseudonymised data is processed on the basis of our\nlegitimate interest (GDPR Art. 6(1)(f)). For more: https://sealmetrics.com/privacy"}</code></pre>
+            <pre className={pre}><code>{"We use Sealmetrics, a cookieless analytics platform, to understand \nhow visitors use our website. Sealmetrics:\n- Does not use cookies or store anything on your device\n- Does not store IP addresses\n- Retains aggregated analytics data for 24 months\n- Keeps no stored persistent identifier: the device hash is\n  re-keyed on Sealmetrics' servers with a daily key that is\n  then destroyed, so visits cannot be linked across days\n\nThis minimal pseudonymised data is processed on the basis of our\nlegitimate interest (GDPR Art. 6(1)(f)). For more: https://sealmetrics.com/privacy"}</code></pre>
             <h2 className={h2}>Use Cases: When Long-Term Analytics Matter</h2>
             <h3 className={h3}>Seasonal Business Analysis</h3>
             <p>eCommerce sites with strong seasonal patterns need multi-year data:</p>
-            <pre className={pre}><code>{"Q4 2022 revenue: €150,000\nQ4 2023 revenue: €180,000 (+20%)\nQ4 2024 revenue: €225,000 (+25%)\n\nWith consent-based analytics: each year counts only the visitors who accepted cookies that year\nWith Sealmetrics: two seasons measured the same way, without consent rates moving the baseline"}</code></pre>
+            <pre className={pre}><code>{"Q4 2022 revenue: €150,000\nQ4 2023 revenue: €180,000 (+20%)\nQ4 2024 revenue: €225,000 (+25%)\n\nWith consent-based analytics: each year counts only the visitors who accepted cookies that year\nWith Sealmetrics: two seasons measured the same way, without cookies"}</code></pre>
             <h3 className={h3}>Content Marketing ROI</h3>
             <p>Blog posts and content assets generate traffic for years. Long-term analytics show:</p>
             <ul className={dashList}>
@@ -284,8 +284,8 @@ export default function LongTermAnalyticsDataRetentionPage() {
             </ol>
             <h3 className={h3}>The Assessment a DPO Will Actually Ask For</h3>
             <p>Three questions:</p>
-            <p><strong>Is any of it personal data?</strong><br />Only briefly. The session identifier is pseudonymised data while its daily salt exists; it changes daily, cannot be linked across days, is never written to the device, and once rotated not even Sealmetrics can reconstruct it. The per-hit log is purged after one day. No IP is stored, hashed or otherwise. The 24-month reports are aggregated and non-identifying.</p>
-            <p><strong>Is anything stored on or read from the user&apos;s device?</strong><br />Nothing is stored on it. The tracker does read standard browser properties to compute the session identifier, which engages ePrivacy Article 5(3), the rule behind cookie banners; that read relies on the audience-measurement exemption (CNIL&apos;s criteria), not on consent.</p>
+            <p><strong>Is any of it personal data?</strong><br />Only briefly. The session identifier is pseudonymised data while its daily salt exists; it is never written to the device, and no persistent identifier is stored: the device hash is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The per-hit log is purged after one day. No IP is stored, hashed or otherwise. The 24-month reports are aggregated and non-identifying.</p>
+            <p><strong>Is anything stored on or read from the user&apos;s device?</strong><br />Nothing is stored on it. The tracker does read standard browser properties to compute the session identifier, which engages ePrivacy Article 5(3), the rule behind cookie banners. Whether that read can rely on the audience-measurement exemption is assessed against your authority&apos;s criteria (the CNIL&apos;s, for example) with your DPO.</p>
             <p><strong>So which Article 6 basis applies?</strong><br />Legitimate interest, Article 6(1)(f), for the short-lived pseudonymised operational data. The balance is easy because the data is minimal and unrecoverable after one day.</p>
             <p>The CNIL&apos;s 2020 guidelines set the criteria for consent-exempt audience measurement; whether a deployment meets them is for you and your DPO to assess.</p>
             <h2 className={h2}>Best Practices for Long-Term Analytics</h2>
@@ -325,14 +325,14 @@ export default function LongTermAnalyticsDataRetentionPage() {
             <p>Businesses using Sealmetrics can:</p>
             <ul className={dashList}>
               <li><strong>Compare seasons</strong> with two years of aggregated history</li>
-              <li><strong>Identify long-term trends</strong> without consent rates moving the baseline</li>
+              <li><strong>Identify long-term trends</strong> without cookie lifetimes cutting the series</li>
               <li><strong>Compare channel revenue</strong> across two years, last click</li>
               <li><strong>Find long-tail content</strong> that keeps bringing traffic</li>
             </ul>
-            <p>All while storing <strong>nothing on the device and no data that identifies anyone</strong>.</p>
+            <p>All while storing <strong>nothing on the device and no persistent identifier</strong>.</p>
           </div>
 
-          <CommercialModule hook="Want two seasons of history that consent rates haven't bent? Start measuring today and the year-over-year view builds itself." />
+          <CommercialModule hook="Want two seasons of cookieless history? Start measuring today and the year-over-year view builds itself." />
 
           <RelatedReading currentSlug={SLUG} />
 

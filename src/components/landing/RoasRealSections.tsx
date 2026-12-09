@@ -26,7 +26,7 @@ export function Hero() {
     <section className="bg-paper-white pt-14 md:pt-20 pb-20">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10">
         <p className="font-mono text-[11.5px] uppercase tracking-[0.16em] text-ink-soft">
-          Analítica privacy by design · Sin cookies ni identificadores persistentes · Diseñada para el RGPD desde la arquitectura
+          Analítica privacy by design · Sin cookies ni identificadores persistentes · Diseñada pensando en el RGPD (autoevaluada, no certificada)
         </p>
 
         <h1 className="h-display mt-5 max-w-[16ch]">
@@ -113,7 +113,7 @@ export function RoasMath() {
 
         <div className="mt-12 border border-warm-100 rounded-2xl bg-paper-white overflow-hidden">
           <p className="px-8 py-4 border-b border-warm-100 font-mono text-[11.5px] uppercase tracking-[0.14em] text-ink-soft">
-            Misma campaña · mismo gasto · mismo mes
+            Ejemplo ilustrativo · misma campaña · mismo gasto · mismo mes
           </p>
 
           <div className="grid md:grid-cols-[240px_1fr_130px] gap-4 md:gap-7 items-center px-8 py-8 border-b border-warm-100">
@@ -131,9 +131,9 @@ export function RoasMath() {
 
           <div className="grid md:grid-cols-[240px_1fr_130px] gap-4 md:gap-7 items-center px-8 py-8 border-b border-warm-100">
             <span className="text-[17px] leading-[1.3] text-ink">
-              Tu ROAS real
+              Tu ROAS medido
               <small className="block mt-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
-                Ventas sin pérdida por consentimiento
+                Ventas medidas sin cookies
               </small>
             </span>
             <RevealBar pct={100} tone="us" delay={170} />
@@ -150,8 +150,8 @@ export function RoasMath() {
               El presupuesto que ibas a cortar era tu canal que mejor convierte.
             </p>
             <p className="mt-3 text-[15px] text-dark-text-secondary leading-[1.55] max-w-[60ch]">
-              Contar las conversiones sin pérdida por consentimiento significa que los canales que funcionan dejan de esconderse dentro de
-              «directo» y de tráfico sin consentimiento.
+              Leer la campaña en las UTM de la página de llegada, y no en una cookie, significa que los canales que funcionan dejan de
+              esconderse dentro de «directo».
             </p>
           </div>
         </div>
@@ -220,20 +220,24 @@ export function WhatWeDo() {
         <div>
           <Eyebrow>04 · Qué hacemos distinto</Eyebrow>
           <h2 className="h-section mt-5">
-            No pedimos permiso porque <em>no seguimos a nadie.</em>
+            Medimos campañas porque <em>no seguimos a nadie.</em>
           </h2>
         </div>
         <div>
           <p className="text-ink leading-[1.5] max-w-[58ch]" style={{ fontSize: "clamp(17px,1.6vw,20px)" }}>
             Sealmetrics no reconstruye recorridos. Registra hits agregados, agrupados como mucho dentro de
-            una visita con un identificador efímero que rota cada día, sin identificador de usuario, sin cookies,
-            sin perfilado. Las visitas no se pueden enlazar entre días ni entre webs, y eso mantiene la medición
-            dentro de la exención de consentimiento para la medición de audiencia.
+            una visita con un hash que se vuelve a cifrar cada día en nuestros servidores, sin identificador de usuario, sin cookies,
+            sin perfilado. Las visitas no se pueden enlazar entre días ni entre webs (en tiendas Shopify, el valor de sesión también se añade al carrito para atribuir el pedido). Si hace falta consentimiento
+            depende de tu autoridad y de lo que midas; ver{" "}
+            <Link href="/es/gdpr-analytics/" className="underline underline-offset-2">
+              analítica y RGPD
+            </Link>
+            .
           </p>
           <p className="mt-5 text-[16px] leading-[1.6] text-ink-soft">
-            El píxel se dispara antes del banner y mide{" "}
-            <strong className="text-ink font-semibold">tus sesiones, ventas y eventos sin depender del consentimiento</strong>. Dato
-            real: no modelamos ni muestreamos, porque el rechazo del consentimiento no deja huecos que rellenar con estadística.
+            El píxel no usa cookies ni guarda nada en el dispositivo, y mide{" "}
+            <strong className="text-ink font-semibold">tus sesiones, ventas y eventos de forma agregada</strong>. Dato
+            medido: no modelamos ni muestreamos.
           </p>
           <p className="mt-5 text-[16px] leading-[1.6] text-ink-soft">
             El cambio de mentalidad es este: dejas de analizar{" "}
@@ -332,13 +336,13 @@ const PBD = [
     k: "Identificadores persistentes",
     v: "0",
     t: "No existe la columna usuario",
-    d: "No hay user ID ni client ID. Los hits de una visita comparten un identificador efímero que rota cada día; dos visitas del mismo navegador en días distintos no se pueden enlazar, ni ahora ni dentro de dos años.",
+    d: "No hay user ID ni client ID. Los hits de una visita comparten un hash del dispositivo que se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye; dos visitas del mismo navegador en días distintos no se pueden enlazar (en tiendas Shopify, el valor de sesión también se añade al carrito para atribuir el pedido).",
   },
   {
     k: "Huellas guardadas",
     v: "0",
     t: "Nada del dispositivo persiste",
-    d: "Ni canvas, ni fuentes instaladas. El hash de sesión que se calcula en el navegador se sustituye en el servidor por un hash con clave y una sal que rota cada día; el valor original no se guarda nunca y no se puede enlazar entre días ni entre webs.",
+    d: "Ni canvas, ni fuentes instaladas. El hash de sesión que se calcula en el navegador se sustituye en el servidor por un hash con clave y una sal que cambia cada día; el valor original no se guarda nunca y no se puede enlazar entre días ni entre webs (en tiendas Shopify, el valor de sesión también se añade al carrito para atribuir el pedido).",
   },
   {
     k: "Cruces entre webs",
@@ -348,9 +352,9 @@ const PBD = [
   },
   {
     k: "Región del dato",
-    v: "Dublín",
-    t: "El dato analítico no sale de Irlanda",
-    d: "Alojamiento, base de datos y backups en Dublín. Sin transferencias internacionales que dependan de un marco de adecuación en discusión política y judicial.",
+    v: "UE",
+    t: "El dato analítico se aloja y trata en la UE",
+    d: "Alojamiento, base de datos y backups en la UE. Sin transferencias internacionales que dependan de un marco de adecuación en discusión política y judicial.",
   },
   {
     k: "Documentos públicos",
@@ -430,9 +434,9 @@ const TRADE_NO = [
 ];
 
 const TRADE_YES = [
-  "Sesiones, eventos y ventas sin pérdida por consentimiento.",
+  "Sesiones, eventos y ventas medidos sin cookies.",
   "Canal, campaña, medium, keyword, content y referrer sobre ese mismo dato.",
-  "Embudo agregado completo: visita → producto visto → carrito → checkout → compra.",
+  "Embudo agregado, paso a paso: visita → producto visto → carrito → checkout → compra.",
   "Dato a nivel de producto: talla, color, marca, categoría, rango de precio, SKU.",
   "Todo con dato fresco: los hits suelen llegar a los informes en menos de dos minutos, sin muestreo.",
 ];
@@ -536,7 +540,7 @@ const GAUGES: { title: string; rows: GaugeRow[]; note: React.ReactNode }[] = [
 
 const TABLE_ROWS = [
   ["Transporte del hit", "sendBeacon · sobrevive al cierre de página", "Tipo beacon", "Image GET · se cancela al salir"],
-  ["Consentimiento en la UE", "Sin cookies ni identificadores persistentes · el banner depende de tu configuración", "Sí · Consent Mode modela el hueco", "Sí en la mayoría de instalaciones"],
+  ["Consentimiento en la UE", "Sin cookies ni identificadores persistentes · depende de tu autoridad y de lo que midas", "Sí · Consent Mode modela el hueco", "Sí en la mayoría de instalaciones"],
   ["Tráfico medido en paralelo", "Referencia", "25–45% menos (muestra de nuestros clientes)", "25% menos (30 días con doble etiqueta, campo)"],
 ];
 
@@ -552,7 +556,7 @@ const SPECS = [
   {
     h: "Verdad del dato",
     items: [
-      { v: "Sin pérdida por consentimiento", l: "Sin cookies ni identificadores persistentes: no hay nada que el visitante tenga que rechazar." },
+      { v: "Sin cookies", l: "Sin cookies ni identificadores persistentes: no se guarda nada en el dispositivo." },
       { v: "Cero modelado", l: "No modeling. No sampling. No estimaciones. Si está en el informe, pasó." },
       { v: "+25% vs Adobe o GA4", l: "Medido en campo, 30 días de doble etiqueta sobre el mismo sitio." },
     ],
@@ -804,8 +808,8 @@ export function Implementation() {
 /* ---------- 11 · USOS ---------- */
 const USES = [
   {
-    t: "Repartes inversión con el dato completo",
-    d: "Un cliente veía TikTok Ads casi plano en GA4. Con el dato sin huecos de consentimiento aparecieron las ventas reales y un peso en descubrimiento muy superior al reportado. La inversión se movió en consecuencia.",
+    t: "Repartes inversión con dato medido",
+    d: "Un cliente veía TikTok Ads casi plano en GA4. Con Sealmetrics midiendo en paralelo aparecieron ventas y un peso en descubrimiento muy superior al reportado. La inversión se movió en consecuencia.",
   },
   {
     t: "Optimizas campañas por producto",
@@ -813,7 +817,7 @@ const USES = [
   },
   {
     t: "Encuentras el dinero atascado",
-    d: "Productos que se ven mucho, se añaden al carrito y no se compran: eso es un problema de precio o de ficha. Sale solo cuando el embudo está completo.",
+    d: "Productos que se ven mucho, se añaden al carrito y no se compran: eso es un problema de precio o de ficha. Solo aflora cuando mides cada paso del embudo.",
   },
   {
     t: "Se lo preguntas a LENS",
@@ -858,7 +862,7 @@ export function PriceDoors() {
             <span className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-soft min-w-[250px]">
               Hasta 5M de eventos / mes
             </span>
-            <span className="text-[24px] font-semibold tracking-[-0.02em] text-ink">499 € al mes</span>
+            <span className="text-[24px] font-semibold tracking-[-0.02em] text-ink">499 € al mes, facturación anual</span>
           </div>
           <div className="flex flex-wrap items-baseline gap-4 py-4">
             <span className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-soft min-w-[250px]">

@@ -20,7 +20,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Why Sealmetrics — aggregate analytics without IDs",
   description:
-    "Aggregate campaign and revenue reporting without cookies or personal identifiers, with EU-hosted processing and supervised analytics workflows.",
+    "Aggregate campaign and revenue reporting without cookies or persistent identifiers, with EU-hosted processing and supervised analytics workflows.",
   openGraph: {
     title: "Why Sealmetrics — aggregate analytics without IDs",
     description:
@@ -81,7 +81,7 @@ function Hero() {
         <DualCTA locale="en" className="justify-center mt-8" />
 
         <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 mt-6 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
-          {["Privacy-led architecture", "No persistent identifiers", "EU processing", "EU-hosted · Dublin"].map((b) => (
+          {["Privacy-led architecture", "No persistent identifiers", "EU processing", "EU-hosted"].map((b) => (
             <span key={b} className="inline-flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
               {b}
@@ -303,7 +303,7 @@ function ChannelDistortion() {
           <article className="bg-paper-white border border-acid-ink/30 rounded-card p-7">
             <div className="flex items-center gap-3 mb-6">
               <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
-                Observed data — no consent gate
+                Observed data — cookieless
               </span>
               <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1 bg-acid-dim text-brand">
                 Aggregate
@@ -409,7 +409,7 @@ function CfoObjection() {
             <p className="text-[16.5px] leading-[1.6] text-ink">
               Today, the distorted picture pushes you to cut the channels whose buyers
               reject cookies and fund the ones that only look strong. With
-              consent-independent aggregate events and{" "}
+              cookieless aggregate events and{" "}
               <Link href="/glossary/last-click-attribution" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 last-click attribution
               </Link>{" "}
@@ -438,18 +438,6 @@ function CfoObjection() {
 /* ============================================
    FIVE OUTCOMES · bento grid with mini-visuals
    ============================================ */
-function MiniBar({ label, pct, color, textColor }: { label: string; pct: number; color: string; textColor: string }) {
-  return (
-    <div className="grid grid-cols-[92px_1fr_44px] items-center gap-3">
-      <span className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-muted-light">{label}</span>
-      <div className="h-6 rounded-[3px] bg-line-light overflow-hidden">
-        <div className="h-full rounded-[3px]" style={{ width: `${pct}%`, backgroundColor: color }} />
-      </div>
-      <span className={`font-mono text-[12px] font-semibold tabular-nums text-right ${textColor}`}>{pct}%</span>
-    </div>
-  );
-}
-
 function FiveOutcomes() {
   return (
     <section className="py-24 bg-paper-white border-t border-line-light">
@@ -462,26 +450,22 @@ function FiveOutcomes() {
         </div>
 
         <div className="grid md:grid-cols-6 gap-4">
-          {/* 01 · Measure without a consent gate */}
+          {/* 01 · Measure without cookies */}
           <article className="md:col-span-3 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
               <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">01</span>
               <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
-                Measure without a consent gate
+                Measure without cookies
               </h3>
             </div>
-            <div className="grid gap-2.5">
-              <MiniBar label="GA4 · EU" pct={55} color="var(--color-dim-light)" textColor="text-muted-light" />
-              <MiniBar label="Sealmetrics" pct={100} color="var(--color-brand)" textColor="text-brand" />
-            </div>
             <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
-              No persistent browser identifier or consent gate in the analytics layer. Coverage still
-              depends on correct implementation, network delivery and blockers.{" "}
+              No cookies, nothing stored on the device and no persistent browser identifier in
+              the analytics layer. Coverage depends on correct implementation, network delivery
+              and blockers.{" "}
               <Link href="/complete-data" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
-                Complete data
+                Observed data
               </Link>
-              , observed — not modelled. The bars illustrate consent gating, not a guaranteed
-              capture rate.
+              , not modelled.
             </p>
           </article>
 
@@ -498,20 +482,16 @@ function FiveOutcomes() {
                 <span className="text-muted-light uppercase tracking-[0.05em] text-[10.5px]">Unattributed traffic</span>
                 <span className="tabular-nums font-semibold">
                   <span className="text-negative-light">40%</span>
-                  <span className="text-muted-light font-normal"> → </span>
-                  <span className="text-brand">0%</span>
                 </span>
               </div>
               <div className="flex items-center justify-between bg-paper border border-line-light rounded-chip px-4 py-2.5">
                 <span className="text-muted-light uppercase tracking-[0.05em] text-[10.5px]">Attributed last-click</span>
                 <span className="tabular-nums font-semibold">
                   <span className="text-negative-light">60%</span>
-                  <span className="text-muted-light font-normal"> → </span>
-                  <span className="text-brand">100%</span>
                 </span>
               </div>
               <div className="font-mono text-[10px] uppercase tracking-[0.08em] text-muted-light mt-0.5">
-                Palladium Hotel Group audit · April 2026
+                Previous stack · Palladium Hotel Group audit · April 2026
               </div>
             </div>
             <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
@@ -685,7 +665,7 @@ function CmoOutcomes() {
    ============================================ */
 function Mechanism() {
   const steps = [
-    { n: "01", t: "No cookies", d: "Nothing stored on the device; an ephemeral identifier that rotates daily. Aggregate events — hits, not people." },
+    { n: "01", t: "No cookies", d: "Nothing stored on the device; no stored persistent identifier (re-keyed daily). Aggregate events — hits, not people." },
     { n: "02", t: "Aggregate events", d: "The product is designed around hits and commercial properties, not personal profiles." },
     { n: "03", t: "No persistent identifier", d: "Coverage still depends on implementation and delivery; the privacy model does not depend on a visitor profile." },
   ];
@@ -719,7 +699,7 @@ function Mechanism() {
 
         <div className="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-line-light">
           <div className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
-            {["Designed for GDPR", "ePrivacy", "EU-only analytics data", "EU-hosted in Dublin", "DPA included", "TPSR package"].map((b) => (
+            {["Designed with GDPR in mind", "Analytics data hosted and processed in the EU", "EU-hosted", "DPA included", "Security Overview published"].map((b) => (
               <span key={b} className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
                 {b}
@@ -813,12 +793,12 @@ function ProofSlab() {
    ============================================ */
 function ComparisonAnchor() {
   const rows: { label: string; ga4: string; ga360: string; adobe: string; seal: string }[] = [
-    { label: "EU traffic collection", ga4: "Consent-gated", ga360: "Consent-gated", adobe: "Consent-gated", seal: "No persistent browser identifier or consent gate in the analytics layer" },
+    { label: "EU traffic collection", ga4: "Consent-gated", ga360: "Consent-gated", adobe: "Consent-gated", seal: "No cookies, no persistent browser identifier" },
     { label: "Attribution", ga4: "Modelled", ga360: "Modelled + sampled", adobe: "Consented data only", seal: "Last-click on observed aggregate events" },
-    { label: "EU–US transfers", ga4: "Yes · SCCs + DPF (Google, Nov 2026)", ga360: "Yes · SCCs + DPF (Google, Nov 2026)", adobe: "May transfer to US · SCCs + DPF (Adobe, Nov 2026)", seal: "Analytics data stays in Dublin" },
+    { label: "EU–US transfers", ga4: "Yes · SCCs + DPF (Google, Nov 2026)", ga360: "Yes · SCCs + DPF (Google, Nov 2026)", adobe: "May transfer to US · SCCs + DPF (Adobe, Nov 2026)", seal: "Analytics data stays in the EU" },
     { label: "Your data & AI", ga4: "Google ecosystem", ga360: "Google ecosystem", adobe: "Adobe ecosystem", seal: "Private AI or BYOK" },
     { label: "Setup", ga4: "Tag plan + CMP", ga360: "Months", adobe: "Months", seal: "5–30 minutes by platform" },
-    { label: "Cost", ga4: "Free", ga360: "~$50–175K/yr", adobe: "~$50–200K/yr", seal: "From €499/mo" },
+    { label: "Cost", ga4: "Free", ga360: "~$50–175K/yr", adobe: "~$50–200K/yr", seal: "From €499/mo billed annually" },
   ];
 
   return (
@@ -926,7 +906,7 @@ function PrivateAI() {
                 <div className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-muted-light font-semibold mb-2">
                   Your analytics data
                 </div>
-                <div className="text-[19px] font-semibold text-ink">Dublin, Ireland</div>
+                <div className="text-[19px] font-semibold text-ink">EU</div>
               </div>
               <div className="text-muted-light text-[22px] text-center rotate-90 sm:rotate-0" aria-hidden>
                 ⇄
@@ -1084,7 +1064,7 @@ export default function WhySealmetricsPage() {
               Choose Plausible for a simple, transparent dashboard, open-source code and
               low-overhead traffic and goal reporting. Evaluate Sealmetrics for an enterprise
               operating model centred on campaign and revenue decisions, EU-hosted processing
-              in Dublin and supervised analytics workflows. Neither product records every
+              in the EU and supervised analytics workflows. Neither product records every
               interaction or guarantees complete traffic: blockers, implementation errors,
               offline journeys and legal requirements can affect measurement. Compare the
               products on observable events, the reports your team needs, governance, support

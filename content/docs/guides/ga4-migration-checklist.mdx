@@ -6,7 +6,7 @@ date: 2026-07-23
 
 Migrating from Google Analytics 4 to Sealmetrics is not technically hard — the tracker is one script tag and conversions are one JavaScript call. What trips teams up is everything *around* the install: forgetting an event that a monthly report depends on, comparing metrics that aren't defined the same way, or switching GA4 off before anyone validated the new numbers.
 
-This guide is the antidote: a phase-by-phase checklist that takes you from a GA4 audit to a confident GA4 shutdown, with a full metric-equivalence table and a realistic picture of what the side-by-side data **should** look like — because if you don't know in advance that Sealmetrics will report substantially more traffic than GA4, the first parallel-running week will look like a bug instead of the whole point.
+This guide is the antidote: a phase-by-phase checklist that takes you from a GA4 audit to a confident GA4 shutdown, with a full metric-equivalence table and a realistic picture of what the side-by-side data **should** look like — because if you don't know in advance that the two tools will not match, the first parallel-running week will look like a bug.
 
 Most teams complete the migration in **1–2 weeks of work spread over ~5 weeks of calendar time** (the parallel-validation month is deliberately slow). Both platforms coexist without conflict, so there is no risky cutover moment: GA4 keeps running until you choose to stop it.
 
@@ -29,7 +29,7 @@ Before touching any code, inventory your GA4 property. The goal is a written lis
 - [ ] **Note your GA4 reporting timezone.** You'll need it in Phase 2 — timezone mismatch is the most common cause of "the daily numbers don't line up".
 - [ ] **Note your data-retention settings** and decide what history you need to export before shutdown (Phase 5).
 
-One integration deserves a decision now, not later: **Google Ads audience sync**. Sealmetrics tracks Google Ads campaigns end to end via UTM parameters and provides ROAS reporting, but it does not push audience segments back to Google Ads for automated bidding — that requires GA4 with consented users. If your bidding strategy depends on GA4 audiences, plan to keep GA4 running for that single purpose while Sealmetrics becomes the source of truth for traffic and conversions. Many teams run exactly this split permanently.
+One integration deserves a decision now, not later: **Google Ads audience sync**. Sealmetrics tracks Google Ads campaigns end to end via UTM parameters and reports their conversions and revenue, but it does not push audience segments back to Google Ads for automated bidding — that requires GA4 with consented users. If your bidding strategy depends on GA4 audiences, plan to keep GA4 running for that single purpose while Sealmetrics becomes the source of truth for traffic and conversions. Many teams run exactly this split permanently.
 
 ## Phase 1 — Map GA4 Events to `conv()` and `micro()` (half a day)
 
@@ -64,7 +64,7 @@ The mapping exercise is to sort your surviving GA4 events into those two buckets
 Naming rules (they matter for data continuity):
 
 - [ ] **snake_case, descriptive, stable.** `add_to_cart`, not `addToCart`; `begin_checkout`, not `step2`. Changing a name later breaks historical continuity.
-- [ ] **Never put personal data in events.** No order IDs, no user IDs, no emails — neither in the type name nor in properties. This is core to Sealmetrics's consentless model, and the platform's verification tooling actively rejects PII it detects.
+- [ ] **Never put personal data in events.** No order IDs, no user IDs, no emails — neither in the type name nor in properties. This is core to Sealmetrics's privacy model, and the platform's verification tooling actively rejects PII it detects.
 - [ ] **Write the mapping down** as a two-column table (GA4 event → Sealmetrics call) before writing any code. It becomes your Phase 3 test plan.
 
 - [ ] **Map custom dimensions to event properties.** GA4 custom dimensions become properties on the call: `sealmetrics.conv('purchase', 99.99, { currency: 'EUR', payment_method: 'card' })`. Only migrate the ones your reports actually use.
@@ -102,9 +102,9 @@ Now both platforms measure the same site. Give it **30 days** — enough to cove
 ### What should the comparison look like? [#what-the-comparison-should-look-like]
 This is the phase where unprepared teams panic, because **the numbers will not match — by design**. Here's what to expect and why:
 
-**Sealmetrics will report substantially more traffic.** GA4 only records visitors who accept cookies (Consent Mode models part of the rest). Rejection plus banner-ghosting means GA4 misses part of your traffic; how much depends on your site, your banner and your audience, and the parallel run is how you measure it. Sealmetrics doesn't depend on consent, so it measures the traffic you lose to the banner today. If Sealmetrics shows *more*, that's the migration working. If it shows *less*, something's wrong — check tracker coverage.
+**The totals will differ.** GA4 only records visitors who accept cookies (Consent Mode models part of the rest). Rejection plus banner-ghosting means GA4 misses part of your traffic; how much depends on your site, your banner and your audience, and the parallel run is how you measure it. Sealmetrics does not rely on cookies, so the two tools count different populations. If Sealmetrics shows *less* than GA4, check tracker coverage.
 
-**GA4's "Direct" share will look inflated by comparison.** When a visitor rejects cookies, GA4 loses the UTM/attribution context and often misfiles paid and organic traffic as "Direct / (none)". Sealmetrics reads UTMs from the URL on every load, consent or not, so campaign attribution stays intact for visitors who reject the banner too. Expect Sealmetrics to show more campaign-attributed traffic and proportionally less direct.
+**GA4's "Direct" share will look inflated by comparison.** When a visitor rejects cookies, GA4 loses the UTM/attribution context and often misfiles paid and organic traffic as "Direct / (none)". Sealmetrics reads UTMs from the URL on every page load, without cookies, so its campaign attribution does not depend on a stored cookie. Expect Sealmetrics to show proportionally less direct.
 
 **The ratio, not the absolute, is your validation metric.** You can't reconcile the totals — they measure different populations. What you *can* validate: the GA4:Sealmetrics ratio should be roughly **stable week over week**, and relative rankings (top campaigns, top landing pages) should broadly agree. A stable ratio plus consistent shapes means both tools are healthy; a swinging ratio means an instrumentation problem.
 
@@ -116,7 +116,7 @@ This is the phase where unprepared teams panic, because **the numbers will not m
 
 | GA4 metric | Sealmetrics metric | Comparable? | Notes |
 |---|---|---|---|
-| Sessions | **Entrances** | Roughly | Same idea — a visit. Sealmetrics starts a session on arrival with an external (or no) referrer and groups follow-up hits within a ~2-hour inactivity window, with **no persistent identifier**. Expect higher counts (no consent loss). See [How Sealmetrics Calculates Entrances](/docs/reports/insights/how-sealmetrics-calculates-entrances/) |
+| Sessions | **Entrances** | Roughly | Same idea — a visit. Sealmetrics starts a session on arrival with an external (or no) referrer and groups follow-up hits within a ~2-hour inactivity window, with **no persistent identifier**. Expect counts to differ from GA4's. See [How Sealmetrics Calculates Entrances](/docs/reports/insights/how-sealmetrics-calculates-entrances/) |
 | Users / Total users | **Not tracked** | No | Identifying unique visitors requires a persistent identifier — personal data under GDPR. Use Entrances as the audience-size signal. See [Metrics Reference](/docs/reports/definitions/#unique-visitors--not-tracked) |
 | Views (`page_view`) | **Pageviews** | Yes | Same definition: one page load = one pageview |
 | Engaged sessions | **Engaged Entrances** | Formula differs | Sealmetrics: strictly sessions with 2+ pageviews. GA4 also counts 10s duration or a key event |
@@ -139,7 +139,7 @@ This is the phase where unprepared teams panic, because **the numbers will not m
 - [ ] Every event in the Phase 1 mapping table has produced production data
 - [ ] The GA4:Sealmetrics entrance ratio has been stable (±~10%) for 2+ consecutive weeks
 - [ ] Top-5 sources, campaigns, and landing pages broadly agree in ranking across both tools
-- [ ] Revenue totals are explainable (Sealmetrics ≥ GA4, with the gap consistent with your consent-rejection rate)
+- [ ] Revenue totals are explainable (the gap against GA4 is stable week over week)
 - [ ] Stakeholders have seen a Sealmetrics-based version of their key report and accepted the definitional differences above
 
 ## Phase 4 — Preserve GA4 History and Repoint Consumers (half a day)
@@ -157,7 +157,7 @@ Only after Phase 3 sign-off and Phase 4 exports:
 
 - [ ] **Remove the GA4 tag** (gtag snippet or the GTM tag) from your site — unless you decided in Phase 0 to keep GA4 alive for Google Ads audience sync, in which case scope it to that and stop using it for reporting.
 - [ ] **Archive, don't delete, the GA4 property** — it costs nothing to keep and preserves whatever history remains accessible.
-- [ ] **Revisit your consent banner.** With GA4 gone, analytics no longer requires consent — Sealmetrics operates consentless because it stores nothing on the device and its session identifier rotates daily and cannot be reconstructed (its self-assessment against the ePrivacy audience-measurement exemption; in Germany this is an open question, so check with your DPO). If other cookie-setting tools remain (ad pixels, etc.) you still need consent for *those*; if analytics was the only reason for the banner, you can now remove it. See the [compliance overview](/docs/compliance/).
+- [ ] **Revisit your consent banner.** With GA4 gone, review what the banner still covers. Sealmetrics sets no cookies, stores nothing on the device and keeps no stored persistent identifier (re-keyed daily); whether consent is required for it depends on your authority and on what you measure — see [GDPR analytics](/gdpr-analytics/) and check with your DPO. Other cookie-setting tools (ad pixels, etc.) still need consent for *those*. See the [compliance overview](/docs/compliance/).
 - [ ] **Announce the cutover date** internally: from this date, Sealmetrics is the source of truth and GA4 numbers are historical reference only. Comparing across the boundary without the equivalence table above is banned in polite company.
 
 ## What are the common migration pitfalls?
@@ -172,7 +172,7 @@ Only after Phase 3 sign-off and Phase 4 exports:
 :::note[In short]
 
 - Six phases: audit GA4 (2–4 h), map events to `conv()`/`micro()` (half a day), install alongside GA4 (1–2 h), run 30 days in parallel, export GA4 history, then switch GA4 off — about 1–2 weeks of work over ~5 weeks.
-- Expect Sealmetrics to report substantially more traffic than GA4 and less "Direct"; validate the stability of the GA4:Sealmetrics ratio (±~10% for 2+ weeks), not the absolute totals.
+- Expect the totals to differ from GA4's and Sealmetrics to show less "Direct"; validate the stability of the GA4:Sealmetrics ratio (±~10% for 2+ weeks), not the absolute totals.
 - Users and session duration have no Sealmetrics counterpart by design; engaged entrances are strictly sessions with 2+ pageviews, so bounce rate reads higher than GA4's.
 
 :::

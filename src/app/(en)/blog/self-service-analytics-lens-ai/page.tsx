@@ -14,11 +14,11 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "How Sealmetrics Enables Self-Service Analytics",
   description:
-    "Pointing an LLM at your data is easy. The hard part is trustworthy answers: complete cookieless data plus the Sealmetrics MCP, shipped as LENS AI.",
+    "Pointing an LLM at your data is easy. The hard part is trustworthy answers: measured cookieless data plus the Sealmetrics MCP, shipped as LENS AI.",
   openGraph: {
     title: "What It Takes to Make Self-Service Analytics Actually Work",
     description:
-      "Complete cookieless data, a semantic MCP the model can't misread, an encoded analyst playbook, and architectural guardrails. How Sealmetrics ships self-service analytics as LENS AI.",
+      "Measured cookieless data, a semantic MCP the model can't misread, an encoded analyst playbook, and architectural guardrails. How Sealmetrics ships self-service analytics as LENS AI.",
     type: "article",
     images: [ogImage("/blog/self-service-analytics-lens-ai/")],
     url: "https://sealmetrics.com/blog/self-service-analytics-lens-ai/",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "What It Takes to Make Self-Service Analytics Actually Work",
-    description: "Complete cookieless data, a semantic MCP the model can't misread, an encoded analyst playbook, and architectural guardrails. How Sealmetrics ships self-service analytics as LENS AI.",
+    description: "Measured cookieless data, a semantic MCP the model can't misread, an encoded analyst playbook, and architectural guardrails. How Sealmetrics ships self-service analytics as LENS AI.",
     images: [ogImage("/blog/self-service-analytics-lens-ai/")],
   },
   alternates: {
@@ -59,8 +59,8 @@ const stack = [
   },
   {
     n: "01",
-    label: "Complete data (the foundation)",
-    body: "Cookieless, first-party, no consent loss, never sampled. The input every answer inherits.",
+    label: "Cookieless data (the foundation)",
+    body: "Cookieless, first-party, aggregate, never sampled. The input every answer inherits.",
     accent: "brand",
   },
 ];
@@ -84,12 +84,12 @@ const comparison = [
   {
     aspect: "Personal data exposure",
     naive: "Possible — raw rows may carry PII",
-    mcp: "Impossible — 0 PII by construction, rejected at the tool",
+    mcp: "Blocked — no direct identifiers stored; personal data rejected at the tool",
   },
   {
     aspect: "Attribution",
     naive: "Whatever the schema happens to encode",
-    mcp: "Last-click, aggregate, without consent gaps",
+    mcp: "Last-click per session, aggregate",
   },
   {
     aspect: "Where the AI runs",
@@ -102,12 +102,12 @@ const faqs = [
   {
     question: "What is self-service analytics with LENS AI?",
     answer:
-      "It is the ability for a non-technical person — a CMO, a growth lead, an eCommerce manager — to ask a question in plain language and get an answer directly from their own analytics, without writing SQL, hunting through dashboards, or filing a request with a data analyst. LENS AI is the umbrella brand for Sealmetrics AI; the Sealmetrics MCP exposes several dozen read-only tools that a model like Claude, ChatGPT or Cursor calls on the user's behalf to pull real, complete data.",
+      "It is the ability for a non-technical person — a CMO, a growth lead, an eCommerce manager — to ask a question in plain language and get an answer directly from their own analytics, without writing SQL, hunting through dashboards, or filing a request with a data analyst. LENS AI is the umbrella brand for Sealmetrics AI; the Sealmetrics MCP exposes several dozen read-only tools that a model like Claude, ChatGPT or Cursor calls on the user's behalf to pull real, measured data.",
   },
   {
     question: "Why does pointing an LLM at GA4 usually produce wrong answers?",
     answer:
-      "Two reasons. First, the data is incomplete — cookie-based tools miss most EU traffic after consent rejection, ad blockers and browser restrictions, so the model reasons confidently over a fraction of reality. Second, an open warehouse forces the model to guess which of hundreds of fields represents a business concept like 'revenue' or 'conversions,' which produces plausible but wrong numbers. Complete data plus a constrained, named tool surface removes both failure modes.",
+      "Two reasons. First, the data is incomplete — cookie-based tools miss most EU traffic after consent rejection, ad blockers and browser restrictions, so the model reasons confidently over a fraction of reality. Second, an open warehouse forces the model to guess which of hundreds of fields represents a business concept like 'revenue' or 'conversions,' which produces plausible but wrong numbers. Cookieless, aggregate data plus a constrained, named tool surface addresses both failure modes.",
   },
   {
     question: "Does LENS AI reconstruct customer journeys or do multi-touch attribution?",
@@ -117,7 +117,7 @@ const faqs = [
   {
     question: "Where does the AI run, and does my data leave the EU?",
     answer:
-      "With LENS private AI, inference runs on an open-weight model (gpt-oss-120b) hosted by Scaleway in Paris, and your analytics data stays in Dublin — both in the EU. Your data is never shared with any third party and never used to train third-party models. You can also bring your own key (Anthropic, OpenAI or Gemini) or connect the hosted MCP at mcp.sealmetrics.com from your own client.",
+      "With LENS private AI, inference runs on an open-weight model (gpt-oss-120b) hosted by Scaleway in Paris, and your analytics data stays in the EU. Your data is never shared with any third party and never used to train third-party models. You can also bring your own key (Anthropic, OpenAI or Gemini) or connect the hosted MCP at mcp.sealmetrics.com from your own client.",
   },
   {
     question: "Does this replace my data analyst?",
@@ -142,7 +142,7 @@ export default function Page() {
         data={articleSchema({
           headline: "What It Takes to Make Self-Service Analytics Actually Work",
           description:
-            "Complete cookieless data plus a semantic MCP lets anyone query their own analytics in plain language, without an analyst in the loop.",
+            "Measured cookieless data plus a semantic MCP lets anyone query their own analytics in plain language, without an analyst in the loop.",
           ...dates,
           url: "/blog/self-service-analytics-lens-ai",
           category: "AI & Analytics",
@@ -207,13 +207,13 @@ export default function Page() {
             </figure>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
-              Layer 01 — Complete data, or none of the rest matters
+              Layer 01 — Data you can trust, or none of the rest matters
             </h2>
             <p>
               Self-service analytics is a data-quality problem before it is an AI problem. If your measurement layer only captures the visitors who accepted a cookie banner, every answer built on top of it inherits that bias — and no amount of prompting fixes a dataset that was never collected. A model reasoning over partial data isn&apos;t wrong because it&apos;s a bad model; it&apos;s wrong because it&apos;s reasoning over a fraction of reality and has no way to know it.
             </p>
             <p>
-              Sealmetrics starts here. <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless, first-party measurement</Link> counts events in aggregate on your own domain: no cookies to reject, no third-party endpoint for ad blockers to target, nothing on the device to expire, and no sampling at volume. When the model asks &ldquo;how many conversions from paid search last week,&rdquo; the number counts visitors who accept and reject the banner alike — not just the consenting remainder. If you want to see how the alternative erodes, we walked through why <Link href="/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 doesn&rsquo;t see part of your traffic</Link>.
+              Sealmetrics starts here. <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless, first-party measurement</Link> counts events in aggregate on your own domain: no cookies, no third-party endpoint for ad blockers to target, nothing stored on the device, and no sampling at volume. When the model asks &ldquo;how many conversions from paid search last week,&rdquo; the number comes from the same aggregate events every time, not from a modeled estimate. If you want to see how the alternative erodes, we walked through why <Link href="/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 doesn&rsquo;t see part of your traffic</Link>.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -249,7 +249,7 @@ export default function Page() {
             </div>
 
             <CommercialModule
-              hook="Layers 01 and 02 are the foundation: consent-independent events in a schema the model cannot misread. See LENS read your own traffic that way in a demo."
+              hook="Layers 01 and 02 are the foundation: cookieless, aggregate events in a schema the model cannot misread. See LENS read your own traffic that way in a demo."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -344,13 +344,13 @@ export default function Page() {
               Self-service is dangerous when it lets people generate authoritative-looking numbers no one can defend. Four things keep it grounded, and all four are structural rather than promised:
             </p>
             <ul className="space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
-              <li><strong>Nothing that identifies anyone, by construction.</strong> The event-level tools validate against personal data and reject it. The model cannot surface a person because a person was never stored.</li>
+              <li><strong>Nothing that identifies a person directly, by construction.</strong> The event-level tools validate against personal data and reject it. The model cannot surface a person because a person was never stored.</li>
               <li><strong>Aggregate-only measurement.</strong> No per-user journeys, no cross-session identifiers, no multi-touch models — so the model cannot fabricate one. It answers only what aggregate counts can answer.</li>
               <li><strong>One definition per concept.</strong> Because each tool carries a single canonical metric, two people asking the same thing in different words get the same number. Consistency is enforced by the surface, not by discipline.</li>
               <li><strong>Provenance you can trace.</strong> Every answer resolves to a named tool over an explicit period in your account timezone — so you can always see which metric produced it, and attribution is <Link href="/glossary/revenue-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">last-click at the event level</Link>.</li>
             </ul>
             <p>
-              And the model runs where your compliance team wants it to. With <Link href="/product" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">LENS private AI</Link>, inference runs on an open-weight model (gpt-oss-120b) hosted by Scaleway in Paris while your analytics data stays in Dublin — both EU, never shared, never used to train third-party models. Prefer your own stack? Bring your own Anthropic, OpenAI or Gemini key, or connect the hosted MCP at <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">mcp.sealmetrics.com</code> from any compatible client. The data foundation is identical either way; you&apos;re only choosing the algorithm.
+              And the model runs where your compliance team wants it to. With <Link href="/product" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">LENS private AI</Link>, inference runs on an open-weight model (gpt-oss-120b) hosted by Scaleway in Paris while your analytics data stays in the EU, never shared, never used to train third-party models. Prefer your own stack? Bring your own Anthropic, OpenAI or Gemini key, or connect the hosted MCP at <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">mcp.sealmetrics.com</code> from any compatible client. The data foundation is identical either way; you&apos;re only choosing the algorithm.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -370,7 +370,7 @@ export default function Page() {
               The lightest possible start is the open LENS demo at <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">lens-lite.sealmetrics.com</code>, which runs the whole self-service loop on sample data — ask it to boost ROAS, find growth, or cut waste, and watch it work through the method. When you&apos;re ready with real data, connect the MCP at <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">mcp.sealmetrics.com</code> from Claude, ChatGPT, Cursor or Claude Code; the same server can even provision a fresh site from the chat, so the tool that answers your questions is also the one that sets you up. The measurement foundation is covered end-to-end on the <Link href="/how-it-works" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">how it works</Link> page.
             </p>
             <p>
-              The upshot is simple, and it&apos;s the through-line of all four layers: self-service analytics doesn&apos;t start with the model. It starts with data complete enough to trust and a surface constrained enough that the model can&apos;t misread it. Get those right — as Sealmetrics does — and the analyst&apos;s queue mostly answers itself.
+              The upshot is simple, and it&apos;s the through-line of all four layers: self-service analytics doesn&apos;t start with the model. It starts with data measured rather than modelled, so you can trust it, and a surface constrained enough that the model can&apos;t misread it. Get those right — as Sealmetrics does — and the analyst&apos;s queue mostly answers itself.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -385,7 +385,7 @@ export default function Page() {
           </div>
 
           <CommercialModule
-            hook="LENS is a senior analyst's workflow encoded on top of complete data — gpt-oss-120b on Scaleway Paris, every answer grounded in your own numbers. Try it live."
+            hook="LENS is a senior analyst's workflow encoded on top of measured data — gpt-oss-120b on Scaleway Paris, every answer grounded in your own numbers. Try it live."
           />
 
           <RelatedReading currentSlug="self-service-analytics-lens-ai" />

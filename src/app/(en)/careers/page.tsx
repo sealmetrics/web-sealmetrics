@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 const TEAMS = [
   {
     name: "Engineering",
-    desc: "The tracking pixel, the ingestion pipeline and the dashboard. A small surface that measures traffic for 2,000+ customers without depending on consent — or a single cookie.",
+    desc: "The tracking pixel, the ingestion pipeline and the dashboard. A small surface that measures traffic for 2,000+ customers in aggregate — without a single cookie.",
   },
   {
     name: "Product & Design",
@@ -157,8 +157,8 @@ export default function CareersPage() {
               just sits there as risk.
             </p>
             <p>
-              Sealmetrics measures website traffic without depending on consent
-              or collecting personal data — that is the whole product. Applying the opposite
+              Sealmetrics measures website traffic without cookies or a
+              persistent identifier — that is the whole product. Applying the opposite
               logic to the people who want to build it with us would be
               incoherent. So the application is three optional link fields and
               a team selector. The links you share are the application,
@@ -175,7 +175,7 @@ export default function CareersPage() {
                 Open — how we work, documented in public
               </Link>
               . Founded in 2024, headquartered in Barcelona, EU-hosted in
-              Dublin.
+              EU.
             </p>
           </div>
         </div>

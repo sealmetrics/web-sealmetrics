@@ -12,9 +12,9 @@ import { V5Page } from "@/components/v5";
 const URL = "/use-cases/revenue-attribution";
 const TITLE = "Revenue Attribution Without Cookies: Which Campaigns Sell";
 const DESCRIPTION =
-  "See which channel, campaign and creative sold, including visitors who reject cookies. How it works, how to set it up, the limits, and measured cases.";
+  "See which channel, campaign and creative sold, with cookieless last-click attribution. How it works, how to set it up, the limits, and measured cases.";
 const SOCIAL =
-  "Ad platforms grade their own ads and GA4 misses visitors who reject cookies. Attribute revenue to campaign and creative without consent loss instead.";
+  "Ad platforms grade their own ads. Attribute revenue to channel, campaign and creative with cookieless, aggregate measurement instead.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.
@@ -50,7 +50,7 @@ export default function RevenueAttributionPage() {
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
         data={articleSchema({
-          headline: "Your campaigns are judged on the visitors who clicked accept: revenue attribution without cookies",
+          headline: "Which campaigns sell: revenue attribution without cookies",
           description: DESCRIPTION,
           datePublished: REVENUE_ATTRIBUTION_PUBLISHED,
           dateModified: REVENUE_ATTRIBUTION_MODIFIED,

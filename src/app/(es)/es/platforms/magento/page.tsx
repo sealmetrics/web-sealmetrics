@@ -14,7 +14,7 @@ const TITLE = "Analítica para Magento sin cookies — Sealmetrics";
 const DESCRIPTION =
   "Analítica sin cookies para Magento 2: un módulo que mide todo el funnel por vista de tienda, con grupos de contenido y opciones de producto.";
 const SOCIAL =
-  "Una etiqueta con consentimiento pierde a quien rechaza el banner. Instala el módulo de Sealmetrics y ve los canales detrás de cada pedido de Magento.";
+  "Sin cookies y sin guardar nada en el dispositivo. Instala el módulo de Sealmetrics y ve qué canales hay detrás de tus pedidos de Magento.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

@@ -14,7 +14,7 @@ const TITLE = "Analytics for eCommerce: Revenue by Channel — Sealmetrics";
 const DESCRIPTION =
   "Cookieless analytics for eCommerce: revenue by channel, funnel and product, checked against your store's orders. Incapto: 96% of orders recorded.";
 const SOCIAL =
-  "Your store knows what sold, not who sold it. Read channels, the purchase funnel and products by channel without consent loss, reconciled with your orders.";
+  "Your store knows what sold, not who sold it. Read channels, the purchase funnel and products by channel without cookies, reconciled with your orders.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

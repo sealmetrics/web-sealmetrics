@@ -277,15 +277,15 @@ export default function ConsentModeMeasuredVsModelledPage() {
               <li><strong>Sites below the threshold.</strong> A property that never reaches the prerequisites gets no behavioural modelling at all, only the consented share.</li>
             </ul>
 
-            <h2 className={h2}>The alternative: measure without needing consent</h2>
+            <h2 className={h2}>The alternative: measure without cookies</h2>
             <p>
-              The other way to close the gap is to stop depending on analytics cookies.
+              The other approach is to stop depending on analytics cookies.
               Sealmetrics stores nothing on the visitor&apos;s device and reads the source
               of every landing page from its UTMs or referrer, so each visit and each
               conversion is observed with its channel rather than estimated. Nothing is
               modelled, and the same numbers are in the dashboard, the API and the export.
               The architecture is explained in{" "}
-              <Link href="/complete-data" className={link}>complete data</Link>, and the{" "}
+              <Link href="/complete-data" className={link}>measured, not modelled</Link>, and the{" "}
               <Link href="/pricing" className={link}>plans</Link> are built around traffic
               volume rather than per-session sampling.
             </p>

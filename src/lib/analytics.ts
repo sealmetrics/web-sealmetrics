@@ -1,4 +1,4 @@
-// Sealmetrics — cookieless, consentless analytics. Replaces Google Tag Manager.
+// Sealmetrics — cookieless analytics. Replaces Google Tag Manager.
 //
 // The site is DUAL-TAGGED: every pageview and event is sent to the preprod host
 // (`pixel-pre2`) and the production one (`t.sealmetrics.com`). The first preprod

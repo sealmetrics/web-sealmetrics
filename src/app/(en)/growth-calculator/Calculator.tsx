@@ -89,7 +89,7 @@ const COPY = {
     salesMonth: "sales/month",
     noSourceSub: (e: string) => `${e} without its source`,
     unseenSub: (e: string) => `${e} not recorded`,
-    attrFoot: "Without a consent dependency, the sales hidden by rejection can be tied to a channel — which is what tells you where to scale.",
+    attrFoot: "Tying a sale to the channel that brought it is what tells you where to scale.",
     funnelTitle: "Where the unmeasured traffic sits",
     fReal: "Real visitors",
     fConsent: "Accept cookies",
@@ -97,8 +97,8 @@ const COPY = {
     fSource: "Recorded with their source",
     fSourceNote: "40% of those who accept do so after the first pageview",
     sealTitle: "Sealmetrics",
-    sealValue: "no consent loss",
-    sealLine: "Visits lost to consent rejection: none. No cookies, no sampling. How much it records depends on your implementation.",
+    sealValue: "cookieless",
+    sealLine: "No cookies and nothing stored on the device. No sampling. How much it records depends on your implementation.",
     unlockTitle: "What measuring the gap would unlock",
     u1Title: "ROAS you could correct",
     u1Body: (n: string) =>
@@ -106,10 +106,10 @@ const COPY = {
     u2Title: (n: string) => `${n} sales/month could be attributed`,
     u2Body: (e: string) =>
       `They happen — your payment system records them — but GA4 never sees the visit. That is ${e}/month with no attribution.`,
-    u3Title: "Budget decisions on the full base",
+    u3Title: "Budget decisions on the measured base",
     u3Body: (a: string, t: string) =>
       `With these inputs, only ${a} of your ${t} monthly sales would be credited to their source. Every scale-or-cut decision rests on that part.`,
-    ctaTitle: "See the complete picture with your data",
+    ctaTitle: "See what your own data measures",
     ctaBody: [
       "In a 30-minute demo, we show your real traffic alongside GA4. How far the two diverge depends on your store — at ",
       "Incapto",
@@ -168,7 +168,7 @@ const COPY = {
     salesMonth: "ventas/mes",
     noSourceSub: (e: string) => `${e} sin su fuente`,
     unseenSub: (e: string) => `${e} sin registrar`,
-    attrFoot: "Sin depender del consentimiento, las ventas que oculta el rechazo se pueden ligar a un canal, y eso es lo que te dice dónde escalar.",
+    attrFoot: "Ligar cada venta al canal que la trajo es lo que te dice dónde escalar.",
     funnelTitle: "Dónde está el tráfico sin medir",
     fReal: "Visitas reales",
     fConsent: "Aceptan cookies",
@@ -176,8 +176,8 @@ const COPY = {
     fSource: "Registradas con su fuente",
     fSourceNote: "El 40% de quienes aceptan lo hace después de la primera página vista",
     sealTitle: "Sealmetrics",
-    sealValue: "sin pérdida por consentimiento",
-    sealLine: "Visitas perdidas por rechazo del consentimiento: ninguna. Sin cookies, sin muestreo. Cuánto registra depende de tu implementación.",
+    sealValue: "sin cookies",
+    sealLine: "Sin cookies y sin guardar nada en el dispositivo. Sin muestreo. Cuánto registra depende de tu implementación.",
     unlockTitle: "Qué te daría medir el hueco",
     u1Title: "Un ROAS que puedes corregir",
     u1Body: (n: string) =>
@@ -185,10 +185,10 @@ const COPY = {
     u2Title: (n: string) => `${n} ventas/mes que se podrían atribuir`,
     u2Body: (e: string) =>
       `Ocurren —tu sistema de pagos las registra—, pero GA4 nunca ve la visita. Son ${e}/mes sin atribución.`,
-    u3Title: "Decisiones de inversión sobre la base completa",
+    u3Title: "Decisiones de inversión sobre la base medida",
     u3Body: (a: string, t: string) =>
       `Con estos datos, solo ${a} de tus ${t} ventas mensuales se acreditarían a su fuente. Cada decisión de escalar o recortar se apoya en esa parte.`,
-    ctaTitle: "Ve el cuadro completo con tus datos",
+    ctaTitle: "Mira lo que miden tus propios datos",
     ctaBody: [
       "En una demo de 30 minutos te enseñamos tu tráfico real junto a GA4. Cuánto se separan depende de tu tienda: en ",
       "Incapto",

@@ -14,10 +14,10 @@ import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Sealmetrics vs Adobe Analytics — Enterprise alternative",
-  description: "Adobe Analytics runs ~$50K-200K+ a year and requires specialists. Sealmetrics delivers complete data without consultants.",
+  description: "Adobe Analytics runs ~$50K-200K+ a year and requires specialists. Sealmetrics is cookieless, EU-hosted and needs no consultants.",
   openGraph: {
     title: "Sealmetrics vs Adobe Analytics — Enterprise alternative",
-    description: "Adobe Analytics runs ~$50K-200K+ a year and requires specialists. Sealmetrics delivers complete data without consultants.",
+    description: "Adobe Analytics runs ~$50K-200K+ a year and requires specialists. Sealmetrics is cookieless, EU-hosted and needs no consultants.",
     type: "website",
     images: [ogImage("/vs/adobe-analytics/")],
     url: "https://sealmetrics.com/vs/adobe-analytics/",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Sealmetrics vs Adobe Analytics — Enterprise alternative",
-    description: "Adobe Analytics runs ~$50K-200K+ a year and requires specialists. Sealmetrics delivers complete data without consultants.",
+    description: "Adobe Analytics runs ~$50K-200K+ a year and requires specialists. Sealmetrics is cookieless, EU-hosted and needs no consultants.",
     images: [ogImage("/vs/adobe-analytics/")],
   },
   alternates: { canonical: "https://sealmetrics.com/vs/adobe-analytics/", languages: getAlternates("/vs/adobe-analytics") },
@@ -41,7 +41,7 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "vs Adobe Analytics", url: "/vs/adobe-analytics" }])} />
       <JsonLd data={comparisonPageSchema({
         name: "Sealmetrics vs Adobe Analytics",
-        description: "Side-by-side comparison: Sealmetrics enterprise analytics versus Adobe Analytics on data completeness, EU compliance, pricing and implementation time.",
+        description: "Side-by-side comparison: Sealmetrics enterprise analytics versus Adobe Analytics on the consent gap in cookie-based tracking, EU data residency, pricing and implementation time.",
         url: "/vs/adobe-analytics",
         competitor: competitor("adobe-analytics"),
         datePublished: "2026-04-15",
@@ -51,9 +51,8 @@ export default function Page() {
           "Annual licence cost and implementation fees",
           "Time to first decision-ready report",
           "Required specialist headcount",
-          "EU consent-rejection traffic loss",
           "Cookie-based AppMeasurement architecture",
-          "What an AI agent can read (full dataset vs post-consent subset)",
+          "What an AI agent can read (API and MCP)",
           "BigQuery export inclusion",
         ],
       })} />
@@ -66,7 +65,7 @@ export default function Page() {
         pages={[
         { href: "/vs-ga4", title: "vs Google Analytics 4", desc: "The free default — and its EU blind spot." },
         { href: "/vs/ga360", title: "vs Google Analytics 360", desc: "Enterprise data without the six-figure invoice." },
-        { href: "/vs/piwik-pro", title: "vs Piwik PRO", desc: "EU hosting, no consent-driven loss." },
+        { href: "/vs/piwik-pro", title: "vs Piwik PRO", desc: "EU hosting, cookieless measurement." },
         { href: "/alternatives/adobe-analytics", title: "Adobe Analytics alternatives", desc: "The wider field, before you renew." }
       ]}
       />
@@ -75,10 +74,10 @@ export default function Page() {
         <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
           <QuickAnswer>
             <p>
-              Sealmetrics vs Adobe Analytics: Adobe Analytics is an enterprise analytics suite on unpublished annual contracts that run from roughly $50,000/year for Select to $200,000+ for Ultimate, with a heavy implementation, US/hybrid hosting and a cookie consent banner across the EU. Sealmetrics is an EU-hosted cookieless analytics platform that measures inbound traffic without consent dependency and attributes each conversion last-click on observed events — from &euro;499/month billed annually, no annual commit.
+              Sealmetrics vs Adobe Analytics: Adobe Analytics is an enterprise analytics suite on unpublished annual contracts that run from roughly $50,000/year for Select to $200,000+ for Ultimate, with a heavy implementation, US/hybrid hosting and a cookie consent banner across the EU. Sealmetrics is an EU-hosted cookieless analytics platform that measures inbound traffic without cookies and attributes each conversion last-click on observed events — from &euro;499/month billed annually, no annual commit.
             </p>
             <p>
-              For EU eCommerce the difference is completeness and compliance. Adobe still does not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies — and carries Schrems II overhead through US data flows, on top of months of implementation. Sealmetrics installs with one pixel, runs side by side from day one, and its Dublin-only infrastructure with no non-EU sub-processors on visitor data removes the transfer review. Teams keep Adobe for deep custom analysis where they need it and use Sealmetrics as the complete, board-ready revenue number.
+              For EU eCommerce the difference is the consent gap and data residency. Adobe still does not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies — and carries Schrems II overhead through US data flows, on top of months of implementation. Sealmetrics installs with one pixel, runs side by side from day one, and its EU-only infrastructure with no non-EU sub-processors on visitor data means visitor data is hosted and processed in the EU. Teams keep Adobe for deep custom analysis where they need it and use Sealmetrics as the board-ready revenue number.
             </p>
           </QuickAnswer>
         </div>

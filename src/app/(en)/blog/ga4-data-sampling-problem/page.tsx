@@ -71,7 +71,7 @@ export default function GA4DataSamplingPage() {
             <li>GA4 applies data sampling in Exploration reports when data exceeds internal thresholds — the free version has lower thresholds than GA360.</li>
             <li>Sampled data can reverse campaign performance rankings: Campaign A with 342 real conversions could be estimated at 310 while Campaign B with 298 shows as 320.</li>
             <li>Before sampling even begins, GA4 has already lost part of your EU traffic to consent rejection, ad blockers, and browser restrictions — how much depends on the store; at Incapto, measured on Shopify over 48 days, it was 29% of visits. You are making decisions based on an estimate of a fraction.</li>
-            <li>Cookieless analytics counts sessions without consent loss or sampling — when you see 72,847 visitors, that is 72,847 actual sessions, not a projection.</li>
+            <li>Cookieless analytics counts sessions without cookies or sampling — when you see 72,847 visitors, that is 72,847 counted sessions, not a projection.</li>
           </ul>
         </div>
 
@@ -121,7 +121,7 @@ export default function GA4DataSamplingPage() {
             campaign performance by segment, conversion path analysis, revenue
             attribution by creative — even small margins of error compound into
             unreliable conclusions. The case for{" "}
-            <Link href="/complete-data" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">complete data</Link>{" "}
+            <Link href="/complete-data" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">measured data</Link>{" "}
             — measurement, not estimation — sits on the pillar.
           </p>
 
@@ -181,16 +181,15 @@ export default function GA4DataSamplingPage() {
             </Link>{" "}
             platforms like Sealmetrics take a fundamentally different approach.
             By collecting data through first-party cookieless methods, sessions
-            are counted whether or not the consent banner is accepted, without the
-            third-party signatures that ad blockers and browser restrictions target. And because the data volume is
+            are counted without cookies and without storing anything on the
+            device, and without the third-party signatures that ad blockers and browser restrictions target. And because the data volume is
             managed at the infrastructure level, there is no need for statistical
             sampling.
           </p>
 
           <p>
             When you see 72,847 visitors in Sealmetrics, that number represents
-            72,847 actual sessions. Not a sample. Not an estimate. Not a
-            projection from the subset that happened to accept cookies.
+            72,847 counted sessions. Not a sample. Not an estimate.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -205,7 +204,7 @@ export default function GA4DataSamplingPage() {
           </p>
 
           <p>
-            The most reliable way to understand the gap is to run a complete
+            The most reliable way to understand the gap is to run a cookieless
             analytics tool alongside GA4 and compare the numbers. You can{" "}
             <Link
               href="/data-loss-calculator"
@@ -238,13 +237,13 @@ export default function GA4DataSamplingPage() {
               href="/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              How Consent Banners Destroy Your Analytics Data
+              How Consent Banners Reduce What Your Analytics Measures
             </Link>
             <Link
               href="/blog/multi-touch-attribution-complete-data"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              Why Multi-Touch Attribution Fails Without Complete Data
+              Why Multi-Touch Attribution Fails When Data Is Missing
             </Link>
           </div>
         </div>

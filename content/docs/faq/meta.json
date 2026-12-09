@@ -1,7 +1,7 @@
 {
   "pages": [
     "glossary",
-    "consentless-analytics",
+    "cookieless-analytics",
     "ga4-vs-sealmetrics",
     "attribution",
     "implementation",

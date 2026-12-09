@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Análisis de brechas regulatorias para la analítica web — RGPD, ePrivacy, AEPD",
     description:
-      "Mapea tu stack de analítica contra cada requisito que debe cumplir, encuentra las brechas y ve cómo una arquitectura cookieless las cierra.",
+      "Mapea tu stack de analítica contra cada requisito que debe cumplir, encuentra las brechas y ve cómo las aborda una arquitectura cookieless.",
     type: "website",
     images: [ogImage("/es/reg-gap-analysis/")],
     url: "https://sealmetrics.com/es/reg-gap-analysis/",
@@ -54,42 +54,42 @@ const requirements = [
     title: "Consentimiento para el almacenamiento en el dispositivo",
     demand: "Cualquier cookie, entrada de localStorage o fingerprint no esencial necesita consentimiento previo antes de colocarse.",
     gap: "GA4 y Adobe dejan cookies, así que el banner es obligatorio — y en torno a un tercio de los visitantes UE lo rechaza.",
-    close: "Sin cookies, sin localStorage — no se almacena nada en el dispositivo. El identificador de sesión es efímero y rota cada día, y la medición encaja en la exención de medición de audiencia.",
+    close: "Sin cookies, sin localStorage — no se almacena nada en el dispositivo. Sin identificador persistente guardado (se vuelve a cifrar cada día). El tracker sí lee propiedades del navegador, así que si hace falta consentimiento depende de tu autoridad y de lo que midas.",
   },
   {
     reg: "RGPD · Art. 6",
     title: "Base jurídica para el dato personal",
     demand: "Tratar una IP o un identificador online necesita una base jurídica válida — consentimiento o un interés legítimo defendible.",
     gap: "Las herramientas basadas en cookies se apoyan en un consentimiento que a menudo se retira, o en un interés legítimo cada vez más cuestionado.",
-    close: "Interés legítimo (art. 6(1)(f)) para un identificador de sesión seudonimizado que rota cada día; no se guarda ningún dato que identifique a nadie.",
+    close: "Interés legítimo (art. 6(1)(f)) para un identificador de sesión que se vuelve a cifrar cada día en nuestros servidores; es un dato seudonimizado, no anónimo.",
   },
   {
     reg: "RGPD · Art. 5(1)(c)",
     title: "Minimización de datos",
     demand: "Recoger solo el dato necesario para la finalidad — ni uno más.",
     gap: "Los client IDs, los grafos de dispositivo y los perfiles de comportamiento recogen mucho más de lo que la medición requiere.",
-    close: "Solo eventos agregados — lo mínimo para contar qué pasó, nada que identifique a una persona.",
+    close: "Solo eventos agregados — lo mínimo para contar qué pasó, sin identificador persistente.",
   },
   {
     reg: "RGPD · Capítulo V",
     title: "Transferencias internacionales (Schrems II)",
     demand: "El dato personal no puede transferirse a un tercer país sin protección adecuada.",
     gap: "GA4 y Adobe son encargados de EE. UU.; autoridades UE declararon ilícitos despliegues concretos por las transferencias a EE. UU.",
-    close: "Alojado de extremo a extremo en Dublín (Irlanda). Sin transferencia a EE. UU. ni mecanismos de transferencia cuestionados.",
+    close: "Datos de visitantes alojados y procesados en la UE. Sin transferencia de datos de visitantes a EE. UU.",
   },
   {
     reg: "RGPD · Art. 15 y 17",
     title: "Derechos del interesado (acceso, supresión)",
     demand: "Las personas pueden solicitar acceso a su dato personal y su supresión.",
     gap: "El dato analítico por usuario crea una obligación permanente de localizarlo, comunicarlo y borrarlo a petición.",
-    close: "No se guarda ningún dato que identifique a nadie y, cuando rota el identificador diario, ni nosotros podemos reconstruirlo, así que no hay nada que asociar a una solicitud.",
+    close: "No se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que, pasado ese día, no hay nada que asociar a una solicitud.",
   },
   {
     reg: "AEPD · guía de cookies",
     title: "UX de consentimiento válido (España)",
     demand: "Rechazar debe ser tan fácil como aceptar, sin muros de cookies y con opciones granulares y desagregadas.",
     gap: "Los banners con dark patterns que empujan a aceptar son una fuente frecuente de reclamaciones y sanciones de la AEPD.",
-    close: "Sin cookies en el alcance de la medición, no hay banner que diseñar ni dark pattern que defender.",
+    close: "Sealmetrics no instala cookies, así que no añade ninguna categoría a tu banner. Si necesitas banner o no depende de tus otras herramientas y de tu autoridad.",
   },
   {
     reg: "RGPD · Art. 28",
@@ -103,17 +103,17 @@ const requirements = [
     title: "Exención de consentimiento para analítica",
     demand: "La analítica solo puede funcionar sin consentimiento en Reino Unido si cumple los criterios de la exención DUAA 2025 / PECR.",
     gap: "La analítica basada en cookies, entre sitios o con dato personal no cumple los criterios de la exención.",
-    close: "Cookieless, first-party, nada que identifique a nadie — el perfil para el que se escribió la exención. Ver nuestro autoinforme PECR.",
+    close: "Cookieless, first-party, agregado y sin identificador persistente. Nuestro autoinforme PECR explica cómo se lee frente a los criterios (no es una certificación).",
   },
 ];
 
 const scoreQuestions = [
   "¿Tu analítica deja alguna cookie o almacena algo en el dispositivo del visitante?",
-  "¿Muestras un banner de consentimiento para poder medir el tráfico?",
+  "¿Tu analítica reutiliza identificadores entre sitios o para publicidad?",
   "¿Tu herramienta trata direcciones IP o identificadores persistentes?",
   "¿Tu dato analítico se trata en EE. UU., o por una empresa con sede en EE. UU.?",
   "¿Sería difícil atender una solicitud de supresión del dato analítico?",
-  "¿Pierdes visitantes UE de tus informes cuando rechazan el banner?",
+  "¿Le costaría a tu DPO nombrar a todos los encargados que tocan tus datos de analítica?",
 ];
 
 const faqs = [
@@ -123,19 +123,19 @@ const faqs = [
   },
   {
     q: "¿Qué regulaciones debe cubrir una auditoría de cumplimiento de analítica?",
-    a: "Como mínimo: la Directiva ePrivacy (artículo 5(3), el disparador de consentimiento para el almacenamiento en el dispositivo); el RGPD (base jurídica, minimización de datos, transferencias internacionales y derechos del interesado); la guía de la autoridad de control donde operes —para España, la guía de cookies de la AEPD—; y, para tráfico del Reino Unido, PECR modificada por la Data (Use and Access) Act 2025. La analítica basada en cookies suele tener que superar todas; la analítica cookieless y first-party que no guarda datos que identifiquen a nadie supera la mayoría por arquitectura.",
+    a: "Como mínimo: la Directiva ePrivacy (artículo 5(3), el disparador de consentimiento para el almacenamiento en el dispositivo); el RGPD (base jurídica, minimización de datos, transferencias internacionales y derechos del interesado); la guía de la autoridad de control donde operes —para España, la guía de cookies de la AEPD—; y, para tráfico del Reino Unido, PECR modificada por la Data (Use and Access) Act 2025. La analítica basada en cookies suele tener que superar todas; la analítica cookieless y first-party sin identificador persistente tiene menos que superar, aunque si necesita consentimiento sigue dependiendo de la autoridad y de lo que mida.",
   },
   {
     q: "¿GA4 pasa un análisis de brechas RGPD y ePrivacy?",
     a: "No sin un banner de consentimiento. GA4 deja cookies (activando el artículo 5(3) de ePrivacy) y trata dato personal como la localización por IP y un client ID (activando el RGPD), y Google es una empresa de EE. UU., lo que planteó preguntas de transferencia Schrems II que llevaron a varias autoridades UE a declarar ilícitos despliegues concretos de GA en 2022. Google añadió después opciones de dato en la UE y Consent Mode, pero la arquitectura sigue siendo basada en cookies y dependiente del consentimiento — así que en un análisis de brechas UE muestra brechas abiertas en almacenamiento en el dispositivo, base jurídica y transferencias.",
   },
   {
-    q: "¿Cómo cierra Sealmetrics las brechas de cumplimiento habituales de la analítica?",
-    a: "Por arquitectura y no por configuración. Sealmetrics es cookieless y no almacena nada en el dispositivo (cierra la brecha ePrivacy), no guarda ningún dato que identifique a nadie e informa solo con eventos agregados (cierra las brechas de base jurídica, minimización y derechos del interesado), y está alojado de extremo a extremo en Dublín (Irlanda) (cierra la brecha de transferencia internacional). Se incluye un DPA, y la atribución es a último clic sobre tráfico sin huecos de consentimiento. Nota: Sealmetrics no reclama certificación ISO 27001 ni SOC 2 — el caso de cumplimiento se apoya en cómo está construido: diseñado para el RGPD (autoevaluación), ePrivacy, datos de analítica alojados solo en la UE.",
+    q: "¿Cómo aborda Sealmetrics las brechas de cumplimiento habituales de la analítica?",
+    a: "Por cómo está construido. Sealmetrics es cookieless y no almacena nada en el dispositivo, no guarda ningún identificador persistente (el hash del dispositivo se vuelve a cifrar cada día en nuestros servidores con una clave que después se destruye; es un dato seudonimizado, no anónimo), informa solo con eventos agregados y aloja y procesa los datos de visitantes en la UE. Se incluye un DPA, y la atribución es a último clic. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics. Sealmetrics no reclama certificación ISO 27001 ni SOC 2, y su posición sobre el RGPD es una autoevaluación, no una certificación.",
   },
   {
     q: "¿Puede la analítica funcionar sin banner tras un análisis de brechas?",
-    a: "Sí, cuando el análisis confirma dos cosas: que no se almacena nada en el dispositivo del visitante y que lo que se lee solo sirve para las estadísticas de audiencia de la propia web, sin identificador persistente (encajando en la exención de medición de audiencia del artículo 5(3) de ePrivacy), y que no se guarda nada que identifique a nadie, con cualquier identificador seudonimizado cubierto por una base jurídica como el interés legítimo. Los reguladores han convergido en esta lectura — la CNIL francesa mantiene una exención de analítica, y la DUAA 2025 del Reino Unido introdujo otra bajo PECR. Una herramienta que cumple ambas condiciones puede medir de forma lícita sin banner y, como consecuencia, sin la pérdida de dato UE que un banner provoca.",
+    a: "A veces, y depende de la autoridad. Varios reguladores eximen la medición de audiencia con condiciones: no guardar nada en el dispositivo del visitante, usar lo que se lee solo para las estadísticas de audiencia de la propia web, sin identificador persistente, con resultados agregados y con una base jurídica como el interés legítimo para cualquier identificador seudonimizado. La CNIL francesa mantiene esa exención y la DUAA 2025 del Reino Unido introdujo otra bajo PECR, mientras que la DSK alemana no la extiende a la medición de audiencia. Un análisis de brechas muestra si una herramienta cumple esas condiciones; si tu despliegue puede prescindir del banner lo concluye tu DPO.",
   },
 ];
 
@@ -164,7 +164,7 @@ export default function RegGapAnalysisEsPage() {
               «Conforme con el RGPD» es una afirmación, no una auditoría. Un análisis de brechas mapea tu
               stack de analítica contra cada requisito que realmente debe cumplir —ePrivacy, RGPD, la AEPD
               española, PECR del Reino Unido— y muestra exactamente dónde se queda corto. Abajo está el
-              marco, requisito a requisito, y cómo una arquitectura cookieless cierra cada brecha.
+              marco, requisito a requisito, y cómo aborda cada brecha una arquitectura cookieless.
             </p>
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
@@ -195,12 +195,12 @@ export default function RegGapAnalysisEsPage() {
             <strong>RGPD</strong>, <strong>AEPD</strong> y <strong>PECR</strong> para encontrar dónde se
             queda corta. Las herramientas basadas en cookies abren brechas en almacenamiento en el
             dispositivo, base jurídica, transferencias y derechos del interesado. Una arquitectura{" "}
-            <strong>cookieless, sin nada que identifique a nadie y alojada en la UE</strong> las cierra por diseño.
+            <strong>cookieless, sin identificador persistente y con los datos de visitantes alojados en la UE</strong> las reduce, y tu DPO valora lo que queda.
           </>
         }
         bullets={[
           <>Las brechas recurrentes: cookies (ePrivacy), dato personal (RGPD), transferencias a EE. UU. (Schrems II), UX de banner (AEPD).</>,
-          <>Cookieless + nada que identifique a nadie + alojamiento UE en Dublín supera la mayoría de requisitos de forma estructural.</>,
+          <>Cookieless + sin identificador persistente + datos de visitantes alojados en la UE reduce la mayoría; si aún hace falta consentimiento depende de tu autoridad.</>,
           <>Lee el razonamiento legal en nuestro <Link href="/es/blog/gdpr-eprivacy-analytics-legal-assessment" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">análisis legal de RGPD y ePrivacy</Link>.</>,
         ]}
       />
@@ -223,9 +223,9 @@ export default function RegGapAnalysisEsPage() {
             </h2>
             <p className="mt-6 text-[17px] leading-[1.6] text-muted-light">
               Para cada requisito: qué exige la ley, dónde abre una brecha un stack típico de GA4 o Adobe, y
-              el cambio de arquitectura que la cierra. Es la capa de cumplimiento detrás de la{" "}
+              cómo la aborda Sealmetrics. Es la capa de cumplimiento detrás del{" "}
               <Link href="/es/glossary/gdpr-analytics-compliance" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
-                analítica conforme con el RGPD
+                cumplimiento del RGPD en analítica
               </Link>
               .
             </p>
@@ -247,7 +247,7 @@ export default function RegGapAnalysisEsPage() {
                   </div>
                   <div className="flex gap-3 text-[14px] leading-[1.5]">
                     <span className="font-mono text-[10px] uppercase tracking-[0.1em] font-semibold text-brand pt-0.5 w-[62px] shrink-0">
-                      Cerrada
+                      Sealmetrics
                     </span>
                     <span className="text-ink font-medium">{r.close}</span>
                   </div>
@@ -279,8 +279,8 @@ export default function RegGapAnalysisEsPage() {
                 <br />
                 <strong className="text-ink">1–2 brechas</strong> — riesgo de configuración; conviene una
                 revisión formal. <br />
-                <strong className="text-ink">3+ brechas</strong> — dependes del consentimiento y pierdes
-                dato UE por él. Una arquitectura cookieless cierra el conjunto de golpe.
+                <strong className="text-ink">3+ brechas</strong> — tu analítica depende de cookies y de
+                encargados que no controlas del todo. Revísala con tu DPO antes de la próxima auditoría.
               </p>
             </div>
             <div className="mt-8">
@@ -322,9 +322,9 @@ export default function RegGapAnalysisEsPage() {
               <Link href="/es/security" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 seguridad y cumplimiento
               </Link>{" "}
-              (alojamiento UE en Dublín, Schrems II, el paquete TPSR), el razonamiento en el{" "}
+              (alojamiento en la UE, Schrems II, el Security Overview publicado), el razonamiento en el{" "}
               <Link href="/es/blog/gdpr-analytics-without-consent" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
-                análisis de analítica sin banners
+                análisis de cuándo hace falta banner
               </Link>
               , y la comparativa frente a{" "}
               <Link href="/es/vs/matomo" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
@@ -334,7 +334,7 @@ export default function RegGapAnalysisEsPage() {
               <Link href="/es/alternatives/google-analytics" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
                 alternativas a Google Analytics
               </Link>{" "}
-              — donde las brechas se cierran por diseño y no por configuración.
+              — con lo que cada una deja abierto.
             </p>
           </div>
         </div>
@@ -348,7 +348,7 @@ export default function RegGapAnalysisEsPage() {
             Las <em>preguntas</em> que plantea una revisión de cumplimiento.
           </>
         }
-        ledeEs="Respuestas honestas sobre el análisis de brechas de analítica, qué regulaciones cubrir y qué hace falta para medir de forma lícita sin banner de consentimiento."
+        ledeEs="Respuestas honestas sobre el análisis de brechas de analítica, qué regulaciones cubrir y cuándo puede funcionar la analítica sin banner de consentimiento."
       />
 
       <FinalCtaSharedV3
@@ -369,8 +369,8 @@ export default function RegGapAnalysisEsPage() {
             </em>
           </>
         }
-        ledeEn="Run Sealmetrics alongside your current analytics for 30 days. See the gaps close and the EU data you were losing come back."
-        ledeEs="Corre Sealmetrics junto a tu analítica actual durante 30 días. Verás cerrarse las brechas y volver el dato UE que perdías. Si la brecha no es real, no nos debes nada."
+        ledeEn="Run Sealmetrics alongside your current analytics for 30 days. Compare the two side by side and see what each one records."
+        ledeEs="Corre Sealmetrics junto a tu analítica actual durante 30 días. Compáralas en paralelo y mira qué registra cada una. Si la brecha no es real, no nos debes nada."
         primaryTextEn="Get a free audit →"
         primaryTextEs="Consigue una auditoría gratis →"
       />

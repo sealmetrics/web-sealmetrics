@@ -84,11 +84,11 @@ export default function BounceRatePage() {
             Consider: tech-savvy visitors who use ad blockers also tend to navigate more efficiently, browse fewer pages, and convert at different rates. When these visitors are invisible to your analytics, your bounce rate reflects only the behavior of the less technically sophisticated segment of your audience. Decisions made on this distorted metric &mdash; redesigning landing pages, reallocating ad spend, changing content strategy &mdash; may be solving a problem that does not exist for your actual audience.
           </p>
           <p>
-            Complete data collection, through <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>, ensures bounce rate is calculated on sessions without consent gaps &mdash; not an unrepresentative fraction.
+            Measurement through <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>, calculates bounce rate on sessions measured without cookies &mdash; no dependency on a cookie that part of your visitors refuse.
           </p>
         </div>
 
-        <CommercialModule hook="A bounce rate computed on the fraction of traffic that consents skews hard. See yours measured without the consent gap." />
+        <CommercialModule hook="A bounce rate computed on the fraction of traffic that accepts cookies skews hard. See yours measured cookieless." />
 
         <RelatedGlossaryTerms slug="bounce-rate" />
 

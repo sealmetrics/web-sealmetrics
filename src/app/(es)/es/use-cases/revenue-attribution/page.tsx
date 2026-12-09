@@ -14,9 +14,9 @@ const PUBLISHED_ES = "2026-09-14";
 const URL = "/es/use-cases/revenue-attribution";
 const TITLE = "Atribución de ingresos sin cookies: qué campañas venden";
 const DESCRIPTION =
-  "Qué canal, campaña y creatividad vendieron, incluidos quienes rechazan las cookies. Cómo funciona, cómo configurarlo, sus límites y casos medidos.";
+  "Qué canal, campaña y creatividad vendieron, con atribución last-click sin cookies. Cómo funciona, cómo configurarlo, sus límites y casos medidos.";
 const SOCIAL =
-  "Las plataformas evalúan sus propios anuncios y GA4 pierde a quien rechaza las cookies. Atribuye ingresos a campaña y creatividad sin pérdida por consentimiento.";
+  "Las plataformas evalúan sus propios anuncios. Atribuye ingresos a canal, campaña y creatividad con una medición agregada y sin cookies.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.
@@ -51,7 +51,7 @@ export default function RevenueAttributionPageEs() {
       <JsonLd data={speakableWebPageSchema({ url: URL, name: TITLE })} />
       <JsonLd
         data={articleSchema({
-          headline: "Tus campañas se juzgan con quien aceptó las cookies: atribución de ingresos sin cookies",
+          headline: "Qué campañas venden: atribución de ingresos sin cookies",
           description: DESCRIPTION,
           datePublished: PUBLISHED_ES,
           dateModified: REVENUE_ATTRIBUTION_MODIFIED,

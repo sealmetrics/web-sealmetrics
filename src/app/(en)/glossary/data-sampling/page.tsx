@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Data Sampling in Analytics: What It Is & Why It Skews Data",
   description:
-    "See how data sampling in cookie-based analytics tools affects reporting — and how full-resolution tracking records every session, no estimates.",
+    "See how data sampling in cookie-based analytics tools affects reporting — and how unsampled tracking counts each session it receives, no estimates.",
   openGraph: {
     title: "What Is Data Sampling in Analytics?",
     description: "Data sampling analyzes a subset of data and extrapolates. Learn how it affects reporting in cookie-based analytics tools.",
@@ -73,11 +73,11 @@ export default function DataSamplingPage() {
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">The alternative: full-resolution analytics</h2>
           <p>
-            <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics</Link> platforms like Sealmetrics record every session individually with no sampling applied. When you see 72,847 visitors, that number represents 72,847 actual sessions — not a statistical estimate.
+            <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics</Link> platforms like Sealmetrics count each session they receive, with no sampling applied. When you see 72,847 visitors, that number represents 72,847 actual sessions — not a statistical estimate.
           </p>
         </div>
 
-        <CommercialModule hook="Sealmetrics never samples — every report is computed on every session, not a statistical estimate. See your own reports at full resolution." />
+        <CommercialModule hook="Sealmetrics never samples — every report is computed on all the sessions it receives, not a statistical estimate. See your own reports at full resolution." />
 
         <RelatedGlossaryTerms slug="data-sampling" />
 

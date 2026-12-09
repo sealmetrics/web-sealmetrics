@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/open-weights-exit-strategy/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/open-weights-exit-strategy.png"],
+    images: ["https://sealmetrics.com/og/es/blog/open-weights-exit-strategy.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Pesos abiertos como estrategia de salida",
     description: "Modelos de pesos abiertos frente a LLM propietarios en la empresa: fijar versiones, evitar la dependencia del proveedor (lock-in) y poder cambiar de host sin cambiar el producto.",
-    images: ["https://sealmetrics.com/og/blog/open-weights-exit-strategy.png"],
+    images: ["https://sealmetrics.com/og/es/blog/open-weights-exit-strategy.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

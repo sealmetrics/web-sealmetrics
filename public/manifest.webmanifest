@@ -1,7 +1,7 @@
 {
   "name": "Sealmetrics — Complete Analytics for eCommerce",
   "short_name": "Sealmetrics",
-  "description": "Cookieless web analytics for European eCommerce. 100% traffic capture, GDPR-compliant by architecture, EU-hosted in Dublin.",
+  "description": "Cookieless web analytics for European eCommerce. Revenue by channel and campaign, hosted and processed in the EU.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

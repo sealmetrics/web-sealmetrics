@@ -81,7 +81,7 @@ function Hero() {
         <DualCTA locale="es" className="justify-center mt-8" />
 
         <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 mt-6 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
-          {["Arquitectura orientada a privacidad", "Sin identificadores persistentes", "Proceso UE", "Alojado en UE · Dublín"].map((b) => (
+          {["Arquitectura orientada a privacidad", "Sin identificadores persistentes", "Proceso UE", "Alojado en UE"].map((b) => (
             <span key={b} className="inline-flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
               {b}
@@ -303,7 +303,7 @@ function ChannelDistortion() {
           <article className="bg-paper-white border border-acid-ink/30 rounded-card p-7">
             <div className="flex items-center gap-3 mb-6">
               <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
-                Dato observado — sin gate de consentimiento
+                Dato observado — sin cookies
               </span>
               <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1 bg-acid-dim text-brand">
                 Agregado
@@ -437,17 +437,6 @@ function CfoObjection() {
 /* ============================================
    CINCO RESULTADOS · bento con mini-visuales
    ============================================ */
-function MiniBar({ label, pct, color, textColor }: { label: string; pct: number; color: string; textColor: string }) {
-  return (
-    <div className="grid grid-cols-[92px_1fr_44px] items-center gap-3">
-      <span className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-muted-light">{label}</span>
-      <div className="h-6 rounded-[3px] bg-line-light overflow-hidden">
-        <div className="h-full rounded-[3px]" style={{ width: `${pct}%`, backgroundColor: color }} />
-      </div>
-      <span className={`font-mono text-[12px] font-semibold tabular-nums text-right ${textColor}`}>{pct}%</span>
-    </div>
-  );
-}
 
 function FiveOutcomes() {
   return (
@@ -461,26 +450,22 @@ function FiveOutcomes() {
         </div>
 
         <div className="grid md:grid-cols-6 gap-4">
-          {/* 01 · Mide sin gate de consentimiento */}
+          {/* 01 · Mide sin cookies */}
           <article className="md:col-span-3 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
               <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">01</span>
               <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
-                Mide sin gate de consentimiento
+                Mide sin cookies
               </h3>
             </div>
-            <div className="grid gap-2.5">
-              <MiniBar label="GA4 · UE" pct={55} color="var(--color-dim-light)" textColor="text-muted-light" />
-              <MiniBar label="Sealmetrics" pct={100} color="var(--color-brand)" textColor="text-brand" />
-            </div>
             <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
-              La capa analítica no usa identificadores del navegador ni gate de
-              consentimiento. La cobertura depende de implementación, red y bloqueadores.{" "}
+              Sin cookies, sin guardar nada en el dispositivo y sin identificador
+              persistente del navegador en la capa analítica. La cobertura depende de
+              que la implementación sea correcta, de la red y de los bloqueadores.{" "}
               <Link href="/es/complete-data" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
-                Datos completos
+                Datos observados
               </Link>
-              , observados — no modelados. Las barras ilustran el gate de consentimiento,
-              no una tasa de captura garantizada.
+              , no modelados.
             </p>
           </article>
 
@@ -497,20 +482,16 @@ function FiveOutcomes() {
                 <span className="text-muted-light uppercase tracking-[0.05em] text-[10.5px]">Tráfico sin atribuir</span>
                 <span className="tabular-nums font-semibold">
                   <span className="text-negative-light">40%</span>
-                  <span className="text-muted-light font-normal"> → </span>
-                  <span className="text-brand">0%</span>
                 </span>
               </div>
               <div className="flex items-center justify-between bg-paper border border-line-light rounded-chip px-4 py-2.5">
                 <span className="text-muted-light uppercase tracking-[0.05em] text-[10.5px]">Atribuido last-click</span>
                 <span className="tabular-nums font-semibold">
                   <span className="text-negative-light">60%</span>
-                  <span className="text-muted-light font-normal"> → </span>
-                  <span className="text-brand">100%</span>
                 </span>
               </div>
               <div className="font-mono text-[10px] uppercase tracking-[0.08em] text-muted-light mt-0.5">
-                Auditoría Palladium Hotel Group · abril 2026
+                Stack anterior · auditoría Palladium Hotel Group · abril 2026
               </div>
             </div>
             <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
@@ -684,7 +665,7 @@ function CmoOutcomes() {
    ============================================ */
 function Mechanism() {
   const steps = [
-    { n: "01", t: "Sin cookies", d: "No guardamos nada en el dispositivo; identificador efímero que rota cada día. Eventos agregados — hits, no personas." },
+    { n: "01", t: "Sin cookies", d: "No guardamos nada en el dispositivo; sin identificador persistente guardado (se vuelve a cifrar cada día). Eventos agregados — hits, no personas." },
     { n: "02", t: "Eventos agregados", d: "El producto se diseña alrededor de hits y propiedades comerciales, no de perfiles personales." },
     { n: "03", t: "Sin identificador persistente", d: "La cobertura depende de implementación y entrega; la privacidad no depende de un perfil de visitante." },
   ];
@@ -718,7 +699,7 @@ function Mechanism() {
 
         <div className="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-line-light">
           <div className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
-            {["Diseñada para el RGPD", "ePrivacy", "Analítica solo en la UE", "Alojado en UE · Dublín", "DPA incluido", "Paquete TPSR"].map((b) => (
+            {["Diseñada para el RGPD", "ePrivacy", "Analítica solo en la UE", "Alojado en UE", "DPA incluido", "Security Overview publicado"].map((b) => (
               <span key={b} className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
                 {b}
@@ -812,12 +793,12 @@ function ProofSlab() {
    ============================================ */
 function ComparisonAnchor() {
   const rows: { label: string; ga4: string; ga360: string; adobe: string; seal: string }[] = [
-    { label: "Recogida de tráfico UE", ga4: "Con gate", ga360: "Con gate", adobe: "Con gate de consentimiento", seal: "Sin identificador ni gate en la capa analítica" },
+    { label: "Recogida de tráfico UE", ga4: "Con gate", ga360: "Con gate", adobe: "Con gate de consentimiento", seal: "Sin cookies ni identificador persistente guardado" },
     { label: "Atribución", ga4: "Modelada", ga360: "Modelada + muestreada", adobe: "Solo datos consentidos", seal: "Last-click sobre eventos agregados observados" },
-    { label: "Transferencias UE–EE. UU.", ga4: "Sí · CCT + DPF (Google, nov 2026)", ga360: "Sí · CCT + DPF (Google, nov 2026)", adobe: "Puede transferir a EE. UU. · CCT + DPF (Adobe, nov 2026)", seal: "Los datos de analítica permanecen en Dublín" },
+    { label: "Transferencias UE–EE. UU.", ga4: "Sí · CCT + DPF (Google, nov 2026)", ga360: "Sí · CCT + DPF (Google, nov 2026)", adobe: "Puede transferir a EE. UU. · CCT + DPF (Adobe, nov 2026)", seal: "Los datos de analítica permanecen en la UE" },
     { label: "Tus datos e IA", ga4: "Ecosistema Google", ga360: "Ecosistema Google", adobe: "Ecosistema Adobe", seal: "IA privada o BYOK" },
     { label: "Setup", ga4: "Plan de etiquetado + CMP", ga360: "Meses", adobe: "Meses", seal: "5–30 minutos según plataforma" },
-    { label: "Coste", ga4: "Gratis", ga360: "~50–175K$/año", adobe: "~50–200K$/año", seal: "Desde 499 €/mes" },
+    { label: "Coste", ga4: "Gratis", ga360: "~50–175K$/año", adobe: "~50–200K$/año", seal: "Desde 499 €/mes en anual" },
   ];
 
   return (
@@ -926,7 +907,7 @@ function PrivateAI() {
                 <div className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-muted-light font-semibold mb-2">
                   Tus datos de analítica
                 </div>
-                <div className="text-[19px] font-semibold text-ink">Dublín, Irlanda</div>
+                <div className="text-[19px] font-semibold text-ink">UE</div>
               </div>
               <div className="text-muted-light text-[22px] text-center rotate-90 sm:rotate-0" aria-hidden>
                 ⇄
@@ -1087,7 +1068,7 @@ export default function WhySealmetricsPageEs() {
               Elige Plausible para un panel sencillo y transparente, código abierto y
               reporting ligero de tráfico y objetivos. Evalúa Sealmetrics para un modelo
               operativo enterprise centrado en decisiones de campaña e ingresos, proceso
-              alojado en Dublín y flujos analíticos supervisados. Ningún producto registra
+              alojado en la UE y flujos analíticos supervisados. Ningún producto registra
               cada interacción ni garantiza todo el tráfico: bloqueadores, errores de
               implementación, recorridos offline y requisitos legales afectan a la medición.
               Compáralos por los eventos observables, los informes que necesita tu equipo,

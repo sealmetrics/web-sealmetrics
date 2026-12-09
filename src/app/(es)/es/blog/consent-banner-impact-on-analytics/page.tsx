@@ -10,25 +10,25 @@ import { CommercialModule } from "@/components/ui/CommercialModule";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "Cómo los banners de consentimiento destruyen tus datos",
+  title: "Cómo los banners de consentimiento reducen lo que mide tu analítica",
   description:
     "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y muchos aceptan tarde. El impacto en atribución y revenue.",
   openGraph: {
-    title: "Cómo los banners de consentimiento destruyen tus datos de analítica",
+    title: "Cómo los banners de consentimiento reducen lo que mide tu analítica",
     description:
       "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies. Esto es lo que le hace a tu analítica.",
     type: "article",
     url: "https://sealmetrics.com/es/blog/consent-banner-impact-on-analytics/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/consent-banner-impact-on-analytics.png"],
+    images: ["https://sealmetrics.com/og/es/blog/consent-banner-impact-on-analytics.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Cómo los banners de consentimiento destruyen tus datos de analítica",
+    title: "Cómo los banners de consentimiento reducen lo que mide tu analítica",
     description: "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies. Esto es lo que le hace a tu analítica.",
-    images: ["https://sealmetrics.com/og/blog/consent-banner-impact-on-analytics.png"],
+    images: ["https://sealmetrics.com/og/es/blog/consent-banner-impact-on-analytics.png"],
   },
   alternates: {
     languages: getAlternates("/blog/consent-banner-impact-on-analytics"),
@@ -42,7 +42,7 @@ export default function ConsentBannerImpactPageEs() {
   return (
     <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Impacto de los banners de consentimiento" }]} locale="es" />
-      <JsonLd data={articleSchema({ headline: "Cómo los banners de consentimiento destruyen tus datos de analítica", description: "Los banners de consentimiento esconden parte de tu tráfico a la analítica — y las cookies aceptadas a menudo llegan tarde para atribuir.", ...dates, url: "/es/blog/consent-banner-impact-on-analytics", category: "Calidad del dato", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
+      <JsonLd data={articleSchema({ headline: "Cómo los banners de consentimiento reducen lo que mide tu analítica", description: "Los banners de consentimiento esconden parte de tu tráfico a la analítica — y las cookies aceptadas a menudo llegan tarde para atribuir.", ...dates, url: "/es/blog/consent-banner-impact-on-analytics", category: "Calidad del dato", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "Impacto de los banners de consentimiento", url: "/es/blog/consent-banner-impact-on-analytics" }])} />
       <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
@@ -52,7 +52,7 @@ export default function ConsentBannerImpactPageEs() {
             Calidad del dato
           </span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-            Cómo los banners de consentimiento destruyen tus datos de analítica
+            Cómo los banners de consentimiento reducen lo que mide tu analítica
           </h1>
           <PostByline
               {...dates}
@@ -209,8 +209,19 @@ export default function ConsentBannerImpactPageEs() {
             >
               analítica cookieless
             </Link>{" "}
-            mide el tráfico sin depender del estado del banner — no
-            porque salte el consentimiento, sino porque no recoge datos que lo requieran.
+            no guarda nada en el dispositivo ni ningún identificador persistente:
+            el hash del dispositivo que calcula el navegador se vuelve a cifrar en
+            nuestros servidores con una clave diaria que después se destruye, así
+            que no se pueden enlazar visitas de días distintos. Los informes son
+            agregados. Si hace falta consentimiento
+            depende de tu autoridad y de lo que midas; lo explicamos país por país en{" "}
+            <Link
+              href="/es/gdpr-analytics"
+              className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+            >
+              analítica y RGPD
+            </Link>
+            .
           </p>
 
           <p>
@@ -234,7 +245,7 @@ export default function ConsentBannerImpactPageEs() {
 
         <CommercialModule
           locale="es"
-          hook="¿Cuánto tráfico te está borrando el banner — el 40%, el 60%? Ve en una demo cómo quedarían tus informes sin perder visitas por el rechazo del consentimiento."
+          hook="¿Cuánto tráfico te está borrando el banner — el 40%, el 60%? Ve en una demo cómo es una medición agregada, sin cookies y sin guardar nada en el dispositivo."
         />
 
         <div className="mt-16 pt-10 border-t border-warm-100">

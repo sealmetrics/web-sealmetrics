@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Data Residency Analytics Europe: How EU Storage Works",
   description:
-    "Data residency analytics for Europe: keep visitor data stored on EU servers (e.g. Dublin), avoiding cross-border transfers and Schrems II risk.",
+    "Data residency analytics for Europe: keep visitor data kept on EU servers, avoiding cross-border transfers and Schrems II risk.",
   openGraph: {
     title: "What Is Analytics Data Residency?",
     description: "Data residency defines where analytics data is stored. EU residency is key for GDPR compliance.",
@@ -88,17 +88,17 @@ export default function AnalyticsDataResidencyPage() {
             The <a href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">EU-US Data Privacy Framework (DPF)</a>, adopted in July 2023, provides a new adequacy basis. However, legal experts widely expect a &ldquo;Schrems III&rdquo; challenge, and the <a href="https://www.edpb.europa.eu/documents/edpb-correspondence/edpb-letter-to-the-european-commission-on-us-supreme-court-judgment_en" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">European Data Protection Board has flagged concerns</a> about the DPF&rsquo;s durability. Organizations prioritizing long-term compliance are choosing EU-resident analytics solutions that are structurally immune to transfer rulings.
           </p>
           <p>
-            <Link href="/glossary/first-party-data-collection" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">First-party data collection</Link> with EU-only infrastructure, combined with <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link> that keeps no data that identifies anyone, provides the strongest compliance posture &mdash; no consent required where the audience-measurement exemption applies, no transfers, no dependency on shifting adequacy decisions.
+            <Link href="/glossary/first-party-data-collection" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">First-party data collection</Link> with EU-only infrastructure, combined with <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link> that stores nothing on the device and keeps no persistent identifier, removes the transfer question &mdash; no transfers, no dependency on shifting adequacy decisions. Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>.
           </p>
         </div>
 
-        <CommercialModule hook="Your analytics data can live in Dublin, under EU jurisdiction, full stop. See what EU-resident measurement looks like on your own traffic." />
+        <CommercialModule hook="Your analytics data can live in the EU, under EU jurisdiction, full stop. See what EU-resident measurement looks like on your own traffic." />
 
         <RelatedGlossaryTerms slug="analytics-data-residency" />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
           <p className="text-[0.85rem] text-text-tertiary">
-            Learn more: <Link href="/blog/gdpr-analytics-without-consent" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">GDPR Analytics Without Consent</Link> &middot; <Link href="/security" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Sealmetrics Security &amp; Compliance</Link>
+            Learn more: <Link href="/blog/gdpr-analytics-without-consent" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">GDPR Analytics and Consent</Link> &middot; <Link href="/security" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Sealmetrics Security &amp; Compliance</Link>
           </p>
         </div>
       </div>

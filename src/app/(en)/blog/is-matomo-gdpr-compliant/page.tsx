@@ -287,25 +287,26 @@ export default function Page() {
               The architectural alternative
             </h2>
             <p>
-              There is a second route to the same place, and it is the one that
-              does not depend on holding a configuration correct over time. If a
-              tool writes nothing to the device, keeps no persistent identifier
-              and uses what it reads only for the site&apos;s own audience
-              statistics, it fits the audience-measurement exemption from
-              Article 5(3) by construction. If it also keeps no data that
-              identifies anyone, the GDPR side shrinks to a pseudonymised identifier
-              that rotates daily. Compliance
-              stops being a setting your team has to maintain and evidence, and
-              becomes a property of how collection works.
+              There is a second route, and it does not depend on holding a
+              configuration correct over time. A tool can write nothing to the
+              device, keep no persistent identifier and use what it reads only
+              for the site&apos;s own audience statistics. Reading device
+              properties can still count as access under Article 5(3), so
+              whether consent is required depends on your authority and on what
+              you measure; see{" "}
+              <Link href="/gdpr-analytics" className={linkCls}>
+                /gdpr-analytics
+              </Link>
+              . On the GDPR side, what remains is a pseudonymised identifier that
+              rotates daily, with a lawful basis.
             </p>
             <p>
-              That is the basis for{" "}
-              <Link href="/consentless-analytics" className={linkCls}>
-                consentless analytics
-              </Link>
-              , and it is why the coverage problem does not reappear: there is no
-              banner to reject and no exempt configuration to trade features
-              against. The limits are real and worth stating plainly — no
+              That is how{" "}
+              <Link href="/cookieless-analytics" className={linkCls}>
+                the audience-measurement exemption
+              </Link>{" "}
+              is approached by architecture rather than by configuration. The
+              limits are real and worth stating plainly — no
               individual-level analysis, no cross-session stitching, no audience
               activation, because those need precisely the identifiers that are
               not being collected. If you want the feature-level differences
@@ -334,9 +335,8 @@ export default function Page() {
               member state, needs a banner in another, and cannot connect a
               visit on Tuesday to the same person&rsquo;s purchase on Thursday is
               answering a narrower question than most eCommerce teams think they
-              are buying. That is not a flaw in Matomo. It is the cost of
-              reaching compliance through configuration instead of through
-              architecture.
+              are buying. That is not a flaw in Matomo. It is what an exempt
+              configuration costs.
             </p>
             <p className="text-[0.95rem] text-text-tertiary pt-4">
               This is an assessment of how the technology interacts with the
@@ -345,7 +345,7 @@ export default function Page() {
             </p>
           </div>
 
-          <CommercialModule hook="If the compliant Matomo configuration is the one that stops recognising returning visitors, the trade is measurement for paperwork. See what consent-independent, banner-free measurement looks like on your own traffic." />
+          <CommercialModule hook="If the compliant Matomo configuration is the one that stops recognising returning visitors, the trade is measurement for paperwork. See what cookieless, aggregate measurement looks like on your own traffic." />
 
           <RelatedReading currentSlug="is-matomo-gdpr-compliant" />
         </div>

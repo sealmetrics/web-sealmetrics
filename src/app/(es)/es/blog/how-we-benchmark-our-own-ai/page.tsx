@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/how-we-benchmark-our-own-ai/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/how-we-benchmark-our-own-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/how-we-benchmark-our-own-ai.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Cómo hacemos el benchmark de nuestra propia IA",
     description: "Endpoint real, verdad de referencia en vivo, evaluadores deterministas, trampas adversarias, intervalos de confianza — y la tanda descartada que publicamos igualmente. Una metodología que otros equipos pueden copiar.",
-    images: ["https://sealmetrics.com/og/blog/how-we-benchmark-our-own-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/how-we-benchmark-our-own-ai.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),
@@ -503,7 +503,7 @@ export default function HowWeBenchmarkOurOwnAiPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Montando la evaluación de tu propio asistente de IA? Ve primero en una demo cómo responde LENS sobre tu tráfico real — gpt-oss-120b en Scaleway París, con el dato en Dublín."
+            hook="¿Montando la evaluación de tu propio asistente de IA? Ve primero en una demo cómo responde LENS sobre tu tráfico real — gpt-oss-120b en Scaleway París, con el dato en la UE."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
