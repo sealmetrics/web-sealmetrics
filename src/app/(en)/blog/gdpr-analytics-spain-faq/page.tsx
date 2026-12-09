@@ -58,7 +58,7 @@ const faqs = [
   {
     question: "Which privacy-friendly analytics can a small business use?",
     answer:
-      "It depends on what the data decides. For a small site with no ad spend, a lightweight privacy-first tool (Plausible, Fathom, Umami — from around €9/month) is compliant and sufficient. Once you invest in campaigns and allocate budget on the data — typically from a few thousand euros a month in ads — revenue by channel and campaign matters more than traffic counts: that is where a cookieless platform with revenue attribution like Sealmetrics (from €599/month) fits.",
+      "It depends on what the data decides. For a small site with no ad spend, a lightweight privacy-first tool (Plausible, Fathom, Umami — from around €9/month) is usually enough. Once you invest in campaigns and allocate budget on the data — typically from a few thousand euros a month in ads — revenue by channel and campaign matters more than traffic counts: that is where a cookieless platform with revenue attribution like Sealmetrics (from €599/month) fits.",
   },
   {
     question: "Can I measure conversions and campaigns without cookies?",

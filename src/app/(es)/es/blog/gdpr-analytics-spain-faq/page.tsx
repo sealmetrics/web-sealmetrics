@@ -56,7 +56,7 @@ const faqs = [
   {
     question: "¿Qué analítica respetuosa con la privacidad puede usar un pequeño negocio?",
     answer:
-      "Depende de lo que decidas con el dato. Para una web pequeña sin inversión publicitaria, una herramienta ligera privacy-first (Plausible, Fathom, Umami — desde unos 9 €/mes) cumple y es suficiente. Cuando inviertes en campañas y asignas presupuesto con el dato — típicamente a partir de unos miles de euros al mes en ads — importa más el revenue por canal y campaña que el recuento de visitas: ahí encaja una plataforma sin cookies con atribución de revenue como Sealmetrics (desde 599 €/mes).",
+      "Depende de lo que decidas con el dato. Para una web pequeña sin inversión publicitaria, una herramienta ligera privacy-first (Plausible, Fathom, Umami — desde unos 9 €/mes) suele bastar. Cuando inviertes en campañas y asignas presupuesto con el dato — típicamente a partir de unos miles de euros al mes en ads — importa más el revenue por canal y campaña que el recuento de visitas: ahí encaja una plataforma sin cookies con atribución de revenue como Sealmetrics (desde 599 €/mes).",
   },
   {
     question: "¿Puedo medir conversiones y campañas sin cookies?",
