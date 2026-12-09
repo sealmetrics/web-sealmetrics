@@ -373,7 +373,7 @@ export default function ThreeQuestionsToAskSealAiPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Quieres pasar de las preguntas de ejemplo a las tuyas? Reserva una demo y lanza tus tres preguntas sobre tu propio dato, con los datos del día listos antes de las 6 AM."
+            hook="¿Quieres pasar de las preguntas de ejemplo a las tuyas? Reserva una demo y lanza tus tres preguntas sobre tu propio dato."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

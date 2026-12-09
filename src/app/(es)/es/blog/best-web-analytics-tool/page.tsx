@@ -74,7 +74,7 @@ const requisitos = [
     id: "req-3",
     title: "Tiempo real en todos los dashboards",
     bar: "Ingesta por debajo del minuto, misma frescura en todo el reporting, aguanta en pico",
-    seal: "Tiempo real en todos los dashboards y funnels. El compromiso contractual se enuncia aparte: datos completos antes de las 6 AM",
+    seal: "Datos en tiempo real en todos los dashboards y funnels",
     score: 2,
   },
   {

@@ -347,7 +347,7 @@ export default function AiAnalyticsPage() {
                 "40+ read-only tools: overview, channels, conversions, funnels, landing pages, properties",
                 "Private AI on gpt-oss-120b / Scaleway (Paris) or bring your own model key — you choose the algorithm",
                 "Enterprise can get a dedicated, non-shared private AI instance (through sales)",
-                "Hits normally land in reports in under 2 minutes, and the SLA guarantees the day is complete before 6 AM",
+                "Sealmetrics gives you real-time data: hits normally land in reports in under 2 minutes",
               ].map((line) => (
                 <li key={line} className="flex gap-3 text-[15px] leading-[1.55] text-ink-soft">
                   <span className="text-brand font-bold mt-0.5" aria-hidden>

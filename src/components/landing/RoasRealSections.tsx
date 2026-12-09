@@ -550,7 +550,7 @@ const SPECS = [
     items: [
       { v: "2,2 KB", l: "Sin comprimir, dentro de la primera ventana TCP. Sin dependencias, sin tag manager necesario." },
       { v: "Dato fresco", l: "No en un informe: en toda la plataforma. Los hits suelen llegar a los informes en menos de dos minutos." },
-      { v: "También en Black Friday", l: "Sin muestreo, y el SLA garantiza el día completo antes de las 6 AM. Ajustas durante la campaña, no a la semana siguiente." },
+      { v: "También en picos de campaña", l: "Sin muestreo. Ajustas durante la campaña, no a la semana siguiente." },
     ],
   },
   {
