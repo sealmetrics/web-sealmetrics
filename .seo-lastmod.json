@@ -188,7 +188,7 @@
     "date": "2026-08-13"
   },
   "/cookieless-analytics/": {
-    "hash": "aa5e600c0503cf20",
+    "hash": "81d595c85b00fea4",
     "date": "2026-12-09"
   },
   "/open/what-we-wont-do/": {
@@ -348,7 +348,7 @@
     "date": "2026-08-13"
   },
   "/es/cookieless-analytics/": {
-    "hash": "173fe46a58d09120",
+    "hash": "d869c0e7bffd84cc",
     "date": "2026-12-09"
   },
   "/es/alternatives/google-analytics/": {
@@ -976,12 +976,12 @@
     "date": "2026-12-08"
   },
   "/gdpr-analytics/france/": {
-    "hash": "ac8560a1eb98a3b2",
-    "date": "2026-12-08"
+    "hash": "08759b996f660618",
+    "date": "2026-12-09"
   },
   "/gdpr-analytics/spain/": {
-    "hash": "8a0af7c058c796d5",
-    "date": "2026-12-08"
+    "hash": "b7538bd63371329f",
+    "date": "2026-12-09"
   },
   "/gdpr-analytics/germany/": {
     "hash": "920d87eaf3040f25",
@@ -1052,8 +1052,8 @@
     "date": "2026-12-08"
   },
   "/es/gdpr-analytics/spain/": {
-    "hash": "03017641e168334f",
-    "date": "2026-12-08"
+    "hash": "d6981be52a1b003d",
+    "date": "2026-12-09"
   },
   "/blog/data-breach-france-travail-fined-5-million/": {
     "hash": "83e7b7fb9646128d",
@@ -1728,12 +1728,12 @@
     "date": "2026-12-08"
   },
   "/docs/compliance/compliance-overview/how-sealmetrics-blocks-bot-traffic/": {
-    "hash": "d93fe56cfb5b2c6a",
-    "date": "2026-12-08"
+    "hash": "41e8cd86daffaa9a",
+    "date": "2026-12-09"
   },
   "/docs/compliance/compliance-overview/": {
-    "hash": "dd702d55a94396a8",
-    "date": "2026-12-08"
+    "hash": "dda262b2f95c93b9",
+    "date": "2026-12-09"
   },
   "/docs/compliance/compliance-overview/is-sealmetrics-privacy-compliant/": {
     "hash": "2bb04c9f9e835141",
@@ -1756,8 +1756,8 @@
     "date": "2026-12-08"
   },
   "/docs/compliance/gdpr-cookieless-analytics/": {
-    "hash": "ac541147671d27fe",
-    "date": "2026-12-08"
+    "hash": "926cd402ea44f35f",
+    "date": "2026-12-09"
   },
   "/docs/compliance/germany-ttdsg-self-assessment/": {
     "hash": "ae60cc559119863b",
@@ -1772,8 +1772,8 @@
     "date": "2026-12-08"
   },
   "/docs/compliance/italy-garante-self-assessment/": {
-    "hash": "9e782ab7feed312f",
-    "date": "2026-12-08"
+    "hash": "bd589f0fe903618f",
+    "date": "2026-12-09"
   },
   "/docs/compliance/omnibus/ai-act-amendments/": {
     "hash": "ab2f2c0d8689b93c",

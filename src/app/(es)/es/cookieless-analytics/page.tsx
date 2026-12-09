@@ -632,7 +632,7 @@ export default function CookielessAnalyticsCategoryEs() {
                 >
                   criterios de la CNIL
                 </a>{" "}
-                y puede usarse sin consentimiento si está bien configurada. Las
+                y está pensada para no necesitar banner de cookies si está bien configurada; la exención depende de la configuración y de cada autoridad. Las
                 funciones de atribución se evalúan aparte. No es una
                 certificación.
                 En el resto de países, si hace falta consentimiento depende de tu

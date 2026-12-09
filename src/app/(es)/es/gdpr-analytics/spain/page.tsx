@@ -181,7 +181,7 @@ export default function Page() {
             contexto de primera parte sin seguimiento entre sitios y
             residencia en la UE. Sealmetrics está diseñado en torno a esas
             condiciones — el mismo patrón de arquitectura que evaluamos
-            frente a los criterios de la CNIL en Francia. Según nuestra autoevaluación, la medición de audiencia de Sealmetrics cumple los criterios de la CNIL y puede usarse sin consentimiento si está bien configurada. Las funciones de atribución se evalúan aparte. No es una certificación. En Alemania la DSK no extiende
+            frente a los criterios de la CNIL en Francia. Según nuestra autoevaluación, la medición de audiencia de Sealmetrics cumple los criterios de la CNIL y está pensada para no necesitar banner de cookies si está bien configurada; la exención depende de la configuración y de cada autoridad. Las funciones de atribución se evalúan aparte. No es una certificación. En Alemania la DSK no extiende
             la exención a la medición de audiencia.
           </>
         }
