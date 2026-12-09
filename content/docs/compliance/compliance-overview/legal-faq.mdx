@@ -94,7 +94,7 @@ We compute:
 - The IP is **never written to the analytics database** — there is no IP column in our event storage — and it is never linked to any hit, session, or metric.
 - No GeoIP lookup is performed on the IP.
 
-This transient security use is processed under legitimate interest ([GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj) Art. 6(1)(f), Recital 49 — network and information security). The visitor analytics data rests on the same basis: it holds no IP, no persistent identifier and nothing that identifies anyone, and its session identifier is pseudonymised data — processed under legitimate interest (Art. 6(1)(f)) and unrecoverable after the daily rotation, not even by Sealmetrics. Consent is not used as the legal basis; reports are always aggregated. What keeps Sealmetrics consentless is that the IP is never stored with analytics data, never used for identification or tracking, and never used to compute analytics.
+This transient security use is processed under legitimate interest ([GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj) Art. 6(1)(f), Recital 49 — network and information security). The visitor analytics data rests on the same basis: it holds no IP, no persistent identifier and nothing that identifies anyone, and its session identifier is pseudonymised data — processed under legitimate interest (Art. 6(1)(f)) and unrecoverable after the daily rotation, not even by Sealmetrics. Consent is not used as the legal basis; reports are always aggregated. What keeps bot filtering out of the consent question, on our assessment, is that the IP is never stored with analytics data, never used for identification or tracking, and never used to compute analytics.
 
 ---
 
@@ -144,7 +144,7 @@ This stays inside the 25-month ceiling that [CNIL guidance](https://www.cnil.fr/
 ## Related documentation
 
 - [Is Sealmetrics GDPR, ePrivacy, CCPA, and PECR Compliant?](/docs/compliance/compliance-overview/is-sealmetrics-privacy-compliant/) — the architecture behind these answers.
-- [How Sealmetrics Blocks Bot Traffic](/docs/compliance/compliance-overview/how-sealmetrics-blocks-bot-traffic/) — the full anti-bot pipeline and why it stays consentless.
+- [How Sealmetrics Blocks Bot Traffic](/docs/compliance/compliance-overview/how-sealmetrics-blocks-bot-traffic/) — the full anti-bot pipeline and why it stores no IPs.
 - [Do Temporary Session Identifiers (Session IDs) Require Consent Under GDPR?](/docs/compliance/gdpr-and-eprivacy/do-session-ids-require-consent/) — why the session identifier stays consent-exempt.
 - [CNIL Self-Assessment: Sealmetrics Compliance](/docs/compliance/cnil-self-assessment/) — the retention and cookie-lifetime criteria referenced above.
 - [When Is Consent Required?](/docs/security-privacy/when-consent-is-required/) — how the GDPR and ePrivacy consent rules apply to analytics and to Sealmetrics

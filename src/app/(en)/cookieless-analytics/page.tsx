@@ -638,7 +638,7 @@ export default function CookielessAnalyticsCategory() {
                 >
                   CNIL criteria
                 </a>{" "}
-                and can be used without consent when correctly configured.
+                and is designed to need no cookie banner when correctly configured; the exemption depends on the configuration and on each authority.
                 Attribution features are assessed separately. Not a
                 certification.
                 Elsewhere, whether consent is required depends on your authority
