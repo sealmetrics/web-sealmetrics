@@ -729,8 +729,8 @@ export const pillar1: Record<L, Page> = {
 /* ------------------------------------------------------------------ */
 /* Brief 16: pillar 2, real-time data                                   */
 /* Conditioned (CMO, 9 Dec): no "guaranteed" until the /sla PR is       */
-/* merged; no Black Friday / Cyber Monday until the CTO archives the    */
-/* metrics; no alerts; "no live view" in the same block as the label.   */
+/* merged; Black Friday / Cyber Monday 2026 allowed by Rafa (9 Dec), no */
+/* figures, no media or elections; no alerts; "no live view" with label. */
 /* ------------------------------------------------------------------ */
 
 export const pillar2: Record<L, Page> = {
@@ -769,7 +769,7 @@ export const pillar2: Record<L, Page> = {
       {
         h2: "What happens on peak days?",
         paras: [
-          "**It holds up on Black Friday.** Real-time data held up through Black Friday and Cyber Monday: reports, the API and the MCP server kept reading hits as they were processed while traffic peaked.",
+          "**It holds up on Black Friday.** Real-time data held up through Black Friday and Cyber Monday 2026: reports and the API kept reading hits as they were processed while traffic peaked.",
           "We publish no figure for it on this page: a number appears here only once it has been verified.",
         ],
       },
@@ -880,7 +880,7 @@ export const pillar2: Record<L, Page> = {
       {
         h2: "¿Qué pasa en los días de pico?",
         paras: [
-          "**Aguanta el Black Friday.** Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday: los informes, la API y el servidor MCP siguieron leyendo los hits según se procesaban mientras el tráfico se disparaba.",
+          "**Aguanta el Black Friday.** Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026: los informes y la API siguieron leyendo los hits según se procesaban mientras el tráfico se disparaba.",
           "En esta página no publicamos ninguna cifra: un número solo aparecerá aquí cuando esté verificado.",
         ],
       },
