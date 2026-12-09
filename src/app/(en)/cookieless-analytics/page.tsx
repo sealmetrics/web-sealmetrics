@@ -121,7 +121,7 @@ const MEASURE_ROWS: [string, string, string][] = [
   ],
   [
     "Freshness",
-    "Data is real-time, within minutes of the hit, and a “Last hit” indicator refreshes every minute",
+    "Data is real-time, within minutes of the hit. The Overview's Last hit stamp shows the time of the last hit received and updates around one minute after a visit is recorded",
     "Counts of active visitors",
   ],
   [

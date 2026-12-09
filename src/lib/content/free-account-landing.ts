@@ -146,7 +146,7 @@ const en: FreeAccountCopy = {
     items: [
       ["Revenue by channel, campaign and landing page", "The report that decides your media budget, calculated on the traffic that actually arrived."],
       ["The whole funnel, in aggregate counts", "Visit, product, cart, checkout, purchase: step counts by channel, so you see where each channel's buyers drop."],
-      ["Fresh data, Black Friday included", "Hits usually reach your reports in under two minutes, with no sampling. You adjust during the campaign, not the week after."],
+      ["Fresh data, with no sampling", "Hits usually reach your reports in under two minutes, with no sampling. You adjust during the campaign, not the week after."],
     ],
     boundary: "Measurement is aggregate: no persistent visitor identifiers, no cross-device journeys, no multi-touch model. Last click on unsampled data, and a number you can reconcile against your orders.",
   },
@@ -341,7 +341,7 @@ const es: FreeAccountCopy = {
     items: [
       ["Ingresos por canal, campaña y landing", "El informe que decide tu presupuesto de medios, calculado sobre el tráfico que de verdad llegó."],
       ["Todo el embudo, en recuentos agregados", "Visita, producto, carrito, checkout, compra: recuentos por paso y por canal, para ver dónde se caen los compradores de cada canal."],
-      ["Dato fresco, Black Friday incluido", "Los hits suelen llegar a tus informes en menos de dos minutos, sin muestreo. Ajustas durante la campaña, no a la semana siguiente."],
+      ["Dato fresco, sin muestreo", "Los hits suelen llegar a tus informes en menos de dos minutos, sin muestreo. Ajustas durante la campaña, no a la semana siguiente."],
     ],
     boundary: "La medición es agregada: sin identificadores persistentes de visitante, sin recorridos entre dispositivos, sin modelo multi-touch. Último clic sobre datos sin muestreo, y un número que puedes conciliar contra tus pedidos.",
   },
