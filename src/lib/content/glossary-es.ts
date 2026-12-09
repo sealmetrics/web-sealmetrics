@@ -26,6 +26,8 @@ export const ES_TERM_SLUGS = new Set([
   "multi-touch-attribution",
   "revenue-attribution",
   "server-side-tracking",
+  "verified-analytics",
+  "mcp",
 ]);
 
 /** Glossary URL for a term in the requested locale, falling back to English. */

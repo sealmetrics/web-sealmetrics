@@ -99,6 +99,8 @@ const translatedPaths = new Set([
   "/glossary/ad-blocker-analytics-impact",
   "/glossary/analytics-data-residency",
   "/glossary/attribution-model",
+  "/glossary/verified-analytics",
+  "/glossary/mcp",
   "/glossary/consent-management-platform",
   "/glossary/data-sampling",
   "/glossary/event-tracking",
@@ -131,6 +133,9 @@ const translatedPaths = new Set([
  */
 const localizedSlugs: Record<string, string> = {
   "/what-ai-says": "/que-dicen-las-ia",
+  "/verified-analytics": "/analitica-verificada",
+  "/ai-agents": "/agentes-ia",
+  "/ai-agents/measured-data": "/agentes-ia/datos-medidos",
   "/when-is-consent-required": "/cuando-hace-falta-consentimiento",
 };
 const englishForSpanishSlug: Record<string, string> = Object.fromEntries(
