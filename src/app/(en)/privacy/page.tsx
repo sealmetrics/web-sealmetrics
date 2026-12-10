@@ -178,13 +178,15 @@ export default function PrivacyPage() {
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
-                Browser type, operating system, screen resolution
+                Browser type and operating system (derived from the user
+                agent). Screen resolution and other device characteristics are
+                read only as inputs to the session-identifier hash; they are
+                not stored or reported.
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
-                Page views and events instrumented by the Client, such as
-                clicks or scroll milestones. Session duration and time on page
-                are not measured
+                Page views, events and conversions within a session. Time on
+                page and scroll depth are not measured.
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
@@ -209,9 +211,11 @@ export default function PrivacyPage() {
               Sealmetrics uses a short-lived session identifier computed in the
               visitor&rsquo;s browser from general device characteristics. It is
               not unique to a person &mdash; many different visitors can produce
-              the same value &mdash; so it cannot identify an individual. It is
-              never stored on the visitor&rsquo;s device, and each client
-              site&rsquo;s data is processed in isolation. Sealmetrics does not
+              the same value. We store nothing on the device and no data that
+              identifies anyone. The session identifier is pseudonymised
+              personal data: it rotates daily and, once rotated, not even we
+              can reconstruct it. Each client site&rsquo;s data is processed
+              in isolation. Sealmetrics does not
               use it to correlate visits over time:
               each new entrance is counted as new, independent data, and no
               visitor history or profile is built across sessions. Since August
@@ -237,9 +241,11 @@ export default function PrivacyPage() {
               <strong className="text-text-primary">
                 We do not collect:
               </strong>{" "}
-              persistent device identifiers, names, email addresses, or any data that
-              could identify an individual visitor. No cookies, local storage,
-              session storage, or IndexedDB are used.
+              persistent device identifiers, names or email addresses. We store
+              nothing on the device and no data that identifies anyone: no
+              cookies, local storage, session storage, or IndexedDB are used.
+              The session identifier is pseudonymised personal data: it rotates
+              daily and, once rotated, not even we can reconstruct it.
             </p>
           </div>
 
@@ -316,9 +322,10 @@ export default function PrivacyPage() {
               Under GDPR, you have the right to access, rectify, erase, port,
               and restrict processing of your personal data. For data you have
               provided via forms, contact us at privacy@sealmetrics.com. Note
-              that analytics data collected on Client websites contains no data
-              that identifies anyone, and once the daily identifier rotates it
-              cannot be linked to any individual.
+              that for analytics data collected on Client websites we store
+              nothing on the device and no data that identifies anyone. The
+              session identifier is pseudonymised personal data: it rotates
+              daily and, once rotated, not even we can reconstruct it.
             </p>
           </div>
 

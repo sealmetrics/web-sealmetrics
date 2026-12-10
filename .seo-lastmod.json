@@ -44,7 +44,7 @@
     "date": "2026-12-08"
   },
   "/privacy/": {
-    "hash": "439255a6355cd047",
+    "hash": "618fc99324f2d381",
     "date": "2026-12-10"
   },
   "/real-roas/": {
@@ -56,7 +56,7 @@
     "date": "2026-12-10"
   },
   "/security/": {
-    "hash": "ed18f30d8c243ae1",
+    "hash": "8aeca2b193593917",
     "date": "2026-12-10"
   },
   "/ai-analytics/": {
@@ -76,7 +76,7 @@
     "date": "2026-04-25"
   },
   "/terms/": {
-    "hash": "5955510bc03928e5",
+    "hash": "04a903516aa6bcd8",
     "date": "2026-12-10"
   },
   "/gdpr-analytics/": {
@@ -92,7 +92,7 @@
     "date": "2026-12-08"
   },
   "/dpa/": {
-    "hash": "e4bc012ada5f6099",
+    "hash": "326cac4e179e1c06",
     "date": "2026-12-10"
   },
   "/product/": {
@@ -148,8 +148,8 @@
     "date": "2026-12-09"
   },
   "/trust/": {
-    "hash": "9ee256f9afb0bb07",
-    "date": "2026-12-05"
+    "hash": "15926206bdb58ba1",
+    "date": "2026-12-10"
   },
   "/complete-data/": {
     "hash": "f8b80798aa1fc61c",
@@ -248,7 +248,7 @@
     "date": "2026-12-04"
   },
   "/es/security/": {
-    "hash": "30b7499751b81f06",
+    "hash": "d1f5b4be7c51a2d7",
     "date": "2026-12-10"
   },
   "/es/ai-analytics/": {
@@ -264,7 +264,7 @@
     "date": "2026-12-08"
   },
   "/es/terms/": {
-    "hash": "b2660783e2f578b8",
+    "hash": "ddd1be41d9f64bf4",
     "date": "2026-12-10"
   },
   "/es/growth-calculator/": {
@@ -276,7 +276,7 @@
     "date": "2026-12-08"
   },
   "/es/dpa/": {
-    "hash": "a92dc2c5d5d44a5b",
+    "hash": "8c6e49061700f94c",
     "date": "2026-12-10"
   },
   "/es/product/": {
@@ -320,8 +320,8 @@
     "date": "2026-12-09"
   },
   "/es/trust/": {
-    "hash": "7685f2955a0d3c41",
-    "date": "2026-12-05"
+    "hash": "726ceb38ade48ecc",
+    "date": "2026-12-10"
   },
   "/es/complete-data/": {
     "hash": "4d0a30a50af1e283",
@@ -432,8 +432,8 @@
     "date": "2026-12-08"
   },
   "/es/for/dpo/": {
-    "hash": "73b12ae64c090e28",
-    "date": "2026-12-08"
+    "hash": "a4b8cdc9f3bbcbb5",
+    "date": "2026-12-10"
   },
   "/es/for/cmo/": {
     "hash": "0b9038a73c477d0d",
@@ -732,8 +732,8 @@
     "date": "2026-12-08"
   },
   "/for/dpo/": {
-    "hash": "8f9f6c02d80599eb",
-    "date": "2026-12-08"
+    "hash": "223839d190c39824",
+    "date": "2026-12-10"
   },
   "/for/cmo/": {
     "hash": "45b79f56791ff10d",
@@ -1036,7 +1036,7 @@
     "date": "2026-12-10"
   },
   "/es/privacy/": {
-    "hash": "ab828529baba11f4",
+    "hash": "0c1ea06480d0239c",
     "date": "2026-12-10"
   },
   "/es/sla/": {
@@ -1812,7 +1812,7 @@
     "date": "2026-12-10"
   },
   "/docs/compliance/subprocessors/": {
-    "hash": "42b2981bb00a8f02",
+    "hash": "40ac85a96ced2980",
     "date": "2026-12-10"
   },
   "/docs/compliance/switzerland-fadp-self-assessment/": {
@@ -2392,7 +2392,7 @@
     "date": "2026-12-10"
   },
   "/docs/security-privacy/data-location/": {
-    "hash": "1317e2818a967d87",
+    "hash": "0b05cae428d75b3e",
     "date": "2026-12-10"
   },
   "/docs/security-privacy/demdex-net-cookies/": {

@@ -38,7 +38,7 @@ const copy = {
     ],
     controlsTag: "Technical and organisational measures",
     controlsTitle: <>Controls a security team<br /><em>can question directly.</em></>,
-    controlsBody: "The summary below follows Security Overview v1.2 and Annex 2 of DPA v2.4. When a contractual detail and this page differ, the DPA prevails.",
+    controlsBody: "The summary below follows Security Overview v1.3 and Annex 2 of DPA v2.6. When a contractual detail and this page differ, the DPA prevails.",
     controlHeaders: ["Control", "Applied measure", "Evidence boundary"],
     controls: [
       ["Encryption in transit", "TLS 1.2+ with mandatory HTTP-to-HTTPS redirection and automatically renewed certificates", "All external communications: dashboard, API, pixel, integrations and provider calls. Databases, queues and cache are not exposed to the internet"],
@@ -107,7 +107,7 @@ const copy = {
     ],
     controlsTag: "Medidas técnicas y organizativas",
     controlsTitle: <>Controles que seguridad<br /><em>puede cuestionar directamente.</em></>,
-    controlsBody: "El resumen sigue el Security Overview v1.2 y el Anexo 2 del DPA v2.4. Si un detalle contractual difiere de esta página, prevalece el DPA.",
+    controlsBody: "El resumen sigue el Security Overview v1.3 y el Anexo 2 del DPA v2.6. Si un detalle contractual difiere de esta página, prevalece el DPA.",
     controlHeaders: ["Control", "Medida aplicada", "Perímetro de evidencia"],
     controls: [["Cifrado en tránsito", "TLS 1.2+ con redirección obligatoria de HTTP a HTTPS y certificados renovados automáticamente", "Todas las comunicaciones con el exterior: dashboard, API, píxel, integraciones y llamadas a proveedores. Bases de datos, colas y caché no expuestas a internet"], ["Dato en reposo", "Secretos de aplicación cifrados a nivel de aplicación", "Claves de API y credenciales de integraciones; el cifrado del almacenamiento sigue las medidas del proveedor de alojamiento (Anexo 2 del DPA)"], ["Copias de seguridad", "En implementación", "Copias propias diarias cifradas con clave asimétrica, en la UE fuera del servidor principal, retención máxima de 30 días"], ["Acceso", "RBAC, MFA y mínimo privilegio", "Acceso de usuarios y administración"], ["Aislamiento de cliente", "Claves por cuenta y validación de consultas", "Todas las capas de almacenamiento analítico"], ["Secretos", "Gestionados fuera del código fuente", "Credenciales de plataforma"], ["Actividad administrativa", "Accesos registrados", "Operaciones privilegiadas del servicio"]],
     retentionTag: "La retención es un control",
