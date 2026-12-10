@@ -296,11 +296,10 @@ export default function Page() {
                   href="/pricing"
                   className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
                 >
-                  Plans and Private AI tiers
+                  Plans and assistant connections
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">
-                  Free Agentic Package, BYOK from Growth, managed Private AI on Scale, exclusive on
-                  Enterprise.
+                  First million human events free, followed by paid plans with API, BigQuery and read-only MCP.
                 </p>
               </li>
               <li>

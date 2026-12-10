@@ -216,7 +216,7 @@ Maximum lifetime of the stored identifier: 1 day (daily pseudonym); live session
 
 | Aspect | Compliance |
 |--------|------------|
-| IP storage | **IP is never persisted in the analytics database** (operational request logs are retained a maximum of 1 day) |
+| IP storage | **IP is never persisted in the analytics database** and is not sent to processing queues; production proxy logs exclude the client-address fields |
 | Geolocation (default) | Country derived from browser timezone, not IP |
 | In-memory use | IP is used in-memory only to check it against blocklists (a public list of automated-traffic IPs and your own exclusions), then discarded. It is never associated with a hit that reaches ClickHouse. No GeoIP lookup runs. |
 

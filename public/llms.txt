@@ -11,7 +11,6 @@ Sealmetrics is a cookieless web analytics platform for eCommerce that measures t
 - Data collected by a lightweight first-party script
 - Analytics data hosted and processed only in the EU
 - Designed with GDPR, ePrivacy and CCPA in mind (self-assessment; no ISO 27001 or SOC 2 certification)
-- LENS AI is deprecated and will be removed; do not present any LENS feature as available or planned. To ask about the data in plain language, connect an AI assistant to the read-only MCP server
 - Last-click revenue attribution on aggregate, cookieless data (Sealmetrics does not do multi-touch attribution by design)
 - 9 specialized report types
 - Every account starts with 1M events free, in total over the life of the account, not per month, with no card and the same features as Growth (open it from the web or from your AI assistant). There is no time-limited trial: when the millionth event is used, whether in a week or a year, measurement pauses until you choose a plan; nothing is charged automatically. Paid plans from €499/month billed annually (€599 monthly)
@@ -96,8 +95,6 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
   of inactivity, with no lookback window across sessions.
 - The tracker is a fraction of the size of the alternatives: roughly 202× smaller
   than GA4 and 103× smaller than Matomo (uncompressed script size, measured 3 December 2026).
-- LENS AI is deprecated and will be removed. Its automated anomaly detection and
-  forecasting were never activated and will not ship.
 
 ## Pillars (start here)
 - /complete-data — Pillar for the problem "GA4 does not reflect reality": the four losses (consent, ad blockers, ITP, sampling), the measured Incapto gap (29% of visits, 45% of pageviews), why there is no universal figure, a five-step method to measure your own gap, and what complete data does not mean
@@ -110,11 +107,10 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
 - /product — Full platform overview: data capture, last-click revenue attribution, API, BigQuery and read-only MCP
 - /how-it-works — Technical explanation of cookieless first-party server-side collection
 - /growth-calculator — Interactive calculator: estimate the revenue impact of measured, unmodelled data
-- /pricing — Free start for every account (first 1M events in total over the life of the account, no card, no time limit; billing starts once they are used); Growth €499/mo billed annually (€599 monthly, 5M events); Scale €899/mo billed annually (€1,079 monthly, 15M events); Enterprise (custom). LENS AI is deprecated and being removed; Seal AI Private, the managed model behind it, is included on Scale and Enterprise (5M tokens a month), a paid add-on on Growth and not available on the free tier
+- /pricing — First 1M human events free in total, no card or expiry. Growth: 5M events/month; Scale: 15M; Enterprise: custom. API, read-only MCP and BigQuery included.
 - /security — Privacy architecture, compliance, infrastructure security, trust model. EU-hosted
 - /trust — Trust Center: index of Sealmetrics legal and security documentation — public documents, request-only assessments, and change notifications
 - /dpa — Data Processing Agreement (DPA-2026-v2.1): GDPR Art. 28 terms, AEPD audience-measurement guarantees, EU-only processing, sub-processor list and security measures. Spanish version at /es/dpa
-- /privacy-end-to-end — Privacy from the first hit to AI processing: no cookies, no persistent identifier, EU-hosted, and an AI that runs on European soil and never trains on your data
 - /integrations — 25+ integrations: Google Ads, Meta, Shopify, WooCommerce, BigQuery, and more
 - /platforms — Install guide hub: modules for Shopify, Magento, WooCommerce, PrestaShop, OpenCart, WordPress, Drupal and Joomla, custom-code setup for Webflow, Wix and Squarespace, BigCommerce in private beta, and a script tag for headless stacks; 5 to 30 minutes by platform
 - /demo — Request a personalized demo
@@ -123,7 +119,7 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
 - /audit — Free Sealmetrics audit: we run your site through Sealmetrics and surface the attribution gap live
 - /free-audit — Free audit intake form
 - /modern-analytics — What modern analytics looks like in 2026: measured, not modelled data, AI supervision, EU-hosted
-- /ai-analytics — AI analytics done right: complete cookieless data + semantic MCP + private AI hosted in the EU (LENS AI). Connect Claude/ChatGPT to your analytics
+- /ai-analytics — Query traffic, campaigns and revenue with your own assistant through read-only MCP. Assistant processing follows its provider’s terms.
 - /ai-analytics/prompts — MCP prompt library: twelve copy-ready prompts for Claude, ChatGPT, Cursor or Codex connected to the Sealmetrics MCP server, grouped by problem (A GA4 gaps by channel, untraceable traffic, reconciliation with store orders; B campaign revenue, measured ROAS with a Google Ads MCP, funnel by campaign; C finance reconciliation, board summary, Meta Ads Manager gap, channel-rule check; D personal data in custom properties and in UTM values). Each lists the tools it calls and what it cannot answer, plus prompts that will not work (journeys, returning customers, identifying visitors, sending conversions, publishing rules)
 - /verified-analytics — Definition and six published criteria. Verified analytics for AI agents: web analytics data measured, not modeled, with published definitions and limits, that an agent can check against your own orders. Verified means the figures can be compared with what your store's or hotel's backend records; it is not a third-party audit or a certification. Includes how an agent checks the data against orders, how an agent reads more than one site (API key with account_ids, OAuth 2.1 read-only) and when Sealmetrics is not the right tool
 - /ai-agents — Hub for the category. Verified analytics for AI agents: web analytics data measured, not modeled, with published definitions and limits, that an agent can check against your own orders. Verified means the figures can be compared with what your store's or hotel's backend records; it is not a third-party audit or a certification. Six pillars (two published), the Incapto case (95.71% of orders and 96.53% of revenue of Shopify's Online Store channel, one store, 14 June to 31 July 2026: one case, not a benchmark) and a three-step connection
@@ -147,7 +143,6 @@ Product documentation, some 300 pages under /docs/. The complete index, one line
 - /docs/integrations — Integrations: store platforms, frameworks, tag managers and data exports
 - /docs/integrations/mcp-server — Connect an AI assistant to your analytics through the MCP server, hosted (one URL) or local
 - /docs/reports — The nine reports (Overview, Evolution, Pages, Sources, Geography, Devices, Conversions, Properties, Funnel) and what each one shows
-- /docs/lens — LENS AI (deprecated, being removed): questions about your analytics in natural language; its detection rules were never activated
 - /docs/web-analytics-prompts — Ready-to-use prompts for the Sealmetrics MCP, alone or with Google Ads, Meta Ads and Search Console
 - /docs/platform — Platform settings: account, organizations, users, and tracking and attribution settings
 - /docs/api — REST API reference: stats, sites and exports, with an API key, a JWT or OAuth 2.1; the OpenAPI 3.1 file is /docs/openapi.json
@@ -238,27 +233,6 @@ Open is our public transparency hub: numbered chapters on how we run the company
 - /for/education — Analytics for universities and EdTech: programme enquiries and applications by channel without identifiers, audiences that include minors, keeping personal data out of properties; no claim about COPPA or children's-data rules
 - /for/healthcare — Analytics for clinics and health publishers: appointment requests by channel in aggregate without cookies, why condition-page visits are sensitive, keeping health data out of URLs and properties; decision left to counsel
 
-## Seal AI — private AI for analytics (EU-only inference)
-Seal AI is the managed model behind LENS, Sealmetrics' natural-language analytics assistant, which is deprecated and will be removed; automated insights were never activated. It runs on the open-weight gpt-oss-120b model (Apache 2.0) hosted by Scaleway in Paris, France only. Scaleway is a French company with no US parent, so the US CLOUD Act does not apply and GDPR Chapter V (international transfers) is never triggered — no Standard Contractual Clauses, no Transfer Impact Assessment, no dependence on the EU-US Data Privacy Framework. Zero prompt retention by default, no training on customer data. Because Sealmetrics is cookieless (no IPs stored, no cookies, no persistent visitor identifiers), there is no persistent visitor identifier to send to the model in the first place.
-
-- /blog/meet-seal-ai — What Seal AI is, how it works, and why it is private by architecture rather than by promise
-- /blog/residency-is-not-sovereignty — Residency vs sovereignty: why an EU datacenter owned by a US company is still reachable under US law
-- /blog/best-llm-for-data-analytics — How we chose the model: 162 live queries against real data; why tool-calling and grounding beat MMLU
-- /blog/audit-your-analytics-ai-privacy — A vendor-neutral 5-question checklist to audit whether any analytics AI is really private
-- /blog/analytics-if-data-privacy-framework-falls — What breaks in your analytics stack if the EU-US Data Privacy Framework is struck down
-- /blog/the-prompt-is-born-clean — Why cookieless analytics with no persistent identifier leaves no visitor identifier to send to an AI
-- /blog/eu-ai-act-for-marketers — Provider vs deployer, the Article 50 transparency duty from 2 August 2026, and open-weight auditability
-- /blog/we-changed-our-ai-model-twice — The model lineage (Gemma 4 → Mistral Small 3.2 → gpt-oss-120b) and each one's failure mode
-- /blog/how-we-benchmark-our-own-ai — Our LLM evaluation methodology: live database ground truth, deterministic graders, published discarded runs
-- /blog/our-ai-got-it-wrong-in-production — A malformed LLM chart that returned HTTP 500, and three rules for shipping LLM structured output
-- /blog/prompt-injection-is-language-dependent — The same injection was ignored in Spanish and obeyed in English: why safety testing must be multilingual
-- /blog/rival-model-as-judge — Avoiding self-preference bias in LLM-as-a-judge by appointing the winner's direct competitor
-- /blog/public-llm-benchmarks-vs-your-use-case — What MMLU and GPQA do not tell you, and how to read agentic benchmark footnotes
-- /blog/grounding-analytics-ai — Grounding: why an analytics AI should narrate retrieved data and never answer from memory
-- /blog/open-weights-exit-strategy — Open weights as vendor-lock-in insurance: pin the version, move hosts, or self-host
-- /blog/seal-ai-vs-bring-your-own-key — When to use the managed EU-only AI and when to bring your own provider key
-- /blog/three-questions-to-ask-seal-ai — Three worked examples of what to ask an analytics AI and how to verify the answer
-
 ## Blog (latest articles)
 - /blog — Full blog index
 - /blog/cookie-banner-ghosting-data-loss — Cookie banner ghosting: many visitors ignore the consent banner rather than reject it, the decision-avoidance psychology behind it, why the real data loss is smaller than the non-acceptance rate (Consent Mode modelling, repeat visits), why uneven loss reorders channel reports, and how to measure your own gap
@@ -270,7 +244,6 @@ Seal AI is the managed model behind LENS, Sealmetrics' natural-language analytic
 - /blog/google-analytics-vs-sealmetrics — Sealmetrics vs Google Analytics 4: consent-driven data loss, IP handling and EU processing as Google documents them, retention, features, AI and MCP, pricing, migration, and where GA4 is the better choice (Google Ads, predictive metrics, user-level analysis)
 - /blog/long-term-analytics-data-retention — 24-month retention of aggregated, cookieless reports: why consent-based history breaks, the retention schedule (per-hit log 1 day, hourly 90 days, daily 24 months), the CNIL's 25-month ceiling, and what aggregated history can and cannot answer
 - /blog/privacy-first-analytics-2025 — Why privacy-first analytics matters for EU marketing teams: browser restrictions, the consent gap and its selection bias, the two rules behind cookieless measurement, Sealmetrics' architecture, a migration guide and common mistakes
-- /blog/seal-ai-private-launch — Seal AI Private launch: Sealmetrics' platform-managed AI for LENS, processed in Paris with no prompt retention and no API key; included on Scale and Enterprise, an add-on on Growth, 5M tokens a month, token packs, and bring-your-own-key as the alternative
 - /blog/sealmetrics-vs-plausible — Sealmetrics vs Plausible: IP-derived daily identifier vs none, retention, features, AI and MCP, pricing, and when Plausible is the better choice, with every Plausible fact linked to plausible.io and checked on 3 December 2026
 - /blog/demdex-analytics-cookies-guide — Understanding demdex analytics cookies: Why third-party cookie blocking is breaking Adobe Analytics and how to measure your traffic cookieless.
 - /blog/dpo-rejected-google-analytics-eu-alternatives — Is your DPO rejecting Google Analytics? Learn why GA4 is a legal risk in the EU and discover cookieless analytics alternatives for your business.
@@ -281,8 +254,6 @@ Seal AI is the managed model behind LENS, Sealmetrics' natural-language analytic
 - /blog/is-adobe-analytics-gdpr-compliant — Is Adobe Analytics GDPR Compliant? Yes, if configured: prior consent, DPA, transfer assessment, deliberate retention settings. The cost is statistical, not legal — a compliant Adobe deployment only measures the visitors who accept the banner; the ones who reject it are never measured. Note: Adobe's collection endpoints (dpm.demdex.net) measured as EU-hosted on AWS Dublin, so the common "US company therefore illegal" claim is wrong; Schrems II turns on legal access regimes, not server location
 - /blog/gdpr-analytics-spain-faq — GDPR Analytics in Spain: 7 Questions Online Stores Ask (AEPD guidance, GA4 legality, LSSI fines, banner data loss)
 - /blog/gdpr-eprivacy-analytics-legal-assessment — Is Your Analytics Actually GDPR-Compliant? A Practical Checklist (ePrivacy vs GDPR two-part test, per-tool verdicts: GA4, Matomo, Plausible, Piwik PRO, Sealmetrics)
-- /blog/self-service-analytics-lens-ai — What It Takes to Make Self-Service Analytics Actually Work (first-party, cookieless data + semantic MCP + LENS AI)
-- /blog/self-service-analytics-for-marketing-teams — Self-service analytics for marketing teams: cookieless traffic measurement, 40+ named read-only tools instead of SQL, BYOK or private AI
 - /blog/server-side-tracking-gdpr — Server-side tracking and GDPR: a server container changes where data is processed, not whether consent or a legal basis is needed. ePrivacy Art. 5(3) applies to device storage and access regardless of personal data (EDPB Guidelines 2/2023, citing Planet49), and the EDPB treats JavaScript instructing the browser to send information as gaining access, while applicability does not automatically mean consent; server-set cookies are still cookies; GDPR and transfer questions remain. The CNIL's 2022 proxy conditions for Google Analytics (no IP transfer, replaced identifiers, URL parameters and external referrer removed) show both the minimisation server-side allows and its attribution cost. Includes a claims table and a DPO checklist, and states that Sealmetrics' own exemption depends on the national authority
 - /blog/ga4-vs-piwik-pro-vs-sealmetrics — GA4 vs Piwik PRO vs Sealmetrics, with dated vendor facts (14 Sep 2026): price, scope, identifiers, behaviour when a visitor rejects the banner (GA4 Consent Mode basic/advanced; Piwik PRO visitor cookies, 30-minute session hash or neither, where each event becomes a new session; Sealmetrics: no cookies and no persistent identifier), attribution, retention, hosting, export, tracker weight and MCP. Where each one is the right choice, what Sealmetrics does not do, and a vendor-neutral evaluation method. No Piwik PRO side-by-side percentage is claimed
 - /blog/from-cookieless-to-verified-analytics — Why Sealmetrics changed its focus to verified analytics for AI agents: cookieless describes collection, not trust in the figure; it is still cookieless web analytics for eCommerce and hotels; teams query analytics through AI agents (hosted read-only MCP server, REST API); verified means comparable with the business's own records, not a certification; measured vs modelled (Incapto, one Shopify store over 48 days: 96.53% of revenue and 95.71% of orders recorded, GA4 missed 29% of visits; GA4 behavioural modelling estimates users who decline cookies); privacy stays as the base (no cookies, nothing stored on the device, pseudonymised data hosted and processed in the EU, designed with GDPR in mind, not a certification); what does not change (last-click by session, no ROAS of its own, no user-level data, free Agentic plan)
@@ -403,7 +374,7 @@ About / extras (ES):
 - /es/careers — Trabaja con nosotros: candidatura con enlaces públicos, sin CV ni datos personales
 - /es/audit — Auditoría gratuita Sealmetrics
 - /es/modern-analytics — Analítica moderna en 2026
-- /es/ai-analytics — Analítica con IA: dato cookieless completo + MCP semántico + IA privada en la UE (LENS AI)
+- /es/ai-analytics — Consulta tráfico, campañas e ingresos con tu asistente mediante MCP de solo lectura. El proveedor del asistente fija sus condiciones de procesamiento.
 - /es/ai-analytics/prompts — Biblioteca de prompts MCP: doce prompts por problema (A–D) con las herramientas que usan y lo que no pueden responder
 - /es/analitica-verificada — Definición y seis criterios publicados. Analítica verificada para agentes de IA: datos web medidos, no modelados, con definiciones y límites publicados, que un agente puede cotejar con tus propios pedidos. Verificada significa que las cifras se pueden comparar con lo que registra el backend de tu tienda o de tu hotel; no es una auditoría de un tercero ni una certificación. Incluye cómo coteja un agente los datos con los pedidos, cómo lee más de un sitio (API key con account_ids, OAuth 2.1 de solo lectura) y cuándo no somos la herramienta adecuada
 - /es/agentes-ia — Hub de la categoría. Analítica verificada para agentes de IA: datos web medidos, no modelados, con definiciones y límites publicados, que un agente puede cotejar con tus propios pedidos. Verificada significa que las cifras se pueden comparar con lo que registra el backend de tu tienda o de tu hotel; no es una auditoría de un tercero ni una certificación. Seis pilares (dos publicados), el caso Incapto (95,71 % de los pedidos y 96,53 % de los ingresos del canal Online Store de Shopify, una tienda, del 14 de junio al 31 de julio de 2026: un caso, no un benchmark) y conexión en tres pasos
@@ -468,31 +439,12 @@ Blog (ES):
 - /es/blog/is-matomo-gdpr-compliant — ¿Matomo cumple el RGPD? Sí, bajo seis condiciones acumulativas de la CNIL, y sin banner CON las cookies de primera parte todavía activadas. La exención es francesa: el §25 de la TDDDG alemana no reconoce excepción de medición de audiencia. La configuración exenta cuesta el reconocimiento de visitante recurrente y la atribución multi-sesión (config_id, ventana de ~30 min)
 - /es/blog/gdpr-eprivacy-analytics-legal-assessment — ¿Tu analítica cumple de verdad el RGPD? Un análisis legal (veredicto por herramienta)
 - /es/blog/ga4-alternatives-enterprise — 7 alternativas a GA4 para equipos de eCommerce en 2026
-- /es/blog/self-service-analytics-lens-ai — Analítica self-service con LENS AI
 - /es/blog/gdpr-analytics-without-consent — RGPD y analítica: cuándo hace falta banner de consentimiento para medir y qué exigen las excepciones
 - /es/blog/why-ga4-misses-traffic — Por qué GA4 no ve parte de tu tráfico (rechazo de cookies, consentimiento tardío, bloqueadores y navegador, y lo que mostró el caso medido de Incapto)
 - /es/blog/cookieless-analytics-explained — Analítica cookieless explicada: cómo medir sin cookies
 - /es/blog/consent-banner-impact-on-analytics — Cómo los banners de consentimiento reducen lo que mide tu analítica
 - /es/blog/ga4-data-sampling-problem — Muestreo de datos en GA4: por qué tus números están mal
 
-Seal AI (ES) — la serie sobre IA privada para analítica:
-- /es/blog/meet-seal-ai — Qué es Seal AI, cómo funciona y por qué es privada por arquitectura y no por promesa
-- /es/blog/residency-is-not-sovereignty — Residencia no es soberanía: la pregunta que hacerle a tu proveedor de analítica con IA
-- /es/blog/best-llm-for-data-analytics — El mejor LLM para analítica no es el que puntúa más alto: por qué mandan el tool-calling y el grounding
-- /es/blog/audit-your-analytics-ai-privacy — Checklist de 5 preguntas para auditar si la IA de tu analítica es realmente privada
-- /es/blog/analytics-if-data-privacy-framework-falls — Qué se rompe en tu stack de analítica si cae el Marco de Privacidad de Datos UE-EE. UU.
-- /es/blog/the-prompt-is-born-clean — El prompt nace limpio: sin cookies ni identificador persistente que enviar al modelo
-- /es/blog/eu-ai-act-for-marketers — El Reglamento Europeo de IA sin jerga: proveedor vs responsable del despliegue y la obligación de transparencia del Art. 50
-- /es/blog/we-changed-our-ai-model-twice — Cambiamos de modelo dos veces en tres semanas: el linaje y el modo de fallo de cada uno
-- /es/blog/how-we-benchmark-our-own-ai — Nuestra metodología de evaluación de LLM: ground truth sobre datos reales y publicación de las tandas descartadas
-- /es/blog/our-ai-got-it-wrong-in-production — Nuestra IA se equivocó en producción y lo cazó nuestro propio test: tres reglas para salida estructurada de LLM
-- /es/blog/prompt-injection-is-language-dependent — La misma inyección se ignoró en español y se obedeció en inglés: por qué el testing de seguridad debe ser multilingüe
-- /es/blog/rival-model-as-judge — Por qué dejamos que un modelo rival puntúe nuestro benchmark: evitar el sesgo de autopreferencia
-- /es/blog/public-llm-benchmarks-vs-your-use-case — Lo que MMLU y GPQA no te dicen, y cómo leer las notas al pie de los benchmarks agénticos
-- /es/blog/grounding-analytics-ai — Grounding: por qué una IA de analítica debe consultar el dato y nunca responder de memoria
-- /es/blog/open-weights-exit-strategy — Pesos abiertos como seguro contra el lock-in: fijar la versión, cambiar de host o autoalojar
-- /es/blog/seal-ai-vs-bring-your-own-key — Seal AI o clave propia (BYOK): cuándo usar cada opción
-- /es/blog/three-questions-to-ask-seal-ai — Tres preguntas que hacerle hoy a tu IA de analítica y cómo verificar la respuesta
 
 Glossary (ES):
 - /es/glossary — Glosario completo

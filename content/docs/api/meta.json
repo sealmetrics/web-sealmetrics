@@ -15,7 +15,6 @@
     "organizations",
     "users",
     "invitations",
-    "llm-settings",
     "stats",
     "stats-advanced",
     "stats-query",

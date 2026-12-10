@@ -15,6 +15,8 @@ These prompts combine current run-rate, historical seasonality, and YoY comparis
 ### SEAL-081 — Month-end forecast
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}:
 
 We are on day {day_of_month} of {month}. Pull entrances, conversions, and revenue for this month so far. Pull the same metrics for the previous full month and the same month last year.
@@ -32,6 +34,8 @@ Output: 1 table with metric × scenario × value. End with a confidence verdict 
 ### SEAL-082 — Quarter pacing
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP and compute revenue achieved this quarter vs the proportional target if I tell you the quarterly goal is {q_goal}.
 
 Return:
@@ -49,6 +53,8 @@ Add a 3-bullet recommendation: if behind, where to pull levers (channel, landing
 ### SEAL-083 — Year-end run rate
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, build a year-end forecast.
 
 YTD numbers: entrances, conversions, revenue. Compare with same period last year and full last year.
@@ -66,6 +72,8 @@ Output: 1 scenario table + 1 narrative paragraph with the most plausible figure 
 ### SEAL-084 — Daily pacing tracker
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, every day:
 
 Compute % of monthly revenue goal achieved vs % of month elapsed. If gap is greater than 10 percentage points behind, alert.
@@ -80,6 +88,8 @@ If on track or ahead, return "On pace, projected close X €" in one line.
 ### SEAL-085 — Weekly burn vs target
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}:
 
 Pull weekly revenue for the last 4 full weeks. Compare to a weekly target that I will tell you ({weekly_target}).
@@ -98,6 +108,8 @@ Output: 1 burn-down chart described in plain text + 1 paragraph executive summar
 ### SEAL-086 — Black Friday forecast based on history
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}:
 
 Pull November and early December data for the last 2 years (entrances, conversions, revenue daily). Identify the Black Friday week and Cyber Monday peaks each year.
@@ -114,6 +126,8 @@ Output: 3 scenarios (last year's uplift, blended uplift, conservative uplift -20
 ### SEAL-087 — Pre-Black Friday momentum check
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP and compare the last 2 weeks pre-BF this year vs the same 2 weeks last year.
 
 Per metric (entrances, conversions, revenue): this year, last year, % delta.
@@ -129,6 +143,8 @@ Output: a momentum verdict (ahead / on track / behind) + projected BF-week numbe
 ### SEAL-088 — Black Friday channel mix forecast
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, compute the channel share of revenue during Black Friday week of the last 2 years.
 
 Apply that historical share to this year's BF revenue projection (use {projected_bf_revenue} or compute it via SEAL-086).
@@ -141,6 +157,8 @@ Output: per channel, projected revenue and projected share. End with budget real
 ### SEAL-089 — Black Friday top SKUs prediction
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP:
 
 Pull top 30 SKUs by revenue during Black Friday week of the last 2 years. For each, compare to current 30-day view_product and add_to_cart trends.
@@ -155,6 +173,8 @@ Output: ranked list of 30 SKUs likely to be top performers this BF, with confide
 ### SEAL-090 — Post-Black Friday tail forecast
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}:
 
 Pull December data for the last 2 years and compute the tail-off after BF: % of BF week revenue retained in week+1, week+2, week+3.
@@ -171,6 +191,8 @@ Output: a 4-week December projection table. End with a recommendation: which ret
 ### SEAL-091 — On-the-books vs pickup curve
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id} (a hotel), query Sealmetrics MCP:
 
 Pull current confirmed bookings for the next 30, 60, 90 days (using `check_in` property on conversions).
@@ -187,6 +209,8 @@ Output: 3 projection rows (30 / 60 / 90 days out) with on-the-books, projected f
 ### SEAL-092 — Booking pace alert by date range
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}:
 
 For a target date range I will provide ({date_range}, e.g. August 2026), pull current bookings on the books vs same point in time last year.
@@ -201,6 +225,8 @@ Alert payload: target range, current bookings, last-year bookings at same lead t
 ### SEAL-093 — Country mix forecast
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id} (a hotel), query Sealmetrics MCP for the last 24 months.
 
 Compute the historical country mix of bookings for the next quarter (same quarter prior years). Apply that mix to a projected total revenue for next quarter (use {next_q_projection} or run SEAL-082 first).
@@ -215,6 +241,8 @@ Output: projected revenue per country for next quarter. End with a 3-bullet mark
 ### SEAL-094 — Campaign trajectory projection
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for every active utm_campaign:
 
 Compute daily run-rate of conversions and revenue since launch. Identify the campaign curve shape (front-loaded, steady, ramping, decaying) using the last 14 days of data.
@@ -229,6 +257,8 @@ Output: 1 table per campaign with projected close. Highlight campaigns where pro
 ### SEAL-095 — Goal probability estimator
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP and estimate the probability of hitting a goal I will provide ({goal} conversions or {goal} revenue) by {goal_date}.
 
 Method: compare current run-rate vs needed run-rate, and weight by historical seasonality of the remaining days.

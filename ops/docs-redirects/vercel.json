@@ -126,6 +126,16 @@
       "statusCode": 301
     },
     {
+      "source": "/api/llm-settings.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/api/llm-settings{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
       "source": "/api/openapi-reference{/}?",
       "destination": "https://sealmetrics.com/docs/api/",
       "statusCode": 301
@@ -148,6 +158,16 @@
     {
       "source": "/billing/plans/starter{/}?",
       "destination": "https://sealmetrics.com/docs/billing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/billing/seal-ai-private.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/billing/seal-ai-private{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
       "statusCode": 301
     },
     {
@@ -196,8 +216,13 @@
       "statusCode": 301
     },
     {
+      "source": "/blog/seal-ai-private-launch.md",
+      "destination": "https://sealmetrics.com/ai-analytics.md",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/seal-ai-private-launch{/}?",
-      "destination": "https://sealmetrics.com/blog/seal-ai-private-launch/",
+      "destination": "https://sealmetrics.com/ai-analytics/",
       "statusCode": 301
     },
     {
@@ -216,6 +241,16 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/api/llm-settings.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/billing/seal-ai-private.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/blog/2025-12-06-eu-omnibus-regulation.txt",
       "destination": "https://sealmetrics.com/blog/eu-digital-omnibus-regulation-cookie-consent-changes.md",
       "statusCode": 301
@@ -223,6 +258,11 @@
     {
       "source": "/docs-raw/blog/long-term-analytics.txt",
       "destination": "https://sealmetrics.com/blog/long-term-analytics-data-retention.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/blog/seal-ai-private-launch.txt",
+      "destination": "https://sealmetrics.com/ai-analytics.md",
       "statusCode": 301
     },
     {
@@ -241,8 +281,98 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/docs/api/llm-settings.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/billing/seal-ai-private.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/docs/faq/consentless-analytics.txt",
       "destination": "https://sealmetrics.com/docs-raw/faq/cookieless-analytics.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/ai-assistant/best-practices.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/ai-assistant/index.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/anomaly-detection/index.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/anomaly-detection/rule-types.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/anomaly-detection/thresholds.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/api/lens-endpoints.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/getting-started.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/index.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/reports/email-alerts.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/reports/executive-summary.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/reports/index.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/seal-ai/internal-benchmark.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/seal-ai/model-selection.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/lens/seal-ai/private-ai-architecture.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/platform/settings/llm.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/platform/settings/seal-ai-usage.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
       "statusCode": 301
     },
     {
@@ -278,6 +408,86 @@
     {
       "source": "/docs-raw/implementation/event-tracking.txt",
       "destination": "https://sealmetrics.com/docs-raw/implementation/custom-properties/event-properties.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/ai-assistant/best-practices.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/ai-assistant/index.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/anomaly-detection/index.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/anomaly-detection/rule-types.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/anomaly-detection/thresholds.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/api/lens-endpoints.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/getting-started.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/index.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/reports/email-alerts.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/reports/executive-summary.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/reports/index.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/seal-ai/internal-benchmark.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/seal-ai/model-selection.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/seal-ai/private-ai-architecture.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/platform/settings/llm.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/platform/settings/seal-ai-usage.txt",
+      "destination": "https://sealmetrics.com/docs-raw/integrations/mcp-server.txt",
       "statusCode": 301
     },
     {
@@ -396,8 +606,98 @@
       "statusCode": 301
     },
     {
+      "source": "/docs/api/llm-settings{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/billing/seal-ai-private{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs/faq/consentless-analytics{/}?",
       "destination": "https://sealmetrics.com/docs/faq/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/ai-assistant{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/ai-assistant/best-practices{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/anomaly-detection{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/anomaly-detection/rule-types{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/anomaly-detection/thresholds{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/api/lens-endpoints{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/getting-started{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/reports{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/reports/email-alerts{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/reports/executive-summary{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/seal-ai/internal-benchmark{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/seal-ai/model-selection{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/seal-ai/private-ai-architecture{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/settings/llm{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/settings/seal-ai-usage{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
       "statusCode": 301
     },
     {
@@ -646,13 +946,153 @@
       "statusCode": 301
     },
     {
+      "source": "/lens.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/ai-assistant.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/ai-assistant{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/ai-assistant/best-practices.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/ai-assistant/best-practices{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
       "source": "/lens/ai-assistant/question-limits{/}?",
-      "destination": "https://sealmetrics.com/docs/billing/seal-ai-private/",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/anomaly-detection.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/anomaly-detection{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
       "statusCode": 301
     },
     {
       "source": "/lens/anomaly-detection/custom-rules{/}?",
-      "destination": "https://sealmetrics.com/docs/lens/anomaly-detection/",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/anomaly-detection/rule-types.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/anomaly-detection/rule-types{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/anomaly-detection/thresholds.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/anomaly-detection/thresholds{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/api/lens-endpoints.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/api/lens-endpoints{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/getting-started.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/getting-started{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/reports.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/reports{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/reports/email-alerts.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/reports/email-alerts{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/reports/executive-summary.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/reports/executive-summary{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/seal-ai/internal-benchmark.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/seal-ai/internal-benchmark{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/seal-ai/model-selection.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/seal-ai/model-selection{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/seal-ai/private-ai-architecture.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/lens/seal-ai/private-ai-architecture{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
       "statusCode": 301
     },
     {
@@ -708,6 +1148,26 @@
     {
       "source": "/platform/internals/using-subdomain-differentiation{/}?",
       "destination": "https://sealmetrics.com/docs/platform/account-setup/how-to-add-domains/",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/settings/llm.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/settings/llm{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/settings/seal-ai-usage.md",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/settings/seal-ai-usage{/}?",
+      "destination": "https://sealmetrics.com/docs/integrations/mcp-server/",
       "statusCode": 301
     },
     {

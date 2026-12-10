@@ -309,7 +309,7 @@ export default function DataSamplingComparedPage() {
             >
               multi-touch attribution
             </Link>
-            , LENS AI supervision,{" "}
+             , read-only MCP access,{" "}
             <Link
               href="/how-it-works"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"

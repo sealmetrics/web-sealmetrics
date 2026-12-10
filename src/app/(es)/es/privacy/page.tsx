@@ -55,7 +55,7 @@ export default function PrivacyPageEs() {
               <strong className="text-text-primary">
                 Última actualización:
               </strong>{" "}
-              2 de diciembre de 2026 ·{" "}
+              10 de diciembre de 2026 ·{" "}
               <a href="/privacy/" className="underline">
                 English version
               </a>
@@ -90,7 +90,7 @@ export default function PrivacyPageEs() {
                 <li className="flex items-start gap-3">
                   <span className="text-text-tertiary shrink-0">&mdash;</span>
                   Datos de analítica mediante nuestro propio script de Sealmetrics
-                  (páginas vistas, duración de la sesión, referente), agrupados
+                  (páginas vistas, referente y eventos instrumentados), agrupados
                   con un identificador de sesión seudonimizado que rota cada día;
                   no se guarda nada en tu dispositivo
                 </li>
@@ -194,8 +194,9 @@ export default function PrivacyPageEs() {
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-text-tertiary shrink-0">&mdash;</span>
-                  Comportamiento de la sesión (páginas vistas, profundidad de
-                  scroll, clics, tiempo en página)
+                  Páginas vistas y eventos instrumentados por el Cliente, como
+                  clics o hitos de scroll. No se mide la duración de sesión ni
+                  el tiempo en página
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-text-tertiary shrink-0">&mdash;</span>
@@ -211,12 +212,7 @@ export default function PrivacyPageEs() {
                 <strong className="text-text-primary">
                   Sobre las direcciones IP:
                 </strong>{" "}
-                no persistimos direcciones IP en nuestra base de datos de
-                analítica. La IP se usa de forma transitoria en el servidor
-                para: (i) el contraste con listas de bloqueo anti-abuso, (ii) la
-                consulta GeoLite2 descrita arriba cuando aplica, y (iii)
-                registro operativo con retención limitada. La IP nunca está
-                disponible para los Clientes en sus informes.
+                La IP se usa al recibir la petición para filtrar tráfico automatizado y aplicar exclusiones. No se guarda en la base de analítica ni se envía a las colas de procesamiento. La IP no está disponible para los Clientes en sus informes.
               </p>
               <p className="mt-3">
                 <strong className="text-text-primary">

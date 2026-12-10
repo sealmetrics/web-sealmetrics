@@ -176,35 +176,20 @@ export const blogPosts: BlogPost[] = [
     title: "FTC Seeks Comment on Enforcement Policy Statement Regarding Personalized Pricing: A Guide for eCommerce Brands",
     description: "Explore the implications of the FTC's latest stance on personalized pricing and how cookieless, privacy-first analytics can mitigate regulatory risks.",
     date: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-10",
     category: "Regulation",
     readTime: "8 min",
     author: AUTHORS.rafa,
     related: [],
   },
-  {
-    slug: "self-service-analytics-for-marketing-teams",
-    title: "Self-Service Analytics for Marketing Teams: How Sealmetrics Does It",
-    description:
-      "A marketing team gets a correct answer without opening a ticket. Traffic measured without cookies, 40+ named read-only tools instead of raw SQL, and BYOK or an isolated private AI instance.",
-    date: "2026-08-06",
-    dateModified: "2026-09-21",
-    category: "AI & Analytics",
-    readTime: "8 min",
-    author: AUTHORS.rafa,
-    related: [
-      "self-service-analytics-lens-ai",
-      "ai-agent-traffic-analytics",
-      "why-ga4-misses-traffic",
-    ],
-  },
+
   {
     slug: "best-web-analytics-tool",
     title: "The Best Web Analytics Tool: 12 Requirements That Decide It",
     description:
       "Not a vendor list. The 12 technical requirements a web analytics platform must meet — pixel weight, real time, cookieless collection, API, MCP — and how to test each one.",
     date: "2026-08-06",
-    dateModified: "2026-09-30",
+    dateModified: "2026-12-10",
     category: "Comparisons",
     readTime: "12 min",
     author: AUTHORS.rafa,
@@ -279,22 +264,7 @@ export const blogPosts: BlogPost[] = [
       "best-enterprise-analytics-platforms",
     ],
   },
-  {
-    slug: "self-service-analytics-lens-ai",
-    title: "How Sealmetrics Enables Self-Service Analytics With LENS AI",
-    description:
-      "Point an LLM at incomplete GA4 data and it invents answers. How complete cookieless data plus the Sealmetrics MCP let teams query their own analytics — no analyst in the loop.",
-    date: "2026-07-05",
-    dateModified: "2026-09-21",
-    category: "AI & Analytics",
-    readTime: "10 min",
-    author: AUTHORS.rafa,
-    related: [
-      "ai-agent-traffic-analytics",
-      "why-ga4-misses-traffic",
-      "best-enterprise-analytics-platforms",
-    ],
-  },
+
   {
     slug: "cookieless-analytics-for-ecommerce",
     title: "Cookieless Analytics for eCommerce: The 2026 Guide",
@@ -370,7 +340,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Ranked comparison of GA4, GA360, Adobe Analytics, Piwik PRO, Sealmetrics, Amplitude, Mixpanel, and Matomo for enterprise teams.",
     date: "2026-03-16",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-10",
     category: "Comparisons",
     readTime: "12 min",
     author: AUTHORS.sealmetrics,
@@ -460,7 +430,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "GA4 starts sampling at 10M events in Explorations. Adobe varies by contract. Piwik PRO: optional. Sealmetrics: never. We documented every threshold.",
     date: "2026-03-03",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-10",
     category: "Data Quality",
     readTime: "5 min",
     author: AUTHORS.rafa,
@@ -634,7 +604,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Compare 7 GA4 alternatives for eCommerce: pricing, data capture rates, EU compliance, and eCommerce features. From GA360 to cookieless platforms.",
     date: "2026-03-02",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-10",
     category: "Comparisons",
     readTime: "10 min",
     author: AUTHORS.rafa,
@@ -666,231 +636,33 @@ export const blogPosts: BlogPost[] = [
     author: AUTHORS.rafa,
     related: ["cnil-self-assessment-published", "uk-pecr-analytics-exemption", "cookieless-analytics-explained"],
   },
-  {
-    slug: "residency-is-not-sovereignty",
-    title: "Residency Is Not Sovereignty: The Question to Ask Your AI Analytics Vendor",
-    description:
-      "A European datacenter does not make your AI vendor European. The US CLOUD Act follows the company, not the server. How to tell the difference — and why it decides where your data can be reached.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "Privacy",
-    readTime: "6 min",
-    author: AUTHORS.rafa,
-    related: ["meet-seal-ai", "best-llm-for-data-analytics", "cookieless-analytics-explained"],
-  },
-  {
-    slug: "best-llm-for-data-analytics",
-    title: "The Best LLM for Data Analytics Isn't the One With the Highest Benchmark",
-    description:
-      "We ran 162 live queries across three open models against real analytics data to pick the AI inside Sealmetrics. What decided it wasn't MMLU — it was tool-calling, grounding, and a security flaw that only showed up in one language.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "AI",
-    readTime: "7 min",
-    author: AUTHORS.rafa,
-    related: ["meet-seal-ai", "residency-is-not-sovereignty", "we-measured-every-analytics-script"],
-  },
-  {
-    slug: "meet-seal-ai",
-    title: "Meet Seal AI: The Analytics Assistant That Never Sends Your Data to the US",
-    description:
-      "Ask your analytics questions in plain language and get grounded answers — with inference that runs in the EU only, retains nothing, and trains no one's model. How Seal AI works and why it's private by architecture, not by promise.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "Product",
-    readTime: "5 min",
-    author: AUTHORS.rafa,
-    related: ["residency-is-not-sovereignty", "seal-ai-vs-bring-your-own-key", "three-questions-to-ask-seal-ai", "best-llm-for-data-analytics"],
-  },
-  {
-    slug: "audit-your-analytics-ai-privacy",
-    title: "How to Audit Whether Your Analytics AI Is Really Private (5-Question Checklist)",
-    description:
-      "Five questions that separate a private AI vendor from one that just has a European datacenter — with what a good answer and an evasive answer look like for each.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "Privacy",
-    readTime: "7 min",
-    author: AUTHORS.rafa,
-    related: ["residency-is-not-sovereignty", "the-prompt-is-born-clean", "meet-seal-ai"],
-  },
-  {
-    slug: "analytics-if-data-privacy-framework-falls",
-    title: "What Happens to Your Analytics if the EU-US Data Privacy Framework Falls",
-    description:
-      "Safe Harbor fell. Privacy Shield fell. The Data Privacy Framework is under appeal at the CJEU with a fresh challenge announced. Which analytics setups would need re-papering overnight — and which are structurally immune.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "Regulation",
-    readTime: "6 min",
-    author: AUTHORS.rafa,
-    related: ["residency-is-not-sovereignty", "audit-your-analytics-ai-privacy", "eu-ai-act-for-marketers"],
-  },
-  {
-    slug: "the-prompt-is-born-clean",
-    title: "The Prompt Is Born Clean: Why Cookieless Analytics Makes Private AI Simple",
-    description:
-      "Most privacy work for AI is damage limitation, because the data was personal to begin with. If your analytics stores no IPs, sets no cookies and keeps no persistent visitor identifier, there is far less to protect before anything reaches the model.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "Privacy",
-    readTime: "5 min",
-    author: AUTHORS.rafa,
-    related: ["meet-seal-ai", "audit-your-analytics-ai-privacy", "cookieless-analytics-explained"],
-  },
-  {
-    slug: "eu-ai-act-for-marketers",
-    title: "The EU AI Act for Marketers, Without the Jargon",
-    description:
-      "What actually lands on a marketing team using AI analytics: provider vs deployer, the Article 50 transparency duty from 2 August 2026, and why open-weight models are easier to audit than a closed API that can change silently.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "Regulation",
-    readTime: "7 min",
-    author: AUTHORS.rafa,
-    related: ["analytics-if-data-privacy-framework-falls", "residency-is-not-sovereignty", "open-weights-exit-strategy"],
-  },
-  {
-    slug: "we-changed-our-ai-model-twice",
-    title: "We Changed Our AI Model Twice in Three Weeks — And That's the Point",
-    description:
-      "Gemma 4 looped. Mistral Small refused things it shouldn't. gpt-oss-120b held. The full lineage of how we picked the model inside Sealmetrics, including the two picks we got wrong.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "AI",
-    readTime: "6 min",
-    author: AUTHORS.rafa,
-    related: ["how-we-benchmark-our-own-ai", "best-llm-for-data-analytics", "public-llm-benchmarks-vs-your-use-case"],
-  },
-  {
-    slug: "how-we-benchmark-our-own-ai",
-    title: "How We Benchmark Our Own AI (And Why We Publish the Runs We Threw Away)",
-    description:
-      "A methodology you can copy: test on the real stack, compute ground truth from your database, grade deterministically before you let any model judge, and archive the runs you discard. A benchmark that hides those is a demo.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "AI",
-    readTime: "8 min",
-    author: AUTHORS.rafa,
-    related: ["we-changed-our-ai-model-twice", "rival-model-as-judge", "our-ai-got-it-wrong-in-production"],
-  },
-  {
-    slug: "our-ai-got-it-wrong-in-production",
-    title: "Our AI Got It Wrong in Production — And Our Own Test Caught It",
-    description:
-      "A model asked for a comparison returned a chart with two y-axis keys instead of one. Strict validation rejected it and the whole answer died with it. Three rules for anyone shipping LLM structured output.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "AI",
-    readTime: "6 min",
-    author: AUTHORS.rafa,
-    related: ["how-we-benchmark-our-own-ai", "grounding-analytics-ai", "we-changed-our-ai-model-twice"],
-  },
-  {
-    slug: "prompt-injection-is-language-dependent",
-    title: "The Security Flaw That Only Appears When You Test Your AI in Two Languages",
-    description:
-      "The same injected instruction was ignored in every Spanish run and obeyed in English. Safety alignment is trained unevenly across languages — and a monolingual evaluation will certify a vulnerable model as safe.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "AI",
-    readTime: "6 min",
-    author: AUTHORS.rafa,
-    related: ["how-we-benchmark-our-own-ai", "best-llm-for-data-analytics", "meet-seal-ai"],
-  },
-  {
-    slug: "rival-model-as-judge",
-    title: "Why We Let a Rival Model Grade Our AI Benchmark",
-    description:
-      "LLM judges favour their own family. So we gave the scoring pen to our winner's direct competitor, kept it away from anything objective, and published the limitation we couldn't fix.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "AI",
-    readTime: "5 min",
-    author: AUTHORS.rafa,
-    related: ["how-we-benchmark-our-own-ai", "public-llm-benchmarks-vs-your-use-case", "prompt-injection-is-language-dependent"],
-  },
-  {
-    slug: "public-llm-benchmarks-vs-your-use-case",
-    title: "Public LLM Benchmarks Won't Tell You Which Model to Ship",
-    description:
-      "MMLU measures knowledge in a vacuum. Your product needs tool-calling, grounding and latency under real tool loops. How to read agentic benchmarks' footnotes — and a five-step method to evaluate a model yourself.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "AI",
-    readTime: "7 min",
-    author: AUTHORS.rafa,
-    related: ["best-llm-for-data-analytics", "grounding-analytics-ai", "we-changed-our-ai-model-twice"],
-  },
-  {
-    slug: "grounding-analytics-ai",
-    title: "Grounding: Why a Good Analytics AI Shouldn't 'Know' Anything",
-    description:
-      "A general chatbot answers from memory. An analytics assistant must answer only from data fetched at query time. Why the model we ship scores badly on world knowledge — and why that is exactly right.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "AI",
-    readTime: "6 min",
-    author: AUTHORS.rafa,
-    related: ["best-llm-for-data-analytics", "our-ai-got-it-wrong-in-production", "meet-seal-ai"],
-  },
-  {
-    slug: "open-weights-exit-strategy",
-    title: "Open Weights as an Exit Strategy: Never Be Hostage to an AI Vendor",
-    description:
-      "With a closed API you rent behaviour you cannot inspect, that can change under you silently, at prices set unilaterally. With open weights you can pin the version, move hosts, or run it yourself.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "AI",
-    readTime: "6 min",
-    author: AUTHORS.rafa,
-    related: ["residency-is-not-sovereignty", "best-llm-for-data-analytics", "eu-ai-act-for-marketers"],
-  },
-  {
-    slug: "seal-ai-vs-bring-your-own-key",
-    title: "Seal AI vs Bring-Your-Own-Key: When to Use Each",
-    description:
-      "Seal AI is the default so privacy doesn't depend on a checkbox. But you can bring your own OpenAI, Anthropic, Gemini or DeepSeek key. An honest guide to what each option costs you — including the data-transfer analysis you inherit.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "Product",
-    readTime: "5 min",
-    author: AUTHORS.rafa,
-    related: ["meet-seal-ai", "residency-is-not-sovereignty", "three-questions-to-ask-seal-ai"],
-  },
-  {
-    slug: "three-questions-to-ask-seal-ai",
-    title: "Three Questions to Ask Your Analytics AI Today",
-    description:
-      "A period comparison, a drill-down with reasoning, and an engagement check — what to ask, what happens under the hood, and how to verify the answer came from your data.",
-    date: "2026-07-24",
-    dateModified: "2026-07-28",
-    category: "Product",
-    readTime: "4 min",
-    author: AUTHORS.rafa,
-    related: ["meet-seal-ai", "seal-ai-vs-bring-your-own-key", "grounding-analytics-ai"],
-  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   // Migrated from the docs blog (docs.sealmetrics.com/blog) in December 2026.
   // dateModified is the claims revision of 3 Dec 2026 (docs-kit/content-changes/docs-blog.md).
-  {
-    slug: "seal-ai-private-launch",
-    title: "Introducing Seal AI Private: AI for Your Analytics, Processed in the EU",
-    description:
-      "Seal AI Private is Sealmetrics' EU-hosted, platform-managed AI for LENS: chat processed in Paris, no prompt retention, no API key required.",
-    date: "2026-07-23",
-    dateModified: "2026-12-03",
-    category: "Product",
-    readTime: "6 min",
-    author: AUTHORS.rafa,
-    related: ["meet-seal-ai", "seal-ai-vs-bring-your-own-key", "residency-is-not-sovereignty"],
-  },
+
   {
     slug: "google-analytics-vs-sealmetrics",
     title: "Sealmetrics vs Google Analytics: A 2026 Comparison",
     description:
       "Sealmetrics vs Google Analytics 4: consent-driven data loss, IP handling, transfers, features, AI, pricing and migration, with GA4 facts sourced.",
     date: "2026-07-05",
-    dateModified: "2026-12-03",
+    dateModified: "2026-12-10",
     category: "Comparisons",
     readTime: "21 min",
     author: AUTHORS.rafa,
@@ -902,7 +674,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Sealmetrics vs Plausible compared: IP handling, retention, features, AI and pricing, with every Plausible fact sourced and checked on 3 Dec 2026.",
     date: "2026-07-05",
-    dateModified: "2026-12-03",
+    dateModified: "2026-12-10",
     category: "Comparisons",
     readTime: "19 min",
     author: AUTHORS.rafa,
@@ -974,7 +746,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "What the GDPR and ePrivacy ask of web analytics: legal bases, a checklist, country notes and where cookieless measurement fits.",
     date: "2025-11-18",
-    dateModified: "2026-12-03",
+    dateModified: "2026-12-10",
     category: "Regulation",
     readTime: "18 min",
     author: AUTHORS.rafa,

@@ -30,7 +30,7 @@ const SNAPSHOT = path.join(__dirname, 'docs-openapi-snapshot.json');
 // The spec we PUBLISH (sealmetrics.com/docs/openapi.json). A documented endpoint
 // must also be in it, or clients generated from the spec cannot call it.
 const PUBLISHED = path.join(ROOT, 'public/docs/openapi.json');
-const SCOPES = ['content/docs/api', 'content/docs/lens/api'];
+const SCOPES = ['content/docs/api'];
 const METHODS = 'GET|POST|PUT|PATCH|DELETE';
 
 // ---------- load spec ----------

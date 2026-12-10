@@ -13,6 +13,8 @@ Prompts crafted for online stores that need to grow revenue, defend margin, and 
 ## SEAL-056 — Cart-to-purchase ratio by category
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 30 days:
 
 For every product category (property `category` on add_to_cart and on conversion_items):
@@ -30,6 +32,8 @@ Output: 1 main table + a "deep dive next" section.
 ## SEAL-057 — Discount code attribution
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 90 days.
 
 For every utm_campaign that includes a discount code (property `discount_code` present on conversion):
@@ -45,11 +49,13 @@ End with a 3-bullet recommendation: which discounts to keep, which to retire, wh
 ## SEAL-058 — Worst product detail pages
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 30 days:
 
 Filter to product detail pages (URL pattern: {pdp_url_pattern} or content group `product_detail`) with more than 500 visits per month.
 
-For each: URL, pageviews, entrances, add_to_cart, purchases, CR, bounce rate, average time on page.
+For each: URL, pageviews, entrances, add_to_cart, purchases, CR, bounce rate.
 
 Identify the 10 worst by combined low CR + low add_to_cart. For each, propose a likely cause (price, photos, stock, copy, reviews).
 
@@ -61,6 +67,8 @@ Output: 1 ranking table + 10 hypothesis cards.
 ## SEAL-059 — Revenue by your own customer-type property
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 90 days.
 
 Split purchases by the `customer_type` property (new / returning) that the site sends with each purchase event. Sealmetrics does not recognise returning visitors on its own, so this prompt only works if the store sends that property from its own customer records.
@@ -77,6 +85,8 @@ End with a 3-bullet recommendation: how to allocate budget between acquisition a
 ## SEAL-060 — Top categories by revenue and CR
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 90 days, cross content groups with conversion_items by category.
 
 Per category: entrances to category landing pages, conversions, CR, revenue, AOV, % share of total revenue.

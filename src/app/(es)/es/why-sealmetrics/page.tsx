@@ -540,12 +540,12 @@ function FiveOutcomes() {
             </p>
           </article>
 
-          {/* 04 · IA que no entrena a nadie */}
+          {/* 04 · Tu asistente, conectado al dato observado */}
           <article className="md:col-span-2 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
               <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">04</span>
               <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
-                IA que no entrena a nadie
+                Tu asistente, conectado al dato observado
               </h3>
             </div>
             <div className="grid gap-2">
@@ -555,13 +555,13 @@ function FiveOutcomes() {
               <div className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
                 <span className="font-mono text-[10.5px] uppercase tracking-[0.08em] text-muted-light">
-                  LENS IA privada · responde en la UE
+                  MCP de solo lectura · tu proveedor de IA
                 </span>
               </div>
             </div>
             <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
               <Link href="/es/ai-analytics" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
-                IA privada
+                Conexión con tu asistente
               </Link>{" "}
               o tu propia clave — tus datos no alimentan ningún algoritmo.
             </p>
@@ -796,7 +796,7 @@ function ComparisonAnchor() {
     { label: "Recogida de tráfico UE", ga4: "Con gate", ga360: "Con gate", adobe: "Con gate de consentimiento", seal: "Sin cookies ni identificador persistente guardado" },
     { label: "Atribución", ga4: "Modelada", ga360: "Modelada + muestreada", adobe: "Solo datos consentidos", seal: "Last-click sobre eventos agregados observados" },
     { label: "Transferencias UE–EE. UU.", ga4: "Sí · CCT + DPF (Google, nov 2026)", ga360: "Sí · CCT + DPF (Google, nov 2026)", adobe: "Puede transferir a EE. UU. · CCT + DPF (Adobe, nov 2026)", seal: "Los datos de analítica permanecen en la UE" },
-    { label: "Tus datos e IA", ga4: "Ecosistema Google", ga360: "Ecosistema Google", adobe: "Ecosistema Adobe", seal: "IA privada o BYOK" },
+    { label: "Tus datos e IA", ga4: "Ecosistema Google", ga360: "Ecosistema Google", adobe: "Ecosistema Adobe", seal: "MCP de solo lectura para tu asistente" },
     { label: "Setup", ga4: "Plan de etiquetado + CMP", ga360: "Meses", adobe: "Meses", seal: "5–30 minutos según plataforma" },
     { label: "Coste", ga4: "Gratis", ga360: "~50–175K$/año", adobe: "~50–200K$/año", seal: "Desde 499 €/mes en anual" },
   ];
@@ -886,70 +886,7 @@ function CrossIcon() {
 }
 
 function PrivateAI() {
-  return (
-    <section className="py-24 bg-paper-white border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
-        <div className="max-w-[52ch] mb-12">
-          <span className="eyebrow mb-5">Tus datos, tus algoritmos</span>
-          <h2 className="h-section mt-5">
-            IA sobre tus números — <em>sin alimentar los de nadie más.</em>
-          </h2>
-        </div>
-
-        <div className="grid md:grid-cols-[1.6fr_1fr] gap-4 items-stretch">
-          {/* Frontera UE */}
-          <div className="border-2 border-acid-ink rounded-card p-6 md:p-8 bg-paper-white relative">
-            <span className="absolute -top-3 left-6 bg-paper-white px-3 font-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-bold">
-              Frontera UE — tus datos nunca la cruzan
-            </span>
-            <div className="grid sm:grid-cols-[1fr_auto_1fr] gap-4 items-center h-full">
-              <div className="bg-paper border border-line-light rounded-card p-6 text-center">
-                <div className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-muted-light font-semibold mb-2">
-                  Tus datos de analítica
-                </div>
-                <div className="text-[19px] font-semibold text-ink">UE</div>
-              </div>
-              <div className="text-muted-light text-[22px] text-center rotate-90 sm:rotate-0" aria-hidden>
-                ⇄
-              </div>
-              <div className="bg-paper border border-line-light rounded-card p-6 text-center">
-                <div className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-muted-light font-semibold mb-2">
-                  LENS IA privada
-                </div>
-                <div className="text-[19px] font-semibold text-ink">gpt-oss-120b · París</div>
-              </div>
-            </div>
-          </div>
-
-          {/* A lo que nunca llegan */}
-          <div className="border border-line-light rounded-card p-6 md:p-8 bg-paper-white">
-            <div className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-muted-light font-bold mb-4">
-              Sin camino hacia
-            </div>
-            <ul className="grid gap-3">
-              {["Entrenamiento de modelos de terceros", "Algoritmos de plataformas de ads", "Tus competidores"].map((x) => (
-                <li key={x} className="flex items-center gap-3 text-[15px] text-ink">
-                  <CrossIcon />
-                  {x}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-
-        <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2">
-          {["LENS IA privada", "BYOK · Anthropic / OpenAI / Gemini / DeepSeek", "MCP · 40+ herramientas de solo lectura"].map((c) => (
-            <span key={c} className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink bg-paper-white border border-line-light rounded-full px-4 py-1.5">
-              {c}
-            </span>
-          ))}
-          <Link href="/es/ai-analytics" className="text-[14px] text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink ml-auto">
-            Ver la capa de IA →
-          </Link>
-        </div>
-      </div>
-    </section>
-  );
+  return <section className="py-24 bg-paper-white"><div className="max-w-[900px] mx-auto px-5"><h2 className="h-section">Tu asistente, tus condiciones de procesamiento</h2><p>El MCP alojado de Sealmetrics es de solo lectura. Los resultados llegan al asistente que conectes y se tratan bajo las condiciones de su proveedor. Revisa su ubicación de procesamiento y su política de uso del dato.</p></div></section>;
 }
 
 /* ============================================
