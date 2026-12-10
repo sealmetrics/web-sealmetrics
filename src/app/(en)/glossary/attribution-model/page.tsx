@@ -43,22 +43,22 @@ export default function AttributionModelPage() {
       <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Attribution Model" }]} />
       <JsonLd data={definedTermSchema({ name: "Attribution Model", description: "Rules that determine how conversion credit is distributed across marketing touchpoints in a customer journey.", url: "/glossary/attribution-model", related: [{ name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Attribution Model", url: "/glossary/attribution-model" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Attribution Model</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Attribution Model</h1>
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               A set of rules that determines how conversion credit is distributed across the touchpoints in a customer journey. Common models include first-touch, last-touch, linear, time-decay, and data-driven attribution.
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Types of attribution models</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Types of attribution models</h2>
           <p>
             Every conversion has a path &mdash; a sequence of interactions (ad clicks, organic searches, email opens, direct visits) that led to the final action. Attribution models define how to assign value across that path:
           </p>
@@ -70,7 +70,7 @@ export default function AttributionModelPage() {
             &mdash; <strong className="font-medium">Data-driven</strong> uses machine learning to calculate each touchpoint&rsquo;s actual contribution based on conversion probability. Google removed all other models from GA4 in late 2023, making data-driven the default.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Why attribution needs complete data</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Why attribution needs complete data</h2>
           <p>
             Every attribution model &mdash; from the simplest last-touch to the most sophisticated data-driven &mdash; depends on seeing the full journey. When <Link href="/glossary/data-loss-in-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analytics data loss</Link> removes touchpoints &mdash; 29% of visits on Incapto&rsquo;s Shopify store over 48 days, a different share on every site &mdash; the model works on a fragment of reality.
           </p>
@@ -81,9 +81,9 @@ export default function AttributionModelPage() {
             <Link href="/glossary/multi-touch-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Multi-touch attribution</Link> needs more than complete data &mdash; it needs a persistent identifier linking the same visitor&rsquo;s touchpoints across sessions, which is exactly the cookie dependency that causes the data loss above. <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics</Link> closes a different gap: it captures touchpoints within a session without that identifier and without cookies, which is why models built on it &mdash; like <Link href="/glossary/last-click-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">last-click</Link> &mdash; run on session-scoped data instead of a cross-session profile.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Attribution model comparison</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Attribution model comparison</h2>
           <div className="overflow-x-auto">
-            <table className="w-full text-[0.92rem] leading-[1.6] border-collapse">
+            <table className="w-full text-small leading-[1.6] border-collapse">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left font-medium text-text-primary py-3 pr-4">Model</th>
@@ -120,7 +120,7 @@ export default function AttributionModelPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[0.9rem] text-text-tertiary mt-3">
+          <p className="text-small text-text-tertiary mt-3">
             Note: GA4 deprecated all models except data-driven and last-click in November 2023. Data-driven attribution requires sufficient conversion volume and &mdash; critically &mdash; complete data to produce reliable results.
           </p>
         </div>
@@ -130,7 +130,7 @@ export default function AttributionModelPage() {
         <RelatedGlossaryTerms slug="attribution-model" />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Learn more: <Link href="/blog/multi-touch-attribution-complete-data" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Multi-Touch Attribution with Complete Data</Link> &middot; <Link href="/product" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Sealmetrics Product</Link>
           </p>
         </div>

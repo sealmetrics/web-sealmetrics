@@ -65,7 +65,7 @@ function VideoCard({
       {/* Corporate thumbnail */}
       <div className="relative aspect-video bg-night flex items-center justify-center overflow-hidden">
         {/* Category label */}
-        <span className="absolute top-3 left-3 text-[0.6rem] font-medium tracking-[0.08em] uppercase text-muted-dark">
+        <span className="absolute top-3 left-3 text-label font-medium tracking-[0.08em] uppercase text-muted-dark">
           {category}
         </span>
         {/* Play button */}
@@ -90,19 +90,19 @@ function VideoCard({
           className="absolute bottom-3 left-3 h-4 w-auto opacity-25"
         />
         {/* Duration */}
-        <span className="absolute bottom-3 right-3 text-[0.65rem] font-mono font-medium text-muted-dark bg-white/10 rounded-chip px-1.5 py-0.5">
+        <span className="absolute bottom-3 right-3 text-label font-mono font-medium text-muted-dark bg-white/10 rounded-chip px-1.5 py-0.5">
           {video.duration}
         </span>
       </div>
       {/* Info */}
       <div className="p-5">
-        <h3 className="text-[0.9rem] font-medium text-ink mb-1.5 leading-snug">
+        <h3 className="text-small font-medium text-ink mb-1.5 leading-snug">
           {video.title}
         </h3>
-        <p className="text-[0.8rem] text-muted-light leading-relaxed mb-2">
+        <p className="text-small text-muted-light leading-relaxed mb-2">
           {video.description}
         </p>
-        <span className="text-[0.7rem] text-muted-light">
+        <span className="text-label text-muted-light">
           In Spanish — English version coming soon
         </span>
       </div>
@@ -141,7 +141,7 @@ function VideoModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="w-full max-w-[900px] max-h-[90vh] bg-paper-white border border-line-light rounded-card overflow-hidden shadow-float grid grid-rows-[auto_1fr] sm:grid-rows-[1fr_auto]">
+      <div className="w-full max-w-mid max-h-[90vh] bg-paper-white border border-line-light rounded-card overflow-hidden shadow-float grid grid-rows-[auto_1fr] sm:grid-rows-[1fr_auto]">
         {/* Close button */}
         <button
           type="button"
@@ -184,8 +184,8 @@ function VideoModal({
               >
                 <polygon points="8,5 20,12 8,19" />
               </svg>
-              <span className="text-[0.85rem]">{video.title}</span>
-              <span className="text-[0.7rem] text-dim-light">
+              <span className="text-small">{video.title}</span>
+              <span className="text-label text-dim-light">
                 Video embed URL not configured yet
               </span>
             </div>
@@ -194,16 +194,16 @@ function VideoModal({
 
         {/* CTA section */}
         <div className="p-8 sm:p-10 border-t border-line-light">
-          <h3 className="font-semibold tracking-[-0.03em] text-[1.3rem] sm:text-[1.5rem] text-ink mb-3 leading-tight">
+          <h3 className="font-semibold tracking-[-0.03em] text-lede sm:text-h3 text-ink mb-3 leading-tight">
             {video.ctaHeadline}
           </h3>
-          <p className="text-[0.9rem] text-muted-light leading-relaxed mb-6 max-w-[480px]">
+          <p className="text-small text-muted-light leading-relaxed mb-6 max-w-[480px]">
             {video.ctaText}
           </p>
           <div data-md="skip" className="flex flex-wrap gap-3">
             <Link
               href="/demo"
-              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-[15px] font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
             >
               Book a Demo →
             </Link>
@@ -211,7 +211,7 @@ function VideoModal({
               href="https://my.sealmetrics.com/register"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-[15px] font-medium text-ink no-underline transition hover:bg-paper-white"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white"
             >
               Start free
             </a>
@@ -239,13 +239,13 @@ export function VideoGrid() {
 
   return (
     <>
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           {/* The grid had no heading at all, so the card titles below sat as
               h3 directly under the page h1. This names the section and
               restores the outline. */}
           <h2 className="headline-section mb-8">Product demos and tutorials</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-[800px]">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-text">
             {videos.map((video) => (
               <VideoCard
                 key={video.title}

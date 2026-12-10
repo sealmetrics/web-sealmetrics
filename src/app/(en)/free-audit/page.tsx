@@ -42,16 +42,16 @@ export default function FreeAuditPage() {
         ])}
       />
 
-      <section className="max-w-[1200px] mx-auto px-6 sm:px-10 py-16 sm:py-20">
+      <section className="max-w-page mx-auto px-6 sm:px-10 py-16 sm:py-20">
         {/* Hero */}
-        <header className="max-w-[760px] mb-12 sm:mb-16">
-          <p className="text-[0.75rem] font-medium tracking-[0.06em] uppercase text-text-tertiary mb-4">
+        <header className="max-w-text mb-12 sm:mb-16">
+          <p className="text-label font-medium tracking-[0.06em] uppercase text-text-tertiary mb-4">
             Free tool
           </p>
-          <h1 className="font-serif text-[2.4rem] sm:text-[3rem] leading-[1.1] text-text-primary mb-5">
+          <h1 className="font-serif text-h2 sm:text-h1 leading-[1.1] text-text-primary mb-5">
             Are your pixels firing before consent?
           </h1>
-          <p className="text-[1.05rem] text-text-secondary leading-relaxed">
+          <p className="text-body text-text-secondary leading-relaxed">
             Most eCommerce sites unknowingly fire GA4, Meta, and Google Ads
             tracking before users accept cookies. That is a GDPR violation —
             and a reason for CNIL, AEPD, and other EU regulators to fine you.
@@ -66,10 +66,10 @@ export default function FreeAuditPage() {
           {/* Right column: what's inside the report */}
           <aside>
             <div className="bg-white border border-warm-100 rounded-box p-7 sm:p-8">
-              <h3 className="font-serif text-[1.1rem] text-text-primary mb-5">
+              <h3 className="font-serif text-body text-text-primary mb-5">
                 What is in your report
               </h3>
-              <ul className="space-y-4 text-[0.85rem] text-text-secondary leading-relaxed">
+              <ul className="space-y-4 text-small text-text-secondary leading-relaxed">
                 <li className="flex gap-3">
                   <span className="text-text-tertiary flex-shrink-0">—</span>
                   <span>
@@ -126,10 +126,10 @@ export default function FreeAuditPage() {
             </div>
 
             <div className="mt-5 p-5 border border-warm-100 rounded-box bg-paper">
-              <p className="text-[0.75rem] text-text-tertiary uppercase tracking-wider mb-2">
+              <p className="text-label text-text-tertiary uppercase tracking-wider mb-2">
                 How it works
               </p>
-              <ol className="space-y-2 text-[0.8rem] text-text-secondary leading-relaxed">
+              <ol className="space-y-2 text-small text-text-secondary leading-relaxed">
                 <li>
                   <span className="font-mono text-text-tertiary mr-1.5">
                     01
@@ -162,25 +162,25 @@ export default function FreeAuditPage() {
 
       {/* FAQ */}
       <section className="border-t border-warm-100 bg-paper-white">
-        <div className="max-w-[760px] mx-auto px-6 sm:px-10 py-16 sm:py-20">
-          <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] text-text-primary mb-10">
+        <div className="max-w-text mx-auto px-6 sm:px-10 py-16 sm:py-20">
+          <h2 className="font-serif text-title sm:text-h2 text-text-primary mb-10">
             Common questions
           </h2>
           <div className="space-y-8">
             <div>
-              <h3 className="font-serif text-[1.1rem] text-text-primary mb-2">
+              <h3 className="font-serif text-body text-text-primary mb-2">
                 Is this really free?
               </h3>
-              <p className="text-[0.9rem] text-text-secondary leading-relaxed">
+              <p className="text-small text-text-secondary leading-relaxed">
                 Yes. One audit per email per day. We use your email only to send
                 you the audit report. We won&apos;t add you to any mailing list.
               </p>
             </div>
             <div>
-              <h3 className="font-serif text-[1.1rem] text-text-primary mb-2">
+              <h3 className="font-serif text-body text-text-primary mb-2">
                 What data do you collect about my site?
               </h3>
-              <p className="text-[0.9rem] text-text-secondary leading-relaxed">
+              <p className="text-small text-text-secondary leading-relaxed">
                 Only metadata about network requests (URLs, methods, timing)
                 and the consent state at each request. We do not store the HTML
                 of your page or any personal data of visitors that might appear
@@ -188,10 +188,10 @@ export default function FreeAuditPage() {
               </p>
             </div>
             <div>
-              <h3 className="font-serif text-[1.1rem] text-text-primary mb-2">
+              <h3 className="font-serif text-body text-text-primary mb-2">
                 My site has Cloudflare. Will it work?
               </h3>
-              <p className="text-[0.9rem] text-text-secondary leading-relaxed">
+              <p className="text-small text-text-secondary leading-relaxed">
                 Cloudflare sometimes blocks automated browsers. If that
                 happens, the report explicitly says &quot;audit
                 inconclusive&quot; rather than reporting false findings.
@@ -200,10 +200,10 @@ export default function FreeAuditPage() {
               </p>
             </div>
             <div>
-              <h3 className="font-serif text-[1.1rem] text-text-primary mb-2">
+              <h3 className="font-serif text-body text-text-primary mb-2">
                 Does the audit click &quot;buy&quot; on my site?
               </h3>
-              <p className="text-[0.9rem] text-text-secondary leading-relaxed">
+              <p className="text-small text-text-secondary leading-relaxed">
                 No. We navigate up to the checkout page and stop before any
                 payment step. We never submit forms with real customer data or
                 trigger real orders.

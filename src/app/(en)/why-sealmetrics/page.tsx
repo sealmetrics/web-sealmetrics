@@ -56,9 +56,9 @@ const LOST_HATCH = {
 function Hero() {
   return (
     <section className="relative overflow-hidden bg-paper pt-10 md:pt-14 pb-14">
-      <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
-        <div className="inline-flex items-center gap-3 bg-paper-white border border-line-light rounded-full px-4 py-1.5 text-[13px] text-ink mb-10">
-          <span className="bg-line-light text-ink px-2.5 py-1 rounded-chip text-[10px] font-semibold font-mono tracking-[0.08em] uppercase">
+      <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="inline-flex items-center gap-3 bg-paper-white border border-line-light rounded-full px-4 py-1.5 text-small text-ink mb-10">
+          <span className="bg-line-light text-ink px-2.5 py-1 rounded-chip text-label font-semibold font-mono tracking-[0.08em] uppercase">
             Audited
           </span>
           <Link href="/case-studies/palladium-hotel-group" className="text-ink border-b border-line-light-2 hover:border-ink no-underline">
@@ -72,7 +72,7 @@ function Hero() {
 
         <p
           className="text-muted-light mt-7 mx-auto max-w-[52ch] leading-[1.55]"
-          style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
+          style={{ fontSize: "var(--text-lede)" }}
         >
           Sealmetrics measures observed traffic and sales without cookies or browser
           identifiers, then applies last-click attribution to those aggregate events.
@@ -80,7 +80,7 @@ function Hero() {
 
         <DualCTA locale="en" className="justify-center mt-8" />
 
-        <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 mt-6 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
+        <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 mt-6 font-mono text-label uppercase tracking-[0.08em] text-muted-light">
           {["Privacy-led architecture", "No persistent identifiers", "EU processing", "EU-hosted"].map((b) => (
             <span key={b} className="inline-flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
@@ -135,8 +135,8 @@ function WhereDataDies() {
   ];
 
   return (
-    <section className="py-24 bg-paper-white border-t border-line-light">
-      <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="max-w-[52ch] mb-12">
           <span className="eyebrow mb-5">The problem, in one picture</span>
           <h2 className="h-section mt-5">
@@ -148,8 +148,8 @@ function WhereDataDies() {
           {rows.map((r) => (
             <div key={r.label} className="grid md:grid-cols-[240px_1fr] gap-2 md:gap-6 items-center">
               <div>
-                <div className="text-[15px] font-semibold text-ink leading-tight">{r.label}</div>
-                <div className="font-mono text-[10.5px] uppercase tracking-[0.08em] text-muted-light mt-1">
+                <div className="text-small font-semibold text-ink leading-tight">{r.label}</div>
+                <div className="font-mono text-label uppercase tracking-[0.08em] text-muted-light mt-1">
                   {r.note}
                 </div>
               </div>
@@ -165,13 +165,13 @@ function WhereDataDies() {
                     </>
                   ) : (
                     <div className="h-full w-full flex items-center justify-center border border-dashed border-negative-light/50 rounded-[4px]">
-                      <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-negative-light font-semibold">
+                      <span className="font-mono text-label uppercase tracking-[0.1em] text-negative-light font-semibold">
                         unknowable from this data
                       </span>
                     </div>
                   )}
                 </div>
-                <div className={`font-mono text-[18px] font-semibold tabular-nums w-20 text-right ${r.valueClass}`}>
+                <div className={`font-mono text-body font-semibold tabular-nums w-20 text-right ${r.valueClass}`}>
                   {r.value}
                 </div>
               </div>
@@ -182,13 +182,13 @@ function WhereDataDies() {
         <div className="mt-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-line-light">
           <p
             className="text-ink font-medium leading-[1.3] max-w-[36ch]"
-            style={{ fontSize: "clamp(20px, 2.2vw, 27px)", letterSpacing: "-0.02em" }}
+            style={{ fontSize: "var(--text-title)", letterSpacing: "-0.02em" }}
           >
             The ROAS you defend on Monday <em className="italic-accent">is computed on the last bar.</em>
           </p>
           <Link
             href="/data-loss-calculator"
-            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-[15px] font-medium text-ink no-underline transition hover:bg-paper-white shrink-0"
+            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white shrink-0"
           >
             Calculate your data loss →
           </Link>
@@ -244,14 +244,14 @@ function ChannelDistortion() {
   ];
 
   return (
-    <section className="py-24 bg-paper-white border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="max-w-[54ch] mb-12">
           <span className="eyebrow mb-5">The shape of the loss</span>
           <h2 className="h-section mt-5">
             Consent loss <em>isn&apos;t distributed evenly.</em>
           </h2>
-          <p className="text-[17px] leading-[1.6] text-muted-light mt-6">
+          <p className="text-body leading-[1.6] text-muted-light mt-6">
             The example below is illustrative. In our experience with clients, between 40% and
             60% of traffic doesn&apos;t accept cookies; your actual rate must be measured on your own site. If you lost conversions at random, you&apos;d see a smaller picture
             with the same proportions — and decide the same way. But cookie rejection rates
@@ -265,11 +265,11 @@ function ChannelDistortion() {
           {/* How GA4 sees it */}
           <article className="bg-paper-white border border-line-light rounded-card p-7">
             <div className="flex items-center gap-3 mb-6">
-              <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
+              <span className="font-mono text-label uppercase tracking-[0.1em] text-muted-light font-semibold">
                 How GA4 sees it
               </span>
               <span
-                className="font-mono text-[10px] font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1"
+                className="font-mono text-label font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1"
                 style={{ backgroundColor: "rgba(181,66,59,0.08)", color: "var(--color-negative-light)" }}
               >
                 Skewed
@@ -278,7 +278,7 @@ function ChannelDistortion() {
             <div className="grid gap-3.5">
               {ga4View.map((r) => (
                 <div key={r.label} className="grid grid-cols-[120px_1fr_44px] items-center gap-3">
-                  <span className="font-mono text-[10.5px] uppercase tracking-[0.05em] text-muted-light">{r.label}</span>
+                  <span className="font-mono text-label uppercase tracking-[0.05em] text-muted-light">{r.label}</span>
                   <div className="h-5 rounded-[3px] bg-line-light overflow-hidden">
                     <div
                       className="h-full rounded-[3px]"
@@ -286,14 +286,14 @@ function ChannelDistortion() {
                     />
                   </div>
                   <span
-                    className={`font-mono text-[12px] font-semibold tabular-nums text-right ${r.alert ? "text-negative-light" : "text-ink"}`}
+                    className={`font-mono text-label font-semibold tabular-nums text-right ${r.alert ? "text-negative-light" : "text-ink"}`}
                   >
                     {r.share}
                   </span>
                 </div>
               ))}
             </div>
-            <p className="text-[14px] leading-[1.55] text-muted-light mt-6 pt-5 border-t border-line-light">
+            <p className="text-small leading-[1.55] text-muted-light mt-6 pt-5 border-t border-line-light">
               Social looks like the weak channel; brand and direct look like the heroes.{" "}
               <strong className="font-semibold text-negative-light">The logical call: cut social.</strong>
             </p>
@@ -302,17 +302,17 @@ function ChannelDistortion() {
           {/* Reality */}
           <article className="bg-paper-white border border-acid-ink/30 rounded-card p-7">
             <div className="flex items-center gap-3 mb-6">
-              <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
+              <span className="font-mono text-label uppercase tracking-[0.1em] text-muted-light font-semibold">
                 Observed data — cookieless
               </span>
-              <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1 bg-acid-dim text-brand">
+              <span className="font-mono text-label font-semibold uppercase tracking-[0.06em] rounded-full px-2.5 py-1 bg-acid-dim text-brand">
                 Aggregate
               </span>
             </div>
             <div className="grid gap-3.5">
               {realView.map((r) => (
                 <div key={r.label} className="grid grid-cols-[120px_1fr_44px] items-center gap-3">
-                  <span className="font-mono text-[10.5px] uppercase tracking-[0.05em] text-muted-light">{r.label}</span>
+                  <span className="font-mono text-label uppercase tracking-[0.05em] text-muted-light">{r.label}</span>
                   <div className="h-5 rounded-[3px] bg-line-light overflow-hidden">
                     <div
                       className="h-full rounded-[3px]"
@@ -323,48 +323,48 @@ function ChannelDistortion() {
                     />
                   </div>
                   <span
-                    className={`font-mono text-[12px] font-semibold tabular-nums text-right ${r.hero ? "text-brand" : "text-ink"}`}
+                    className={`font-mono text-label font-semibold tabular-nums text-right ${r.hero ? "text-brand" : "text-ink"}`}
                   >
                     {r.share}
                   </span>
                 </div>
               ))}
             </div>
-            <p className="text-[14px] leading-[1.55] text-muted-light mt-6 pt-5 border-t border-line-light">
+            <p className="text-small leading-[1.55] text-muted-light mt-6 pt-5 border-t border-line-light">
               Social was your biggest acquisition engine. Brand search was people who were{" "}
               <strong className="font-semibold text-ink">already coming to buy.</strong>
             </p>
           </article>
         </div>
 
-        <p className="font-mono text-[10.5px] uppercase tracking-[0.08em] text-muted-light mt-4">
+        <p className="font-mono text-label uppercase tracking-[0.08em] text-muted-light mt-4">
           Illustrative scenario — your real skew depends on your channel mix. Measure it on your own traffic.
         </p>
 
         {/* Worked example */}
         <div className="mt-14 pt-12 border-t border-line-light">
-          <h3 className="text-[22px] font-semibold text-ink tracking-[-0.01em] mb-10 max-w-[30ch]">
+          <h3 className="text-h3 font-semibold text-ink tracking-[-0.01em] mb-10 max-w-[30ch]">
             Same budget. Fewer sales. No idea why.
           </h3>
           <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-y-8">
             {steps.map((s, i) => (
               <div key={s.n} className={`px-6 ${i === 0 ? "md:pl-0 pl-6 sm:pl-0" : ""} ${i > 0 ? "md:border-l border-line-light" : ""} ${i % 2 === 1 ? "sm:border-l sm:border-line-light md:border-l" : ""}`}>
-                <div className={`font-mono text-[11px] font-bold uppercase tracking-[0.1em] ${s.err ? "text-negative-light" : "text-brand"}`}>
+                <div className={`font-mono text-label font-bold uppercase tracking-[0.1em] ${s.err ? "text-negative-light" : "text-brand"}`}>
                   {s.n}
                 </div>
                 <div
                   className={`font-semibold tracking-[-0.03em] tabular-nums leading-none mt-3 mb-2.5 ${s.err ? "text-negative-light" : "text-ink"}`}
-                  style={{ fontSize: "clamp(28px, 3vw, 38px)" }}
+                  style={{ fontSize: "var(--text-h2)" }}
                 >
                   {s.big}
                 </div>
-                <p className="text-[13.5px] leading-[1.5] text-muted-light">{s.cap}</p>
+                <p className="text-small leading-[1.5] text-muted-light">{s.cap}</p>
               </div>
             ))}
           </div>
           <p
             className="text-ink font-medium leading-[1.35] max-w-[44ch] mt-12"
-            style={{ fontSize: "clamp(19px, 2.1vw, 26px)", letterSpacing: "-0.015em" }}
+            style={{ fontSize: "var(--text-h3)", letterSpacing: "-0.015em" }}
           >
             You didn&apos;t lose money by overspending. You lost it by{" "}
             <em className="italic-accent">deciding on a distorted picture.</em>
@@ -380,8 +380,8 @@ function ChannelDistortion() {
    ============================================ */
 function CfoObjection() {
   return (
-    <section className="py-24 bg-paper-white border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="max-w-[54ch] mb-12">
           <span className="eyebrow mb-5">The legitimate objection</span>
           <h2 className="h-section mt-5">
@@ -391,22 +391,22 @@ function CfoObjection() {
 
         <div className="grid md:grid-cols-[1fr_1.15fr] gap-10 md:gap-16 items-start">
           <figure className="border-l-2 pl-6 md:sticky md:top-24" style={{ borderColor: "#2E5C8A" }}>
-            <blockquote className="text-[22px] md:text-[26px] leading-[1.4] text-ink font-medium tracking-[-0.01em]">
+            <blockquote className="text-h3 leading-[1.4] text-ink font-medium tracking-[-0.01em]">
               &ldquo;Those sales already closed. Seeing the full number doesn&apos;t make me
               sell more.&rdquo;
             </blockquote>
-            <figcaption className="mt-4 font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
+            <figcaption className="mt-4 font-mono text-label uppercase tracking-[0.1em] text-muted-light font-semibold">
               What your CFO will say
             </figcaption>
           </figure>
 
           <div className="grid gap-5">
-            <p className="text-[16.5px] leading-[1.6] text-ink">
+            <p className="text-body leading-[1.6] text-ink">
               They&apos;re right about the first part: Sealmetrics doesn&apos;t create new
               revenue. <strong className="font-semibold text-ink">That revenue already exists.</strong>{" "}
               What you recover is the ability to decide well on top of it.
             </p>
-            <p className="text-[16.5px] leading-[1.6] text-ink">
+            <p className="text-body leading-[1.6] text-ink">
               Today, the distorted picture pushes you to cut the channels whose buyers
               reject cookies and fund the ones that only look strong. With
               cookieless aggregate events and{" "}
@@ -415,14 +415,14 @@ function CfoObjection() {
               </Link>{" "}
               on the observed dataset — that silent self-sabotage is easier to detect.
             </p>
-            <p className="text-[16.5px] leading-[1.6] text-ink">
+            <p className="text-body leading-[1.6] text-ink">
               And at the next budget cut: if you can only prove half your return, you get
               cut. With more observed return attributed,{" "}
               <strong className="font-semibold text-ink">marketing defends it — or grows it.</strong>
             </p>
             <p
               className="text-ink font-medium leading-[1.4] mt-3 pt-6 border-t border-line-light"
-              style={{ fontSize: "clamp(19px, 2vw, 24px)", letterSpacing: "-0.015em" }}
+              style={{ fontSize: "var(--text-h3)", letterSpacing: "-0.015em" }}
             >
               Same budget, <em className="italic-accent">more sales.</em> Or same sales,{" "}
               <em className="italic-accent">less budget.</em> You choose how to cash in the
@@ -440,8 +440,8 @@ function CfoObjection() {
    ============================================ */
 function FiveOutcomes() {
   return (
-    <section className="py-24 bg-paper-white border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="max-w-[52ch] mb-12">
           <span className="eyebrow mb-5">What changes with Sealmetrics</span>
           <h2 className="h-section mt-5">
@@ -453,12 +453,12 @@ function FiveOutcomes() {
           {/* 01 · Measure without cookies */}
           <article className="md:col-span-3 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">01</span>
-              <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
+              <span className="font-mono text-label font-bold uppercase tracking-[0.1em] text-brand">01</span>
+              <h3 className="text-lede font-semibold text-ink leading-[1.25] mt-2">
                 Measure without cookies
               </h3>
             </div>
-            <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
+            <p className="text-small leading-[1.55] text-muted-light mt-auto">
               No cookies, nothing stored on the device and no persistent browser identifier in
               the analytics layer. Coverage depends on correct implementation, network delivery
               and blockers.{" "}
@@ -472,29 +472,29 @@ function FiveOutcomes() {
           {/* 02 · Attribute observed sales */}
           <article className="md:col-span-3 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">02</span>
-              <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
+              <span className="font-mono text-label font-bold uppercase tracking-[0.1em] text-brand">02</span>
+              <h3 className="text-lede font-semibold text-ink leading-[1.25] mt-2">
                 Attribute observed sales
               </h3>
             </div>
-            <div className="grid gap-2.5 font-mono text-[12.5px]">
+            <div className="grid gap-2.5 font-mono text-label">
               <div className="flex items-center justify-between bg-paper border border-line-light rounded-chip px-4 py-2.5">
-                <span className="text-muted-light uppercase tracking-[0.05em] text-[10.5px]">Unattributed traffic</span>
+                <span className="text-muted-light uppercase tracking-[0.05em] text-label">Unattributed traffic</span>
                 <span className="tabular-nums font-semibold">
                   <span className="text-negative-light">40%</span>
                 </span>
               </div>
               <div className="flex items-center justify-between bg-paper border border-line-light rounded-chip px-4 py-2.5">
-                <span className="text-muted-light uppercase tracking-[0.05em] text-[10.5px]">Attributed last-click</span>
+                <span className="text-muted-light uppercase tracking-[0.05em] text-label">Attributed last-click</span>
                 <span className="tabular-nums font-semibold">
                   <span className="text-negative-light">60%</span>
                 </span>
               </div>
-              <div className="font-mono text-[10px] uppercase tracking-[0.08em] text-muted-light mt-0.5">
+              <div className="font-mono text-label uppercase tracking-[0.08em] text-muted-light mt-0.5">
                 Previous stack · Palladium Hotel Group audit · April 2026
               </div>
             </div>
-            <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
+            <p className="text-small leading-[1.55] text-muted-light mt-auto">
               <Link href="/glossary/last-click-attribution" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 Last-click
               </Link>{" "}
@@ -505,8 +505,8 @@ function FiveOutcomes() {
           {/* 03 · SKU-level */}
           <article className="md:col-span-2 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">03</span>
-              <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
+              <span className="font-mono text-label font-bold uppercase tracking-[0.1em] text-brand">03</span>
+              <h3 className="text-lede font-semibold text-ink leading-[1.25] mt-2">
                 SKU-level analytics
               </h3>
             </div>
@@ -517,7 +517,7 @@ function FiveOutcomes() {
                 { l: "Purchase", pct: 11 },
               ].map((s) => (
                 <div key={s.l} className="grid grid-cols-[86px_1fr] items-center gap-3">
-                  <span className="font-mono text-[10.5px] uppercase tracking-[0.05em] text-muted-light">{s.l}</span>
+                  <span className="font-mono text-label uppercase tracking-[0.05em] text-muted-light">{s.l}</span>
                   <div className="h-5 rounded-[3px] bg-line-light overflow-hidden">
                     <div className="h-full bg-night rounded-[3px]" style={{ width: `${s.pct}%` }} />
                   </div>
@@ -525,13 +525,13 @@ function FiveOutcomes() {
               ))}
               <div className="flex flex-wrap gap-1.5 mt-1.5">
                 {["size M", "colour navy", "model 8421"].map((c) => (
-                  <span key={c} className="font-mono text-[10px] uppercase tracking-[0.06em] text-ink bg-line-light rounded-full px-2.5 py-1">
+                  <span key={c} className="font-mono text-label uppercase tracking-[0.06em] text-ink bg-line-light rounded-full px-2.5 py-1">
                     {c}
                   </span>
                 ))}
               </div>
             </div>
-            <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
+            <p className="text-small leading-[1.55] text-muted-light mt-auto">
               Funnels and breakdowns by any{" "}
               <Link href="/product" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 product property
@@ -543,23 +543,23 @@ function FiveOutcomes() {
           {/* 04 · Your assistant, connected to observed data */}
           <article className="md:col-span-2 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">04</span>
-              <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
+              <span className="font-mono text-label font-bold uppercase tracking-[0.1em] text-brand">04</span>
+              <h3 className="text-lede font-semibold text-ink leading-[1.25] mt-2">
                 Your assistant, connected to observed data
               </h3>
             </div>
             <div className="grid gap-2">
-              <div className="bg-paper border border-line-light rounded-box px-4 py-3 font-mono text-[12px] text-ink leading-snug">
+              <div className="bg-paper border border-line-light rounded-box px-4 py-3 font-mono text-label text-ink leading-snug">
                 &ldquo;Which campaigns wasted spend last week?&rdquo;
               </div>
               <div className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
-                <span className="font-mono text-[10.5px] uppercase tracking-[0.08em] text-muted-light">
+                <span className="font-mono text-label uppercase tracking-[0.08em] text-muted-light">
                   Read-only MCP · your assistant provider
                 </span>
               </div>
             </div>
-            <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
+            <p className="text-small leading-[1.55] text-muted-light mt-auto">
               <Link href="/ai-analytics" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 AI assistant connection
               </Link>{" "}
@@ -570,15 +570,15 @@ function FiveOutcomes() {
           {/* 05 · Live in 5 to 30 minutes */}
           <article className="md:col-span-2 bg-paper-white border border-line-light rounded-card p-7 flex flex-col gap-5">
             <div>
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">05</span>
-              <h3 className="text-[20px] font-semibold text-ink leading-[1.25] mt-2">
+              <span className="font-mono text-label font-bold uppercase tracking-[0.1em] text-brand">05</span>
+              <h3 className="text-lede font-semibold text-ink leading-[1.25] mt-2">
                 Live in 5 to 30 minutes
               </h3>
             </div>
-            <div className="bg-night rounded-box px-4 py-3.5 font-mono text-[12px] text-white/85 leading-snug overflow-x-auto whitespace-nowrap">
+            <div className="bg-night rounded-box px-4 py-3.5 font-mono text-label text-white/85 leading-snug overflow-x-auto whitespace-nowrap">
               <code>{"<script src=\"//app.sealmetrics.com/…\">"}</code>
             </div>
-            <p className="text-[14px] leading-[1.55] text-muted-light mt-auto">
+            <p className="text-small leading-[1.55] text-muted-light mt-auto">
               One tag — or{" "}
               <a href="#agentic-setup" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
                 one MCP prompt
@@ -615,8 +615,8 @@ function CmoOutcomes() {
   ];
 
   return (
-    <section className="py-24 bg-paper-white border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="max-w-[54ch] mb-12">
           <span className="eyebrow mb-5">What this buys you</span>
           <h2 className="h-section mt-5">
@@ -627,11 +627,11 @@ function CmoOutcomes() {
         {/* Column headers */}
         <div className="hidden md:grid md:grid-cols-[170px_1fr_1fr] gap-4 mb-3">
           <div />
-          <div className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-negative-light font-bold flex items-center gap-2">
+          <div className="font-mono text-label uppercase tracking-[0.12em] text-negative-light font-bold flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-negative-light" />
             Today
           </div>
-          <div className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-brand font-bold flex items-center gap-2">
+          <div className="font-mono text-label uppercase tracking-[0.12em] text-brand font-bold flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-acid-ink" />
             With Sealmetrics
           </div>
@@ -640,16 +640,16 @@ function CmoOutcomes() {
         <div className="grid gap-3">
           {rows.map((r) => (
             <div key={r.label} className="grid md:grid-cols-[170px_1fr_1fr] gap-3 md:gap-4 items-stretch">
-              <div className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light font-semibold md:py-5">
+              <div className="font-mono text-label uppercase tracking-[0.08em] text-muted-light font-semibold md:py-5">
                 {r.label}
               </div>
               <div
-                className="rounded-card border p-5 text-[14.5px] leading-[1.5] text-ink"
+                className="rounded-card border p-5 text-small leading-[1.5] text-ink"
                 style={{ borderColor: "rgba(181,66,59,0.25)", backgroundColor: "rgba(181,66,59,0.04)" }}
               >
                 {r.before}
               </div>
-              <div className="rounded-card border border-acid-ink/30 bg-acid-dim p-5 text-[14.5px] leading-[1.5] text-ink font-medium">
+              <div className="rounded-card border border-acid-ink/30 bg-acid-dim p-5 text-small leading-[1.5] text-ink font-medium">
                 {r.after}
               </div>
             </div>
@@ -671,8 +671,8 @@ function Mechanism() {
   ];
 
   return (
-    <section className="py-24 bg-paper-white border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="max-w-[52ch] mb-12">
           <span className="eyebrow mb-5">The obvious question</span>
           <h2 className="h-section mt-5">
@@ -684,21 +684,21 @@ function Mechanism() {
           {steps.map((s, i) => (
             <div key={s.n} className="contents">
               {i > 0 && (
-                <div className="hidden md:flex items-center justify-center text-muted-light text-[22px]" aria-hidden>
+                <div className="hidden md:flex items-center justify-center text-muted-light text-h3" aria-hidden>
                   →
                 </div>
               )}
               <article className="bg-paper border border-line-light rounded-card p-7">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-brand">{s.n}</span>
-                <h3 className="text-[19px] font-semibold text-ink leading-[1.3] mt-2.5 mb-2">{s.t}</h3>
-                <p className="text-[14px] leading-[1.55] text-muted-light">{s.d}</p>
+                <span className="font-mono text-label font-bold uppercase tracking-[0.1em] text-brand">{s.n}</span>
+                <h3 className="text-lede font-semibold text-ink leading-[1.3] mt-2.5 mb-2">{s.t}</h3>
+                <p className="text-small leading-[1.55] text-muted-light">{s.d}</p>
               </article>
             </div>
           ))}
         </div>
 
         <div className="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pt-8 border-t border-line-light">
-          <div className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light">
+          <div className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-label uppercase tracking-[0.08em] text-muted-light">
             {["Designed with GDPR in mind", "Analytics data hosted and processed in the EU", "EU-hosted", "DPA included", "Security Overview published"].map((b) => (
               <span key={b} className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-acid-ink shrink-0" />
@@ -708,7 +708,7 @@ function Mechanism() {
           </div>
           <Link
             href="/security"
-            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-[15px] font-medium text-ink no-underline transition hover:bg-paper-white shrink-0"
+            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white shrink-0"
           >
             Read the compliance architecture →
           </Link>
@@ -723,7 +723,7 @@ function Mechanism() {
    ============================================ */
 function ProofSlab() {
   return (
-    <section className="section-dark bg-night text-white py-24 border-t border-line-light relative overflow-hidden">
+    <section className="section-dark bg-night text-white border-t border-line-light relative overflow-hidden py-16 sm:py-20">
       <div
         aria-hidden
         className="absolute pointer-events-none"
@@ -736,7 +736,7 @@ function ProofSlab() {
           background: "radial-gradient(circle,rgba(203,255,61,0.18),transparent 70%)",
         }}
       />
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10 relative">
+      <div className="max-w-page mx-auto px-5 sm:px-10 relative">
         <div className="max-w-[56ch] mb-12">
           <span className="eyebrow mb-5">Audited, not claimed</span>
           <h2 className="h-section mt-5 text-white">
@@ -753,32 +753,32 @@ function ProofSlab() {
             <div key={s.n} className="bg-white/5 border border-white/10 rounded-card p-7">
               <div
                 className="font-semibold tracking-[-0.04em] tabular-nums leading-none"
-                style={{ fontSize: "clamp(44px, 5vw, 64px)", color: "var(--color-acid)" }}
+                style={{ fontSize: "var(--text-h1)", color: "var(--color-acid)" }}
               >
                 {s.n}
               </div>
-              <div className="text-[14px] text-white/75 leading-[1.5] mt-3.5">{s.l}</div>
+              <div className="text-small text-white/75 leading-[1.5] mt-3.5">{s.l}</div>
             </div>
           ))}
         </div>
 
         <figure className="mt-12 max-w-[64ch] border-l-2 pl-6" style={{ borderColor: "#2E5C8A" }}>
-          <blockquote className="text-[20px] md:text-[23px] leading-[1.45] text-white/90 font-medium tracking-[-0.01em]">
+          <blockquote className="text-lede md:text-h3 leading-[1.45] text-white/90 font-medium tracking-[-0.01em]">
             &ldquo;The data Sealmetrics delivers is agnostic, unbiased and neutral.
             There&apos;s no black box.&rdquo;
           </blockquote>
-          <figcaption className="mt-4 font-mono text-[11px] uppercase tracking-[0.1em] text-white/50 font-semibold">
+          <figcaption className="mt-4 font-mono text-label uppercase tracking-[0.1em] text-white/50 font-semibold">
             Toni Andújar · Digital &amp; Direct Sales Director · Palladium Hotel Group
           </figcaption>
         </figure>
 
         <div className="mt-10 flex flex-col sm:flex-row items-start sm:items-center gap-6 justify-between pt-8 border-t border-white/10">
-          <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-white/50">
+          <p className="font-mono text-label uppercase tracking-[0.08em] text-white/50">
             Dreamplace Hotels · +30% traffic vs GA · 15–20% more sales attributed
           </p>
           <Link
             href="/case-studies/palladium-hotel-group"
-            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-white px-6 text-[15px] font-medium text-black no-underline transition hover:bg-[#e6e6e6] shrink-0"
+            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-white px-6 text-small font-medium text-black no-underline transition hover:bg-[#e6e6e6] shrink-0"
           >
             Read the full case study →
           </Link>
@@ -802,8 +802,8 @@ function ComparisonAnchor() {
   ];
 
   return (
-    <section className="py-24 bg-paper-white border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-10 md:gap-16 items-end mb-12">
           <div>
             <span className="eyebrow mb-5">The comparison that matters</span>
@@ -811,7 +811,7 @@ function ComparisonAnchor() {
               Enterprise-grade data <em>without the enterprise invoice.</em>
             </h2>
           </div>
-          <p className="text-[16px] leading-[1.6] text-muted-light max-w-[50ch]">
+          <p className="text-body leading-[1.6] text-muted-light max-w-[50ch]">
             GA4 works well when consent rates are high and EU transfers aren&apos;t your
             problem. GA360 and Adobe are serious platforms — with serious invoices.
           </p>
@@ -822,22 +822,22 @@ function ComparisonAnchor() {
             <thead>
               <tr className="bg-paper">
                 <th className="p-4 border-b border-line-light w-[18%]"></th>
-                <th className="p-4 text-[15px] font-semibold text-ink border-b border-line-light w-[19%]">GA4 (free)</th>
-                <th className="p-4 text-[15px] font-semibold text-ink border-b border-line-light w-[19%]">GA360</th>
-                <th className="p-4 text-[15px] font-semibold text-ink border-b border-line-light w-[19%]">Adobe Analytics</th>
-                <th className="p-4 text-[15px] font-semibold text-ink border-b border-line-light bg-acid-dim w-[25%]">Sealmetrics</th>
+                <th className="p-4 text-small font-semibold text-ink border-b border-line-light w-[19%]">GA4 (free)</th>
+                <th className="p-4 text-small font-semibold text-ink border-b border-line-light w-[19%]">GA360</th>
+                <th className="p-4 text-small font-semibold text-ink border-b border-line-light w-[19%]">Adobe Analytics</th>
+                <th className="p-4 text-small font-semibold text-ink border-b border-line-light bg-acid-dim w-[25%]">Sealmetrics</th>
               </tr>
             </thead>
             <tbody>
               {rows.map((r) => (
                 <tr key={r.label} className="border-b border-line-light last:border-b-0">
-                  <td className="p-4 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-light font-semibold align-middle">
+                  <td className="p-4 font-mono text-label uppercase tracking-[0.08em] text-muted-light font-semibold align-middle">
                     {r.label}
                   </td>
-                  <td className="p-4 text-[14px] leading-snug text-ink align-middle">{r.ga4}</td>
-                  <td className="p-4 text-[14px] leading-snug text-ink align-middle">{r.ga360}</td>
-                  <td className="p-4 text-[14px] leading-snug text-ink align-middle">{r.adobe}</td>
-                  <td className="p-4 text-[14px] leading-snug text-ink font-semibold bg-acid-dim align-middle">
+                  <td className="p-4 text-small leading-snug text-ink align-middle">{r.ga4}</td>
+                  <td className="p-4 text-small leading-snug text-ink align-middle">{r.ga360}</td>
+                  <td className="p-4 text-small leading-snug text-ink align-middle">{r.adobe}</td>
+                  <td className="p-4 text-small leading-snug text-ink font-semibold bg-acid-dim align-middle">
                     {r.seal}
                   </td>
                 </tr>
@@ -849,11 +849,11 @@ function ComparisonAnchor() {
         <div className="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <p
             className="text-ink font-medium leading-[1.35] max-w-[46ch]"
-            style={{ fontSize: "clamp(18px, 2vw, 24px)", letterSpacing: "-0.015em" }}
+            style={{ fontSize: "var(--text-h3)", letterSpacing: "-0.015em" }}
           >
             The cheapest analytics you can own is <em className="italic-accent">the one that stops one bad budget reallocation.</em>
           </p>
-          <div className="flex flex-wrap gap-x-5 gap-y-2 text-[14px] shrink-0">
+          <div className="flex flex-wrap gap-x-5 gap-y-2 text-small shrink-0">
             <Link href="/vs-ga4" className="text-brand no-underline border-b border-acid-ink/30 hover:border-acid-ink">
               vs GA4
             </Link>
@@ -885,7 +885,7 @@ function CrossIcon() {
 }
 
 function PrivateAI() {
-  return <section className="py-24 bg-paper-white"><div className="max-w-[900px] mx-auto px-5"><h2 className="h-section">Your assistant, your processing terms</h2><p>The hosted Sealmetrics MCP server is read-only. Results go to the assistant you connect and are processed under its provider’s terms. Review its processing location and data-use policy.</p></div></section>;
+  return <section className="bg-paper-white py-16 sm:py-20"><div className="max-w-mid mx-auto px-5"><h2 className="h-section">Your assistant, your processing terms</h2><p>The hosted Sealmetrics MCP server is read-only. Results go to the assistant you connect and are processed under its provider’s terms. Review its processing location and data-use policy.</p></div></section>;
 }
 
 /* ============================================
@@ -979,7 +979,7 @@ export default function WhySealmetricsPage() {
       />
 
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <QuickAnswer>
             <p>
               Sealmetrics is cookieless, aggregate analytics for EU online retail and marketing

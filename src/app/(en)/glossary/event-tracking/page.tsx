@@ -43,22 +43,22 @@ export default function EventTrackingPage() {
       <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Event Tracking" }]} />
       <JsonLd data={definedTermSchema({ name: "Event Tracking", description: "Recording specific user interactions on a website beyond pageviews, such as clicks, form submissions, and video plays.", url: "/glossary/event-tracking", related: [{ name: "Server-Side Tracking", url: "/glossary/server-side-tracking" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Bounce Rate", url: "/glossary/bounce-rate" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Event Tracking", url: "/glossary/event-tracking" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Event Tracking</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Event Tracking</h1>
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               Recording specific user interactions on a website beyond pageviews &mdash; clicks, form submissions, scroll depth, video plays, file downloads, and custom actions. GA4 uses an entirely event-based data model where every interaction, including pageviews, is an event.
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">What events are tracked</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">What events are tracked</h2>
           <p>
             Events capture the actions that matter for business decisions. A pageview tells you someone arrived. Events tell you what they did:
           </p>
@@ -72,7 +72,7 @@ export default function EventTrackingPage() {
             GA4 automatically collects a set of enhanced measurement events (page_view, scroll, click, file_download, video_start, video_complete) without additional configuration. Custom events require either gtag.js calls or GTM triggers. Sealmetrics captures pageviews automatically — including SPA route changes — and business events through explicit calls, all via <Link href="/glossary/first-party-data-collection" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">first-party cookieless tracking</Link>, including interactions that third-party scripts miss.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">GA4 event model</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">GA4 event model</h2>
           <p>
             GA4 replaced Universal Analytics&rsquo; session-based, hit-type model (pageview, event, social, transaction) with a unified event model. Every data point is an event with parameters. A purchase is an event. A pageview is an event. A session start is an event.
           </p>
@@ -89,7 +89,7 @@ export default function EventTrackingPage() {
             The challenge: all of this depends on the client-side JavaScript executing successfully. If the GA4 script is blocked by an ad blocker &mdash; affecting <Link href="/glossary/ad-blocker-analytics-impact" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">a share of visitors that varies by audience</Link> &mdash; no events are captured at all. Zero pageviews, zero conversions, zero engagement data.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Server-side vs client-side event tracking</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Server-side vs client-side event tracking</h2>
           <p>
             Client-side event tracking relies on JavaScript running in the visitor&rsquo;s browser. This creates three failure points: ad blockers prevent the script from loading, <Link href="/glossary/consent-management-platform" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consent banners</Link> prevent it from firing, and <Link href="/glossary/intelligent-tracking-prevention" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">browser restrictions</Link> limit cookie duration.
           </p>
@@ -106,7 +106,7 @@ export default function EventTrackingPage() {
         <RelatedGlossaryTerms slug="event-tracking" />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Learn more: <Link href="/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cookieless Analytics Explained</Link> &middot; <Link href="/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">How Sealmetrics Works</Link>
           </p>
         </div>

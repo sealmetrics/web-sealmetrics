@@ -78,13 +78,13 @@ export default function Page() {
         ])}
       />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Regulación
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               ¿Matomo cumple el RGPD?
             </h1>
             <PostByline
@@ -116,8 +116,8 @@ export default function Page() {
             minutos.
           </QuickAnswer>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body mt-12">
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body mt-12">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Son dos leyes, y Matomo activa las dos
             </h2>
             <p>
@@ -146,7 +146,7 @@ export default function Page() {
               números».
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               La vía CNIL: sin banner y con cookies puestas
             </h2>
             <p>
@@ -184,7 +184,7 @@ export default function Page() {
               proveedor, en vez de a una insignia en la web del regulador.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Qué te cuesta la configuración de exención
             </h2>
             <p>
@@ -230,7 +230,7 @@ export default function Page() {
               configuración actual llega a atribuir.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               La exención es francesa, no europea
             </h2>
             <p>
@@ -260,7 +260,7 @@ export default function Page() {
               consentimiento distintas por país.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Qué cambiaría el Digital Omnibus
             </h2>
             <p>
@@ -284,7 +284,7 @@ export default function Page() {
               recurrente, sea cual sea el instrumento legal que la bendiga.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               La alternativa arquitectónica
             </h2>
             <p>
@@ -318,7 +318,7 @@ export default function Page() {
               cubre hosting, operación y paridad de informes.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Entonces, ¿cumple?
             </h2>
             <p>
@@ -339,7 +339,7 @@ export default function Page() {
               de eCommerce cree estar comprando. Eso no es un defecto de Matomo. Es
               lo que cuesta una configuración exenta.
             </p>
-            <p className="text-[0.95rem] text-text-tertiary pt-4">
+            <p className="text-small text-text-tertiary pt-4">
               Este artículo analiza cómo la tecnología interactúa con la norma; no
               es asesoramiento legal. La conclusión para tu despliegue concreto la
               firma tu DPO o tu asesoría.
@@ -352,25 +352,25 @@ export default function Page() {
           />
 
           <div className="mt-16 pt-10 border-t border-warm-100">
-            <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+            <h3 className="font-serif text-body font-medium text-text-primary mb-4">
               Sigue leyendo
             </h3>
             <div className="space-y-3">
               <Link
                 href="/es/blog/gdpr-eprivacy-analytics-legal-assessment"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 ¿Tu analítica cumple de verdad el RGPD? Un análisis legal
               </Link>
               <Link
                 href="/es/blog/gdpr-analytics-without-consent"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 RGPD y analítica: cuándo hace falta banner
               </Link>
               <Link
                 href="/es/vs/matomo"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Sealmetrics vs Matomo
               </Link>

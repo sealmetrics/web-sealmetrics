@@ -200,7 +200,7 @@ function Dropdown({
   return (
     <div ref={ref} className="relative">
       {labelHref ? (
-        <span className="flex items-center gap-1 whitespace-nowrap text-[0.9rem] text-muted-dark">
+        <span className="flex items-center gap-1 whitespace-nowrap text-small text-muted-dark">
           <Link
             href={labelHref}
             className="no-underline text-muted-dark hover:text-white transition-colors"
@@ -224,7 +224,7 @@ function Dropdown({
           onClick={onToggle}
           aria-expanded={isOpen}
           aria-haspopup="true"
-          className="flex items-center gap-1 whitespace-nowrap text-[0.9rem] text-muted-dark hover:text-white transition-colors cursor-pointer bg-transparent border-none p-0"
+          className="flex items-center gap-1 whitespace-nowrap text-small text-muted-dark hover:text-white transition-colors cursor-pointer bg-transparent border-none p-0"
         >
           {dropdown.label}
           {chevron}
@@ -267,7 +267,7 @@ function Dropdown({
                       <div className="my-1.5 mx-5 border-t border-line-dark" />
                     )}
                     {group.title && (
-                      <span className="block px-5 pt-2 pb-1 text-[0.65rem] font-medium uppercase tracking-[0.08em] text-muted-dark">
+                      <span className="block px-5 pt-2 pb-1 text-label font-medium uppercase tracking-[0.08em] text-muted-dark">
                         {group.title}
                       </span>
                     )}
@@ -279,10 +279,10 @@ function Dropdown({
                         onClick={onClose}
                         className="block px-5 py-2 no-underline hover:bg-surface-2 transition-colors"
                       >
-                        <span className="block text-[0.85rem] font-medium text-text-dark leading-snug">
+                        <span className="block text-small font-medium text-text-dark leading-snug">
                           {item.label}
                         </span>
-                        <span className="block text-[0.75rem] text-muted-dark mt-0.5">
+                        <span className="block text-label text-muted-dark mt-0.5">
                           {item.desc}
                         </span>
                       </Link>
@@ -325,7 +325,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-[rgba(8,9,10,0.94)] backdrop-blur-xl backdrop-saturate-150 border-b border-line-dark"
       data-shell="v5">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 flex items-center justify-between h-[76px]">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] flex items-center justify-between gap-6 h-[76px]">
         <Link href={localizedHref("/", locale)} className="flex items-center no-underline">
           <Picture
             src="/logos/logo-sealmetrics-white.svg"
@@ -343,7 +343,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
         {/* Desktop nav starts at lg, not md: five items + two CTAs + the
             language switcher need ~1000px. Below that the hamburger carries
             the same links and both CTAs. */}
-        <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-6 xl:gap-7">
+        <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-5">
           <Dropdown
             dropdown={productDropdown}
             isOpen={openDropdown === "Product"}
@@ -369,7 +369,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
 
           <Link
             href={localizedHref("/pricing", locale)}
-            className="whitespace-nowrap text-[0.9rem] text-muted-dark no-underline hover:text-white transition-colors"
+            className="whitespace-nowrap text-small text-muted-dark no-underline hover:text-white transition-colors"
           >
             {t.pricing}
           </Link>
@@ -386,13 +386,13 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
               page hero and from the mobile menu. */}
           <a
             href="https://my.sealmetrics.com/register"
-            className="hidden xl:inline-flex items-center whitespace-nowrap min-h-[40px] px-4 rounded-pill text-[0.875rem] font-medium text-text-dark border border-line-dark-2 no-underline hover:border-white/40 transition-colors"
+            className="hidden xl:inline-flex items-center whitespace-nowrap min-h-[40px] px-4 rounded-pill text-small font-medium text-text-dark border border-line-dark-2 no-underline hover:border-white/40 transition-colors"
           >
             {t.startTrial}
           </a>
           <Link
             href={localizedHref("/demo", locale)}
-            className="inline-flex items-center whitespace-nowrap min-h-[40px] px-5 rounded-pill text-[0.875rem] font-medium text-black bg-acid shadow-acid no-underline hover:-translate-y-px transition-transform"
+            className="inline-flex items-center whitespace-nowrap min-h-[40px] px-5 rounded-pill text-small font-medium text-black bg-acid shadow-acid no-underline hover:-translate-y-px transition-transform"
           >
             {t.bookDemo}
           </Link>
@@ -434,7 +434,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
             <div className="py-2.5">
               <Link
                 href={localizedHref("/product", locale)}
-                className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-muted-dark no-underline hover:text-white"
+                className="text-label font-medium uppercase tracking-[0.06em] text-muted-dark no-underline hover:text-white"
                 onClick={() => setMobileOpen(false)}
               >
                 {t.product} →
@@ -445,7 +445,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
                     <Link
                       key={item.href}
                       href={item.href}
-                      className="py-1.5 text-[0.9rem] text-muted-dark no-underline hover:text-white"
+                      className="py-1.5 text-small text-muted-dark no-underline hover:text-white"
                       onClick={() => setMobileOpen(false)}
                     >
                       {item.label}
@@ -459,7 +459,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
             <div className="py-2.5">
               <Link
                 href={localizedHref("/why-sealmetrics", locale)}
-                className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-muted-dark no-underline hover:text-white"
+                className="text-label font-medium uppercase tracking-[0.06em] text-muted-dark no-underline hover:text-white"
                 onClick={() => setMobileOpen(false)}
               >
                 {t.why} →
@@ -470,7 +470,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
                     <Link
                       key={item.href}
                       href={item.href}
-                      className="py-1.5 text-[0.9rem] text-muted-dark no-underline hover:text-white"
+                      className="py-1.5 text-small text-muted-dark no-underline hover:text-white"
                       onClick={() => setMobileOpen(false)}
                     >
                       {item.label}
@@ -482,7 +482,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
 
             {/* Solutions group */}
             <div className="py-2.5">
-              <span className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-muted-dark">
+              <span className="text-label font-medium uppercase tracking-[0.06em] text-muted-dark">
                 {t.solutions}
               </span>
               <div className="mt-2 flex flex-col gap-1 pl-3 border-l border-line-dark">
@@ -490,7 +490,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
                 {solutionsDropdown.groups.map((group, gi) => (
                   <div key={gi} className="flex flex-col gap-1">
                     {group.title && (
-                      <span className="pt-2 text-[0.65rem] font-medium uppercase tracking-[0.08em] text-muted-dark">
+                      <span className="pt-2 text-label font-medium uppercase tracking-[0.08em] text-muted-dark">
                         {group.title}
                       </span>
                     )}
@@ -498,7 +498,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
                       <Link
                         key={item.href}
                         href={item.href}
-                        className="py-1.5 text-[0.9rem] text-muted-dark no-underline hover:text-white"
+                        className="py-1.5 text-small text-muted-dark no-underline hover:text-white"
                         onClick={() => setMobileOpen(false)}
                       >
                         {item.label}
@@ -519,7 +519,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
 
             {/* Resources group */}
             <div className="py-2.5">
-              <span className="text-[0.7rem] font-medium uppercase tracking-[0.06em] text-muted-dark">
+              <span className="text-label font-medium uppercase tracking-[0.06em] text-muted-dark">
                 {t.resources}
               </span>
               <div className="mt-2 flex flex-col gap-1 pl-3 border-l border-line-dark">
@@ -528,7 +528,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
                     <Link
                       key={item.href}
                       href={item.href}
-                      className="py-1.5 text-[0.9rem] text-muted-dark no-underline hover:text-white"
+                      className="py-1.5 text-small text-muted-dark no-underline hover:text-white"
                       onClick={() => setMobileOpen(false)}
                     >
                       {item.label}
@@ -540,14 +540,14 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
 
             <Link
               href={localizedHref("/demo", locale)}
-              className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-pill text-[0.875rem] font-medium text-black bg-acid shadow-acid no-underline mt-3"
+              className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-pill text-small font-medium text-black bg-acid shadow-acid no-underline mt-3"
               onClick={() => setMobileOpen(false)}
             >
               {t.bookDemo}
             </Link>
             <a
               href="https://my.sealmetrics.com/register"
-              className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-pill text-[0.875rem] font-medium text-text-dark border border-line-dark-2 no-underline mt-2"
+              className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-pill text-small font-medium text-text-dark border border-line-dark-2 no-underline mt-2"
               onClick={() => setMobileOpen(false)}
             >
               {t.startTrial}

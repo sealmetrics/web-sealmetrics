@@ -81,7 +81,7 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
 
 export default function CookielessAnalyticsForDtcPageEs() {
   const dates = postDates(SLUG, "es");
@@ -103,13 +103,13 @@ export default function CookielessAnalyticsForDtcPageEs() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               DTC
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline
@@ -121,7 +121,7 @@ export default function CookielessAnalyticsForDtcPageEs() {
             />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Una marca DTC decide su presupuesto con el rendimiento de sus campañas,
             y ese rendimiento se calcula sobre las conversiones que su analítica
             llega a ver. Si la analítica depende de las cookies, solo ve a quienes
@@ -130,8 +130,8 @@ export default function CookielessAnalyticsForDtcPageEs() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Conclusiones clave</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Analítica sin cookies: sin cookies, sin localStorage, sin guardar nada en el dispositivo, sin identificador persistente y sin seguimiento entre webs. &ldquo;Sin consentimiento&rdquo; es una conclusión jurídica que va aparte y depende de tu autoridad y de lo que midas.</li>
               <li>Para una marca DTC, la analítica que depende del consentimiento deja fuera parte del reparto por canal: en la tienda Shopify de Incapto, GA4 no registró el 29% de las visitas.</li>
               <li>Convive con los píxeles publicitarios de Meta y Google Ads, que siguen necesitando consentimiento.</li>
@@ -140,7 +140,7 @@ export default function CookielessAnalyticsForDtcPageEs() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               El problema de medición de una marca DTC europea es muy concreto: el
               paid media es el motor de crecimiento, y su ROAS se mide contra las
@@ -262,27 +262,27 @@ export default function CookielessAnalyticsForDtcPageEs() {
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Lecturas relacionadas
             </h2>
             <div className="space-y-4">
               <div>
-                <Link href="/es/blog/cookieless-analytics-for-ecommerce" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/cookieless-analytics-for-ecommerce" className={`text-small ${link}`}>
                   Cómo mide el eCommerce europeo sus ingresos sin cookies
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">10 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">10 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/gdpr-analytics-without-consent" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/gdpr-analytics-without-consent" className={`text-small ${link}`}>
                   RGPD y analítica: cuándo hace falta el banner
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Regulación</p>
+                <p className="text-small text-text-tertiary mt-1">Regulación</p>
               </div>
               <div>
-                <Link href="/es/blog/consent-banner-impact-on-analytics" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/consent-banner-impact-on-analytics" className={`text-small ${link}`}>
                   Cómo los banners de consentimiento reducen lo que mide tu analítica
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">6 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">6 min de lectura</p>
               </div>
             </div>
           </section>

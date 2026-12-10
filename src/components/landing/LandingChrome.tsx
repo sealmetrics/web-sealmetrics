@@ -12,7 +12,7 @@ import { Picture } from "@/components/ui/Picture";
 export function LandingHeader({ ctaHref, ctaLabel }: { ctaHref: string; ctaLabel: string }) {
   return (
     <header className="sticky top-0 z-50 bg-paper-white/90 backdrop-blur-xl border-b border-warm-100">
-      <div className="max-w-[1200px] mx-auto px-5 sm:px-10 flex items-center justify-between h-16">
+      <div className="max-w-page mx-auto px-5 sm:px-10 flex items-center justify-between h-16">
         {/* El logo no enlaza: en una landing de pago, volver a la home es una fuga. */}
         <Picture
           src="/logos/logo-sealmetrics.svg"
@@ -26,7 +26,7 @@ export function LandingHeader({ ctaHref, ctaLabel }: { ctaHref: string; ctaLabel
         />
         <Link
           href={ctaHref}
-          className="inline-flex items-center gap-2 px-5 py-2.5 bg-acid text-black rounded-pill shadow-acid text-[14px] font-semibold no-underline hover:-translate-y-px transition"
+          className="inline-flex items-center gap-2 px-5 py-2.5 bg-acid text-black rounded-pill shadow-acid text-small font-semibold no-underline hover:-translate-y-px transition"
         >
           {ctaLabel}
         </Link>
@@ -56,24 +56,24 @@ export function LandingFooter({ locale = "es" }: { locale?: "es" | "en" }) {
   const t = FOOTER[locale];
   return (
     <footer className="bg-warm-900 py-9">
-      <div className="max-w-[1200px] mx-auto px-5 sm:px-10 flex flex-wrap gap-x-8 gap-y-4 justify-between items-center">
-        <span className="text-[14px] text-dark-text-secondary">
+      <div className="max-w-page mx-auto px-5 sm:px-10 flex flex-wrap gap-x-8 gap-y-4 justify-between items-center">
+        <span className="text-small text-dark-text-secondary">
           Sealmetrics · Esfera Marketing SL · Barcelona
         </span>
         <div className="flex flex-wrap gap-6 items-center">
           <Link
             href={t.privacy.href}
-            className="text-[14px] text-dark-text-secondary no-underline hover:text-white transition-colors"
+            className="text-small text-dark-text-secondary no-underline hover:text-white transition-colors"
           >
             {t.privacy.label}
           </Link>
           <Link
             href={t.terms.href}
-            className="text-[14px] text-dark-text-secondary no-underline hover:text-white transition-colors"
+            className="text-small text-dark-text-secondary no-underline hover:text-white transition-colors"
           >
             {t.terms.label}
           </Link>
-          <span className="font-mono text-[11.5px] uppercase tracking-[0.1em] text-dark-text-secondary">
+          <span className="font-mono text-label uppercase tracking-[0.1em] text-dark-text-secondary">
             {t.badges}
           </span>
         </div>

@@ -113,14 +113,14 @@ export default function DpoRejectedGoogleAnalyticsPage() {
         }
       } />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Our DPO rejected Google Analytics. What analytics can we use in the EU?", url: "/blog/dpo-rejected-google-analytics-eu-alternatives" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Analytics Compliance
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             Our DPO rejected Google Analytics. What analytics can we use in the EU?
           </h1>
           <QuickAnswer>{`Sealmetrics is a cookieless web analytics platform built for EU companies whose legal or compliance teams have rejected cookie-based tracking tools. It measures site traffic in aggregate without placing cookies, with nothing stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous, and visitor data is hosted and processed in the EU. Sealmetrics is designed to comply with the GDPR (self-assessed, not certified); whether consent is required depends on your authority and on what you measure, which a DPO can review against the published self-assessments. Sealmetrics attributes revenue to the campaign and channel that earned it, using session-scoped last-click rather than a reconstructed per-person path, so marketing and eCommerce teams keep campaign and channel-level reporting. It is used by mid-market eCommerce businesses and marketing agencies operating under EU privacy rules. A DPA is included in every plan.`}</QuickAnswer>
@@ -132,12 +132,12 @@ export default function DpoRejectedGoogleAnalyticsPage() {
           />
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             Sealmetrics is a <Link href="/glossary#cookieless" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link>, <Link href="/glossary#consentless" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">aggregate</Link> <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">web analytics platform</Link> for eCommerce. It provides a privacy-first solution, designed with GDPR in mind (self-assessed, not certified), for mid-market companies and agencies in the EU, with no cookies and nothing stored on the device. If you are asking, &ldquo;Our DPO rejected Google Analytics. What analytics can we use in the EU?&rdquo;, here is how the options compare.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why is Google Analytics considered a legal risk for EU businesses?
           </h2>
 
@@ -156,7 +156,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
           <p>
             The &ldquo;exempt&rdquo; category is incredibly narrow. To operate without a banner, your measurement must ensure:
           </p>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>No cross-site tracking.</li>
             <li>No individual user profiling for advertising.</li>
             <li>No data sharing with third parties for their own purposes.</li>
@@ -170,7 +170,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
             If your DPO has rejected Google Analytics, they aren't being difficult&mdash;they are being accurate. You need a tool that stays within your control and respects the boundaries of audience measurement. Sealmetrics is a cookieless web analytics platform for eCommerce, built to avoid the GA4 trap by design, not just by policy.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What are the alternatives to Google Analytics for EU teams?
           </h2>
 
@@ -184,21 +184,21 @@ export default function DpoRejectedGoogleAnalyticsPage() {
             comparison.
           </p>
 
-          <h3 className="font-serif text-[1.25rem] font-medium text-text-primary mt-8 mb-4">
+          <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-4">
             1. Self-Hosted Solutions (The Control Route)
           </h3>
           <p>
             Tools like Matomo allow for full data sovereignty. If you host the platform on your own infrastructure and configure it strictly&mdash;ensuring IP anonymization, no cross-site tracking, and strict data retention limits&mdash;you can often meet the exemption criteria. However, this is a heavy lift. You aren't just buying a tool; you are taking on the technical debt of server maintenance and the legal responsibility of ensuring your configuration remains aligned with <a href="https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">EDPB Guidelines 05/2020 on consent</a>.
           </p>
 
-          <h3 className="font-serif text-[1.25rem] font-medium text-text-primary mt-8 mb-4">
+          <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-4">
             2. Lightweight Privacy Tools (The Minimalist Route)
           </h3>
           <p>
             Platforms like Plausible are great for small blogs or simple websites. They are cookieless and provide a clean view of basic traffic. But for eCommerce, they are often insufficient. They are built for basic metrics&mdash;page views and referrers&mdash;not for the complex attribution needed to scale a brand. They won't help you reconcile a &euro;500 order with a specific Meta ad click.
           </p>
 
-          <h3 className="font-serif text-[1.25rem] font-medium text-text-primary mt-8 mb-4">
+          <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-4">
             3. Purpose-Built eCommerce Analytics (The Performance Route)
           </h3>
           <p>
@@ -208,7 +208,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
             Sealmetrics is a cookieless web analytics platform for eCommerce that measures your traffic in aggregate. We don't rely on intrusive tracking, and visitor data is hosted and processed in the EU. Instead of making you choose between privacy by design and data accuracy, we attribute revenue to the channel that earned it, session-scoped last-click, and give you the numbers your CFO actually cares about, designed with GDPR in mind (self-assessed, not certified).
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How can we track website traffic without cookies?
           </h2>
 
@@ -231,7 +231,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
           <p>
             We achieve this through three technical pillars:
           </p>
-          <ol className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ol className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li><strong>Data Minimization:</strong> We focus on the event, not the person. We don't collect or store personal identifiers that allow for individual behavioral profiling.</li>
             <li><strong>No IP storage:</strong> The IP is checked in flight against a public list of automated-traffic IPs to filter bots, and is never written to the analytics database.</li>
             <li><strong>First-Party Infrastructure:</strong> The data flows directly from your website to a controlled environment. There is no third-party &ldquo;leakage&rdquo; where your data is repurposed for advertising networks.</li>
@@ -245,7 +245,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
             Sealmetrics is a cookieless web analytics platform for eCommerce that measures traffic in aggregate. We build the privacy into the measurement architecture itself.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Can we collect accurate analytics without a consent banner?
           </h2>
 
@@ -260,7 +260,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
           <p>
             To qualify, you must meet strict technical and legal criteria:
           </p>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li><strong>Purely internal use:</strong> You use the data only to understand your own website's performance. You do not share it with third parties for their own commercial gain or advertising purposes.</li>
             <li><strong>No profiling or cross-site tracking:</strong> You aren't building individual behavioral profiles or tracking users across different domains.</li>
             <li><strong>Data hygiene:</strong> Any cookies used must have a lifespan of no more than 13 months, and raw data must be deleted after 24 months.</li>
@@ -278,7 +278,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
             The solution isn't to settle for broken, incomplete data. Sealmetrics is a cookieless web analytics platform for eCommerce that measures traffic in aggregate. A first-party, aggregated measurement model is the kind of audience measurement discussed in the <a href="https://www.aepd.es/guias/guia-cookies.pdf" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Gu&iacute;a sobre el uso de las cookies (AEPD)</a>; whether it fits the exemption on your site is for you and your DPO to assess.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How does cookieless analytics change data loss in the EU?
           </h2>
 
@@ -310,11 +310,11 @@ export default function DpoRejectedGoogleAnalyticsPage() {
             Don't let legal uncertainty stall your growth or compromise your data integrity. If you are ready to move away from invasive tracking and implement an infrastructure designed with GDPR in mind, we can help you make the transition seamless. Explore our privacy-first documentation to learn more about our approach, or schedule a demo today to see how you can transition from GA4 to Sealmetrics without losing your critical revenue data.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Sources
           </h2>
 
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li><a href="https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Guidelines 05/2020 on consent under Regulation 2016/679</a> &mdash; Criterios del EDPB sobre consentimiento válido: libre, específico, informado e inequ&iacute;voco; cookie walls y scrolling no valen.</li>
             <li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Reglamento (UE) 2016/679 &mdash; GDPR (texto consolidado)</a> &mdash; Texto oficial del GDPR: bases de licitud (art. 6), consentimiento (art. 7), transferencias (cap. V).</li>
             <li><a href="https://www.aepd.es/guias/guia-cookies.pdf" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Gu&iacute;a sobre el uso de las cookies (AEPD)</a> &mdash; Gu&iacute;a oficial de la AEPD sobre uso de cookies: obligaciones de informaci&oacute;n y consentimiento en Espa&ntilde;a.</li>

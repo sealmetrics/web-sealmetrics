@@ -24,14 +24,14 @@ export function CheckoutStatus({
 }) {
   return (
     <section className="bg-paper-white border-b border-hairline min-h-[70vh]">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-16 pb-20 md:pt-20 md:pb-28">
-        <div className="max-w-[920px]">
+      <div className="max-w-page mx-auto px-5 sm:px-10 pt-16 pb-20 md:pt-20 pb-20">
+        <div className="max-w-mid">
           <span className="eyebrow mb-6 block">{eyebrow}</span>
           <h1 className="h-display mt-4">
             {title} <em>{emphasis}</em>
           </h1>
           {body.map((p) => (
-            <p key={p} className="mt-8 text-[19px] leading-[1.6] text-muted-light max-w-[68ch]">
+            <p key={p} className="mt-8 text-lede leading-[1.6] text-muted-light max-w-[68ch]">
               {p}
             </p>
           ))}

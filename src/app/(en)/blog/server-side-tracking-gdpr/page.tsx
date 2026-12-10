@@ -116,9 +116,9 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const h3 = "font-serif text-[1.15rem] font-medium text-text-primary mt-8 mb-3";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const h3 = "font-serif text-lede font-medium text-text-primary mt-8 mb-3";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 
 export default function ServerSideTrackingGdprPage() {
@@ -141,19 +141,19 @@ export default function ServerSideTrackingGdprPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Regulation
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="10 min read" authorName="Rafa Jiménez" authorUrl="/authors/rafa-jimenez" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Server-side tracking changes where analytics data is processed and what is
             forwarded to vendors. It does not change whether you need consent or a legal
             basis. If a cookie or identifier is still stored on or read from the device,
@@ -163,8 +163,8 @@ export default function ServerSideTrackingGdprPage() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>ePrivacy Article 5(3) is about storing or accessing information on the device, whether or not it is personal data. Moving processing to a server does not remove that step.</li>
               <li>The EDPB&apos;s 2024 guidelines treat JavaScript that instructs the browser to send information as gaining access, and also cover pixels, tracking URLs and IP-based tracking. Applicability does not automatically mean consent is needed.</li>
               <li>A cookie set by your server container is still a cookie on the visitor&apos;s device.</li>
@@ -173,7 +173,7 @@ export default function ServerSideTrackingGdprPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Server-side tracking is often sold to European marketing teams as three
               benefits at once: ad blockers stop blocking, data stops leaking to vendors,
@@ -289,7 +289,7 @@ export default function ServerSideTrackingGdprPage() {
 
             <h2 className={h2}>Five claims to check before you sign off a server-side project</h2>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr>
                     <th className={th}>Claim</th>

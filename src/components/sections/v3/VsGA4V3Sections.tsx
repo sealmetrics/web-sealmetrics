@@ -37,25 +37,25 @@ export function VsGA4HeroV3({ locale = "en" as Locale }) {
         </H1>
         <p
           className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]"
-          style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
+          style={{ fontSize: "var(--text-lede)" }}
         >
           {t.lede}
         </p>
         <div data-md="skip" className="flex flex-wrap justify-center gap-3 mt-9">
           <Link
             href={locale === "es" ? "/es/demo" : "/demo"}
-            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-[15px] font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
+            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
           >
             {t.ctaB} →
           </Link>
           <a
             href="https://my.sealmetrics.com/register"
-            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-[15px] font-medium text-ink no-underline transition hover:bg-paper-white"
+            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white"
           >
             {t.ctaA}
           </a>
         </div>
-        <p className="mt-4 font-mono text-[12px] text-muted-light uppercase tracking-[0.06em]">
+        <p className="mt-4 font-mono text-label text-muted-light uppercase tracking-[0.06em]">
           {t.micro}
         </p>
       </Container>
@@ -90,14 +90,14 @@ export function VsGA4GapStatsV3({ locale = "en" as Locale }) {
       };
 
   return (
-    <section className="py-28 bg-paper border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
           <div>
             <span className="eyebrow mb-5">{data.eyebrow}</span>
             <h2 className="h-section mt-5">{data.title}</h2>
           </div>
-          <p className="text-[18px] leading-[1.55] text-muted-light max-w-[56ch]">
+          <p className="text-body leading-[1.55] text-muted-light max-w-[56ch]">
             {data.lede}
           </p>
         </div>
@@ -109,14 +109,14 @@ export function VsGA4GapStatsV3({ locale = "en" as Locale }) {
             >
               <div
                 className="font-semibold text-ink tracking-[-0.025em] leading-none tabular-nums mb-2"
-                style={{ fontSize: "clamp(28px, 3vw, 38px)", color: "var(--color-negative-light)" }}
+                style={{ fontSize: "var(--text-h2)", color: "var(--color-negative-light)" }}
               >
                 {s.n}
               </div>
-              <div className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.1em] text-muted-light mb-2">
+              <div className="font-mono text-label font-semibold uppercase tracking-[0.1em] text-muted-light mb-2">
                 {s.l}
               </div>
-              <p className="text-[13.5px] leading-[1.55] text-ink">{s.p}</p>
+              <p className="text-small leading-[1.55] text-ink">{s.p}</p>
             </article>
           ))}
         </div>
@@ -202,14 +202,14 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
       };
 
   return (
-    <section className="py-28 bg-paper-white border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-14">
           <div>
             <span className="eyebrow mb-5">{t.eyebrow}</span>
             <h2 className="h-section mt-5">{t.title}</h2>
           </div>
-          <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">{t.lede}</p>
+          <p className="text-body leading-[1.55] text-muted-light max-w-[54ch]">{t.lede}</p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-4">
@@ -218,34 +218,34 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
               key={c.scenario}
               className="bg-paper-white border border-line-light rounded-card p-7 md:p-8 flex flex-col gap-5"
             >
-              <h3 className="text-[19px] font-semibold tracking-[-0.02em] text-ink leading-[1.2]">
+              <h3 className="text-lede font-semibold tracking-[-0.02em] text-ink leading-[1.2]">
                 {c.scenario}
               </h3>
               <div className="grid sm:grid-cols-2 gap-3.5">
                 <div className="bg-paper border border-line-light rounded-box p-4">
-                  <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.1em] text-negative-light block mb-2">
+                  <span className="font-mono text-label font-bold uppercase tracking-[0.1em] text-negative-light block mb-2">
                     {t.gaTag}
                   </span>
-                  <p className="text-[13.5px] leading-[1.55] text-ink">{c.ga}</p>
+                  <p className="text-small leading-[1.55] text-ink">{c.ga}</p>
                 </div>
                 <div
                   className="rounded-box p-4"
                   style={{ background: "rgba(203,255,61,0.10)", borderLeft: "2px solid var(--color-acid-ink)" }}
                 >
-                  <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.1em] text-acid-ink block mb-2">
+                  <span className="font-mono text-label font-bold uppercase tracking-[0.1em] text-acid-ink block mb-2">
                     {t.sealTag}
                   </span>
-                  <p className="text-[13.5px] leading-[1.55] text-ink">{c.seal}</p>
+                  <p className="text-small leading-[1.55] text-ink">{c.seal}</p>
                 </div>
               </div>
-              <p className="text-[13.5px] leading-[1.55] text-muted-light pt-3 border-t border-line-light">
+              <p className="text-small leading-[1.55] text-muted-light pt-3 border-t border-line-light">
                 <strong className="text-ink font-semibold">{t.consequence}</strong> {c.con}
               </p>
             </article>
           ))}
         </div>
 
-        <p className="mt-10 text-center text-[14px] leading-[1.55] text-muted-light max-w-[64ch] mx-auto">
+        <p className="mt-10 text-center text-small leading-[1.55] text-muted-light max-w-[64ch] mx-auto">
           {t.foot}
         </p>
       </div>
@@ -423,8 +423,8 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
   const data = locale === "es" ? rowsEs : rowsEn;
 
   return (
-    <section className="py-28 bg-paper-white border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
           <div>
             <span className="eyebrow mb-5">
@@ -436,7 +436,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
                 : <>Feature by feature. <em>No spin.</em></>}
             </h2>
           </div>
-          <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">
+          <p className="text-body leading-[1.55] text-muted-light max-w-[54ch]">
             {locale === "es"
               ? "La comparación exacta que un CTO o CMO necesita antes de firmar. Acepta las fortalezas de GA4; destaca donde falla para un eCommerce que decide con dinero real."
               : "The exact comparison a CTO or CMO needs before signing. Honest about GA4's strengths; direct about where it fails for an eCommerce team deciding with real money."}
@@ -451,7 +451,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
             <a
               key={b.id}
               href={`#${b.id}`}
-              className="px-4 py-2 rounded-full border border-line-light-2 bg-paper font-mono text-[11px] uppercase tracking-[0.1em] font-semibold text-ink no-underline hover:border-ink transition-colors"
+              className="px-4 py-2 rounded-full border border-line-light-2 bg-paper font-mono text-label uppercase tracking-[0.1em] font-semibold text-ink no-underline hover:border-ink transition-colors"
             >
               {locale === "es" ? b.es : b.en}
             </a>
@@ -462,11 +462,11 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
           if (cats.length === 0) return null;
           return (
             <div key={b.id} id={b.id} className="scroll-mt-28 mb-14 last:mb-0">
-              <h3 className="text-[20px] font-semibold tracking-[-0.02em] text-ink mb-5">
+              <h3 className="text-lede font-semibold tracking-[-0.02em] text-ink mb-5">
                 {locale === "es" ? b.es : b.en}
               </h3>
               <div className="bg-paper-white border border-line-light rounded-card overflow-hidden">
-                <div className="grid grid-cols-[1.4fr_1fr_1fr] border-b border-line-light bg-paper font-mono text-[10.5px] uppercase tracking-[0.12em] text-muted-light font-bold">
+                <div className="grid grid-cols-[1.4fr_1fr_1fr] border-b border-line-light bg-paper font-mono text-label uppercase tracking-[0.12em] text-muted-light font-bold">
                   <div className="p-5">{locale === "es" ? "Capacidad" : "Capability"}</div>
                   <div className="p-5">Google Analytics 4</div>
                   <div
@@ -478,7 +478,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
                 </div>
                 {cats.map((section) => (
                   <Fragment key={section.category}>
-                    <div className="px-5 py-3 bg-paper-white border-b border-line-light font-mono text-[10.5px] uppercase tracking-[0.12em] text-ink font-bold">
+                    <div className="px-5 py-3 bg-paper-white border-b border-line-light font-mono text-label uppercase tracking-[0.12em] text-ink font-bold">
                       {section.category}
                     </div>
                     {section.rows.map((row, i) => {
@@ -491,14 +491,14 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
                             isLastOverall ? "" : "border-b border-line-light"
                           }`}
                         >
-                          <div className="p-4 md:p-5 text-[14px] text-ink font-semibold leading-[1.4]">
+                          <div className="p-4 md:p-5 text-small text-ink font-semibold leading-[1.4]">
                             {row.feature}
                           </div>
-                          <div className="p-4 md:p-5 text-[13.5px] text-muted-light leading-[1.5]">
+                          <div className="p-4 md:p-5 text-small text-muted-light leading-[1.5]">
                             {row.ga4}
                           </div>
                           <div
-                            className="p-4 md:p-5 text-[13.5px] text-ink leading-[1.5] font-medium"
+                            className="p-4 md:p-5 text-small text-ink leading-[1.5] font-medium"
                             style={{
                               background: "rgba(203,255,61,0.08)",
                               borderLeft: "2px solid var(--color-acid-ink)",
@@ -513,7 +513,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
                 ))}
               </div>
               {b.id === "technical" ? (
-                <p className="mt-4 text-[14px] text-ink">
+                <p className="mt-4 text-small text-ink">
                   <a
                     href={GA4_TECH_REPORT_HREF}
                     className="text-ink font-semibold no-underline border-b border-line-light-2 pb-px hover:border-ink"
@@ -528,7 +528,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
           );
         })}
 
-        <div className="mt-6 p-6 bg-paper border border-line-light rounded-card text-center text-[15px] text-ink leading-[1.55]">
+        <div className="mt-6 p-6 bg-paper border border-line-light rounded-card text-center text-small text-ink leading-[1.55]">
           <b className="text-ink font-semibold">
             {locale === "es" ? 'No es "GA4 está roto".' : 'Not "GA4 is broken".'}
           </b>{" "}
@@ -571,14 +571,14 @@ export function RunBothV3({ locale = "en" as Locale }) {
       };
 
   return (
-    <section className="py-28 bg-paper border-t border-line-light">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+    <section className="bg-paper border-t border-line-light py-16 sm:py-20">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
           <div>
             <span className="eyebrow mb-5">{data.eyebrow}</span>
             <h2 className="h-section mt-5">{data.title}</h2>
           </div>
-          <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">
+          <p className="text-body leading-[1.55] text-muted-light max-w-[54ch]">
             {data.lede}
           </p>
         </div>
@@ -589,13 +589,13 @@ export function RunBothV3({ locale = "en" as Locale }) {
               key={p.n}
               className="bg-paper-white border border-line-light rounded-card p-6 flex flex-col min-h-[220px]"
             >
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand mb-3">
+              <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand mb-3">
                 {p.n}
               </span>
-              <h3 className="text-[19px] font-semibold tracking-[-0.02em] leading-[1.2] mb-2.5 text-ink">
+              <h3 className="text-lede font-semibold tracking-[-0.02em] leading-[1.2] mb-2.5 text-ink">
                 {p.t}
               </h3>
-              <p className="text-[13.5px] leading-[1.6] text-muted-light">{p.p}</p>
+              <p className="text-small leading-[1.6] text-muted-light">{p.p}</p>
             </article>
           ))}
         </div>

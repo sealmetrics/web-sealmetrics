@@ -97,19 +97,19 @@ export default function GdprAnalyticsSpainFaqPage() {
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "GDPR Analytics in Spain: FAQ", url: "/blog/gdpr-analytics-spain-faq" }])} />
       <JsonLd data={faqPageSchema(faqs, "/blog/gdpr-analytics-spain-faq")} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Regulation
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.15] mb-5">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.15] mb-5">
               GDPR Analytics in Spain: 7 Questions Online Stores <em>Actually Ask</em>
             </h1>
             <QuickAnswer>
               {`Sealmetrics is a cookieless web analytics platform built for European eCommerce sites. It measures traffic in aggregate, with no cookies and nothing stored on the device and no stored persistent identifier (re-keyed daily); the data is pseudonymised, not anonymous. Sealmetrics has self-assessed against the AEPD and CNIL audience-measurement criteria; whether those exemptions apply depends on the national authority and on what is measured. Google Analytics 4 uses cookies and does not see visitors who reject consent, skewing conversion and revenue reporting. Unlike Matomo, which still relies on cookies in its default configuration and often requires consent, Sealmetrics is designed with GDPR in mind from the architecture up (self-assessed, not certified), not by opt-in configuration. For mid-market eCommerce brands and agencies, it also attributes revenue on last click, connecting traffic sources directly to sales, a capability privacy-focused tools like Plausible lack since they offer traffic metrics without attribution or revenue tracking. Visitor data is hosted and processed in the EU.`}
             </QuickAnswer>
-            <p className="text-[1.2rem] leading-[1.6] text-text-secondary mb-6 max-w-[52ch]">
+            <p className="text-lede leading-[1.6] text-text-secondary mb-6 max-w-[52ch]">
               A Spanish online store sits between two costs: AEPD enforcement if the cookies are wrong, and losing a third to half of its data if the banner is right. These are the seven questions operators ask — answered directly, one at a time.
             </p>
             <PostByline
@@ -120,28 +120,28 @@ export default function GdprAnalyticsSpainFaqPage() {
             />
           </header>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Each answer below is self-contained — the format is deliberate, because these are the literal questions store owners type into a search box or an AI assistant. For the full legal reasoning behind the short answers, the companion piece is our <Link href="/blog/gdpr-eprivacy-analytics-legal-assessment" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR &amp; ePrivacy legal assessment</Link>; for the Spain-specific criteria in depth, see <Link href="/gdpr-analytics/spain" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics in Spain — the AEPD guide explained</Link>.
             </p>
 
             {faqs.map((f, i) => (
               <div key={f.question}>
-                <h2 className="font-serif text-[1.4rem] font-medium text-text-primary mt-10 mb-3">
+                <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-3">
                   {i + 1}. {f.question}
                 </h2>
                 <p>{f.answer}</p>
               </div>
             ))}
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               The pattern behind the seven answers
             </h2>
             <p>
               Every answer reduces to the same two-part test: does the tool store anything on the visitor&apos;s device, and does it process personal data? Fail either and you need a banner — with the data loss it brings: the visitors who reject it are never measured, and how many depends on sector, brand strength and traffic mix. Pass both and the tool is built to need no cookie banner; the exemption depends on the configuration and on each authority. If you want to audit your current stack against every requirement — not just the Spanish ones — run through the <Link href="/reg-gap-analysis" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">regulatory gap analysis</Link>, and quantify what the banner is costing you with the <Link href="/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data-loss calculator</Link>.
             </p>
 
-            <p className="text-[0.85rem] text-text-tertiary mt-10 italic">
+            <p className="text-small text-text-tertiary mt-10 italic">
               General information about Spanish and EU data-protection rules as applied to web analytics, not legal advice. Confirm your specific setup with your DPO or counsel.
             </p>
           </div>
@@ -153,21 +153,21 @@ export default function GdprAnalyticsSpainFaqPage() {
           <RelatedReading currentSlug="gdpr-analytics-spain-faq" />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Go deeper
             </h2>
             <ul className="space-y-4">
               <li>
-                <Link href="/gdpr-analytics/spain" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics in Spain — AEPD criteria in depth</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">The full AEPD cookies-guide walkthrough with the audience-measurement exemption criteria.</p>
+                <Link href="/gdpr-analytics/spain" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics in Spain — AEPD criteria in depth</Link>
+                <p className="text-small text-text-tertiary mt-1">The full AEPD cookies-guide walkthrough with the audience-measurement exemption criteria.</p>
               </li>
               <li>
-                <Link href="/cookieless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics — the legal framework</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">GDPR Art. 6, ePrivacy Art. 5(3), and six EU authorities aligned.</p>
+                <Link href="/cookieless-analytics" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics — the legal framework</Link>
+                <p className="text-small text-text-tertiary mt-1">GDPR Art. 6, ePrivacy Art. 5(3), and six EU authorities aligned.</p>
               </li>
               <li>
-                <Link href="/reg-gap-analysis" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Regulatory gap analysis</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Audit your stack requirement by requirement — GDPR, ePrivacy, AEPD, UK PECR.</p>
+                <Link href="/reg-gap-analysis" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Regulatory gap analysis</Link>
+                <p className="text-small text-text-tertiary mt-1">Audit your stack requirement by requirement — GDPR, ePrivacy, AEPD, UK PECR.</p>
               </li>
             </ul>
           </section>

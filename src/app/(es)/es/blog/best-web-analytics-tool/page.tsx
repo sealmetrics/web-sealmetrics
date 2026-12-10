@@ -183,7 +183,7 @@ const faqs = [
 const linkClass =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const h2Class =
-  "font-serif text-[1.5rem] font-medium text-text-primary mt-14 mb-5";
+  "font-serif text-h3 font-medium text-text-primary mt-14 mb-5";
 const strongClass = "font-semibold text-text-primary";
 
 export default function MejorHerramientaAnaliticaWebPage() {
@@ -236,13 +236,13 @@ export default function MejorHerramientaAnaliticaWebPage() {
       />
       <JsonLd data={faqPageSchema(faqs, "/es/blog/best-web-analytics-tool")} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block rounded-pill bg-mint px-3 py-1 text-[0.7rem] font-medium tracking-[0.08em] uppercase text-[#1F5C48] mb-5">
+            <span className="inline-block rounded-pill bg-mint px-3 py-1 text-label font-medium tracking-[0.08em] uppercase text-[#1F5C48] mb-5">
               Comparativas
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               La mejor herramienta de analítica web: los 12 requisitos que de
               verdad deciden
             </h1>
@@ -255,10 +255,10 @@ export default function MejorHerramientaAnaliticaWebPage() {
           </header>
 
           <div className="mb-10 p-6 bg-paper-white border border-warm-100 rounded-card">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">
               Claves
             </h2>
-            <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+            <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>
                 Las decisiones de compra en analítica fallan por los criterios,
                 no por el proveedor. «Tiene dashboards» no es un requisito;
@@ -285,7 +285,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Casi todas las decisiones de compra en analítica se toman sobre
               una tabla comparativa que nadie verifica. Alguien monta un Excel,
@@ -765,7 +765,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
             <div className="my-8 grid gap-3 sm:grid-cols-2">
               <div className="rounded-box border border-warm-100 bg-paper-white p-5">
                 <Chip tone="req">Qué es MCP</Chip>
-                <p className="mt-3 text-[0.92rem] leading-[1.7] text-text-secondary">
+                <p className="mt-3 text-small leading-[1.7] text-text-secondary">
                   Un servidor al que conectas tu propio asistente, una vez. A
                   partir de ahí consulta él mismo canales, campañas, funnels y
                   conversiones, en vivo, y repregunta sin que nadie exporte
@@ -774,7 +774,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
               </div>
               <div className="rounded-box border border-warm-100 bg-paper-white p-5">
                 <Chip tone="risk">Qué no es MCP</Chip>
-                <p className="mt-3 text-[0.92rem] leading-[1.7] text-text-secondary">
+                <p className="mt-3 text-small leading-[1.7] text-text-secondary">
                   Un chat dentro del dashboard del proveedor. Eso es una función
                   de su producto. MCP es acceso a tus datos desde donde ya
                   trabajas.
@@ -880,7 +880,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
             </div>
 
             <div className="my-8 rounded-card border-l-2 border-quote bg-paper-white p-6">
-              <p className="text-[1.02rem] leading-[1.75] text-text-body">
+              <p className="text-body leading-[1.75] text-text-body">
                 Un modelo declarado, simple y completo gana a un modelo
                 sofisticado aplicado sobre dato parcial — siempre. Last-click
                 sobre conversiones medidas sin cookies es un instrumento defendible.
@@ -1054,7 +1054,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
             ]}
           />
 
-          <div className="max-w-[936px] mx-auto space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="max-w-mid mx-auto space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Dos cosas que conviene decir claras. El requisito 2 no es uno de
               doce — si falla, el resto es decoración: dashboards perfectos en
@@ -1084,7 +1084,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
 
             <div className="rounded-card border-l-2 border-warn bg-amber-soft/30 p-5">
               <Chip tone="test">Aviso</Chip>
-              <p className="mt-3 text-[0.95rem] leading-[1.75] text-text-body">
+              <p className="mt-3 text-small leading-[1.75] text-text-body">
                 Nosotros construimos una de estas plataformas, así que la
                 checklist de arriba es opinionada. Codifica una tesis
                 arquitectónica — que el dato observado completo gana al dato
@@ -1101,7 +1101,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
             </div>
 
             <ScrollableTable hint="Desliza para ver la puntuación">
-              <table className="w-full min-w-[760px] text-[0.82rem]">
+              <table className="w-full min-w-[760px] text-small">
                 <thead>
                   <tr className="border-b border-warm-200">
                     <th className="text-left py-3 pr-4 text-text-tertiary font-medium">
@@ -1125,7 +1125,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
                       className="border-b border-warm-100 last:border-0"
                     >
                       <td className="py-4 pr-4 align-top text-text-primary font-medium">
-                        <span className="font-mono text-[0.75rem] text-brand mr-1.5">
+                        <span className="font-mono text-label text-brand mr-1.5">
                           {String(r.n).padStart(2, "0")}
                         </span>
                         {r.title}
@@ -1148,7 +1148,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
                     >
                       Total
                     </td>
-                    <td className="py-4 font-mono text-[0.95rem] text-text-primary font-semibold whitespace-nowrap">
+                    <td className="py-4 font-mono text-small text-text-primary font-semibold whitespace-nowrap">
                       22 / 24
                     </td>
                   </tr>
@@ -1159,14 +1159,14 @@ export default function MejorHerramientaAnaliticaWebPage() {
             <div className="my-8 grid gap-3 sm:grid-cols-2">
               <div className="rounded-card border border-warm-100 bg-paper-white p-6">
                 <Chip tone="test">Dónde se pierden los puntos</Chip>
-                <p className="mt-3 text-[0.95rem] leading-[1.7] text-text-body">
+                <p className="mt-3 text-small leading-[1.7] text-text-body">
                   Requisito 10 — los bots se detectan y se filtran de las
                   métricas y del recuento de eventos facturados, pero
                   Sealmetrics no muestra un informe de bots, así que no puedes
                   inspeccionar qué se ha excluido. El filtrado es real; la
                   visibilidad que pide el requisito, no.
                 </p>
-                <p className="mt-3 text-[0.95rem] leading-[1.7] text-text-body">
+                <p className="mt-3 text-small leading-[1.7] text-text-body">
                   Requisito 11 — Sealmetrics no está certificado en ISO 27001 ni
                   SOC 2. Todo lo demás de esa fila se cumple: sin cookies,
                   sin identificador persistente, datos de visitantes alojados y
@@ -1180,7 +1180,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
               </div>
               <div className="rounded-card border border-warm-100 bg-paper-white p-6">
                 <Chip tone="risk">Lo que deliberadamente no hace</Chip>
-                <p className="mt-3 text-[0.95rem] leading-[1.7] text-text-body">
+                <p className="mt-3 text-small leading-[1.7] text-text-body">
                   Mide eventos en agregado — cuenta a nivel de canal, campaña,
                   landing, dispositivo y país, sin vincularlos a un individuo.
                   Ese es el mecanismo que hace posible el requisito 2, y también
@@ -1196,7 +1196,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
                   ].map((t) => (
                     <li
                       key={t}
-                      className="rounded-pill bg-pink-soft px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.04em] text-[#8F332D]"
+                      className="rounded-pill bg-pink-soft px-2.5 py-1 font-mono text-label uppercase tracking-[0.04em] text-[#8F332D]"
                     >
                       {t}
                     </li>
@@ -1223,8 +1223,8 @@ export default function MejorHerramientaAnaliticaWebPage() {
                   key={faq.question}
                   className="rounded-box border border-warm-100 bg-paper-white p-5"
                 >
-                  <p className={`${strongClass} text-[1rem]`}>{faq.question}</p>
-                  <p className="mt-2 text-[0.95rem] leading-[1.75] text-text-secondary">
+                  <p className={`${strongClass} text-body`}>{faq.question}</p>
+                  <p className="mt-2 text-small leading-[1.75] text-text-secondary">
                     {faq.answer}
                   </p>
                 </div>
@@ -1241,25 +1241,25 @@ export default function MejorHerramientaAnaliticaWebPage() {
 
           {/* Relacionados */}
           <div className="mt-16 pt-10 border-t border-warm-100">
-            <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+            <h3 className="font-serif text-body font-medium text-text-primary mb-4">
               Artículos relacionados
             </h3>
             <div className="space-y-3">
               <Link
                 href="/es/blog/ga4-alternatives-enterprise"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 7 alternativas a GA4 para equipos de eCommerce en 2026
               </Link>
               <Link
                 href="/es/blog/ga4-data-sampling-problem"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 El problema del muestreo de datos en GA4
               </Link>
               <Link
                 href="/es/blog/cookieless-analytics-explained"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Analítica cookieless explicada: cómo medir sin cookies
               </Link>

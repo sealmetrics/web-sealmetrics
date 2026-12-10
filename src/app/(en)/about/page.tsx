@@ -57,12 +57,12 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "About", url: "/about" }])} />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
+        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>About Sealmetrics</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Built so European teams <em>could trust their own data again.</em>
           </h1>
-          <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             Sealmetrics is an EU-founded, EU-hosted analytics platform for eCommerce and hotel teams.
           </p>
         </div>
@@ -71,13 +71,13 @@ export default function Page() {
       <LogosStrip />
       <WhatIsV3 locale="en" muted />
 
-      <section className="py-28 bg-paper border-t border-line-light">
-        <div className="max-w-[900px] mx-auto px-5 sm:px-10">
+      <section className="bg-paper border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-mid mx-auto px-5 sm:px-10">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>The founder</span>
           <h2 className="h-section mt-5" style={{ maxWidth: "22ch" }}>
             20 years watching teams decide with <em>data they didn't trust.</em>
           </h2>
-          <div className="mt-10 space-y-6 text-[17px] leading-[1.7] text-ink">
+          <div className="mt-10 space-y-6 text-body leading-[1.7] text-ink">
             <p>
               Rafa Jiménez spent two decades in European eCommerce — first as a digital marketer, then as an agency founder, then advising retail groups. Every meeting followed the same pattern: the GA4 number, the pixel number, the CRM number. All different. All defended. None trusted.
             </p>
@@ -91,15 +91,15 @@ export default function Page() {
 
           <div className="mt-10 p-8 bg-paper-white border border-line-light rounded-card flex gap-5 items-center">
             <div
-              className="w-16 h-16 rounded-full flex items-center justify-center font-bold text-ink text-[22px] shrink-0"
+              className="w-16 h-16 rounded-full flex items-center justify-center font-bold text-ink text-h3 shrink-0"
               style={{ background: "var(--color-acid)", letterSpacing: "-0.02em" }}
             >
               RJ
             </div>
             <div>
-              <div className="text-[17px] font-semibold text-ink">Rafa Jiménez</div>
-              <div className="text-[13px] text-muted-light">Founder & CEO · Sealmetrics</div>
-              <div className="mt-2 flex gap-4 text-[13px]">
+              <div className="text-body font-semibold text-ink">Rafa Jiménez</div>
+              <div className="text-small text-muted-light">Founder & CEO · Sealmetrics</div>
+              <div className="mt-2 flex gap-4 text-small">
                 <a href="https://www.linkedin.com/in/rafajimenez/" className="text-brand hover:underline">LinkedIn</a>
               </div>
             </div>
@@ -107,14 +107,14 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-28 bg-paper-white border-t border-line-light">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-10">
           <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
             <div>
               <span className="eyebrow mb-5">The numbers</span>
               <h2 className="h-section mt-5">What we've <em>proved so far.</em></h2>
             </div>
-            <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">
+            <p className="text-body leading-[1.55] text-muted-light max-w-[54ch]">
               Not projections, not aspirations.
             </p>
           </div>
@@ -125,10 +125,10 @@ export default function Page() {
               { n: "99.9%", l: "Uptime SLA on paid plans" },
             ].map((s) => (
               <div key={s.l} className="bg-paper-white border border-line-light rounded-card p-6">
-                <div className="font-semibold text-ink tracking-[-0.025em] leading-none tabular-nums" style={{ fontSize: "clamp(36px, 4vw, 52px)" }}>
+                <div className="font-semibold text-ink tracking-[-0.025em] leading-none tabular-nums" style={{ fontSize: "var(--text-h1)" }}>
                   {s.n}
                 </div>
-                <div className="font-mono text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-light mt-3">{s.l}</div>
+                <div className="font-mono text-label font-semibold uppercase tracking-[0.1em] text-muted-light mt-3">{s.l}</div>
               </div>
             ))}
           </div>

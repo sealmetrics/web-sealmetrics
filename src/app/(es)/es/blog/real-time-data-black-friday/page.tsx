@@ -55,7 +55,7 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
 
 export default function RealTimeBlackFridayEsPage() {
   const dates = postDates(SLUG, "es");
@@ -77,23 +77,23 @@ export default function RealTimeBlackFridayEsPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Producto
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">{HEADLINE}</h1>
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">{HEADLINE}</h1>
             <PostByline {...dates} readTime="4 min de lectura" authorName="Rafa Jiménez" authorUrl="/es/authors/rafa-jimenez" locale="es" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026: informes y API siguieron leyendo hits según se procesaban en el pico. Importa más con agentes de IA, que deciden con lo que leen cada vez. No hay una vista en vivo aparte: es el mismo informe agregado, sin lote diario.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Conclusiones clave</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026, en los informes y en la API.</li>
               <li>Un agente de IA decide con lo que lee cada vez que pregunta, así que la cifra de ayer llega tarde.</li>
               <li>Los hits nuevos aparecen normalmente en los informes en menos de 2 minutos. Es una cifra habitual, no una latencia garantizada.</li>
@@ -101,7 +101,7 @@ export default function RealTimeBlackFridayEsPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Aguanta el Black Friday. La semana con más tráfico del año es la semana en que más necesitas saber qué pasa en tu web. También es la semana en que más puede flaquear una herramienta. Este año, durante el Black Friday y el Cyber Monday de 2026, nuestros datos en tiempo real aguantaron.
             </p>
@@ -135,13 +135,13 @@ export default function RealTimeBlackFridayEsPage() {
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Lecturas relacionadas
             </h2>
             <div className="space-y-4">
               <div>
-                <Link href="/es/blog/from-cookieless-to-verified-analytics" className={`text-[0.95rem] ${link}`}>De cookieless a analítica verificada para agentes de IA</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">7 min de lectura</p>
+                <Link href="/es/blog/from-cookieless-to-verified-analytics" className={`text-small ${link}`}>De cookieless a analítica verificada para agentes de IA</Link>
+                <p className="text-small text-text-tertiary mt-1">7 min de lectura</p>
               </div>
             </div>
           </section>

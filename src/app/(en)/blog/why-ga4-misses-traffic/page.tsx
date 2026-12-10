@@ -50,14 +50,14 @@ export default function WhyGA4MissesTrafficPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: TITLE }]} />
       <JsonLd data={articleSchema({ headline: TITLE, description: "Consent rejection, ad blockers and browser restrictions each hide part of your traffic from GA4. How much depends on the store and the channel; one measured case shows the shape of the gap.", ...dates, url: "/blog/why-ga4-misses-traffic", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: TITLE, url: "/blog/why-ga4-misses-traffic" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Data Quality
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             {TITLE}
           </h1>
           <QuickAnswer>{`GA4 doesn't see part of your traffic: visitors who reject the consent banner, visitors whose ad blocker stops the tag, and visitors whose browser cuts the cookie short. How much depends on the store and the channel, so it has to be measured on each site. In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview, which is the page that carries the traffic source. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 missed 29% of visits and 45% of pageviews, and the gap was uneven by channel. Sealmetrics measures without cookies and with nothing stored on the device; its session identifier is pseudonymised, not anonymous, and no persistent identifier is stored (it is re-keyed daily on our servers). In Shopify stores, the session value is also attached to the cart to attribute the order. Whether consent is required depends on your authority and on what you measure. It attributes revenue on last click, back to the campaign and keyword that earned it.`}</QuickAnswer>
@@ -70,10 +70,10 @@ export default function WhyGA4MissesTrafficPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>GA4 doesn&rsquo;t see part of your traffic: consent rejection, ad blockers and browser restrictions each remove a share, and sampling degrades what is left. How much depends on the store and the channel.</li>
             <li>In our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies, and of those who do, 40% don&rsquo;t accept on the first pageview, the page where the traffic source is recorded.</li>
             <li>At Incapto (Shopify, Consent Mode, 48 days), GA4 missed 29% of visits and 45% of pageviews. The extra traffic Sealmetrics saw ran from +11% in direct to +133% in organic social.</li>
@@ -82,7 +82,7 @@ export default function WhyGA4MissesTrafficPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             Open GA4 right now and look at yesterday&rsquo;s sessions. The
             number on your screen is not wrong, exactly. It is real data from
@@ -99,7 +99,7 @@ export default function WhyGA4MissesTrafficPage() {
             changes — lives on the pillar; this post is the mechanism underneath it.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Three ways GA4 loses sight of a visit
           </h2>
 
@@ -115,7 +115,7 @@ export default function WhyGA4MissesTrafficPage() {
             to be measured, not looked up.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Layer 1: the visitors who say no
           </h2>
 
@@ -144,7 +144,7 @@ export default function WhyGA4MissesTrafficPage() {
             bends it.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The hidden layer: cookies that arrive too late
           </h2>
 
@@ -169,7 +169,7 @@ export default function WhyGA4MissesTrafficPage() {
             can decide anything with.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Layer 2: ad blockers stop the tag
           </h2>
 
@@ -198,7 +198,7 @@ export default function WhyGA4MissesTrafficPage() {
           hook="Want to know how much of your traffic GA4 is missing? A 30-minute walkthrough puts your GA4 reports next to a measurement that doesn't depend on consent, live."
         />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Layer 3: browser restrictions erode the rest
           </h2>
 
@@ -227,7 +227,7 @@ export default function WhyGA4MissesTrafficPage() {
             left in place.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What the gap looked like on one store
           </h2>
 
@@ -239,10 +239,10 @@ export default function WhyGA4MissesTrafficPage() {
           </p>
 
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box my-8">
-            <p className="text-[0.85rem] font-medium text-text-primary mb-4 uppercase tracking-[0.06em]">
+            <p className="text-small font-medium text-text-primary mb-4 uppercase tracking-[0.06em]">
               Incapto: GA4 next to Sealmetrics
             </p>
-            <div className="space-y-3 font-mono text-[0.9rem]">
+            <div className="space-y-3 font-mono text-small">
               <div className="flex justify-between gap-4">
                 <span className="text-text-secondary">Visits GA4 did not record</span>
                 <span className="text-negative-light font-medium">29%</span>
@@ -264,7 +264,7 @@ export default function WhyGA4MissesTrafficPage() {
                 <span className="text-text-primary font-medium">95.7%</span>
               </div>
             </div>
-            <p className="text-[0.8rem] text-text-tertiary mt-4">
+            <p className="text-small text-text-tertiary mt-4">
               One store, one period. Visits, pageviews and orders cover 14 Jun
               &rarr; 31 Jul 2026; the channel figures cover 28 Jul &rarr; 6 Aug
               2026. Your gap will be different: measure it on your own traffic.
@@ -284,7 +284,7 @@ export default function WhyGA4MissesTrafficPage() {
             has the full channel breakdown and the caveats on each figure.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why this is not solvable inside GA4
           </h2>
 
@@ -318,7 +318,7 @@ export default function WhyGA4MissesTrafficPage() {
             modeled or otherwise.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What cookieless measurement looks like
           </h2>
 
@@ -357,7 +357,7 @@ export default function WhyGA4MissesTrafficPage() {
             from your market and consent rates before you measure it.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Is this unique to GA4?
           </h2>
 
@@ -387,25 +387,25 @@ export default function WhyGA4MissesTrafficPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/consent-banner-impact-on-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               How Consent Banners Reduce What Your Analytics Measures
             </Link>
             <Link
               href="/blog/ga4-data-sampling-problem"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               GA4 Data Sampling: Why Your Traffic Numbers Are Wrong
             </Link>
             <Link
               href="/blog/cookieless-analytics-explained"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Cookieless Analytics Explained: How to Measure Without Cookies
             </Link>

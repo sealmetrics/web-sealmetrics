@@ -53,7 +53,7 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-12">
-        <div className="max-w-[760px] mx-auto px-5 sm:px-8">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5">Free measurement audit</span>
           <h1 className="h-display mt-5">
             See how much revenue your analytics is{" "}
@@ -61,13 +61,13 @@ export default function Page() {
           </h1>
           <p
             className="text-ink-soft mt-7 leading-[1.55] max-w-[60ch]"
-            style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
+            style={{ fontSize: "var(--text-lede)" }}
           >
             Answer 7 questions. We send you a personalised analysis of the gap
             between what GA4 measures and what your eCommerce actually sells.
             Human-written, delivered in 24h — no automated sequences.
           </p>
-          <p className="font-mono text-[12px] uppercase tracking-[0.1em] text-ink-soft font-semibold mt-6">
+          <p className="font-mono text-label uppercase tracking-[0.1em] text-ink-soft font-semibold mt-6">
             3 minutes · no install
           </p>
         </div>
@@ -76,12 +76,12 @@ export default function Page() {
       {/* The page was 96 words of visible copy wrapped around a form — the
           thinnest indexable page on the site. What the audit actually is, and
           what it is not, is the part a reader and an AI engine both need. */}
-      <section className="bg-paper border-t border-hairline py-16 md:py-20">
-        <div className="max-w-[760px] mx-auto px-5 sm:px-8">
-          <h2 className="text-[32px] md:text-[40px] font-semibold tracking-[-0.045em] leading-[0.95] text-ink">
+      <section className="bg-paper border-t border-hairline py-16 sm:py-20">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
+          <h2 className="text-title md:text-h2 font-semibold tracking-[-0.045em] leading-[0.95] text-ink">
             What you get back
           </h2>
-          <p className="text-ink-soft mt-6 leading-[1.6] text-[17px] max-w-[62ch]">
+          <p className="text-ink-soft mt-6 leading-[1.6] text-body max-w-[62ch]">
             GA4 in Europe counts only the visitors who consent and do not
             block it. On{" "}
             <Link href="/case-studies/incapto" className="underline">
@@ -95,7 +95,7 @@ export default function Page() {
             nobody chose. The audit puts a number on your own version of that
             gap before you install anything.
           </p>
-          <ul className="mt-8 space-y-4 text-[16px] leading-[1.6] text-ink-soft">
+          <ul className="mt-8 space-y-4 text-body leading-[1.6] text-ink-soft">
             <li className="flex gap-3">
               <span className="text-acid-ink shrink-0">—</span>
               <span>
@@ -127,10 +127,10 @@ export default function Page() {
             </li>
           </ul>
 
-          <h2 className="text-[32px] md:text-[40px] font-semibold tracking-[-0.045em] leading-[0.95] text-ink mt-16">
+          <h2 className="text-title md:text-h2 font-semibold tracking-[-0.045em] leading-[0.95] text-ink mt-16">
             What this is not
           </h2>
-          <p className="text-ink-soft mt-6 leading-[1.6] text-[17px] max-w-[62ch]">
+          <p className="text-ink-soft mt-6 leading-[1.6] text-body max-w-[62ch]">
             It is not a technical scan of your tags — for that, the{" "}
             <Link href="/free-audit/" className="underline">
               free pixel and GDPR audit
@@ -149,10 +149,10 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bg-white border-t border-warm-100 py-16 md:py-20">
-        <div className="max-w-[760px] mx-auto px-5 sm:px-8">
+      <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <AuditForm locale="en" />
-          <p className="text-center text-[13px] text-ink-soft mt-6">
+          <p className="text-center text-small text-ink-soft mt-6">
             Your data stays in the EU. We don&apos;t share submissions with
             third parties.
           </p>

@@ -79,13 +79,13 @@ export default function Page() {
         ])}
       />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Regulation
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               Is Matomo GDPR Compliant?
             </h1>
             <PostByline
@@ -115,8 +115,8 @@ export default function Page() {
             falls back to a hash that expires in about 30 minutes.
           </QuickAnswer>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body mt-12">
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body mt-12">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               The question involves two laws, and Matomo engages both
             </h2>
             <p>
@@ -144,7 +144,7 @@ export default function Page() {
               member state, and at what cost to the numbers.&rdquo;
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               The CNIL route: banner-free with cookies still on
             </h2>
             <p>
@@ -186,7 +186,7 @@ export default function Page() {
               than with a badge on a regulator&rsquo;s website.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               What the exempt configuration costs you
             </h2>
             <p>
@@ -229,7 +229,7 @@ export default function Page() {
               setup actually attributes.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               The exemption is French, not European
             </h2>
             <p>
@@ -259,7 +259,7 @@ export default function Page() {
               to run different consent postures per country.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               What the Digital Omnibus would change
             </h2>
             <p>
@@ -283,7 +283,7 @@ export default function Page() {
               visitor, whichever legal instrument blesses it.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               The architectural alternative
             </h2>
             <p>
@@ -317,7 +317,7 @@ export default function Page() {
               covers hosting, operations and reporting parity.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               So — is it compliant?
             </h2>
             <p>
@@ -338,7 +338,7 @@ export default function Page() {
               are buying. That is not a flaw in Matomo. It is what an exempt
               configuration costs.
             </p>
-            <p className="text-[0.95rem] text-text-tertiary pt-4">
+            <p className="text-small text-text-tertiary pt-4">
               This is an assessment of how the technology interacts with the
               regulation, not legal advice. Your DPO or counsel owns the
               conclusion for your deployment.

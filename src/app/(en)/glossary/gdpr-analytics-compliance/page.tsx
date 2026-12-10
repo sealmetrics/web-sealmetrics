@@ -39,20 +39,20 @@ export default function GDPRCompliancePage() {
       <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "GDPR Analytics Compliance" }]} />
       <JsonLd data={definedTermSchema({ name: "GDPR Analytics Compliance", description: "Meeting GDPR requirements for web analytics data collection and processing.", url: "/glossary/gdpr-analytics-compliance", related: [{ name: "Consent Management Platform (CMP)", url: "/glossary/consent-management-platform" }, { name: "Analytics Data Residency", url: "/glossary/analytics-data-residency" }, { name: "Cookieless Analytics", url: "/glossary/cookieless-analytics" }, { name: "First-Party Data Collection", url: "/glossary/first-party-data-collection" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "GDPR Analytics Compliance", url: "/glossary/gdpr-analytics-compliance" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">GDPR Analytics Compliance</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">GDPR Analytics Compliance</h1>
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               Meeting GDPR requirements for web analytics: lawful basis for processing, data minimization, purpose limitation, and — if using cookies — valid consent collection before tracking.
             </p>
           </div>
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">What does GDPR require from web analytics?</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">What does GDPR require from web analytics?</h2>
           <p>The General Data Protection Regulation (GDPR) applies to any processing of personal data of EU residents. For web analytics, the key requirements are:</p>
           <ul className="space-y-2 pl-0 list-none">
             {[
@@ -62,22 +62,22 @@ export default function GDPRCompliancePage() {
               "Storage limitation — define and enforce data retention periods",
               "Data subject rights — facilitate access, rectification, erasure requests",
             ].map((item) => (
-              <li key={item} className="flex items-start gap-3 text-[0.95rem]">
+              <li key={item} className="flex items-start gap-3 text-small">
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 {item}
               </li>
             ))}
           </ul>
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">What does the ePrivacy Directive add?</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">What does the ePrivacy Directive add?</h2>
           <p>Beyond GDPR, the ePrivacy Directive (Article 5(3)) requires consent before accessing or storing information on a user&rsquo;s device — which includes setting cookies. This is why <Link href="/glossary/consent-management-platform" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consent management platforms</Link> are required for cookie-based analytics.</p>
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">How does cookieless analytics change the analysis?</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">How does cookieless analytics change the analysis?</h2>
           <p><Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics</Link> approaches the question differently. It stores nothing on the visitor&rsquo;s device, keeps no persistent identifier and reports only in aggregate, but the data is pseudonymised, not anonymous, so the GDPR still applies. The CNIL (France) and other EU authorities exempt audience measurement from ePrivacy consent only under specific conditions; in Germany the DSK does not extend the exemption to audience measurement. Whether consent is required depends on your authority and on what you measure.</p>
         </div>
         <CommercialModule hook="Designed to comply with the GDPR (self-assessed, not certified). See how Sealmetrics measures visits without cookies or a persistent identifier." />
 
         <RelatedGlossaryTerms slug="gdpr-analytics-compliance" />
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Learn more: <Link href="/security" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Security & Privacy Architecture</Link> &middot; <Link href="/blog/gdpr-analytics-without-consent" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">GDPR Analytics and Consent</Link>
           </p>
         </div>

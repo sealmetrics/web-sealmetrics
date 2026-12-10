@@ -81,7 +81,7 @@
   align-items: center;
   margin-bottom: 46px;
   color: var(--muted);
-  font: 500 10px/1.5 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -95,7 +95,7 @@
 .sig-wnc-eyebrow,
 .sig-wnc-tag {
   margin-bottom: 24px !important;
-  font: 500 10px/1.5 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -111,12 +111,12 @@
 .sig-wnc-mini {
   display: block;
   color: var(--muted);
-  font: 500 10px/1.5 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 .sig-wnc-hero h1 {
-  max-width: 900px;
+  max-width: var(--container-mid);
   font-size: var(--text-h1);
   font-weight: 600;
   letter-spacing:-.055em;
@@ -137,9 +137,9 @@
   color:var(--color-acid) !important;-webkit-text-fill-color:currentColor;
 }
 .sig-wnc-hero-body {
-  max-width: 700px;
+  max-width: var(--container-text);
   margin-top: 40px !important;
-  font-size: clamp(18px, 1.5vw, 22px);
+  font-size: var(--text-h3);
   line-height: 1.48;
 }
 .sig-wnc-actions {
@@ -157,7 +157,7 @@
   min-height: 52px;
   padding: 14px 18px;
   border: 1px solid var(--color-line-light-2);
-  font-size: 14px;
+  font-size: var(--text-small);
   font-weight: 600;
   transition:
     box-shadow 140ms ease,
@@ -174,14 +174,14 @@
   color: var(--white);border-radius:var(--radius-pill)}
 .sig-wnc-text-link {
   border-bottom: 1px solid currentColor;
-  font-size: 14px;
+  font-size: var(--text-small);
   font-weight: 600;
 }
 .sig-wnc-micro,
 .sig-wnc-byline {
   margin-top: 28px !important;
   color: var(--muted);
-  font: 500 9px/1.7 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.7 var(--font-mono), monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -202,7 +202,7 @@
 .sig-wnc-frame-title {
   padding: 15px 18px;
   border-bottom: 1px solid rgba(255, 253, 247, 0.25);
-  font: 500 9px/1.4 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.4 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -217,7 +217,7 @@
 }
 .sig-wnc-frame-row > span {
   color: var(--amber);
-  font: 500 9px/1 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -225,20 +225,20 @@
   color: var(--acid);
 }
 .sig-wnc-frame-row strong {
-  font-size: 19px;
+  font-size: var(--text-lede);
   font-weight: 600;
   letter-spacing: -0.03em;
   line-height: 1.15;
 }
 .sig-wnc-frame-row p {
   color: rgba(255, 253, 247, 0.72);
-  font-size: 14px;
+  font-size: var(--text-small);
   line-height: 1.55;
 }
 
 /* ---------- Section shells ---------- */
 .sig-wnc-section {
-  padding-block: clamp(80px, 9vw, 140px);
+  padding-block: var(--section-y);
   border-bottom: 1px solid var(--rule);
 }
 .sig-wnc-section-white {
@@ -261,7 +261,7 @@
 }
 .sig-wnc-head > p {
   color: var(--muted);
-  font-size: 17px;
+  font-size: var(--text-body);
   line-height: 1.62;
 }
 .sig-wnc-section-ink .sig-wnc-head > p {
@@ -273,7 +273,7 @@
   display: inline-block;
   padding: 4px 8px;
   border: 1px solid currentColor;
-  font: 500 11px/1.3 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.3 var(--font-mono), monospace;
   letter-spacing: 0.04em;
   white-space: nowrap;border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-mark-no {
@@ -296,7 +296,7 @@
   gap: 12px;
   align-items: flex-start;
   margin-top: 18px !important;
-  font-size: 15px;
+  font-size: var(--text-small);
   font-weight: 500;
   line-height: 1.5;
 }
@@ -320,7 +320,7 @@
   box-shadow:var(--shadow-float);
 }
 .sig-wnc-panel h3 {
-  font-size: 22px;
+  font-size: var(--text-h3);
   font-weight: 600;
   letter-spacing: -0.035em;
   line-height: 1.1;
@@ -328,7 +328,7 @@
 .sig-wnc-panel-label {
   margin-bottom: 16px !important;
   color: var(--muted);
-  font: 500 10px/1.5 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -346,17 +346,17 @@
   font-family: var(--font-sans);
 }
 .sig-wnc-svg-mono {
-  font: 500 10px var(--font-mono), monospace;
+  font: 500 var(--text-label) var(--font-mono), monospace;
   letter-spacing: 0.08em;
 }
 .sig-wnc-svg-text {
-  font-size: 12px;
+  font-size: var(--text-label);
 }
 .sig-wnc-svg-small {
-  font-size: 11px;
+  font-size: var(--text-label);
 }
 .sig-wnc-svg-strong {
-  font-size: 14px;
+  font-size: var(--text-small);
   font-weight: 600;
 }
 .sig-wnc-svg-inverse {
@@ -376,7 +376,7 @@
 }
 .sig-wnc-list li {
   padding-left: 22px;
-  font-size: 15px;
+  font-size: var(--text-small);
   line-height: 1.55;
   text-indent: -22px;
 }
@@ -387,9 +387,9 @@
   font-weight: 600;
 }
 .sig-wnc-list-wide {
-  max-width: 900px;
+  max-width: var(--container-mid);
   margin-top: 34px;
-  font-size: 16px;
+  font-size: var(--text-body);
 }
 
 /* ---------- Steps (pipeline and 30 days) ---------- */
@@ -413,13 +413,13 @@
   display: inline-block;
   padding: 6px 8px;
   background: var(--acid);
-  font: 500 10px/1 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1 var(--font-mono), monospace;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 .sig-wnc-steps h3 {
   margin-top: 46px !important;
-  font-size: 21px;
+  font-size: var(--text-lede);
   font-weight: 600;
   letter-spacing: -0.035em;
   line-height: 1.08;
@@ -427,7 +427,7 @@
 .sig-wnc-steps p {
   margin-top: 14px !important;
   color: var(--muted);
-  font-size: 14px;
+  font-size: var(--text-small);
   line-height: 1.6;
 }
 .sig-wnc-steps .sig-wnc-step-highlight {
@@ -445,7 +445,7 @@
   background: var(--white);border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-retention-label {
   color: var(--muted);
-  font: 500 10px/1.5 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -460,12 +460,12 @@
   align-items: baseline;
   padding: 8px 12px;
   border: 1px solid var(--color-line-light-2);
-  font-size: 14px;border-radius:var(--radius-box);overflow:clip}
+  font-size: var(--text-small);border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-retention dt {
   color: var(--muted);
 }
 .sig-wnc-retention dd {
-  font: 500 12px/1.4 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.4 var(--font-mono), monospace;
 }
 
 /* ---------- The three questions ---------- */
@@ -481,7 +481,7 @@
 .sig-wnc-lcol-head {
   padding: 0 18px;
   color: var(--muted);
-  font: 500 10px/1.5 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -492,14 +492,14 @@
   padding: 18px 18px 18px 0;
 }
 .sig-wnc-lq h3 {
-  font-size: 22px;
+  font-size: var(--text-h3);
   font-weight: 600;
   letter-spacing: -0.035em;
   line-height: 1.1;
 }
 .sig-wnc-lq p {
   color: var(--muted);
-  font-size: 14px;
+  font-size: var(--text-small);
   line-height: 1.55;
 }
 .sig-wnc-la {
@@ -513,13 +513,13 @@
   display: none;
 }
 .sig-wnc-la strong {
-  font-size: 17px;
+  font-size: var(--text-body);
   font-weight: 600;
   letter-spacing: -0.02em;
 }
 .sig-wnc-la p {
   color: var(--muted);
-  font-size: 14px;
+  font-size: var(--text-small);
   line-height: 1.55;
 }
 .sig-wnc-la-no {
@@ -568,12 +568,12 @@
 .sig-wnc-table-wrap thead th {
   background: var(--color-night);
   color: var(--acid);
-  font: 500 9px/1.5 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 .sig-wnc-table-wrap tbody th {
-  font-size: 15px;
+  font-size: var(--text-small);
   font-weight: 600;
   line-height: 1.35;
 }
@@ -581,13 +581,13 @@
   display: block;
   margin-top: 4px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: var(--text-small);
   font-weight: 400;
   line-height: 1.45;
 }
 .sig-wnc-table-wrap td {
   color: var(--muted);
-  font-size: 14px;
+  font-size: var(--text-small);
   line-height: 1.55;
 }
 .sig-wnc-table-wrap td .sig-wnc-mark {
@@ -609,7 +609,7 @@
   border: 1px solid rgba(255, 253, 247, 0.3);
   background: #181c19;
   color: var(--white);
-  font: 500 12.5px/1.6 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.6 var(--font-mono), monospace;
   white-space: pre;border-radius:var(--radius-box);overflow:clip}
 .sig-wnc-code .sig-wnc-verdict {
   color: var(--white);
@@ -634,7 +634,7 @@
   margin-bottom: 14px;
 }
 .sig-wnc-copy h3 {
-  font-size: 20px;
+  font-size: var(--text-lede);
   font-weight: 600;
   letter-spacing: -0.03em;
 }
@@ -643,7 +643,7 @@
   border: 1px solid var(--color-line-light-2);
   background: var(--color-night);
   color: var(--white);
-  font: 600 12px/1 var(--font-sans);
+  font: 600 var(--text-label)/1 var(--font-sans);
   cursor: pointer;border-radius:var(--radius-pill)}
 .sig-wnc-copy button:hover {
   box-shadow:var(--shadow-float);
@@ -654,7 +654,7 @@
   outline-offset: 2px;
 }
 .sig-wnc-copy p {
-  font-size: 15px;
+  font-size: var(--text-small);
   line-height: 1.62;
 }
 
@@ -673,12 +673,12 @@
 }
 .sig-wnc-proof strong {
   color: var(--acid);
-  font: 500 clamp(32px, 4vw, 56px)/1 var(--font-mono), monospace;
+  font: 500 var(--text-h1)/1 var(--font-mono), monospace;
   letter-spacing: -0.04em;
 }
 .sig-wnc-proof p {
   max-width: 620px;
-  font-size: 16px;
+  font-size: var(--text-body);
   line-height: 1.5;
 }
 .sig-wnc-proof .sig-wnc-text-link {
@@ -698,24 +698,24 @@
 }
 .sig-wnc-faq > div > span {
   padding-top: 8px;
-  font: 500 10px/1.4 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.4 var(--font-mono), monospace;
   letter-spacing: 0.1em;
 }
 .sig-wnc-faq h3 {
-  font-size: clamp(19px, 2vw, 26px);
+  font-size: var(--text-h3);
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.2;
 }
 .sig-wnc-faq p {
-  max-width: 820px;
+  max-width: var(--container-text);
   margin-top: 14px !important;
   color: var(--muted);
-  font-size: 16px;
+  font-size: var(--text-body);
   line-height: 1.68;
 }
 .sig-wnc-notsaid {
-  max-width: 900px;
+  max-width: var(--container-mid);
   margin-top: 40px;
   padding: 18px 22px;
   border-left: 4px solid var(--amber);
@@ -723,13 +723,13 @@
 }
 .sig-wnc-notsaid p + p {
   margin-top: 8px !important;
-  font-size: 15px;
+  font-size: var(--text-small);
   line-height: 1.6;
 }
 
 /* ---------- Final ---------- */
 .sig-wnc-final {
-  padding-block: clamp(100px, 12vw, 180px);
+  padding-block: var(--section-y);
   background: var(--color-night);
   color: var(--color-text-dark);
 }
@@ -738,12 +738,12 @@
   color:var(--color-acid) !important;
 }
 .sig-wnc-final h2 {
-  max-width: 1100px;
+  max-width: var(--container-page);
 }
 .sig-wnc-final > p:not(.sig-wnc-tag) {
-  max-width: 760px;
+  max-width: var(--container-text);
   margin-top: 34px !important;
-  font-size: 17px;
+  font-size: var(--text-body);
   line-height: 1.62;
 }
 
@@ -753,13 +753,13 @@
     grid-template-columns: 1fr;
   }
   .sig-wnc-frame {
-    max-width: 720px;
+    max-width: var(--container-text);
   }
   .sig-wnc-head {
     grid-template-columns: 1fr;
   }
   .sig-wnc-head > p {
-    max-width: 700px;
+    max-width: var(--container-text);
   }
   .sig-wnc-steps {
     grid-template-columns: repeat(2, 1fr);

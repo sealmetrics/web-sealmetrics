@@ -89,7 +89,7 @@
   align-items: center;
   margin-bottom: 46px;
   color: var(--muted);
-  font: 650 10px/1.5 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -103,7 +103,7 @@
 .sig-problem-eyebrow,
 .sig-problem-tag {
   margin-bottom: 24px !important;
-  font: 650 10px/1.5 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -119,14 +119,14 @@
   color: var(--ink);
 }
 .sig-problem-hero h1 {
-  max-width: 900px;
-  font-size: clamp(60px, 6.4vw, 104px);
+  max-width: var(--container-mid);
+  font-size: var(--text-close);
   font-weight: 790;
   letter-spacing: -0.075em;
   line-height: 0.84;
 }
 .sig-problem-page h2 {
-  font-size: clamp(46px, 5.6vw, 88px);
+  font-size: var(--text-close);
   font-weight: 790;
   letter-spacing: -0.07em;
   line-height: 0.88;
@@ -142,9 +142,9 @@
   -webkit-text-stroke-color: var(--white);
 }
 .sig-problem-hero-body {
-  max-width: 700px;
+  max-width: var(--container-text);
   margin-top: 40px !important;
-  font-size: clamp(18px, 1.5vw, 22px);
+  font-size: var(--text-h3);
   line-height: 1.48;
 }
 .sig-problem-actions {
@@ -162,7 +162,7 @@
   min-height: 52px;
   padding: 14px 18px;
   border: 1px solid var(--ink);
-  font-size: 14px;
+  font-size: var(--text-small);
   font-weight: 720;
   transition:
     box-shadow 140ms ease,
@@ -182,20 +182,20 @@
 }
 .sig-problem-text-link {
   border-bottom: 1px solid currentColor;
-  font-size: 14px;
+  font-size: var(--text-small);
   font-weight: 720;
 }
 .sig-problem-micro {
   margin-top: 28px !important;
   color: var(--muted);
-  font: 650 9px/1.7 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.7 var(--font-mono), monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 .sig-problem-byline {
   margin-top: 12px !important;
   color: var(--muted);
-  font: 650 9px/1.7 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.7 var(--font-mono), monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -214,7 +214,7 @@
   gap: 16px;
   padding: 15px 18px;
   border-bottom: 1px solid rgba(255, 253, 247, 0.25);
-  font: 650 9px/1.4 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.4 var(--font-mono), monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -232,21 +232,21 @@
 }
 .sig-problem-module-row > span {
   color: var(--acid);
-  font: 650 9px/1 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1 var(--font-mono), monospace;
 }
 .sig-problem-module-row strong {
-  font-size: 17px;
+  font-size: var(--text-body);
 }
 .sig-problem-module-row b {
   color: rgba(255, 253, 247, 0.72);
-  font: 650 10px/1.5 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.5 var(--font-mono), monospace;
   text-align: right;
   text-transform: uppercase;
 }
 .sig-problem-module > p {
   padding: 16px 18px;
   color: rgba(255, 253, 247, 0.66);
-  font: 650 9px/1.5 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -256,18 +256,18 @@
 .sig-problem-method,
 .sig-problem-examples,
 .sig-problem-limits {
-  padding-block: clamp(92px, 10vw, 156px);
+  padding-block: var(--section-y);
   border-bottom: 1px solid var(--rule);
 }
 .sig-problem-roles,
 .sig-problem-faq {
-  padding-block: clamp(92px, 10vw, 156px);
+  padding-block: var(--section-y);
   border-bottom: 1px solid var(--rule);
   background: var(--white);
 }
 .sig-problem-costs,
 .sig-problem-proof {
-  padding-block: clamp(92px, 10vw, 156px);
+  padding-block: var(--section-y);
   border-bottom: 1px solid rgba(255, 253, 247, 0.25);
   background: var(--ink);
   color: var(--white);
@@ -284,7 +284,7 @@
 }
 .sig-problem-section-head > p {
   color: var(--muted);
-  font-size: 17px;
+  font-size: var(--text-body);
   line-height: 1.62;
 }
 .sig-problem-costs .sig-problem-section-head > p {
@@ -323,24 +323,24 @@
 .sig-problem-table-wrap thead th {
   background: var(--ink);
   color: var(--acid);
-  font: 650 9px/1.5 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 .sig-problem-table-wrap tbody th {
-  font-size: 15px;
+  font-size: var(--text-small);
   font-weight: 720;
   line-height: 1.35;
 }
 .sig-problem-table-wrap td {
   color: var(--muted);
-  font-size: 14px;
+  font-size: var(--text-small);
   line-height: 1.55;
 }
 .sig-problem-note {
-  max-width: 900px;
+  max-width: var(--container-mid);
   margin-top: 34px !important;
-  font-size: 17px;
+  font-size: var(--text-body);
   line-height: 1.62;
 }
 
@@ -359,11 +359,11 @@
 }
 .sig-problem-cost-grid span {
   color: var(--acid);
-  font: 650 10px/1 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1 var(--font-mono), monospace;
 }
 .sig-problem-cost-grid h3 {
   margin-top: 90px !important;
-  font-size: 25px;
+  font-size: var(--text-h3);
   font-weight: 760;
   letter-spacing: -0.04em;
   line-height: 1.05;
@@ -371,7 +371,7 @@
 .sig-problem-cost-grid p {
   margin-top: 16px !important;
   color: rgba(255, 253, 247, 0.72);
-  font-size: 15px;
+  font-size: var(--text-small);
   line-height: 1.6;
 }
 
@@ -397,11 +397,11 @@
   display: inline-block;
   padding: 6px 8px;
   background: var(--acid);
-  font: 650 10px/1 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1 var(--font-mono), monospace;
 }
 .sig-problem-steps h3 {
   margin-top: 70px !important;
-  font-size: 22px;
+  font-size: var(--text-h3);
   font-weight: 760;
   letter-spacing: -0.035em;
   line-height: 1.08;
@@ -409,7 +409,7 @@
 .sig-problem-steps p {
   margin-top: 16px !important;
   color: var(--muted);
-  font-size: 14px;
+  font-size: var(--text-small);
   line-height: 1.6;
 }
 
@@ -428,7 +428,7 @@
   background: var(--white);
 }
 .sig-problem-example-grid h3 {
-  font-size: 20px;
+  font-size: var(--text-lede);
   font-weight: 760;
   letter-spacing: -0.03em;
   line-height: 1.15;
@@ -436,7 +436,7 @@
 .sig-problem-example-grid p {
   margin-top: 10px !important;
   color: var(--muted);
-  font-size: 14px;
+  font-size: var(--text-small);
   line-height: 1.6;
 }
 .sig-problem-example-grid pre {
@@ -445,7 +445,7 @@
   overflow-x: auto;
   background: var(--ink);
   color: var(--white);
-  font: 500 12.5px/1.6 var(--font-mono), monospace;
+  font: 500 var(--text-label)/1.6 var(--font-mono), monospace;
   white-space: pre;
 }
 
@@ -472,18 +472,18 @@
   border-bottom: 1px solid var(--ink);
 }
 .sig-problem-role-grid h3 {
-  font-size: 24px;
+  font-size: var(--text-h3);
   font-weight: 780;
   letter-spacing: -0.04em;
 }
 .sig-problem-role-grid p {
   color: var(--muted);
-  font-size: 14px;
+  font-size: var(--text-small);
   line-height: 1.6;
 }
 .sig-problem-role-grid .sig-problem-role-need {
   color: var(--ink);
-  font-size: 16px;
+  font-size: var(--text-body);
   font-weight: 650;
   line-height: 1.45;
 }
@@ -504,7 +504,7 @@
   border-left: 3px solid #2e5c8a;
 }
 .sig-problem-proof blockquote p {
-  font-size: clamp(26px, 2.8vw, 40px);
+  font-size: var(--text-h2);
   font-weight: 700;
   letter-spacing: -0.03em;
   line-height: 1.18;
@@ -513,7 +513,7 @@
   display: block;
   margin-top: 22px;
   color: rgba(255, 253, 247, 0.72);
-  font: 650 10px/1.5 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.5 var(--font-mono), monospace;
   font-style: normal;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -522,7 +522,7 @@
   max-width: 620px;
   margin-top: 34px !important;
   color: rgba(255, 253, 247, 0.72);
-  font-size: 17px;
+  font-size: var(--text-body);
   line-height: 1.62;
 }
 .sig-problem-figures {
@@ -536,13 +536,13 @@
 .sig-problem-figures strong {
   display: block;
   color: var(--acid);
-  font: 650 clamp(44px, 5vw, 72px)/1 var(--font-mono), monospace;
+  font: 650 var(--text-close)/1 var(--font-mono), monospace;
   letter-spacing: -0.04em;
 }
 .sig-problem-figures p {
   max-width: 520px;
   margin-top: 12px !important;
-  font-size: 16px;
+  font-size: var(--text-body);
   line-height: 1.5;
 }
 .sig-problem-figures div {
@@ -552,7 +552,7 @@
   justify-content: space-between;
   margin-top: 16px;
   color: rgba(255, 253, 247, 0.72);
-  font: 650 10px/1.5 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.5 var(--font-mono), monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -576,7 +576,7 @@
   background: var(--white);
 }
 .sig-problem-limit-grid h3 {
-  font-size: 20px;
+  font-size: var(--text-lede);
   font-weight: 760;
   letter-spacing: -0.03em;
   line-height: 1.15;
@@ -584,7 +584,7 @@
 .sig-problem-limit-grid p {
   margin-top: 14px !important;
   color: var(--muted);
-  font-size: 14px;
+  font-size: var(--text-small);
   line-height: 1.6;
 }
 
@@ -601,35 +601,35 @@
 }
 .sig-problem-faq-list > div > span {
   padding-top: 8px;
-  font: 650 10px/1.4 var(--font-mono), monospace;
+  font: 650 var(--text-label)/1.4 var(--font-mono), monospace;
   letter-spacing: 0.1em;
 }
 .sig-problem-faq-list h3 {
-  font-size: clamp(19px, 2vw, 26px);
+  font-size: var(--text-h3);
   font-weight: 720;
   letter-spacing: -0.025em;
   line-height: 1.2;
 }
 .sig-problem-faq-list p {
-  max-width: 820px;
+  max-width: var(--container-text);
   margin-top: 14px !important;
   color: var(--muted);
-  font-size: 16px;
+  font-size: var(--text-body);
   line-height: 1.68;
 }
 
 /* ---------- Final ---------- */
 .sig-problem-final {
-  padding-block: clamp(100px, 12vw, 180px);
+  padding-block: var(--section-y);
   background: var(--acid);
 }
 .sig-problem-final h2 {
-  max-width: 1100px;
+  max-width: var(--container-page);
 }
 .sig-problem-final > p:not(.sig-problem-tag) {
-  max-width: 760px;
+  max-width: var(--container-text);
   margin-top: 34px !important;
-  font-size: 17px;
+  font-size: var(--text-body);
   line-height: 1.62;
 }
 
@@ -651,13 +651,13 @@
     min-height: 0;
   }
   .sig-problem-module {
-    max-width: 720px;
+    max-width: var(--container-text);
   }
   .sig-problem-section-head {
     grid-template-columns: 1fr;
   }
   .sig-problem-section-head > p {
-    max-width: 700px;
+    max-width: var(--container-text);
   }
   .sig-problem-cost-grid,
   .sig-problem-limit-grid {
@@ -688,10 +688,10 @@
     margin-bottom: 34px;
   }
   .sig-problem-hero h1 {
-    font-size: clamp(46px, 14vw, 68px);
+    font-size: var(--text-close);
   }
   .sig-problem-page h2 {
-    font-size: clamp(40px, 12vw, 62px);
+    font-size: var(--text-h1);
   }
   .sig-problem-module {
     margin-right: 10px;
@@ -751,7 +751,7 @@
 .sig-problem-table-wrap thead th, .sig-problem-cost-grid span, .sig-problem-steps li > span,
 .sig-problem-proof cite, .sig-problem-figures div, .sig-problem-faq-list > div > span {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: 0.06em;
 }
@@ -776,7 +776,7 @@
 .sig-problem-figures div a { color: var(--text-dark); }
 
 /* buttons: 46px pill, acid fill with black text */
-.sig-problem-button { min-height: 46px; padding: 0 20px; gap: 10px; border: 0; border-radius: var(--radius-pill); font-size: 15px; font-weight: 500; }
+.sig-problem-button { min-height: 46px; padding: 0 20px; gap: 10px; border: 0; border-radius: var(--radius-pill); font-size: var(--text-small); font-weight: 500; }
 .sig-problem-button:hover { box-shadow: none; transform: translateY(-1px); }
 .sig-problem-page .sig-problem-button-acid, .sig-problem-page .sig-problem-button-dark { background: var(--acid); color: #000; box-shadow: var(--shadow-acid); }
 .sig-problem-actions { gap: 20px; }

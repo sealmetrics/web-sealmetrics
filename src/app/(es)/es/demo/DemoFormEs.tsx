@@ -233,14 +233,14 @@ export function DemoFormEs() {
     <div className="bg-white border border-warm-100 rounded-xl p-8 md:p-9">
       <div className="mb-7">
         <div className="flex items-center justify-between mb-2">
-          <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-soft font-semibold">
+          <span className="font-mono text-label uppercase tracking-[0.1em] text-ink-soft font-semibold">
             Paso {step + 1} de {TOTAL_STEPS}
           </span>
           {step > 0 && step <= QUESTIONS.length && (
             <button
               type="button"
               onClick={back}
-              className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft hover:text-ink transition-colors"
+              className="font-mono text-label uppercase tracking-[0.08em] text-ink-soft hover:text-ink transition-colors"
             >
               ← Atrás
             </button>
@@ -255,12 +255,12 @@ export function DemoFormEs() {
         <div>
           <h2
             className="font-semibold text-ink leading-[1.2] tracking-[-0.02em]"
-            style={{ fontSize: "clamp(20px, 2.2vw, 26px)" }}
+            style={{ fontSize: "var(--text-h3)" }}
           >
             {QUESTIONS[step].label}
           </h2>
           {QUESTIONS[step].helper && (
-            <p className="text-[13.5px] text-ink-soft leading-[1.55] mt-2">{QUESTIONS[step].helper}</p>
+            <p className="text-small text-ink-soft leading-[1.55] mt-2">{QUESTIONS[step].helper}</p>
           )}
           <div className="flex flex-col gap-2.5 mt-6">
             {QUESTIONS[step].options.map((opt) => {
@@ -270,7 +270,7 @@ export function DemoFormEs() {
                   key={opt.value}
                   type="button"
                   onClick={() => select(QUESTIONS[step].id, opt.value)}
-                  className={`text-left px-5 py-4 rounded-lg border text-[15px] leading-[1.4] transition-all ${
+                  className={`text-left px-5 py-4 rounded-lg border text-small leading-[1.4] transition-all ${
                     selected
                       ? "bg-brand text-ink border-brand"
                       : "bg-paper border-warm-100 text-ink hover:border-brand hover:bg-white"
@@ -289,17 +289,17 @@ export function DemoFormEs() {
           <div>
             <h2
               className="font-semibold text-ink leading-[1.2] tracking-[-0.02em]"
-              style={{ fontSize: "clamp(20px, 2.2vw, 26px)" }}
+              style={{ fontSize: "var(--text-h3)" }}
             >
               Última pregunta — ¿a qué dirección te enviamos el audit?
             </h2>
-            <p className="text-[13.5px] text-ink-soft leading-[1.55] mt-2">
+            <p className="text-small text-ink-soft leading-[1.55] mt-2">
               Escrito por una persona, entregado en 24h. Sin secuencias automatizadas.
             </p>
           </div>
 
           <div>
-            <label htmlFor="name" className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
+            <label htmlFor="name" className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
               Nombre completo
             </label>
             <input
@@ -309,12 +309,12 @@ export function DemoFormEs() {
               required
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+              className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
             />
           </div>
 
           <div>
-            <label htmlFor="email" className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
+            <label htmlFor="email" className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
               Email de trabajo
             </label>
             <input
@@ -324,12 +324,12 @@ export function DemoFormEs() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+              className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
             />
           </div>
 
           <div>
-            <label htmlFor="website" className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
+            <label htmlFor="website" className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
               Tu web
             </label>
             <input
@@ -340,7 +340,7 @@ export function DemoFormEs() {
               placeholder="https://"
               value={website}
               onChange={(e) => setWebsite(e.target.value)}
-              className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+              className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
             />
           </div>
 
@@ -353,7 +353,7 @@ export function DemoFormEs() {
               onChange={(e) => setGdpr(e.target.checked)}
               className="mt-1 w-4 h-4 rounded border border-warm-200 accent-brand cursor-pointer flex-shrink-0"
             />
-            <label htmlFor="gdpr" className="text-[12.5px] text-ink-soft leading-relaxed cursor-pointer">
+            <label htmlFor="gdpr" className="text-label text-ink-soft leading-relaxed cursor-pointer">
               Acepto el{" "}
               <a
                 href="/privacy/"
@@ -386,16 +386,16 @@ export function DemoFormEs() {
             locale="es"
           />
 
-          {error && <p className="text-[13px] text-negative-light">{error}</p>}
+          {error && <p className="text-small text-negative-light">{error}</p>}
 
           <button
             type="submit"
             disabled={submitting || !turnstileToken}
-            className="w-full py-3.5 text-[15px] font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+            className="w-full py-3.5 text-small font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
           >
             {submitting ? "Enviando…" : "Hablar con un especialista en Privacy-Analytics →"}
           </button>
-          <p className="text-[12px] text-ink-soft text-center font-mono tracking-[0.04em]">
+          <p className="text-label text-ink-soft text-center font-mono tracking-[0.04em]">
             Respondemos en un día laborable.
           </p>
         </form>

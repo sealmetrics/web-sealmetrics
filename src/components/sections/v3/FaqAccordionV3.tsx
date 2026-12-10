@@ -34,14 +34,14 @@ export function FaqAccordionV3({
 
   return (
     <section className={`py-28 border-t border-line-light ${bgClass}`}>
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
+      <div className="max-w-page mx-auto px-5 sm:px-10">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-14">
           <div>
             <span className="eyebrow mb-5">{eyebrow}</span>
             {title && <h2 className="h-section mt-5">{title}</h2>}
           </div>
           {lede && (
-            <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">
+            <p className="text-body leading-[1.55] text-muted-light max-w-[54ch]">
               {lede}
             </p>
           )}
@@ -49,14 +49,14 @@ export function FaqAccordionV3({
 
         <div className="grid md:grid-cols-[1fr_1.8fr] gap-12 md:gap-20">
           <div>
-            <p className="text-[16px] text-muted-light leading-[1.55] mb-5">
+            <p className="text-body text-muted-light leading-[1.55] mb-5">
               {locale === "es"
                 ? "¿Más preguntas? Nuestro equipo — incluido el founder — está a un mensaje."
                 : "Still have questions? Our team — including the founder — is one message away."}
             </p>
             <Link
               href={locale === "es" ? "/es/demo" : "/demo"}
-              className="inline-flex items-center gap-2 bg-night text-white px-7 py-3.5 rounded-pill text-[15px] font-semibold no-underline hover:-translate-y-px transition-colors"
+              className="inline-flex items-center gap-2 bg-night text-white px-7 py-3.5 rounded-pill text-small font-semibold no-underline hover:-translate-y-px transition-colors"
             >
               {locale === "es" ? "Escríbenos" : "Talk to us"} →
             </Link>
@@ -77,11 +77,11 @@ export function FaqAccordionV3({
                   <div className="flex justify-between items-center gap-6">
                     {/* h3 under the section h2 — question-shaped headings are
                         what AI engines lift with the paragraph below them. */}
-                    <h3 className={`text-[16px] font-semibold tracking-[-0.015em] ${isOpen ? "text-white" : "text-ink"}`}>
+                    <h3 className={`text-body font-semibold tracking-[-0.015em] ${isOpen ? "text-white" : "text-ink"}`}>
                       {item.q}
                     </h3>
                     <span
-                      className={`w-7 h-7 rounded-box flex items-center justify-center text-[18px] font-normal shrink-0 transition-transform ${
+                      className={`w-7 h-7 rounded-box flex items-center justify-center text-body font-normal shrink-0 transition-transform ${
                         isOpen ? "bg-brand text-ink rotate-45" : "bg-paper text-muted-light"
                       }`}
                     >
@@ -94,7 +94,7 @@ export function FaqAccordionV3({
                   <p
                     hidden={!isOpen}
                     data-speakable
-                    className="faq-answer mt-3.5 text-[14.5px] leading-[1.65] text-white/80 max-w-[62ch]"
+                    className="faq-answer mt-3.5 text-small leading-[1.65] text-white/80 max-w-[62ch]"
                   >
                     {item.a}
                   </p>

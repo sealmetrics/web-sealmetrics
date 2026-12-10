@@ -44,14 +44,14 @@ export default function AnalyticsHttpRequestsPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Analytics Tools HTTP Requests" }]} />
       <JsonLd data={articleSchema({ headline: "How Many HTTP Requests Does Your Analytics Tool Make? We Counted.", description: "We counted every HTTP request from 9 analytics tools on the same test page. GA4 makes 4 requests across 3 domains. Sealmetrics makes 1.", ...dates, url: "/blog/analytics-tools-http-requests", category: "Performance", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Analytics Tools HTTP Requests", url: "/blog/analytics-tools-http-requests" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Performance
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             How Many HTTP Requests Does Your Analytics Tool Make? We Counted.
           </h1>
           <PostByline
@@ -62,7 +62,7 @@ export default function AnalyticsHttpRequestsPage() {
             />
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             Every HTTP request your analytics tool makes competes with your
             content for bandwidth and connection slots. Browsers limit
@@ -77,7 +77,7 @@ export default function AnalyticsHttpRequestsPage() {
             transfers. So we set up a controlled test and counted.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What we measured
           </h2>
 
@@ -89,12 +89,12 @@ export default function AnalyticsHttpRequestsPage() {
             No warm caches. No service workers. No ad blockers.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The results
           </h2>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-[0.9rem] border-collapse">
+            <table className="w-full text-small border-collapse">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-2.5 pr-4 text-text-secondary font-medium">Tool</th>
@@ -110,63 +110,63 @@ export default function AnalyticsHttpRequestsPage() {
                   <td className="py-2.5 px-3 text-center font-mono text-[#267A5E]">2</td>
                   <td className="py-2.5 px-3 text-center font-mono text-[#267A5E]">1</td>
                   <td className="py-2.5 px-3 text-right font-mono text-[#267A5E]">2.4</td>
-                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">Script (2.2 KB, served uncompressed) + beacon to first-party endpoint</td>
+                  <td className="py-2.5 pl-4 text-small text-text-secondary">Script (2.2 KB, served uncompressed) + beacon to first-party endpoint</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Plausible</td>
                   <td className="py-2.5 px-3 text-center font-mono text-[#267A5E]">2</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">1</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">1.5</td>
-                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">Script (1.3 KB) + beacon</td>
+                  <td className="py-2.5 pl-4 text-small text-text-secondary">Script (1.3 KB) + beacon</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Fathom</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">1</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">2.2</td>
-                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">Script (2.0 KB) + beacon</td>
+                  <td className="py-2.5 pl-4 text-small text-text-secondary">Script (2.0 KB) + beacon</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Simple Analytics</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">1</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">4.2</td>
-                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">Script + beacon</td>
+                  <td className="py-2.5 pl-4 text-small text-text-secondary">Script + beacon</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Piwik PRO</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">3</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">38</td>
-                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">Container + tracker + beacon</td>
+                  <td className="py-2.5 pl-4 text-small text-text-secondary">Container + tracker + beacon</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Mixpanel</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">3</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">32</td>
-                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">SDK + config + beacon</td>
+                  <td className="py-2.5 pl-4 text-small text-text-secondary">SDK + config + beacon</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">PostHog</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">4</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-right font-mono text-text-body">59</td>
-                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">SDK + config + session recording init + beacon</td>
+                  <td className="py-2.5 pl-4 text-small text-text-secondary">SDK + config + session recording init + beacon</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Google Analytics 4</td>
                   <td className="py-2.5 px-3 text-center font-mono text-negative-light">4</td>
                   <td className="py-2.5 px-3 text-center font-mono text-negative-light">3</td>
                   <td className="py-2.5 px-3 text-right font-mono text-negative-light">134</td>
-                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">gtag.js + analytics.js + config + collect</td>
+                  <td className="py-2.5 pl-4 text-small text-text-secondary">gtag.js + analytics.js + config + collect</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Adobe Analytics</td>
                   <td className="py-2.5 px-3 text-center font-mono text-negative-light">6</td>
                   <td className="py-2.5 px-3 text-center font-mono text-negative-light">4</td>
                   <td className="py-2.5 px-3 text-right font-mono text-negative-light">175</td>
-                  <td className="py-2.5 pl-4 text-[0.85rem] text-text-secondary">AppMeasurement + visitor ID + config + beacon + ID sync + audience mgr</td>
+                  <td className="py-2.5 pl-4 text-small text-text-secondary">AppMeasurement + visitor ID + config + beacon + ID sync + audience mgr</td>
                 </tr>
               </tbody>
             </table>
@@ -175,67 +175,67 @@ export default function AnalyticsHttpRequestsPage() {
           {/* Visual: transfer size chart */}
           <div className="my-8 space-y-1.5" aria-label="HTTP transfer size comparison chart">
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '0.9%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">1.5 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">1.5 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '1.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">2.2 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">2.2 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
+              <span className="text-small font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '1.4%', minWidth: '5px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-primary w-[65px] shrink-0 text-right">2.4 KB</span>
+              <span className="text-label font-mono text-text-primary w-[65px] shrink-0 text-right">2.4 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '2.7%', minWidth: '6px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">4.2 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">4.2 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '20.3%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">32 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">32 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '24.1%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">38 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">38 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '37.3%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">59 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">59 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '84.8%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-negative-light w-[65px] shrink-0 text-right">134 KB</span>
+              <span className="text-label font-mono text-negative-light w-[65px] shrink-0 text-right">134 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '100%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-negative-light w-[65px] shrink-0 text-right">175 KB</span>
+              <span className="text-label font-mono text-negative-light w-[65px] shrink-0 text-right">175 KB</span>
             </div>
           </div>
 
@@ -256,7 +256,7 @@ export default function AnalyticsHttpRequestsPage() {
             hook="The Sealmetrics row reads 2 requests, 1 domain, 2.4 KB. Open your own network tab, filter by analytics, and compare."
           />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why request count matters
           </h2>
 
@@ -278,7 +278,7 @@ export default function AnalyticsHttpRequestsPage() {
             connections for analytics scripts instead of rendering your page.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The domain problem
           </h2>
 
@@ -291,15 +291,15 @@ export default function AnalyticsHttpRequestsPage() {
 
           <p>
             GA4 contacts{" "}
-            <span className="font-mono text-[0.95rem] text-text-primary">
+            <span className="font-mono text-small text-text-primary">
               google-analytics.com
             </span>
             ,{" "}
-            <span className="font-mono text-[0.95rem] text-text-primary">
+            <span className="font-mono text-small text-text-primary">
               googletagmanager.com
             </span>
             , and sometimes{" "}
-            <span className="font-mono text-[0.95rem] text-text-primary">
+            <span className="font-mono text-small text-text-primary">
               doubleclick.net
             </span>
             . That is 3 DNS lookups + 3 TLS handshakes ={" "}
@@ -323,7 +323,7 @@ export default function AnalyticsHttpRequestsPage() {
             connections.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The payload gap
           </h2>
 
@@ -361,7 +361,7 @@ export default function AnalyticsHttpRequestsPage() {
             do not need to pay for it.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How we measured
           </h2>
 
@@ -387,7 +387,7 @@ export default function AnalyticsHttpRequestsPage() {
             reflect what most sites actually deploy.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The bottom line
           </h2>
 
@@ -429,19 +429,19 @@ export default function AnalyticsHttpRequestsPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/we-measured-every-analytics-script"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               We Measured Every Analytics Script. Here Is What We Found.
             </Link>
             <Link
               href="/blog/analytics-tools-lighthouse-scores"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Analytics Tools vs. Lighthouse Scores: A Real-World Benchmark
             </Link>

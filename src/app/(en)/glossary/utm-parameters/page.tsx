@@ -42,17 +42,17 @@ export default function UtmParametersPage() {
       <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "UTM Parameters" }]} />
       <JsonLd data={definedTermSchema({ name: "UTM Parameters", description: "Query-string tags appended to links so the destination site can attribute the visit to a source, medium and campaign.", url: "/glossary/utm-parameters", related: [{ name: "Last-Click Attribution", url: "/glossary/last-click-attribution" }, { name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "UTM Parameters", url: "/glossary/utm-parameters" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">UTM Parameters</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">UTM Parameters</h1>
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               Query-string tags — utm_source, utm_medium, utm_campaign, utm_term, utm_content — appended to a link so the destination site can attribute the visit. The values are whatever you type, so attribution quality depends entirely on naming discipline.
             </p>
           </div>
@@ -63,22 +63,22 @@ export default function UtmParametersPage() {
             </p>
           </QuickAnswer>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">The five tags and what each one answers</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">The five tags and what each one answers</h2>
           <p>
             utm_source answers &ldquo;where did the click originate?&rdquo; (google, meta, newsletter). utm_medium answers &ldquo;through what mechanism?&rdquo; (cpc, email, organic-social). utm_campaign names the initiative (spring-sale-2026). utm_term carries the paid keyword, and utm_content separates variants of the same placement — two banners in one email, two creatives in one ad set. Source and medium are the load-bearing pair: they feed channel grouping, and a visit tagged with them lands cleanly in <Link href="/glossary/last-click-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">last-click attribution</Link> instead of the referrer-guessing fallback.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Why naming discipline is the whole game</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Why naming discipline is the whole game</h2>
           <p>
             UTM values are not validated by anyone. &ldquo;Facebook&rdquo;, &ldquo;facebook&rdquo; and &ldquo;fb&rdquo; become three different sources; &ldquo;email&rdquo; and &ldquo;Email&rdquo; split one channel&rsquo;s revenue across two rows. The fix is organisational, not technical: one shared naming convention (lowercase, hyphens, an agreed vocabulary for source and medium), one link-building spreadsheet or tool, and the discipline to reject links that break the scheme. An untagged campaign link is worse than an inconsistent one — the visit falls back to referrer data, which browsers increasingly strip, and typically ends up inflating direct traffic where no budget decision can reach it.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Why UTMs survive the cookieless era</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Why UTMs survive the cookieless era</h2>
           <p>
             Most attribution mechanisms depend on state stored in the browser — cookies, local storage, device identifiers — and all of that is consent-gated in the EU and actively restricted by Safari and Firefox. UTM parameters carry the attribution in the URL of the visit itself, so nothing needs to be stored or read back later. That is why they are the backbone of <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>: Sealmetrics reads the UTM set on each pageview and attributes conversions last-click at channel level, with no cookie and nothing stored on the device.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">What UTM parameters do not tell you</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">What UTM parameters do not tell you</h2>
           <p>
             UTMs describe the click, not the person. They cannot connect this visit to an earlier one, credit an ad that was seen but not clicked, or follow a journey across devices — and within a session, they only describe how it started. They are also self-reported: a UTM says what you wrote on the link, not what the traffic actually was, so a mislabelled link lies with complete confidence. Treat them as the input to channel-level <Link href="/glossary/revenue-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">revenue attribution</Link>, not as a record of user behaviour.
           </p>
@@ -89,7 +89,7 @@ export default function UtmParametersPage() {
         <RelatedGlossaryTerms slug="utm-parameters" />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Learn more: <Link href="/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">How Sealmetrics Works</Link> &middot; <Link href="/product" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Sealmetrics Product</Link>
           </p>
         </div>

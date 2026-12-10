@@ -17,19 +17,19 @@
   background: var(--color-night);
   color: var(--white);
   font-family: var(--font-mono), monospace;
-  font-size: 10px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 .sig-sector-contrast tbody th {
-  font-size: clamp(20px, 2vw, 28px);
+  font-size: var(--text-title);
   font-weight: 600;
   letter-spacing: -0.03em;
 }
 .sig-sector-contrast td {
   font-family: var(--font-mono), monospace;
-  font-size: clamp(20px, 2vw, 30px);
+  font-size: var(--text-title);
   font-weight: 500;
   letter-spacing: -0.03em;
 }
@@ -45,13 +45,13 @@
   padding: 24px 22px 28px;
 }
 .sig-sector-questions h3 {
-  font-size: 21px;
+  font-size: var(--text-lede);
   font-weight: 600;
   letter-spacing: -0.02em;
 }
 .sig-sector-prompt {
   margin-top: 8px;
-  font-size: 13px;
+  font-size: var(--text-small);
   line-height: 1.5;
   color: var(--muted);
 }
@@ -67,11 +67,11 @@
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto;
   gap: 12px;
   align-items: center;
-  font-size: 14px;
+  font-size: var(--text-small);
 }
 .sig-sector-bar-name small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--text-label);
 }
 .sig-sector-bar-track {
   height: 10px;
@@ -87,7 +87,7 @@
 }
 .sig-sector-bar-count {
   font-family: var(--font-mono), monospace;
-  font-size: 12px;
+  font-size: var(--text-label);
   font-weight: 500;
   min-width: 5ch;
   text-align: right;
@@ -102,7 +102,7 @@
 }
 .sig-sector-download span {
   font-family: var(--font-mono), monospace;
-  font-size: 10px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -122,7 +122,7 @@
   align-items: end;
 }
 .sig-study-sent p {
-  font-size: 17px;
+  font-size: var(--text-body);
   line-height: 1.5;
 }
 @media (max-width: 640px) {
@@ -138,7 +138,7 @@
   background: var(--paper);
 }
 .sig-sector-quote p {
-  font-size: clamp(20px, 2vw, 28px);
+  font-size: var(--text-title);
   font-weight: 500;
   line-height: 1.3;
   letter-spacing: -0.02em;
@@ -148,7 +148,7 @@
   margin-top: 12px;
   font-style: normal;
   font-family: var(--font-mono), monospace;
-  font-size: 10px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -156,7 +156,7 @@
 }
 .sig-brand-page a.sig-sector-case-link {
   margin-top: 14px;
-  font-size: 13px;
+  font-size: var(--text-small);
 }
 
 @media (max-width: 1000px) {

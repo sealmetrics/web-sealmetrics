@@ -1,18 +1,18 @@
 /* /case-studies index — v5. Night hero → paper-white card list → night closing CTA (see case-study-signal.css). */
 .sig-case-index-hero { position: relative; isolation: isolate; padding: 56px var(--px) clamp(64px, 8vw, 104px); background: radial-gradient(60% 55% at 85% 0%, rgba(203, 255, 61, .09), transparent 70%), var(--color-night); color: var(--color-text-dark); }
-.sig-case-index-hero h1 { max-width: 1000px; color: var(--color-text-dark); font-size: var(--text-h1); font-weight: 600; letter-spacing: var(--tracking-display); line-height: var(--leading-display); }
-.sig-case-index-hero>p:last-child { max-width: 680px; margin-top: 28px !important; color: var(--color-muted-dark); font-size: var(--text-lede); line-height: 1.55; }
-.sig-case-index-list { display: grid; gap: 20px; padding: clamp(56px, 7vw, 88px) var(--px); background: var(--color-paper-white); }
+.sig-case-index-hero h1 { max-width: var(--container-page); color: var(--color-text-dark); font-size: var(--text-h1); font-weight: 600; letter-spacing: var(--tracking-display); line-height: var(--leading-display); }
+.sig-case-index-hero>p:last-child { max-width: var(--container-text); margin-top: 28px !important; color: var(--color-muted-dark); font-size: var(--text-lede); line-height: 1.55; }
+.sig-case-index-list { display: grid; gap: 20px; padding: var(--section-y) var(--px); background: var(--color-paper-white); }
 .sig-case-index-card { display: grid; grid-template-columns: minmax(250px, .7fr) minmax(0, 1.3fr); gap: 32px 48px; padding: 36px; border: 1px solid var(--color-line-light); border-radius: var(--radius-card); background: var(--color-paper); box-shadow: var(--shadow-float); transition: transform 140ms ease; }
 .sig-case-index-card:hover { transform: translateY(-2px); }
-.sig-case-index-card-top { grid-column: 1/-1; display: flex; justify-content: space-between; color: var(--color-acid-ink); font: 500 12px/1.4 var(--font-mono); letter-spacing: var(--tracking-label); text-transform: uppercase; }
+.sig-case-index-card-top { grid-column: 1/-1; display: flex; justify-content: space-between; color: var(--color-acid-ink); font: 500 var(--text-label)/1.4 var(--font-mono); letter-spacing: var(--tracking-label); text-transform: uppercase; }
 .sig-case-index-card>img { width: min(320px, 100%); height: 82px; object-fit: contain; object-position: left center; }
-.sig-case-index-card>h2 { font-size: clamp(30px, 3.6vw, 52px); font-weight: 600; letter-spacing: var(--tracking-heading); line-height: 1.02; }
+.sig-case-index-card>h2 { font-size: var(--text-h1); font-weight: 600; letter-spacing: var(--tracking-heading); line-height: 1.02; }
 .sig-case-index-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .sig-case-index-stats p { padding: 22px; border: 1px solid var(--color-line-light); border-radius: var(--radius-box); background: var(--color-paper-white); }
-.sig-case-index-stats strong { display: block; font-size: 44px; font-weight: 600; letter-spacing: -.05em; }
-.sig-case-index-stats span { font-size: 14px; line-height: 1.4; }
-.sig-case-index-card blockquote { padding-left: 24px; border-left: 4px solid var(--color-quote); font-size: 20px; font-weight: 500; line-height: 1.35; }
-.sig-case-index-card cite { display: block; margin-top: 18px; color: var(--color-muted-light); font: 500 12px/1.5 var(--font-mono); font-style: normal; text-transform: uppercase; }
+.sig-case-index-stats strong { display: block; font-size: var(--text-h2); font-weight: 600; letter-spacing: -.05em; }
+.sig-case-index-stats span { font-size: var(--text-small); line-height: 1.4; }
+.sig-case-index-card blockquote { padding-left: 24px; border-left: 4px solid var(--color-quote); font-size: var(--text-lede); font-weight: 500; line-height: 1.35; }
+.sig-case-index-card cite { display: block; margin-top: 18px; color: var(--color-muted-light); font: 500 var(--text-label)/1.5 var(--font-mono); font-style: normal; text-transform: uppercase; }
 @media (max-width: 720px) { .sig-case-index-hero { padding-block: 32px 64px; } .sig-case-index-card { grid-template-columns: 1fr; padding: 24px; } .sig-case-index-card-top { grid-column: auto; } .sig-case-index-stats { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .sig-case-index-card { transition: none; } }

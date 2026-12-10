@@ -176,16 +176,16 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "¿Tu analítica cumple el RGPD?", url: "/es/blog/gdpr-eprivacy-analytics-legal-assessment" }])} />
       <JsonLd data={faqPageSchema(faqs, "/es/blog/gdpr-eprivacy-analytics-legal-assessment")} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Regulación
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.15] mb-5">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.15] mb-5">
               ¿Tu analítica cumple <em>de verdad</em> el RGPD?
             </h1>
-            <p className="text-[1.2rem] leading-[1.6] text-text-secondary mb-6 max-w-[52ch]">
+            <p className="text-lede leading-[1.6] text-text-secondary mb-6 max-w-[52ch]">
               «Conforme con el RGPD» aparece en casi todas las webs de analítica. Dos leyes distintas deciden si es cierto — y la mayoría de herramientas solo superan una. Aquí está el test legal y dónde caen GA4, Matomo, Plausible, Piwik PRO y Sealmetrics.
             </p>
             <PostByline
@@ -197,7 +197,7 @@ export default function Page() {
             />
           </header>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Todo proveedor de analítica se llama a sí mismo conforme con el RGPD. La afirmación es casi vacía por sí sola, porque el cumplimiento no es un sello que una herramienta tiene o no — es función de lo que hace en la página, de lo que almacena y de lo que puede hacer legalmente sin preguntar antes al visitante. La brecha que importa a un equipo de marketing es estrecha y cara: si tu analítica necesita un banner de consentimiento. Si lo necesita, alrededor de un tercio de tus visitantes UE lo rechazará, y esos visitantes desaparecen de tu dato antes de que puedas medir una sola conversión.
             </p>
@@ -205,7 +205,7 @@ export default function Page() {
               Así que la pregunta práctica no es «¿esta herramienta cumple el RGPD?». Es «¿puede esta herramienta medir mi tráfico <em>sin</em> banner, de forma lícita?». Responderla exige separar dos leyes que en la conversación diaria se colapsan en una — porque una herramienta puede satisfacer una y aun así fallar la otra.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Dos leyes, no una
             </h2>
             <p>
@@ -220,15 +220,15 @@ export default function Page() {
                     key={layer.n}
                     className={`relative flex gap-5 items-start p-6 before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] ${accentBar[layer.accent]} ${i !== 0 ? "border-t border-warm-100" : ""}`}
                   >
-                    <span className="font-mono text-[0.8rem] font-semibold text-text-tertiary pt-1 w-[64px] shrink-0">{layer.n}</span>
+                    <span className="font-mono text-small font-semibold text-text-tertiary pt-1 w-[64px] shrink-0">{layer.n}</span>
                     <div>
-                      <div className="font-serif text-[1.05rem] font-medium text-text-primary mb-1">{layer.label}</div>
-                      <div className="text-[0.9rem] leading-[1.6] text-text-secondary">{layer.body}</div>
+                      <div className="font-serif text-body font-medium text-text-primary mb-1">{layer.label}</div>
+                      <div className="text-small leading-[1.6] text-text-secondary">{layer.body}</div>
                     </div>
                   </div>
                 ))}
               </div>
-              <figcaption className="mt-3 text-[0.8rem] text-text-tertiary text-center">
+              <figcaption className="mt-3 text-small text-text-tertiary text-center">
                 ePrivacy pregunta «¿tocaste el dispositivo?». El RGPD pregunta «¿trataste dato personal?». Se responden por separado.
               </figcaption>
             </figure>
@@ -237,7 +237,7 @@ export default function Page() {
               Es la distinción que difumina casi todo el copy de «analítica conforme con el RGPD». Una herramienta puede estar perfectamente limpia bajo RGPD —anonimizando todo lo que trata— y aun así tropezar con el artículo 5(3) de ePrivacy porque deja una cookie. A la inversa, una herramienta podría evitar cookies y aun así tratar una IP de un modo que necesite base jurídica RGPD. Ambas barreras deben superarse antes de quitar el banner. El concepto tiene nombre y un tratamiento más largo en nuestra entrada de glosario <Link href="/es/glossary/gdpr-analytics-compliance" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cumplimiento RGPD en analítica</Link>; el test en dos partes de abajo es su versión operativa.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               El test de la exención de medición de audiencia
             </h2>
             <p>
@@ -253,25 +253,25 @@ export default function Page() {
                 />
                 <div className="relative p-7 sm:p-9 space-y-6">
                   <div>
-                    <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-warn mb-2">Test 1 · el dispositivo</div>
-                    <p className="text-[0.98rem] leading-[1.65]">
+                    <div className="font-mono text-label uppercase tracking-[0.12em] text-warn mb-2">Test 1 · el dispositivo</div>
+                    <p className="text-body leading-[1.65]">
                       No se almacena nada en el dispositivo del visitante — sin cookies, sin localStorage — y no se guarda ningún identificador persistente (se vuelve a cifrar cada día). La medición se limita a las estadísticas de audiencia de la propia web, la condición de la exención de medición de audiencia del artículo 5(3) de ePrivacy, el disparador de consentimiento que aplica a <em>todo</em> almacenamiento y acceso, personal o no.
                     </p>
                   </div>
                   <div className="border-t border-paper/15 pt-6">
-                    <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-brand mb-2">Test 2 · el dato</div>
-                    <p className="text-[0.98rem] leading-[1.65]">
+                    <div className="font-mono text-label uppercase tracking-[0.12em] text-brand mb-2">Test 2 · el dato</div>
+                    <p className="text-body leading-[1.65]">
                       El dato que se trata es mínimo y tiene base jurídica — sin retención de IP, sin identificadores persistentes, y los informes son siempre agregados. Un identificador de sesión que se vuelve a cifrar cada día sigue siendo un seudónimo, no un dato anónimo, y necesita una base jurídica del RGPD, como el interés legítimo (art. 6(1)(f)).
                     </p>
                   </div>
                   <div className="border-t border-paper/15 pt-6">
-                    <p className="text-[0.98rem] leading-[1.65] text-paper/90">
+                    <p className="text-body leading-[1.65] text-paper/90">
                       Supera las dos y la medición puede acogerse a la exención de medición de audiencia allí donde la autoridad la reconoce, con sus condiciones. Falla cualquiera y vuelves al banner — y a la pérdida de dato que trae consigo.
                     </p>
                   </div>
                 </div>
               </div>
-              <figcaption className="mt-3 text-[0.8rem] text-text-tertiary text-center">
+              <figcaption className="mt-3 text-small text-text-tertiary text-center">
                 Ambos candados deben abrirse. La mayoría de herramientas abren uno.
               </figcaption>
             </figure>
@@ -285,7 +285,7 @@ export default function Page() {
               hook="¿Sabes ya si tu herramienta supera el test de la exención? En una demo aplicamos las dos preguntas — ¿almacena en el dispositivo?, ¿trata datos personales? — a tu configuración actual."
             />
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Dónde cae cada herramienta
             </h2>
             <p>
@@ -294,7 +294,7 @@ export default function Page() {
 
             {/* ── La matriz ── */}
             <div className="overflow-x-auto my-8 not-prose">
-              <table className="w-full text-[0.82rem] border-collapse min-w-[720px]">
+              <table className="w-full text-small border-collapse min-w-[720px]">
                 <thead>
                   <tr className="border-b border-warm-200">
                     <th className="text-left py-3 pr-4 text-text-tertiary font-medium w-[22%]">Herramienta</th>
@@ -319,39 +319,39 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-[0.8rem] text-text-tertiary">
+            <p className="text-small text-text-tertiary">
               La evaluación refleja el despliegue UE estándar de cada herramienta a julio de 2026. Las configuraciones cookieless de Matomo y los ajustes de privacidad de Piwik PRO pueden cambiar el resultado de esas filas; los incumbentes enterprise no pueden configurarse fuera de su dependencia de cookies y consentimiento.
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-10 mb-3">
+            <h3 className="font-serif text-lede font-medium text-text-primary mt-10 mb-3">
               GA4 y Adobe — profundas, pero dependientes del consentimiento
             </h3>
             <p>
               GA4 funciona bien como producto de analítica, y para un negocio centrado en EE. UU. las preguntas de cumplimiento pesan menos. En la UE, en cambio, deja cookies y trata dato personal, así que necesita banner para la medición completa — y es exactamente por eso que <Link href="/es/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 acaba reportando una porción del tráfico UE real</Link>. Google añadió alojamiento de dato en la UE y Consent Mode tras las sentencias Schrems II de 2022 contra despliegues concretos de GA, pero la arquitectura no cambia: basada en cookies, condicionada al consentimiento, incompleta cuando los visitantes se niegan. Adobe Analytics ocupa la misma posición a un precio mayor.
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-10 mb-3">
+            <h3 className="font-serif text-lede font-medium text-text-primary mt-10 mb-3">
               Matomo y Piwik PRO — capaces en privacidad, con un coste
             </h3>
             <p>
               Matomo merece crédito: en su configuración cookieless y con IP anonimizada puede funcionar sin consentimiento, y la CNIL ha reconocido configuraciones conformes de Matomo. El self-hosting mantiene el dato en infraestructura que controlas. El coste es operativo — o ejecutas y mantienes tú el servidor, o pasas a Matomo Cloud — y la configuración libre de consentimiento sacrifica algo de precisión de medición. Piwik PRO es el primo enterprise UE: configurable en privacidad, alojado en la UE, pero basado en consentimiento por defecto y con precio de tramo enterprise (30K€+/año). Ambas son opciones reales; la pregunta abierta para un equipo de eCommerce es si entregan dato completo y atribución de revenue sin un proyecto de ingeniería adjunto. Ponemos el detalle lado a lado en nuestra comparativa <Link href="/es/vs/matomo" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics vs Matomo</Link>.
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-10 mb-3">
+            <h3 className="font-serif text-lede font-medium text-text-primary mt-10 mb-3">
               Plausible, Fathom, Umami — conformes, pero otra categoría
             </h3>
             <p>
               Son las herramientas más limpias en el test de consentimiento y las más fáciles de elogiar: cookieless, poco o ningún dato personal, alojamiento UE disponible, sin banner. También son una categoría de producto distinta. Con precios en torno a 9–50 € al mes, están construidas para reporting de tráfico simple y respetuoso con la privacidad — pageviews, fuentes, páginas top — no para atribución de revenue de eCommerce, análisis de funnel o la profundidad de dato con la que opera una empresa de más de 10M€. Si publicas un blog, son una elección excelente y honesta. Si diriges un eCommerce europeo tomando decisiones de presupuesto sobre retorno por canal, no se diseñaron para el trabajo. Conforme y completo son dos barreras distintas, y el tramo ligero supera la primera quedándose pequeño.
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-10 mb-3">
+            <h3 className="font-serif text-lede font-medium text-text-primary mt-10 mb-3">
               Sealmetrics — cookieless <em>y</em> pensada para eCommerce
             </h3>
             <p>
               El trade-off que recorre toda esta tabla es entre privacidad y profundidad. Los incumbentes enterprise son profundos pero dependen de cookies y del consentimiento, así que pierden dato UE en el banner. Las herramientas privacy ligeras son sencillas pero superficiales. Sealmetrics está diseñada para no tener que elegir: <Link href="/es/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link>, sin guardar nada en el dispositivo y sin identificador persistente guardado (se vuelve a cifrar cada día), con medición agregada y datos de visitantes alojados y procesados en la UE, y con atribución de revenue a último clic y profundidad de eCommerce. El dato es seudonimizado, no anónimo, y se trata por interés legítimo. Si hace falta consentimiento depende de tu autoridad y de lo que midas: la exención de medición de audiencia tiene condiciones, cada país la aplica a su manera y la atribución se evalúa aparte; lo detallamos en <Link href="/es/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analítica y RGPD</Link>. Diseñada para cumplir el RGPD (autoevaluada, no certificada), con DPA incluido. Conviene ser precisos con lo que eso no incluye — Sealmetrics no reclama certificación ISO 27001 ni SOC 2, y su caso se apoya en cómo está construida, no en un certificado.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Qué comprobar de verdad antes de fiarte del sello
             </h2>
             <p>
@@ -361,17 +361,17 @@ export default function Page() {
               La versión corta: cumplimiento y completitud son propiedades separadas, y casi todo el mercado te obliga a elegir. El test en dos partes es cómo distingues cuál de las dos te da de verdad una herramienta — y si el «conforme con el RGPD» de su web significa <em>lícito sin banner</em> o solo <em>lícito si pides permiso primero.</em>
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Preguntas frecuentes
             </h2>
             {faqs.map((f) => (
               <div key={f.question} className="mt-6">
-                <h3 className="font-serif text-[1.15rem] font-medium text-text-primary mb-2">{f.question}</h3>
-                <p className="text-[0.95rem]">{f.answer}</p>
+                <h3 className="font-serif text-lede font-medium text-text-primary mb-2">{f.question}</h3>
+                <p className="text-small">{f.answer}</p>
               </div>
             ))}
 
-            <p className="text-[0.85rem] text-text-tertiary mt-10 italic">
+            <p className="text-small text-text-tertiary mt-10 italic">
               Este artículo es información general sobre cómo la ley de protección de datos aplica a la analítica web, no asesoramiento legal. Para tu despliegue concreto, confírmalo con tu DPO o asesoría.
             </p>
           </div>
@@ -382,25 +382,25 @@ export default function Page() {
           />
 
           <div className="mt-16 pt-10 border-t border-warm-100">
-            <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+            <h3 className="font-serif text-body font-medium text-text-primary mb-4">
               Sigue leyendo
             </h3>
             <div className="space-y-3">
               <Link
                 href="/es/blog/gdpr-analytics-without-consent"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Analítica y RGPD: la exención de medición de audiencia
               </Link>
               <Link
                 href="/es/vs/matomo"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Sealmetrics vs Matomo
               </Link>
               <Link
                 href="/es/glossary/cookieless-analytics"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Analítica cookieless — definición
               </Link>

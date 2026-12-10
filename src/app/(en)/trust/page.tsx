@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 
 function H({ children }: { children: React.ReactNode }) {
   return (
-    <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-4 mt-12">
+    <h2 className="font-serif text-lede font-medium text-text-primary mb-4 mt-12">
       {children}
     </h2>
   );
@@ -59,21 +59,21 @@ function DocCard({
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <a
           href={href}
-          className="text-[0.98rem] font-semibold text-text-primary underline"
+          className="text-body font-semibold text-text-primary underline"
         >
           {title}
         </a>
         {version && (
-          <span className="text-[0.75rem] text-text-tertiary whitespace-nowrap">
+          <span className="text-label text-text-tertiary whitespace-nowrap">
             {version}
           </span>
         )}
       </div>
-      <p className="text-[0.88rem] leading-relaxed text-text-secondary m-0">
+      <p className="text-small leading-relaxed text-text-secondary m-0">
         {desc}
       </p>
       {altHref && (
-        <p className="text-[0.8rem] text-text-tertiary m-0">
+        <p className="text-small text-text-tertiary m-0">
           <a href={altHref} className="underline">
             {altLabel}
           </a>
@@ -88,20 +88,20 @@ export default function TrustPage() {
     <V5Page>
       <Breadcrumbs width={800} items={[{ label: "Trust Center" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Trust Center", url: "/trust" }])} />
-      <section className="pt-12 pb-28 bg-white">
-        <div className="max-w-[800px] mx-auto px-5 sm:px-8">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
+      <section className="pt-12 pb-20 bg-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
             Legal
           </span>
           <h1 className="headline-hero mb-4">Trust Center</h1>
-          <p className="text-[0.9rem] text-text-tertiary mb-10">
+          <p className="text-small text-text-tertiary mb-10">
             Last updated: July 30, 2026 ·{" "}
             <a href="/es/trust/" className="underline">
               Versión en español
             </a>
           </p>
 
-          <div className="text-[0.95rem] leading-[1.75] text-text-secondary">
+          <div className="text-small leading-[1.75] text-text-secondary">
             <p>
               This page is the index of Sealmetrics&rsquo; legal and security
               documentation. Every document below is versioned; the version and

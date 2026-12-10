@@ -103,8 +103,8 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 
 export default function LastClickVsModelledAttributionPage() {
@@ -127,19 +127,19 @@ export default function LastClickVsModelledAttributionPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Attribution
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="10 min read" authorName="Rafa Jiménez" authorUrl="/authors/rafa-jimenez" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Last click gives a conversion to the final click before it. Modelled
             attribution estimates how much each touchpoint contributed. The model
             answers the better question, but a user-level model only sees the paths
@@ -149,8 +149,8 @@ export default function LastClickVsModelledAttributionPage() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 now offers three models: data-driven, paid and organic last click, and Google paid channels last click. First click, linear, time decay and position-based went in November 2023.</li>
               <li>Data-driven attribution does something last click cannot: it credits assists by comparing converting and non-converting paths. That is a real advantage, not marketing.</li>
               <li>Its weakness is its input. A user-level model learns from paths it can follow, and following a person needs a persistent identifier and, in Europe, consent.</li>
@@ -159,7 +159,7 @@ export default function LastClickVsModelledAttributionPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               The attribution debate usually arrives as a verdict: last click is
               obsolete, data-driven is the modern answer. It is a fair criticism of last
@@ -176,7 +176,7 @@ export default function LastClickVsModelledAttributionPage() {
 
             <h2 className={h2}>The families of attribution in use today</h2>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[640px]">
+              <table className="w-full text-small border-collapse min-w-[640px]">
                 <thead>
                   <tr>
                     <th className={th}>Approach</th>
@@ -247,7 +247,7 @@ export default function LastClickVsModelledAttributionPage() {
 
             <h2 className={h2}>Choose by decision, not by model</h2>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[560px]">
+              <table className="w-full text-small border-collapse min-w-[560px]">
                 <thead>
                   <tr>
                     <th className={th}>Decision</th>

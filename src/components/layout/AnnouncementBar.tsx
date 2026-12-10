@@ -48,13 +48,13 @@ export function AnnouncementBar({ locale = "en" }: { locale?: "en" | "es" }) {
       id="sm-annbar"
       className="hidden sm:block fixed top-0 left-0 right-0 z-[60] bg-night text-text-dark border-b border-line-dark"
     >
-      <div className="max-w-[1280px] mx-auto flex items-center gap-4 h-9 pl-4 pr-2 sm:pl-6">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] flex items-center gap-4 h-9">
         {/* Announcement — left, truncates */}
         <a
           href={t.href}
-          className="group flex items-center gap-2 min-w-0 flex-1 text-white no-underline text-[12.5px] sm:text-[13px] font-medium tracking-[-0.005em] whitespace-nowrap"
+          className="group flex items-center gap-2 min-w-0 flex-1 text-white no-underline text-label sm:text-small font-medium tracking-[-0.005em] whitespace-nowrap"
         >
-          <span className="hidden sm:inline-flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-white/85 shrink-0">
+          <span className="hidden sm:inline-flex items-center gap-1.5 font-mono text-label font-semibold uppercase tracking-[0.12em] text-white/85 shrink-0">
             <span className="w-1.5 h-1.5 rounded-full bg-acid shadow-[0_0_10px_#CBFF3D]" />
             {t.kicker}
           </span>
@@ -69,7 +69,7 @@ export function AnnouncementBar({ locale = "en" }: { locale?: "en" | "es" }) {
         </a>
 
         {/* Utility links — right */}
-        <div className="flex items-center gap-3 sm:gap-4 shrink-0 text-[12.5px] font-medium">
+        <div className="flex items-center gap-3 sm:gap-4 shrink-0 text-label font-medium">
           <a
             href="/docs/"
             className="hidden sm:inline text-white/85 hover:text-white no-underline transition-colors"
@@ -87,7 +87,7 @@ export function AnnouncementBar({ locale = "en" }: { locale?: "en" | "es" }) {
           {/* Selector EN / ES. Marca como activo el idioma real: estaba fijo en
               EN, así que en las páginas españolas señalaba el idioma equivocado
               y ofrecía saltar al que ya estabas viendo. */}
-          <span className="flex items-center gap-1.5 font-mono text-[11px] tracking-[0.04em]">
+          <span className="flex items-center gap-1.5 font-mono text-label tracking-[0.04em]">
             {isEs ? (
               <a
                 href="/"
@@ -118,7 +118,7 @@ export function AnnouncementBar({ locale = "en" }: { locale?: "en" | "es" }) {
             type="button"
             onClick={() => setOpen(false)}
             aria-label={t.dismiss}
-            className="text-white/60 hover:text-white text-[16px] leading-none w-6 h-6 flex items-center justify-center"
+            className="text-white/60 hover:text-white text-body leading-none w-6 h-6 flex items-center justify-center"
           >
             ×
           </button>

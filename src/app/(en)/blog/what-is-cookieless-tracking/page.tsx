@@ -43,14 +43,14 @@ export default function WhatIsCookielessTrackingPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "What Is Cookieless Tracking?" }]} />
       <JsonLd data={articleSchema({ headline: "What Is Cookieless Tracking? A Complete Guide for 2026", description: "How cookieless tracking works, what it collects and what GDPR still requires.", ...dates, url: "/blog/what-is-cookieless-tracking", category: "Technology", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "What Is Cookieless Tracking?", url: "/blog/what-is-cookieless-tracking" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Technology
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             What Is Cookieless Tracking? A Complete Guide for 2026
           </h1>
           <PostByline
@@ -62,10 +62,10 @@ export default function WhatIsCookielessTrackingPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Cookieless tracking collects analytics data without storing cookies or identifiers on the visitor's browser — it removes the entire tracking chain that modern browsers, regulations, and users resist.</li>
             <li>Cookie-based tracking doesn&apos;t see part of your traffic, and how much depends on the store: at Incapto, measured on Shopify over 48 days, GA4 did not record 29% of visits; cookieless tracking has no cookie to block or expire.</li>
             <li>Cookieless tracking is not persistent fingerprinting — it collects aggregate data points (URLs, referrals, timestamps) and, at most, an ephemeral session identifier that cannot be linked across days.</li>
@@ -74,7 +74,7 @@ export default function WhatIsCookielessTrackingPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             Cookies are failing. Not in theory &mdash; in measurable,
             quantifiable ways that show up in every analytics dashboard across
@@ -95,7 +95,7 @@ export default function WhatIsCookielessTrackingPage() {
             that has stopped working.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What is cookieless tracking?
           </h2>
 
@@ -123,7 +123,7 @@ export default function WhatIsCookielessTrackingPage() {
             is no cookie to block or expire.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How does cookieless tracking work?
           </h2>
 
@@ -146,7 +146,7 @@ export default function WhatIsCookielessTrackingPage() {
             ].map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 text-[0.95rem]"
+                className="flex items-start gap-3 text-small"
               >
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 {item}
@@ -167,7 +167,7 @@ export default function WhatIsCookielessTrackingPage() {
             cookies to restrict.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Cookieless tracking vs cookie-based tracking
           </h2>
 
@@ -178,7 +178,7 @@ export default function WhatIsCookielessTrackingPage() {
           </p>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-[0.85rem]">
+            <table className="w-full text-small">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-3 pr-6 text-text-tertiary font-medium">
@@ -251,7 +251,7 @@ export default function WhatIsCookielessTrackingPage() {
             hook="Cookieless is not a workaround — it is measurement without cookies. See the difference on your own traffic, side by side with GA4."
           />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What does GDPR require of cookieless tracking?
           </h2>
 
@@ -280,7 +280,7 @@ export default function WhatIsCookielessTrackingPage() {
             ].map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 text-[0.95rem]"
+                className="flex items-start gap-3 text-small"
               >
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 {item}
@@ -309,7 +309,7 @@ export default function WhatIsCookielessTrackingPage() {
             page details how this works at the infrastructure level.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Does cookieless tracking use fingerprinting?
           </h2>
 
@@ -337,7 +337,7 @@ export default function WhatIsCookielessTrackingPage() {
             beyond that day.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What this means for marketing teams
           </h2>
 
@@ -357,7 +357,7 @@ export default function WhatIsCookielessTrackingPage() {
             ].map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 text-[0.95rem]"
+                className="flex items-start gap-3 text-small"
               >
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 {item}
@@ -391,19 +391,19 @@ export default function WhatIsCookielessTrackingPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/cookieless-analytics-explained"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Cookieless Analytics Explained: How to Measure Without Cookies
             </Link>
             <Link
               href="/blog/consent-banner-impact-on-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               How Consent Banners Reduce What Your Analytics Measures
             </Link>

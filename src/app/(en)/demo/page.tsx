@@ -52,20 +52,20 @@ export default function DemoPage() {
       <Breadcrumbs items={[{ label: "Book a demo" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Book a demo", url: "/demo" }])} />
 
-      <section className="pt-24 md:pt-28 pb-24 bg-paper-white">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <section className="pt-24 md:pt-28 pb-20 bg-paper-white">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-14 lg:gap-20 items-start">
             {/* Left: info */}
             <div>
               <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
                 Book a demo
               </span>
-              <h1 className="h-display mt-5" style={{ maxWidth: "18ch", fontSize: "clamp(40px, 5.4vw, 72px)" }}>
+              <h1 className="h-display mt-5" style={{ maxWidth: "18ch", fontSize: "var(--text-close)" }}>
                 See what your analytics <em>have been missing.</em>
               </h1>
               <p
                 className="text-ink-soft mt-7 leading-[1.55] max-w-[50ch]"
-                style={{ fontSize: "clamp(16px, 1.3vw, 19px)" }}
+                style={{ fontSize: "var(--text-lede)" }}
               >
                 In 30 minutes, we run your own site through the gap calculator — live. You see how much data your current setup is missing and where. No slides. No sales pitch.
               </p>
@@ -91,9 +91,9 @@ export default function DemoPage() {
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-brand mt-2 shrink-0" />
                     <div>
-                      <p className="text-[16px] font-semibold text-ink tracking-[-0.01em] mb-1">
+                      <p className="text-body font-semibold text-ink tracking-[-0.01em] mb-1">
                         {item.t}</p>
-                      <p className="text-[14px] text-ink-soft leading-[1.55]">{item.d}</p>
+                      <p className="text-small text-ink-soft leading-[1.55]">{item.d}</p>
                     </div>
                   </div>
                 ))}
@@ -101,18 +101,18 @@ export default function DemoPage() {
 
               <div className="mt-8 grid grid-cols-2 gap-3">
                 <div className="p-5 bg-white border border-warm-100 rounded-xl text-center">
-                  <div className="font-semibold text-ink tabular-nums leading-none" style={{ fontSize: "clamp(28px, 3.5vw, 40px)" }}>
+                  <div className="font-semibold text-ink tabular-nums leading-none" style={{ fontSize: "var(--text-h2)" }}>
                     <em className="italic-accent">58</em>%
                   </div>
-                  <div className="text-[12px] text-ink-soft mt-2 leading-[1.4]">
+                  <div className="text-label text-ink-soft mt-2 leading-[1.4]">
                     Avg. untracked conversions recovered
                   </div>
                 </div>
                 <div className="p-5 bg-white border border-warm-100 rounded-xl text-center">
-                  <div className="font-semibold text-ink tabular-nums leading-none" style={{ fontSize: "clamp(28px, 3.5vw, 40px)" }}>
+                  <div className="font-semibold text-ink tabular-nums leading-none" style={{ fontSize: "var(--text-h2)" }}>
                     <em className="italic-accent">30</em> min
                   </div>
-                  <div className="text-[12px] text-ink-soft mt-2 leading-[1.4]">
+                  <div className="text-label text-ink-soft mt-2 leading-[1.4]">
                     To see your own data gap live
                   </div>
                 </div>
@@ -127,10 +127,10 @@ export default function DemoPage() {
                       className="m-0 p-6 bg-white rounded-xl"
                       style={{ borderLeft: "3px solid #2E5C8A" }}
                     >
-                      <blockquote className="m-0 text-[15px] text-ink leading-[1.6] italic">
+                      <blockquote className="m-0 text-small text-ink leading-[1.6] italic">
                         &ldquo;{c.quote}&rdquo;
                       </blockquote>
-                      <figcaption className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.08em] font-semibold mt-3">
+                      <figcaption className="font-mono text-label text-ink-soft uppercase tracking-[0.08em] font-semibold mt-3">
                         {c.person} · {c.role} · {c.client} ·{" "}
                         <Link href={href} className="text-ink-soft no-underline border-b border-warm-200 hover:text-ink transition-colors">
                           Read the case
@@ -141,7 +141,7 @@ export default function DemoPage() {
                 })}
               </div>
 
-              <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-[13.5px]">
+              <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-small">
                 <Link
                   href="/how-it-works"
                   className="text-ink-soft no-underline border-b border-warm-200 pb-0.5 hover:text-ink transition-colors"
@@ -168,41 +168,41 @@ export default function DemoPage() {
                 offers must be a calendar, not a 6-question form and a 24h wait. */}
             <div className="lg:sticky lg:top-24">
               <div className="p-6 bg-ink text-white rounded-xl">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-acid">
+                <span className="font-mono text-label font-bold uppercase tracking-[0.12em] text-acid">
                   Book directly
                 </span>
                 <h2
                   className="font-semibold text-white leading-[1.15] tracking-[-0.02em] mt-2"
-                  style={{ fontSize: "clamp(22px, 2.4vw, 28px)" }}
+                  style={{ fontSize: "var(--text-title)" }}
                 >
                   Pick a time — <em>right now.</em>
                 </h2>
-                <p className="text-[14px] text-white/70 leading-[1.55] mt-2 mb-5">
+                <p className="text-small text-white/70 leading-[1.55] mt-2 mb-5">
                   30 minutes with the founder, on your own traffic. No
                   qualification form, no waiting for a reply.
                 </p>
                 <a
                   href="https://cal.sealmetrics.com/rafa/30min"
-                  className="inline-flex w-full items-center justify-center gap-2 bg-white text-ink px-6 py-3.5 rounded-md text-[15px] font-semibold no-underline hover:brightness-95"
+                  className="inline-flex w-full items-center justify-center gap-2 bg-white text-ink px-6 py-3.5 rounded-md text-small font-semibold no-underline hover:brightness-95"
                 >
                   Book a walkthrough with Rafa →
                 </a>
-                <p className="font-mono text-[10.5px] text-white/50 uppercase tracking-[0.08em] font-semibold mt-3 text-center">
+                <p className="font-mono text-label text-white/50 uppercase tracking-[0.08em] font-semibold mt-3 text-center">
                   Instant booking · 30 min · no commitment
                 </p>
               </div>
 
               <div className="mt-7 mb-5">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-brand">
+                <span className="font-mono text-label font-bold uppercase tracking-[0.12em] text-brand">
                   Prefer a tailored session?
                 </span>
                 <h3
                   className="font-semibold text-ink leading-[1.15] tracking-[-0.02em] mt-2"
-                  style={{ fontSize: "clamp(19px, 2vw, 24px)" }}
+                  style={{ fontSize: "var(--text-h3)" }}
                 >
                   Tell us about your setup — <em className="italic-accent">we&apos;ll prepare your audit first.</em>
                 </h3>
-                <p className="text-[14px] text-ink-soft leading-[1.55] mt-2">
+                <p className="text-small text-ink-soft leading-[1.55] mt-2">
                   6 quick questions and we come to the call with your real
                   numbers pulled up, not a generic deck. We reply within one
                   business day.
@@ -210,7 +210,7 @@ export default function DemoPage() {
               </div>
               <DemoForm />
 
-              <p className="text-[13.5px] text-ink-soft leading-[1.55] mt-5">
+              <p className="text-small text-ink-soft leading-[1.55] mt-5">
                 Prefer to explore on your own before talking?{" "}
                 <Link href="/demo-access" className="text-ink underline">
                   Access the demo account

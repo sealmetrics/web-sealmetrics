@@ -66,8 +66,8 @@ export function AlternativesTable({
   return (
     <div className="my-10">
       <div className="overflow-x-auto rounded-box border border-line-light bg-paper-white">
-        <table className="w-full min-w-[980px] border-collapse text-[0.85rem] leading-[1.5]">
-          <caption className="text-left px-4 pt-4 pb-2 text-[0.9rem] font-semibold text-ink">
+        <table className="w-full min-w-[980px] border-collapse text-small leading-[1.5]">
+          <caption className="text-left px-4 pt-4 pb-2 text-small font-semibold text-ink">
             {caption}{" "}
             <span className="font-normal text-muted-light">
               {c.checked} <time dateTime={CHECKED_ON}>{CHECKED_ON_LABEL[locale]}</time>.
@@ -75,11 +75,11 @@ export function AlternativesTable({
           </caption>
           <thead>
             <tr className="border-b border-line-light-2">
-              <th scope="col" className="text-left align-bottom px-4 py-3 font-mono text-[11px] uppercase tracking-[0.06em] text-muted-light font-semibold">
+              <th scope="col" className="text-left align-bottom px-4 py-3 font-mono text-label uppercase tracking-[0.06em] text-muted-light font-semibold">
                 {c.tool}
               </th>
               {columns.map((col) => (
-                <th key={col} scope="col" className="text-left align-bottom px-4 py-3 font-mono text-[11px] uppercase tracking-[0.06em] text-muted-light font-semibold">
+                <th key={col} scope="col" className="text-left align-bottom px-4 py-3 font-mono text-label uppercase tracking-[0.06em] text-muted-light font-semibold">
                   {h[col]}
                 </th>
               ))}
@@ -104,7 +104,7 @@ export function AlternativesTable({
           </tbody>
         </table>
       </div>
-      <details className="mt-4 text-[0.85rem] text-muted-light">
+      <details className="mt-4 text-small text-muted-light">
         <summary className="cursor-pointer text-ink">{c.sources}</summary>
         <ul className="mt-3 space-y-1.5 list-none pl-0">
           {tools.map((key) => {

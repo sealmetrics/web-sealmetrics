@@ -62,43 +62,43 @@ export default function Page() {
       })} />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
+        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>For every team</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Sealmetrics for <em>your team.</em>
           </h1>
-          <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             Specific pages for each role and industry. Concrete pains, measurable outcomes, honest about when we're not the fit.
           </p>
         </div>
       </section>
 
-      <section className="py-20 bg-paper border-t border-line-light">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-          <h2 className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-muted-light mb-6">By role</h2>
+      <section className="bg-paper border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
+          <h2 className="font-mono text-label font-bold uppercase tracking-[0.12em] text-muted-light mb-6">By role</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
             {roles.map((r) => (
               <Link key={r.slug} href={`/for/${r.slug}`} className="group block bg-paper-white border border-line-light rounded-card p-6 no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
-                <h3 className="text-[19px] font-semibold tracking-[-0.015em] text-ink mb-2 group-hover:text-acid-ink transition-colors">
+                <h3 className="text-lede font-semibold tracking-[-0.015em] text-ink mb-2 group-hover:text-acid-ink transition-colors">
                   For {r.name}
                 </h3>
-                <p className="text-[14px] leading-[1.55] text-muted-light">{r.tagline}</p>
+                <p className="text-small leading-[1.55] text-muted-light">{r.tagline}</p>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-          <h2 className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-muted-light mb-6">By industry</h2>
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
+          <h2 className="font-mono text-label font-bold uppercase tracking-[0.12em] text-muted-light mb-6">By industry</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
             {industries.map((i) => (
               <Link key={i.slug} href={`/for/${i.slug}`} className="group block bg-paper-white border border-line-light rounded-card p-6 no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
-                <h3 className="text-[17px] font-semibold tracking-[-0.015em] text-ink mb-2 group-hover:text-acid-ink transition-colors">
+                <h3 className="text-body font-semibold tracking-[-0.015em] text-ink mb-2 group-hover:text-acid-ink transition-colors">
                   For {i.name}
                 </h3>
-                <p className="text-[13.5px] leading-[1.55] text-muted-light">{i.tagline}</p>
+                <p className="text-small leading-[1.55] text-muted-light">{i.tagline}</p>
               </Link>
             ))}
           </div>

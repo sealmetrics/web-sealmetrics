@@ -53,30 +53,30 @@ export default function Page() {
       })} />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
+        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Comparativas</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Sealmetrics vs <em>las alternativas.</em>
           </h1>
-          <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             Comparativas honestas lado a lado. Reconoce fortalezas. Directa sobre trade-offs. Con números reales sobre tu propio tráfico — corre ambos 30 días y decide.
           </p>
         </div>
       </section>
 
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {comparisons.map((c) => (
               <Link key={c.slug} href={`/${c.slug}`} className="group block bg-paper-white border border-line-light rounded-card p-8 no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">
                 <div className="flex items-center justify-between mb-3 flex-wrap gap-2">
-                  <h2 className="text-[22px] font-semibold tracking-[-0.015em] text-ink leading-[1.2] group-hover:text-acid-ink transition-colors">
+                  <h2 className="text-h3 font-semibold tracking-[-0.015em] text-ink leading-[1.2] group-hover:text-acid-ink transition-colors">
                     Sealmetrics vs {c.name}
                   </h2>
-                  <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.1em]" style={{ color: "var(--color-negative-light)" }}>{c.stat}</span>
+                  <span className="font-mono text-label font-semibold uppercase tracking-[0.1em]" style={{ color: "var(--color-negative-light)" }}>{c.stat}</span>
                 </div>
-                <p className="text-[15px] leading-[1.55] text-muted-light">{c.tagline}</p>
-                <span className="inline-flex items-center gap-1.5 mt-4 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-brand">
+                <p className="text-small leading-[1.55] text-muted-light">{c.tagline}</p>
+                <span className="inline-flex items-center gap-1.5 mt-4 font-mono text-label font-semibold uppercase tracking-[0.08em] text-brand">
                   Lee la comparativa →
                 </span>
               </Link>

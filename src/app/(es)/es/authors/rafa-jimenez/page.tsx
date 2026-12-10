@@ -73,14 +73,14 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
-        <div className="max-w-[1000px] mx-auto px-5 sm:px-8">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Perfil de autor
           </span>
           <h1 className="h-display mt-5" style={{ maxWidth: "24ch" }}>
             Rafa Jiménez — <em>analítica founder-led para Europa.</em>
           </h1>
-          <p className="text-muted-light mt-8 max-w-[68ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-muted-light mt-8 max-w-[68ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             Dos décadas en analítica eCommerce europea. Founder &amp; CEO de Sealmetrics. Escribe sobre atribución compatible con RGPD, infraestructura sin cookies y por qué cuadrar tres fuentes de datos no es un trabajo.
           </p>
         </div>
@@ -98,12 +98,12 @@ export default function Page() {
         ]}
       />
 
-      <section className="py-28 bg-paper-white border-t border-line-light">
-        <div className="max-w-[900px] mx-auto px-5 sm:px-10">
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-mid mx-auto px-5 sm:px-10">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>Trayectoria</span>
           <h2 className="h-section mt-5">20 años viendo a equipos decidir con <em>datos en los que no confiaban.</em></h2>
 
-          <div className="mt-10 space-y-6 text-[17px] leading-[1.7] text-ink">
+          <div className="mt-10 space-y-6 text-body leading-[1.7] text-ink">
             <p>
               Los primeros roles de Rafa fueron en marketing digital para marcas DTC europeas, gestionando adquisición pagada en Google, Meta y afiliados. Cada mes, las reuniones seguían el mismo patrón: el número de GA4, el del pixel, el del CRM — tres fuentes, todas distintas, todas defendidas, ninguna cuadrada.
             </p>
@@ -117,8 +117,8 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="py-24 bg-paper border-t border-line-light">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
+      <section className="bg-paper border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-10">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>Áreas de experiencia</span>
           <h2 className="h-section mt-5">De lo que Rafa <em>escribe y habla.</em></h2>
           <div className="grid md:grid-cols-2 gap-3 mt-10">
@@ -131,19 +131,19 @@ export default function Page() {
               { n: "Analítica AI-native", d: "MCP servers y data warehouses listos para LLMs." },
             ].map((t) => (
               <article key={t.n} className="bg-paper-white border border-line-light rounded-card p-6">
-                <h3 className="text-[17px] font-semibold text-ink tracking-[-0.015em]">{t.n}</h3>
-                <p className="text-[13.5px] leading-[1.6] text-muted-light mt-2">{t.d}</p>
+                <h3 className="text-body font-semibold text-ink tracking-[-0.015em]">{t.n}</h3>
+                <p className="text-small leading-[1.6] text-muted-light mt-2">{t.d}</p>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-24 bg-paper-white border-t border-line-light">
-        <div className="max-w-[900px] mx-auto px-5 sm:px-10">
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-mid mx-auto px-5 sm:px-10">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>Publica en</span>
           <h2 className="h-section mt-5">Dónde <em>leer más.</em></h2>
-          <ul className="mt-10 space-y-4 text-[16px] text-ink">
+          <ul className="mt-10 space-y-4 text-body text-ink">
             <li>
               — <Link href="/es/blog" className="text-brand hover:underline">Blog de Sealmetrics</Link> — ensayos sobre atribución, compliance y analítica europea
             </li>

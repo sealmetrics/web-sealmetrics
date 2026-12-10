@@ -42,20 +42,20 @@ export default function ConsentManagementPlatformEsPage() {
       <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Plataforma de gestión de consentimiento" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Plataforma de gestión de consentimiento", description: "Software que gestiona los banners de consentimiento de cookies y las preferencias de privacidad del visitante.", url: "/es/glossary/consent-management-platform", related: [{ name: "Cumplimiento RGPD en analítica", url: glossaryHref("gdpr-analytics-compliance", "es") }, { name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Residencia del dato en analítica", url: glossaryHref("analytics-data-residency", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Plataforma de gestión de consentimiento", url: "/es/glossary/consent-management-platform" }], "es")} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es una plataforma de gestión de consentimiento (CMP)?</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Qué es una plataforma de gestión de consentimiento (CMP)?</h1>
         </header>
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               Software que muestra el banner de consentimiento de cookies y gestiona las preferencias del visitante. Obligatorio bajo el RGPD y la Directiva ePrivacy para los sitios que usan cookies o recogen datos personales mediante analítica.
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">El coste analítico del consentimiento</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">El coste analítico del consentimiento</h2>
           <p>
             Las CMP son legalmente necesarias para la analítica basada en cookies, pero crean un problema de medición de fondo: quien rechaza las cookies se vuelve invisible para la analítica. En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y de quienes las aceptan, el 40% no lo hace en la primera página vista.
           </p>
@@ -63,7 +63,7 @@ export default function ConsentManagementPlatformEsPage() {
             Eso introduce un sesgo sistemático en tus datos. Tu analítica sobrerrepresenta al segmento que acepta cookies y pierde por completo al segmento preocupado por la privacidad, que a menudo incluye a los visitantes de mayor valor.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">La alternativa</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">La alternativa</h2>
           <p>
             La <Link href={glossaryHref("cookieless-analytics", "es")} className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analítica sin cookies</Link> no guarda nada en el dispositivo. Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver <Link href="/es/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analítica y RGPD</Link>. No saca los datos del RGPD: el identificador de sesión diario de Sealmetrics es un dato personal seudonimizado, tratado por interés legítimo y diseñado para cumplir el <Link href={glossaryHref("gdpr-analytics-compliance", "es")} className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">RGPD</Link> (autoevaluado, no certificado).
           </p>
@@ -74,7 +74,7 @@ export default function ConsentManagementPlatformEsPage() {
         <RelatedGlossaryTerms slug="consent-management-platform" locale="es" />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Más: <Link href="/es/blog/consent-banner-impact-on-analytics" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo los banners de consentimiento reducen lo que mide tu analítica</Link> &middot; <Link href="/es/security" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Seguridad y arquitectura de privacidad</Link>
           </p>
         </div>

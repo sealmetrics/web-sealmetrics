@@ -46,19 +46,19 @@ export function CommercialModule({
       data-md="skip"
       className={`my-10 rounded-xl border border-line-light bg-paper-white p-6 sm:p-7 ${className}`}
     >
-      <p className="text-[15.5px] leading-[1.55] font-semibold text-ink tracking-[-0.01em] max-w-[58ch]">
+      <p className="text-small leading-[1.55] font-semibold text-ink tracking-[-0.01em] max-w-[58ch]">
         {hook}
       </p>
       <div className="mt-4 flex flex-col sm:flex-row gap-3">
         <Link
           href={resolvedPrimaryHref}
-          className="inline-flex items-center justify-center gap-2 h-[46px] px-5 rounded-pill bg-acid text-black text-[15px] font-medium no-underline shadow-acid hover:-translate-y-px transition-transform"
+          className="inline-flex items-center justify-center gap-2 h-[46px] px-5 rounded-pill bg-acid text-black text-small font-medium no-underline shadow-acid hover:-translate-y-px transition-transform"
         >
           {primaryLabel ?? t.primary} <span aria-hidden>→</span>
         </Link>
         <Link
           href={resolvedSecondaryHref}
-          className="inline-flex items-center justify-center gap-2 h-[46px] px-5 rounded-pill border border-line-light-2 text-ink text-[15px] font-medium no-underline hover:bg-paper-white transition-colors"
+          className="inline-flex items-center justify-center gap-2 h-[46px] px-5 rounded-pill border border-line-light-2 text-ink text-small font-medium no-underline hover:bg-paper-white transition-colors"
         >
           {secondaryLabel ?? t.secondary}
         </Link>

@@ -43,14 +43,14 @@ export default function AIAgentTrafficPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "AI Agent Traffic Analytics" }]} />
       <JsonLd data={articleSchema({ headline: "AI Agent Traffic: The Invisible Channel Your Analytics Miss", description: "AI agents are sending traffic your analytics can't see.", ...dates, url: "/blog/ai-agent-traffic-analytics", category: "AI & Analytics", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "AI Agent Traffic", url: "/blog/ai-agent-traffic-analytics" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             AI & Analytics
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             AI Agent Traffic: The Invisible Channel Your Analytics Miss
           </h1>
           <PostByline
@@ -62,10 +62,10 @@ export default function AIAgentTrafficPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>AI assistants (GPT, Claude, Perplexity, Google AI Overviews) read your pages and send visitors to them, and when no referrer or source parameter arrives, traditional analytics files those visits as "direct" or "unassigned."</li>
             <li>AI crawlers do not execute JavaScript and often omit referrer headers — client-side analytics like GA4 cannot detect these visits at all.</li>
             <li>There is no reliable cross-site benchmark for how much traffic this is yet. Size it on your own site: crawler user agents in server logs, and AI referrers and source parameters in your analytics.</li>
@@ -73,7 +73,7 @@ export default function AIAgentTrafficPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             A growing percentage of your website traffic comes from AI agents —
             <a href="https://platform.openai.com/docs/bots" target="_blank" rel="noopener noreferrer">GPT browsing</a>, <a href="https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/web-search-tool" target="_blank" rel="noopener noreferrer">Claude web access</a>, Perplexity search, and <a href="https://blog.google/products/search/generative-ai-google-search-may-2024/" target="_blank" rel="noopener noreferrer">Google AI
@@ -85,7 +85,7 @@ export default function AIAgentTrafficPage() {
             Your analytics cannot see any of it.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why AI traffic is invisible to GA4
           </h2>
 
@@ -106,7 +106,7 @@ export default function AIAgentTrafficPage() {
             ].map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 text-[0.95rem]"
+                className="flex items-start gap-3 text-small"
               >
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 {item}
@@ -121,7 +121,7 @@ export default function AIAgentTrafficPage() {
             but your analytics dashboard has no category for them.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How much AI traffic are we talking about?
           </h2>
 
@@ -141,7 +141,7 @@ export default function AIAgentTrafficPage() {
             ].map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 text-[0.95rem]"
+                className="flex items-start gap-3 text-small"
               >
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 {item}
@@ -149,7 +149,7 @@ export default function AIAgentTrafficPage() {
             ))}
           </ul>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why this matters for marketing strategy
           </h2>
 
@@ -167,7 +167,7 @@ export default function AIAgentTrafficPage() {
             ].map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 text-[0.95rem]"
+                className="flex items-start gap-3 text-small"
               >
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 {item}
@@ -175,7 +175,7 @@ export default function AIAgentTrafficPage() {
             ))}
           </ul>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What you can measure in Sealmetrics today
           </h2>
 
@@ -211,19 +211,19 @@ export default function AIAgentTrafficPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/cookieless-analytics-explained"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Cookieless Analytics Explained: How to Measure Without Cookies
             </Link>
             <Link
               href="/blog/multi-touch-attribution-complete-data"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Why Multi-Touch Attribution Fails When Data Is Missing
             </Link>

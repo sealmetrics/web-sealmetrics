@@ -29,7 +29,7 @@ export function DualCTA({
   // Primary is the acid fill everywhere except the "dark" variant, which keeps
   // a white primary on a dark slab next to the page's own acid CTA.
   const sizeClasses =
-    size === "sm" ? "h-[38px] px-4 text-[13.5px]" : "h-[46px] px-5 text-[15px]";
+    size === "sm" ? "h-[38px] px-4 text-small" : "h-[46px] px-5 text-small";
 
   const primary =
     variant === "dark"

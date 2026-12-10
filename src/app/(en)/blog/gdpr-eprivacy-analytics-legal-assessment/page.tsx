@@ -177,16 +177,16 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Is Your Analytics GDPR-Compliant?", url: "/blog/gdpr-eprivacy-analytics-legal-assessment" }])} />
       <JsonLd data={faqPageSchema(faqs, "/blog/gdpr-eprivacy-analytics-legal-assessment")} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Regulation
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.15] mb-5">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.15] mb-5">
               Is Your Analytics <em>Actually</em> GDPR-Compliant?
             </h1>
-            <p className="text-[1.2rem] leading-[1.6] text-text-secondary mb-6 max-w-[52ch]">
+            <p className="text-lede leading-[1.6] text-text-secondary mb-6 max-w-[52ch]">
               &ldquo;GDPR-compliant&rdquo; is printed on almost every analytics homepage. Two different laws decide whether it&apos;s true — and most tools only clear one of them. Here is the legal test, and where GA4, Matomo, Plausible, Piwik PRO and Sealmetrics each land.
             </p>
             <PostByline
@@ -197,7 +197,7 @@ export default function Page() {
             />
           </header>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Every analytics vendor calls itself GDPR-compliant. The claim is nearly meaningless on its own, because compliance isn&apos;t a badge a tool either has or doesn&apos;t — it&apos;s a function of what the tool does on the page, what it stores, and what it can legally do without asking the visitor first. The gap that matters to a marketing team is narrow and expensive: whether your analytics needs a consent banner. If it does, roughly a third of your EU visitors will reject it, and those visitors vanish from your data before you can measure a single conversion.
             </p>
@@ -205,7 +205,7 @@ export default function Page() {
               So the practical question isn&apos;t &ldquo;is this tool GDPR-compliant.&rdquo; It&apos;s &ldquo;can this tool measure my traffic <em>without</em> a consent banner, lawfully.&rdquo; Answering that requires separating two laws that get collapsed into one in everyday conversation — because a tool can satisfy one and still fail the other.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Two laws, not one
             </h2>
             <p>
@@ -220,15 +220,15 @@ export default function Page() {
                     key={layer.n}
                     className={`relative flex gap-5 items-start p-6 before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] ${accentBar[layer.accent]} ${i !== 0 ? "border-t border-warm-100" : ""}`}
                   >
-                    <span className="font-mono text-[0.8rem] font-semibold text-text-tertiary pt-1 w-[64px] shrink-0">{layer.n}</span>
+                    <span className="font-mono text-small font-semibold text-text-tertiary pt-1 w-[64px] shrink-0">{layer.n}</span>
                     <div>
-                      <div className="font-serif text-[1.05rem] font-medium text-text-primary mb-1">{layer.label}</div>
-                      <div className="text-[0.9rem] leading-[1.6] text-text-secondary">{layer.body}</div>
+                      <div className="font-serif text-body font-medium text-text-primary mb-1">{layer.label}</div>
+                      <div className="text-small leading-[1.6] text-text-secondary">{layer.body}</div>
                     </div>
                   </div>
                 ))}
               </div>
-              <figcaption className="mt-3 text-[0.8rem] text-text-tertiary text-center">
+              <figcaption className="mt-3 text-small text-text-tertiary text-center">
                 ePrivacy asks &ldquo;did you touch the device?&rdquo; GDPR asks &ldquo;did you process personal data?&rdquo; They are answered independently.
               </figcaption>
             </figure>
@@ -237,7 +237,7 @@ export default function Page() {
               This is the distinction most &ldquo;GDPR-compliant analytics&rdquo; copy blurs. A tool can be perfectly clean under GDPR — anonymising everything it processes — and still trip Article 5(3) of ePrivacy because it drops a cookie. Conversely, a tool could avoid cookies yet still process an IP address in a way that needs a GDPR lawful basis. Both bars have to clear before you can drop the banner. The concept has a name and a longer treatment on our <Link href="/glossary/gdpr-analytics-compliance" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics compliance</Link> glossary entry; the two-part test below is the operational version of it.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               The two-part test
             </h2>
             <p>
@@ -253,25 +253,25 @@ export default function Page() {
                 />
                 <div className="relative p-7 sm:p-9 space-y-6">
                   <div>
-                    <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-warn mb-2">Test 1 · the device</div>
-                    <p className="text-[0.98rem] leading-[1.65]">
+                    <div className="font-mono text-label uppercase tracking-[0.12em] text-warn mb-2">Test 1 · the device</div>
+                    <p className="text-body leading-[1.65]">
                       Nothing is stored on the visitor&apos;s device — no cookies, no localStorage — and the session identifier is ephemeral and rotates daily. Measurement is limited to the site&apos;s own audience statistics, the condition of the audience-measurement exemption from ePrivacy Article 5(3), the consent trigger that applies to <em>all</em> storage and access, personal or not.
                     </p>
                   </div>
                   <div className="border-t border-paper/15 pt-6">
-                    <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-brand mb-2">Test 2 · the data</div>
-                    <p className="text-[0.98rem] leading-[1.65]">
+                    <div className="font-mono text-label uppercase tracking-[0.12em] text-brand mb-2">Test 2 · the data</div>
+                    <p className="text-body leading-[1.65]">
                       Nothing that identifies a person directly is kept — no IP retention, no stored persistent identifier, and reports are always aggregated. The session identifier is a pseudonym, processed under legitimate interest (Art. 6(1)(f)); it is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days.
                     </p>
                   </div>
                   <div className="border-t border-paper/15 pt-6">
-                    <p className="text-[0.98rem] leading-[1.65] text-paper/90">
+                    <p className="text-body leading-[1.65] text-paper/90">
                       Pass both and you may be able to rely on the audience-measurement exemption, under the conditions your national authority sets. Fail either and you are back to a banner — and the data loss that comes with it.
                     </p>
                   </div>
                 </div>
               </div>
-              <figcaption className="mt-3 text-[0.8rem] text-text-tertiary text-center">
+              <figcaption className="mt-3 text-small text-text-tertiary text-center">
                 Both locks must open. Most tools open one.
               </figcaption>
             </figure>
@@ -284,7 +284,7 @@ export default function Page() {
               hook="Sealmetrics is cookieless, uses no persistent identifier and reports aggregate counts. Put the assessment questions to us directly."
             />
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Where each tool lands
             </h2>
             <p>
@@ -293,7 +293,7 @@ export default function Page() {
 
             {/* ── The matrix ── */}
             <div className="overflow-x-auto my-8 not-prose">
-              <table className="w-full text-[0.82rem] border-collapse min-w-[720px]">
+              <table className="w-full text-small border-collapse min-w-[720px]">
                 <thead>
                   <tr className="border-b border-warm-200">
                     <th className="text-left py-3 pr-4 text-text-tertiary font-medium w-[22%]">Tool</th>
@@ -318,39 +318,39 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-[0.8rem] text-text-tertiary">
+            <p className="text-small text-text-tertiary">
               Assessment reflects each tool&apos;s standard EU deployment as of July 2026. Cookieless configurations of Matomo and privacy settings in Piwik PRO can change the outcome for those rows; the enterprise incumbents cannot be configured out of their cookie and consent dependency.
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-10 mb-3">
+            <h3 className="font-serif text-lede font-medium text-text-primary mt-10 mb-3">
               GA4 and Adobe — deep, but consent-dependent
             </h3>
             <p>
               GA4 works well as an analytics product, and for a US-centric business the compliance questions are lighter. In the EU, though, it sets cookies and processes personal data, so it needs a consent banner for full measurement — and that is precisely why <Link href="/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 doesn&rsquo;t see part of your traffic</Link>. Google has added EU data hosting and Consent Mode since the 2022 Schrems II rulings against specific GA deployments, but the architecture is unchanged: cookie-based, consent-gated, incomplete once visitors decline. Adobe Analytics sits in the same position at a higher price point.
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-10 mb-3">
+            <h3 className="font-serif text-lede font-medium text-text-primary mt-10 mb-3">
               Matomo and Piwik PRO — privacy-capable, with a cost
             </h3>
             <p>
               Matomo deserves credit: in its cookieless, anonymised-IP configuration it can run consent-free, and CNIL has recognised compliant Matomo setups. Self-hosting keeps the data on infrastructure you control. The cost is operational — you either run and maintain the server yourself, or move to Matomo Cloud — and the consent-free configuration trades away some measurement accuracy. Piwik PRO is the EU enterprise cousin: privacy-configurable, EU-hosted, but consent-based by default and priced at the enterprise tier (€30K+/yr). Both are real options; the open question for an eCommerce team is whether they deliver complete data and revenue attribution without an engineering project attached. We put the detail side by side on our <Link href="/vs/matomo" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics vs Matomo</Link> comparison.
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-10 mb-3">
+            <h3 className="font-serif text-lede font-medium text-text-primary mt-10 mb-3">
               Plausible, Fathom, Umami — compliant, but a different category
             </h3>
             <p>
               These are the cleanest tools on the consent test and the easiest to praise: cookieless, little or no personal data, EU hosting available, no banner. They are also a different category of product. Priced around €9–50 a month, they are built for simple, privacy-respecting traffic reporting — pageviews, sources, top pages — not for eCommerce revenue attribution, funnel analysis, or the data depth a 10M€+ operation runs on. If you publish a blog, they are an excellent, honest choice. If you run a European eCommerce business making budget decisions on channel-level return, they were not built for the job. Compliant and complete are two different bars, and the lightweight tier clears the first by staying small.
             </p>
 
-            <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-10 mb-3">
+            <h3 className="font-serif text-lede font-medium text-text-primary mt-10 mb-3">
               Sealmetrics — cookieless, <em>with</em> eCommerce depth
             </h3>
             <p>
               The trade-off running through this whole table is between privacy and depth. Enterprise incumbents are deep but consent-gated, so they lose EU data at the banner. Lightweight privacy tools are cookieless but shallow. Sealmetrics is designed to sit where neither has to be sacrificed: <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless by architecture</Link>, no stored persistent identifier (re-keyed daily), aggregate measurement, and visitor data hosted and processed in the EU — while still delivering last-click revenue attribution and eCommerce depth. The data is pseudonymised, not anonymous. Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics by country</Link>. Sealmetrics is designed with GDPR in mind (self-assessed, not certified), with a DPA included, and it is worth being precise about what that does not include — Sealmetrics does not claim ISO 27001 or SOC 2 certification.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               What to actually check before you trust the badge
             </h2>
             <p>
@@ -360,17 +360,17 @@ export default function Page() {
               The short version: compliance and completeness are separate properties, and most of the market makes you choose. The two-part test is how you tell which one a given tool actually gives you — and whether the &ldquo;GDPR-compliant&rdquo; on its homepage means <em>lawful without a banner</em> or just <em>lawful if you ask permission first.</em>
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Frequently asked questions
             </h2>
             {faqs.map((f) => (
               <div key={f.question} className="mt-6">
-                <h3 className="font-serif text-[1.15rem] font-medium text-text-primary mb-2">{f.question}</h3>
-                <p className="text-[0.95rem]">{f.answer}</p>
+                <h3 className="font-serif text-lede font-medium text-text-primary mb-2">{f.question}</h3>
+                <p className="text-small">{f.answer}</p>
               </div>
             ))}
 
-            <p className="text-[0.85rem] text-text-tertiary mt-10 italic">
+            <p className="text-small text-text-tertiary mt-10 italic">
               This article is general information about how data-protection law applies to web analytics, not legal advice. For your specific deployment, confirm with your DPO or counsel.
             </p>
           </div>
@@ -382,21 +382,21 @@ export default function Page() {
           <RelatedReading currentSlug="gdpr-eprivacy-analytics-legal-assessment" />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Go deeper
             </h2>
             <ul className="space-y-4">
               <li>
-                <Link href="/cookieless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics — the full framework</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Every requirement for running analytics lawfully in the EU, in one place.</p>
+                <Link href="/cookieless-analytics" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics — the full framework</Link>
+                <p className="text-small text-text-tertiary mt-1">Every requirement for running analytics lawfully in the EU, in one place.</p>
               </li>
               <li>
-                <Link href="/vs/matomo" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics vs Matomo</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Two privacy-first approaches compared on data completeness and maintenance.</p>
+                <Link href="/vs/matomo" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics vs Matomo</Link>
+                <p className="text-small text-text-tertiary mt-1">Two privacy-first approaches compared on data completeness and maintenance.</p>
               </li>
               <li>
-                <Link href="/security" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Security &amp; compliance posture</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">EU hosting, DPA and Schrems II — stated plainly.</p>
+                <Link href="/security" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Security &amp; compliance posture</Link>
+                <p className="text-small text-text-tertiary mt-1">EU hosting, DPA and Schrems II — stated plainly.</p>
               </li>
             </ul>
           </section>

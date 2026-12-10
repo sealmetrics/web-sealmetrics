@@ -42,20 +42,20 @@ export default function FirstPartyDataCollectionEsPage() {
       <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Recolección de datos first-party" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Recolección de datos first-party", description: "Recoger datos de analítica a través de la infraestructura de tu propio dominio en lugar de servidores de terceros.", url: "/es/glossary/first-party-data-collection", related: [{ name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Tracking server-side", url: glossaryHref("server-side-tracking", "es") }, { name: "Impacto del bloqueador en analítica", url: glossaryHref("ad-blocker-analytics-impact", "es") }, { name: "Residencia del dato en analítica", url: glossaryHref("analytics-data-residency", "es") }, { name: "Intelligent Tracking Prevention", url: glossaryHref("intelligent-tracking-prevention", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Recolección de datos first-party", url: "/es/glossary/first-party-data-collection" }], "es")} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Qué es la recolección de datos first-party?</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Qué es la recolección de datos first-party?</h1>
         </header>
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               Recoger datos de analítica a través de la infraestructura de tu propio dominio en lugar de servidores de terceros. Las peticiones first-party tienen muchas menos probabilidades de ser bloqueadas y no están sujetas a las restricciones de cookies de terceros.
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">First-party frente a terceros</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">First-party frente a terceros</h2>
           <p>
             Cuando GA4 recoge datos, envía peticiones desde el navegador del visitante a google-analytics.com, un dominio de terceros. Los bloqueadores reconocen ese patrón y cancelan la petición. Las funciones de privacidad del navegador pueden además restringir las cookies asociadas.
           </p>
@@ -63,7 +63,7 @@ export default function FirstPartyDataCollectionEsPage() {
             La recolección first-party enruta el dato por tu propio dominio. La petición va del navegador del visitante a tu-dominio.com, procesada por infraestructura que corre en tu dominio. Para el navegador y para los bloqueadores es indistinguible de cualquier otra petición first-party.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Por qué importa para la completitud del dato</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Por qué importa para la completitud del dato</h2>
           <p>
             Una parte de los usuarios europeos, mayor en escritorio y en audiencias técnicas, usa bloqueadores que apuntan específicamente a peticiones de analítica de terceros. La recolección first-party evita la mayor parte de esa pérdida, no mediante engaño, sino cambiando de raíz el camino del dato para que sea genuinamente first-party.
           </p>
@@ -77,7 +77,7 @@ export default function FirstPartyDataCollectionEsPage() {
         <RelatedGlossaryTerms slug="first-party-data-collection" locale="es" />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Más: <Link href="/es/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo funciona Sealmetrics</Link> &middot; <Link href="/es/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Analítica sin cookies explicada</Link>
           </p>
         </div>

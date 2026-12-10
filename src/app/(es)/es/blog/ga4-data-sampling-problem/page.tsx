@@ -44,14 +44,14 @@ export default function GA4DataSamplingPageEs() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Muestreo de datos en GA4" }]} locale="es" />
       <JsonLd data={articleSchema({ headline: "Muestreo de datos en GA4: por qué tus números de tráfico están mal", description: "GA4 aplica muestreo de datos que distorsiona tu analítica.", ...dates, url: "/es/blog/ga4-data-sampling-problem", category: "Calidad del dato", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "Muestreo de datos en GA4", url: "/es/blog/ga4-data-sampling-problem" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Calidad del dato
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             Muestreo de datos en GA4: por qué tus números de tráfico están mal
           </h1>
           <PostByline
@@ -64,10 +64,10 @@ export default function GA4DataSamplingPageEs() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Conclusiones clave
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>GA4 aplica muestreo en los reports de Exploración cuando los datos superan los umbrales internos — la versión gratis tiene umbrales más bajos que GA360.</li>
             <li>El dato muestreado puede invertir los rankings de campañas: la Campaña A con 342 conversiones reales puede estimarse en 310 mientras que la Campaña B con 298 aparece como 320.</li>
             <li>Antes incluso de empezar el muestreo, GA4 ya ha perdido parte del tráfico UE por rechazo de consentimiento, ad blockers y restricciones de navegador — cuánto depende de la tienda; en Incapto, medido en Shopify durante 48 días, fue el 29% de las visitas. Estás decidiendo sobre una estimación de una fracción.</li>
@@ -75,7 +75,7 @@ export default function GA4DataSamplingPageEs() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             Si tu sitio web recibe tráfico significativo, GA4 no te está mostrando
             todo. Te está mostrando una estimación estadística basada en una
@@ -89,7 +89,7 @@ export default function GA4DataSamplingPageEs() {
             , y es uno de los aspectos peor entendidos de Google Analytics.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             ¿Qué es el muestreo en GA4?
           </h2>
 
@@ -107,7 +107,7 @@ export default function GA4DataSamplingPageEs() {
             que GA360, lo que significa que el muestreo se activa antes para la mayoría de los negocios.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Por qué el muestreo importa al decidir
           </h2>
 
@@ -121,7 +121,7 @@ export default function GA4DataSamplingPageEs() {
 
           <p>Considera este escenario:</p>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6">
             <p className="mb-3">
               Tu data real muestra que la Campaña A generó 342 conversiones y
               la Campaña B 298. Tras el muestreo, GA4 estima la Campaña A
@@ -133,7 +133,7 @@ export default function GA4DataSamplingPageEs() {
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             El muestreo es solo parte del problema
           </h2>
 
@@ -155,7 +155,7 @@ export default function GA4DataSamplingPageEs() {
             . Después, el muestreo degrada aún más la precisión de lo que queda. Estás decidiendo sobre una estimación de una fracción.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             La alternativa: analítica a resolución completa
           </h2>
 
@@ -179,7 +179,7 @@ export default function GA4DataSamplingPageEs() {
             proyección a partir del subconjunto que aceptó cookies.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Qué puedes hacer
           </h2>
 
@@ -215,19 +215,19 @@ export default function GA4DataSamplingPageEs() {
         />
 
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Artículos relacionados
           </h3>
           <div className="space-y-3">
             <Link
               href="/es/blog/consent-banner-impact-on-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Cómo los banners de consentimiento reducen lo que mide tu analítica
             </Link>
             <Link
               href="/es/blog/cookieless-analytics-explained"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Analítica cookieless explicada: cómo medir sin cookies
             </Link>

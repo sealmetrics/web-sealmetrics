@@ -110,13 +110,13 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const h3 = "font-serif text-[1.15rem] font-medium text-text-primary mt-8 mb-3";
-const h4 = "font-serif text-[1rem] font-semibold text-text-primary mt-6 mb-2";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const h3 = "font-serif text-lede font-medium text-text-primary mt-8 mb-3";
+const h4 = "font-serif text-body font-semibold text-text-primary mt-6 mb-2";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 const code = "font-mono text-[0.9em] bg-paper-white px-1 rounded-chip [overflow-wrap:anywhere]";
-const pre = "font-mono text-[0.85rem] leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
+const pre = "font-mono text-small leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
 const quote = "border-l-2 border-warm-200 pl-5 text-text-secondary";
 
 export default function CookielessAnalyticsVsCookieBasedPage() {
@@ -139,23 +139,23 @@ export default function CookielessAnalyticsVsCookieBasedPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Guides
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="15 min read" authorName="Rafa Jiménez" authorUrl="/authors/rafa-jimenez" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Cookie-based analytics loses the visitors who reject or ignore the cookie banner. How cookieless tracking differs in method, legal footing, accuracy and implementation.
           </p>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>Many EU visitors reject or ignore cookie banners, and the resulting shortfall in your reports is large enough to distort the decisions people make with cookie-based analytics. This technical comparison explains how cookieless analytics differs from cookie-based approaches, and what each one can and cannot measure.</p>
             <p><strong>Key Takeaways:</strong></p>
             <ul className={dashList}>
@@ -195,7 +195,7 @@ export default function CookielessAnalyticsVsCookieBasedPage() {
             <p>Cookie-based tools lose the visitors who reject or ignore the cookie banner. In the <Link href="/case-studies/incapto" className={link}>Incapto case</Link> (one Shopify store, same site and same days, not a benchmark), GA4 did not record 29% of real visits.</p>
             <h2 className={h2}>Technical Comparison: Cookie-Based vs Cookieless</h2>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Technical Aspect</th><th className={th}>Cookie-Based (Google Analytics)</th><th className={th}>Cookieless (Sealmetrics)</th></tr>
                 </thead>

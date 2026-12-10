@@ -53,7 +53,7 @@ const linkCls =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2Cls = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
+const h2Cls = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
 
 const INLINE = /\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*/g;
 
@@ -174,20 +174,20 @@ export function CategoryArticle(p: CategoryPageProps) {
         />
       ) : null}
 
-      <article className="pb-28 bg-paper-white">
+      <article className="pb-20 bg-paper-white">
         <header className="bg-night text-text-dark pt-28 pb-10 sm:pb-12">
-          <div className="max-w-[720px] mx-auto px-6 sm:px-10">
+          <div className="max-w-text mx-auto px-6 sm:px-10">
             <div className="mb-8">
               <Breadcrumbs items={p.crumbs} locale={p.locale} tone="dark" flush />
             </div>
-            <h1 className="m-0 text-[clamp(1.9rem,4.6vw,2.9rem)] font-semibold leading-[1.08] tracking-[-0.04em] text-text-dark mb-6">
+            <h1 className="m-0 text-h1 font-semibold leading-[1.08] tracking-[-0.04em] text-text-dark mb-6">
               {p.h1}
             </h1>
-            <p className="citable m-0 text-[1.02rem] leading-[1.65] text-muted-dark">{renderInline(p.citable)}</p>
+            <p className="citable m-0 text-body leading-[1.65] text-muted-dark">{renderInline(p.citable)}</p>
             {p.pills?.length ? <Pills items={p.pills} /> : null}
           </div>
         </header>
-        <div className="max-w-[720px] mx-auto px-6 sm:px-10 pt-8">
+        <div className="max-w-text mx-auto px-6 sm:px-10 pt-8">
           <PostByline
             {...p.dates}
             readTime={p.readTime}
@@ -196,29 +196,29 @@ export function CategoryArticle(p: CategoryPageProps) {
             locale={p.locale}
           />
           {p.lead?.map((l) => (
-            <p key={l} className="mt-6 text-[1rem] leading-[1.7] text-text-body">
+            <p key={l} className="mt-6 text-body leading-[1.7] text-text-body">
               {renderInline(l)}
             </p>
           ))}
-          <div className="mt-6 mb-12 p-5 bg-paper border border-line-light border-l-[3px] border-l-acid-ink rounded-box text-[0.9rem] leading-[1.7] text-text-secondary">
+          <div className="mt-6 mb-12 p-5 bg-paper border border-line-light border-l-[3px] border-l-acid-ink rounded-box text-small leading-[1.7] text-text-secondary">
             {renderInline(p.caveat)}
           </div>
 
-          <div className="space-y-6 text-[1rem] leading-[1.7] text-text-body">
+          <div className="space-y-6 text-body leading-[1.7] text-text-body">
             {p.sections.map((s) => (
               <section key={s.h2}>
-                <h2 className={`${h2Cls} !text-[1.35rem]`}>{s.h2}</h2>
+                <h2 className={`${h2Cls} !text-h3`}>{s.h2}</h2>
                 <div className="space-y-5">
                   {s.paras?.map((t) => <p key={t}>{renderInline(t)}</p>)}
                   {s.flow ? <FlowDiagram flow={s.flow} /> : null}
                   {s.isNot ? <IsIsNotBlock data={s.isNot} render={renderInline} /> : null}
                   {s.table ? (
                     <div className="lg:-mx-20 overflow-hidden rounded-card border border-line-light bg-paper-white shadow-float">
-                      <table className="block w-full border-collapse text-[0.9rem] leading-[1.6] sm:table">
+                      <table className="block w-full border-collapse text-small leading-[1.6] sm:table">
                         <thead className="hidden sm:table-header-group">
                           <tr className="bg-paper">
                             {s.table.head.map((h) => (
-                              <th key={h} className="px-4 py-3 text-left align-top font-mono text-[11.5px] font-medium uppercase tracking-[0.05em] text-acid-ink-strong">
+                              <th key={h} className="px-4 py-3 text-left align-top font-mono text-label font-medium uppercase tracking-[0.05em] text-acid-ink-strong">
                                 {h}
                               </th>
                             ))}
@@ -231,7 +231,7 @@ export function CategoryArticle(p: CategoryPageProps) {
                                 <td
                                   key={i}
                                   data-label={s.table!.head[i]}
-                                  className={`block align-top sm:table-cell sm:border-b sm:border-line-light sm:px-4 sm:py-3.5 ${i > 0 ? "mt-2.5 before:mb-0.5 before:block before:font-mono before:text-[11px] before:uppercase before:tracking-[0.05em] before:text-acid-ink-strong before:content-[attr(data-label)] sm:mt-0 sm:before:hidden" : "font-medium text-text-primary"}`}
+                                  className={`block align-top sm:table-cell sm:border-b sm:border-line-light sm:px-4 sm:py-3.5 ${i > 0 ? "mt-2.5 before:mb-0.5 before:block before:font-mono before:text-label before:uppercase before:tracking-[0.05em] before:text-acid-ink-strong before:content-[attr(data-label)] sm:mt-0 sm:before:hidden" : "font-medium text-text-primary"}`}
                                 >
                                   {renderInline(c)}
                                 </td>
@@ -253,11 +253,11 @@ export function CategoryArticle(p: CategoryPageProps) {
                       {s.cards.map((c, i) => (
                         <li key={c.title} className="rounded-card border border-line-light bg-paper-white p-5 shadow-float">
                           {c.icon ? <IconTile name={c.icon} /> : null}
-                          <span className={`font-mono text-[0.75rem] text-text-tertiary ${c.icon ? "block" : ""}`}>{String(i + 1).padStart(2, "0")}</span>
-                          <h3 className="font-serif text-[1.15rem] font-medium text-text-primary mt-1 mb-2">
+                          <span className={`font-mono text-label text-text-tertiary ${c.icon ? "block" : ""}`}>{String(i + 1).padStart(2, "0")}</span>
+                          <h3 className="font-serif text-lede font-medium text-text-primary mt-1 mb-2">
                             {c.href ? <Link href={c.href} className={linkCls}>{c.title}</Link> : c.title}
                           </h3>
-                          <p className="text-[0.9rem] leading-[1.6] text-text-secondary">{renderInline(c.text)}</p>
+                          <p className="text-small leading-[1.6] text-text-secondary">{renderInline(c.text)}</p>
                         </li>
                       ))}
                     </ol>
@@ -279,7 +279,7 @@ export function CategoryArticle(p: CategoryPageProps) {
 
           <FaqSection items={p.faq} locale={p.locale} heading={p.faqHeading} />
 
-          <p className="mt-12 pt-6 border-t border-warm-100 text-[0.85rem] leading-[1.6] text-text-tertiary">
+          <p className="mt-12 pt-6 border-t border-warm-100 text-small leading-[1.6] text-text-tertiary">
             {p.ownerLine}
           </p>
         </div>
@@ -310,17 +310,17 @@ export function GlossaryArticle(p: {
       <Breadcrumbs items={p.crumbs} locale={p.locale} width={720} />
       <JsonLd data={p.definedTermSchema} />
       <JsonLd data={breadcrumbSchema(p.crumbSchema, p.locale)} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               {es ? "Definición" : "Definition"}
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">{p.h1}</h1>
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">{p.h1}</h1>
           </header>
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-              <p className="text-[1rem] text-text-primary font-medium">{renderInline(p.definition)}</p>
+              <p className="text-body text-text-primary font-medium">{renderInline(p.definition)}</p>
             </div>
             {p.sections.map((s) => (
               <section key={s.h2}>
@@ -344,12 +344,12 @@ export function GlossaryArticle(p: {
           />
           <RelatedGlossaryTerms slug={p.slug} locale={p.locale} />
           <div className="mt-10 pt-6 border-t border-warm-100">
-            <p className="text-[0.85rem] text-text-tertiary">
+            <p className="text-small text-text-tertiary">
               {p.learnMore.prefix} <Link href={p.learnMore.href} className={linkCls}>{p.learnMore.label}</Link>
             </p>
-            <p className="text-[0.85rem] text-text-tertiary mt-2">{p.updated}</p>
+            <p className="text-small text-text-tertiary mt-2">{p.updated}</p>
           </div>
-          <div className="mt-8 text-[0.95rem] leading-[1.7] text-text-secondary">
+          <div className="mt-8 text-small leading-[1.7] text-text-secondary">
             {p.quick.map((t) => <p key={t} className="mb-3">{renderInline(t)}</p>)}
           </div>
         </div>

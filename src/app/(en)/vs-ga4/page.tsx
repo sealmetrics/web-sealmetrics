@@ -75,7 +75,7 @@ export default function VsGA4Page() {
       })} />
 
       <VsGA4HeroV3 locale="en" />
-      <div className="-mt-12 mb-2 max-w-[1200px] mx-auto px-5 sm:px-8">
+      <div className="-mt-12 mb-2 max-w-page mx-auto px-5 sm:px-8">
         <ComparisonByline dateModified={VS_GA4_DATE_MODIFIED} locale="en" />
       </div>
       <TldrBlock
@@ -90,7 +90,7 @@ export default function VsGA4Page() {
       />
       <LogosStrip />
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <QuickAnswer>
             <p>
               Sealmetrics vs Google Analytics 4 (GA4): GA4 is Google&rsquo;s free analytics platform — US-hosted, cookie-based, sampled at scale, and dependent on a cookie consent banner across the EU. Sealmetrics is an EU-hosted cookieless analytics platform that measures inbound traffic without cookies and attributes each conversion last-click on observed events, from &euro;499/month billed annually.
@@ -99,7 +99,7 @@ export default function VsGA4Page() {
               For European eCommerce the gap is structural: GA4 does not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies — and reconstructs part of that gap with statistical modelling, while Safari&rsquo;s ITP and ad blockers erode more. Sealmetrics measures with a lightweight first-party pixel — no cookies, no sampling, visitor data hosted and processed in the EU — and you can check the revenue in its reports against Shopify. Most teams run both side by side for 30 days, reconcile against their CRM, then move revenue decisions to Sealmetrics while keeping GA4 as a Google Ads conduit.
             </p>
           </QuickAnswer>
-          <p className="mt-6 text-[15.5px] leading-[1.65] text-ink">
+          <p className="mt-6 text-small leading-[1.65] text-ink">
             Comparing more than two tools? See{" "}
             <Link href="/alternatives/google-analytics" className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors">Google Analytics alternatives</Link>:
             nine options compared for EU teams, with each vendor&rsquo;s facts dated.
@@ -117,26 +117,26 @@ export default function VsGA4Page() {
         ledeEn="What CMOs and CTOs actually ask before replacing (or complementing) GA4."
       />
       {/* Migration callout — Palladium Hotel Group switched from GA-stack to Sealmetrics */}
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[860px] mx-auto px-5 sm:px-8">
-          <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
+          <span className="font-mono text-label uppercase tracking-[0.14em] text-brand font-semibold">
             Switched from a Google-Analytics stack
           </span>
-          <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-ink mt-3 mb-6 leading-[1.15]">
+          <h2 className="text-h3 sm:text-title font-semibold tracking-[-0.02em] text-ink mt-3 mb-6 leading-[1.15]">
             How Palladium Hotel Group recovered <em className="italic-accent">40% of unattributed traffic</em>.
           </h2>
           <blockquote
             className="border-l-[3px] pl-6 py-1 italic"
             style={{ borderColor: "var(--color-quote)", color: "var(--color-ink)" }}
           >
-            <p className="text-[20px] leading-[1.45] tracking-[-0.01em] font-medium">
+            <p className="text-lede leading-[1.45] tracking-[-0.01em] font-medium">
               &ldquo;The data Sealmetrics delivers is agnostic, unbiased and neutral. There&rsquo;s no black box.&rdquo;
             </p>
-            <cite className="block mt-4 not-italic font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
+            <cite className="block mt-4 not-italic font-mono text-label uppercase tracking-[0.1em] text-muted-light font-semibold">
               Toni Andújar · Digital &amp; Direct Sales Director · Palladium Hotel Group
             </cite>
           </blockquote>
-          <p className="mt-6 text-[15.5px] leading-[1.65] text-ink">
+          <p className="mt-6 text-small leading-[1.65] text-ink">
             Palladium ran Sealmetrics alongside their existing GA-tier stack. The audit
             surfaced 40% of inbound traffic with no source/medium attribution, 35% of
             bookings unassigned to a channel in GA4, and a +165% Cost-per-Search

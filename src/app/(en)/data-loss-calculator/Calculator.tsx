@@ -338,8 +338,8 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
   const [reportError, setReportError] = useState(false);
 
   const inputClasses =
-    "w-full px-4 py-3 text-[0.95rem] border border-warm-200 rounded-box bg-white text-text-primary focus:border-text-body focus:outline-none focus-visible:outline-2 focus-visible:outline-quote focus-visible:outline-offset-2 transition-colors";
-  const labelClasses = "block text-[0.8rem] font-medium text-text-body mb-1.5";
+    "w-full px-4 py-3 text-small border border-warm-200 rounded-box bg-white text-text-primary focus:border-text-body focus:outline-none focus-visible:outline-2 focus-visible:outline-quote focus-visible:outline-offset-2 transition-colors";
+  const labelClasses = "block text-small font-medium text-text-body mb-1.5";
 
   const funnelSteps: { label: string; value: number; pct: number; note: string | null }[] = [
     { label: t.fReal, value: visitors, pct: 100, note: null },
@@ -367,8 +367,8 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
         {/* ========== INPUTS ========== */}
         <div className="lg:sticky lg:top-32">
           <div className="bg-paper-white border border-warm-100 rounded-box p-8 sm:p-10">
-            <h2 className="font-serif text-[1.35rem] text-text-primary mb-1">{t.yourNumbers}</h2>
-            <p className="text-[0.8rem] text-text-tertiary mb-8">{t.fourFields}</p>
+            <h2 className="font-serif text-h3 text-text-primary mb-1">{t.yourNumbers}</h2>
+            <p className="text-small text-text-tertiary mb-8">{t.fourFields}</p>
 
             <div className="space-y-5">
               <div>
@@ -385,7 +385,7 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                   placeholder="500,000"
                   className={inputClasses}
                 />
-                <p className="text-[0.7rem] text-text-tertiary mt-1">{t.visitorsHint}</p>
+                <p className="text-label text-text-tertiary mt-1">{t.visitorsHint}</p>
               </div>
 
               <div>
@@ -400,7 +400,7 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                     <option key={code} value={code}>{t.countries[code]}</option>
                   ))}
                 </select>
-                <p className="text-[0.7rem] text-text-tertiary mt-1 leading-relaxed">{t.marketNote}</p>
+                <p className="text-label text-text-tertiary mt-1 leading-relaxed">{t.marketNote}</p>
               </div>
 
               <div>
@@ -417,7 +417,7 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                   onChange={(e) => setRejectionPct(parseInt(e.target.value, 10))}
                   className="w-full"
                 />
-                <p className="text-[0.7rem] text-text-tertiary mt-1">{t.rejectionHint}</p>
+                <p className="text-label text-text-tertiary mt-1">{t.rejectionHint}</p>
               </div>
 
               <div>
@@ -440,7 +440,7 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                 <button
                   type="button"
                   onClick={() => setShowAdvanced(!showAdvanced)}
-                  className="text-[0.8rem] text-text-secondary hover:text-text-primary transition-colors cursor-pointer"
+                  className="text-small text-text-secondary hover:text-text-primary transition-colors cursor-pointer"
                 >
                   {showAdvanced ? t.refineHide : t.refineShow} {t.refineWord}
                 </button>
@@ -493,7 +493,7 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                         placeholder="0"
                         className={inputClasses}
                       />
-                      <p className="text-[0.7rem] text-text-tertiary mt-1 leading-relaxed">{t.optionalNote}</p>
+                      <p className="text-label text-text-tertiary mt-1 leading-relaxed">{t.optionalNote}</p>
                     </div>
                   </div>
                 )}
@@ -503,12 +503,12 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                 type="button"
                 onClick={handleCalculate}
                 disabled={visitors === 0 || monthlyRevenue === 0}
-                className="w-full py-3.5 text-[0.95rem] font-medium text-black bg-acid shadow-acid rounded-pill hover:-translate-y-px transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+                className="w-full py-3.5 text-small font-medium text-black bg-acid shadow-acid rounded-pill hover:-translate-y-px transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
               >
                 {t.calculate}
               </button>
 
-              <p className="text-[0.7rem] text-text-tertiary text-center leading-relaxed">
+              <p className="text-label text-text-tertiary text-center leading-relaxed">
                 {t.estimateNote} {t.noEmail}
               </p>
 
@@ -516,15 +516,15 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                 <div className="mt-6 pt-6 border-t border-warm-100">
                   <a
                     href={t.freeHref}
-                    className="block w-full py-3 text-center text-[0.9rem] font-medium text-black bg-acid shadow-acid rounded-pill no-underline hover:-translate-y-px transition mb-2"
+                    className="block w-full py-3 text-center text-small font-medium text-black bg-acid shadow-acid rounded-pill no-underline hover:-translate-y-px transition mb-2"
                   >
                     {t.freeCta}
                   </a>
-                  <p className="text-[0.72rem] text-text-tertiary text-center">{t.freeSub}</p>
+                  <p className="text-label text-text-tertiary text-center">{t.freeSub}</p>
                   <div className="mt-4 pt-4 border-t border-warm-100">
-                    <p className="text-[0.75rem] text-text-tertiary text-center mb-3">{t.reportPrompt}</p>
+                    <p className="text-label text-text-tertiary text-center mb-3">{t.reportPrompt}</p>
                     {reportSent ? (
-                      <p className="text-[0.8rem] text-acid-ink text-center">{t.reportSent}</p>
+                      <p className="text-small text-acid-ink text-center">{t.reportSent}</p>
                     ) : (
                       <div className="space-y-3">
                         <div className="flex gap-2">
@@ -533,11 +533,11 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                             placeholder="your@email.com"
                             value={reportEmail}
                             onChange={(e) => setReportEmail(e.target.value)}
-                            className="flex-1 px-3 py-2 text-[0.85rem] border border-warm-200 rounded-box bg-white text-text-primary focus:border-text-body focus:outline-none transition-colors"
+                            className="flex-1 px-3 py-2 text-small border border-warm-200 rounded-box bg-white text-text-primary focus:border-text-body focus:outline-none transition-colors"
                           />
                           <button
                             type="button"
-                            className="px-4 py-2 text-[0.85rem] font-medium text-text-primary border border-warm-200 rounded-box hover:border-text-body transition-colors whitespace-nowrap cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+                            className="px-4 py-2 text-small font-medium text-text-primary border border-warm-200 rounded-box hover:border-text-body transition-colors whitespace-nowrap cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
                             disabled={!reportEmail || !reportTurnstileToken}
                             onClick={async () => {
                               try {
@@ -568,7 +568,7 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                           </button>
                         </div>
                         <LeadTurnstile onToken={setReportTurnstileToken} resetKey={reportTurnstileResetKey} />
-                        {reportError && <p role="alert" className="text-[0.75rem] text-negative-light">{t.reportError}</p>}
+                        {reportError && <p role="alert" className="text-label text-negative-light">{t.reportError}</p>}
                       </div>
                     )}
                   </div>
@@ -583,23 +583,23 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
           {!hasCalculated ? (
             <div className="p-12 sm:p-16 border border-warm-100 rounded-box text-center bg-paper-white">
               <div className="max-w-[320px] mx-auto">
-                <p className="font-serif text-[1.5rem] text-text-primary mb-3">{t.emptyTitle}</p>
-                <p className="text-[0.85rem] text-text-tertiary leading-relaxed">{t.emptyBody}</p>
+                <p className="font-serif text-h3 text-text-primary mb-3">{t.emptyTitle}</p>
+                <p className="text-small text-text-tertiary leading-relaxed">{t.emptyBody}</p>
               </div>
             </div>
           ) : (
             <div className="space-y-6">
               {/* Headline estimate */}
               <div className="p-8 sm:p-10 border border-warm-100 rounded-box bg-paper-white">
-                <p className="text-[0.8rem] text-text-tertiary mb-3">{t.withInputs}</p>
+                <p className="text-small text-text-tertiary mb-3">{t.withInputs}</p>
                 <div className="flex items-baseline gap-3 mb-2">
-                  <span className="font-mono text-[4rem] sm:text-[5rem] font-medium text-negative-light leading-none tracking-tight">
+                  <span className="font-mono text-h1 sm:text-close font-medium text-negative-light leading-none tracking-tight">
                     {pct(s.attributed)}
                   </span>
-                  <span className="text-[1.1rem] text-text-secondary">{t.ofVisits}</span>
+                  <span className="text-body text-text-secondary">{t.ofVisits}</span>
                 </div>
-                <p className="text-[0.95rem] text-text-primary mb-3">{t.breakdown(pct(s.seenWithoutSource), pct(s.unseen))}</p>
-                <p className="text-[0.9rem] text-text-secondary leading-relaxed">
+                <p className="text-small text-text-primary mb-3">{t.breakdown(pct(s.seenWithoutSource), pct(s.unseen))}</p>
+                <p className="text-small text-text-secondary leading-relaxed">
                   {visitsLine[0]}
                   <span className="font-mono font-medium text-text-primary">{visitsLine[1]}</span>
                   {visitsLine[2]}
@@ -610,18 +610,18 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                   <span className="font-mono font-medium text-negative-light">{visitsLine[7]}</span>
                   {visitsLine[8]}
                 </p>
-                <p className="text-[0.8rem] text-text-secondary mt-3 leading-relaxed">
+                <p className="text-small text-text-secondary mt-3 leading-relaxed">
                   {t.rangeLine(pct(range.high.attributed), pct(range.low.attributed))}
                 </p>
-                <p className="text-[0.75rem] text-text-tertiary mt-3 leading-relaxed">{t.estimateNote}</p>
-                <p className="text-[0.75rem] text-text-tertiary mt-2 leading-relaxed">
+                <p className="text-label text-text-tertiary mt-3 leading-relaxed">{t.estimateNote}</p>
+                <p className="text-label text-text-tertiary mt-2 leading-relaxed">
                   <Link href={t.incaptoHref} className="underline decoration-1 underline-offset-2">{t.incapto}</Link>
                 </p>
               </div>
 
               {/* Revenue */}
               <div className="p-8 sm:p-10 border-2 border-negative-light/20 rounded-box bg-white">
-                <p className="text-[0.75rem] font-medium tracking-[0.06em] uppercase text-negative-light mb-5">{t.revenueTitle}</p>
+                <p className="text-label font-medium tracking-[0.06em] uppercase text-negative-light mb-5">{t.revenueTitle}</p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
                   {(
                     [
@@ -631,26 +631,26 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                     ] as [string, number, boolean][]
                   ).map(([label, value, strong]) => (
                     <div key={label}>
-                      <p className="text-[0.75rem] text-text-tertiary uppercase tracking-wider mb-1">{label}</p>
-                      <p className={`font-mono text-[1.6rem] sm:text-[1.8rem] font-medium leading-tight ${strong ? "text-negative-light" : "text-text-primary"}`}>
+                      <p className="text-label text-text-tertiary uppercase tracking-wider mb-1">{label}</p>
+                      <p className={`font-mono text-h3 sm:text-title font-medium leading-tight ${strong ? "text-negative-light" : "text-text-primary"}`}>
                         {fmtE(value)}
                       </p>
                     </div>
                   ))}
                 </div>
-                <p className="text-[0.8rem] text-text-secondary mt-5 leading-relaxed">{t.revenueNote(pct(s.attributed))}</p>
-                <p className="text-[0.75rem] text-text-tertiary mt-2 leading-relaxed">
+                <p className="text-small text-text-secondary mt-5 leading-relaxed">{t.revenueNote(pct(s.attributed))}</p>
+                <p className="text-label text-text-tertiary mt-2 leading-relaxed">
                   <Link href={t.incaptoHref} className="underline decoration-1 underline-offset-2">{t.incapto}</Link>
                 </p>
               </div>
 
               {/* Attribution */}
               <div className="p-8 sm:p-10 border border-warm-100 rounded-box bg-paper-white">
-                <h3 className="font-serif text-[1.15rem] text-text-primary mb-2">{t.attrTitle}</h3>
-                <p className="text-[0.8rem] text-text-secondary mb-6 leading-relaxed">{t.attrBody}</p>
+                <h3 className="font-serif text-lede text-text-primary mb-2">{t.attrTitle}</h3>
+                <p className="text-small text-text-secondary mb-6 leading-relaxed">{t.attrBody}</p>
 
                 <div className="mb-6">
-                  <div className="flex justify-between text-[0.75rem] text-text-tertiary uppercase tracking-wider mb-2">
+                  <div className="flex justify-between text-label text-text-tertiary uppercase tracking-wider mb-2">
                     <span>{t.yourSales(fmtN(realConversions))}</span>
                   </div>
                   <div className="h-10 flex rounded-[2px] overflow-hidden">
@@ -668,7 +668,7 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                     ).map(([cls, label, share]) => (
                       <div key={label} className="flex items-center gap-1.5">
                         <div className={`w-2.5 h-2.5 rounded-[1px] ${cls}`} />
-                        <span className="text-[0.7rem] text-text-secondary">
+                        <span className="text-label text-text-secondary">
                           {label} — {pct(share)}
                         </span>
                       </div>
@@ -678,23 +678,23 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   <div className="p-4 border border-warm-100 rounded-box bg-white">
-                    <p className="text-[0.7rem] text-text-tertiary uppercase tracking-wider mb-1">{t.correct}</p>
-                    <p className="font-mono text-[1.4rem] font-medium text-acid-ink leading-tight">{fmtN(correctlyAttributed)}</p>
-                    <p className="text-[0.7rem] text-text-tertiary mt-0.5">{t.salesMonth}</p>
+                    <p className="text-label text-text-tertiary uppercase tracking-wider mb-1">{t.correct}</p>
+                    <p className="font-mono text-h3 font-medium text-acid-ink leading-tight">{fmtN(correctlyAttributed)}</p>
+                    <p className="text-label text-text-tertiary mt-0.5">{t.salesMonth}</p>
                   </div>
                   <div className="p-4 border border-warm-100 rounded-box bg-white">
-                    <p className="text-[0.7rem] text-text-tertiary uppercase tracking-wider mb-1">{t.noSource}</p>
-                    <p className="font-mono text-[1.4rem] font-medium text-[#C8960A] leading-tight">{fmtN(withoutSourceSales)}</p>
-                    <p className="text-[0.7rem] text-text-tertiary mt-0.5">{t.noSourceSub(fmtE(withoutSourceRevenue))}</p>
+                    <p className="text-label text-text-tertiary uppercase tracking-wider mb-1">{t.noSource}</p>
+                    <p className="font-mono text-h3 font-medium text-[#C8960A] leading-tight">{fmtN(withoutSourceSales)}</p>
+                    <p className="text-label text-text-tertiary mt-0.5">{t.noSourceSub(fmtE(withoutSourceRevenue))}</p>
                   </div>
                   <div className="p-4 border border-warm-100 rounded-box bg-white">
-                    <p className="text-[0.7rem] text-text-tertiary uppercase tracking-wider mb-1">{t.invisible}</p>
-                    <p className="font-mono text-[1.4rem] font-medium text-negative-light leading-tight">{fmtN(invisibleSales)}</p>
-                    <p className="text-[0.7rem] text-text-tertiary mt-0.5">{t.invisibleSub(fmtE(invisibleSalesRevenue))}</p>
+                    <p className="text-label text-text-tertiary uppercase tracking-wider mb-1">{t.invisible}</p>
+                    <p className="font-mono text-h3 font-medium text-negative-light leading-tight">{fmtN(invisibleSales)}</p>
+                    <p className="text-label text-text-tertiary mt-0.5">{t.invisibleSub(fmtE(invisibleSalesRevenue))}</p>
                   </div>
                 </div>
 
-                <p className="text-[0.8rem] text-text-secondary mt-5 leading-relaxed">
+                <p className="text-small text-text-secondary mt-5 leading-relaxed">
                   {attrFoot[0]}
                   <span className="font-mono font-medium text-text-primary">{attrFoot[1]}</span>
                   {attrFoot[2]}
@@ -705,14 +705,14 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
 
               {/* Funnel */}
               <div className="p-8 sm:p-10 border border-warm-100 rounded-box bg-paper-white">
-                <h3 className="font-serif text-[1.15rem] text-text-primary mb-3">{t.funnelTitle}</h3>
-                <p className="text-[0.8rem] text-text-secondary mb-6 leading-relaxed max-w-[62ch]">{t.funnelBody}</p>
+                <h3 className="font-serif text-lede text-text-primary mb-3">{t.funnelTitle}</h3>
+                <p className="text-small text-text-secondary mb-6 leading-relaxed max-w-[62ch]">{t.funnelBody}</p>
                 <div className="space-y-5">
                   {funnelSteps.map((step, i) => {
                     const isLast = i === funnelSteps.length - 1;
                     return (
                       <div key={step.label}>
-                        <div className="flex justify-between text-[0.8rem] mb-1.5">
+                        <div className="flex justify-between text-small mb-1.5">
                           <span className="text-text-secondary">{step.label}</span>
                           <span className="font-mono text-text-primary font-medium">
                             {fmtN(step.value)}
@@ -727,21 +727,21 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                             style={{ width: `${Math.max(step.pct, 1)}%` }}
                           />
                         </div>
-                        {step.note && <p className="text-[0.7rem] text-text-tertiary mt-1">{step.note}</p>}
+                        {step.note && <p className="text-label text-text-tertiary mt-1">{step.note}</p>}
                       </div>
                     );
                   })}
 
                   <div className="pt-3 mt-3 border-t border-warm-200">
-                    <p className="text-[0.8rem] text-text-secondary font-medium mb-1">{t.sealTitle}</p>
-                    <p className="text-[0.75rem] text-text-tertiary leading-relaxed">{t.sealLine}</p>
+                    <p className="text-small text-text-secondary font-medium mb-1">{t.sealTitle}</p>
+                    <p className="text-label text-text-tertiary leading-relaxed">{t.sealLine}</p>
                   </div>
                 </div>
               </div>
 
               {/* What this means */}
               <div className="p-8 sm:p-10 border border-warm-100 rounded-box bg-white">
-                <h3 className="font-serif text-[1.15rem] text-text-primary mb-5">{t.meansTitle}</h3>
+                <h3 className="font-serif text-lede text-text-primary mb-5">{t.meansTitle}</h3>
                 <div className="space-y-4">
                   {[
                     [t.m1Title, t.m1Body(fmtN(withoutSourceSales))],
@@ -751,8 +751,8 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
                     <div key={title} className="flex gap-4">
                       <div className="w-1 bg-negative-light/30 rounded-full flex-shrink-0" />
                       <div>
-                        <p className="text-[0.85rem] text-text-primary font-medium">{title}</p>
-                        <p className="text-[0.8rem] text-text-secondary mt-0.5">{body}</p>
+                        <p className="text-small text-text-primary font-medium">{title}</p>
+                        <p className="text-small text-text-secondary mt-0.5">{body}</p>
                       </div>
                     </div>
                   ))}
@@ -761,24 +761,24 @@ export function Calculator({ locale = "en" }: { locale?: Locale }) {
 
               {/* CTA */}
               <div className="p-8 sm:p-10 border border-warm-100 rounded-box bg-paper-white text-center">
-                <p className="font-serif text-[1.4rem] text-text-primary mb-2">{t.ctaTitle}</p>
-                <p className="text-[0.85rem] text-text-secondary mb-6 max-w-[480px] mx-auto">{t.ctaBody}</p>
+                <p className="font-serif text-h3 text-text-primary mb-2">{t.ctaTitle}</p>
+                <p className="text-small text-text-secondary mb-6 max-w-[480px] mx-auto">{t.ctaBody}</p>
                 <Link
                   href={t.freeHref}
-                  className="inline-flex items-center px-10 py-4 text-[1rem] font-medium text-black bg-acid shadow-acid rounded-pill no-underline hover:-translate-y-px transition"
+                  className="inline-flex items-center px-10 py-4 text-body font-medium text-black bg-acid shadow-acid rounded-pill no-underline hover:-translate-y-px transition"
                 >
                   {t.ctaButton}
                 </Link>
-                <p className="mt-4 text-[0.75rem] text-text-tertiary">{t.ctaFoot}</p>
+                <p className="mt-4 text-label text-text-tertiary">{t.ctaFoot}</p>
               </div>
 
               {/* Share */}
               <div className="flex flex-col sm:flex-row items-center justify-between gap-4 p-5 border border-warm-100 rounded-box bg-paper">
-                <p className="text-[0.8rem] text-text-secondary">{t.share}</p>
+                <p className="text-small text-text-secondary">{t.share}</p>
                 <button
                   type="button"
                   onClick={handleCopyLink}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 text-[0.8rem] font-medium text-text-primary border border-warm-200 rounded-box bg-white hover:bg-paper-white transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 text-small font-medium text-text-primary border border-warm-200 rounded-box bg-white hover:bg-paper-white transition-colors cursor-pointer"
                 >
                   {copied ? (
                     t.copied

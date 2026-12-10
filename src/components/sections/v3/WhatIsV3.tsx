@@ -60,36 +60,36 @@ export function WhatIsV3({ locale = "en", muted = false }: Props) {
       className="border-t border-line-light"
       labelledBy="what-is"
     >
-      <Container className="max-w-[1100px]">
+      <Container className="max-w-page">
         <div className="grid md:grid-cols-[1fr_1fr] gap-12 md:gap-16 items-start">
           <div>
             <Eyebrow>{t.eyebrow}</Eyebrow>
             <h2
               id="what-is"
               className="font-semibold text-ink tracking-[-0.03em] leading-[1.2]"
-              style={{ fontSize: "clamp(28px, 3vw, 40px)" }}
+              style={{ fontSize: "var(--text-h2)" }}
             >
               {t.title}
             </h2>
             <p
               className="speakable-summary mt-5 text-ink leading-[1.65]"
-              style={{ fontSize: "clamp(16px, 1.3vw, 18px)" }}
+              style={{ fontSize: "var(--text-body)" }}
             >
               {t.definition}
             </p>
           </div>
 
           <Card className="md:p-7">
-            <div className="font-mono text-[12px] font-medium uppercase tracking-[0.06em] text-muted-light mb-4">
+            <div className="font-mono text-label font-medium uppercase tracking-[0.06em] text-muted-light mb-4">
               {t.factsTitle}
             </div>
             <dl className="flex flex-col divide-y divide-line-light">
               {t.facts.map((f) => (
                 <div key={f.k} className="grid grid-cols-[110px_1fr] gap-3 py-2.5">
-                  <dt className="font-mono text-[11px] text-muted-light uppercase tracking-[0.06em] font-medium pt-0.5">
+                  <dt className="font-mono text-label text-muted-light uppercase tracking-[0.06em] font-medium pt-0.5">
                     {f.k}
                   </dt>
-                  <dd className="text-[14px] text-ink leading-[1.5] font-medium">{f.v}</dd>
+                  <dd className="text-small text-ink leading-[1.5] font-medium">{f.v}</dd>
                 </div>
               ))}
             </dl>

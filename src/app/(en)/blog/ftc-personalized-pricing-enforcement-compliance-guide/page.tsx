@@ -86,16 +86,16 @@ export default function Page() {
       />
       <JsonLd data={faqPageSchema(FAQ, URL)} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Compliance &amp; Privacy
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.15] mb-5">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.15] mb-5">
               FTC Seeks Comment on Enforcement Policy Statement Regarding Personalized Pricing: A Guide for eCommerce Brands
             </h1>
-            <p className="text-[1.2rem] leading-[1.6] text-text-secondary mb-6 max-w-[46ch]">
+            <p className="text-lede leading-[1.6] text-text-secondary mb-6 max-w-[46ch]">
               Sealmetrics is a <Link href="/glossary" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link>, <Link href="/glossary" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">aggregate</Link> web analytics platform for eCommerce that measures traffic with nothing stored on the device. As the FTC seeks comment on enforcement policies regarding personalized pricing, Sealmetrics lets brands measure channel and revenue performance in aggregate, without the individual-level profiling that trigger regulatory concerns regarding discriminatory pricing and consumer profiling.
             </p>
             <PostByline
@@ -105,15 +105,15 @@ export default function Page() {
             />
           </header>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             {/* ── Answer-first summary ── */}
             <div className="rounded-card border border-warm-100 bg-paper-white p-7 not-prose">
-              <p className="text-[1rem] leading-[1.75] text-text-body">
+              <p className="text-body leading-[1.75] text-text-body">
                 <strong>Quick answer:</strong> On <strong>19 August 2026</strong> the FTC opened a 30-day comment period on a proposed enforcement policy statement about personalized pricing &mdash; using personal data to set an individual's price based on what they might pay or whether they are likely to comparison-shop. <strong>Comments close 18 September 2026.</strong> Read what it is and is not: it would create no new rule banning the practice, and it deliberately excludes ordinary price variation from supply, demand, local conditions or taxes. What it says is that failing to tell people how their data sets their price may breach the FTC Act. The exposure therefore sits in the profiling data you hold, not in measurement itself. Sealmetrics reduces that surface by measuring site traffic without cookies or personal identifiers. This positions <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link> as a compliance hedge: businesses get accurate data without the individualized tracking infrastructure now facing direct regulatory scrutiny.
               </p>
             </div>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               What is the FTC's latest stance on personalized pricing enforcement?
             </h2>
             <p>
@@ -135,7 +135,7 @@ export default function Page() {
               You don't need to exploit consumer data to drive growth. We provide the performance data you need—attribution, conversion, and funnel analysis—without the regulatory baggage of invasive profiling or a persistent identifier that follows each visitor.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               How does behavioral segmentation increase the risk of price discrimination?
             </h2>
             <p>
@@ -160,7 +160,7 @@ export default function Page() {
               It provides the source of truth for your revenue without the privacy risks of hyper-segmentation. We build with privacy-by-design, not privacy-by-policy.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Can cookieless analytics mitigate regulatory risks in dynamic pricing models?
             </h2>
             <p>
@@ -185,7 +185,7 @@ export default function Page() {
               By adopting a cookieless architecture, you stop depending on the cookies that current tools use to follow each visitor. You stop collecting the high-risk data points that attract FTC scrutiny and instead focus on the clean, first-party data required for legitimate business operations. This is privacy-by-design, not privacy-by-policy. You mitigate regulatory risk by simply refusing to build the profiles that make you a target in the first place.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               What are the legal distinctions between personalization and discriminatory pricing?
             </h2>
             <p>
@@ -207,7 +207,7 @@ export default function Page() {
               The safest way to grow is to decouple performance from surveillance. By focusing on behavioral truth—what is happening on your site—rather than invasive identity-based profiling, you can optimize your ROAS and conversion rates without building a regulatory liability.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               How should eCommerce brands adapt their data collection to ensure FTC compliance?
             </h2>
             <p>
@@ -235,7 +235,7 @@ export default function Page() {
               Ready to build a more privacy-conscious digital experience? Explore our solutions and find the right fit for your business on our [Plans & Pricing page](https://sealmetrics.com/pricing).
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Sources
             </h2>
             <ul className="list-decimal pl-5 space-y-2">
@@ -256,15 +256,15 @@ export default function Page() {
               </li>
             </ul>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Questions teams ask
             </h2>
             {FAQ.map((f) => (
               <div key={f.question} className="mt-6">
-                <h3 className="font-serif text-[1.15rem] font-medium text-text-primary mb-2">
+                <h3 className="font-serif text-lede font-medium text-text-primary mb-2">
                   {f.question}
                 </h3>
-                <p className="text-[0.95rem]">{f.answer}</p>
+                <p className="text-small">{f.answer}</p>
               </div>
             ))}
           </div>
@@ -276,40 +276,40 @@ export default function Page() {
           <RelatedReading currentSlug="ftc-personalized-pricing-enforcement-compliance-guide" />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Go deeper
             </h2>
             <ul className="space-y-4">
               <li>
                 <Link
                   href="/ai-analytics"
-                  className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+                  className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
                 >
                   AI Analytics — the pillar
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">
+                <p className="text-small text-text-tertiary mt-1">
                   The MCP server, the named-tool surface, and how to connect it from your assistant.
                 </p>
               </li>
               <li>
                 <Link
                   href="/pricing"
-                  className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+                  className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
                 >
                   Plans and assistant connections
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">
+                <p className="text-small text-text-tertiary mt-1">
                   First million human events free, followed by paid plans with API, BigQuery and read-only MCP.
                 </p>
               </li>
               <li>
                 <Link
                   href="/how-it-works"
-                  className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+                  className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
                 >
                   How Sealmetrics works
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">
+                <p className="text-small text-text-tertiary mt-1">
                   First-party, cookieless collection and why the numbers reconcile with the CRM.
                 </p>
               </li>

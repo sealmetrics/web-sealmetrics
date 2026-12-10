@@ -41,21 +41,21 @@ export default function Page() {
       <JsonLd data={webApplicationSchema({ name: "Calculadora de pérdida de datos", description: "Estima cuánto tráfico e ingreso no vería GA4, según el rechazo del consentimiento que vemos en clientes.", url: "/es/data-loss-calculator" })} />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-10">
-        <div className="max-w-[900px] mx-auto px-5 sm:px-8 text-center">
+        <div className="max-w-mid mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Calculadora de pérdida de datos
           </span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             ¿Cuánto ingreso es <em>invisible</em> para tu analítica?
           </h1>
-          <p className="text-ink-soft mt-8 mx-auto max-w-[58ch] leading-[1.55]" style={{ fontSize: "clamp(16px, 1.3vw, 19px)" }}>
+          <p className="text-ink-soft mt-8 mx-auto max-w-[58ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y de quienes las aceptan, el 40% no lo hace en la primera página vista. Introduce tus números para estimar lo que no vería GA4 — y después mide tu propia tienda para saberlo.
           </p>
         </div>
       </section>
 
-      <section className="pb-28 bg-paper-white">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <section className="pb-20 bg-paper-white">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <Calculator locale="es" />
         </div>
       </section>

@@ -44,27 +44,27 @@ export default function Page() {
       <JsonLd data={webApplicationSchema({ name: "Data Loss Calculator", description: "Estimate how much traffic and revenue GA4 would miss, based on the consent rejection we see across our clients.", url: "/data-loss-calculator" })} />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-10">
-        <div className="max-w-[900px] mx-auto px-5 sm:px-8 text-center">
+        <div className="max-w-mid mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Data loss calculator
           </span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             How much revenue is <em>invisible</em> to your analytics?
           </h1>
-          <p className="text-ink-soft mt-8 mx-auto max-w-[58ch] leading-[1.55]" style={{ fontSize: "clamp(16px, 1.3vw, 19px)" }}>
+          <p className="text-ink-soft mt-8 mx-auto max-w-[58ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             In our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies, and of those who do, 40% don&rsquo;t accept on the first pageview. Enter your numbers for an estimate of what GA4 would miss — then measure your own store to know.
           </p>
         </div>
       </section>
 
-      <section className="pb-28 bg-paper-white">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <section className="pb-20 bg-paper-white">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <Calculator />
         </div>
       </section>
 
       <section className="bg-white border-t border-warm-100 py-12">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <QuickAnswer>
             <p>
               Cookie-based analytics like{" "}

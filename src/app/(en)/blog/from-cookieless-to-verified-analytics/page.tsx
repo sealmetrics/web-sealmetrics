@@ -105,7 +105,7 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
 
 export default function FromCookielessToVerifiedAnalyticsPage() {
   const dates = postDates(SLUG);
@@ -126,17 +126,17 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Product
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">{HEADLINE}</h1>
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">{HEADLINE}</h1>
             <PostByline {...dates} readTime="7 min read" authorName="Sealmetrics" authorUrl="/about" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             <Link href="/" className={link}>Sealmetrics, verified analytics for AI agents</Link>, changed its focus
             in December 2026. We are betting that the next reader of your analytics is an agent that decides on it
             every hour, and that an agent is only as good as the data it trusts. So we build for that: measured, not
@@ -144,8 +144,8 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Our bet: the next reader of your analytics is an agent that decides on it, hour after hour.</li>
               <li>An agent that acts on wrong data drifts further with every decision. It needs data it can trust: measured, not modelled.</li>
               <li>Verified means you can compare the figures with your own records. It is not a certification.</li>
@@ -154,7 +154,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <h2 className={h2}>The next reader of your analytics is an agent</h2>
             <p>
               A team no longer has to open a dashboard to find an answer. It can ask an AI assistant which campaign
@@ -220,7 +220,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             <blockquote className="border-l-2 border-warm-200 pl-5 font-serif italic text-text-secondary">
               &ldquo;We will never stop being privacy-first. We always will be. But privacy is no longer our engine.
               It&apos;s our core.&rdquo;
-              <footer className="mt-2 text-[0.9rem] not-italic text-text-tertiary">Rafa Jiménez, founder</footer>
+              <footer className="mt-2 text-small not-italic text-text-tertiary">Rafa Jiménez, founder</footer>
             </blockquote>
             <p>
               We are not leaving privacy behind. We are moving it from the sales pitch to the base of the product.

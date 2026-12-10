@@ -38,14 +38,14 @@ export default function PrivacyPage() {
     <V5Page>
       <Breadcrumbs width={800} items={[{ label: "Privacy Policy" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Privacy Policy", url: "/privacy" }])} />
-      <section className="pt-12 pb-28 bg-white">
-      <div className="max-w-[800px] mx-auto px-5 sm:px-8">
-        <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
+      <section className="pt-12 pb-20 bg-white">
+      <div className="max-w-text mx-auto px-5 sm:px-8">
+        <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
           Legal
         </span>
         <h1 className="headline-hero mb-12">Privacy Policy</h1>
 
-        <div className="prose-sm space-y-8 text-[0.95rem] leading-[1.75] text-text-secondary">
+        <div className="prose-sm space-y-8 text-small leading-[1.75] text-text-secondary">
           <p>
             <strong className="text-text-primary">Last updated:</strong> December
             10, 2026 ·{" "}
@@ -55,7 +55,7 @@ export default function PrivacyPage() {
           </p>
 
           <div>
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               1. Who we are
             </h2>
             <p>
@@ -69,7 +69,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               2. Data we collect on sealmetrics.com
             </h2>
             <p className="mb-3">
@@ -165,7 +165,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               3. Data we collect on Client websites
             </h2>
             <p className="mb-3">
@@ -250,7 +250,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               4. Legal basis for processing
             </h2>
             <p>
@@ -273,7 +273,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               5. Data storage and residency
             </h2>
             <p>
@@ -294,7 +294,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               6. Data retention
             </h2>
             <p>
@@ -315,7 +315,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               7. Your rights
             </h2>
             <p>
@@ -330,7 +330,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               8. Third-party sharing
             </h2>
             <p>
@@ -342,7 +342,7 @@ export default function PrivacyPage() {
           </div>
 
           <div id="brand-report">
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               9. AI brand monitoring report
             </h2>
             <p className="mb-3">
@@ -477,7 +477,7 @@ export default function PrivacyPage() {
           </div>
 
           <div id="sector-studies">
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               10. Downloadable sector studies
             </h2>
             <p className="mb-3">
@@ -535,7 +535,7 @@ export default function PrivacyPage() {
           </div>
 
           <div id="google-user-data">
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               11. Looker Studio connector and Google user data
             </h2>
             <p className="mb-3">
@@ -615,7 +615,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
               12. Contact
             </h2>
             <p>
@@ -636,7 +636,7 @@ export default function PrivacyPage() {
             </p>
           </div>
 
-          <div className="mt-12 pt-8 border-t border-warm-100 flex flex-wrap gap-6 text-[0.85rem]">
+          <div className="mt-12 pt-8 border-t border-warm-100 flex flex-wrap gap-6 text-small">
             <Link href="/terms" className="text-text-secondary no-underline hover:text-text-primary transition-colors">Terms of Service</Link>
             <Link href="/security" className="text-text-secondary no-underline hover:text-text-primary transition-colors">Security Architecture</Link>
           </div>

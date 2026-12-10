@@ -118,9 +118,9 @@ const FAQ = [
 ];
 
 const link = "text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors";
-const h2 = "text-[1.5rem] font-semibold tracking-[-0.03em] text-ink mt-14 mb-4";
-const h3 = "text-[1.2rem] font-semibold tracking-[-0.03em] text-ink mt-10 mb-3";
-const label = "font-mono text-[11px] uppercase tracking-[0.06em] text-muted-light";
+const h2 = "text-h3 font-semibold tracking-[-0.03em] text-ink mt-14 mb-4";
+const h3 = "text-lede font-semibold tracking-[-0.03em] text-ink mt-10 mb-3";
+const label = "font-mono text-label uppercase tracking-[0.06em] text-muted-light";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-muted-light";
 
@@ -202,15 +202,15 @@ export default function Page() {
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: ["[data-speakable]", "h1"] })} />
 
       <article className="pt-12 pb-16 bg-paper">
-        <div className="max-w-[760px] mx-auto px-5 sm:px-8">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <header className="mb-10">
-            <span className="inline-block font-mono text-[12px] font-medium tracking-[0.06em] uppercase text-acid-ink mb-4">
+            <span className="inline-block font-mono text-label font-medium tracking-[0.06em] uppercase text-acid-ink mb-4">
               Comparison
             </span>
             <h1 className="text-[length:var(--text-h1)] font-semibold tracking-[-0.055em] text-ink leading-[0.98] mb-6">
               {HEADLINE}
             </h1>
-            <p className="text-[1.15rem] leading-[1.7] text-muted-light">
+            <p className="text-lede leading-[1.7] text-muted-light">
               For teams that run Piwik PRO, or have it on a shortlist, and want to know
               what else fits and what each option gives up. By{" "}
               <Link href="/authors/rafa-jimenez" className={link}>Rafa Jiménez</Link>, founder of
@@ -229,7 +229,7 @@ export default function Page() {
             </p>
           </QuickAnswer>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-ink">
+          <div className="space-y-6 text-body leading-[1.8] text-ink">
             <p>
               Sealmetrics publishes this page and is one of the alternatives, so read our
               entry with that in mind. It is written to be useful even if you choose
@@ -275,8 +275,8 @@ export default function Page() {
           </div>
         </div>
 
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-          <h2 className={`${h2} max-w-[760px] mx-auto`}>Comparison table</h2>
+        <div className="max-w-page mx-auto px-5 sm:px-8">
+          <h2 className={`${h2} max-w-text mx-auto`}>Comparison table</h2>
           <AlternativesTable
             locale="en"
             caption="Piwik PRO and seven alternatives compared."
@@ -285,8 +285,8 @@ export default function Page() {
           />
         </div>
 
-        <div className="max-w-[760px] mx-auto px-5 sm:px-8">
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-ink">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
+          <div className="space-y-6 text-body leading-[1.8] text-ink">
             <h2 className={h2}>The alternatives</h2>
             <p>
               Grouped by the reason a team leaves Piwik PRO, not ranked. Each entry says
@@ -492,12 +492,12 @@ export default function Page() {
         </div>
       </article>
 
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[760px] mx-auto px-5 sm:px-8">
-          <h2 className="text-[1.75rem] font-semibold tracking-[-0.03em] text-ink leading-[1.25] mb-4">
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
+          <h2 className="text-title font-semibold tracking-[-0.03em] text-ink leading-[1.25] mb-4">
             Compare it with Piwik PRO on your own traffic
           </h2>
-          <p className="text-[1.05rem] leading-[1.8] text-ink">
+          <p className="text-body leading-[1.8] text-ink">
             Run Sealmetrics next to Piwik PRO for 30 days and check both against your
             orders. The first million events are on us, no card. Plans and limits are on{" "}
             <Link href="/pricing" className={link}>pricing</Link>.

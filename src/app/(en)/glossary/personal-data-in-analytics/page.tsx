@@ -71,20 +71,20 @@ export default function PersonalDataInAnalyticsPage() {
         ])}
       />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Definition
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               Personal Data in Analytics
             </h1>
           </header>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-              <p className="text-[1rem] text-text-primary font-medium">
+              <p className="text-body text-text-primary font-medium">
                 Information in an analytics dataset that relates to an identified
                 or identifiable natural person, as defined by GDPR Article 4(1).
                 GDPR applies only to personal data — so analytics that genuinely
@@ -93,7 +93,7 @@ export default function PersonalDataInAnalyticsPage() {
               </p>
             </div>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Why this question decides everything else
             </h2>
             <p>
@@ -112,7 +112,7 @@ export default function PersonalDataInAnalyticsPage() {
               move.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What counts as personal data in an analytics dataset
             </h2>
             <p>
@@ -138,7 +138,7 @@ export default function PersonalDataInAnalyticsPage() {
               without an ID.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               The bar for calling data anonymous
             </h2>
             <p>
@@ -163,7 +163,7 @@ export default function PersonalDataInAnalyticsPage() {
               personal data regardless of what the column is called.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               The trap: ePrivacy does not care
             </h2>
             <p>
@@ -198,7 +198,7 @@ export default function PersonalDataInAnalyticsPage() {
               lawfully measure without consent.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What this looks like in practice
             </h2>
             <p>
@@ -255,7 +255,7 @@ export default function PersonalDataInAnalyticsPage() {
               no personal data and no device storage.
             </QuickAnswer>
 
-            <p className="text-[0.95rem] text-text-tertiary pt-4">
+            <p className="text-small text-text-tertiary pt-4">
               This is an explanation of how the regulation applies to analytics
               technology, not legal advice. Your DPO or counsel owns the
               conclusion for your deployment.

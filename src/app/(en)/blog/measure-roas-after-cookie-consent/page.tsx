@@ -57,8 +57,8 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200";
 const td = "py-2 pr-4 border-b border-warm-100 tabular-nums";
 
 export default function MeasureRoasAfterConsentPage() {
@@ -89,19 +89,19 @@ export default function MeasureRoasAfterConsentPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Attribution
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="10 min read" authorName="Rafa Jiménez" authorUrl="/authors/rafa-jimenez" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             To measure ROAS after cookie consent, calculate it twice: once with the
             revenue each ad platform reports, and once with revenue measured
             by a cookieless tool and reconciled with your real orders, both divided by the
@@ -110,8 +110,8 @@ export default function MeasureRoasAfterConsentPage() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Consent distorts ROAS in two opposite directions: consent-gated analytics undercounts paid revenue, while ad platforms fill the gap with modelled and view-through conversions credited to their own ads.</li>
               <li>The undercount is uneven. On Incapto&apos;s Shopify store, GA4 put paid campaigns at 50% of traffic; in Sealmetrics they were 62%.</li>
               <li>A defensible ROAS needs three things in the same period, timezone and currency: tagged clicks, revenue reconciled with real orders, and spend per campaign from each platform.</li>
@@ -120,7 +120,7 @@ export default function MeasureRoasAfterConsentPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Ask a European eCommerce team for the ROAS of its best campaign and you
               will often get three answers. Google Ads has one, Meta has another, and
@@ -187,7 +187,7 @@ export default function MeasureRoasAfterConsentPage() {
             <HowToSteps steps={STEPS} />
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <h2 className={h2}>A worked example</h2>
             <p>
               The figures below are illustrative, not from a client. They show the
@@ -195,7 +195,7 @@ export default function MeasureRoasAfterConsentPage() {
               monthly spend.
             </p>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[560px]">
+              <table className="w-full text-small border-collapse min-w-[560px]">
                 <thead>
                   <tr>
                     <th className={th}>Campaign</th>

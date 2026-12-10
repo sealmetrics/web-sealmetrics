@@ -522,14 +522,14 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
         </div>
         <h2
           className="font-semibold text-ink leading-[1.2] tracking-[-0.02em] max-w-[28ch] mx-auto"
-          style={{ fontSize: "clamp(22px, 2.4vw, 28px)" }}
+          style={{ fontSize: "var(--text-title)" }}
         >
           {t.result.title}
         </h2>
-        <p className="text-ink text-[16px] leading-[1.6] max-w-[52ch] mx-auto mt-5">
+        <p className="text-ink text-body leading-[1.6] max-w-[52ch] mx-auto mt-5">
           {t.result[scoreTier]}
         </p>
-        <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.1em] font-semibold mt-8">
+        <p className="font-mono text-label text-ink-soft uppercase tracking-[0.1em] font-semibold mt-8">
           {t.result.note}
         </p>
       </div>
@@ -540,7 +540,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
     <div className="bg-white border border-warm-100 rounded-[16px] p-7 md:p-10">
       {/* Progress */}
       <div className="flex items-center gap-3 mb-8">
-        <div className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-soft font-semibold tabular-nums">
+        <div className="font-mono text-label uppercase tracking-[0.1em] text-ink-soft font-semibold tabular-nums">
           {Math.round(progressPct)}%
         </div>
         <div className="flex-1 h-[3px] bg-warm-100 rounded-full overflow-hidden">
@@ -549,7 +549,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
             style={{ width: `${progressPct}%` }}
           />
         </div>
-        <div className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-soft font-semibold tabular-nums">
+        <div className="font-mono text-label uppercase tracking-[0.1em] text-ink-soft font-semibold tabular-nums">
           {step}/{TOTAL_QUESTIONS}
         </div>
       </div>
@@ -557,17 +557,17 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
       {/* Question */}
       {currentQuestion && (
         <div>
-          <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft font-semibold mb-2.5">
+          <div className="font-mono text-label uppercase tracking-[0.12em] text-ink-soft font-semibold mb-2.5">
             {t.qOf(currentQuestion.id, TOTAL_QUESTIONS)}
             {currentQuestion.numLabel ? ` — ${currentQuestion.numLabel}` : ""}
           </div>
           <h2
             className="font-semibold text-ink leading-[1.3] tracking-[-0.015em] mb-2"
-            style={{ fontSize: "clamp(19px, 1.8vw, 23px)" }}
+            style={{ fontSize: "var(--text-h3)" }}
           >
             {currentQuestion.text}
           </h2>
-          <p className="text-[14px] text-ink-soft leading-[1.55] mb-6">
+          <p className="text-small text-ink-soft leading-[1.55] mb-6">
             {currentQuestion.helper}
           </p>
           <div className="flex flex-col gap-2.5">
@@ -578,7 +578,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
                   type="button"
                   key={opt.value}
                   onClick={() => selectOption(currentQuestion.id, opt)}
-                  className={`text-left rounded-[10px] px-5 py-4 text-[15px] leading-[1.4] border transition-colors ${
+                  className={`text-left rounded-[10px] px-5 py-4 text-small leading-[1.4] border transition-colors ${
                     selected
                       ? "bg-ink text-white border-ink"
                       : "bg-paper border-warm-100 text-ink hover:border-warm-200 hover:bg-white"
@@ -595,16 +595,16 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
       {/* Contact step */}
       {isContactStep && (
         <div>
-          <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft font-semibold mb-2.5">
+          <div className="font-mono text-label uppercase tracking-[0.12em] text-ink-soft font-semibold mb-2.5">
             {t.qOf(TOTAL_QUESTIONS, TOTAL_QUESTIONS)}
           </div>
           <h3
             className="font-semibold text-ink leading-[1.3] tracking-[-0.015em] mb-2"
-            style={{ fontSize: "clamp(19px, 1.8vw, 23px)" }}
+            style={{ fontSize: "var(--text-h3)" }}
           >
             {t.contact.text}
           </h3>
-          <p className="text-[14px] text-ink-soft leading-[1.55] mb-6">
+          <p className="text-small text-ink-soft leading-[1.55] mb-6">
             {t.contact.helper}
           </p>
           <div className="flex flex-col gap-3">
@@ -615,7 +615,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
                 setContact({ ...contact, company: e.target.value })
               }
               placeholder={t.contact.company}
-              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
+              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-small text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
               autoComplete="organization"
               required
             />
@@ -626,7 +626,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
                 setContact({ ...contact, website: e.target.value })
               }
               placeholder={t.contact.website}
-              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
+              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-small text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
               autoComplete="url"
               required
             />
@@ -637,7 +637,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
                 setContact({ ...contact, email: e.target.value })
               }
               placeholder={t.contact.email}
-              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
+              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-small text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
               autoComplete="email"
               required
             />
@@ -646,7 +646,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
               value={contact.name}
               onChange={(e) => setContact({ ...contact, name: e.target.value })}
               placeholder={t.contact.name}
-              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-[15px] text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
+              className="w-full px-4 py-3.5 rounded-[10px] border border-warm-100 bg-paper text-small text-ink placeholder:text-ink-soft focus:outline-none focus:border-ink focus:bg-white"
               autoComplete="name"
               required
             />
@@ -673,7 +673,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
               locale={locale}
             />
           </div>
-          {deliveryError && <p role="alert" className="mt-3 text-[13px] text-negative-light">{deliveryError}</p>}
+          {deliveryError && <p role="alert" className="mt-3 text-small text-negative-light">{deliveryError}</p>}
         </div>
       )}
 
@@ -682,7 +682,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
         <button
           type="button"
           onClick={handleBack}
-          className={`text-[14px] font-medium text-ink-soft hover:text-ink transition-colors ${
+          className={`text-small font-medium text-ink-soft hover:text-ink transition-colors ${
             step === 1 ? "invisible" : ""
           }`}
         >
@@ -692,7 +692,7 @@ export function AuditForm({ locale = "en" }: { locale?: Locale }) {
           type="button"
           onClick={handleNext}
           disabled={!canAdvance || submitting}
-          className="inline-flex items-center gap-2 px-6 py-3 bg-acid text-black rounded-pill shadow-acid text-[14px] font-semibold no-underline hover:-translate-y-px transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-acid"
+          className="inline-flex items-center gap-2 px-6 py-3 bg-acid text-black rounded-pill shadow-acid text-small font-semibold no-underline hover:-translate-y-px transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-acid"
         >
           {isContactStep ? t.submit : t.next}
         </button>

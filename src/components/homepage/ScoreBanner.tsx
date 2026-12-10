@@ -23,7 +23,7 @@ function MiniBar({ label, value }: { label: string; value: number }) {
 
   return (
     <div className="flex-1 min-w-[100px]">
-      <div className="flex justify-between text-[0.7rem] mb-1">
+      <div className="flex justify-between text-label mb-1">
         <span className="text-dark-text-secondary">{label}</span>
         <span className="font-mono text-dark-text-tertiary">{value}</span>
       </div>
@@ -56,18 +56,18 @@ export function ScoreBanner({ answers }: ScoreBannerProps) {
 
   return (
     <section className="pt-28 pb-12 bg-warm-900 section-dark">
-      <div className="max-w-[960px] mx-auto px-5 sm:px-8">
+      <div className="max-w-mid mx-auto px-5 sm:px-8">
         <div className="flex flex-col md:flex-row md:items-center gap-8 md:gap-12">
           {/* Score */}
           <div className="flex items-end gap-3 flex-shrink-0">
-            <span className="font-mono text-[3.5rem] leading-none text-dark-text">
+            <span className="font-mono text-h1 leading-none text-dark-text">
               {score}
             </span>
             <div className="mb-1.5">
-              <span className="text-[0.75rem] text-dark-text-tertiary block">
+              <span className="text-label text-dark-text-tertiary block">
                 / 100
               </span>
-              <span className={`text-[0.85rem] font-medium ${levelColor}`}>
+              <span className={`text-small font-medium ${levelColor}`}>
                 {levelLabel}
               </span>
             </div>
@@ -82,7 +82,7 @@ export function ScoreBanner({ answers }: ScoreBannerProps) {
           </div>
 
           {/* Loss headline */}
-          <p className="text-[0.95rem] text-dark-text-secondary flex-shrink-0 md:max-w-[200px] md:text-right">
+          <p className="text-small text-dark-text-secondary flex-shrink-0 md:max-w-[200px] md:text-right">
             ~{lossPct}% of your traffic is unmeasured
           </p>
         </div>

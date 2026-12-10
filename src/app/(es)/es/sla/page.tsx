@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 
 function H({ children }: { children: React.ReactNode }) {
   return (
-    <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3 mt-10">
+    <h2 className="font-serif text-lede font-medium text-text-primary mb-3 mt-10">
       {children}
     </h2>
   );
@@ -43,7 +43,7 @@ function H({ children }: { children: React.ReactNode }) {
 function Tbl({ rows }: { rows: string[][] }) {
   return (
     <div className="overflow-x-auto my-4">
-      <table className="w-full text-[0.88rem] border border-warm-100">
+      <table className="w-full text-small border border-warm-100">
         <tbody>
           {rows.map((r, i) => (
             <tr
@@ -72,13 +72,13 @@ export default function SlaPageEs() {
     <V5Page>
       <Breadcrumbs width={800} items={[{ label: "SLA" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "SLA", url: "/es/sla" }])} />
-      <section className="pt-12 pb-28 bg-white">
-        <div className="max-w-[800px] mx-auto px-5 sm:px-8">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
+      <section className="pt-12 pb-20 bg-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
             Legal
           </span>
           <h1 className="headline-hero mb-4">Acuerdo de Nivel de Servicio</h1>
-          <p className="text-[0.9rem] text-text-tertiary mb-10">
+          <p className="text-small text-text-tertiary mb-10">
             Versión 1.1 · Última actualización: 24 de agosto de 2026 ·{" "}
             <a href="/sla/" className="underline">
               English version
@@ -86,7 +86,7 @@ export default function SlaPageEs() {
             (la versión española es la auténtica)
           </p>
 
-          <div className="space-y-4 text-[0.95rem] leading-[1.75] text-text-secondary">
+          <div className="space-y-4 text-small leading-[1.75] text-text-secondary">
             <p>
               Este Acuerdo de Nivel de Servicio aplica a los planes{" "}
               <strong className="text-text-primary">Scale y Enterprise</strong>{" "}
@@ -206,7 +206,7 @@ export default function SlaPageEs() {
                 ["< 95,0 %", "20 %"],
               ]}
             />
-            <p className="text-[0.85rem] text-text-tertiary">
+            <p className="text-small text-text-tertiary">
               * En planes anuales, la doceava parte de la cuota anual. Si ambos
               planos incumplen en el mismo mes, se aplica el crédito mayor (no
               se acumulan).
@@ -298,7 +298,7 @@ export default function SlaPageEs() {
               Cliente.
             </p>
 
-            <p className="pt-6 border-t border-warm-100 text-[0.85rem] text-text-tertiary">
+            <p className="pt-6 border-t border-warm-100 text-small text-text-tertiary">
               Este SLA forma parte de los{" "}
               <a href="/es/terms/" className="underline">
                 Términos del Servicio

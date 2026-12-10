@@ -83,13 +83,13 @@ export default function Page() {
       />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Cookieless Analytics for SaaS", url: "/blog/cookieless-analytics-for-saas" }])} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               SaaS
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               PLG Analytics Without Cookies: Trial-to-Paid Measurement in 2026
             </h1>
             <PostByline
@@ -101,8 +101,8 @@ export default function Page() {
           </header>
 
           <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>SaaS marketing-site attribution breaks in Europe because the standard market analytics tool doesn&apos;t see visitors who reject consent: in our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies.</li>
               <li>Cookieless analytics counts visits and trial signups at channel level without cookies or user identifiers.</li>
               <li>It does not replace your product analytics tool for in-product analytics — the two layers complement each other.</li>
@@ -111,7 +111,7 @@ export default function Page() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               If you run growth at a European SaaS company, you have one version of this conversation every quarter. Finance asks what the CAC is. You quote a number from your standard analytics tool. They ask how confident you are. You shrug. You know that, in our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies, that your Google Ads spend converts to signups the attribution model can&apos;t see, and that the number you just quoted is optimistic by some unknown factor.
             </p>
@@ -119,7 +119,7 @@ export default function Page() {
               Product-led growth depends on a measurement stack that works. When the marketing-site layer is broken, every downstream CAC calculation, every paid-channel ROI decision is made on partial data. <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics</Link> fixes the top of the funnel — not by tracking harder, but by counting events in aggregate and attributing each signup last-click at channel level. For the cross-vertical category overview, see the <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics pillar</Link>; this post is the SaaS-specific reading.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Why the SaaS measurement stack breaks at the top
             </h2>
             <p>
@@ -134,7 +134,7 @@ export default function Page() {
               The top layer is the one that breaks. After consent rejection and ad blockers, the standard market analytics tool doesn&apos;t see part of your traffic, and how much depends on the site; on Incapto&apos;s Shopify store, measured over 48 days, it did not record 29% of visits. Even the signups it sees are attributed poorly, because the cookie that would have preserved the source was rejected or expired. The in-product analytics tool works fine — the user has authenticated, cookies are not the problem, and user-level tracking is compliant on explicit consent inside the product. But the marketing-to-signup layer is unreliable.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What cookieless analytics replaces (and doesn&apos;t)
             </h2>
             <p>
@@ -164,7 +164,7 @@ export default function Page() {
               <li>Session replay</li>
             </ul>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               The PQL measurement pattern
             </h2>
             <p>
@@ -179,7 +179,7 @@ export default function Page() {
               The join happens at the warehouse, not in the marketing tracker. Because cookieless analytics exports signup attribution to BigQuery or Snowflake at full resolution (no sampling), you get clean channel metadata on every signup. You then join on your own user/email column to add the activation side. A PQL definition like &ldquo;signed up from paid search + activated within 7 days&rdquo; becomes a single SQL query.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Implementation for a European PLG SaaS
             </h2>
             <p>
@@ -196,13 +196,13 @@ export default function Page() {
               Whether the marketing-site analytics itself needs consent depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>. Advertising pixels keep their banner. No migration for in-product analytics. No change to the product team&apos;s workflow. If you want to check which plan includes warehouse export before you start, the <Link href="/pricing/" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">pricing page</Link> lists what&apos;s included at each tier.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Questions SaaS teams ask
             </h2>
             {faqs.map((f) => (
               <div key={f.question} className="mt-6">
-                <h3 className="font-serif text-[1.15rem] font-medium text-text-primary mb-2">{f.question}</h3>
-                <p className="text-[0.95rem]">{f.answer}</p>
+                <h3 className="font-serif text-lede font-medium text-text-primary mb-2">{f.question}</h3>
+                <p className="text-small">{f.answer}</p>
               </div>
             ))}
           </div>
@@ -214,21 +214,21 @@ export default function Page() {
           <RelatedReading currentSlug="cookieless-analytics-for-saas" />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Go deeper
             </h2>
             <ul className="space-y-4">
               <li>
-                <Link href="/for/saas" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics for SaaS</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">The vertical page with pains, outcomes and integration specifics.</p>
+                <Link href="/for/saas" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics for SaaS</Link>
+                <p className="text-small text-text-tertiary mt-1">The vertical page with pains, outcomes and integration specifics.</p>
               </li>
               <li>
-                <Link href="/glossary/cookieless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless Analytics — definition</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">The technical definition and how it works under GDPR.</p>
+                <Link href="/glossary/cookieless-analytics" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless Analytics — definition</Link>
+                <p className="text-small text-text-tertiary mt-1">The technical definition and how it works under GDPR.</p>
               </li>
               <li>
-                <Link href="/integrations" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">BigQuery and warehouse integrations</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">How to export at full resolution for PQL joins.</p>
+                <Link href="/integrations" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">BigQuery and warehouse integrations</Link>
+                <p className="text-small text-text-tertiary mt-1">How to export at full resolution for PQL joins.</p>
               </li>
             </ul>
           </section>

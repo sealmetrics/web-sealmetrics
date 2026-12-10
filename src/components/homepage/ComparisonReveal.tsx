@@ -22,8 +22,8 @@ export function ComparisonReveal({ answers }: ComparisonRevealProps) {
 
   return (
     <section className="py-16 bg-paper-white border-t border-warm-100">
-      <div className="max-w-[720px] mx-auto px-5 sm:px-8">
-        <p className="text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-3">
+      <div className="max-w-text mx-auto px-5 sm:px-8">
+        <p className="text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-3">
           Your comparison
         </p>
         <h2 className="headline-sub mb-8">
@@ -34,13 +34,13 @@ export function ComparisonReveal({ answers }: ComparisonRevealProps) {
         <div className="border border-warm-100 rounded-[4px] overflow-hidden">
           {/* Header row */}
           <div className="grid grid-cols-3 bg-paper border-b border-warm-100">
-            <div className="p-4 text-[0.75rem] font-medium text-text-tertiary uppercase tracking-[0.06em]">
+            <div className="p-4 text-label font-medium text-text-tertiary uppercase tracking-[0.06em]">
               Metric
             </div>
-            <div className="p-4 text-[0.75rem] font-medium text-text-tertiary uppercase tracking-[0.06em]">
+            <div className="p-4 text-label font-medium text-text-tertiary uppercase tracking-[0.06em]">
               Today
             </div>
-            <div className="p-4 text-[0.75rem] font-medium text-text-tertiary uppercase tracking-[0.06em]">
+            <div className="p-4 text-label font-medium text-text-tertiary uppercase tracking-[0.06em]">
               Sealmetrics
             </div>
           </div>
@@ -51,14 +51,14 @@ export function ComparisonReveal({ answers }: ComparisonRevealProps) {
               key={row.metric}
               className={`grid grid-cols-3 ${i < rows.length - 1 ? "border-b border-warm-100" : ""}`}
             >
-              <div className="p-4 text-[0.85rem] text-text-body">
+              <div className="p-4 text-small text-text-body">
                 {row.metric}
               </div>
-              <div className="p-4 text-[0.85rem] text-text-secondary font-mono text-[0.8rem]">
+              <div className="p-4 text-small text-text-secondary font-mono text-small">
                 {row.current}
               </div>
               <div
-                className={`p-4 text-[0.85rem] font-mono text-[0.8rem] ${row.highlight ? "text-green-muted font-medium" : "text-text-body"}`}
+                className={`p-4 text-small font-mono text-small ${row.highlight ? "text-green-muted font-medium" : "text-text-body"}`}
               >
                 {row.sealmetrics}
               </div>
@@ -68,7 +68,7 @@ export function ComparisonReveal({ answers }: ComparisonRevealProps) {
 
         {/* Impact summary */}
         <div className="mt-8 p-6 bg-white border border-warm-100 rounded-[4px]">
-          <p className="text-[0.9rem] text-text-body leading-relaxed">
+          <p className="text-small text-text-body leading-relaxed">
             <span className="font-medium text-text-primary">
               The bottom line:
             </span>{" "}
@@ -83,7 +83,7 @@ export function ComparisonReveal({ answers }: ComparisonRevealProps) {
         </div>
 
         {/* Social proof */}
-        <p className="text-[0.8rem] text-text-secondary text-center mt-6">
+        <p className="text-small text-text-secondary text-center mt-6">
           Measured case: over 48 days at Incapto, GA4 missed 29% of visits.
           Your figure will be different: measure it.
         </p>

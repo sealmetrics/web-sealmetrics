@@ -28,12 +28,12 @@ export function QuickAnswer({
       role="note"
       aria-label={label}
     >
-      <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-acid-ink font-semibold mb-3.5">
+      <p className="font-mono text-label uppercase tracking-[0.14em] text-acid-ink font-semibold mb-3.5">
         {label}
       </p>
       <div
         data-speakable
-        className="faq-answer text-[16px] leading-[1.65] text-ink space-y-3 max-w-[68ch]"
+        className="faq-answer text-body leading-[1.65] text-ink space-y-3 max-w-[68ch]"
       >
         {children}
       </div>

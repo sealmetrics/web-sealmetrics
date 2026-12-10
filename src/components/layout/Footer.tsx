@@ -92,15 +92,15 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
 
   return (
     <footer className="bg-night border-t border-line-dark pt-16 pb-10" data-shell="v5">
-      <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="mb-12 pb-10 border-b border-line-dark flex flex-col md:flex-row md:items-center md:justify-between gap-5">
           <div>
-            <p className="text-[1.05rem] font-semibold text-white tracking-[-0.02em]">
+            <p className="text-body font-semibold text-white tracking-[-0.02em]">
               {locale === "es"
                 ? "¿Listo para ver el tráfico que el consentimiento te esconde?"
                 : "Ready to see the traffic consent hides from you?"}
             </p>
-            <p className="text-[0.85rem] text-muted-dark mt-1">
+            <p className="text-small text-muted-dark mt-1">
               {locale === "es"
                 ? "30 minutos con el founder, sobre tu propia web · sin compromiso"
                 : "30 minutes with the founder, on your own site · no commitment"}
@@ -109,13 +109,13 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 md:gap-5 self-start md:self-auto">
             <Link
               href={demoHref}
-              className="inline-flex items-center justify-center gap-2 h-[46px] px-5 rounded-pill text-[0.95rem] font-medium text-black bg-acid shadow-acid no-underline hover:-translate-y-px transition-transform"
+              className="inline-flex items-center justify-center gap-2 h-[46px] px-5 rounded-pill text-small font-medium text-black bg-acid shadow-acid no-underline hover:-translate-y-px transition-transform"
             >
               {locale === "es" ? "Reserva una demo" : "Book a demo"} <span aria-hidden>→</span>
             </Link>
             <Link
               href={demoAccessHref}
-              className="text-[0.85rem] text-muted-dark no-underline border-b border-line-dark-2 pb-0.5 hover:text-white transition-colors"
+              className="text-small text-muted-dark no-underline border-b border-line-dark-2 pb-0.5 hover:text-white transition-colors"
             >
               {locale === "es"
                 ? "o explora la cuenta demo por tu cuenta"
@@ -134,13 +134,13 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
                 className="h-7 w-auto"
               />
             </Link>
-            <p className="text-[0.85rem] leading-relaxed text-muted-dark max-w-[280px]">
+            <p className="text-small leading-relaxed text-muted-dark max-w-[280px]">
               {t.tagline}
             </p>
           </div>
           {footerColumns.map((col) => (
             <div key={col.title}>
-              <h3 className="font-mono text-[0.75rem] font-medium uppercase tracking-[0.06em] text-white mb-4">
+              <h3 className="font-mono text-label font-medium uppercase tracking-[0.06em] text-white mb-4">
                 {col.title}
               </h3>
               <nav aria-label={col.title} className="flex flex-col">
@@ -148,7 +148,7 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className="text-[0.875rem] text-muted-dark no-underline py-1 hover:text-white transition-colors"
+                    className="text-small text-muted-dark no-underline py-1 hover:text-white transition-colors"
                   >
                     {link.label}
                   </Link>
@@ -157,7 +157,7 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
             </div>
           ))}
         </div>
-        <div className="pt-8 border-t border-line-dark flex flex-col md:flex-row justify-between text-[0.8rem] text-muted-dark gap-2">
+        <div className="pt-8 border-t border-line-dark flex flex-col md:flex-row justify-between text-small text-muted-dark gap-2">
           <span>&copy; {new Date().getFullYear()} {t.copyright}</span>
           <span>{t.hosted}</span>
         </div>

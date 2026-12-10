@@ -21,35 +21,35 @@ export function NotFoundContent() {
   }, []);
 
   return (
-    <section className="pt-40 pb-28 bg-paper-white min-h-[70vh] flex items-center">
-      <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
+    <section className="pt-40 pb-20 bg-paper-white min-h-[70vh] flex items-center">
+      <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
         <p
           className="font-mono font-medium text-dim-light leading-none mb-8 tabular-nums"
-          style={{ fontSize: "clamp(6rem, 15vw, 10rem)" }}
+          style={{ fontSize: "var(--text-close)" }}
         >
           404
         </p>
-        <h1 className="h-display mx-auto" style={{ fontSize: "clamp(36px, 5vw, 60px)", maxWidth: "20ch" }}>
+        <h1 className="h-display mx-auto" style={{ fontSize: "var(--text-h1)", maxWidth: "20ch" }}>
           Page <em>not found.</em>
         </h1>
-        <p className="mt-8 text-muted-light max-w-[50ch] mx-auto leading-[1.55]" style={{ fontSize: "clamp(15px, 1.3vw, 18px)" }}>
+        <p className="mt-8 text-muted-light max-w-[50ch] mx-auto leading-[1.55]" style={{ fontSize: "var(--text-body)" }}>
           The page you are looking for does not exist or has been moved. Here are some helpful links instead.
         </p>
         <div data-md="skip" className="mt-9 flex flex-wrap justify-center gap-3">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 h-[46px] px-5 rounded-pill bg-acid text-black text-[15px] font-medium no-underline shadow-acid hover:-translate-y-px transition-transform"
+            className="inline-flex items-center gap-2 h-[46px] px-5 rounded-pill bg-acid text-black text-small font-medium no-underline shadow-acid hover:-translate-y-px transition-transform"
           >
             Go to homepage →
           </Link>
           <a
             href="https://my.sealmetrics.com/register"
-            className="inline-flex items-center gap-2 px-7 py-4 border border-line-light-2 text-ink rounded-box text-[15px] font-semibold no-underline hover:bg-paper-white transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-4 border border-line-light-2 text-ink rounded-box text-small font-semibold no-underline hover:bg-paper-white transition-colors"
           >
             Start free
           </a>
         </div>
-        <div className="mt-10 flex flex-wrap justify-center gap-x-5 gap-y-2 text-[13.5px]">
+        <div className="mt-10 flex flex-wrap justify-center gap-x-5 gap-y-2 text-small">
           {[
             { href: "/product", label: "Product" },
             { href: "/pricing", label: "Pricing" },

@@ -72,30 +72,30 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-16">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
+        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Glossary</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Analytics terms, <em>in plain language.</em>
           </h1>
-          <p className="text-ink-soft mt-8 mx-auto max-w-[60ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
+          <p className="text-ink-soft mt-8 mx-auto max-w-[60ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             Definitions written for marketing and data leaders. Short. Opinionated. Honest about what matters and what doesn't.
           </p>
         </div>
       </section>
 
       <section className="py-10 bg-paper-white border-t border-warm-100 sticky top-0 z-10">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <nav aria-label="Jump to letter" className="flex flex-wrap gap-1.5">
             {letters.map((letter) => (
               <a
                 key={letter}
                 href={`#${letter}`}
-                className="inline-flex items-center justify-center min-w-[32px] h-8 px-2 font-mono text-[12px] font-bold text-ink-soft no-underline border border-warm-100 rounded-box hover:border-warm-200 hover:text-ink transition-colors"
+                className="inline-flex items-center justify-center min-w-[32px] h-8 px-2 font-mono text-label font-bold text-ink-soft no-underline border border-warm-100 rounded-box hover:border-warm-200 hover:text-ink transition-colors"
               >
                 {letter}
               </a>
             ))}
-            <span className="inline-flex items-center h-8 px-3 font-mono text-[11px] uppercase tracking-[0.1em] text-ink-soft">
+            <span className="inline-flex items-center h-8 px-3 font-mono text-label uppercase tracking-[0.1em] text-ink-soft">
               {sorted.length} terms
             </span>
           </nav>
@@ -103,10 +103,10 @@ export default function Page() {
       </section>
 
       <section className="py-16 bg-paper-white">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           {letters.map((letter) => (
             <div key={letter} id={letter} className="mb-14 last:mb-0 scroll-mt-24">
-              <h2 className="font-serif text-[2rem] font-medium text-ink mb-6 pb-3 border-b border-warm-100">
+              <h2 className="font-serif text-title font-medium text-ink mb-6 pb-3 border-b border-warm-100">
                 {letter}
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -114,14 +114,14 @@ export default function Page() {
                   const body = (
                     <>
                       <div className="flex items-baseline justify-between gap-3 mb-2">
-                        <h3 className="text-[16px] font-semibold tracking-[-0.015em] text-ink group-hover:text-brand transition-colors">
+                        <h3 className="text-body font-semibold tracking-[-0.015em] text-ink group-hover:text-brand transition-colors">
                           {term.term}
                         </h3>
-                        <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-ink-soft shrink-0">
+                        <span className="font-mono text-label uppercase tracking-[0.1em] text-ink-soft shrink-0">
                           {term.category}
                         </span>
                       </div>
-                      <p className="text-[13.5px] leading-[1.5] text-ink-soft">{term.shortDefinition}</p>
+                      <p className="text-small leading-[1.5] text-ink-soft">{term.shortDefinition}</p>
                     </>
                   );
 

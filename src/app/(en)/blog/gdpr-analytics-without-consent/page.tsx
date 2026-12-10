@@ -46,17 +46,17 @@ export default function GDPRAnalyticsWithoutConsentPage() {
       <JsonLd data={articleSchema({ headline: "When Analytics Needs a Consent Banner: What GDPR and ePrivacy Say", description: "When can analytics run without a consent banner under GDPR and ePrivacy? The legal basis, the CNIL criteria and the technical conditions.", ...dates, url: "/blog/gdpr-analytics-without-consent", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "GDPR Analytics Without Consent", url: "/blog/gdpr-analytics-without-consent" }])} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Sealmetrics", applicationCategory: "Web analytics", operatingSystem: "Web", url: "https://sealmetrics.com", description: "Sealmetrics is a cookieless analytics platform for EU eCommerce and hotel teams, with visitor data hosted and processed in the EU." }} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Regulation
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             When Analytics Needs a Consent Banner: What GDPR and ePrivacy Say
           </h1>
-          <p className="text-[1.05rem] leading-[1.7] text-text-secondary mb-6">
+          <p className="text-body leading-[1.7] text-text-secondary mb-6">
             Some regulators let audience measurement run without a consent
             banner when nothing is stored on the visitor&apos;s device, no
             persistent identifier is kept, measurement is limited to the
@@ -74,10 +74,10 @@ export default function GDPRAnalyticsWithoutConsentPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Analytics without consent can be possible under conditions: the GDPR offers legitimate interest (Article 6(1)(f)), and under ePrivacy Article 5(3) reading device information is still access, so the outcome depends on the audience-measurement exemption your authority applies.</li>
             <li>The CNIL has published specific criteria for consent-exempt analytics: anonymous statistical output only, no cross-site tracking, no advertising use, and IP anonymization at minimum.</li>
             <li>Six technical requirements must all be met: no cookies, no localStorage, no persistent identifier, nothing that identifies a person directly, first-party only, and EU data residency — any single failure invalidates the approach.</li>
@@ -86,7 +86,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             The assumption that web analytics always requires a consent
             banner is widespread &mdash; and wrong. Under specific
@@ -119,7 +119,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             ; this piece focuses on the GDPR-side reasoning.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The legal basis for analytics without consent
           </h2>
 
@@ -155,7 +155,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             information on user devices.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What the ePrivacy Directive actually says
           </h2>
 
@@ -188,7 +188,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             question is not settled.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             CNIL exemption criteria for audience measurement
           </h2>
 
@@ -205,27 +205,27 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           </p>
 
           <ul className="space-y-2 pl-0 list-none">
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               The tool must be used solely for producing anonymous statistical data
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               Data must be limited to what is strictly necessary for audience measurement
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               Data must not be combined with other processing operations or shared with third parties
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               Any visitor identifier must be limited to a single site or application and not used to track browsing across different sites
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               IP addresses must be anonymized or not stored beyond what is necessary for geolocation at the city level
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               Users must be informed about the tracking and offered a mechanism to opt out
             </li>
@@ -248,7 +248,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
 
           <CommercialModule hook="Want the legal architecture applied to your setup? Walk through it with the person who signs the DPA." />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Technical requirements for analytics without consent
           </h2>
 
@@ -259,27 +259,27 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           </p>
 
           <ul className="space-y-2 pl-0 list-none">
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">No cookies</strong> &mdash; no first-party or third-party cookies of any kind
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">No localStorage or sessionStorage</strong> &mdash; no client-side data persistence
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">No persistent fingerprint</strong> &mdash; no identifier built from device characteristics that persists over time or can be linked across days or across sites
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">Nothing that identifies a person directly</strong> &mdash; no IP addresses stored, no user-level profiles created
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">First-party only</strong> &mdash; data collected by the website owner, not shared with third-party platforms
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">EU data residency</strong> &mdash; all processing and storage within the European Union
             </li>
@@ -301,7 +301,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             must be cookieless by architecture, not by configuration.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What about the EU Digital Omnibus?
           </h2>
 
@@ -332,7 +332,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             not restricting it further.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How Sealmetrics is built
           </h2>
 
@@ -405,19 +405,19 @@ export default function GDPRAnalyticsWithoutConsentPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/consent-banner-impact-on-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               How Consent Banners Reduce What Your Analytics Measures
             </Link>
             <Link
               href="/blog/eu-digital-omnibus-cookie-banners-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               EU Digital Omnibus: What Changes for Cookie Banners and Analytics
             </Link>

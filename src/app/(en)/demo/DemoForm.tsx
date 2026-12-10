@@ -241,14 +241,14 @@ export function DemoForm() {
       {/* Progress */}
       <div className="mb-7">
         <div className="flex items-center justify-between mb-2">
-          <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-soft font-semibold">
+          <span className="font-mono text-label uppercase tracking-[0.1em] text-ink-soft font-semibold">
             Step {step + 1} of {TOTAL_STEPS}
           </span>
           {step > 0 && step <= QUESTIONS.length && (
             <button
               type="button"
               onClick={back}
-              className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft hover:text-ink transition-colors"
+              className="font-mono text-label uppercase tracking-[0.08em] text-ink-soft hover:text-ink transition-colors"
             >
               ← Back
             </button>
@@ -267,12 +267,12 @@ export function DemoForm() {
         <div>
           <h2
             className="font-semibold text-ink leading-[1.2] tracking-[-0.02em]"
-            style={{ fontSize: "clamp(20px, 2.2vw, 26px)" }}
+            style={{ fontSize: "var(--text-h3)" }}
           >
             {QUESTIONS[step].label}
           </h2>
           {QUESTIONS[step].helper && (
-            <p className="text-[13.5px] text-ink-soft leading-[1.55] mt-2">
+            <p className="text-small text-ink-soft leading-[1.55] mt-2">
               {QUESTIONS[step].helper}
             </p>
           )}
@@ -284,7 +284,7 @@ export function DemoForm() {
                   key={opt.value}
                   type="button"
                   onClick={() => select(QUESTIONS[step].id, opt.value)}
-                  className={`text-left px-5 py-4 rounded-lg border text-[15px] leading-[1.4] transition-all ${
+                  className={`text-left px-5 py-4 rounded-lg border text-small leading-[1.4] transition-all ${
                     selected
                       ? "bg-brand text-ink border-brand"
                       : "bg-paper border-warm-100 text-ink hover:border-brand hover:bg-white"
@@ -304,17 +304,17 @@ export function DemoForm() {
           <div>
             <h2
               className="font-semibold text-ink leading-[1.2] tracking-[-0.02em]"
-              style={{ fontSize: "clamp(20px, 2.2vw, 26px)" }}
+              style={{ fontSize: "var(--text-h3)" }}
             >
               One last thing — where do we send your audit?
             </h2>
-            <p className="text-[13.5px] text-ink-soft leading-[1.55] mt-2">
+            <p className="text-small text-ink-soft leading-[1.55] mt-2">
               Human-written, delivered within 24h. No drip sequence.
             </p>
           </div>
 
           <div>
-            <label htmlFor="name" className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
+            <label htmlFor="name" className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
               Full name
             </label>
             <input
@@ -324,12 +324,12 @@ export function DemoForm() {
               required
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+              className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
             />
           </div>
 
           <div>
-            <label htmlFor="email" className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
+            <label htmlFor="email" className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
               Work email
             </label>
             <input
@@ -339,12 +339,12 @@ export function DemoForm() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+              className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
             />
           </div>
 
           <div>
-            <label htmlFor="website" className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
+            <label htmlFor="website" className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
               Your website
             </label>
             <input
@@ -355,7 +355,7 @@ export function DemoForm() {
               placeholder="https://"
               value={website}
               onChange={(e) => setWebsite(e.target.value)}
-              className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+              className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
             />
           </div>
 
@@ -368,7 +368,7 @@ export function DemoForm() {
               onChange={(e) => setGdpr(e.target.checked)}
               className="mt-1 w-4 h-4 rounded border border-warm-200 accent-brand cursor-pointer flex-shrink-0"
             />
-            <label htmlFor="gdpr" className="text-[12.5px] text-ink-soft leading-relaxed cursor-pointer">
+            <label htmlFor="gdpr" className="text-label text-ink-soft leading-relaxed cursor-pointer">
               I agree to the{" "}
               <a
                 href="/privacy/"
@@ -397,16 +397,16 @@ export function DemoForm() {
 
           <LeadTurnstile onToken={setTurnstileToken} resetKey={turnstileResetKey} />
 
-          {error && <p className="text-[13px] text-negative-light">{error}</p>}
+          {error && <p className="text-small text-negative-light">{error}</p>}
 
           <button
             type="submit"
             disabled={submitting || !turnstileToken}
-            className="w-full py-3.5 text-[15px] font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+            className="w-full py-3.5 text-small font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
           >
             {submitting ? "Sending…" : "Talk with a Privacy-Analytics Specialist →"}
           </button>
-          <p className="text-[12px] text-ink-soft text-center font-mono tracking-[0.04em]">
+          <p className="text-label text-ink-soft text-center font-mono tracking-[0.04em]">
             We respond within one business day.
           </p>
         </form>

@@ -182,7 +182,7 @@ const faqs = [
 const linkClass =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const h2Class =
-  "font-serif text-[1.5rem] font-medium text-text-primary mt-14 mb-5";
+  "font-serif text-h3 font-medium text-text-primary mt-14 mb-5";
 const strongClass = "font-semibold text-text-primary";
 
 export default function BestWebAnalyticsToolPage() {
@@ -234,13 +234,13 @@ export default function BestWebAnalyticsToolPage() {
       />
       <JsonLd data={faqPageSchema(faqs, "/blog/best-web-analytics-tool")} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block rounded-pill bg-mint px-3 py-1 text-[0.7rem] font-medium tracking-[0.08em] uppercase text-[#1F5C48] mb-5">
+            <span className="inline-block rounded-pill bg-mint px-3 py-1 text-label font-medium tracking-[0.08em] uppercase text-[#1F5C48] mb-5">
               Comparisons
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               The best web analytics tool: the 12 requirements that actually
               decide it
             </h1>
@@ -252,10 +252,10 @@ export default function BestWebAnalyticsToolPage() {
           </header>
 
           <div className="mb-10 p-6 bg-paper-white border border-warm-100 rounded-card">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">
               Key takeaways
             </h2>
-            <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+            <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>
                 Analytics buying decisions fail on the criteria, not the vendor.
                 &ldquo;Has dashboards&rdquo; is not a requirement; &ldquo;real
@@ -284,7 +284,7 @@ export default function BestWebAnalyticsToolPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Most analytics buying decisions are made on a feature grid nobody
               verifies. Someone builds a spreadsheet, twelve vendors get a green
@@ -756,7 +756,7 @@ export default function BestWebAnalyticsToolPage() {
             <div className="my-8 grid gap-3 sm:grid-cols-2">
               <div className="rounded-box border border-warm-100 bg-paper-white p-5">
                 <Chip tone="req">What MCP is</Chip>
-                <p className="mt-3 text-[0.92rem] leading-[1.7] text-text-secondary">
+                <p className="mt-3 text-small leading-[1.7] text-text-secondary">
                   A server you connect your own assistant to, once. It then
                   queries channels, campaigns, funnels and conversions itself,
                   live, and follows up without anyone re-exporting a thing.
@@ -764,7 +764,7 @@ export default function BestWebAnalyticsToolPage() {
               </div>
               <div className="rounded-box border border-warm-100 bg-paper-white p-5">
                 <Chip tone="risk">What MCP is not</Chip>
-                <p className="mt-3 text-[0.92rem] leading-[1.7] text-text-secondary">
+                <p className="mt-3 text-small leading-[1.7] text-text-secondary">
                   A chat widget inside the vendor&rsquo;s dashboard. That is a
                   feature of their product. MCP is access to your data from
                   wherever you already work.
@@ -864,7 +864,7 @@ export default function BestWebAnalyticsToolPage() {
             </div>
 
             <div className="my-8 rounded-card border-l-2 border-quote bg-paper-white p-6">
-              <p className="text-[1.02rem] leading-[1.75] text-text-body">
+              <p className="text-body leading-[1.75] text-text-body">
                 A stated, simple, complete model beats a sophisticated model
                 applied to partial data — every time. Last-click over cookieless conversions is a defensible instrument. A{" "}
                 <Link
@@ -1039,7 +1039,7 @@ export default function BestWebAnalyticsToolPage() {
             ]}
           />
 
-          <div className="max-w-[936px] mx-auto space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="max-w-mid mx-auto space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Two things worth saying plainly. Requirement 2 is not one of
               twelve — fail it and the rest are decoration: perfect real-time
@@ -1064,7 +1064,7 @@ export default function BestWebAnalyticsToolPage() {
 
             <div className="rounded-card border-l-2 border-warn bg-amber-soft/30 p-5">
               <Chip tone="test">Disclosure</Chip>
-              <p className="mt-3 text-[0.95rem] leading-[1.75] text-text-body">
+              <p className="mt-3 text-small leading-[1.75] text-text-body">
                 We build one of these platforms, so the checklist above is
                 opinionated. It encodes an architectural thesis — that complete
                 observed data beats modelled data, and that privacy and
@@ -1080,7 +1080,7 @@ export default function BestWebAnalyticsToolPage() {
             </div>
 
             <ScrollableTable hint="Scroll for the score">
-              <table className="w-full min-w-[760px] text-[0.82rem]">
+              <table className="w-full min-w-[760px] text-small">
                 <thead>
                   <tr className="border-b border-warm-200">
                     <th className="text-left py-3 pr-4 text-text-tertiary font-medium">
@@ -1104,7 +1104,7 @@ export default function BestWebAnalyticsToolPage() {
                       className="border-b border-warm-100 last:border-0"
                     >
                       <td className="py-4 pr-4 align-top text-text-primary font-medium">
-                        <span className="font-mono text-[0.75rem] text-brand mr-1.5">
+                        <span className="font-mono text-label text-brand mr-1.5">
                           {String(r.n).padStart(2, "0")}
                         </span>
                         {r.title}
@@ -1127,7 +1127,7 @@ export default function BestWebAnalyticsToolPage() {
                     >
                       Total
                     </td>
-                    <td className="py-4 font-mono text-[0.95rem] text-text-primary font-semibold whitespace-nowrap">
+                    <td className="py-4 font-mono text-small text-text-primary font-semibold whitespace-nowrap">
                       22 / 24
                     </td>
                   </tr>
@@ -1138,14 +1138,14 @@ export default function BestWebAnalyticsToolPage() {
             <div className="my-8 grid gap-3 sm:grid-cols-2">
               <div className="rounded-card border border-warm-100 bg-paper-white p-6">
                 <Chip tone="test">Where the points are lost</Chip>
-                <p className="mt-3 text-[0.95rem] leading-[1.7] text-text-body">
+                <p className="mt-3 text-small leading-[1.7] text-text-body">
                   Requirement 10 — bots are detected and filtered out of the
                   metrics and the billed event count, but Sealmetrics shows no
                   bot report, so you cannot inspect what was excluded. The
                   filtering is real; the visibility the requirement asks for is
                   not there.
                 </p>
-                <p className="mt-3 text-[0.95rem] leading-[1.7] text-text-body">
+                <p className="mt-3 text-small leading-[1.7] text-text-body">
                   Requirement 11 — Sealmetrics is not ISO 27001 or SOC 2
                   certified. Everything else in that row is met: no cookies,
                   no persistent identifier, visitor data hosted and processed
@@ -1159,7 +1159,7 @@ export default function BestWebAnalyticsToolPage() {
               </div>
               <div className="rounded-card border border-warm-100 bg-paper-white p-6">
                 <Chip tone="risk">What it deliberately does not do</Chip>
-                <p className="mt-3 text-[0.95rem] leading-[1.7] text-text-body">
+                <p className="mt-3 text-small leading-[1.7] text-text-body">
                   It measures events in aggregate — counts at channel, campaign,
                   landing page, device and country level, without linking them to
                   an individual. That is the mechanism that makes requirement 2
@@ -1178,7 +1178,7 @@ export default function BestWebAnalyticsToolPage() {
                   ].map((t) => (
                     <li
                       key={t}
-                      className="rounded-pill bg-pink-soft px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.04em] text-[#8F332D]"
+                      className="rounded-pill bg-pink-soft px-2.5 py-1 font-mono text-label uppercase tracking-[0.04em] text-[#8F332D]"
                     >
                       {t}
                     </li>
@@ -1204,8 +1204,8 @@ export default function BestWebAnalyticsToolPage() {
                   key={faq.question}
                   className="rounded-box border border-warm-100 bg-paper-white p-5"
                 >
-                  <p className={`${strongClass} text-[1rem]`}>{faq.question}</p>
-                  <p className="mt-2 text-[0.95rem] leading-[1.75] text-text-secondary">
+                  <p className={`${strongClass} text-body`}>{faq.question}</p>
+                  <p className="mt-2 text-small leading-[1.75] text-text-secondary">
                     {faq.answer}
                   </p>
                 </div>

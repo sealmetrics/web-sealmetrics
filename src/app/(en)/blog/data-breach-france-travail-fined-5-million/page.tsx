@@ -88,13 +88,13 @@ export default function Page() {
       />
       <JsonLd data={faqPageSchema(FAQ, URL)} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Security &amp; Privacy
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.15] mb-5">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.15] mb-5">
               Data breach: France Travail fined €5 million – Lessons in Security and Privacy
             </h1>
             <PostByline
@@ -105,19 +105,19 @@ export default function Page() {
             />
           </header>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Sealmetrics is a <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless web analytics platform</Link> for eCommerce that measures traffic in aggregate, with nothing stored on the device, providing a privacy-first alternative to traditional tracking methods that often trigger complex compliance requirements. By avoiding <Link href="/glossary/#personal-identifiers" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">persistent identifiers</Link>, it helps businesses mitigate the risks associated with data breaches and the evolving regulatory landscape of the GDPR and the EU Digital Omnibus.
             </p>
 
             {/* ── Quick answer ── */}
             <div className="rounded-card border border-warm-100 bg-paper-white p-7 not-prose">
-              <p className="text-[1rem] leading-[1.75] text-text-body">
+              <p className="text-body leading-[1.75] text-text-body">
                 <strong>Quick answer:</strong> On 22 January 2026 the CNIL fined France Travail &euro;5 million under Article 32 GDPR &mdash; the security obligation, not consent. Attackers used social engineering to take over CAP EMPLOI adviser accounts and exfiltrated 25 GB covering <strong>36,820,828 people</strong>, including social security numbers, postal and email addresses and phone numbers. The CNIL also ordered corrective measures under a fixed timetable, with a &euro;5,000 penalty for each day of delay. The lesson for eCommerce is not about consent banners: it is that every field you store is a field you can be fined for losing. Data you never collected cannot be exfiltrated, and cannot be held against you in an Article 32 assessment.
               </p>
             </div>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Why was France Travail fined €5 million for a data breach?
             </h2>
             <p>
@@ -139,7 +139,7 @@ export default function Page() {
               While the <a href="https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Guidelines 05/2020 on consent under Regulation 2016/679</a> focus on how users agree to tracking, the France Travail case proves that even with perfect consent, weak security architecture is a multi-million euro mistake.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               How can technical security and access controls prevent massive data leaks?
             </h2>
             <p>
@@ -167,7 +167,7 @@ export default function Page() {
               We solve this by reducing the attack surface from the start. By eliminating the need to store cookies, PII, or IP addresses, we ensure that even in the event of a breach, there is no sensitive "data delta" for an attacker to exploit. We build privacy-by-design, not privacy-by-policy.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Can cookieless analytics reduce the risk of GDPR-related sanctions?
             </h2>
             <p>
@@ -195,7 +195,7 @@ export default function Page() {
               This matters deeply when considering the impact of a security incident. Under the new EU regulatory landscape, the requirement to notify authorities often hinges on whether a breach poses a "high risk" to individuals. By stripping away the identifiers that enable identity theft, profiling, or fraud, you significantly reduce the likelihood that an analytics-related incident will ever reach that "high risk" threshold. You aren't just protecting users; you are protecting your company from the catastrophic costs of regulatory escalation.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               What is the relationship between data minimization and cybersecurity?
             </h2>
             <p>
@@ -214,7 +214,7 @@ export default function Page() {
               This is exactly why we built the platform the way we did. We move the measurement layer away from intrusive, cookie-dependent tracking and toward a model of privacy-by-design, not privacy-by-policy. You get the granular performance data required to scale your business without accumulating the security debt of massive, sensitive datasets.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               How should large-scale infrastructures handle sensitive user information to avoid breaches?
             </h2>
             <p>
@@ -242,7 +242,7 @@ export default function Page() {
               By shifting toward privacy-first methodologies, you can gain the insights you need without compromising user trust or inviting legal scrutiny. Don't wait for a breach to re-evaluate your data strategy. Visit the Sealmetrics homepage to explore how our cookieless analytics solutions help you minimize data liability, simplify GDPR compliance, and build a more secure digital future.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Sources
             </h2>
             <ul className="list-disc pl-5 space-y-2">
@@ -257,15 +257,15 @@ export default function Page() {
               </li>
             </ul>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Questions teams ask
             </h2>
             {FAQ.map((f) => (
               <div key={f.question} className="mt-6">
-                <h3 className="font-serif text-[1.15rem] font-medium text-text-primary mb-2">
+                <h3 className="font-serif text-lede font-medium text-text-primary mb-2">
                   {f.question}
                 </h3>
-                <p className="text-[0.95rem]">{f.answer}</p>
+                <p className="text-small">{f.answer}</p>
               </div>
             ))}
           </div>
@@ -276,40 +276,40 @@ export default function Page() {
           <RelatedReading currentSlug="data-breach-france-travail-fined-5-million" />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Go deeper
             </h2>
             <ul className="space-y-4">
               <li>
                 <Link
                   href="/ai-analytics"
-                  className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+                  className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
                 >
                   AI Analytics — the pillar
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">
+                <p className="text-small text-text-tertiary mt-1">
                   The MCP server, the named-tool surface, and how to connect it from your assistant.
                 </p>
               </li>
               <li>
                 <Link
                   href="/pricing"
-                  className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+                  className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
                 >
                   Plans and assistant connections
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">
+                <p className="text-small text-text-tertiary mt-1">
                   First million human events free, followed by paid plans with API, BigQuery and read-only MCP.
                 </p>
               </li>
               <li>
                 <Link
                   href="/how-it-works"
-                  className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+                  className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
                 >
                   How Sealmetrics works
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">
+                <p className="text-small text-text-tertiary mt-1">
                   First-party, cookieless collection and why the numbers reconcile with the CRM.
                 </p>
               </li>

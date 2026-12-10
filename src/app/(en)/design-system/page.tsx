@@ -73,8 +73,8 @@ function Swatches({ items, dark }: { items: Swatch[]; dark?: boolean }) {
           <div className="h-16" style={{ background: s.value }} />
           <div className="px-3 py-2.5">
             <div className="font-semibold">{s.name}</div>
-            <div className="font-mono text-[12px] opacity-80">{s.value}</div>
-            {s.note && <div className={`text-[13px] ${dark ? "text-muted-dark" : "text-muted-light"}`}>{s.note}</div>}
+            <div className="font-mono text-label opacity-80">{s.value}</div>
+            {s.note && <div className={`text-small ${dark ? "text-muted-dark" : "text-muted-light"}`}>{s.note}</div>}
           </div>
         </li>
       ))}
@@ -94,7 +94,7 @@ export default function DesignSystemPage() {
       <Section ground="night" className="pt-28 sm:pt-32">
         <Container>
           <Eyebrow onDark>Design system v5 · internal</Eyebrow>
-          <H1 className="max-w-[900px]">Verified analytics for AI agents.</H1>
+          <H1 className="max-w-mid">Verified analytics for AI agents.</H1>
           <Lede onDark>
             Tokens, primitives (src/components/v5) and the shared components, inside the real site shell. Look here before
             building a page.
@@ -143,7 +143,7 @@ export default function DesignSystemPage() {
           <div className="mt-10 grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-4">
             <Card>
               <Eyebrow>Real case · Incapto</Eyebrow>
-              <div className="font-mono text-[44px] font-semibold tracking-[-0.04em]">96.53%</div>
+              <div className="font-mono text-h2 font-semibold tracking-[-0.04em]">96.53%</div>
               <div className="text-muted-light">of the revenue Shopify recorded</div>
             </Card>
             <Card>
@@ -179,7 +179,7 @@ export default function DesignSystemPage() {
           />
           <RelatedReading currentSlug="server-side-tracking-gdpr" />
           <CommercialModule hook="See your own gap between analytics and sales before you change anything." />
-          <p className="mt-10 font-mono text-[13px] text-muted-light">Geist Mono · 0123456789 · ñ á é í ó ú ü € ¿ ¡</p>
+          <p className="mt-10 font-mono text-small text-muted-light">Geist Mono · 0123456789 · ñ á é í ó ú ü € ¿ ¡</p>
         </Container>
       </Section>
     </V5Page>

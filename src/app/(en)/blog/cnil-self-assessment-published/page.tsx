@@ -43,14 +43,14 @@ export default function CnilAssessmentPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "CNIL Self-Assessment Published" }]} />
       <JsonLd data={articleSchema({ headline: "We Published Our CNIL Self-Assessment", description: "Our self-assessment of Sealmetrics against the 14 CNIL criteria for audience measurement.", ...dates, url: "/blog/cnil-self-assessment-published", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "CNIL Self-Assessment Published", url: "/blog/cnil-self-assessment-published" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Regulation
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             We Published Our CNIL Self-Assessment
           </h1>
           <PostByline
@@ -62,10 +62,10 @@ export default function CnilAssessmentPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>The French CNIL allows certain cookieless analytics tools to operate without consent banners if they meet 5 permitted objectives and 14 technical criteria.</li>
             <li>Our self-assessment sets Sealmetrics against each of the 14 criteria; on two it goes further than the guidance — it does not store IP addresses at all (CNIL only requires last-octet removal) and uses no cookies (CNIL permits up to 13 months).</li>
             <li>This is a self-assessment, not a CNIL certification — no supervisory authority certifies analytics tools — and it is publicly available.</li>
@@ -73,7 +73,7 @@ export default function CnilAssessmentPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             If you operate a website in France, you know the challenge: the
             French data protection authority (<a href="https://www.cnil.fr/en/cookies-and-other-tracking-devices-cnil-publishes-new-guidelines" target="_blank" rel="noopener noreferrer">CNIL</a>) allows certain{" "}
@@ -87,7 +87,7 @@ export default function CnilAssessmentPage() {
             (with the equivalent guidance from DSK, AEPD, Garante, ICO and AP) lives on the pillar.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What we did
           </h2>
 
@@ -100,7 +100,7 @@ export default function CnilAssessmentPage() {
             regulatory requirements.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The short version
           </h2>
 
@@ -109,7 +109,7 @@ export default function CnilAssessmentPage() {
             of them it goes further than the guidance requires:
           </p>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6 space-y-3">
             <p>
               — CNIL requires last-octet IP removal.{" "}
               <span className="font-medium text-text-primary">
@@ -125,7 +125,7 @@ export default function CnilAssessmentPage() {
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What this means for you
           </h2>
 
@@ -182,19 +182,19 @@ export default function CnilAssessmentPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/uk-pecr-analytics-exemption"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               UK Analytics Exemption Is Now Live: Our PECR Self-Assessment
             </Link>
             <Link
               href="/blog/eu-digital-omnibus-marketer-guide-2026"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               The EU Digital Omnibus Explained: What Every Marketer Needs to Know in 2026
             </Link>

@@ -45,14 +45,14 @@ export default function GA4DataSamplingPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "GA4 Data Sampling Problem" }]} />
       <JsonLd data={articleSchema({ headline: "GA4 Data Sampling: Why Your Traffic Numbers Are Wrong", description: "GA4 applies data sampling that distorts your analytics.", ...dates, url: "/blog/ga4-data-sampling-problem", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "GA4 Data Sampling", url: "/blog/ga4-data-sampling-problem" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Data Quality
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             GA4 Data Sampling: Why Your Traffic Numbers Are Wrong
           </h1>
           <PostByline
@@ -64,10 +64,10 @@ export default function GA4DataSamplingPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>GA4 applies data sampling in Exploration reports when data exceeds internal thresholds — the free version has lower thresholds than GA360.</li>
             <li>Sampled data can reverse campaign performance rankings: Campaign A with 342 real conversions could be estimated at 310 while Campaign B with 298 shows as 320.</li>
             <li>Before sampling even begins, GA4 has already lost part of your EU traffic to consent rejection, ad blockers, and browser restrictions — how much depends on the store; at Incapto, measured on Shopify over 48 days, it was 29% of visits. You are making decisions based on an estimate of a fraction.</li>
@@ -75,7 +75,7 @@ export default function GA4DataSamplingPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             If your website receives significant traffic, GA4 is not showing you
             all of it. It is showing you a statistical estimate based on a
@@ -90,7 +90,7 @@ export default function GA4DataSamplingPage() {
             Analytics.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What is data sampling in GA4?
           </h2>
 
@@ -111,7 +111,7 @@ export default function GA4DataSamplingPage() {
             businesses.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why sampling matters for decision-making
           </h2>
 
@@ -127,7 +127,7 @@ export default function GA4DataSamplingPage() {
 
           <p>Consider a scenario:</p>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6">
             <p className="mb-3">
               Your actual data shows Campaign A generated 342 conversions and
               Campaign B generated 298. After sampling, GA4 estimates Campaign A
@@ -143,7 +143,7 @@ export default function GA4DataSamplingPage() {
           hook="Hitting GA4's sampling thresholds? See your own reports unsampled — Sealmetrics processes every collected event at any volume."
         />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Sampling is only part of the problem
           </h2>
 
@@ -168,7 +168,7 @@ export default function GA4DataSamplingPage() {
             left. You are making decisions based on an estimate of a fraction.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The alternative: full-resolution analytics
           </h2>
 
@@ -192,7 +192,7 @@ export default function GA4DataSamplingPage() {
             72,847 counted sessions. Not a sample. Not an estimate.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What you can do about it
           </h2>
 
@@ -229,19 +229,19 @@ export default function GA4DataSamplingPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/consent-banner-impact-on-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               How Consent Banners Reduce What Your Analytics Measures
             </Link>
             <Link
               href="/blog/multi-touch-attribution-complete-data"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Why Multi-Touch Attribution Fails When Data Is Missing
             </Link>

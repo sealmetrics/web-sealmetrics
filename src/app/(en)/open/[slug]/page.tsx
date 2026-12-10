@@ -105,16 +105,16 @@ export default async function OpenChapterPage({ params }: PageProps) {
         locale="en"
       />
 
-      <div className="max-w-[1400px] mx-auto px-5 sm:px-8 pt-8 pb-24">
+      <div className="max-w-page mx-auto px-5 sm:px-8 pt-8 pb-20">
         <div className="grid grid-cols-1 lg:grid-cols-[220px_minmax(0,1fr)_200px] gap-x-10 xl:gap-x-12 gap-y-10">
           {/* LEFT — chapter sidebar */}
           <OpenChapterSidebar currentSlug={chapter.slug} />
 
           {/* CENTER — article */}
-          <article className="min-w-0 max-w-[680px] mx-auto w-full">
+          <article className="min-w-0 max-w-text mx-auto w-full">
             {/* Chapter header */}
             <header className="mb-12 pb-10 border-b border-warm-100">
-              <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-6 font-mono text-[0.72rem] uppercase tracking-[0.12em]">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-6 font-mono text-label uppercase tracking-[0.12em]">
                 <span className="text-text-tertiary">
                   Part {String(chapter.part).padStart(2, "0")} ·{" "}
                   {partInfo?.title}
@@ -126,7 +126,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
                   Chapter {String(chapter.number).padStart(2, "0")}
                 </span>
                 {chapter.status === "draft" && (
-                  <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-warn px-2 py-0.5 rounded-full bg-amber-soft/60 ml-1">
+                  <span className="font-mono text-label font-semibold uppercase tracking-[0.1em] text-warn px-2 py-0.5 rounded-full bg-amber-soft/60 ml-1">
                     Draft
                   </span>
                 )}
@@ -134,17 +134,17 @@ export default async function OpenChapterPage({ params }: PageProps) {
 
               <h1
                 className="h-display"
-                style={{ fontSize: "clamp(2.25rem, 4.4vw, 3.75rem)" }}
+                style={{ fontSize: "var(--text-h1)" }}
                 dangerouslySetInnerHTML={{
                   __html: chapter.titleHtml ?? chapter.title,
                 }}
               />
 
-              <p className="mt-7 text-[1.2rem] sm:text-[1.3rem] leading-[1.45] text-ink font-normal max-w-[60ch]">
+              <p className="mt-7 text-lede leading-[1.45] text-ink font-normal max-w-[60ch]">
                 {chapter.summary}
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[0.78rem] font-mono uppercase tracking-[0.08em] text-text-tertiary">
+              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-label font-mono uppercase tracking-[0.08em] text-text-tertiary">
                 <span>{chapter.readMinutes} min read</span>
                 <span aria-hidden="true">·</span>
                 <span>
@@ -183,7 +183,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
 
             {/* Feedback */}
             <div className="mt-16 pt-8 border-t border-warm-100">
-              <p className="text-[0.85rem] text-text-secondary">
+              <p className="text-small text-text-secondary">
                 Was this chapter useful?{" "}
                 <a
                   href="mailto:open@sealmetrics.com?subject=Open%20%E2%80%94%20feedback"
@@ -204,10 +204,10 @@ export default async function OpenChapterPage({ params }: PageProps) {
                   href={`/open/${prev.slug}`}
                   className="group block no-underline border border-warm-100 rounded-[10px] p-5 hover:border-warm-200 hover:bg-paper/60 transition-colors"
                 >
-                  <span className="block font-mono text-[0.65rem] uppercase tracking-[0.12em] text-text-tertiary mb-2">
+                  <span className="block font-mono text-label uppercase tracking-[0.12em] text-text-tertiary mb-2">
                     ← Previous · ch. {String(prev.number).padStart(2, "0")}
                   </span>
-                  <span className="block font-sans text-[1rem] font-semibold text-ink leading-snug group-hover:text-brand transition-colors">
+                  <span className="block font-sans text-body font-semibold text-ink leading-snug group-hover:text-brand transition-colors">
                     {prev.title}
                   </span>
                 </Link>
@@ -219,10 +219,10 @@ export default async function OpenChapterPage({ params }: PageProps) {
                   href={`/open/${next.slug}`}
                   className="group block no-underline border border-warm-100 rounded-[10px] p-5 hover:border-warm-200 hover:bg-paper/60 transition-colors text-right"
                 >
-                  <span className="block font-mono text-[0.65rem] uppercase tracking-[0.12em] text-text-tertiary mb-2">
+                  <span className="block font-mono text-label uppercase tracking-[0.12em] text-text-tertiary mb-2">
                     Next · ch. {String(next.number).padStart(2, "0")} →
                   </span>
-                  <span className="block font-sans text-[1rem] font-semibold text-ink leading-snug group-hover:text-brand transition-colors">
+                  <span className="block font-sans text-body font-semibold text-ink leading-snug group-hover:text-brand transition-colors">
                     {next.title}
                   </span>
                 </Link>
@@ -241,8 +241,8 @@ export default async function OpenChapterPage({ params }: PageProps) {
           proof/mechanism content links to /demo. */}
       {[1, 2, 11].includes(chapter.number) && (
         <section className="bg-paper-white border-t border-warm-100">
-          <div className="max-w-[1200px] mx-auto px-5 sm:px-8 py-14">
-            <p className="text-[1.05rem] leading-[1.7] text-text-body max-w-[62ch]">
+          <div className="max-w-page mx-auto px-5 sm:px-8 py-14">
+            <p className="text-body leading-[1.7] text-text-body max-w-[62ch]">
               {chapter.number === 1 && (
                 <>
                   This is why Sealmetrics exists. What that means in practice
@@ -296,12 +296,12 @@ export default async function OpenChapterPage({ params }: PageProps) {
                 "radial-gradient(80% 60% at 20% 20%, rgba(203,255,61,0.16) 0%, transparent 60%)",
             }}
           />
-          <div data-md="skip" className="relative max-w-[1200px] mx-auto px-5 sm:px-8 py-20 sm:py-24">
+          <div data-md="skip" className="relative max-w-page mx-auto px-5 sm:px-8 py-16 sm:py-20">
             <div className="max-w-[640px]">
               <span className="eyebrow" style={{ color: "#CBFF3D" }}>
                 Next step
               </span>
-              <p className="mt-6 text-[1.4rem] sm:text-[1.75rem] font-medium leading-[1.3] text-dark-text">
+              <p className="mt-6 text-h3 sm:text-title font-medium leading-[1.3] text-dark-text">
                 Want to see how this chapter translates to{" "}
                 <span
                   className="font-normal"
@@ -314,7 +314,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
               <div className="mt-8">
                 <Link
                   href="/demo"
-                  className="inline-flex items-center min-h-[44px] px-6 py-3 text-[0.9rem] font-medium text-black bg-acid rounded-pill shadow-acid no-underline hover:-translate-y-px transition-colors"
+                  className="inline-flex items-center min-h-[44px] px-6 py-3 text-small font-medium text-black bg-acid rounded-pill shadow-acid no-underline hover:-translate-y-px transition-colors"
                 >
                   Book a demo →
                 </Link>
@@ -334,10 +334,10 @@ function DraftPlaceholder({ chapter }: { chapter: OpenChapter }) {
   return (
     <div className="prose-open">
       <div className="rounded-[10px] border border-amber-soft bg-amber-soft/40 p-6 mb-12">
-        <span className="block font-mono text-[0.7rem] uppercase tracking-[0.12em] text-ink font-semibold mb-2">
+        <span className="block font-mono text-label uppercase tracking-[0.12em] text-ink font-semibold mb-2">
           Draft · chapter {String(chapter.number).padStart(2, "0")}
         </span>
-        <p className="text-[0.95rem] text-ink leading-relaxed m-0">
+        <p className="text-small text-ink leading-relaxed m-0">
           "{chapter.title}" is still being written. This page exists to
           validate the design and structure. The sections below are the
           planned outline — the body will follow the same format as chapter
@@ -345,14 +345,14 @@ function DraftPlaceholder({ chapter }: { chapter: OpenChapter }) {
         </p>
       </div>
 
-      <p className="text-[1.2rem] leading-[1.65] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
+      <p className="text-lede leading-[1.65] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
         The opening paragraph lives here, set in larger type with a drop cap.
         It establishes the tension up front — the problem, the question, the
         figure that doesn't add up — and primes the reader for the sections
         below.
       </p>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         A second paragraph in body type sets context. Here we introduce who
         this chapter is written for and what the reader should be able to do
         once they've finished it.
@@ -362,16 +362,16 @@ function DraftPlaceholder({ chapter }: { chapter: OpenChapter }) {
         <section key={section.id} className="mt-14">
           <h2
             id={section.id}
-            className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-0 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+            className="font-sans text-title sm:text-h2 font-semibold text-ink mt-0 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
           >
             {section.label}
           </h2>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             Section {i + 1} of {chapter.toc.length}. This is where the
             argument develops, with verifiable data, anticipated objections,
             and inline links to other chapters.
           </p>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua.
           </p>
@@ -387,7 +387,7 @@ function DraftPlaceholder({ chapter }: { chapter: OpenChapter }) {
 function ChapterOneBody() {
   return (
     <div className="prose-open">
-      <p className="text-[1.25rem] leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
+      <p className="text-lede leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
         Most enterprise eCommerce companies in Europe optimize their
         advertising investment on top of the share of their traffic that
         agreed to be measured. This chapter
@@ -395,7 +395,7 @@ function ChapterOneBody() {
         problem and becomes a decision problem.
       </p>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-12">
+      <p className="text-body leading-[1.75] text-ink mb-12">
         It's written for{" "}
         <span className="italic-accent">
           CMOs, growth leads, and measurement owners
@@ -407,11 +407,11 @@ function ChapterOneBody() {
       {/* Section 1 */}
       <h2
         id="the-problem"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         The problem we see
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         Consent banners get rejected, ad blockers strip events, and Intelligent
         Tracking Prevention purges cross-site cookies on Safari and Firefox.
         How much each one removes depends on the store and the channel, so
@@ -424,18 +424,18 @@ function ChapterOneBody() {
         </Link>
         , GA4 did not record 29% of visits or 45% of pageviews.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Whatever the gap on your site, the dashboard does not show it.
         Decisions are made anyway — because the dashboard is the only thing on
         the table.
       </p>
 
       <blockquote
-        className="my-10 border-l-[3px] pl-6 py-2 italic text-[1.15rem] leading-[1.55] text-ink"
+        className="my-10 border-l-[3px] pl-6 py-2 italic text-lede leading-[1.55] text-ink"
         style={{ borderColor: "#2E5C8A" }}
       >
         "The dashboard looks complete. That's the part that should worry you."
-        <footer className="not-italic text-[0.85rem] text-text-tertiary mt-3 font-normal">
+        <footer className="not-italic text-small text-text-tertiary mt-3 font-normal">
           — A common observation across audits
         </footer>
       </blockquote>
@@ -443,24 +443,24 @@ function ChapterOneBody() {
       {/* Section 2 */}
       <h2
         id="what-breaks"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         What breaks in decision-making
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         Bidding algorithms are statistical models. When you feed them sampled,
         modeled, or partially observed conversion data, they don't refuse —
         they extrapolate. The output looks like a campaign performance report.
         It isn't. It's a confident extrapolation from a biased sample.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         A 10M€ eCommerce running on partial data is not allocating a slice of
         its budget against ghosts. It is allocating{" "}
         <em className="italic-accent">100%</em> of its budget on a phantom of
         the truth. Every bid, every audience, every retargeting list is a
         guess dressed as a measurement.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The cost compounds. Budgets shift toward channels that{" "}
         <em>appear</em> to convert — because those channels are measured
         better, not because they perform better. On that same store,
@@ -475,11 +475,11 @@ function ChapterOneBody() {
       {/* Section 3 */}
       <h2
         id="our-position"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Our position
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-7">
+      <p className="text-body leading-[1.75] text-ink mb-7">
         Sealmetrics is built on three premises. They are constraints, not
         features — they define what we will and will not build.
       </p>
@@ -487,13 +487,13 @@ function ChapterOneBody() {
       <div className="my-10 rounded-[14px] border border-warm-100 bg-white overflow-hidden">
         <div className="grid grid-cols-1 divide-y divide-warm-100">
           <div className="p-7">
-            <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-brand mb-3">
+            <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand mb-3">
               Premise 01
             </span>
-            <h3 className="font-sans text-[1.3rem] font-semibold text-ink leading-snug mb-2">
+            <h3 className="font-sans text-lede font-semibold text-ink leading-snug mb-2">
               Data should be measured, not modelled
             </h3>
-            <p className="text-[1rem] leading-[1.7] text-ink m-0">
+            <p className="text-body leading-[1.7] text-ink m-0">
               Counted from the hits the pixel sends, without cookies and with
               nothing stored on the device. Aggregated, never sampled, never
               modelled. No persistent identifier is stored: the device hash
@@ -503,13 +503,13 @@ function ChapterOneBody() {
             </p>
           </div>
           <div className="p-7">
-            <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-brand mb-3">
+            <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand mb-3">
               Premise 02
             </span>
-            <h3 className="font-sans text-[1.3rem] font-semibold text-ink leading-snug mb-2">
+            <h3 className="font-sans text-lede font-semibold text-ink leading-snug mb-2">
               Attribution should be honest
             </h3>
-            <p className="text-[1rem] leading-[1.7] text-ink m-0">
+            <p className="text-body leading-[1.7] text-ink m-0">
               Session-scoped last-click, reconciled with real orders. Not
               because last-click is sophisticated — it isn't. Because{" "}
               <em className="italic-accent">auditable</em> last-click is
@@ -525,13 +525,13 @@ function ChapterOneBody() {
             </p>
           </div>
           <div className="p-7">
-            <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-brand mb-3">
+            <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand mb-3">
               Premise 03
             </span>
-            <h3 className="font-sans text-[1.3rem] font-semibold text-ink leading-snug mb-2">
+            <h3 className="font-sans text-lede font-semibold text-ink leading-snug mb-2">
               Privacy should be designed in
             </h3>
-            <p className="text-[1rem] leading-[1.7] text-ink m-0">
+            <p className="text-body leading-[1.7] text-ink m-0">
               No cookies, no localStorage, no persistent identifier. Visitor
               data hosted and processed in the EU. Designed with GDPR
               and ePrivacy in mind (self-assessed, not certified); whether
@@ -552,18 +552,18 @@ function ChapterOneBody() {
       {/* Section 4 */}
       <h2
         id="who-we-dont-serve"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Who we don't serve
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         We are not a GA4 replacement for a 200K€ DTC startup. The product fit
         starts roughly at <strong className="font-semibold text-ink">10M€ in annual eCommerce revenue</strong>,
         where the cost of bad investment decisions exceeds the cost of
         measuring properly. Below that, GA4 plus a content management system
         usually works.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         We are also not a privacy-first lightweight tool. Plausible, Fathom,
         and Simple Analytics are excellent at what they do — they are not
         what we compete with. We compete with{" "}
@@ -573,7 +573,7 @@ function ChapterOneBody() {
         — at a fraction of the cost, with unsampled, unmodelled data, and
         with visitor data hosted in the EU.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         If your measurement problem is{" "}
         <em>"I need a simple analytics dashboard"</em>, this is the wrong
         product. If your problem is{" "}
@@ -581,7 +581,7 @@ function ChapterOneBody() {
         this document explains why we exist and what we do about it.
       </p>
 
-      <p className="text-[0.9rem] text-text-tertiary italic">
+      <p className="text-small text-text-tertiary italic">
         Continue with{" "}
         <Link
           href="/open/who-we-build-for"
@@ -601,14 +601,14 @@ function ChapterOneBody() {
 function ChapterFiveBody() {
   return (
     <div className="prose-open">
-      <p className="text-[1.2rem] leading-[1.65] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
+      <p className="text-lede leading-[1.65] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
         Anyone can promise "measurement at scale." What
         follows is what it takes to back that sentence with numbers. This
         chapter describes where the Sealmetrics pixel runs, what latency it
         introduces, how it scales, and what we guarantee.
       </p>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-12">
+      <p className="text-body leading-[1.75] text-ink mb-12">
         It's written for technical leads —{" "}
         <span className="italic-accent">CTO, head of data, SRE</span> — who
         need to validate before they install. If you find an outdated number,
@@ -617,11 +617,11 @@ function ChapterFiveBody() {
 
       <h2
         id="where-it-runs"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Where the pixel runs
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         All event processing runs in owned infrastructure in{" "}
         <strong className="font-semibold text-ink">EU</strong> —
         European Union, no traffic transiting the United States, no
@@ -630,7 +630,7 @@ function ChapterFiveBody() {
         non-EEA sub-processor in the service, Resend (US), sends account
         emails under SCCs and the DPF and never receives visitor data.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The reason is operational before it is legal: a single region means a
         single surface to audit and maintain. The legal reason — Schrems II —
         follows from it.
@@ -644,13 +644,13 @@ function ChapterFiveBody() {
             { label: "Non-EEA sub-processors on visitor data", value: "0", sub: "Resend (US) only for account emails" },
           ].map((m) => (
             <div key={m.label} className="p-7">
-              <span className="block font-mono text-[0.68rem] uppercase tracking-[0.12em] text-text-tertiary mb-3">
+              <span className="block font-mono text-label uppercase tracking-[0.12em] text-text-tertiary mb-3">
                 {m.label}
               </span>
-              <span className="block font-sans text-[2rem] font-semibold text-ink leading-none tracking-[-0.02em]">
+              <span className="block font-sans text-title font-semibold text-ink leading-none tracking-[-0.02em]">
                 {m.value}
               </span>
-              <span className="block mt-2 text-[0.82rem] text-text-secondary">
+              <span className="block mt-2 text-small text-text-secondary">
                 {m.sub}
               </span>
             </div>
@@ -660,11 +660,11 @@ function ChapterFiveBody() {
 
       <h2
         id="latency"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Latency and client footprint
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         The pixel weighs{" "}
         <strong className="font-semibold text-ink">about 2.2 KB</strong>{" "}
         uncompressed and loads asynchronously — it doesn't block document render,
@@ -673,13 +673,13 @@ function ChapterFiveBody() {
       </p>
 
       <blockquote
-        className="my-10 border-l-[3px] pl-6 py-2 italic text-[1.15rem] leading-[1.55] text-ink"
+        className="my-10 border-l-[3px] pl-6 py-2 italic text-lede leading-[1.55] text-ink"
         style={{ borderColor: "#2E5C8A" }}
       >
         "Measuring more data cannot come at the cost of the user. If
         measurement degrades experience, we have broken the most important
         part of the product."
-        <footer className="not-italic text-[0.85rem] text-text-tertiary mt-3 font-normal">
+        <footer className="not-italic text-small text-text-tertiary mt-3 font-normal">
           — Internal operating principle
         </footer>
       </blockquote>
@@ -693,13 +693,13 @@ function ChapterFiveBody() {
             { label: "Blocks render", value: "No", sub: "async + defer" },
           ].map((m) => (
             <div key={m.label} className="p-5 sm:p-6">
-              <span className="block font-mono text-[0.62rem] uppercase tracking-[0.12em] text-text-tertiary mb-2">
+              <span className="block font-mono text-label uppercase tracking-[0.12em] text-text-tertiary mb-2">
                 {m.label}
               </span>
-              <span className="block font-sans text-[1.5rem] sm:text-[1.75rem] font-semibold text-ink leading-none tracking-[-0.02em]">
+              <span className="block font-sans text-h3 sm:text-title font-semibold text-ink leading-none tracking-[-0.02em]">
                 {m.value}
               </span>
-              <span className="block mt-1.5 text-[0.76rem] text-text-secondary">
+              <span className="block mt-1.5 text-label text-text-secondary">
                 {m.sub}
               </span>
             </div>
@@ -707,24 +707,24 @@ function ChapterFiveBody() {
         </div>
       </div>
 
-      <p className="text-[0.85rem] text-text-tertiary mb-10 italic">
+      <p className="text-small text-text-tertiary mb-10 italic">
         Figures measured in production over the last quarter. Next revision:
         August 2026.
       </p>
 
       <h2
         id="scale"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Capacity and scaling
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         The ingestion backend is a horizontally scalable Go service backed by
         ClickHouse. Each node processes events in batches with disk
         confirmation before returning a response — no silent event loss
         during traffic spikes.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Today we process traffic peaks for customers handling billions of
         events per month. The architecture is sized to absorb 5x without
         structural changes.
@@ -732,11 +732,11 @@ function ChapterFiveBody() {
 
       <h2
         id="availability"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Availability and SLAs
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Scale+ plans include a 99.9% SLA on ingestion and dashboard
         availability. Twelve-month history is published at{" "}
         <a
@@ -750,11 +750,11 @@ function ChapterFiveBody() {
 
       <h2
         id="what-we-dont-measure"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         What we don't measure
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         By architecture, there are things the pixel{" "}
         <em className="italic-accent">cannot</em> capture — not in this
         chapter, not in any other. We do not identify individuals, we do not
@@ -784,13 +784,13 @@ function ChapterNineBody() {
       title: "We won't do multi-touch attribution",
       body: (
         <>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             The pitch for multi-touch is seductive: every channel that
             contributed to a conversion gets credit, weighted by some model —
             linear, time-decay, position-based, data-driven. The math is
             sophisticated. The marketing decks are colorful.
           </p>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             The problem is the input. Multi-touch attribution requires
             per-user, cross-session, cross-device journey reconstruction. In
             Europe, after consent rejection, ITP, and ad blockers, the
@@ -806,7 +806,7 @@ function ChapterNineBody() {
             of consenting Chrome users. The output isn't measurement — it's an
             algorithm hallucinating about what everyone else did.
           </p>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             We do session-scoped last-click, reconciled with real orders. It's an older model. It's a
             less impressive demo. It moves budget more correctly because it
             isn't making up the inputs.
@@ -822,20 +822,20 @@ function ChapterNineBody() {
       title: "We won't reconstruct sessions",
       body: (
         <>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             Session reconstruction stitches events together by user identifier
             into a chronological journey — landing page, time on site, scroll
             depth, interaction sequence, exit or conversion. It's the data
             model behind customer journey analytics, funnel diagrams, and
             session replay tools.
           </p>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             To do it, you need a persistent identifier per visitor — cookies,
             localStorage, fingerprint, login state. Each one creates
             regulatory exposure under ePrivacy article 5(3) and reintroduces
             the very data we exited to avoid.
           </p>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             What we do instead is aggregate event measurement. We can tell you
             that 4,221 visitors landed on /product-X yesterday, that 312 added
             to cart, that 47 converted, broken down by source and device. We
@@ -843,7 +843,7 @@ function ChapterNineBody() {
             scrolled to 87% before leaving. That data does not exist in our
             system.
           </p>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             If session-level inspection is critical to your workflow, tools
             like Hotjar, FullStory, or Contentsquare were built for it. We
             were not.
@@ -859,13 +859,13 @@ function ChapterNineBody() {
       title: "We won't identify individuals",
       body: (
         <>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             Identifying individuals — by login, email hash, deterministic
             fingerprint, or enriched third-party data — is the foundation of
             most "modern" analytics stacks. It's how CDPs work. It's how
             Salesforce, HubSpot, and Segment build profiles.
           </p>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             We won't store an identifier that can be resolved back to a
             person over time. The session identifier we do handle is
             pseudonymised data, not anonymous: the device hash computed in
@@ -873,7 +873,7 @@ function ChapterNineBody() {
             then destroyed, so visits cannot be linked across days. There is no profile, email or user ID in
             our database to expose, to subpoena, or to leak.
           </p>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             The trade-off is real: we cannot do retargeting cohorts, CDP
             enrichment, or personalized email triggers. Those workflows
             belong in tools designed for them, with the legal framework they
@@ -890,7 +890,7 @@ function ChapterNineBody() {
       title: "We won't keep a fingerprint",
       body: (
         <>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             Browser fingerprinting — combining user agent, screen resolution,
             fonts, canvas hash, audio context, and a few dozen other signals
             into a near-unique browser identifier — is the loophole many
@@ -898,7 +898,7 @@ function ChapterNineBody() {
             working. Under ePrivacy article 5(3), it is legally equivalent to
             setting a cookie and requires consent.
           </p>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             We do compute one short-lived value from the browser, and we say
             so. To group the hits of a visit, the tracker hashes the site's
             account ID with a handful of browser characteristics: user agent,
@@ -916,7 +916,7 @@ function ChapterNineBody() {
             question. A persistent fingerprint that follows a browser could
             not rely on it. IPs are not stored. Canvas, fonts, and audio context are never collected.
           </p>
-          <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+          <p className="text-body leading-[1.75] text-ink mb-5">
             This constraint costs us a little — some bot-detection signals
             would be easier with fingerprint inputs, so we use other
             heuristics instead. We will not use the technique just because it
@@ -931,7 +931,7 @@ function ChapterNineBody() {
 
   return (
     <div className="prose-open">
-      <p className="text-[1.25rem] leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
+      <p className="text-lede leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
         Most analytics vendors talk about what they do. This chapter is about
         what we don't — and why. Each section names a feature you might
         expect, says we won't ship it, and explains the reasoning. Together
@@ -939,7 +939,7 @@ function ChapterNineBody() {
         could.
       </p>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-14">
+      <p className="text-body leading-[1.75] text-ink mb-14">
         None of what follows is a technical limitation. Each "no" is a feature
         we could ship and a market we could expand into. We are{" "}
         <em className="italic-accent">choosing not to</em>. This chapter
@@ -955,13 +955,13 @@ function ChapterNineBody() {
           <div className="flex items-baseline gap-5 mb-6">
             <span
               aria-hidden="true"
-              className="font-mono text-[0.82rem] font-semibold uppercase tracking-[0.12em] text-text-tertiary shrink-0"
+              className="font-mono text-small font-semibold uppercase tracking-[0.12em] text-text-tertiary shrink-0"
             >
               × {limit.number}
             </span>
             <h2
               id={limit.id}
-              className="font-sans text-[1.95rem] sm:text-[2.35rem] font-semibold text-ink leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+              className="font-sans text-title sm:text-h2 font-semibold text-ink leading-[1.1] tracking-[-0.025em] scroll-mt-24"
             >
               {limit.title}
             </h2>
@@ -970,10 +970,10 @@ function ChapterNineBody() {
           {limit.body}
 
           <div className="mt-7 pl-5 border-l-2 border-brand">
-            <span className="block font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-brand mb-1.5">
+            <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand mb-1.5">
               What we do instead
             </span>
-            <p className="text-[0.95rem] leading-[1.55] text-ink m-0">
+            <p className="text-small leading-[1.55] text-ink m-0">
               {limit.instead}
             </p>
           </div>
@@ -996,18 +996,18 @@ function ChapterNineBody() {
           />
           <div className="relative p-8 sm:p-12">
             <span
-              className="font-mono text-[0.7rem] font-semibold uppercase tracking-[0.14em]"
+              className="font-mono text-label font-semibold uppercase tracking-[0.14em]"
               style={{ color: "#CBFF3D" }}
             >
               × 05 · Why this is a position
             </span>
             <h2
               id="why"
-              className="mt-5 font-sans text-[1.95rem] sm:text-[2.35rem] font-semibold leading-[1.15] tracking-[-0.025em] text-dark-text scroll-mt-24"
+              className="mt-5 font-sans text-title sm:text-h2 font-semibold leading-[1.15] tracking-[-0.025em] text-dark-text scroll-mt-24"
             >
               Each "no" is the shape of the product.
             </h2>
-            <p className="mt-7 text-[1.05rem] leading-[1.75] text-dark-text-secondary">
+            <p className="mt-7 text-body leading-[1.75] text-dark-text-secondary">
               If we shipped multi-touch on partial data, we would sell a
               hallucination. If we reconstructed sessions, we would introduce
               regulatory exposure for our customers. If we identified
@@ -1015,7 +1015,7 @@ function ChapterNineBody() {
               hold. If we kept a persistent fingerprint, we would be cookieless
               in name only.
             </p>
-            <p className="mt-5 text-[1.05rem] leading-[1.75] text-dark-text-secondary">
+            <p className="mt-5 text-body leading-[1.75] text-dark-text-secondary">
               Each refusal makes the product narrower. Each refusal also makes
               it{" "}
               <span
@@ -1027,7 +1027,7 @@ function ChapterNineBody() {
               — by us, in front of a DPO, in front of an auditor, in front of
               an algorithm being held accountable for what it optimised.
             </p>
-            <p className="mt-5 text-[1.05rem] leading-[1.75] text-dark-text-secondary">
+            <p className="mt-5 text-body leading-[1.75] text-dark-text-secondary">
               You can build a wider product or a defensible one. We chose the
               second.
             </p>
@@ -1035,7 +1035,7 @@ function ChapterNineBody() {
         </div>
       </section>
 
-      <p className="mt-14 text-[0.9rem] text-text-tertiary italic">
+      <p className="mt-14 text-small text-text-tertiary italic">
         If the vocabulary in this chapter sounded specific, that's because it
         is. The{" "}
         <Link
@@ -1108,7 +1108,7 @@ function ChapterThreeBody() {
 
   return (
     <div className="prose-open">
-      <p className="text-[1.25rem] leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
+      <p className="text-lede leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
         "Measured data" is one of those phrases that sounds obvious until you
         try to define it. This chapter draws the line — what we mean when we
         say Sealmetrics counts rather than models, what GA4 means when it shows the
@@ -1116,7 +1116,7 @@ function ChapterThreeBody() {
         problem, not a vocabulary one.
       </p>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-14">
+      <p className="text-body leading-[1.75] text-ink mb-14">
         Written for measurement leads, performance marketers, and anyone who
         has to defend a conversion number to <span className="italic-accent">finance</span>.
       </p>
@@ -1124,11 +1124,11 @@ function ChapterThreeBody() {
       {/* Section 1 · The cascade */}
       <h2
         id="the-cascade"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Where the gap comes from
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         There is no universal figure for how much traffic GA4 misses. There
         is a mechanism: three stages that every analytics tool relying on
         client-side cookies is exposed to. GA4 doesn&rsquo;t see part of your
@@ -1136,7 +1136,7 @@ function ChapterThreeBody() {
         restrictions, plus sampling on top. How much depends on the store and
         the channel.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Each stage applies to the visitors the previous one left — the
         cascade is <em className="italic-accent">multiplicative</em>, not
         additive.
@@ -1151,19 +1151,19 @@ function ChapterThreeBody() {
               className="p-6 sm:p-7 grid grid-cols-[auto_1fr] sm:grid-cols-[120px_140px_1fr] gap-x-6 gap-y-3 items-baseline"
             >
               <div className="col-span-2 sm:col-span-1">
-                <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary mb-1">
+                <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary mb-1">
                   {row.stage}
                 </span>
               </div>
               <div className="flex flex-col gap-1.5">
-                <span className="font-sans text-[2.25rem] sm:text-[2.5rem] font-semibold text-ink leading-none tracking-[-0.025em]">
+                <span className="font-sans text-h2 font-semibold text-ink leading-none tracking-[-0.025em]">
                   {row.figure}
                 </span>
-                <span className="font-mono text-[0.62rem] uppercase tracking-[0.1em] text-text-tertiary">
+                <span className="font-mono text-label uppercase tracking-[0.1em] text-text-tertiary">
                   {row.figureNote}
                 </span>
               </div>
-              <p className="text-[0.92rem] leading-[1.55] text-text-secondary col-span-2 sm:col-span-1 m-0">
+              <p className="text-small leading-[1.55] text-text-secondary col-span-2 sm:col-span-1 m-0">
                 <strong className="font-semibold text-ink">
                   {row.label}.
                 </strong>{" "}
@@ -1174,12 +1174,12 @@ function ChapterThreeBody() {
         </div>
       </div>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         Which is why "we'll improve our consent UX" doesn't recover the loss
         — it only narrows the first stage. Ad blockers and browser
         restrictions still apply to everyone who accepts.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         A mechanism is not a number. To put a size on the gap you have to
         measure it, and here is what one store showed. Incapto, a specialty coffee
         brand on Shopify, ran GA4 with Consent Mode and Sealmetrics side by
@@ -1195,7 +1195,7 @@ function ChapterThreeBody() {
         </Link>
         .
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         The more useful finding is where the gap sat. Against GA4, Sealmetrics
         saw 11% more direct traffic, 62% more organic search, 73% more
         affiliate and 133% more organic social. The channels that bring new
@@ -1203,7 +1203,7 @@ function ChapterThreeBody() {
         more important than it is. That is a budget problem before it is a
         measurement one.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         You can estimate your own gap before measuring it with our{" "}
         <Link
           href="/data-loss-calculator"
@@ -1214,7 +1214,7 @@ function ChapterThreeBody() {
         .
       </p>
 
-      <p className="text-[0.85rem] text-text-tertiary mb-10 italic">
+      <p className="text-small text-text-tertiary mb-10 italic">
         The consent range is our experience with clients, not a market
         average; ad blockers and browser restrictions vary too much by
         audience to state as one number. The Incapto figures are measured on
@@ -1231,22 +1231,22 @@ function ChapterThreeBody() {
       {/* Section 2 · Sampling */}
       <h2
         id="sampling-vs-complete"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Sampling vs counting every hit received
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         What reaches the dashboard is already partial. The dashboard, in
         turn, samples it.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         GA4 applies sampling when a query exceeds certain thresholds — by
         default, 10 million events per query in the standard tier. Above
         that, it analyses a subset of events and extrapolates the result.
         The report is presented as a measurement. It is an estimate of a
         measurement.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The sampling rate is not always surfaced. Some reports show a
         "sampled data" warning; many do not. For high-volume eCommerce sites
         with deep filters, the analysed ratio can drop below{" "}
@@ -1255,7 +1255,7 @@ function ChapterThreeBody() {
       </p>
 
       <blockquote
-        className="my-10 border-l-[3px] pl-6 py-2 italic text-[1.15rem] leading-[1.55] text-ink"
+        className="my-10 border-l-[3px] pl-6 py-2 italic text-lede leading-[1.55] text-ink"
         style={{ borderColor: "#2E5C8A" }}
       >
         "What appears as a 1.3% conversion rate is a calculation on a sample
@@ -1263,7 +1263,7 @@ function ChapterThreeBody() {
         is a coin toss dressed as analytics."
       </blockquote>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Sealmetrics does not sample. Every event lands in ClickHouse at full
         resolution. A query against 4 billion events queries 4 billion
         events. We pay for the storage and the compute so that the answer
@@ -1273,23 +1273,23 @@ function ChapterThreeBody() {
       {/* Section 3 · Modeling */}
       <h2
         id="modeling-vs-measuring"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Modeling vs measuring
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         When GA4 cannot measure — because consent was rejected, the ad
         blocker stripped the request, the cookie expired — it does not leave
         the cell empty. It models.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         "Modelled conversions", "behavioural modelling", "consent mode v2":
         all variants of the same mechanism. A regression trained on the
         events GA4 can see predicts the events it cannot. The output is
         reported as a number, indistinguishable in the UI from anything that
         was actually observed.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Modelling has legitimate uses — directional analysis, time-series
         smoothing, exploratory work. Optimising a media budget against
         modelled conversions is not one of them. The bidding algorithm
@@ -1301,13 +1301,13 @@ function ChapterThreeBody() {
 
       {/* Definition card */}
       <div className="my-12 rounded-[14px] border border-warm-100 bg-paper/60 p-7">
-        <span className="block font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-brand mb-3">
+        <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand mb-3">
           Definition
         </span>
-        <p className="font-sans text-[1.25rem] leading-[1.5] text-ink m-0 mb-3 font-medium">
+        <p className="font-sans text-lede leading-[1.5] text-ink m-0 mb-3 font-medium">
           <em className="italic-accent">Measured</em> means counted.
         </p>
-        <p className="text-[0.98rem] leading-[1.65] text-ink m-0">
+        <p className="text-body leading-[1.65] text-ink m-0">
           Sampled is a degradation. Modelled is an inference. Each step away
           from <em>counted</em> is a step further from a decision being
           defensible. Wherever Open talks about measured data, it means: the
@@ -1319,11 +1319,11 @@ function ChapterThreeBody() {
       {/* Section 4 · Where we sit */}
       <h2
         id="where-we-sit"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Where Sealmetrics sits
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Three tiers operate in analytics today. The category matters because
         comparisons across tiers are dishonest — and most published
         comparisons quietly are.
@@ -1341,22 +1341,22 @@ function ChapterThreeBody() {
               }`}
             >
               <div className="flex items-baseline gap-3 mb-3">
-                <span className="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary">
+                <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary">
                   {tier.label}
                 </span>
                 {tier.active && (
-                  <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-brand">
+                  <span className="font-mono text-label font-semibold uppercase tracking-[0.12em] text-brand">
                     · we operate here
                   </span>
                 )}
               </div>
-              <h3 className="font-sans text-[1.3rem] font-semibold text-ink leading-snug mb-1">
+              <h3 className="font-sans text-lede font-semibold text-ink leading-snug mb-1">
                 {tier.title}
               </h3>
-              <p className="text-[0.85rem] text-text-tertiary font-mono mb-3 m-0">
+              <p className="text-small text-text-tertiary font-mono mb-3 m-0">
                 {tier.examples}
               </p>
-              <p className="text-[1rem] leading-[1.7] text-ink m-0">
+              <p className="text-body leading-[1.7] text-ink m-0">
                 {tier.note}
               </p>
             </div>
@@ -1364,14 +1364,14 @@ function ChapterThreeBody() {
         </div>
       </div>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         Sealmetrics competes in Tier 1. The lightweight tools are not
         competitors — they are the right choice for a different problem. If
         you are evaluating Sealmetrics, you are not choosing between us and
         Plausible. You are choosing between measured, unmodelled data and the
         budget consequences of the alternative.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The rest of Open builds on this definition.{" "}
         <Link
           href="/open/architecture-and-performance"
@@ -1398,7 +1398,7 @@ function ChapterThreeBody() {
         .
       </p>
 
-      <p className="mt-14 text-[0.9rem] text-text-tertiary italic">
+      <p className="mt-14 text-small text-text-tertiary italic">
         Continue with{" "}
         <Link
           href="/open/architecture-and-performance"
@@ -1427,14 +1427,14 @@ function ChapterSixBody() {
 
   return (
     <div className="prose-open">
-      <p className="text-[1.25rem] leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
+      <p className="text-lede leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
         Most analytics vendors meet GDPR by adding things — consent banners,
         cookie disclaimers, processing agreements, sub-processor lists,
         transfer impact assessments. The compliance budget grows. The product
         stays the same.
       </p>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         We took the opposite route and designed the product with GDPR in
         mind: no cookies, nothing stored on the device, no persistent
         identifier, and no cross-border transfer of visitor data to justify.
@@ -1446,7 +1446,7 @@ function ChapterSixBody() {
         assess on its own. That is our own assessment, not a certification.
       </p>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-14">
+      <p className="text-body leading-[1.75] text-ink mb-14">
         This chapter is written for DPOs, legal teams, and procurement leads
         — the people who have to sign that everything checks out. The
         signable artefacts live at{" "}
@@ -1462,16 +1462,16 @@ function ChapterSixBody() {
       {/* Section 1 · GDPR */}
       <h2
         id="gdpr-architecture"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Designed with GDPR in mind
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         GDPR distinguishes six lawful bases for processing personal data:
         consent (Art. 6(1)(a)), contract, legal obligation, vital interests,
         public interest, and legitimate interest (Art. 6(1)(f)).
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         The default route in analytics is consent — the user agrees to be
         tracked, the cookie fires, the data is processed. This is what GA4
         requires. It is also what fails: in our experience with clients,
@@ -1486,7 +1486,7 @@ function ChapterSixBody() {
         measurable population shrinks further, by an amount that depends on
         the store.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         Sealmetrics stores nothing on the device and keeps no profile, email
         or user ID. What we report is aggregate event data — a
         request hit /product-X, originated from a referrer, on a device
@@ -1495,17 +1495,17 @@ function ChapterSixBody() {
         session identifier is re-keyed daily, so no persistent identifier is stored. During the day it is a pseudonym, and pseudonymised
         data is still personal data under GDPR, so it needs a lawful basis.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         For the session identifier (pseudonymised on the server with a
         salt that changes daily, used to group the hits of a visit for
         last-click attribution), the lawful basis is Article 6(1)(f) — legitimate interest in measuring a customer's own website.
       </p>
 
       <div className="my-12 rounded-[14px] border border-warm-100 bg-paper/60 p-7">
-        <span className="block font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-brand mb-3">
+        <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand mb-3">
           External framework reference
         </span>
-        <p className="text-[1rem] leading-[1.7] text-ink m-0">
+        <p className="text-body leading-[1.7] text-ink m-0">
           The Spanish AEPD and the French CNIL both describe the conditions
           under which audience measurement can be exempt from consent.
           Sealmetrics was designed with those conditions in mind, and our
@@ -1519,29 +1519,29 @@ function ChapterSixBody() {
       {/* Section 2 · ePrivacy */}
       <h2
         id="eprivacy"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         ePrivacy and the cookie question
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         GDPR governs personal data. ePrivacy governs{" "}
         <em className="italic-accent">access to terminal equipment</em>. They
         overlap but they are not the same regulation, and a tool can be
         GDPR-clean while being ePrivacy-dirty.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         ePrivacy Article 5(3) is the relevant clause. Storing or accessing
         information on a user's terminal equipment requires prior consent —
         unless it is strictly necessary for a service the user requested.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         Cookies trigger Article 5(3). So do localStorage, sessionStorage,
         IndexedDB, the Cache API, and — crucially — fingerprinting techniques
         that read back terminal information. ePrivacy does not care whether
         the data is personal; it cares whether the technique accesses the
         terminal.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Sealmetrics stores nothing on the terminal: no terminal storage is
         set, no terminal storage is read. The pixel sends a single HTTPS
         POST with the event payload. To group the hits of a visit, it does
@@ -1561,19 +1561,19 @@ function ChapterSixBody() {
       </p>
 
       <blockquote
-        className="my-10 border-l-[3px] pl-6 py-2 italic text-[1.15rem] leading-[1.55] text-ink"
+        className="my-10 border-l-[3px] pl-6 py-2 italic text-lede leading-[1.55] text-ink"
         style={{ borderColor: "#2E5C8A" }}
       >
         "Nothing is stored on the terminal, and what is read serves only
         the site's own audience statistics, with an identifier that rotates
         daily. Whether that is enough to measure without consent is for your
         authority's criteria and your DPO to decide."
-        <footer className="not-italic text-[0.85rem] text-text-tertiary mt-3 font-normal">
+        <footer className="not-italic text-small text-text-tertiary mt-3 font-normal">
           — The one-line summary of this section
         </footer>
       </blockquote>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The legal-and-product boundary that produces this design is the
         same one{" "}
         <Link
@@ -1589,11 +1589,11 @@ function ChapterSixBody() {
       {/* Section 3 · Schrems II */}
       <h2
         id="schrems-ii"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Schrems II and data transfers
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         Schrems II (Court of Justice EU, July 2020) invalidated the Privacy
         Shield framework that previously legitimised US-based processing of
         European personal data. Post-Schrems II, transferring personal data
@@ -1602,7 +1602,7 @@ function ChapterSixBody() {
         Assessment (TIA) demonstrating that US surveillance laws do not
         compromise the data subject's rights.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         In practice this is impossible to demonstrate for most setups. The
         US Cloud Act, FISA Section 702, and Executive Order 12333 give US
         authorities broad access to data held by US companies regardless of
@@ -1610,7 +1610,7 @@ function ChapterSixBody() {
         Privacy Shield's successor — is currently being challenged on the
         same grounds.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Sealmetrics avoids this entirely. All visitor-data processing — pixel
         ingestion, validation, attribution, storage — runs in owned
         infrastructure in{" "}
@@ -1626,7 +1626,7 @@ function ChapterSixBody() {
         </Link>{" "}
         for the infrastructure detail.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The corresponding TIA is not a defensive document we write to
         justify a decision. There is no visitor-data transfer to assess.
       </p>
@@ -1634,11 +1634,11 @@ function ChapterSixBody() {
       {/* Comparison table */}
       <h2
         id="dpa-tpsr"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         DPA and Security Overview
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Before the document set, a side-by-side that DPOs tend to ask for
         early — what GA4 needs to remain compliant for an EU eCommerce
         deployment, versus what Sealmetrics needs.
@@ -1647,29 +1647,29 @@ function ChapterSixBody() {
       <div className="my-10 rounded-[14px] border border-warm-100 bg-white overflow-hidden">
         <div className="grid grid-cols-[1.4fr_1fr_1fr] divide-y divide-warm-100">
           <div className="p-4 sm:p-5 bg-paper/60 border-b border-warm-100">
-            <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary">
+            <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary">
               Requirement
             </span>
           </div>
           <div className="p-4 sm:p-5 bg-paper/60 border-b border-warm-100 border-l border-l-warm-100">
-            <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary">
+            <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary">
               GA4
             </span>
           </div>
           <div className="p-4 sm:p-5 bg-paper/60 border-b border-warm-100 border-l border-l-warm-100">
-            <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-brand">
+            <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand">
               Sealmetrics
             </span>
           </div>
           {comparison.map((row) => (
             <div key={row.req} className="contents">
-              <div className="p-4 sm:p-5 text-[0.92rem] text-ink leading-snug">
+              <div className="p-4 sm:p-5 text-small text-ink leading-snug">
                 {row.req}
               </div>
-              <div className="p-4 sm:p-5 text-[0.92rem] text-text-secondary leading-snug border-l border-l-warm-100">
+              <div className="p-4 sm:p-5 text-small text-text-secondary leading-snug border-l border-l-warm-100">
                 {row.ga4}
               </div>
-              <div className="p-4 sm:p-5 text-[0.92rem] text-ink leading-snug border-l border-l-warm-100 font-medium">
+              <div className="p-4 sm:p-5 text-small text-ink leading-snug border-l border-l-warm-100 font-medium">
                 {row.us}
               </div>
             </div>
@@ -1677,7 +1677,7 @@ function ChapterSixBody() {
         </div>
       </div>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         Every plan includes the Data Processing Agreement (DPA): the Terms
         of Service incorporate it, so it applies from the moment you accept
         them, before any data flows. We are the data processor; you are the
@@ -1687,12 +1687,12 @@ function ChapterSixBody() {
         organisational measures, data-subject rights handling, and breach
         notification timelines.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         DPA and Security Overview published; further documentation on request.
         What procurement and security teams usually ask for first is already
         in the DPA:
       </p>
-      <ul className="text-[1.02rem] leading-[1.7] text-ink mb-10 pl-0 list-none space-y-2">
+      <ul className="text-body leading-[1.7] text-ink mb-10 pl-0 list-none space-y-2">
         {[
           "Technical and organisational measures (TOMs) — DPA Annex 2",
           "Sub-processor list — DPA Annex 3",
@@ -1706,7 +1706,7 @@ function ChapterSixBody() {
           </li>
         ))}
       </ul>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The Security Overview is published on{" "}
         <Link
           href="/security"
@@ -1717,7 +1717,7 @@ function ChapterSixBody() {
         ; anything else your review needs, ask us for it.
       </p>
 
-      <p className="mt-14 text-[0.9rem] text-text-tertiary italic">
+      <p className="mt-14 text-small text-text-tertiary italic">
         Continue with{" "}
         <Link
           href="/open/how-we-price"
@@ -1815,7 +1815,7 @@ function ChapterTwoBody() {
 
   return (
     <div className="prose-open">
-      <p className="text-[1.25rem] leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
+      <p className="text-lede leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
         Every company running digital marketing already knows the problem.
         A large share of their analytics data is missing — on one store
         measured side by side for 48 days, 29% of visits never reached GA4.
@@ -1823,7 +1823,7 @@ function ChapterTwoBody() {
         in ways that cannot be untangled after the fact.
       </p>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-14">
+      <p className="text-body leading-[1.75] text-ink mb-14">
         This chapter is not about teaching you that — you already know it.
         It is about the line between companies that have made peace with
         broken data and companies that{" "}
@@ -1834,11 +1834,11 @@ function ChapterTwoBody() {
       {/* Section 1 · The numbers */}
       <h2
         id="the-numbers"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         The numbers everyone already knows
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The pain shows up in three layers. Each one is measurable, broadly
         known among practitioners, and not specific to any industry or
         geography.
@@ -1852,18 +1852,18 @@ function ChapterTwoBody() {
               className="p-6 sm:p-7 grid grid-cols-1 sm:grid-cols-[160px_1fr] gap-x-7 gap-y-3 items-baseline"
             >
               <div>
-                <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary mb-2">
+                <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary mb-2">
                   Layer {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="block font-sans text-[2.5rem] font-semibold text-ink leading-none tracking-[-0.025em]">
+                <span className="block font-sans text-h2 font-semibold text-ink leading-none tracking-[-0.025em]">
                   {n.figure}
                 </span>
               </div>
               <div>
-                <p className="text-[1rem] font-medium text-ink leading-snug m-0 mb-1.5">
+                <p className="text-body font-medium text-ink leading-snug m-0 mb-1.5">
                   {n.label}
                 </p>
-                <p className="text-[0.92rem] leading-[1.6] text-text-secondary m-0">
+                <p className="text-small leading-[1.6] text-text-secondary m-0">
                   {n.detail}
                 </p>
               </div>
@@ -1872,7 +1872,7 @@ function ChapterTwoBody() {
         </div>
       </div>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         The compound result: marketing teams optimise budget against a
         sample that is incomplete, biased, and wrongly labelled — and they
         know it. The cascade behind the first number is detailed in{" "}
@@ -1888,22 +1888,22 @@ function ChapterTwoBody() {
       {/* Section 2 · The operator */}
       <h2
         id="the-operator"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         The operator we build for
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         The differentiator is not the size of the company. It is not the
         industry. It is not the headquarters. Companies that fit our profile
         operate in every market we ship to — retail, travel, finance,
         subscription, B2B — and across every continent we have measured.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         What sets them apart is one decision: they have stopped accepting
         the dashboard as ground truth.
       </p>
 
-      <ul className="text-[1.02rem] leading-[1.7] text-ink mb-10 pl-0 list-none space-y-5">
+      <ul className="text-body leading-[1.7] text-ink mb-10 pl-0 list-none space-y-5">
         {[
           {
             name: "Refuses to make material budget decisions on broken data.",
@@ -1926,7 +1926,7 @@ function ChapterTwoBody() {
             <strong className="block font-semibold text-ink mb-1">
               {row.name}
             </strong>
-            <span className="block text-[0.95rem] leading-[1.6] text-text-secondary">
+            <span className="block text-small leading-[1.6] text-text-secondary">
               {row.note}
             </span>
           </li>
@@ -1934,7 +1934,7 @@ function ChapterTwoBody() {
       </ul>
 
       <blockquote
-        className="my-10 border-l-[3px] pl-6 py-2 italic text-[1.15rem] leading-[1.55] text-ink"
+        className="my-10 border-l-[3px] pl-6 py-2 italic text-lede leading-[1.55] text-ink"
         style={{ borderColor: "#2E5C8A" }}
       >
         "The common factor is the refusal, not the profile. Customers fit
@@ -1946,11 +1946,11 @@ function ChapterTwoBody() {
       {/* Section 3 · Personas */}
       <h2
         id="personas"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         The personas who push for change
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Three roles tend to drive evaluation. Each one cares about a
         different layer of the same problem.
       </p>
@@ -1959,20 +1959,20 @@ function ChapterTwoBody() {
         <div className="grid grid-cols-1 divide-y divide-warm-100">
           {personas.map((p, i) => (
             <div key={p.role} className="p-7">
-              <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-brand mb-3">
+              <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand mb-3">
                 Persona {String(i + 1).padStart(2, "0")}
               </span>
-              <h3 className="font-sans text-[1.25rem] font-semibold text-ink leading-snug mb-3">
+              <h3 className="font-sans text-lede font-semibold text-ink leading-snug mb-3">
                 {p.role}
               </h3>
-              <p className="text-[0.95rem] leading-[1.65] text-ink mb-2">
-                <span className="font-mono text-[0.7rem] uppercase tracking-[0.1em] text-text-tertiary mr-2">
+              <p className="text-small leading-[1.65] text-ink mb-2">
+                <span className="font-mono text-label uppercase tracking-[0.1em] text-text-tertiary mr-2">
                   Owns
                 </span>
                 {p.owns}
               </p>
-              <p className="text-[0.95rem] leading-[1.65] text-ink m-0">
-                <span className="font-mono text-[0.7rem] uppercase tracking-[0.1em] text-text-tertiary mr-2">
+              <p className="text-small leading-[1.65] text-ink m-0">
+                <span className="font-mono text-label uppercase tracking-[0.1em] text-text-tertiary mr-2">
                   Yes
                 </span>
                 {p.yes}
@@ -1982,7 +1982,7 @@ function ChapterTwoBody() {
         </div>
       </div>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The DPO, CTO, and procurement leads come in later, after the
         marketing function has decided the product is worth pursuing.
       </p>
@@ -1990,11 +1990,11 @@ function ChapterTwoBody() {
       {/* Section 4 · When we don't fit */}
       <h2
         id="when-we-dont-fit"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         When we don't fit
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Honest disqualifications save quarters. None of them is about
         sector, country, or revenue band. They are about the relationship
         to the problem.
@@ -2003,12 +2003,12 @@ function ChapterTwoBody() {
       <div className="my-10 rounded-[14px] border border-warm-100 bg-white overflow-hidden">
         <div className="grid grid-cols-2 divide-x divide-warm-100">
           <div className="p-5 sm:p-7 bg-paper/40 border-b border-warm-100">
-            <span className="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-brand">
+            <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand">
               You fit
             </span>
           </div>
           <div className="p-5 sm:p-7 bg-paper/40 border-b border-warm-100">
-            <span className="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary">
+            <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary">
               You don't
             </span>
           </div>
@@ -2016,7 +2016,7 @@ function ChapterTwoBody() {
             {fit.map((item) => (
               <li
                 key={item}
-                className="text-[0.95rem] leading-[1.55] text-ink pl-4 relative"
+                className="text-small leading-[1.55] text-ink pl-4 relative"
               >
                 <span
                   aria-hidden="true"
@@ -2030,7 +2030,7 @@ function ChapterTwoBody() {
             {dontFit.map((item) => (
               <li
                 key={item}
-                className="text-[0.95rem] leading-[1.55] text-text-secondary pl-4 relative"
+                className="text-small leading-[1.55] text-text-secondary pl-4 relative"
               >
                 <span
                   aria-hidden="true"
@@ -2043,10 +2043,10 @@ function ChapterTwoBody() {
         </div>
       </div>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         Three patterns worth naming explicitly:
       </p>
-      <ul className="text-[1.02rem] leading-[1.7] text-ink mb-10 pl-0 list-none space-y-4">
+      <ul className="text-body leading-[1.7] text-ink mb-10 pl-0 list-none space-y-4">
         <li className="pl-5 relative">
           <span
             aria-hidden="true"
@@ -2091,7 +2091,7 @@ function ChapterTwoBody() {
         </li>
       </ul>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         For the cases where the product fit is wrong and the situation
         needs other hands, we work with four implementation partners. We
         do not take commission from referrals — we make them when the
@@ -2102,13 +2102,13 @@ function ChapterTwoBody() {
         <div className="grid grid-cols-1 divide-y divide-warm-100">
           {partners.map((p, i) => (
             <div key={p.name} className="p-7">
-              <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary mb-2">
+              <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary mb-2">
                 Partner {String(i + 1).padStart(2, "0")}
               </span>
-              <h3 className="font-sans text-[1.2rem] font-semibold text-ink leading-snug mb-2">
+              <h3 className="font-sans text-lede font-semibold text-ink leading-snug mb-2">
                 {p.name}
               </h3>
-              <p className="text-[0.95rem] leading-[1.65] text-ink m-0">
+              <p className="text-small leading-[1.65] text-ink m-0">
                 {p.strength}
               </p>
             </div>
@@ -2116,12 +2116,12 @@ function ChapterTwoBody() {
         </div>
       </div>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         If the product is not the right answer for your situation, ask us
         — the answer will be honest, not branded.
       </p>
 
-      <p className="mt-14 text-[0.9rem] text-text-tertiary italic">
+      <p className="mt-14 text-small text-text-tertiary italic">
         Continue with{" "}
         <Link
           href="/open/what-complete-data-means"
@@ -2552,7 +2552,7 @@ function ChapterElevenBody() {
     <div className="prose-open">
       <JsonLd data={definedTermSetSchema} />
 
-      <p className="text-[1.25rem] leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
+      <p className="text-lede leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
         Most glossaries are neutral on purpose. This one isn't. We use a
         handful of words in ways that differ from how the rest of the
         analytics industry uses them — and a few words we wish the industry
@@ -2560,7 +2560,7 @@ function ChapterElevenBody() {
         which.
       </p>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-14">
+      <p className="text-body leading-[1.75] text-ink mb-14">
         Each term links to the chapter that develops it. If you arrived here
         from another chapter looking for a one-line definition, the link
         beneath every term will take you back to the full treatment.
@@ -2568,7 +2568,7 @@ function ChapterElevenBody() {
 
       {/* Quick nav */}
       <div className="my-10 rounded-[14px] border border-warm-100 bg-paper/60 p-6">
-        <span className="block font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary mb-3">
+        <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary mb-3">
           Categories
         </span>
         <ul className="flex flex-wrap gap-x-5 gap-y-2 m-0 p-0 list-none">
@@ -2576,7 +2576,7 @@ function ChapterElevenBody() {
             <li key={s.id}>
               <a
                 href={`#${s.id}`}
-                className="text-[0.95rem] text-ink hover:text-brand no-underline border-b border-warm-200 hover:border-brand transition-colors"
+                className="text-small text-ink hover:text-brand no-underline border-b border-warm-200 hover:border-brand transition-colors"
               >
                 {s.label}
               </a>
@@ -2589,11 +2589,11 @@ function ChapterElevenBody() {
         <section key={section.id} className="mt-16">
           <h2
             id={section.id}
-            className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-0 mb-4 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+            className="font-sans text-title sm:text-h2 font-semibold text-ink mt-0 mb-4 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
           >
             {section.label}
           </h2>
-          <p className="text-[1.02rem] leading-[1.7] text-text-secondary mb-10 max-w-[58ch]">
+          <p className="text-body leading-[1.7] text-text-secondary mb-10 max-w-[58ch]">
             {section.intro}
           </p>
 
@@ -2606,24 +2606,24 @@ function ChapterElevenBody() {
               >
                 <dt>
                   <span
-                    className="block font-sans text-[1.05rem] font-semibold text-ink leading-snug"
+                    className="block font-sans text-body font-semibold text-ink leading-snug"
                   >
                     {t.term}
                   </span>
                   <a
                     href={`#${t.id}`}
-                    className="block font-mono text-[0.65rem] uppercase tracking-[0.12em] text-text-tertiary hover:text-brand no-underline mt-1"
+                    className="block font-mono text-label uppercase tracking-[0.12em] text-text-tertiary hover:text-brand no-underline mt-1"
                     aria-label={`Anchor link to ${t.term}`}
                   >
                     #{t.id}
                   </a>
                 </dt>
                 <dd className="m-0">
-                  <p className="text-[1rem] leading-[1.7] text-ink m-0">
+                  <p className="text-body leading-[1.7] text-ink m-0">
                     {t.body}
                   </p>
                   {t.chapterHref && t.chapterLabel && (
-                    <p className="mt-3 m-0 text-[0.85rem] text-text-tertiary">
+                    <p className="mt-3 m-0 text-small text-text-tertiary">
                       Develops in{" "}
                       <Link
                         href={t.chapterHref}
@@ -2641,7 +2641,7 @@ function ChapterElevenBody() {
         </section>
       ))}
 
-      <p className="mt-16 text-[1rem] leading-[1.7] text-ink">
+      <p className="mt-16 text-body leading-[1.7] text-ink">
         If a word we use feels imprecise, write to us — clarity in this
         document is part of the product. The standard reference glossary,
         with broader industry definitions, lives at{" "}
@@ -2654,7 +2654,7 @@ function ChapterElevenBody() {
         .
       </p>
 
-      <p className="mt-14 text-[0.9rem] text-text-tertiary italic">
+      <p className="mt-14 text-small text-text-tertiary italic">
         Open ends here for now.{" "}
         <Link
           href="/open"
@@ -2778,14 +2778,14 @@ function ChapterSevenBody() {
 
   return (
     <div className="prose-open">
-      <p className="text-[1.25rem] leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
+      <p className="text-lede leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
         Pricing is upstream of trust. If you cannot tell what you are paying
         for, what you will pay next quarter, and what is included by
         default, the rest of the product has to work twice as hard to be
         believed.
       </p>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-14">
+      <p className="text-body leading-[1.75] text-ink mb-14">
         This chapter explains the reasoning — what we charge for, the
         three plans, the comparison against the enterprise tier we
         replace, and what shows up on the invoice. The exact figures live
@@ -2802,18 +2802,18 @@ function ChapterSevenBody() {
       {/* Section 1 · What we charge for */}
       <h2
         id="what-we-charge-for"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         What we charge for and what we don't
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         We charge for{" "}
         <span className="italic-accent">human events</span> — not
         pageviews, not sessions, not unique visitors. Events triggered by
         real people doing things on your site: pageview, add-to-cart,
         conversion, form submission, click.
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The principle is short: pricing should reflect the value you
         extract, not the volume of data we happen to ingest. A scraper
         does not add value to either side. Charging for it would be a tax
@@ -2822,22 +2822,22 @@ function ChapterSevenBody() {
 
       <div className="my-12 grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="rounded-[14px] border border-warm-100 bg-white p-7">
-          <span className="block font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-brand mb-4">
+          <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand mb-4">
             What you pay for
           </span>
-          <p className="font-sans text-[1.1rem] font-semibold text-ink leading-snug m-0">
+          <p className="font-sans text-body font-semibold text-ink leading-snug m-0">
             Human events you measure.
           </p>
-          <p className="text-[0.92rem] leading-[1.6] text-text-secondary mt-3 m-0">
+          <p className="text-small leading-[1.6] text-text-secondary mt-3 m-0">
             Real visitor interactions. The number that maps to what your
             marketing team actually optimises against.
           </p>
         </div>
         <div className="rounded-[14px] border border-warm-100 bg-paper/60 p-7">
-          <span className="block font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary mb-4">
+          <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary mb-4">
             What is never an extra cost
           </span>
-          <ul className="text-[0.92rem] leading-[1.6] text-ink m-0 pl-0 list-none space-y-2">
+          <ul className="text-small leading-[1.6] text-ink m-0 pl-0 list-none space-y-2">
             {neverExtra.map((item) => (
               <li key={item} className="pl-4 relative">
                 <span
@@ -2855,11 +2855,11 @@ function ChapterSevenBody() {
       {/* Section 2 · Three plans */}
       <h2
         id="three-plans"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Three plans, one architecture
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         Every plan ships the same data architecture. The differences are
         volume, governance, support, and a small set of premium AI
         capabilities on Scale and above. The plans are stacked, not
@@ -2867,10 +2867,10 @@ function ChapterSevenBody() {
       </p>
 
       <div className="my-10 rounded-[14px] border border-warm-100 bg-paper/60 p-7">
-        <span className="block font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-brand mb-4">
+        <span className="block font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand mb-4">
           Included by default on every plan
         </span>
-        <ul className="text-[0.95rem] leading-[1.6] text-ink m-0 pl-0 list-none grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
+        <ul className="text-small leading-[1.6] text-ink m-0 pl-0 list-none grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
           {includedAlways.map((item) => (
             <li key={item} className="pl-4 relative">
               <span
@@ -2896,35 +2896,35 @@ function ChapterSevenBody() {
             <div className="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-x-8 gap-y-4 items-baseline">
               <div>
                 <div className="flex items-baseline gap-3 mb-3">
-                  <h3 className="font-sans text-[1.4rem] font-semibold text-ink leading-none m-0">
+                  <h3 className="font-sans text-h3 font-semibold text-ink leading-none m-0">
                     {p.name}
                   </h3>
                   {p.featured && (
-                    <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-brand">
+                    <span className="font-mono text-label font-semibold uppercase tracking-[0.12em] text-brand">
                       · Most picked
                     </span>
                   )}
                 </div>
-                <span className="block font-sans text-[1.85rem] font-semibold text-ink leading-none tracking-[-0.02em]">
+                <span className="block font-sans text-title font-semibold text-ink leading-none tracking-[-0.02em]">
                   {p.annual}
                 </span>
-                <span className="block mt-1 font-mono text-[0.72rem] uppercase tracking-[0.1em] text-text-tertiary">
+                <span className="block mt-1 font-mono text-label uppercase tracking-[0.1em] text-text-tertiary">
                   / mo · annual billing
                 </span>
                 {p.monthly !== "Custom" && (
-                  <span className="block mt-2 text-[0.82rem] text-text-secondary">
+                  <span className="block mt-2 text-small text-text-secondary">
                     or {p.monthly}/mo monthly
                   </span>
                 )}
-                <span className="block mt-3 font-mono text-[0.75rem] text-text-tertiary">
+                <span className="block mt-3 font-mono text-label text-text-tertiary">
                   {p.events} human events / mo
                 </span>
               </div>
               <div>
-                <p className="text-[1rem] leading-[1.65] text-ink m-0 mb-4">
+                <p className="text-body leading-[1.65] text-ink m-0 mb-4">
                   {p.desc}
                 </p>
-                <ul className="text-[0.92rem] leading-[1.55] text-ink m-0 pl-0 list-none space-y-2">
+                <ul className="text-small leading-[1.55] text-ink m-0 pl-0 list-none space-y-2">
                   {p.highlights.map((h) => (
                     <li key={h} className="pl-4 relative">
                       <span
@@ -2941,7 +2941,7 @@ function ChapterSevenBody() {
         ))}
       </div>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         There is no version of Sealmetrics that holds the architecture
         hostage to the enterprise plan. Growth ships the data model that
         makes the product the product. Scale and Enterprise add capacity,
@@ -2951,11 +2951,11 @@ function ChapterSevenBody() {
       {/* Section 3 · Compare */}
       <h2
         id="enterprise-compare"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         Comparing against the enterprise tier
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-5">
+      <p className="text-body leading-[1.75] text-ink mb-5">
         The honest comparison is with the tools that solve the same
         problem — GA360, Adobe Analytics, Piwik PRO. Not with lightweight
         privacy dashboards at €9–50/month; those answer a different
@@ -2968,7 +2968,7 @@ function ChapterSevenBody() {
         </Link>
         .
       </p>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The comparison below uses publicly observable defaults. Piwik PRO
         publishes its starting prices; the figures are from its pricing
         page on 14 September 2026. GA360 and Adobe do not publish theirs,
@@ -2980,45 +2980,45 @@ function ChapterSevenBody() {
         <div className="min-w-[640px]">
           <div className="grid grid-cols-[1.3fr_1fr_1fr_1fr_1fr] divide-y divide-warm-100">
             <div className="p-4 sm:p-5 bg-paper/60 border-b border-warm-100">
-              <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary">
+              <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary">
                 Dimension
               </span>
             </div>
             <div className="p-4 sm:p-5 bg-paper/60 border-b border-warm-100 border-l border-l-warm-100">
-              <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-brand">
+              <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-brand">
                 Sealmetrics
               </span>
             </div>
             <div className="p-4 sm:p-5 bg-paper/60 border-b border-warm-100 border-l border-l-warm-100">
-              <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary">
+              <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary">
                 GA360
               </span>
             </div>
             <div className="p-4 sm:p-5 bg-paper/60 border-b border-warm-100 border-l border-l-warm-100">
-              <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary">
+              <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary">
                 Adobe
               </span>
             </div>
             <div className="p-4 sm:p-5 bg-paper/60 border-b border-warm-100 border-l border-l-warm-100">
-              <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-text-tertiary">
+              <span className="font-mono text-label font-semibold uppercase tracking-[0.14em] text-text-tertiary">
                 Piwik PRO
               </span>
             </div>
             {compare.map((row) => (
               <div key={row.label} className="contents">
-                <div className="p-4 sm:p-5 text-[0.9rem] text-ink leading-snug font-medium">
+                <div className="p-4 sm:p-5 text-small text-ink leading-snug font-medium">
                   {row.label}
                 </div>
-                <div className="p-4 sm:p-5 text-[0.9rem] text-ink leading-snug border-l border-l-warm-100 font-medium">
+                <div className="p-4 sm:p-5 text-small text-ink leading-snug border-l border-l-warm-100 font-medium">
                   {row.us}
                 </div>
-                <div className="p-4 sm:p-5 text-[0.9rem] text-text-secondary leading-snug border-l border-l-warm-100">
+                <div className="p-4 sm:p-5 text-small text-text-secondary leading-snug border-l border-l-warm-100">
                   {row.ga360}
                 </div>
-                <div className="p-4 sm:p-5 text-[0.9rem] text-text-secondary leading-snug border-l border-l-warm-100">
+                <div className="p-4 sm:p-5 text-small text-text-secondary leading-snug border-l border-l-warm-100">
                   {row.adobe}
                 </div>
-                <div className="p-4 sm:p-5 text-[0.9rem] text-text-secondary leading-snug border-l border-l-warm-100">
+                <div className="p-4 sm:p-5 text-small text-text-secondary leading-snug border-l border-l-warm-100">
                   {row.piwik}
                 </div>
               </div>
@@ -3027,7 +3027,7 @@ function ChapterSevenBody() {
         </div>
       </div>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         For an eCommerce team spending €20K+ per month in paid media, the
         Growth plan represents under 2.5% of paid spend. That number
         usually lands inside the variance of a single mis-attributed
@@ -3037,16 +3037,16 @@ function ChapterSevenBody() {
       {/* Section 4 · Billing transparency */}
       <h2
         id="billing-transparency"
-        className="font-sans text-[1.85rem] sm:text-[2.15rem] font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
+        className="font-sans text-title sm:text-h2 font-semibold text-ink mt-14 mb-5 leading-[1.1] tracking-[-0.025em] scroll-mt-24"
       >
         What you see on the invoice
       </h2>
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         A few decisions show up in billing that matter more than the
         headline price.
       </p>
 
-      <ul className="text-[1.02rem] leading-[1.7] text-ink mb-10 pl-0 list-none space-y-5">
+      <ul className="text-body leading-[1.7] text-ink mb-10 pl-0 list-none space-y-5">
         {[
           {
             name: "Annual vs monthly.",
@@ -3081,20 +3081,20 @@ function ChapterSevenBody() {
             <strong className="block font-semibold text-ink mb-1">
               {row.name}
             </strong>
-            <span className="block text-[0.96rem] leading-[1.6] text-text-secondary">
+            <span className="block text-small leading-[1.6] text-text-secondary">
               {row.note}
             </span>
           </li>
         ))}
       </ul>
 
-      <p className="text-[1.05rem] leading-[1.75] text-ink mb-10">
+      <p className="text-body leading-[1.75] text-ink mb-10">
         The point of publishing this is the same point as publishing the
         rest of Open. You should not have to read between the lines of a
         sales conversation to find out what comes next on your invoice.
       </p>
 
-      <p className="mt-14 text-[0.9rem] text-text-tertiary italic">
+      <p className="mt-14 text-small text-text-tertiary italic">
         Continue with{" "}
         <Link
           href="/open/what-we-wont-do"

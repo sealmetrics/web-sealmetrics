@@ -43,14 +43,14 @@ export default function OmnibusGuidePage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "EU Digital Omnibus Marketer Guide" }]} />
       <JsonLd data={articleSchema({ headline: "The EU Digital Omnibus Explained: What Every Marketer Needs to Know in 2026", description: "Cookie banners could vanish for 60% of websites. First-party analytics gets explicit legal authorization.", ...dates, url: "/blog/eu-digital-omnibus-marketer-guide-2026", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "EU Digital Omnibus Marketer Guide", url: "/blog/eu-digital-omnibus-marketer-guide-2026" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Regulation
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             The EU Digital Omnibus Explained: What Every Marketer Needs to Know in 2026
           </h1>
           <PostByline
@@ -62,10 +62,10 @@ export default function OmnibusGuidePage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>The Digital Omnibus consolidates 5+ EU data regulations into 2, with cookie banners potentially vanishing for ~60% of websites that use only first-party analytics.</li>
             <li>Article 88a(3)(c) explicitly permits aggregated audience measurement by the website controller for its own use without consent — first-party analytics gets clear legal authorization.</li>
             <li>Cookie implementation currently costs European businesses an estimated 820 million euros annually; projected savings by 2029 exceed 5 billion euros.</li>
@@ -74,9 +74,9 @@ export default function OmnibusGuidePage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6">
             <p className="font-medium text-text-primary mb-2">TL;DR</p>
             <p>
               Cookie banners could vanish for approximately 60% of websites.{" "}
@@ -87,7 +87,7 @@ export default function OmnibusGuidePage() {
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What is the Digital Omnibus?
           </h2>
 
@@ -100,7 +100,7 @@ export default function OmnibusGuidePage() {
           </p>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-[0.9rem] border-collapse">
+            <table className="w-full text-small border-collapse">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-2.5 pr-4 text-text-secondary font-medium">Current law</th>
@@ -136,7 +136,7 @@ export default function OmnibusGuidePage() {
             </table>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why should you care?
           </h2>
 
@@ -147,7 +147,7 @@ export default function OmnibusGuidePage() {
             334 million hours are wasted yearly on cookie interactions alone.
           </p>
 
-          <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-3">
             The cookie banner revolution
           </h3>
 
@@ -158,20 +158,20 @@ export default function OmnibusGuidePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
             <div className="p-5 bg-paper-white border border-warm-100 rounded-box">
-              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-[#267A5E] mb-3">
+              <p className="text-label font-medium uppercase tracking-wider text-[#267A5E] mb-3">
                 No consent required
               </p>
-              <div className="text-[0.85rem] space-y-2 text-text-body">
+              <div className="text-small space-y-2 text-text-body">
                 <p>— First-party audience measurement (aggregated)</p>
                 <p>— Functional cookies (carts, language, sessions)</p>
                 <p>— Security cookies (fraud prevention, DDoS)</p>
               </div>
             </div>
             <div className="p-5 bg-paper-white border border-warm-100 rounded-box">
-              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-negative-light mb-3">
+              <p className="text-label font-medium uppercase tracking-wider text-negative-light mb-3">
                 Still requires consent
               </p>
-              <div className="text-[0.85rem] space-y-2 text-text-body">
+              <div className="text-small space-y-2 text-text-body">
                 <p>— Third-party tracking pixels</p>
                 <p>— Cross-site profiling</p>
                 <p>— Advertising retargeting</p>
@@ -187,16 +187,16 @@ export default function OmnibusGuidePage() {
             controller of that online service solely for its own use.&rdquo;
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Key changes you need to know
           </h2>
 
-          <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-3">
             1. GDPR updates
           </h3>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-[0.9rem] border-collapse">
+            <table className="w-full text-small border-collapse">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-2.5 pr-4 text-text-secondary font-medium">Change</th>
@@ -224,17 +224,17 @@ export default function OmnibusGuidePage() {
             </table>
           </div>
 
-          <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-3">
             2. New cookie consent rules (Articles 88a & 88b)
           </h3>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6 space-y-3">
             <p>— One-click rejection mandatory (equal prominence to &ldquo;accept&rdquo;)</p>
             <p>— Six-month cooling-off period before re-requesting consent</p>
             <p>— Browsers must respect automated privacy preferences (24-48 month window)</p>
           </div>
 
-          <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-3">
             3. AI and data processing (Article 88c)
           </h3>
 
@@ -244,7 +244,7 @@ export default function OmnibusGuidePage() {
             rights.
           </p>
 
-          <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-3">
             4. SME & mid-cap relief
           </h3>
 
@@ -258,12 +258,12 @@ export default function OmnibusGuidePage() {
             hook="Whatever the final text says, check what your analytics stores on the device today. See how cookieless, aggregate measurement works on your own site."
           />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Timeline
           </h2>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-[0.9rem] border-collapse">
+            <table className="w-full text-small border-collapse">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-2.5 pr-4 text-text-secondary font-medium">Milestone</th>
@@ -299,7 +299,7 @@ export default function OmnibusGuidePage() {
             </table>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Regulatory position: EDPB-EDPS opinion
           </h2>
 
@@ -312,16 +312,16 @@ export default function OmnibusGuidePage() {
             Commission control over breach notification templates.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Winners and losers
           </h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
             <div className="p-5 bg-paper-white border border-warm-100 rounded-box">
-              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-[#267A5E] mb-3">
+              <p className="text-label font-medium uppercase tracking-wider text-[#267A5E] mb-3">
                 Winners
               </p>
-              <div className="text-[0.85rem] space-y-2 text-text-body">
+              <div className="text-small space-y-2 text-text-body">
                 <p>— First-party analytics users</p>
                 <p>— SMEs and mid-caps</p>
                 <p>— Privacy-respecting businesses</p>
@@ -329,10 +329,10 @@ export default function OmnibusGuidePage() {
               </div>
             </div>
             <div className="p-5 bg-paper-white border border-warm-100 rounded-box">
-              <p className="text-[0.75rem] font-medium uppercase tracking-wider text-negative-light mb-3">
+              <p className="text-label font-medium uppercase tracking-wider text-negative-light mb-3">
                 Losers
               </p>
-              <div className="text-[0.85rem] space-y-2 text-text-body">
+              <div className="text-small space-y-2 text-text-body">
                 <p>— Third-party tracking networks</p>
                 <p>— Behavioral advertising platforms</p>
                 <p>— Consent management platform vendors</p>
@@ -340,15 +340,15 @@ export default function OmnibusGuidePage() {
             </div>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What to do now
           </h2>
 
-          <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-3">
             Immediate actions (2026)
           </h3>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">1.</span>{" "}
               Audit your analytics stack — what tools do you use? Are they first-party or third-party?
@@ -363,11 +363,11 @@ export default function OmnibusGuidePage() {
             </p>
           </div>
 
-          <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-3">
             Pre-implementation (late 2026-2027)
           </h3>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">4.</span>{" "}
               Update privacy policies
@@ -382,7 +382,7 @@ export default function OmnibusGuidePage() {
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             FAQ
           </h2>
 
@@ -391,7 +391,7 @@ export default function OmnibusGuidePage() {
               <p className="font-medium text-text-primary mb-2">
                 Does the Digital Omnibus replace GDPR?
               </p>
-              <p className="text-[0.95rem]">
+              <p className="text-small">
                 No. It amends GDPR and integrates the previously separate
                 ePrivacy cookie rules into it.
               </p>
@@ -400,7 +400,7 @@ export default function OmnibusGuidePage() {
               <p className="font-medium text-text-primary mb-2">
                 When will cookie banners disappear?
               </p>
-              <p className="text-[0.95rem]">
+              <p className="text-small">
                 Starting approximately Q1 2028, websites using only
                 first-party aggregated analytics may remove banners entirely.
                 Sites using third-party tracking still need them.
@@ -410,7 +410,7 @@ export default function OmnibusGuidePage() {
               <p className="font-medium text-text-primary mb-2">
                 What counts as &ldquo;aggregated&rdquo; data?
               </p>
-              <p className="text-[0.95rem]">
+              <p className="text-small">
                 Data not relating to specific identifiable individuals: total
                 views, visitor counts, traffic sources, popular pages — not
                 individual journeys or profiles.
@@ -420,7 +420,7 @@ export default function OmnibusGuidePage() {
               <p className="font-medium text-text-primary mb-2">
                 Does this affect Google Analytics?
               </p>
-              <p className="text-[0.95rem]">
+              <p className="text-small">
                 Standard GA4 involves Google as a third party, which may
                 disqualify it from the exemption. First-party solutions are
                 better positioned.
@@ -430,14 +430,14 @@ export default function OmnibusGuidePage() {
               <p className="font-medium text-text-primary mb-2">
                 Does this apply to non-EU businesses?
               </p>
-              <p className="text-[0.95rem]">
+              <p className="text-small">
                 Yes, if you offer goods or services to EU residents or monitor
                 their behavior (GDPR territorial scope).
               </p>
             </div>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The bottom line
           </h2>
 
@@ -476,25 +476,25 @@ export default function OmnibusGuidePage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/eu-digital-omnibus-cookie-banners-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               The EU Digital Omnibus: What It Means for Cookie Banners and Analytics
             </Link>
             <Link
               href="/blog/uk-pecr-analytics-exemption"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               UK Analytics Exemption Is Now Live: Our PECR Self-Assessment
             </Link>
             <Link
               href="/blog/cnil-self-assessment-published"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               We Published Our CNIL Self-Assessment
             </Link>
