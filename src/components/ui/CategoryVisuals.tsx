@@ -155,13 +155,13 @@ export type Flow = { caption: string; steps: FlowStep[] };
  */
 export function FlowDiagram({ flow }: { flow: Flow }) {
   return (
-    <figure className="m-0 rounded-card border border-line-light bg-paper-white p-5 shadow-float sm:p-6">
+    <figure className="mx-0 my-8 rounded-card border border-line-light bg-paper-white p-5 shadow-float sm:p-6">
       <figcaption className="mb-4 font-mono text-[12px] uppercase tracking-[0.06em] text-acid-ink">
         {flow.caption}
       </figcaption>
       <ol className="m-0 flex list-none flex-col items-stretch gap-2 p-0 sm:flex-row sm:items-stretch sm:gap-0">
         {flow.steps.map((s, i) => (
-          <li key={s.label} className="flex flex-1 flex-col items-stretch sm:flex-row sm:items-center">
+          <li key={s.label} className="flex flex-1 flex-col items-stretch sm:flex-row sm:items-stretch">
             <div className="flex flex-1 items-center gap-3 rounded-[14px] border border-line-light bg-paper px-4 py-3.5 sm:flex-col sm:items-start sm:gap-2">
               <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-night text-acid">
                 <Icon name={s.icon} className="h-[18px] w-[18px]" />
@@ -228,7 +228,7 @@ export function IsIsNotBlock({ data, render }: { data: IsIsNot; render: (t: stri
     </div>
   );
   return (
-    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+    <div className="my-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
       {col(data.isLabel, data.is, true)}
       {col(data.notLabel, data.not, false)}
     </div>
