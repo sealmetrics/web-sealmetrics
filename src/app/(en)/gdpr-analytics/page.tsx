@@ -12,7 +12,7 @@ import { V5Page } from "@/components/v5";
 const URL = "/gdpr-analytics";
 const TITLE = "GDPR Analytics Without Cookies: Evidence for Your DPO";
 const DESCRIPTION =
-  "Analytics built to comply with the GDPR: nothing on the device, no data that identifies anyone, EU-hosted. DPA, checklist and CNIL, DSK, AEPD analyses.";
+  "Analytics built to comply with the GDPR: nothing on the device, no direct identifiers stored, EU-hosted. DPA, checklist and CNIL, DSK, AEPD analyses.";
 const SOCIAL =
   "A banner or a badge will not survive a DPO review. What Sealmetrics collects, where it goes, for how long, and how it reads against each regulator.";
 

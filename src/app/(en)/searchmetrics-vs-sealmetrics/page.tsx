@@ -70,9 +70,9 @@ export default function SearchmetricsVsSealmetricsPage() {
             platform based in Berlin. Conductor announced its acquisition in
             February 2023; searchmetrics.com now returns a permanent redirect to
             conductor.com. Sealmetrics is a cookieless web analytics
-            platform for eCommerce, founded in 2024 and hosted in Dublin, Ireland.
+            platform for eCommerce, founded in 2024 and hosted in the EU.
             It measures what visitors do on a site and attributes revenue using
-            last-click on traffic without consent gaps. It does not measure keyword rankings,
+            last-click, in aggregate. It does not measure keyword rankings,
             search visibility, or competitor SEO. If you are looking for
             Searchmetrics pricing or a replacement for its SEO tooling, Conductor
             is where that product went. If you arrived here because the two names
@@ -211,27 +211,27 @@ export default function SearchmetricsVsSealmetricsPage() {
               >
                 cookieless analytics
               </Link>{" "}
-              built for eCommerce. It sets no cookies and keeps no data that
-              identifies anyone, which means it does not depend on consent to run — so it keeps
-              measuring the visitors who decline a cookie banner. In the EU, that
-              is most of them.
+              built for eCommerce. It sets no cookies and stores nothing on the
+              device. No persistent identifier is stored: the device hash
+              computed in the browser is re-keyed on our servers with a daily
+              key that is then destroyed, so visits cannot be linked across
+              days.
             </p>
             <p>
-              The consequence is coverage. A consent-dependent tool reports only
-              the share of traffic that accepted the banner; in our experience with clients,
-              between 40% and 60% of European eCommerce traffic does not accept cookies.
-              Sealmetrics records
-              traffic and revenue events without depending on consent, then attributes revenue
-              with{" "}
+              A cookie-based tool reports only the share of traffic that accepted
+              the banner; in our experience with clients, between 40% and 60% of
+              European eCommerce traffic does not accept cookies. Sealmetrics
+              records traffic and revenue events without cookies, then attributes
+              revenue with{" "}
               <Link
                 href="/glossary/last-click-attribution"
                 className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors"
               >
                 last-click attribution
-              </Link>{" "}
-              across that complete dataset. It measures in aggregate — no
-              individual profiles, no session reconstruction — and is hosted
-              exclusively in Dublin, Ireland.
+              </Link>
+              . It measures in aggregate — no individual profiles, no session
+              reconstruction — and visitor data is hosted and processed in the
+              EU, in the EU.
             </p>
             <p>
               The tools it genuinely competes with are the enterprise analytics
@@ -264,8 +264,8 @@ export default function SearchmetricsVsSealmetricsPage() {
           <p className="text-[1.05rem] leading-[1.8] text-ink mb-8">
             Most people who land on this page wanted an SEO platform, and
             Conductor is the honest answer for them. If you came looking for
-            analytics that still reports the traffic your consent banner turns
-            away, that is the thing we built.
+            cookieless analytics that measures in aggregate and stores nothing
+            on the device, that is the thing we built.
           </p>
           <div data-md="skip" className="flex flex-col sm:flex-row sm:items-center gap-4">
             <Link
@@ -278,13 +278,13 @@ export default function SearchmetricsVsSealmetricsPage() {
               href="/pricing"
               className="text-[0.95rem] text-ink no-underline border-b border-line-light-2 pb-0.5 hover:text-ink transition-colors w-fit"
             >
-              See pricing — from €499/mo
+              See pricing — from €499/mo billed annually
             </Link>
           </div>
           <p className="text-[0.9rem] leading-[1.7] text-muted-light mt-6">
             Not sure yet? Start with{" "}
             <Link href="/complete-data" className="underline">
-              what complete data means
+              what measured, not modelled, means
             </Link>{" "}
             or the{" "}
             <Link href="/vs-ga4" className="underline">

@@ -22,7 +22,7 @@ const SETUP_COPY = {
       {
         n: "03",
         title: "Paste the pixel, see real data",
-        p: "Drop the pixel on your site (or let your agent do it). Your dashboard fills with 100% cookieless data within minutes.",
+        p: "Drop the pixel on your site (or let your agent do it). Your dashboard starts filling with cookieless data within minutes.",
       },
     ],
     note: "Self-serve · docs only · no card · free up to 1M human events in total",
@@ -46,7 +46,7 @@ const SETUP_COPY = {
       {
         n: "03",
         title: "Pega el píxel y ve datos reales",
-        p: "Coloca el píxel en tu web (o deja que lo haga tu agente). Tu dashboard se llena de datos 100% sin cookies en minutos.",
+        p: "Coloca el píxel en tu web (o deja que lo haga tu agente). Tu dashboard empieza a llenarse de datos sin cookies en minutos.",
       },
     ],
     note: "Self-serve · solo docs · sin tarjeta · gratis hasta 1M de eventos humanos en total",

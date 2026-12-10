@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 const SLUG = "cookieless-analytics-for-hotels";
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description:
       "Atribución agregada a último clic de la venta directa, sin cookies ni seguimiento de huéspedes, contrastada con el total del PMS, sea cual sea tu PMS.",
     type: "article",
-    images: [ogImage("/blog/cookieless-analytics-for-hotels/")],
+    images: [ogImageEs("/blog/cookieless-analytics-for-hotels/")],
     url: `https://sealmetrics.com${URL}/`,
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title: "Analítica sin cookies para hoteles: guía 2026",
     description:
       "Atribución agregada a último clic de la venta directa, sin cookies ni seguimiento de huéspedes, contrastada con el total del PMS, sea cual sea tu PMS.",
-    images: [ogImage("/blog/cookieless-analytics-for-hotels/")],
+    images: [ogImageEs("/blog/cookieless-analytics-for-hotels/")],
   },
   alternates: {
     canonical: `https://sealmetrics.com${URL}/`,
@@ -49,7 +49,7 @@ const FAQ = [
   {
     question: "¿Qué es la analítica sin cookies para hoteles?",
     answer:
-      "Es una forma de medir la web de venta directa de un hotel —llegadas, búsquedas de disponibilidad y reservas confirmadas— sin cookies, sin almacenamiento en el dispositivo del huésped y sin identificadores personales. Cada reserva se atribuye a último clic al origen de la sesión en la que ocurre, y los totales agregados por canal se contrastan con el PMS o el CRM.",
+      "Es una forma de medir la web de venta directa de un hotel —llegadas, búsquedas de disponibilidad y reservas confirmadas— sin cookies, sin almacenamiento en el dispositivo del huésped y sin identificadores directos de la persona. Cada reserva se atribuye a último clic al origen de la sesión en la que ocurre, y los totales agregados por canal se contrastan con el PMS o el CRM.",
   },
   {
     question: "¿La analítica sin cookies sigue a cada huésped entre visitas?",
@@ -322,7 +322,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
               </div>
               <div>
                 <Link href="/es/blog/consent-banner-impact-on-analytics" className={`text-[0.95rem] ${link}`}>
-                  Cómo los banners de consentimiento destruyen tus datos
+                  Cómo los banners de consentimiento reducen lo que mide tu analítica
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">6 min de lectura</p>
               </div>

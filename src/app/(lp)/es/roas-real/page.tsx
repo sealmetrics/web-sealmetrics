@@ -21,7 +21,7 @@ import { V5Page } from "@/components/v5";
 
 /* Landing de conversión para tráfico frío de pago (eCommerce ES).
    noindex/follow por decisión: no targetea keyword, no tiene enlaces
-   entrantes internos y competiría con /es/ y /es/consentless-analytics.
+   entrantes internos y competiría con /es/ y /es/cookieless-analytics.
    Al ir fuera del índice queda exenta de las reglas de cluster e
    interlinking — una sola decisión por página.
 
@@ -30,7 +30,7 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "Tu ROAS real es mayor del que crees — Sealmetrics",
   description:
-    "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico rechaza las cookies. Mide sin esa pérdida y recupera el ROAS que ya generabas.",
+    "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico rechaza las cookies. Mide sin cookies y concilia los ingresos con tus pedidos reales.",
   robots: { index: false, follow: true },
   openGraph: {
     title: "Tu ROAS real es mayor del que crees",

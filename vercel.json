@@ -17,8 +17,38 @@
       "statusCode": 301
     },
     {
+      "source": "/consentless-analytics/",
+      "destination": "/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/consentless-analytics/",
+      "destination": "/es/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/consentless-analytics-for-dtc/",
+      "destination": "/blog/cookieless-analytics-for-dtc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/blog/consentless-analytics-for-dtc/",
+      "destination": "/es/blog/cookieless-analytics-for-dtc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/why-no-consent/",
+      "destination": "/when-is-consent-required/",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/por-que-sin-consentimiento/",
+      "destination": "/es/cuando-hace-falta-consentimiento/",
+      "statusCode": 301
+    },
+    {
       "source": "/avoid-cookie-consent/",
-      "destination": "/consentless-analytics/",
+      "destination": "/cookieless-analytics/",
       "statusCode": 301
     },
     {
@@ -143,7 +173,7 @@
     },
     {
       "source": "/cookie-consent-table-when-we-must-ask-for-tracking-consent/",
-      "destination": "/why-no-consent/",
+      "destination": "/when-is-consent-required/",
       "statusCode": 301
     },
     {
@@ -722,6 +752,11 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/faq/consentless-analytics.txt",
+      "destination": "/docs-raw/faq/cookieless-analytics.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/implementation/ecommerce-conversion-tracking/event-properties-guide.txt",
       "destination": "/docs-raw/implementation/ecommerce-conversion-tracking/event-properties.txt",
       "statusCode": 301
@@ -737,8 +772,28 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/security-privacy/consentless-analytics.txt",
+      "destination": "/docs-raw/security-privacy/cookieless-analytics.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/consentless-benefits.txt",
+      "destination": "/docs-raw/security-privacy/cookieless-benefits.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/security-privacy/first-party-tracking.txt",
       "destination": "/docs-raw/implementation/tracker/first-party.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/how-consentless-works.txt",
+      "destination": "/docs-raw/security-privacy/how-cookieless-works.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/why-no-consent.txt",
+      "destination": "/docs-raw/security-privacy/when-consent-is-required.txt",
       "statusCode": 301
     },
     {
@@ -1027,18 +1082,28 @@
       "statusCode": 301
     },
     {
+      "source": "/docs/faq/consentless-analytics.md",
+      "destination": "/docs/faq/cookieless-analytics.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/faq/consentless-analytics/",
+      "destination": "/docs/faq/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs/faq/legal-compliance/",
       "destination": "/docs/compliance/compliance-overview/legal-faq/",
       "statusCode": 301
     },
     {
       "source": "/docs/features/consentless-analytics/benefits-consentless-analytics/",
-      "destination": "/docs/security-privacy/consentless-benefits/",
+      "destination": "/docs/security-privacy/cookieless-benefits/",
       "statusCode": 301
     },
     {
       "source": "/docs/features/consentless-analytics/how-consentless-tracking-works/",
-      "destination": "/docs/security-privacy/how-consentless-works/",
+      "destination": "/docs/security-privacy/how-cookieless-works/",
       "statusCode": 301
     },
     {
@@ -1063,7 +1128,7 @@
     },
     {
       "source": "/docs/features/privacy-first-tracking/super-privacy-mode-and-isolated-hits/",
-      "destination": "/docs/security-privacy/how-consentless-works/",
+      "destination": "/docs/security-privacy/how-cookieless-works/",
       "statusCode": 301
     },
     {
@@ -1093,7 +1158,7 @@
     },
     {
       "source": "/docs/first-steps/how-superprivacy-tracking-works/",
-      "destination": "/docs/security-privacy/how-consentless-works/",
+      "destination": "/docs/security-privacy/how-cookieless-works/",
       "statusCode": 301
     },
     {
@@ -1133,7 +1198,7 @@
     },
     {
       "source": "/docs/first-steps/why-sealmetrics-measures-without-consent/",
-      "destination": "/docs/security-privacy/why-no-consent/",
+      "destination": "/docs/security-privacy/when-consent-is-required/",
       "statusCode": 301
     },
     {
@@ -1423,7 +1488,7 @@
     },
     {
       "source": "/docs/platform/tracking-and-attribution-settings/global-vs-superprivacy-tracker/",
-      "destination": "/docs/security-privacy/how-consentless-works/",
+      "destination": "/docs/security-privacy/how-cookieless-works/",
       "statusCode": 301
     },
     {
@@ -1483,12 +1548,12 @@
     },
     {
       "source": "/docs/privacy-and-consentless/key-benefits/",
-      "destination": "/docs/security-privacy/consentless-benefits/",
+      "destination": "/docs/security-privacy/cookieless-benefits/",
       "statusCode": 301
     },
     {
       "source": "/docs/privacy-and-consentless/what-is-consentless-analytics/",
-      "destination": "/docs/security-privacy/consentless-analytics/",
+      "destination": "/docs/security-privacy/cookieless-analytics/",
       "statusCode": 301
     },
     {
@@ -1532,18 +1597,58 @@
       "statusCode": 301
     },
     {
+      "source": "/docs/security-privacy/consentless-analytics.md",
+      "destination": "/docs/security-privacy/cookieless-analytics.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/consentless-analytics/",
+      "destination": "/docs/security-privacy/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/consentless-benefits.md",
+      "destination": "/docs/security-privacy/cookieless-benefits.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/consentless-benefits/",
+      "destination": "/docs/security-privacy/cookieless-benefits/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs/security-privacy/first-party-tracking/",
       "destination": "/docs/implementation/tracker/first-party/",
       "statusCode": 301
     },
     {
+      "source": "/docs/security-privacy/how-consentless-works.md",
+      "destination": "/docs/security-privacy/how-cookieless-works.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/how-consentless-works/",
+      "destination": "/docs/security-privacy/how-cookieless-works/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs/security-privacy/key-benefits/",
-      "destination": "/docs/security-privacy/consentless-benefits/",
+      "destination": "/docs/security-privacy/cookieless-benefits/",
       "statusCode": 301
     },
     {
       "source": "/docs/security-privacy/overview/",
       "destination": "/docs/security-privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/why-no-consent.md",
+      "destination": "/docs/security-privacy/when-consent-is-required.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/why-no-consent/",
+      "destination": "/docs/security-privacy/when-consent-is-required/",
       "statusCode": 301
     },
     {

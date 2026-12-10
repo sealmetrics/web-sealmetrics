@@ -1,14 +1,14 @@
 ---
 title: "Sealmetrics vs Simple Analytics: the closest architecture"
-description: "Both skip cookies and IPs, say no banner is needed and get country from timezone. Simple Analytics stays minimal; Sealmetrics adds attribution, eCommerce, AI."
+description: "Both skip cookies and IPs and get country from timezone. Simple Analytics stays minimal; Sealmetrics adds revenue attribution and item-level eCommerce data."
 heading: "Sealmetrics vs Simple Analytics"
 ---
 
-Sealmetrics and Simple Analytics are the two tools in this section with the most similar privacy architecture: neither sets cookies, neither stores IP addresses, and both derive the visitor's country from the browser timezone rather than from the IP. The main difference is scope — Simple Analytics is a deliberately minimal dashboard hosted in the Netherlands, while Sealmetrics is built around conversion attribution, eCommerce data and an AI layer, hosted in Dublin.
+Sealmetrics and Simple Analytics are the two tools in this section with the most similar privacy architecture: neither sets cookies, neither stores IP addresses, and both derive the visitor's country from the browser timezone rather than from the IP. The main difference is scope — Simple Analytics is a deliberately minimal dashboard hosted in the Netherlands, while Sealmetrics is built around conversion attribution, eCommerce data and an AI layer, hosted in the EU.
 
 ## Side-by-side
 
-Simple Analytics facts checked 2026-09-04 on simpleanalytics.com and docs.simpleanalytics.com; each row links to the page it was read on.
+Simple Analytics facts checked 2026-12-08 on simpleanalytics.com and docs.simpleanalytics.com; each row links to the page it was read on.
 
 | Criterion | Sealmetrics | Simple Analytics |
 |---|---|---|
@@ -17,10 +17,12 @@ Simple Analytics facts checked 2026-09-04 on simpleanalytics.com and docs.simple
 | Licence | Proprietary | Not published |
 | Identifier between pageviews | Hash of standard device characteristics computed in the browser, not derived from IP, never written to the device; re-keyed server-side with a daily salt destroyed on rotation; live session ~2 h ([details](/docs/security-privacy/what-we-track/)) | None; a visit is counted unique when the Referer hostname differs from the current domain ([source](https://docs.simpleanalytics.com/what-we-collect)) |
 | Visitor IP address | Never stored; country from browser timezone ([details](/docs/security-privacy/country-detection/)) | "We do NOT collect or store IP addresses"; country from the visitor's timezone ([source](https://docs.simpleanalytics.com/what-we-collect)) |
-| Data residency | Dublin, Ireland only ([details](/docs/security-privacy/data-location/)) | The Netherlands ([source](https://docs.simpleanalytics.com/compliance)) |
-| Vendor's position on consent | No banner needed for its own measurement (self-assessed; Germany: open question) | No consent needed, citing ICO guidance on techniques that do not store or access information on the device ([source](https://docs.simpleanalytics.com/compliance)) |
+| Data residency | EU only ([details](/docs/security-privacy/data-location/)) | The Netherlands ([source](https://docs.simpleanalytics.com/compliance)) |
+| Vendor's position on consent | No blanket claim: whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/) | No consent needed, citing ICO guidance on techniques that do not store or access information on the device ([source](https://docs.simpleanalytics.com/compliance)) |
 | Cookies | None | "We do NOT set any cookies (or use similar technologies)" ([source](https://docs.simpleanalytics.com/what-we-collect)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | 9.4 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) |
+| AI assistant access (MCP) | Read-only hosted MCP server on every plan, free tier included ([details](/docs/integrations/mcp-server/)) | MCP server and an AI assistant, which works on every plan, including Free; it can also change settings and, on plans with the Export API, export raw data ([source](https://www.simpleanalytics.com/features/mcp)) |
+| Data export and API | REST API, MCP and BigQuery export on every plan, free tier included ([details](/docs/integrations/bigquery/)) | APIs, CSV download and raw export; the raw Export API depends on the plan ([source](https://www.simpleanalytics.com/)) |
 | Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | Free plan with 30-day history plus a 14-day trial of paid plans — see [pricing](https://www.simpleanalytics.com/pricing) |
 
 ## How each one measures visitors
@@ -33,12 +35,12 @@ Sealmetrics collects URL, referrer, timestamp and browser timezone per hit (the 
 
 - You want a free plan for a small site and a dashboard you can read in ten seconds.
 - You want time on page and scroll depth reported on every page out of the box.
-- Hosting in the Netherlands specifically fits your review better than hosting in Ireland.
+- Your review requires hosting in the Netherlands specifically.
 
 ## When Sealmetrics is the better choice
 
 - You need revenue attribution by channel, campaign and landing page, with item-level eCommerce data and micro-conversions.
-- You want an API and BigQuery export on every plan, and a read-only [MCP server](/docs/integrations/mcp-server/) for AI assistants.
+- You want to ask Claude or ChatGPT which channels and campaigns drive revenue. Both tools offer MCP; Sealmetrics includes a read-only [MCP server](/docs/integrations/mcp-server/), the REST API and BigQuery export on every plan, including the free tier, with item-level eCommerce data behind the answers.
 - You are replacing GA4 on an eCommerce site and need funnel and revenue-by-campaign reporting rather than a traffic overview.
 
 ## Frequently asked questions
@@ -49,11 +51,11 @@ Yes, per each vendor's documentation. Simple Analytics states it does not collec
 
 ### How does Simple Analytics count unique visitors without an identifier?
 
-By the Referer header: if the previous page was on another domain, the pageview starts a new unique visit. Sealmetrics uses a different signal for the same purpose — a session identifier hashed from device characteristics and re-keyed daily — and reports the result as entrances.
+By the Referer header: if the previous page was on another domain, the pageview starts a new unique visit. Sealmetrics uses a different signal for the same purpose — a session identifier hashed from device characteristics and re-keyed daily on the server — and reports the result as entrances.
 
 ### Which one needs a cookie banner?
 
-Neither, according to each vendor. Both cite the absence of any storage on the device. As with every page in this section, these are vendor positions; no authority certifies analytics tools, and Sealmetrics' reasoning is documented as [self-assessments](/docs/compliance/).
+Simple Analytics says no, citing the absence of any storage on the device; for Sealmetrics, see the consent row in the table above. As with every page in this section, these are vendor positions; no authority certifies analytics tools, and Sealmetrics' reasoning is documented as [self-assessments](/docs/compliance/).
 
 ### What does Sealmetrics not report that Simple Analytics does?
 
@@ -61,9 +63,9 @@ Time on page, and a per-page unique-visit count. Sealmetrics reports bounce rate
 
 :::note[In short]
 
-- Both set no cookies, store no IP, derive country from the timezone and say no banner is needed.
-- Simple Analytics infers unique visits from the Referer; Sealmetrics groups a visit with a device-characteristics hash re-keyed daily and reports entrances.
-- Simple Analytics is minimal with a free plan; Sealmetrics adds attribution, eCommerce depth, API on every plan and AI.
+- Both set no cookies, store no IP and derive country from the timezone.
+- Simple Analytics infers unique visits from the Referer; Sealmetrics groups a visit with a device-characteristics hash re-keyed daily on the server and reports entrances.
+- Simple Analytics is minimal with a free plan; Sealmetrics adds revenue attribution, item-level eCommerce depth, and API, MCP and BigQuery on every plan.
 
 :::
 

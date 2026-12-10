@@ -10,7 +10,7 @@ import { ogImage } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 const URL = "/for/healthcare";
-const TITLE = "Analytics for Healthcare Without Identifiers — Sealmetrics";
+const TITLE = "Analytics for Healthcare Without Cookies or User Profiles — Sealmetrics";
 const DESCRIPTION =
   "Cookieless analytics for clinics and health publishers: appointment requests by channel as aggregate counts, with what is stored documented field by field.";
 const SOCIAL =
@@ -18,7 +18,7 @@ const SOCIAL =
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.
-  title: "Analytics for Healthcare Without Identifiers — Sealmetrics",
+  title: "Analytics for Healthcare Without Cookies or User Profiles — Sealmetrics",
   description: DESCRIPTION,
   openGraph: {
     title: TITLE,

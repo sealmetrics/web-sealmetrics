@@ -1,14 +1,14 @@
 ---
 title: "Italy Garante Self-Assessment: Sealmetrics Compliance"
 sidebar_label: "Italy Garante Auto-Evaluation"
-description: "Self-assessment of Sealmetrics against the Italian Garante's cookie guidelines and analytics decisions — consent-free audience measurement in Italy."
+description: "Self-assessment of Sealmetrics against the Italian Garante's cookie guidelines and analytics decisions — audience measurement under the Garante's guidelines in Italy."
 last_update:
   date: 2026-10-08
 heading: "Italy Garante Self-Assessment: Sealmetrics"
 ---
 
 *Reviewed: 12 August 2026. This is a self-assessment; no supervisory authority certifies analytics tools.*\
-Sealmetrics stores nothing on the visitor's terminal (no cookies, no browser storage) and keeps no persistent or stored fingerprint; the tracker does read standard browser properties to compute a session identifier that is re-keyed daily on the server, so its self-assessed consent exemption under Article 122 of the Italian Privacy Code rests on the Garante's analytics conditions assessed below. It also hosts and processes all customer analytics data in Dublin, Ireland, so the transfer problem behind the Garante's 2022 Google Analytics decisions does not arise. This self-assessment follows the Italian data protection authority's (**Garante per la protezione dei dati personali**) **"Linee guida sui cookie e altri strumenti di tracciamento"** (Guidelines on cookies and other tracking tools, adopted 10 June 2021) and **Article 122 of the Italian Privacy Code** (d.lgs. 196/2003, as amended), Italy's transposition of Article 5(3) of the ePrivacy Directive.
+Sealmetrics stores nothing on the visitor's terminal (no cookies, no browser storage) and keeps no persistent or stored fingerprint; the tracker does read standard browser properties to compute a session identifier that is re-keyed daily on the server, so its self-assessed consent exemption under Article 122 of the Italian Privacy Code rests on the Garante's analytics conditions assessed below. It also hosts and processes all customer analytics data in the EU, so the transfer problem behind the Garante's 2022 Google Analytics decisions does not arise. This self-assessment follows the Italian data protection authority's (**Garante per la protezione dei dati personali**) **"Linee guida sui cookie e altri strumenti di tracciamento"** (Guidelines on cookies and other tracking tools, adopted 10 June 2021) and **Article 122 of the Italian Privacy Code** (d.lgs. 196/2003, as amended), Italy's transposition of Article 5(3) of the ePrivacy Directive.
 
 :::info[Important Notice]
 
@@ -23,7 +23,7 @@ This self-assessment follows the Garante's published guidelines but **does not c
 |----------|--------|
 | **Art. 122 Privacy Code — storage/access on terminal equipment** | Nothing stored; browser properties are read to compute the session identifier — exemption assessed against the Garante's analytics conditions (Part 2) |
 | **Garante 2021 guidelines — analytics conditions** | Met (and exceeded — no cookie is used at all) |
-| **No US transfers (post-GA decisions of 2022)** | EU-only processing (Dublin, Ireland) |
+| **No US transfers (post-GA decisions of 2022)** | EU-only processing (the EU) |
 | **Consent banner required for analytics** | No |
 | **Last Assessment Date** | February 2026 |
 
@@ -37,7 +37,7 @@ The Italian regime for analytics rests on three pillars:
 2. **The Garante's June 2021 cookie guidelines** distinguish technical cookies (no consent), profiling cookies (consent required), and **analytics cookies, which may be assimilated to technical cookies** — i.e., used without consent — only under specific minimization conditions.
 3. **The Garante's 2022 Google Analytics decisions** (starting with the ruling against Caffeina Media of 9 June 2022) found that using Google Analytics involved unlawful transfers of personal data to the United States, effectively putting US-hosted analytics implementations out of compliance in Italy.
 
-Sealmetrics addresses all three pillars structurally: it uses no cookies or terminal storage at all, produces only aggregate statistics without persistent identifiers, and hosts and processes all customer analytics data only in the EU (Dublin).
+Sealmetrics addresses all three pillars structurally: it uses no cookies or terminal storage at all, produces only aggregate statistics without persistent identifiers, and hosts and processes all customer analytics data only in the EU.
 
 ---
 
@@ -133,7 +133,7 @@ In June 2022 the Garante ruled (Caffeina Media decision, and subsequent cases) t
 
 | Aspect | Sealmetrics Compliance |
 |--------|----------------------|
-| Analytics data processing location | Dublin, Ireland (EU) exclusively |
+| Analytics data processing location | EU exclusively |
 | Transfers of analytics data outside the EU | None — no SCCs or adequacy mechanisms needed because no transfer occurs |
 | US-hosted subprocessing of analytics data | None — see [Subprocessors](/docs/compliance/subprocessors/) |
 | Data that could be transferred | Even hypothetically minimal — stored records contain no data that identifies anyone |
@@ -163,7 +163,7 @@ vengono conservati. L'identificatore di sessione è effimero: cambia
 ogni giorno e, una volta cambiato, nemmeno Sealmetrics può
 ricostruirlo. I report sono sempre aggregati. Base giuridica: legittimo
 interesse (art. 6, par. 1, lett. f GDPR). I dati sono trattati
-esclusivamente nell'Unione Europea (Dublino, Irlanda).
+esclusivamente nell'Unione Europea.
 ```
 
 ---
@@ -190,8 +190,8 @@ esclusivamente nell'Unione Europea (Dublino, Irlanda).
 Sealmetrics declares that:
 
 1. Its standard configuration **sets no cookies and stores nothing on the device**; it reads standard browser properties to compute a session identifier that is re-keyed daily on the server and never stored as sent. On its own assessment this falls within the Garante's analytics conditions under Article 122 of the Privacy Code and the 2021 guidelines, so **no consent banner is required** for the analytics function
-2. It satisfies — and structurally exceeds — the Garante's minimization conditions for consent-free analytics (aggregate statistics, no stored IP, no cross-referencing, no third-party disclosure, per-publisher independence)
-3. All customer analytics data is processed **exclusively in the EU (Dublin, Ireland)**, avoiding the third-country transfer issues identified in the Garante's 2022 analytics decisions
+2. It satisfies — and structurally exceeds — the Garante's minimization conditions for treating analytics like technical cookies (aggregate statistics, no stored IP, no cross-referencing, no third-party disclosure, per-publisher independence)
+3. All customer analytics data is **hosted and processed in the EU**, avoiding the third-country transfer issues identified in the Garante's 2022 analytics decisions
 
 Publishers **cannot** claim Sealmetrics is "certified" or "approved" by the Garante — no such certification exists.
 
@@ -222,7 +222,7 @@ Publishers **cannot** claim Sealmetrics is "certified" or "approved" by the Gara
 
 - Sealmetrics sets no cookies and stores nothing on the device; it reads standard browser properties to compute a session identifier that is re-keyed daily and never stored as sent, and its self-assessed Article 122 exemption rests on the Garante's 10 June 2021 analytics conditions.
 - The Garante's minimization conditions for analytics are exceeded — aggregate statistics only, no stored IP, no cross-referencing, no third-party disclosure, per-publisher independence.
-- All data is processed in Dublin, Ireland, so the US-transfer issue from the 9 June 2022 Google Analytics decision does not arise; this is not a Garante certification.
+- All data is processed in the EU, so the US-transfer issue from the 9 June 2022 Google Analytics decision does not arise; this is not a Garante certification.
 
 :::
 
@@ -231,5 +231,5 @@ Publishers **cannot** claim Sealmetrics is "certified" or "approved" by the Gara
 - [CNIL Self-Assessment](/docs/compliance/cnil-self-assessment/) — the equivalent self-assessment for France
 - [Germany TDDDG Self-Assessment](/docs/compliance/germany-ttdsg-self-assessment/) — the equivalent self-assessment for Germany
 - [Switzerland FADP Self-Assessment](/docs/compliance/switzerland-fadp-self-assessment/) — the equivalent self-assessment for Switzerland
-- [Subprocessors](/docs/compliance/subprocessors/) — visitor analytics data processed exclusively in the EU
+- [Subprocessors](/docs/compliance/subprocessors/) — visitor analytics data hosted and processed in the EU
 - [What We Track vs What We Don't](/docs/security-privacy/what-we-track/) — the full data inventory behind this assessment

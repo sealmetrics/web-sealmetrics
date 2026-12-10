@@ -14,7 +14,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     hasPage: true,
     term: "Cookieless Analytics",
     shortDefinition:
-      "Web analytics that captures visitor data without using browser cookies, enabling traffic measurement that doesn't depend on consent status or cookie restrictions.",
+      "Web analytics that measures visitor traffic without browser cookies and without storing anything on the device. Whether consent is required still depends on the authority and on what is measured.",
     category: "Technology",
     related: ["first-party-data-collection", "server-side-tracking", "gdpr-analytics-compliance", "consent-management-platform", "data-loss-in-analytics"],
   },
@@ -86,7 +86,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     hasPage: true,
     term: "Revenue Attribution",
     shortDefinition:
-      "Connecting revenue events (purchases, subscriptions) to the marketing channels that drove them. Sealmetrics uses last-click on observed events without consent gaps — no per-user journey tracking, no multi-touch models.",
+      "Connecting revenue events (purchases, subscriptions) to the marketing channels that drove them. Sealmetrics uses last-click on observed events, measured in aggregate — no per-user journey tracking, no multi-touch models.",
     category: "Attribution",
     related: ["attribution-model", "multi-touch-attribution", "event-tracking", "data-loss-in-analytics"],
   },
@@ -167,7 +167,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     hasPage: true,
     term: "Last-Click Attribution",
     shortDefinition:
-      "An attribution model where 100% of the conversion credit goes to the final marketing touchpoint observed before the conversion event. Sealmetrics applies last-click on data without consent gaps — aggregate, at channel level.",
+      "An attribution model where 100% of the conversion credit goes to the final marketing touchpoint observed before the conversion event. Sealmetrics applies last-click on cookieless, aggregate data, at channel level.",
     category: "Attribution",
     related: ["attribution-model", "revenue-attribution", "attribution-window", "multi-touch-attribution"],
   },
@@ -443,6 +443,24 @@ export const glossaryTerms: GlossaryTerm[] = [
     shortDefinition:
       "Spend divided by attributed conversions. Inflates whenever conversions go unmeasured, which makes it the metric most likely to trigger a wrong budget cut.",
     category: "eCommerce",
+  },
+  {
+    slug: "verified-analytics",
+    hasPage: true,
+    term: "Verified Analytics",
+    shortDefinition:
+      "Verified analytics for AI agents: web analytics data measured, not modeled, with published definitions and limits, that an agent can check against your own orders. Not a third-party audit or a certification.",
+    category: "Data Quality",
+    related: ["cookieless-analytics", "data-loss-in-analytics", "data-sampling", "mcp"],
+  },
+  {
+    slug: "mcp",
+    hasPage: true,
+    term: "MCP (Model Context Protocol)",
+    shortDefinition:
+      "An open protocol that lets an AI assistant connect to external tools and data through one standard interface. Sealmetrics offers a hosted, read-only MCP server with 42 tools.",
+    category: "Technology",
+    related: ["verified-analytics", "server-side-tracking"],
   },
 ];
 

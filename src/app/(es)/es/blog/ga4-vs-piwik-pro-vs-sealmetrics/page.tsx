@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 /** Spanish edition of /blog/ga4-vs-piwik-pro-vs-sealmetrics; sources and dates listed there. */
@@ -17,9 +17,9 @@ const SLUG = "ga4-vs-piwik-pro-vs-sealmetrics";
 const URL = `/es/blog/${SLUG}`;
 const HEADLINE = "GA4 vs Piwik PRO vs Sealmetrics: cuál encaja en un equipo de marketing europeo";
 const DESCRIPTION =
-  "Tres arquitecturas, no tres versiones de una herramienta. Precio, identificadores, qué pasa sin consentimiento, atribución, retención y dónde gana cada una.";
+  "Tres arquitecturas, no tres versiones de una herramienta. Precio, identificadores, consentimiento, atribución, retención y dónde gana cada una.";
 const SOCIAL =
-  "Una suite gratuita de Google, una suite de privacidad configurable y una capa de medición sin identificadores persistentes. Qué hace cada una cuando un visitante rechaza el banner y cuándo conviene.";
+  "Una suite gratuita de Google, una suite de privacidad configurable y una capa de medición sin identificadores persistentes. Qué guarda cada una en el dispositivo y cuándo conviene.";
 
 export const metadata: Metadata = {
   title: "GA4 vs Piwik PRO vs Sealmetrics: comparativa para la UE",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "GA4 vs Piwik PRO vs Sealmetrics",
     description: SOCIAL,
     type: "article",
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
     url: `https://sealmetrics.com${URL}/`,
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "GA4 vs Piwik PRO vs Sealmetrics",
     description: SOCIAL,
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
   },
   alternates: {
     canonical: `https://sealmetrics.com${URL}/`,
@@ -50,7 +50,7 @@ const FAQ = [
   {
     question: "GA4 vs Piwik PRO vs Sealmetrics: ¿cuál es mejor para un eCommerce europeo?",
     answer:
-      "Depende de la decisión para la que necesitas el dato. GA4 encaja en equipos que viven en Google Ads y aceptan un dato que depende del consentimiento. Piwik PRO encaja en equipos que quieren analítica, gestor de etiquetas, gestor de consentimiento y activación de un solo proveedor, con modos de privacidad configurables. Sealmetrics encaja en equipos cuya pregunta principal es qué canales y campañas producen ingresos, medidos sin pérdida por consentimiento.",
+      "Depende de la decisión para la que necesitas el dato. GA4 encaja en equipos que viven en Google Ads y aceptan un dato que depende del consentimiento. Piwik PRO encaja en equipos que quieren analítica, gestor de etiquetas, gestor de consentimiento y activación de un solo proveedor, con modos de privacidad configurables. Sealmetrics encaja en equipos cuya pregunta principal es qué canales y campañas producen ingresos, medidos sin cookies.",
   },
   {
     question: "¿Puede Piwik PRO medir visitantes sin consentimiento?",
@@ -91,10 +91,10 @@ const ROWS: [string, string, string, string][] = [
   ["Precio", "GA4 estándar gratuito; Analytics 360 con presupuesto a medida", "Business desde 36 €/mes; Enterprise desde 366 €/mes con facturación anual (publicado el 14 sep 2026)", "Agentic gratuito hasta 1M de eventos humanos en total; Growth 499 €/mes y Scale 899 €/mes con facturación anual; Enterprise a medida"],
   ["Alcance del producto", "Analítica, integrada con Google Ads y el stack de marketing de Google", "Analítica, gestor de etiquetas, gestor de consentimiento y activación de datos", "Analítica agregada: canales, campañas, conversiones, ingresos y embudos"],
   ["Identificadores", "Cookies first-party; User-ID opcional", "Configurables: cookies de visitante, un hash de sesión que dura 30 minutos desde el último evento, o ninguno", "Ninguno; un marcador de sesión efímero que no se guarda en el navegador"],
-  ["Cuando un visitante rechaza el banner", "Modo básico: nada. Modo avanzado: pings sin cookies, con usuarios y sesiones modelados por encima de los umbrales de Google", "Depende de la configuración; con los dos identificadores desactivados, cada evento es una sesión nueva y no se reconoce a quien vuelve", "La misma medición que en cualquier otra visita; no se guarda nada en el dispositivo"],
+  ["Cuando un visitante rechaza el banner", "Modo básico: nada. Modo avanzado: pings sin cookies, con usuarios y sesiones modelados por encima de los umbrales de Google", "Depende de la configuración; con los dos identificadores desactivados, cada evento es una sesión nueva y no se reconoce a quien vuelve", "No se guarda nada en el dispositivo; si hace falta consentimiento se explica más abajo"],
   ["Atribución", "Basada en datos, último clic en pago y orgánico, último clic en canales de pago de Google", "Varios modelos con cookies de visitante; último clic solo con el hash de sesión", "Solo último clic dentro de la sesión"],
   ["Retención", "2 o 14 meses para exploraciones y embudos; hasta 50 meses en 360", "25 meses en Business; flexible en Enterprise", "24 meses"],
-  ["Alojamiento", "Infraestructura de Google", "Nube pública en Alemania, Países Bajos, EE. UU., Suecia, Hong Kong o Emiratos (UAE North); nube privada en Enterprise", "Dublín, Irlanda"],
+  ["Alojamiento", "Infraestructura de Google", "Nube pública en Alemania, Países Bajos, EE. UU., Suecia, Hong Kong o Emiratos (UAE North); nube privada en Enterprise", "UE"],
   ["Exportación de datos en bruto", "BigQuery: 1M de eventos al día en estándar, hasta 20.000 M en 360", "Acceso por API; revisa las opciones de exportación de tu plan", "Conector de BigQuery en todos los planes, también el gratuito, cada hora o cada día"],
   ["Tamaño del tracker (sin comprimir, medido el 3 dic 2026)", "~437 KB", "~69 KB", "~2,2 KB"],
   ["Servidor MCP para asistentes de IA", "Oficial, experimental y de solo lectura", "En beta, se ejecuta en local, consulta y configura", "Sí"],
@@ -147,7 +147,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
             <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 es la opción por defecto de los equipos construidos alrededor de Google Ads. Sin consentimiento no mide nada en modo básico y modela usuarios y sesiones en modo avanzado, por encima de los umbrales de Google.</li>
               <li>Piwik PRO es la más amplia de las tres. Su privacidad es configurable, y su propia documentación es clara sobre el coste: con los dos identificadores desactivados, cada evento es una sesión nueva.</li>
-              <li>Sealmetrics hace menos, a propósito: sin identificadores de usuario, sin gestor de etiquetas, sin gestor de consentimiento y solo con último clic. A cambio mide cada visita igual y se concilia con los pedidos.</li>
+              <li>Sealmetrics hace menos, a propósito: sin identificadores de usuario, sin gestor de etiquetas, sin gestor de consentimiento y solo con último clic. A cambio no guarda nada en el dispositivo y se concilia con los pedidos.</li>
               <li>En la tienda Shopify de Incapto, GA4 con Consent Mode no registró el 29% de las visitas que Sealmetrics registró en los mismos 48 días.</li>
               <li>Evalúa con la configuración que realmente desplegarías, en paralelo y contra tus pedidos reales.</li>
             </ul>
@@ -169,7 +169,9 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
               termina con los casos en que ese producto es la mejor opción. Las
               comparativas a dos entran más a fondo:{" "}
               <Link href="/es/vs-ga4" className={link}>Sealmetrics frente a GA4</Link> y{" "}
-              <Link href="/es/vs/piwik-pro" className={link}>Sealmetrics frente a Piwik PRO</Link>.
+              <Link href="/es/vs/piwik-pro" className={link}>Sealmetrics frente a Piwik PRO</Link>. Si ya
+              usas Piwik PRO y te planteas cambiar, la lista completa está en{" "}
+              <Link href="/es/alternatives/piwik-pro" className={link}>alternativas a Piwik PRO</Link>.
             </p>
 
             <h2 className={h2}>La comparativa, lado a lado</h2>
@@ -214,7 +216,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
               <Link href="/es/case-studies/incapto" className={link}>tienda Shopify de Incapto</Link>,
               GA4 con Consent Mode no registró el 29% de las visitas ni el 45% de las
               páginas vistas en 48 días, y las campañas de pago pasaban del 62% del tráfico
-              medido sin pérdida por consentimiento al 50% en GA4.
+              medido por Sealmetrics al 50% en GA4.
             </p>
             <p>
               <strong>Piwik PRO</strong> te deja decidir cuánta identificación mantener. Con
@@ -230,10 +232,9 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
               <strong>Sealmetrics</strong> no tiene ese ajuste, porque no tiene ningún
               identificador que desactivar. No guarda nada en el dispositivo, agrupa una
               visita con un marcador efímero que no se guarda en el navegador y acredita cada
-              conversión al origen de la sesión en la que ocurre. Al visitante que rechaza el
-              banner se le mide igual que al que lo acepta. Que una analítica sin cookies
-              quede exenta de consentimiento en tu mercado sigue dependiendo de tu
-              configuración y de tu autoridad nacional.
+              conversión al origen de la sesión en la que ocurre. Si hace falta
+              consentimiento depende de tu autoridad y de lo que midas; ver{" "}
+              <Link href="/es/gdpr-analytics" className={link}>analítica y RGPD</Link>.
             </p>
 
             <h2 className={h2}>Cuándo GA4 es la opción adecuada</h2>
@@ -252,8 +253,8 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
 
             <h2 className={h2}>Cuándo Sealmetrics es la opción adecuada</h2>
             <ul className={dashList}>
-              <li><strong>La decisión es el presupuesto entre canales y campañas.</strong> Ingresos por canal, campaña y creatividad, acreditados sin pérdida por consentimiento y contrastables con los pedidos.</li>
-              <li><strong>No quieres gobernar una configuración de identificadores.</strong> No hay un modo de privacidad que elegir por web, porque no hay nada que identificar.</li>
+              <li><strong>La decisión es el presupuesto entre canales y campañas.</strong> Ingresos por canal, campaña y creatividad, acreditados a último clic sin cookies y contrastables con los pedidos.</li>
+              <li><strong>No quieres gobernar una configuración de identificadores.</strong> No hay un modo de privacidad que elegir por web, porque no hay un identificador persistente que configurar.</li>
               <li><strong>El peso de la página importa.</strong> El tracker pesa unos 2,2 KB sin comprimir.</li>
             </ul>
 

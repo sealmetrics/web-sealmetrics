@@ -61,10 +61,10 @@ export const opencartEn: ProblemLandingContent = {
   eyebrow: "Platform · OpenCart",
   h1: <>OpenCart records the order.<br />GA4 misses<br /><em>the channel behind it.</em></>,
   heroBody:
-    "A consent-gated analytics tag does not see the shoppers who reject the banner, so the channel behind their orders disappears from your reports. The Sealmetrics extension for OpenCart 4.x tracks the funnel from product view to purchase, store by store, without setting a cookie or collecting personal data.",
+    "A consent-gated analytics tag does not see the shoppers who reject the banner, so the channel behind their orders disappears from your reports. The Sealmetrics extension for OpenCart 4.x tracks the funnel from product view to purchase, store by store, without setting a cookie or storing anything on the device.",
   heroPrimary: { label: "See the install", href: "#method" },
   heroSecondary: { label: "Compare with PrestaShop", href: "/platforms/prestashop/" },
-  heroMicro: "OpenCart 4.x · 3.x with modifications · PHP 7.4+ · no cookies · EU-hosted in Dublin",
+  heroMicro: "OpenCart 4.x · 3.x with modifications · PHP 7.4+ · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -82,7 +82,7 @@ export const opencartEn: ProblemLandingContent = {
       ["begin_checkout", "Checkout page views"],
       ["purchase", "Revenue, payment method, coupon, items"],
     ],
-    foot: "No data that identifies anyone · no order ID stored outside OpenCart · one setup per store",
+    foot: "No persistent identifier · no order ID stored outside OpenCart · one setup per store",
   },
 
   answerLabel: "Quick answer",
@@ -140,7 +140,7 @@ export const opencartEn: ProblemLandingContent = {
           did not record 29% of visits. The mechanism does not depend on the
           platform: a tag that waits for consent never sees the visitor who says
           no. The argument in full is on{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
         </>
       )],
       ["02", "The loss is uneven by channel", "On that store, Sealmetrics recorded 11% more direct traffic than GA4 but 37–52% more from paid campaigns, so a consent-based channel report tilts toward traffic you already had."],
@@ -175,12 +175,12 @@ export const opencartEn: ProblemLandingContent = {
   roles: {
     tag: "What stays, what changes",
     title: <>Nothing is ripped out.<br /><em>The decision moves.</em></>,
-    body: "Each tool keeps the job it does well. Sealmetrics takes the one a consent-gated tag cannot do: telling you which channels produced the orders.",
+    body: "Each tool keeps the job it does well. Sealmetrics takes the channel view: telling you which channels produced the orders.",
     items: [
       { role: "OpenCart admin", need: "Stays: the order and catalogue view.", how: "Orders, products, customers and coupons stay in OpenCart, and Sealmetrics is checked against its order totals.", link: { label: "One number for marketing and finance", href: "/use-cases/single-source-of-truth/" } },
       { role: "GA4", need: "Can stay, for Google Ads.", how: "Many teams keep it as the Google Ads conduit while budget decisions move to the measured base.", link: { label: "GA4 migration plan", href: "/use-cases/ga4-migration/" } },
       { role: "Meta and Google pixels", need: "Stay for bidding, behind consent.", how: "Sealmetrics does not send conversions to ad platforms, so the platforms keep their own consent-gated setup.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
-      { role: "Sealmetrics", need: "Becomes the channel view.", how: "Revenue by channel, campaign and creative on every recorded session, per store, checked against OpenCart's orders.", link: { label: "Complete data", href: "/complete-data/" } },
+      { role: "Sealmetrics", need: "Becomes the channel view.", how: "Revenue by channel, campaign and creative on every recorded session, per store, checked against OpenCart's orders.", link: { label: "Measured data", href: "/complete-data/" } },
     ],
   },
 
@@ -225,7 +225,7 @@ export const opencartEn: ProblemLandingContent = {
     { question: "What does the purchase event include?", answer: "The order value, currency, payment method and coupon, and for each item the product ID, name, SKU, price, quantity, category and brand, with the product options chosen, such as size or colour, sent as properties." },
     { question: "Why is an OpenCart purchase missing in Sealmetrics?", answer: "Check that Track Purchases is enabled, that the order confirmation page loads correctly after payment, because that is where the purchase is sent, and that there are no JavaScript errors in the browser console." },
     { question: "Why is add to cart not tracked?", answer: "Check that Track Add to Cart is enabled and that your store's cart uses the standard OpenCart methods. A theme or extension that replaces the cart may not trigger the event." },
-    { question: "Will I need to change my consent banner?", answer: "Not necessarily for the analytics: the extension sets no cookie and keeps no data that identifies anyone. Ad pixels, chat tools or A/B testing that do store data still need consent, and whether your store is exempt for analytics depends on its configuration and your national authority's criteria." },
+    { question: "Will I need to change my consent banner?", answer: "It depends. The extension sets no cookie and stores nothing on the device. Ad pixels, chat tools or A/B testing that do store data still need consent, and whether your store is exempt for analytics depends on its configuration and your national authority's criteria." },
   ],
 
   final: {
@@ -247,10 +247,10 @@ export const opencartEs: ProblemLandingContent = {
   eyebrow: "Plataforma · OpenCart",
   h1: <>OpenCart registra el pedido.<br />GA4 pierde<br /><em>el canal que lo trajo.</em></>,
   heroBody:
-    "Una etiqueta de analítica que espera al consentimiento no ve a los compradores que rechazan el banner, así que el canal detrás de sus pedidos desaparece de tus informes. La extensión de Sealmetrics para OpenCart 4.x mide el funnel desde la ficha de producto hasta la compra, tienda a tienda, sin instalar cookies ni recoger datos personales.",
+    "Una etiqueta de analítica que espera al consentimiento no ve a los compradores que rechazan el banner, así que el canal detrás de sus pedidos desaparece de tus informes. La extensión de Sealmetrics para OpenCart 4.x mide el funnel desde la ficha de producto hasta la compra, tienda a tienda, sin instalar cookies ni guardar nada en el dispositivo.",
   heroPrimary: { label: "Ver la instalación", href: "#method" },
   heroSecondary: { label: "Comparar con PrestaShop", href: "/es/platforms/prestashop/" },
-  heroMicro: "OpenCart 4.x · 3.x con modificaciones · PHP 7.4+ · sin cookies · alojado en Dublín",
+  heroMicro: "OpenCart 4.x · 3.x con modificaciones · PHP 7.4+ · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -268,7 +268,7 @@ export const opencartEs: ProblemLandingContent = {
       ["begin_checkout", "Vistas de la página de checkout"],
       ["purchase", "Ingresos, método de pago, cupón, artículos"],
     ],
-    foot: "Ningún dato que identifique a nadie · sin ID de pedido fuera de OpenCart · configuración por tienda",
+    foot: "Sin identificador persistente · sin ID de pedido fuera de OpenCart · configuración por tienda",
   },
 
   answerLabel: "Respuesta rápida",
@@ -327,7 +327,7 @@ export const opencartEs: ProblemLandingContent = {
           registró el 29% de las visitas. El mecanismo no depende de la plataforma:
           una etiqueta que espera al consentimiento nunca ve al visitante que dice que
           no. El argumento completo está en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">el pilar de dato medido</Link>.
         </>
       )],
       ["02", "La pérdida es desigual por canal", "En esa tienda, Sealmetrics registró un 11% más de tráfico directo que GA4, pero entre un 37% y un 52% más desde campañas de pago, así que un informe por canal con consentimiento se inclina hacia el tráfico que ya tenías."],
@@ -363,12 +363,12 @@ export const opencartEs: ProblemLandingContent = {
   roles: {
     tag: "Qué se queda y qué cambia",
     title: <>No se arranca nada.<br /><em>Se mueve la decisión.</em></>,
-    body: "Cada herramienta conserva el trabajo que hace bien. Sealmetrics asume el que no puede hacer una etiqueta con consentimiento: decirte qué canales produjeron los pedidos.",
+    body: "Cada herramienta conserva el trabajo que hace bien. Sealmetrics asume la vista por canal: decirte qué canales produjeron los pedidos.",
     items: [
       { role: "Panel de OpenCart", need: "Se queda: la visión de pedidos y catálogo.", how: "Pedidos, productos, clientes y cupones siguen en OpenCart, y Sealmetrics se contrasta con sus totales de pedidos.", link: { label: "Una cifra para marketing y finanzas", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "GA4", need: "Puede quedarse, para Google Ads.", how: "Muchos equipos lo mantienen como vía hacia Google Ads mientras las decisiones de presupuesto pasan a la base medida.", link: { label: "Sealmetrics frente a GA4", href: "/es/vs-ga4/" } },
       { role: "Píxeles de Meta y Google", need: "Se quedan para las pujas, con consentimiento.", how: "Sealmetrics no envía conversiones a las plataformas, así que estas mantienen su propia configuración sujeta a consentimiento.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
-      { role: "Sealmetrics", need: "Pasa a ser la visión por canal.", how: "Ingresos por canal, campaña y creatividad en cada sesión registrada, por tienda, contrastados con los pedidos de OpenCart.", link: { label: "Datos completos", href: "/es/complete-data/" } },
+      { role: "Sealmetrics", need: "Pasa a ser la visión por canal.", how: "Ingresos por canal, campaña y creatividad en cada sesión registrada, por tienda, contrastados con los pedidos de OpenCart.", link: { label: "Datos medidos", href: "/es/complete-data/" } },
     ],
   },
 
@@ -413,7 +413,7 @@ export const opencartEs: ProblemLandingContent = {
     { question: "¿Qué incluye el evento de compra?", answer: "El valor del pedido, la moneda, el método de pago y el cupón, y de cada artículo el ID, el nombre, el SKU, el precio, la cantidad, la categoría y la marca del producto, con las opciones elegidas, como la talla o el color, enviadas como propiedades." },
     { question: "¿Por qué falta una compra de OpenCart en Sealmetrics?", answer: "Comprueba que Track Purchases está activado, que la página de confirmación del pedido carga bien tras el pago, porque es ahí donde se envía la compra, y que no hay errores de JavaScript en la consola del navegador." },
     { question: "¿Por qué no se mide el añadido al carrito?", answer: "Comprueba que Track Add to Cart está activado y que el carrito de tu tienda usa los métodos estándar de OpenCart. Un tema o una extensión que sustituya el carrito puede no disparar el evento." },
-    { question: "¿Tendré que cambiar mi banner de consentimiento?", answer: "No necesariamente por la analítica: la extensión no instala cookies ni recoge datos personales. Los píxeles publicitarios, los chats o el A/B testing que sí guardan datos siguen necesitando consentimiento, y que tu tienda quede exenta para la analítica depende de su configuración y de los criterios de tu autoridad nacional." },
+    { question: "¿Tendré que cambiar mi banner de consentimiento?", answer: "Depende. La extensión no instala cookies ni guarda nada en el dispositivo. Los píxeles publicitarios, los chats o el A/B testing que sí guardan datos siguen necesitando consentimiento, y que tu tienda quede exenta para la analítica depende de su configuración y de los criterios de tu autoridad nacional." },
   ],
 
   final: {

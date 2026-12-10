@@ -63,7 +63,7 @@ export default function FirstPartyDataCollectionPage() {
           <p>A share of EU users, larger on desktop and in technical audiences, run ad blockers that specifically target third-party analytics requests. First-party data collection avoids most of this loss — not through deception, but by fundamentally changing the data path to be genuinely first-party.</p>
           <p>Combined with <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>, first-party collection eliminates two of the three major <Link href="/glossary/data-loss-in-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data loss</Link> vectors: ad blocker blocking and browser cookie restrictions.</p>
         </div>
-        <CommercialModule hook="Sealmetrics is first-party by design: your domain, your data, EU-hosted in Dublin. See what that changes in your numbers." />
+        <CommercialModule hook="Sealmetrics is first-party by design: your domain, your data, EU-hosted. See what that changes in your numbers." />
 
         <RelatedGlossaryTerms slug="first-party-data-collection" />
         <div className="mt-10 pt-6 border-t border-warm-100">
@@ -75,10 +75,10 @@ export default function FirstPartyDataCollectionPage() {
         <div className="mt-12">
           <QuickAnswer>
             <p>
-              First-party data collection routes analytics requests through your own domain (e.g. <code>pixel.yourdomain.com</code>) instead of a third-party host like <code>google-analytics.com</code>. To the browser, ad blocker rule lists and consent gates, the request is indistinguishable from any other resource on your site — so it is not stripped, not blocked, and not subject to third-party cookie restrictions imposed by Safari ITP or Firefox ETP.
+              First-party data collection routes analytics requests through your own domain (e.g. <code>pixel.yourdomain.com</code>) instead of a third-party host like <code>google-analytics.com</code>. To the browser and to ad blocker rule lists, the request is indistinguishable from any other resource on your site — so it is not stripped, not blocked, and not subject to third-party cookie restrictions imposed by Safari ITP or Firefox ETP.
             </p>
             <p>
-              For EU eCommerce, this matters because ad blockers silently drop part of the third-party analytics calls before they execute, and Safari caps third-party cookies entirely. First-party collection reduces the first loss and removes the second. Combined with no cookie or identifier stored on the device, it forms the architectural basis of consentless analytics — the same data path GDPR and the CNIL exemption criteria contemplate when describing analytics that do not require a consent banner.
+              For EU eCommerce, this matters because ad blockers silently drop part of the third-party analytics calls before they execute, and Safari caps third-party cookies entirely. First-party collection reduces the first loss and removes the second. Combined with no cookie or identifier stored on the device, it forms the architectural basis of cookieless analytics. Whether that measurement needs consent is a separate question: it depends on your authority and on what you measure.
             </p>
           </QuickAnswer>
         </div>

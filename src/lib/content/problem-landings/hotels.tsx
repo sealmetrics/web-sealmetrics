@@ -51,7 +51,7 @@ export const hotelsEn: ProblemLandingContent = {
     "At Palladium Hotel Group, 35% of the bookings GA4 recorded had no channel. Sealmetrics measures the direct-booking path without cookies, keeps the original source when the guest crosses to the booking engine or the payment gateway, and gives the group one channel view it can check against its own booking total.",
   heroPrimary: { label: "Map the booking path", href: "#method" },
   heroSecondary: { label: "Read the Palladium case", href: "/case-studies/palladium-hotel-group/" },
-  heroMicro: "Booking engines and payment gateways · no cookies · one account for every property · EU-hosted in Dublin",
+  heroMicro: "Booking engines and payment gateways · no cookies · one account for every property · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -78,8 +78,7 @@ export const hotelsEn: ProblemLandingContent = {
       Analytics for hotels is the measurement of the direct-booking website, from
       the landing page through the availability search, the booking engine and
       the payment gateway to the confirmation. Sealmetrics does it without
-      cookies or storage on the guest&apos;s device, so the analytics does not
-      wait for the consent banner. Each booking is attributed last click to the
+      cookies or storage on the guest&apos;s device. Each booking is attributed last click to the
       channel of the session in which it happens, and reported as aggregate
       totals by channel, campaign, country and property. When the booking engine
       or the payment gateway runs on another domain, registering it as a
@@ -97,7 +96,7 @@ export const hotelsEn: ProblemLandingContent = {
     body: "A hotel booking crosses more systems than a shop checkout: meta-search, a booking engine that often lives on another domain, a payment gateway, 3-D Secure. The channel has to survive all of them.",
     headers: ["Step", "What consent-based analytics loses", "What Sealmetrics does", "What you configure"],
     rows: [
-      ["Arrival from meta-search, paid search or social", "The guest who rejects the banner, and the click that brought them", "Reads UTMs and click IDs from the landing URL, banner or no banner", "Consistent UTMs on Google Hotel Ads, meta-search and paid links"],
+      ["Arrival from meta-search, paid search or social", "The guest who rejects the banner, and the click that brought them", "Reads UTMs and click IDs from the landing URL, without a cookie", "Consistent UTMs on Google Hotel Ads, meta-search and paid links"],
       ["Availability search", "The strongest intent signal, for the same visitors", "Records the search as a microconversion, with dates and guests as properties", "One microconversion on the search form"],
       ["Jump to the booking engine", "A cross-domain session that relies on cookies accepted on both sides", "Keeps the session on a subdomain; on another domain, a passthrough referrer keeps the source on return", "The engine on your subdomain, or its domain registered through the API"],
       ["Payment gateway and 3-D Secure", "The return, recorded as a referral from the gateway", "Recognises major gateways from a built-in list", "Any gateway not on the list, registered as a passthrough referrer"],
@@ -165,7 +164,7 @@ export const hotelsEn: ProblemLandingContent = {
       { role: "Direct sales", need: "A channel view agencies and brands accept.", how: "Palladium uses Sealmetrics as the neutral reference that brand teams, departments and agencies read the same way.", link: { label: "One number for every team", href: "/use-cases/single-source-of-truth/" } },
       { role: "Revenue management", need: "Booking window and market by channel.", how: "With check-in date sent as a booking property, bookings can be read by days to arrival and by country next to the channel that produced them.", link: { label: "Conversion tracking without cookies", href: "/use-cases/conversion-tracking/" } },
       { role: "Paid media and agencies", need: "Budget moved on reconciled data.", how: "Dreamplace compares attributed sales with the CRM total, then moves investment toward the channels the previous stack undercounted.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
-      { role: "Legal and DPO", need: "Analytics that stores nothing on the guest's device.", how: "No cookies, no device storage and visitor data hosted in Dublin, with the documents a hotel group's DPO asks for.", link: { label: "Demonstrate compliance", href: "/gdpr-analytics/" } },
+      { role: "Legal and DPO", need: "Analytics that stores nothing on the guest's device.", how: "No cookies, no device storage and visitor data hosted in the EU, with the documents a hotel group's DPO asks for.", link: { label: "GDPR analytics", href: "/gdpr-analytics/" } },
     ],
   },
 
@@ -191,9 +190,9 @@ export const hotelsEn: ProblemLandingContent = {
     title: <>It measures your website.<br /><em>Not the whole distribution mix.</em></>,
     body: (
       <>
-        These limits come from where a booking happens. Why a complete count of
-        your own website still matters is argued on{" "}
-        <Link className={link} href="/complete-data/">complete data</Link>.
+        These limits come from where a booking happens. Why measured, unmodelled
+        data from your own website still matters is argued on{" "}
+        <Link className={link} href="/complete-data/">measured data</Link>.
       </>
     ),
     items: [
@@ -225,6 +224,7 @@ export const hotelsEn: ProblemLandingContent = {
     body: "Book 30 minutes with the founder. We map your booking path, from the landing page to the booking engine and the payment gateway, and set up the comparison with your booking engine or CRM total.",
     primary: { label: "Book a hotel measurement review", href: "/demo/" },
     secondary: { label: "Read the Dreamplace case", href: "/case-studies/dreamplace-hotels/" },
+    register: { label: "Open my free account", href: "https://my.sealmetrics.com/register" },
   },
 };
 
@@ -241,7 +241,7 @@ export const hotelsEs: ProblemLandingContent = {
     "En Palladium Hotel Group, el 35% de las reservas que registraba GA4 no tenía canal. Sealmetrics mide el recorrido de la venta directa sin cookies, conserva el origen cuando el huésped pasa al motor de reservas o a la pasarela de pago y da al grupo una única visión por canal que puede contrastar con su propio total de reservas.",
   heroPrimary: { label: "Mapear el recorrido de reserva", href: "#method" },
   heroSecondary: { label: "Leer el caso Palladium", href: "/es/case-studies/palladium-hotel-group/" },
-  heroMicro: "Motores de reservas y pasarelas de pago · sin cookies · una cuenta para todos los hoteles · alojado en Dublín",
+  heroMicro: "Motores de reservas y pasarelas de pago · sin cookies · una cuenta para todos los hoteles · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -268,8 +268,7 @@ export const hotelsEs: ProblemLandingContent = {
       La analítica para hoteles es la medición de la web de venta directa, desde
       la página de llegada hasta la confirmación, pasando por la búsqueda de
       disponibilidad, el motor de reservas y la pasarela de pago. Sealmetrics la
-      hace sin cookies ni almacenamiento en el dispositivo del huésped, así que la
-      analítica no espera al banner de consentimiento. Cada reserva se atribuye a
+      hace sin cookies ni almacenamiento en el dispositivo del huésped. Cada reserva se atribuye a
       último clic al canal de la sesión en la que ocurre y se reporta en totales
       agregados por canal, campaña, país y hotel. Cuando el motor de reservas o la
       pasarela de pago están en otro dominio, registrarlos como passthrough
@@ -288,7 +287,7 @@ export const hotelsEs: ProblemLandingContent = {
     body: "Una reserva de hotel atraviesa más sistemas que el checkout de una tienda: metabuscadores, un motor de reservas que a menudo vive en otro dominio, una pasarela de pago y 3-D Secure. El canal tiene que sobrevivir a todos.",
     headers: ["Paso", "Qué pierde una analítica con consentimiento", "Qué hace Sealmetrics", "Qué configuras"],
     rows: [
-      ["Llegada desde metabuscadores, búsqueda de pago o redes", "Al huésped que rechaza el banner, y el clic que lo trajo", "Lee las UTM y los click IDs de la URL de llegada, haya banner o no", "UTM coherentes en Google Hotel Ads, metabuscadores y enlaces de pago"],
+      ["Llegada desde metabuscadores, búsqueda de pago o redes", "Al huésped que rechaza el banner, y el clic que lo trajo", "Lee las UTM y los click IDs de la URL de llegada, sin depender de una cookie", "UTM coherentes en Google Hotel Ads, metabuscadores y enlaces de pago"],
       ["Búsqueda de disponibilidad", "La señal de intención más fuerte, de esos mismos visitantes", "Registra la búsqueda como microconversión, con fechas y huéspedes como propiedades", "Una microconversión en el formulario de búsqueda"],
       ["Salto al motor de reservas", "Una sesión entre dominios que depende de cookies aceptadas en los dos lados", "Mantiene la sesión en un subdominio; en otro dominio, un passthrough referrer conserva el origen a la vuelta", "El motor en tu subdominio, o su dominio registrado por API"],
       ["Pasarela de pago y 3-D Secure", "La vuelta, registrada como referral de la pasarela", "Reconoce las pasarelas principales con una lista incorporada", "Cualquier pasarela que no esté en la lista, registrada como passthrough referrer"],
@@ -356,7 +355,7 @@ export const hotelsEs: ProblemLandingContent = {
       { role: "Venta directa", need: "Una visión por canal que aceptan agencias y marcas.", how: "Palladium usa Sealmetrics como la referencia neutral que marca, departamentos y agencias leen de la misma forma.", link: { label: "Una cifra para todos los equipos", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "Revenue management", need: "Antelación y mercado por canal.", how: "Si la fecha de entrada viaja como propiedad de la reserva, las reservas se leen por días hasta la llegada y por país junto al canal que las produjo.", link: { label: "Seguimiento de eventos", href: "/es/glossary/event-tracking/" } },
       { role: "Paid media y agencias", need: "Presupuesto movido con datos conciliados.", how: "Dreamplace compara las ventas atribuidas con el total del CRM y mueve la inversión hacia los canales que el stack anterior infravaloraba.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
-      { role: "Legal y DPO", need: "Una analítica que no guarda nada en el dispositivo del huésped.", how: "Sin cookies, sin almacenamiento en el dispositivo y con los datos de visitantes alojados en Dublín, junto a la documentación que pide el DPO de un grupo hotelero.", link: { label: "Demostrar cumplimiento", href: "/es/gdpr-analytics/" } },
+      { role: "Legal y DPO", need: "Una analítica que no guarda nada en el dispositivo del huésped.", how: "Sin cookies, sin almacenamiento en el dispositivo y con los datos de visitantes alojados en la UE, junto a la documentación que pide el DPO de un grupo hotelero.", link: { label: "Analítica y RGPD", href: "/es/gdpr-analytics/" } },
     ],
   },
 
@@ -383,8 +382,8 @@ export const hotelsEs: ProblemLandingContent = {
     body: (
       <>
         Estos límites dependen de dónde ocurre la reserva. Por qué sigue importando
-        contar tu propia web al completo se argumenta en{" "}
-        <Link className={link} href="/es/complete-data/">datos completos</Link>.
+        medir tu propia web sin modelar se argumenta en{" "}
+        <Link className={link} href="/es/complete-data/">dato medido</Link>.
       </>
     ),
     items: [
@@ -416,5 +415,6 @@ export const hotelsEs: ProblemLandingContent = {
     body: "Reserva 30 minutos con el founder. Mapeamos tu recorrido de reserva, de la página de llegada al motor de reservas y la pasarela de pago, y dejamos preparada la comparación con el total de tu motor de reservas o CRM.",
     primary: { label: "Reservar una revisión para hoteles", href: "/es/demo/" },
     secondary: { label: "Leer el caso Dreamplace", href: "/es/case-studies/dreamplace-hotels/" },
+    register: { label: "Abrir mi cuenta gratis", href: "https://my.sealmetrics.com/register" },
   },
 };

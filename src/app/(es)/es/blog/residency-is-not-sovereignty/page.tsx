@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/residency-is-not-sovereignty/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/residency-is-not-sovereignty.png"],
+    images: ["https://sealmetrics.com/og/es/blog/residency-is-not-sovereignty.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Residencia no es soberanía",
     description: "Una región europea no pone tus datos fuera del alcance legal de Estados Unidos. La diferencia, y cómo auditar a tu proveedor de analítica con IA.",
-    images: ["https://sealmetrics.com/og/blog/residency-is-not-sovereignty.png"],
+    images: ["https://sealmetrics.com/og/es/blog/residency-is-not-sovereignty.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),
@@ -243,7 +243,7 @@ export default function ResidencyIsNotSovereigntyPageEs() {
 
             <CommercialModule
               locale="es"
-              hook="¿Tu proveedor de IA te vende «región UE» como si fuera soberanía? En una demo ves la diferencia sobre tu propio caso: gpt-oss-120b operado por Scaleway en París y el dato analítico en Dublín, sin matriz extranjera en la cadena."
+              hook="¿Tu proveedor de IA te vende «región UE» como si fuera soberanía? En una demo ves la diferencia sobre tu propio caso: gpt-oss-120b operado por Scaleway en París y el dato analítico en la UE, sin matriz extranjera en la cadena."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">

@@ -48,7 +48,7 @@ const FAQ = [
   },
   {
     question: "Can cookieless analytics mitigate regulatory risks in dynamic pricing models?",
-    answer: "Yes. The risk in traditional models lies in building dossiers through third-party cookies and invasive tracking, which allows for individual-level manipulation. Sealmetrics provides a cookieless, consentless web analytics platform for eCommerce that measures traffic without depending on consent, shifting away from data-extractive models that create regulatory liability.",
+    answer: "Yes. The risk in traditional models lies in building dossiers through third-party cookies and invasive tracking, which allows for individual-level manipulation. Sealmetrics provides a cookieless web analytics platform for eCommerce that measures traffic in aggregate, shifting away from data-extractive models that create regulatory liability.",
   },
   {
     question: "What are the legal distinctions between personalization and discriminatory pricing?",
@@ -96,7 +96,7 @@ export default function Page() {
               FTC Seeks Comment on Enforcement Policy Statement Regarding Personalized Pricing: A Guide for eCommerce Brands
             </h1>
             <p className="text-[1.2rem] leading-[1.6] text-text-secondary mb-6 max-w-[46ch]">
-              Sealmetrics is a <Link href="/glossary" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link>, <Link href="/glossary" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consentless</Link> web analytics platform for eCommerce that measures traffic without depending on consent through privacy-first technology. As the FTC seeks comment on enforcement policies regarding personalized pricing, Sealmetrics lets brands measure channel and revenue performance in aggregate, without the individual-level profiling that trigger regulatory concerns regarding discriminatory pricing and consumer profiling.
+              Sealmetrics is a <Link href="/glossary" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link>, <Link href="/glossary" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">aggregate</Link> web analytics platform for eCommerce that measures traffic with nothing stored on the device. As the FTC seeks comment on enforcement policies regarding personalized pricing, Sealmetrics lets brands measure channel and revenue performance in aggregate, without the individual-level profiling that trigger regulatory concerns regarding discriminatory pricing and consumer profiling.
             </p>
             <PostByline
               {...dates}
@@ -117,7 +117,7 @@ export default function Page() {
               What is the FTC's latest stance on personalized pricing enforcement?
             </h2>
             <p>
-              The proposal and the docket are published by the Commission: <a href="https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-seeks-comment-enforcement-policy-statement-regarding-personalized-pricing" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">FTC Seeks Comment on Enforcement Policy Statement Regarding Personalized Pricing</a>. If personalized pricing is part of how you operate, the comment window is the cheapest moment to influence the final text.
+              The proposal and the docket are published by the Commission: FTC Seeks Comment on Enforcement Policy Statement Regarding Personalized Pricing. If personalized pricing is part of how you operate, the comment window is the cheapest moment to influence the final text.
             </p>
             <p>
               The FTC is signaling a crackdown on algorithmic discrimination. Through its latest request for comment, the Commission is exploring how to enforce policies against personalized pricing models that exploit consumer profiling. This isn't about standard dynamic pricing driven by supply and demand; it is about the use of granular, often sensitive, data to manipulate prices at the individual level.
@@ -132,7 +132,7 @@ export default function Page() {
               For eCommerce brands, the tension between personalization and compliance is reaching a breaking point. Relying on deep-profile behavioral tracking to drive pricing models creates significant regulatory debt and legal liability.
             </p>
             <p>
-              You don't need to exploit consumer data to drive growth. We provide the performance data you need—attribution, conversion, and funnel analysis—without the regulatory baggage of invasive profiling or the uncertainty of consent-dependent tracking.
+              You don't need to exploit consumer data to drive growth. We provide the performance data you need—attribution, conversion, and funnel analysis—without the regulatory baggage of invasive profiling or a persistent identifier that follows each visitor.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -182,7 +182,7 @@ export default function Page() {
               If your measurement stack is built on the very technology that enables unfair profiling, you cannot claim to be operating in good faith.
             </p>
             <p>
-              By adopting a cookieless architecture, you eliminate the need to navigate the "consent or death" dilemma presented by current cookie-based tools. You stop collecting the high-risk data points that attract FTC scrutiny and instead focus on the clean, first-party data required for legitimate business operations. This is privacy-by-design, not privacy-by-policy. You mitigate regulatory risk by simply refusing to build the profiles that make you a target in the first place.
+              By adopting a cookieless architecture, you stop depending on the cookies that current tools use to follow each visitor. You stop collecting the high-risk data points that attract FTC scrutiny and instead focus on the clean, first-party data required for legitimate business operations. This is privacy-by-design, not privacy-by-policy. You mitigate regulatory risk by simply refusing to build the profiles that make you a target in the first place.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -232,7 +232,7 @@ export default function Page() {
               Instead of risking regulatory scrutiny with aggressive tracking methods, you can future-proof your business by adopting a privacy-first strategy. Sealmetrics provides the robust infrastructure you need to power your growth without compromising on user integrity. Protect your brand and your customers by moving away from invasive data collection and toward a sustainable, privacy-centric model.
             </p>
             <p>
-              Ready to build a safer, more compliant digital experience? Explore our solutions and find the right fit for your business on our [Plans & Pricing page](https://sealmetrics.com/pricing).
+              Ready to build a more privacy-conscious digital experience? Explore our solutions and find the right fit for your business on our [Plans & Pricing page](https://sealmetrics.com/pricing).
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -270,7 +270,7 @@ export default function Page() {
           </div>
 
           <CommercialModule
-            hook="Ready to build a safer, more compliant digital experience? Explore our solutions and find the right fit for your business on our Plans & Pricing page."
+            hook="Ready to build a more privacy-conscious digital experience? Explore our solutions and find the right fit for your business on our Plans & Pricing page."
           />
 
           <RelatedReading currentSlug="ftc-personalized-pricing-enforcement-compliance-guide" />

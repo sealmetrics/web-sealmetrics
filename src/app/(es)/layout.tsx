@@ -13,11 +13,11 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://sealmetrics.com"),
-  title: "Sealmetrics — Analítica Completa para eCommerce",
+  title: "Sealmetrics — Analítica sin cookies para eCommerce",
   description:
-    "Analítica web que no pierde visitas por el rechazo del consentimiento. Sin cookies, nada guardado en el dispositivo. Datos completos desde 499 EUR/mes.",
+    "Analítica web sin cookies para eCommerce. Nada guardado en el dispositivo, medido y no modelado, con datos de visitantes en la UE. Desde 499 EUR/mes con facturación anual.",
   openGraph: {
-    title: "Sealmetrics — Analítica Completa para eCommerce",
+    title: "Sealmetrics — Analítica sin cookies para eCommerce",
     description:
       "GA4 no registró el 29% de las visitas en una tienda Shopify medida. Sealmetrics mide sin cookies, sin muros de consentimiento y sin muestreo.",
     url: "https://sealmetrics.com/es",
@@ -29,14 +29,14 @@ export const metadata: Metadata = {
         url: ogImage("/es/"),
         width: 1200,
         height: 630,
-        alt: "Sealmetrics — Analítica Completa para eCommerce",
+        alt: "Sealmetrics — Analítica sin cookies para eCommerce",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Sealmetrics — Analítica Completa para eCommerce",
+    title: "Sealmetrics — Analítica sin cookies para eCommerce",
     description:
       "GA4 no registró el 29% de las visitas en una tienda Shopify medida. Sealmetrics mide sin cookies y sin muros de consentimiento.",
     images: [ogImage("/es/")],

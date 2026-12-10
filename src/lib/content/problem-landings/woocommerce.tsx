@@ -39,7 +39,7 @@ export const woocommerceEn: ProblemLandingContent = {
     "A consent-gated analytics tag loses the shoppers who reject the banner, and the channel behind their orders goes with them. The Sealmetrics plugin tracks the WooCommerce funnel from product view to purchase without writing a cookie or collecting customer data, and installs from your dashboard in a few minutes.",
   heroPrimary: { label: "See the install", href: "#method" },
   heroSecondary: { label: "Compare with Shopify", href: "/platforms/shopify/" },
-  heroMicro: "WordPress 5.8+ · WooCommerce 6.0+ · PHP 7.4+ · no cookies · EU-hosted in Dublin",
+  heroMicro: "WordPress 5.8+ · WooCommerce 6.0+ · PHP 7.4+ · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -112,7 +112,7 @@ export const woocommerceEn: ProblemLandingContent = {
           did not record 29% of visits. The mechanism does not depend on the
           platform: a tag that waits for consent never sees the visitor who says
           no. The argument in full is on{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
         </>
       )],
       ["02", "The loss is uneven by channel", "Channels that bring new people in lose more visits to the banner than direct does, so a consent-based channel report tilts toward traffic you already had."],
@@ -146,12 +146,12 @@ export const woocommerceEn: ProblemLandingContent = {
   roles: {
     tag: "What stays, what changes",
     title: <>Nothing is ripped out.<br /><em>The decision moves.</em></>,
-    body: "Each tool keeps the job it does well. Sealmetrics takes the one a consent-gated tag cannot do: telling you which channels produced the orders.",
+    body: "Each tool keeps the job it does well. Sealmetrics takes the channel view, measured without cookies: which channels produced the orders.",
     items: [
       { role: "WooCommerce reports", need: "Stay: the order and product view.", how: "Sales, products and coupons stay in WooCommerce, and Sealmetrics is checked against its order totals.", link: { label: "One number for marketing and finance", href: "/use-cases/single-source-of-truth/" } },
       { role: "Google Analytics plugin", need: "Can stay, for Google Ads.", how: "Many teams keep it as the Google Ads conduit while budget decisions move to the measured base.", link: { label: "GA4 migration plan", href: "/use-cases/ga4-migration/" } },
       { role: "Meta and Google pixels", need: "Stay for bidding, behind consent.", how: "Sealmetrics does not send conversions to ad platforms, so the platforms keep their own consent-gated setup.", link: { label: "Campaign revenue attribution", href: "/use-cases/revenue-attribution/" } },
-      { role: "Sealmetrics", need: "Becomes the channel view.", how: "Revenue by channel, campaign and creative on every recorded session, checked against WooCommerce's orders.", link: { label: "Complete data", href: "/complete-data/" } },
+      { role: "Sealmetrics", need: "Becomes the channel view.", how: "Revenue by channel, campaign and creative on every recorded session, checked against WooCommerce's orders.", link: { label: "Measured data", href: "/complete-data/" } },
     ],
   },
 
@@ -196,7 +196,7 @@ export const woocommerceEn: ProblemLandingContent = {
     { question: "Does the plugin capture variable products and brands?", answer: "Yes. Every selected variation attribute, such as size or colour, is captured with add-to-cart and purchase events, and brands are detected from YITH WooCommerce Brands, Perfect Brands for WooCommerce, WooCommerce Brands or a custom product_brand taxonomy." },
     { question: "Does it track WooCommerce subscription renewals?", answer: "The first subscription order is tracked like any purchase, on the confirmation page. Renewals charged in the background, without the customer visiting the store, have no confirmation page and send no purchase event; report them from your subscription tool." },
     { question: "Does the plugin slow down my WooCommerce site?", answer: "The tracker is about 2.2 KB uncompressed and loads asynchronously, roughly 202 times smaller than GA4's tag, so its footprint is a small fraction of the Google Analytics and tag manager stack it usually replaces." },
-    { question: "Will I need to change my consent banner?", answer: "Not necessarily for the analytics: the plugin sets no cookie and stores nothing on the device. Ad pixels, A/B testing or chat tools that do store data still need consent, and whether your store is exempt for analytics depends on its configuration and your national authority's criteria." },
+    { question: "Will I need to change my consent banner?", answer: "It depends. The plugin sets no cookie and stores nothing on the device, so it adds no cookie to declare. Ad pixels, A/B testing or chat tools that do store data still need consent, and whether your store needs consent for analytics depends on its configuration and your national authority's criteria." },
   ],
 
   final: {
@@ -221,7 +221,7 @@ export const woocommerceEs: ProblemLandingContent = {
     "Una etiqueta de analítica que espera al consentimiento pierde a los compradores que rechazan el banner, y con ellos el canal que hay detrás de sus pedidos. El plugin de Sealmetrics mide el funnel de WooCommerce desde la ficha de producto hasta la compra sin escribir cookies ni recoger datos de clientes, y se instala desde tu dashboard en pocos minutos.",
   heroPrimary: { label: "Ver la instalación", href: "#method" },
   heroSecondary: { label: "Comparar con Shopify", href: "/es/platforms/shopify/" },
-  heroMicro: "WordPress 5.8+ · WooCommerce 6.0+ · PHP 7.4+ · sin cookies · alojado en Dublín",
+  heroMicro: "WordPress 5.8+ · WooCommerce 6.0+ · PHP 7.4+ · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -295,7 +295,7 @@ export const woocommerceEs: ProblemLandingContent = {
           no registró el 29% de las visitas. El mecanismo no depende de la
           plataforma: una etiqueta que espera al consentimiento nunca ve al visitante
           que dice que no. El argumento completo está en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">el pilar de dato medido</Link>.
         </>
       )],
       ["02", "La pérdida es desigual por canal", "Los canales que traen gente nueva pierden más visitas por el banner que el tráfico directo, así que un informe por canal basado en consentimiento se inclina hacia el tráfico que ya tenías."],
@@ -330,12 +330,12 @@ export const woocommerceEs: ProblemLandingContent = {
   roles: {
     tag: "Qué se queda y qué cambia",
     title: <>No se arranca nada.<br /><em>Se mueve la decisión.</em></>,
-    body: "Cada herramienta conserva el trabajo que hace bien. Sealmetrics asume el que no puede hacer una etiqueta con consentimiento: decirte qué canales produjeron los pedidos.",
+    body: "Cada herramienta conserva el trabajo que hace bien. Sealmetrics asume la visión por canal, medida sin cookies: qué canales produjeron los pedidos.",
     items: [
       { role: "Informes de WooCommerce", need: "Se quedan: la visión de pedidos y productos.", how: "Ventas, productos y cupones siguen en WooCommerce, y Sealmetrics se contrasta con sus totales de pedidos.", link: { label: "Una cifra para marketing y finanzas", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "Plugin de Google Analytics", need: "Puede quedarse, para Google Ads.", how: "Muchos equipos lo mantienen como vía hacia Google Ads mientras las decisiones de presupuesto pasan a la base medida.", link: { label: "Sealmetrics frente a GA4", href: "/es/vs-ga4/" } },
       { role: "Píxeles de Meta y Google", need: "Se quedan para las pujas, con consentimiento.", how: "Sealmetrics no envía conversiones a las plataformas, así que estas mantienen su propia configuración sujeta a consentimiento.", link: { label: "Atribución de ingresos por campaña", href: "/es/use-cases/revenue-attribution/" } },
-      { role: "Sealmetrics", need: "Pasa a ser la visión por canal.", how: "Ingresos por canal, campaña y creatividad en cada sesión registrada, contrastados con los pedidos de WooCommerce.", link: { label: "Datos completos", href: "/es/complete-data/" } },
+      { role: "Sealmetrics", need: "Pasa a ser la visión por canal.", how: "Ingresos por canal, campaña y creatividad en cada sesión registrada, contrastados con los pedidos de WooCommerce.", link: { label: "Datos medidos", href: "/es/complete-data/" } },
     ],
   },
 
@@ -380,7 +380,7 @@ export const woocommerceEs: ProblemLandingContent = {
     { question: "¿El plugin recoge productos variables y marcas?", answer: "Sí. Cada atributo de variación elegido, como talla o color, se envía con los eventos de añadir al carrito y de compra, y la marca se detecta desde YITH WooCommerce Brands, Perfect Brands for WooCommerce, WooCommerce Brands o una taxonomía product_brand propia." },
     { question: "¿Mide las renovaciones de suscripciones de WooCommerce?", answer: "El primer pedido de la suscripción se mide como cualquier compra, en la página de confirmación. Las renovaciones que se cobran en segundo plano, sin que el cliente visite la tienda, no tienen página de confirmación y no envían evento de compra; repórtalas desde tu herramienta de suscripciones." },
     { question: "¿El plugin ralentiza mi tienda WooCommerce?", answer: "El tracker pesa alrededor de 2,2 KB sin comprimir y carga de forma asíncrona, unas 202 veces menos que la etiqueta de GA4, así que su impacto es una fracción pequeña del conjunto de Google Analytics y gestor de etiquetas al que suele sustituir." },
-    { question: "¿Tendré que cambiar mi banner de consentimiento?", answer: "No necesariamente por la analítica: el plugin no instala cookies ni guarda nada en el dispositivo. Los píxeles publicitarios, el A/B testing o los chats que sí guardan datos siguen necesitando consentimiento, y que tu tienda quede exenta para la analítica depende de su configuración y de los criterios de tu autoridad nacional." },
+    { question: "¿Tendré que cambiar mi banner de consentimiento?", answer: "Depende. El plugin no instala cookies ni guarda nada en el dispositivo, así que no añade ninguna cookie que declarar. Los píxeles publicitarios, el A/B testing o los chats que sí guardan datos siguen necesitando consentimiento, y que tu tienda necesite consentimiento para la analítica depende de su configuración y de los criterios de tu autoridad nacional." },
   ],
 
   final: {

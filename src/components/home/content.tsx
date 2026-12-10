@@ -33,6 +33,13 @@ export function homeCopy(l: Locale) {
         announce: "Nuevo · Conecta Sealmetrics a Claude o ChatGPT",
         h1: "Analítica verificada ",
         h1Glow: "para agentes de IA.",
+        sub: "Sealmetrics es una plataforma de analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA.",
+        proof: (
+          <>
+            Caso medido: en Incapto, GA4 no registró el 29 % de las visitas en 48 días.{" "}
+            <A to={h("/for/ecommerce/")}>Para eCommerce</A> · <A to={h("/for/hotels/")}>Para hoteles</A>
+          </>
+        ),
         use: "Conecta Claude, ChatGPT o tu propio agente a los datos de tu negocio.",
         cta: "Abrir mi cuenta gratis",
         ghost: "Ver un agente en acción",
@@ -45,7 +52,7 @@ export function homeCopy(l: Locale) {
       source: {
         eyebrow: "Por qué importa la fuente",
         h2: "Alimenta a tus agentes con ",
-        h2Glow: "data limpia, sin modelar y completa.",
+        h2Glow: "datos limpios, propios (first-party), sin modelar y completos.",
         big: "Tus agentes serán tan buenos como los datos con los que los alimentes.",
         b1: (
           <>
@@ -64,28 +71,31 @@ export function homeCopy(l: Locale) {
         ),
       },
       roas: {
-        eyebrow: "ROAS",
-        h2: "Conoce el ROAS ",
-        h2Soft: "real de tus campañas.",
+        eyebrow: "Ingresos por campaña",
+        h2: "Contrasta lo que cada plataforma se atribuye ",
+        h2Soft: "con lo que registra tu tienda.",
         sub: (
           <>
             Cada plataforma informa de los ingresos que atribuye a cada campaña. Sealmetrics{" "}
-            <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos que registra tu tienda</A>. Compáralos con el
-            mismo coste.
+            <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos de cada campaña tal como se miden en tu tienda</A>. Compara las dos cifras,
+            campaña a campaña, a último clic. El coste lo pone tu plataforma de anuncios; Sealmetrics pone los ingresos
+            medidos, y la división para obtener el ROAS la haces tú o tu asistente.
           </>
         ),
         note: (
           <>
-            Datos de ejemplo. ROAS = ingresos / coste. Delta = ROAS Sealmetrics − ROAS plataforma. Rojo: la plataforma
-            atribuye más de lo que registra tu tienda. Verde: atribuye menos. El coste y los ingresos de plataforma vienen
-            de las conexiones de <A to={h("/integrations/google-ads/")}>Google Ads</A> y{" "}
-            <A to={h("/integrations/meta-ads/")}>Meta Ads</A>.
+            Datos de ejemplo. Diferencia = ingresos según Sealmetrics − ingresos según la plataforma. Rojo: la plataforma
+            atribuye más de lo que registra tu tienda. Verde: atribuye menos. Los ingresos de plataforma salen de los
+            informes de <A to={h("/integrations/google-ads/")}>Google Ads</A> y{" "}
+            <A to={h("/integrations/meta-ads/")}>Meta Ads</A>. Sealmetrics no importa costes: para obtener el ROAS,
+            divide los ingresos de Sealmetrics entre el gasto que
+            informa cada plataforma.
           </>
         ),
       },
       proof: {
         eyebrow: "Caso real · Incapto",
-        h2: "Tus datos, siempre contrastados con tu negocio.",
+        h2: "Tus datos, listos para contrastar con tu negocio.",
         sub: "En Incapto, contrastamos con Shopify los ingresos y pedidos que registró Sealmetrics durante 48 días.",
         revenue: "96,53 %",
         revenueL: "de los ingresos que registró Shopify",
@@ -139,11 +149,12 @@ export function homeCopy(l: Locale) {
         tiles: [
           {
             icon: "shield",
-            h: "Datos verificados",
+            h: "Datos que puedes contrastar",
             p: (
               <>
-                Cada número <A to={h("/use-cases/single-source-of-truth/")}>se comprueba con tu backend</A>. Incapto: el
-                96,5 % de los ingresos reales.
+                Compara cualquier cifra con <A to={h("/use-cases/single-source-of-truth/")}>tu backend</A>. En Incapto,
+                Sealmetrics registró el 96,5 % de los ingresos de la tienda online en 48 días. Es una tienda, no es una
+                media del mercado.
               </>
             ),
           },
@@ -185,7 +196,7 @@ export function homeCopy(l: Locale) {
               <>
                 <A to={h("/glossary/gdpr-analytics-compliance/")}>Datos seudonimizados</A>, nada guardado en el
                 dispositivo, sin IPs. <A to={h("/security/")}>Datos de analítica alojados y procesados solo en la UE
-                (Dublín)</A>. Informes siempre agregados.
+                (UE)</A>. Informes siempre agregados.
               </>
             ),
           },
@@ -232,7 +243,7 @@ export function homeCopy(l: Locale) {
             solo lectura, y a tus propios flujos mediante la API y BigQuery. En{" "}
             <A to={h("/case-studies/incapto/")}>la tienda Shopify de Incapto</A> (canal Online Store, junio y julio de
             2026) registró el 96,5 % de los ingresos y el 95,7 % de los pedidos que registró Shopify. Los datos de analítica
-            se alojan y procesan solo en la UE (Dublín). No es una herramienta para seguir a personas: sin perfiles, sin
+            se alojan y procesan solo en la UE. No es una herramienta para seguir a personas: sin perfiles, sin
             cohortes, sin grabación de sesiones. Las cifras de Incapto describen una tienda, no un promedio de mercado.
           </>
         ),
@@ -251,6 +262,13 @@ export function homeCopy(l: Locale) {
       announce: "New · Connect Sealmetrics to Claude or ChatGPT",
       h1: "Verified analytics ",
       h1Glow: "for AI agents.",
+      sub: "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants.",
+      proof: (
+        <>
+          Measured case: at Incapto, GA4 missed 29% of visits over 48 days.{" "}
+          <A to={h("/for/ecommerce/")}>For eCommerce</A> · <A to={h("/for/hotels/")}>For hotels</A>
+        </>
+      ),
       use: "Connect Claude, ChatGPT or your own agent to your business data.",
       cta: "Open my free account",
       ghost: "See an agent at work",
@@ -263,7 +281,7 @@ export function homeCopy(l: Locale) {
     source: {
       eyebrow: "Why the source matters",
       h2: "Feed your agents ",
-      h2Glow: "clean, unmodeled, complete data.",
+      h2Glow: "clean, unmodeled, first-party, complete data.",
       big: "Your agents will be only as good as the data you feed them.",
       b1: (
         <>
@@ -282,28 +300,31 @@ export function homeCopy(l: Locale) {
       ),
     },
     roas: {
-      eyebrow: "ROAS",
-      h2: "Know the real ROAS ",
-      h2Soft: "of your campaigns.",
+      eyebrow: "Revenue by campaign",
+      h2: "Check what each platform claims ",
+      h2Soft: "against what your store records.",
       sub: (
         <>
           Your platforms report the revenue they credit to each campaign. Sealmetrics{" "}
-          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue your store records</A>. Compare both against
-          the same cost.
+          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue of each campaign as measured on your store</A>. Compare the two figures,
+          campaign by campaign, last-click. Your ad platform supplies the cost; Sealmetrics supplies the measured
+          revenue, and you or your assistant do the division to get ROAS.
         </>
       ),
       note: (
         <>
-          Example data. <A to={h("/glossary/return-on-ad-spend/")}>ROAS</A> = revenue / cost. Delta = Sealmetrics ROAS −
-          platform ROAS. Red: the platform credits more than your store records. Green: it credits less. Cost and platform
-          revenue come from the <A to={h("/integrations/google-ads/")}>Google Ads</A> and{" "}
-          <A to={h("/integrations/meta-ads/")}>Meta Ads</A> connections.
+          Example data. Difference = revenue per Sealmetrics − revenue per platform. Red: the platform credits more than
+          your store records. Green: it credits less. Platform revenue comes from the{" "}
+          <A to={h("/integrations/google-ads/")}>Google Ads</A> and <A to={h("/integrations/meta-ads/")}>Meta Ads</A>{" "}
+          reports. Sealmetrics does not import ad costs: to get{" "}
+          <A to={h("/glossary/return-on-ad-spend/")}>ROAS</A>, divide Sealmetrics revenue by the spend each platform
+          reports.
         </>
       ),
     },
     proof: {
       eyebrow: "Real case · Incapto",
-      h2: "Your data, always checked against your business.",
+      h2: "Your data, ready to check against your business.",
       sub: "At Incapto, we set the revenue and orders Sealmetrics recorded against Shopify over 48 days.",
       revenue: "96.53%",
       revenueL: "of the revenue Shopify recorded",
@@ -356,11 +377,11 @@ export function homeCopy(l: Locale) {
       tiles: [
         {
           icon: "shield",
-          h: "Verified data",
+          h: "Data you can check",
           p: (
             <>
-              Every number is <A to={h("/use-cases/single-source-of-truth/")}>checked against your backend</A>. Incapto:
-              96.5% of real revenue.
+              Compare any figure with <A to={h("/use-cases/single-source-of-truth/")}>your backend</A>. At Incapto,
+              Sealmetrics recorded 96.5% of the online store&apos;s revenue over 48 days. One store, not a market average.
             </>
           ),
         },
@@ -400,7 +421,7 @@ export function homeCopy(l: Locale) {
           p: (
             <>
               <A to={h("/glossary/personal-data-in-analytics/")}>Pseudonymized data</A>, nothing stored on the device, no
-              IPs. <A to={h("/security/")}>Analytics data hosted and processed only in the EU (Dublin)</A>. Reports always
+              IPs. <A to={h("/security/")}>Analytics data hosted and processed only in the EU</A>. Reports always
               aggregated.
             </>
           ),
@@ -447,7 +468,7 @@ export function homeCopy(l: Locale) {
           assistants such as Claude or ChatGPT through a read-only remote MCP server, and to your own flows through the API
           and BigQuery. On <A to={h("/case-studies/incapto/")}>Incapto&apos;s Shopify store</A> (Online Store channel, June
           to July 2026) it recorded 96.5% of the revenue and 95.7% of the orders Shopify recorded. Analytics data is hosted
-          and processed only in the EU (Dublin). It is not a tool for following people: no profiles, no cohorts,{" "}
+          and processed only in the EU. It is not a tool for following people: no profiles, no cohorts,{" "}
           <A to={h("/use-cases/")}>no session replay</A>. Incapto&apos;s figures describe one store, not a market average.
         </>
       ),
@@ -464,24 +485,24 @@ export function homeCopy(l: Locale) {
 
 export type HomeCopy = ReturnType<typeof homeCopy>;
 
-/* ROAS table: example data, same figures as the mockup. */
+/* Revenue-by-campaign table: example data, same revenue figures as the mockup (no cost or ROAS: Sealmetrics does not import ad costs). */
 export const ROAS_TABLE: Record<Locale, { head: string[]; rows: { cells: string[]; delta: "up" | "dn" }[] }> = {
   en: {
-    head: ["Source", "Cost", "Revenue per platform", "Revenue per Sealmetrics", "Platform ROAS", "Sealmetrics ROAS", "ROAS delta"],
+    head: ["Source", "Revenue per platform", "Revenue per Sealmetrics", "Difference"],
     rows: [
-      { cells: ["Google Ads › Shopping", "€6,200", "€24,800", "€19,100", "4.00", "3.08", "−0.92"], delta: "dn" },
-      { cells: ["Meta Ads › TOFU", "€3,400", "€9,520", "€10,880", "2.80", "3.20", "+0.40"], delta: "up" },
-      { cells: ["TikTok Ads › Brand Awareness", "€1,800", "€3,600", "€2,250", "2.00", "1.25", "−0.75"], delta: "dn" },
-      { cells: ["Total", "€11,400", "€37,920", "€32,230", "3.33", "2.83", "−0.50"], delta: "dn" },
+      { cells: ["Google Ads › Shopping", "€24,800", "€19,100", "−€5,700"], delta: "dn" },
+      { cells: ["Meta Ads › TOFU", "€9,520", "€10,880", "+€1,360"], delta: "up" },
+      { cells: ["TikTok Ads › Brand Awareness", "€3,600", "€2,250", "−€1,350"], delta: "dn" },
+      { cells: ["Total", "€37,920", "€32,230", "−€5,690"], delta: "dn" },
     ],
   },
   es: {
-    head: ["Fuente", "Coste", "Ingresos según plataforma", "Ingresos según Sealmetrics", "ROAS plataforma", "ROAS Sealmetrics", "Delta de ROAS"],
+    head: ["Fuente", "Ingresos según plataforma", "Ingresos según Sealmetrics", "Diferencia"],
     rows: [
-      { cells: ["Google Ads › Shopping", "6.200 €", "24.800 €", "19.100 €", "4,00", "3,08", "−0,92"], delta: "dn" },
-      { cells: ["Meta Ads › TOFU", "3.400 €", "9.520 €", "10.880 €", "2,80", "3,20", "+0,40"], delta: "up" },
-      { cells: ["TikTok Ads › Brand Awareness", "1.800 €", "3.600 €", "2.250 €", "2,00", "1,25", "−0,75"], delta: "dn" },
-      { cells: ["Total", "11.400 €", "37.920 €", "32.230 €", "3,33", "2,83", "−0,50"], delta: "dn" },
+      { cells: ["Google Ads › Shopping", "24.800 €", "19.100 €", "−5.700 €"], delta: "dn" },
+      { cells: ["Meta Ads › TOFU", "9.520 €", "10.880 €", "+1.360 €"], delta: "up" },
+      { cells: ["TikTok Ads › Brand Awareness", "3.600 €", "2.250 €", "−1.350 €"], delta: "dn" },
+      { cells: ["Total", "37.920 €", "32.230 €", "−5.690 €"], delta: "dn" },
     ],
   },
 };
@@ -509,7 +530,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
     {
       question: "Who sends the alerts, and where do I check them?",
       answer:
-        "Your assistant checks Sealmetrics when you ask, or periodically if its environment can schedule tasks with MCP connectors. To be alerted without asking, Sealmetrics has native alerts by email, Slack or webhook. You check any figure in the Sealmetrics dashboard.",
+        "Your assistant checks Sealmetrics when you ask, or periodically if its environment can schedule tasks with MCP connectors. Sealmetrics does not send automatic alerts today: scheduled checks run in your assistant's environment. You check any figure in the Sealmetrics dashboard.",
     },
     {
       question: "Do I have to remove GA4 or my current analytics?",
@@ -529,7 +550,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
     {
       question: "Where is the data, and what do you store?",
       answer:
-        "Analytics data is hosted and processed only in the EU (Dublin). We store nothing on the device and no IPs. Data is pseudonymized and reports are always aggregated. Designed to comply with the GDPR (self-assessed, not certified).",
+        "Analytics data is hosted and processed only in the EU. We store nothing on the device and no IPs. Data is pseudonymized and reports are always aggregated. Designed to comply with the GDPR (self-assessed, not certified).",
     },
     {
       question: "How does the 95% guarantee work?",
@@ -559,7 +580,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
     {
       question: "¿Quién envía los avisos y dónde los compruebo?",
       answer:
-        "Tu asistente consulta Sealmetrics cuando se lo pides o, si su entorno puede programar tareas con conectores MCP, de forma periódica. Para recibir avisos sin preguntar, Sealmetrics tiene alertas nativas por email, Slack o webhook. Cualquier cifra la compruebas en el panel de Sealmetrics.",
+        "Tu asistente consulta Sealmetrics cuando se lo pides o, si su entorno puede programar tareas con conectores MCP, de forma periódica. Sealmetrics no envía alertas automáticas hoy: las comprobaciones programadas se ejecutan en el entorno de tu asistente. Cualquier cifra la compruebas en el panel de Sealmetrics.",
     },
     {
       question: "¿Tengo que quitar GA4 o mi analítica actual?",
@@ -579,7 +600,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
     {
       question: "¿Dónde están los datos y qué guardáis?",
       answer:
-        "Los datos de analítica se alojan y procesan solo en la UE (Dublín). No guardamos nada en el dispositivo ni IPs. Los datos están seudonimizados y los informes son siempre agregados. Diseñado para cumplir el RGPD (autoevaluación, no certificación).",
+        "Los datos de analítica se alojan y procesan solo en la UE. No guardamos nada en el dispositivo ni IPs. Los datos están seudonimizados y los informes son siempre agregados. Diseñado para cumplir el RGPD (autoevaluación, no certificación).",
     },
     {
       question: "¿Cómo funciona la garantía del 95 %?",

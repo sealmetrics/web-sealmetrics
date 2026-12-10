@@ -19,7 +19,7 @@ Conventional analytics platforms depend on identifiers to track user journeys:
 
 These technologies **link visits, clicks, and conversions to individuals**, which legally requires consent under GDPR and ePrivacy.
 
-Sealmetrics does **not** use any of these to link visits. Its only identifier is a within-session one that is re-keyed every day and cannot link a device across days (see [What We Track](/docs/security-privacy/what-we-track/#6-session-identifier)).
+Sealmetrics does **not** use any of these to link visits. Its only identifier is a within-session one. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days (see [What We Track](/docs/security-privacy/what-we-track/#6-session-identifier)).
 
 ---
 
@@ -55,7 +55,7 @@ The full priority rules (UTMs, click IDs, payment gateways, referrers, direct) a
     "Later pages of the visit inherit the source",
     "Conversion credited to the session's source"
   ]}
-  notes={["Session identifier: ephemeral, re-keyed daily, nothing stored on the device"]}
+  notes={["Session identifier: ephemeral, no stored persistent identifier (re-keyed daily), nothing stored on the device"]}
 />
 
 There is no lookback window across sessions. A visitor who returns the next day through a newsletter starts a new session with the newsletter as its source, because nothing links the two visits.
@@ -80,15 +80,14 @@ No user identification required.
 
 ---
 
-## Why This Needs No Consent
+## What This Means for Privacy
 
-Because no persistent identifier is stored, nothing is stored on the device, and the session identifier rotates daily and cannot be reconstructed afterwards, Sealmetrics self-assesses that no consent is needed. The tracker does read standard browser properties to compute the within-session identifier; see [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/) for how the audience-measurement exemption criteria apply to that:
+Nothing is stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The tracker does read standard browser properties to compute the within-session identifier; see [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/) for the audience-measurement exemption criteria. Attribution is a separate purpose from audience measurement and has to be assessed on its own: whether consent is required depends on your authority and on what you measure; see [/gdpr-analytics](/gdpr-analytics/).
 
-- No data that identifies anyone stored  
+- No persistent identifier stored  
 - No user identification  
 - No behavioral profiling  
 - No cross-session linkage  
-- No consent required  
 
 Privacy protection is embedded by design.
 
@@ -110,11 +109,6 @@ Even without User-IDs, Sealmetrics provides full marketing intelligence:
 - Aggregated funnel insights  
 - Lead and eCommerce conversions  
 
-### Accuracy Benefits  
-- No consent loss  
-- No cookie rejection  
-- Traffic and conversions measured without consent-based gaps  
-
 ---
 
 ## Summary
@@ -123,16 +117,15 @@ Sealmetrics proves that accurate attribution **does not** require user tracking.
 
 We achieve attribution by grouping hits by **campaign characteristics**, not by individuals.
 
-- Green: No data that identifies anyone stored
-- Green: No loss from consent rejection
-- Green: No User-IDs, no cookies, no consent banner (self-assessed; Germany: open question)
+- Green: No persistent identifier stored
+- Green: No User-IDs and no cookies; nothing stored on the device
 
-Because nothing is stored on the device and the session identifier rotates daily and cannot be reconstructed, Sealmetrics self-assesses that no consent is required — see [Why Sealmetrics Can Measure Without Consent](/docs/security-privacy/why-no-consent/). Sealmetrics holds no third-party security certification, and the [compliance pages](/docs/compliance/) are self-assessments.
+Nothing is stored on the device and there is no stored persistent identifier (re-keyed daily) — see [Sealmetrics and Consent](/docs/security-privacy/when-consent-is-required/) for how the consent rules apply. Sealmetrics holds no third-party security certification, and the [compliance pages](/docs/compliance/) are self-assessments.
 
 ## Related documentation
 
 - [How Attribution Accuracy Works](/docs/reports/insights/attribution-accuracy/) — how last-click, source-based attribution performs
 - [What We Track vs What We Don't](/docs/security-privacy/what-we-track/) — what each hit carries
-- [How Consentless Tracking Works](/docs/security-privacy/how-consentless-works/) — the isolated-hit model behind this approach
+- [How Cookieless Tracking Works](/docs/security-privacy/how-cookieless-works/) — the isolated-hit model behind this approach
 - [Sources Report](/docs/reports/sources/) — see traffic and conversions grouped by source and campaign
 - [Attribution Model](/docs/faq/attribution/) — how Sealmetrics assigns conversions to channels

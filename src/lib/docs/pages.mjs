@@ -170,14 +170,14 @@ export function docsPageBySlugs(slugs) {
  */
 const FAQ_PAGES = new Set([
   "faq/attribution",
-  "faq/consentless-analytics",
+  "faq/cookieless-analytics",
   "faq/ga4-vs-sealmetrics",
   "faq/implementation",
   "faq/privacy-security",
   "faq/privacy-technical",
   "faq/product",
   "billing/faq",
-  "security-privacy/consentless-analytics",
+  "security-privacy/cookieless-analytics",
 ]);
 
 /** Markdown/MDX → plain text, for the JSON-LD `text` field. */

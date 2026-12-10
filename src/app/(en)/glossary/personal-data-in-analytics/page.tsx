@@ -216,23 +216,24 @@ export default function PersonalDataInAnalyticsPage() {
               <Link href="/glossary/last-click-attribution" className={linkCls}>
                 last-click
               </Link>{" "}
-              without consent gaps rather than on the consenting fraction.
+              at channel level.
             </p>
             <p>
               This is the architecture behind{" "}
-              <Link href="/consentless-analytics" className={linkCls}>
-                consentless analytics
+              <Link href="/cookieless-analytics" className={linkCls}>
+                cookieless analytics
               </Link>
               : no persistent identifiers, no device storage, aggregate event
-              measurement only. Because neither test is engaged, the consent banner stops
-              being a data-loss path — which matters, because visitors who
-              reject consent are otherwise never measured. The longer legal argument is in the{" "}
+              measurement only. It does not clear both tests automatically:
+              Sealmetrics reads standard browser properties to compute a session
+              identifier that is pseudonymised, not anonymous, so whether consent
+              is required depends on your authority and on what you measure. The longer legal argument is in the{" "}
               <Link href="/blog/gdpr-eprivacy-analytics-legal-assessment" className={linkCls}>
                 two-part legal assessment
               </Link>
               , and the consent-specific case in{" "}
               <Link href="/blog/gdpr-analytics-without-consent" className={linkCls}>
-                analytics without consent banners
+                analytics and consent banners
               </Link>
               .
             </p>
@@ -261,7 +262,7 @@ export default function PersonalDataInAnalyticsPage() {
             </p>
           </div>
 
-          <CommercialModule hook="Sealmetrics stores nothing on the device and no data that identifies anyone; its session identifier rotates daily and cannot be reconstructed. See what that looks like." />
+          <CommercialModule hook="Sealmetrics stores nothing on the device and keeps no stored persistent identifier (re-keyed daily). See what that looks like." />
 
           <RelatedGlossaryTerms slug="personal-data-in-analytics" />
         </div>

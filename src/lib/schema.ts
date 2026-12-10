@@ -80,7 +80,7 @@ export function organizationSchema() {
           height: 32,
         },
         description:
-          "The source of truth for revenue in European eCommerce: measures traffic without depending on consent, powers revenue decisions with LENS AI, and is designed for GDPR from the architecture up (self-assessed). Enterprise-grade alternative to GA360, Adobe Analytics and Piwik PRO.",
+          "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants. Designed with the GDPR in mind (self-assessed, not certified); visitor data hosted and processed in the EU.",
         foundingDate: "2024-03-22",
         // References the canonical Person node emitted by the author page.
         // It used to restate him as "Rafa Jimenez" (no accent) pointing at
@@ -157,6 +157,7 @@ export function organizationSchema() {
         "@id": `${SITE_URL}/#website`,
         name: ORG_NAME,
         url: pageHref(),
+        description: "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants.",
         inLanguage: ["en", "es"],
         publisher: { "@id": `${SITE_URL}/#organization` },
       },
@@ -228,10 +229,10 @@ export function verticalSoftwareApplicationSchema(props: {
     inLanguage: langOf(props.url),
     featureList: [
       `Cookieless analytics for ${props.vertical}`,
-      "Traffic measurement without consent loss",
-      "Designed for GDPR from the architecture up (self-assessed)",
-      "Last-click revenue attribution on complete data",
-      "EU-hosted in Dublin, Ireland",
+      "No cookies and nothing stored on the device",
+      "Designed with the GDPR in mind (self-assessed, not certified)",
+      "Last-click revenue attribution",
+      "EU-hosted",
     ],
   };
 }
@@ -249,23 +250,23 @@ export function softwareApplicationSchema(opts?: { locale?: "en" | "es" }) {
     inLanguage: locale,
     description:
       locale === "es"
-        ? "La fuente de verdad del revenue para eCommerce europeo. Mide el tráfico sin depender del consentimiento, sostiene decisiones de inversión con LENS AI y está diseñada para el RGPD desde la arquitectura (autoevaluación). Alternativa a GA360 y Adobe Analytics."
-        : "The source of truth for revenue in European eCommerce. Measures traffic without depending on consent, powers revenue decisions with LENS AI, and is designed for GDPR from the architecture up (self-assessed). Alternative to GA360 and Adobe Analytics.",
+        ? "Sealmetrics es una plataforma de analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA. Diseñada pensando en el RGPD (autoevaluada, no certificada)."
+        : "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants. Designed with the GDPR in mind (self-assessed, not certified).",
     featureList:
       locale === "es"
         ? [
-            "Medición cookieless (sin pérdida por consentimiento)",
-            "Medición sin pérdida por consentimiento",
-            "Diseñada para RGPD/ePrivacy (autoevaluación)",
+            "Medición sin cookies",
+            "Sin identificador persistente guardado",
+            "Diseñada pensando en el RGPD y ePrivacy (autoevaluada, no certificada)",
             "Atribución de ingresos a último clic",
-            "LENS AI — pregunta a tus datos en lenguaje natural",
+            "Servidor MCP alojado de solo lectura para asistentes de IA",
           ]
         : [
-      "Cookieless tracking (no consent loss)",
-      "Traffic measurement without consent loss",
-      "Designed for GDPR/ePrivacy (self-assessed)",
+      "Cookieless tracking",
+      "No stored persistent identifier",
+      "Designed with the GDPR and ePrivacy in mind (self-assessed, not certified)",
       "Revenue attribution",
-      "LENS AI — ask your data in plain language",
+      "Hosted read-only MCP server for AI assistants",
     ],
     offers: {
       "@type": "AggregateOffer",
@@ -540,8 +541,8 @@ export function pricingSchema(
     // tree is the kind of inconsistency an engine notices while triangulating.
     description:
       locale === "es"
-        ? "Analítica web cookieless que mide sin depender del consentimiento y está diseñada para el RGPD desde la arquitectura (autoevaluación). Alternativa enterprise a GA360 y Adobe Analytics."
-        : "Cookieless web analytics that measures without depending on consent, designed for GDPR from the architecture up (self-assessed). Enterprise alternative to GA360 and Adobe Analytics.",
+        ? "Analítica web sin cookies ni nada guardado en el dispositivo, diseñada pensando en el RGPD (autoevaluada, no certificada). Alternativa enterprise a GA360 y Adobe Analytics."
+        : "Cookieless web analytics with nothing stored on the device, designed with the GDPR in mind (self-assessed, not certified). Enterprise alternative to GA360 and Adobe Analytics.",
     inLanguage: locale,
     image: `${SITE_URL}/logos/logo-sealmetrics-negro.png`,
     brand: { "@type": "Brand", name: ORG_NAME },
@@ -877,4 +878,95 @@ export function howToSchema(props: {
       url: `${pageHref(props.url)}#step-${i + 1}`,
     })),
   };
+}
+
+/**
+ * Commercial category page (e.g. /cookieless-analytics): WebPage, BreadcrumbList,
+ * SoftwareApplication and FAQPage, linked to each other by `@id`.
+ *
+ * Each node is returned as its own top-level object so that the build's
+ * `faq-schema-not-visible` rule, which reads top-level FAQPage nodes, still
+ * checks the questions against the rendered page. The `@id`s resolve across
+ * the page's script blocks; publisher and provider point at ORG_ID, which
+ * SharedLayout emits on every page.
+ *
+ * The SoftwareApplication `@id` is page-scoped on purpose: the home page's
+ * SoftwareApplication has no `@id` yet, and minting a site-wide one from a
+ * single page would declare an identity no other page shares.
+ */
+export function categoryPageSchemas(props: {
+  url: string;
+  name: string;
+  description: string;
+  datePublished: string;
+  dateModified: string;
+  breadcrumbName: string;
+  author?: { name: string; url?: string; jobTitle?: string };
+  software: { description: string; featureList: string[] };
+  faq: { question: string; answer: string }[];
+}) {
+  const href = pageHref(props.url);
+  const lang = langOf(props.url);
+  const ids = {
+    page: `${href}#webpage`,
+    breadcrumb: `${href}#breadcrumb`,
+    software: `${href}#software`,
+    faq: `${href}#faq`,
+  };
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": ids.page,
+      url: href,
+      name: props.name,
+      description: props.description,
+      inLanguage: lang,
+      isPartOf: { "@id": WEBSITE_ID },
+      about: { "@id": ids.software },
+      breadcrumb: { "@id": ids.breadcrumb },
+      hasPart: { "@id": ids.faq },
+      datePublished: props.datePublished,
+      dateModified: props.dateModified,
+      ...(props.author ? { author: personRef(props.author) } : {}),
+      publisher: orgRef(),
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["[data-speakable]", ".tldr", "h1"],
+      },
+    },
+    {
+      ...breadcrumbSchema([{ name: props.breadcrumbName, url: props.url }], lang),
+      "@id": ids.breadcrumb,
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "@id": ids.software,
+      name: ORG_NAME,
+      applicationCategory: "AnalyticsApplication",
+      applicationSubCategory: lang === "es" ? "Analítica web sin cookies" : "Cookieless web analytics",
+      operatingSystem: "Web",
+      url: lang === "es" ? pageHref("/es") : pageHref(),
+      image: `${SITE_URL}/logos/logo-sealmetrics-negro.png`,
+      inLanguage: lang,
+      description: props.software.description,
+      featureList: props.software.featureList,
+      offers: {
+        "@type": "AggregateOffer",
+        priceCurrency: "EUR",
+        lowPrice: "0",
+        highPrice: String(PRICING.scale.monthly),
+        offerCount: 3,
+        availability: "https://schema.org/InStock",
+        url: lang === "es" ? pageHref("/es/pricing") : pageHref("/pricing"),
+      },
+      provider: orgRef(),
+    },
+    {
+      ...faqPageSchema(props.faq, props.url),
+      "@id": ids.faq,
+      isPartOf: { "@id": ids.page },
+    },
+  ];
 }

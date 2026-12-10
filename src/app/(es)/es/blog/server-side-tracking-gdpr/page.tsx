@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { FaqSection } from "@/components/ui/FaqSection";
 import { articleSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 /** Spanish edition of /blog/server-side-tracking-gdpr; sources listed there. Tone per PR #186. */
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: "Server-side tracking y RGPD: qué cambia y qué no",
     description: SOCIAL,
     type: "article",
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
     url: `https://sealmetrics.com${URL}/`,
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Server-side tracking y RGPD: qué cambia y qué no",
     description: SOCIAL,
-    images: [ogImage(`/blog/${SLUG}/`)],
+    images: [ogImageEs(`/blog/${SLUG}/`)],
   },
   alternates: {
     canonical: `https://sealmetrics.com${URL}/`,
@@ -79,7 +79,7 @@ const FAQ = [
   {
     question: "¿Sealmetrics es server-side tracking?",
     answer:
-      "En parte. Un pequeño script en el navegador envía cada hit a Sealmetrics, si quieres a través de un subdominio propio, y el procesamiento se hace en servidores en Dublín; en Shopify, las compras llegan en servidor por webhook. No instala cookies ni guarda nada en el dispositivo, y no conserva direcciones IP ni identificadores de usuario. Que esa configuración quede exenta de consentimiento en tu mercado depende de los criterios de tu autoridad nacional.",
+      "En parte. Un pequeño script en el navegador envía cada hit a Sealmetrics, si quieres a través de un subdominio propio, y el procesamiento se hace en servidores en la UE; en Shopify, las compras llegan en servidor por webhook. No instala cookies ni guarda nada en el dispositivo, y no conserva direcciones IP ni identificadores de usuario. Que esa configuración quede exenta de consentimiento en tu mercado depende de los criterios de tu autoridad nacional.",
   },
 ];
 
@@ -296,7 +296,7 @@ export default function ServerSideTrackingGdprPageEs() {
             <p>
               Sealmetrics no es un contenedor de servidor para otros proveedores. Un pequeño
               script en el navegador envía cada hit a Sealmetrics, si quieres a través de un
-              subdominio propio, y el procesamiento se hace en servidores en Dublín; en Shopify,
+              subdominio propio, y el procesamiento se hace en servidores en la UE; en Shopify,
               las compras llegan en servidor por el webhook de la tienda. No instala cookies ni
               usa almacenamiento local o de sesión. No conserva direcciones IP —se usan solo en
               memoria— ni identificadores de usuario; un marcador de sesión vive en memoria unas
@@ -314,7 +314,7 @@ export default function ServerSideTrackingGdprPageEs() {
               ellas la CNIL, publican criterios para la medición de audiencia que puede usarse
               sin consentimiento; valorar si una implantación los cumple te corresponde a ti y a
               tu DPO. El concepto se explica en{" "}
-              <Link href="/es/consentless-analytics" className={link}>analítica sin consentimiento</Link>.
+              <Link href="/es/cookieless-analytics" className={link}>analítica sin cookies y consentimiento</Link>.
             </p>
           </div>
 

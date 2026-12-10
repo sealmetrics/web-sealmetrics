@@ -19,11 +19,11 @@ const DATE_MODIFIED = "2026-08-27";
 export const metadata: Metadata = {
   title: "Analítica y RGPD en España — la guía de la AEPD",
   description:
-    "Cómo medir en España sin banner de cookies: guía de cookies de la AEPD de 2024, art. 22.2 de la LSSI-CE y la exención por arquitectura.",
+    "Cómo se aplican en España la guía de cookies de la AEPD de 2024 y el art. 22.2 de la LSSI-CE a la analítica, y qué condiciones pone a la medición de audiencia.",
   openGraph: {
     title: "Analítica y RGPD en España — la guía de la AEPD",
     description:
-      "Guía de cookies de la AEPD de 2024, art. 22.2 de la LSSI-CE y las condiciones para medir audiencia de forma anónima sin consentimiento.",
+      "Guía de cookies de la AEPD de 2024, art. 22.2 de la LSSI-CE y las condiciones en que la medición de audiencia puede quedar exenta de consentimiento.",
     type: "article",
     images: [ogImage("/es/gdpr-analytics/spain/")],
     url: "https://sealmetrics.com/es/gdpr-analytics/spain/",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Analítica y RGPD en España — la guía de la AEPD",
     description:
-      "Guía de cookies de la AEPD de 2024, art. 22.2 de la LSSI-CE y las condiciones para medir audiencia de forma anónima sin consentimiento.",
+      "Guía de cookies de la AEPD de 2024, art. 22.2 de la LSSI-CE y las condiciones en que la medición de audiencia puede quedar exenta de consentimiento.",
     images: [ogImage("/es/gdpr-analytics/spain/")],
   },
   alternates: {
@@ -47,17 +47,17 @@ export const metadata: Metadata = {
 const criteria = [
   {
     n: "01",
-    title: "Medición agregada y anónima",
+    title: "Medición agregada y sin cookies",
     requirement:
       "Guía de cookies de la AEPD de 2024: las herramientas usadas únicamente para medición de audiencia anónima, sin seguimiento entre sitios, no requieren consentimiento.",
-    us: "Solo recuentos agregados de canal y conversión. Ningún identificador persistente por visitante, ningún perfil, ningún comportamiento cruzado entre sitios. El criterio se cumple por diseño de la arquitectura, no por configuración.",
+    us: "Solo recuentos agregados de canal y conversión. Ningún identificador persistente por visitante, ningún perfil, ningún comportamiento cruzado entre sitios.",
   },
   {
     n: "02",
-    title: "Ningún dato que identifique a nadie",
+    title: "Nada que identifique directamente a una persona",
     requirement:
       "La AEPD se alinea con el Dictamen 5/2019 del EDPB: si el tratamiento no se refiere a una persona identificada o identificable, no entra en el ámbito material del RGPD.",
-    us: "No guardamos IPs: para filtrar bots comparamos al vuelo la IP con una lista pública de IPs de tráfico automatizado, y no la guardamos. No se guarda huella de User-Agent. Sin identificador persistente: el de sesión rota cada día y no se puede enlazar entre días. Los eventos son agregados a nivel de canal desde que llegan al servidor. El identificador de sesión es un seudónimo tratado por interés legítimo; al rotar, ni nosotros podemos reconstruirlo.",
+    us: "No guardamos IPs: para filtrar bots comparamos al vuelo la IP con una lista pública de IPs de tráfico automatizado, y no la guardamos. No se guarda huella de User-Agent. No se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos. Los eventos son agregados a nivel de canal desde que llegan al servidor. El identificador de sesión es un seudónimo tratado por interés legítimo; una vez destruida la clave diaria, ni nosotros podemos enlazarlo con visitas de otros días.",
   },
   {
     n: "03",
@@ -71,14 +71,14 @@ const criteria = [
     title: "Residencia en la UE",
     requirement:
       "Las autoridades españolas insisten en el tratamiento exclusivamente en la UE para dejar fuera del análisis las transferencias y el problema Schrems II.",
-    us: "Tratamiento exclusivamente en Dublín, Irlanda — dentro de la zona de adecuación del RGPD. No se produce transferencia a tercer país.",
+    us: "Los datos de visitantes se alojan y procesan en la UE. No hay transferencia de datos de visitantes a terceros países.",
   },
 ];
 
 const faqs = [
   {
     q: "¿La exención de la AEPD significa que no hace falta ningún banner?",
-    a: "Significa que no hace falta banner para la capa de analítica en concreto, siempre que esa analítica cumpla las condiciones: agregada, anónima, sin seguimiento entre sitios y sin datos personales. El resto de herramientas de tu web — píxeles de Google Ads, píxeles de Meta, plataformas de test A/B que escriben cookies — siguen necesitando consentimiento. Lo que hacen muchos eCommerce españoles es reducir el alcance del banner a esas herramientas concretas en lugar de mantener un banner que lo cubre todo.",
+    a: "Cuando se cumplen sus condiciones, la exención cubre solo la capa de medición de audiencia. Las condiciones: agregada, anónima, sin seguimiento entre sitios y sin datos personales. El resto de herramientas de tu web — píxeles de Google Ads, píxeles de Meta, plataformas de test A/B que escriben cookies — siguen necesitando consentimiento. Lo que hacen muchos eCommerce españoles es reducir el alcance del banner a esas herramientas concretas en lugar de mantener un banner que lo cubre todo.",
   },
   {
     q: "¿Qué dice exactamente la LSSI-CE sobre cookies?",
@@ -86,11 +86,11 @@ const faqs = [
   },
   {
     q: "¿Sirve para webs del sector público español?",
-    a: "Sí. La contratación pública en España suele exigir tratamiento de la analítica solo en la UE (sin transferencia del dato de visitante a EE. UU.), un DPA firmado bajo el art. 28 del RGPD, y o bien consentimiento explícito o bien una exención. Sealmetrics cubre las tres cosas: tratamiento solo en la UE desde Dublín, un DPA precumplimentado y la exención por arquitectura bajo el art. 22.2 de la LSSI-CE. Varios operadores del sector público español lo usan por ese motivo. Conviene decir también lo que no tenemos: no estamos certificados en ISO 27001 ni SOC 2 a día de hoy, y documentamos por escrito los controles que sí operamos.",
+    a: "Puede servir. La contratación pública en España suele exigir tratamiento de la analítica solo en la UE (sin transferencia del dato de visitante a EE. UU.), un DPA firmado bajo el art. 28 del RGPD, y o bien consentimiento explícito o bien una exención. Sealmetrics aporta los datos de visitantes alojados y procesados en la UE y un DPA precumplimentado. Si la excepción del art. 22.2 de la LSSI-CE se aplica depende de tu despliegue y de lo que midas, y le corresponde valorarlo a tu DPO. Conviene decir también lo que no tenemos: no estamos certificados en ISO 27001 ni SOC 2 a día de hoy, y documentamos por escrito los controles que sí operamos.",
   },
   {
     q: "¿Qué tiene que seguir diciendo la política de privacidad?",
-    a: "La política de privacidad debe mencionar la herramienta de analítica, su finalidad, las categorías de datos tratadas (agregados a nivel de canal), el plazo de conservación y la base jurídica (interés legítimo del art. 6(1)(f), junto con la excepción del art. 22.2 de la LSSI-CE). La obligación de transparencia de los arts. 13 y 14 del RGPD aplica igual, se recoja consentimiento o no. En el paquete TPSR va una plantilla.",
+    a: "La política de privacidad debe mencionar la herramienta de analítica, su finalidad, las categorías de datos tratadas (agregados a nivel de canal), el plazo de conservación y la base jurídica (interés legítimo del art. 6(1)(f) y, cuando se aplique, la excepción del art. 22.2 de la LSSI-CE). La obligación de transparencia de los arts. 13 y 14 del RGPD aplica igual, se recoja consentimiento o no. Publicamos una plantilla de política de privacidad que puedes adaptar.",
   },
   {
     q: "¿La posición de la AEPD coincide con la de la CNIL?",
@@ -133,7 +133,7 @@ export default function Page() {
           headline:
             "Analítica y RGPD en España — la guía de cookies de la AEPD y la excepción del art. 22.2 de la LSSI-CE",
           description:
-            "Cómo se mide en España sin banner de cookies bajo la guía de cookies de la AEPD de 2024 y el art. 22.2 de la LSSI-CE. Requisitos de arquitectura, postura para sector público y el efecto del Digital Omnibus.",
+            "Cómo se aplican a la analítica en España la guía de cookies de la AEPD de 2024 y el art. 22.2 de la LSSI-CE. Condiciones para la medición de audiencia, postura para sector público y el efecto del Digital Omnibus.",
           datePublished: DATE_PUBLISHED,
           dateModified: DATE_MODIFIED,
           url: "/es/gdpr-analytics/spain",
@@ -154,7 +154,7 @@ export default function Page() {
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Analítica en España.{" "}
             <em className="italic-accent">
-              Sin banner de cookies.
+              Qué dice la guía de la AEPD.
             </em>
           </h1>
           <p
@@ -179,17 +179,16 @@ export default function Page() {
             audiencia agregada y anónima siempre que se cumplan cuatro
             condiciones: informes solo agregados, sin datos personales,
             contexto de primera parte sin seguimiento entre sitios y
-            residencia en la UE. Sealmetrics está construido en torno a
-            esas condiciones (autoevaluación, no certificación) — el mismo
-            patrón de arquitectura que evaluamos frente a los criterios de la
-            CNIL en Francia; en Alemania la DSK no extiende la exención a la
-            medición de audiencia, así que allí es nuestra lectura, no algo resuelto.
+            residencia en la UE. Sealmetrics está diseñado en torno a esas
+            condiciones — el mismo patrón de arquitectura que evaluamos
+            frente a los criterios de la CNIL en Francia. Según nuestra autoevaluación, la medición de audiencia de Sealmetrics cumple los criterios de la CNIL y está pensada para no necesitar banner de cookies si está bien configurada; la exención depende de la configuración y de cada autoridad. Las funciones de atribución se evalúan aparte. No es una certificación. En Alemania la DSK no extiende
+            la exención a la medición de audiencia.
           </>
         }
         bullets={[
           <><strong>Guía de cookies de la AEPD (2024)</strong> — excepción explícita para la medición agregada y anónima.</>,
           <><strong>Art. 22.2 de la LSSI-CE</strong> — la transposición española de ePrivacy, en vigor desde 2009.</>,
-          <><strong>Compatible con sector público</strong> — datos de analítica solo en la UE, DPA firmado y exención por arquitectura.</>,
+          <><strong>Contratación pública</strong> — datos de visitantes alojados y procesados en la UE y DPA firmado.</>,
           <><strong>~50% de rechazo</strong> en banners estándar — media del eCommerce B2C español.</>,
         ]}
       />
@@ -236,17 +235,17 @@ export default function Page() {
           <p className="mt-6 text-[17px] leading-[1.75] text-muted-light">
             La contratación pública española — administraciones públicas,
             universidades, hospitales, gobiernos autonómicos — aplica reglas
-            más estrictas que un eCommerce comercial, y la exención por
-            arquitectura encaja limpiamente con esos requisitos:
+            más estrictas que un eCommerce comercial. Esto es lo que
+            Sealmetrics aporta a esa revisión:
           </p>
 
           <ul className="mt-8 space-y-3 text-[16px] leading-[1.7] text-muted-light list-none pl-0">
             {[
-              "Los datos de analítica de visitante se alojan y procesan solo en la UE (Dublín). El único subencargado en EE. UU., Resend, envía emails de cuenta con CCT + DPF.",
+              "Los datos de analítica de visitante se alojan y procesan solo en la UE. El único subencargado en EE. UU., Resend, envía emails de cuenta con CCT + DPF.",
               "DPA firmado bajo el art. 28 del RGPD, disponible precumplimentado para contrafirma.",
-              "Paquete TPSR con flujos de datos, conservación, cifrado y control de accesos.",
+              "DPA y Security Overview publicados; más documentación a petición.",
               "Postura ENS / ISO documentada (no estamos certificados en ISO 27001 ni SOC 2 a día de hoy — la hoja de ruta y los controles que sí operamos están documentados por completo).",
-              "Base jurídica del art. 6(1)(f) más la excepción del art. 22.2 de la LSSI-CE — sin banner para la capa de analítica.",
+              "Base jurídica de interés legítimo (art. 6(1)(f)) para el identificador de sesión seudonimizado; si se aplica la excepción del art. 22.2 de la LSSI-CE se valora en cada despliegue.",
             ].map((s) => (
               <li key={s} className="flex gap-3">
                 <span className="text-brand" aria-hidden>—</span>
@@ -322,12 +321,12 @@ export default function Page() {
           <h2 className="h-section text-center">Para seguir leyendo</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
             <Link
-              href="/es/consentless-analytics"
+              href="/es/cookieless-analytics"
               className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5"
             >
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">Pilar</span>
               <h3 className="mt-3 text-[18px] font-semibold tracking-[-0.01em] text-ink leading-[1.3] group-hover:text-acid-ink transition-colors">
-                Analítica sin consentimiento
+                Analítica sin cookies
               </h3>
               <p className="mt-3 text-[14.5px] leading-[1.6] text-muted-light">
                 El marco jurídico completo — RGPD, ePrivacy y seis autoridades europeas alineadas.
@@ -405,8 +404,8 @@ export default function Page() {
             . Resuelta.
           </>
         }
-        ledeEn="Book with the founder. Bring your DPO. We walk through the AEPD conditions live and ship the DPA + TPSR on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos las condiciones de la AEPD en directo y enviamos DPA + TPSR en la llamada."
+        ledeEn="Book with the founder. Bring your DPO. We walk through the AEPD conditions live and go through the DPA and Security Overview on the call."
+        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos las condiciones de la AEPD en directo y repasamos contigo el DPA y el Security Overview en la llamada."
       />
     </V5Page>
   );

@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/public-llm-benchmarks-vs-your-use-case/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/public-llm-benchmarks-vs-your-use-case.png"],
+    images: ["https://sealmetrics.com/og/es/blog/public-llm-benchmarks-vs-your-use-case.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: TITLE,
     description: "Qué miden realmente MMLU, GPQA, tau-bench y BFCL, y la letra pequeña que vuelve engañosas las comparaciones entre modelos.",
-    images: ["https://sealmetrics.com/og/blog/public-llm-benchmarks-vs-your-use-case.png"],
+    images: ["https://sealmetrics.com/og/es/blog/public-llm-benchmarks-vs-your-use-case.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

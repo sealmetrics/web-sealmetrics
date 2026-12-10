@@ -7,19 +7,19 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { CommercialModule } from "@/components/ui/CommercialModule";
-import { ogImage } from "@/lib/seo/og";
+import { ogImageEs } from "@/lib/seo/og";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "¿Tu analítica cumple el RGPD? Análisis legal",
+  title: "¿Tu analítica cumple el RGPD? Lista de comprobación práctica",
   description:
     "Análisis legal en lenguaje claro de la analítica web bajo RGPD y ePrivacy, con veredicto por herramienta: GA4, Matomo, Plausible, Piwik PRO y Sealmetrics.",
   openGraph: {
-    title: "¿Tu analítica cumple el RGPD? Análisis legal de GA4, Matomo, Plausible y Sealmetrics",
+    title: "¿Tu analítica cumple el RGPD? Lista de comprobación práctica de GA4, Matomo, Plausible y Sealmetrics",
     description:
       "RGPD y ePrivacy son dos leyes distintas. La analítica tiene que superar las dos para funcionar sin banner de consentimiento. Aquí está el test legal y dónde cae cada herramienta.",
     type: "article",
-    images: [ogImage("/es/blog/gdpr-eprivacy-analytics-legal-assessment/")],
+    images: [ogImageEs("/es/blog/gdpr-eprivacy-analytics-legal-assessment/")],
     url: "https://sealmetrics.com/es/blog/gdpr-eprivacy-analytics-legal-assessment/",
     siteName: "Sealmetrics",
     locale: "es_ES",
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "¿Tu analítica cumple el RGPD? Análisis legal de GA4, Matomo, Plausible y Sealmetrics",
+    title: "¿Tu analítica cumple el RGPD? Lista de comprobación práctica de GA4, Matomo, Plausible y Sealmetrics",
     description: "RGPD y ePrivacy son dos leyes distintas. La analítica tiene que superar las dos para funcionar sin banner de consentimiento. Aquí está el test legal y dónde cae cada herramienta.",
-    images: [ogImage("/es/blog/gdpr-eprivacy-analytics-legal-assessment/")],
+    images: [ogImageEs("/es/blog/gdpr-eprivacy-analytics-legal-assessment/")],
   },
   alternates: {
     canonical: "https://sealmetrics.com/es/blog/gdpr-eprivacy-analytics-legal-assessment/",
@@ -101,11 +101,11 @@ const matrix = [
   },
   {
     tool: "Sealmetrics",
-    cookies: "No — cookieless por arquitectura",
-    banner: "No requerido",
-    pii: "Ninguno — 0 PII, solo agregado",
-    location: "UE — Dublín, Irlanda",
-    category: "Enterprise, dato completo",
+    cookies: "No — cookieless",
+    banner: "Depende de tu autoridad y de lo que midas",
+    pii: "Seudonimizado, no anónimo; informes agregados",
+    location: "UE",
+    category: "Enterprise, medición agregada",
     tone: "best",
   },
 ];
@@ -121,7 +121,7 @@ const faqs = [
   {
     question: "¿La analítica web requiere un banner de consentimiento?",
     answer:
-      "No siempre. Un banner solo es legalmente obligatorio cuando tu analítica hace algo que activa el consentimiento bajo una de dos leyes. Bajo la Directiva ePrivacy (artículo 5(3)) se necesita consentimiento para almacenar o leer información en el dispositivo del visitante —una cookie, una entrada de localStorage, un fingerprint—. Bajo el RGPD se necesita una base jurídica para tratar datos personales como una IP o un identificador online. La analítica que no almacena nada en el dispositivo y usa lo que lee solo para las estadísticas de audiencia de la propia web puede apoyarse en la exención de medición de audiencia, así que no requiere banner; un identificador seudonimizado sigue necesitando una base jurídica del RGPD, como el interés legítimo.",
+      "No siempre. Un banner solo es legalmente obligatorio cuando tu analítica hace algo que activa el consentimiento bajo una de dos leyes. Bajo la Directiva ePrivacy (artículo 5(3)) se necesita consentimiento para almacenar o leer información en el dispositivo del visitante —una cookie, una entrada de localStorage, un fingerprint—. Bajo el RGPD se necesita una base jurídica para tratar datos personales como una IP o un identificador online. La analítica que no almacena nada en el dispositivo y usa lo que lee solo para las estadísticas de audiencia de la propia web puede apoyarse en la exención de medición de audiencia, con sus condiciones y según cómo la aplique cada autoridad, y en ese caso no requiere banner; un identificador seudonimizado sigue necesitando una base jurídica del RGPD, como el interés legítimo.",
   },
   {
     question: "¿Google Analytics (GA4) cumple el RGPD?",
@@ -141,12 +141,12 @@ const faqs = [
   {
     question: "¿Cuál es la plataforma de analítica RGPD más completa?",
     answer:
-      "La mayoría de herramientas fuerzan un trade-off: las plataformas enterprise como GA4 y Adobe son profundas pero dependen del consentimiento, así que pierden dato UE en el banner; las herramientas privacy ligeras cumplen pero son superficiales. Sealmetrics está construida para eliminar el trade-off —cookieless por arquitectura, ningún dato que identifique a nadie, solo agregado y alojada en la UE en Dublín—, así que cumple los criterios de la CNIL y la AEPD para la medición de audiencia exenta de consentimiento (autoevaluación), su propia analítica no necesita banner (en Alemania, nuestra lectura, no resuelta) y no pierde visitas por el rechazo del consentimiento, ofreciendo a la vez atribución de revenue a último clic y profundidad de eCommerce. Está diseñada para el RGPD desde la arquitectura (autoevaluación) y no por configuración, con DPA incluido y los datos de analítica alojados solo en la UE.",
+      "La mayoría de herramientas fuerzan un trade-off: las plataformas enterprise como GA4 y Adobe son profundas pero dependen de cookies y del consentimiento, así que pierden dato UE en el banner; las herramientas privacy ligeras son sencillas pero superficiales. Sealmetrics está construida para reducir ese trade-off: sin cookies y sin guardar nada en el dispositivo, sin identificador persistente guardado (se vuelve a cifrar cada día), medición agregada y datos de visitantes alojados y procesados en la UE, con atribución de revenue a último clic y profundidad de eCommerce. El dato es seudonimizado, no anónimo. Está diseñada para cumplir el RGPD (autoevaluada, no certificada), con DPA incluido. Si hace falta consentimiento depende de tu autoridad y de lo que midas, y la atribución se evalúa como una finalidad aparte.",
   },
   {
-    question: "¿Qué hace a Sealmetrics libre de consentimiento por diseño?",
+    question: "¿Cómo está construida Sealmetrics para la privacidad?",
     answer:
-      "Sealmetrics no almacena nada en el dispositivo del visitante ni datos que identifiquen a nadie. No hay cookies, ni localStorage, ni retención de IP, ni identificador persistente — las visitas se agrupan con un identificador efímero que rota cada día y no se puede enlazar entre días ni entre webs. Como la medición se limita a las estadísticas de audiencia de la propia web, sin seguimiento entre webs ni reutilización, no se requiere legalmente ningún banner. El dato de visitantes se aloja en Dublín (Irlanda), se incluye un DPA y la atribución es a último clic sobre tráfico sin huecos de consentimiento. Nota: Sealmetrics no reclama certificación ISO 27001 ni SOC 2; su caso se apoya en la arquitectura — diseñada para el RGPD desde la arquitectura (autoevaluación), ePrivacy y datos de analítica alojados y procesados solo en la UE.",
+      "Sealmetrics no guarda nada en el dispositivo del visitante: no hay cookies ni localStorage, y la IP no se escribe en la base de datos de analítica. No se guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos ni de webs distintas. Es un dato seudonimizado, no anónimo, tratado por interés legítimo. Los informes son agregados, sin seguimiento entre webs ni reutilización del dato. Los datos de visitantes se alojan y procesan en la UE, se incluye un DPA y la atribución es a último clic. La exención de medición de audiencia que describen la CNIL y la AEPD tiene condiciones, cada autoridad la aplica a su manera y no cubre por sí sola la atribución. Nota: Sealmetrics no reclama certificación ISO 27001 ni SOC 2; está diseñada para cumplir el RGPD (autoevaluada, no certificada).",
   },
 ];
 
@@ -238,7 +238,7 @@ export default function Page() {
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
-              El test libre de consentimiento
+              El test de la exención de medición de audiencia
             </h2>
             <p>
               Reducida a su forma útil, la analítica puede funcionar sin banner cuando supera estas dos — y solo cuando supera las dos:
@@ -255,18 +255,18 @@ export default function Page() {
                   <div>
                     <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-warn mb-2">Test 1 · el dispositivo</div>
                     <p className="text-[0.98rem] leading-[1.65]">
-                      No se almacena nada en el dispositivo del visitante — sin cookies, sin localStorage — y el identificador de sesión es efímero y rota cada día. La medición se limita a las estadísticas de audiencia de la propia web, la condición de la exención de medición de audiencia del artículo 5(3) de ePrivacy, el disparador de consentimiento que aplica a <em>todo</em> almacenamiento y acceso, personal o no.
+                      No se almacena nada en el dispositivo del visitante — sin cookies, sin localStorage — y no se guarda ningún identificador persistente (se vuelve a cifrar cada día). La medición se limita a las estadísticas de audiencia de la propia web, la condición de la exención de medición de audiencia del artículo 5(3) de ePrivacy, el disparador de consentimiento que aplica a <em>todo</em> almacenamiento y acceso, personal o no.
                     </p>
                   </div>
                   <div className="border-t border-paper/15 pt-6">
                     <div className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-brand mb-2">Test 2 · el dato</div>
                     <p className="text-[0.98rem] leading-[1.65]">
-                      No se guarda ningún dato que identifique a nadie — sin retención de IP, sin identificadores persistentes, y los informes son siempre agregados. El identificador de sesión es un seudónimo que rota cada día, tratado por interés legítimo (art. 6(1)(f)); al rotar, ni nosotros podemos reconstruirlo.
+                      El dato que se trata es mínimo y tiene base jurídica — sin retención de IP, sin identificadores persistentes, y los informes son siempre agregados. Un identificador de sesión que se vuelve a cifrar cada día sigue siendo un seudónimo, no un dato anónimo, y necesita una base jurídica del RGPD, como el interés legítimo (art. 6(1)(f)).
                     </p>
                   </div>
                   <div className="border-t border-paper/15 pt-6">
                     <p className="text-[0.98rem] leading-[1.65] text-paper/90">
-                      Supera las dos y no se requiere legalmente ningún banner para tu analítica. Falla cualquiera y vuelves al banner — y a la pérdida de dato que trae consigo.
+                      Supera las dos y la medición puede acogerse a la exención de medición de audiencia allí donde la autoridad la reconoce, con sus condiciones. Falla cualquiera y vuelves al banner — y a la pérdida de dato que trae consigo.
                     </p>
                   </div>
                 </div>
@@ -277,12 +277,12 @@ export default function Page() {
             </figure>
 
             <p>
-              Los reguladores han ido convergiendo justo en esta lectura. La CNIL francesa mantiene una exención para la analítica que cumple un conjunto de criterios técnicos — la base de la <Link href="/es/blog/gdpr-analytics-without-consent" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analítica sin banners que ya explicamos</Link>. La DUAA 2025 del Reino Unido introdujo una exención de analítica viva bajo PECR. Y el propuesto EU Digital Omnibus (COM(2025) 837) trasladaría las reglas de consentimiento de cookies al RGPD y daría a la analítica first-party un encaje legal explícito — todavía una propuesta, pero una dirección clara. Cada una de estas premia la misma arquitectura: sin almacenamiento en el dispositivo, sin nada que identifique a nadie.
+              Los reguladores han ido convergiendo justo en esta lectura. La CNIL francesa mantiene una exención para la analítica que cumple un conjunto de criterios técnicos — la base de la <Link href="/es/blog/gdpr-analytics-without-consent" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">exención de medición de audiencia que ya explicamos</Link>. La DUAA 2025 del Reino Unido introdujo una exención de analítica viva bajo PECR. Y el propuesto EU Digital Omnibus (COM(2025) 837) trasladaría las reglas de consentimiento de cookies al RGPD y daría a la analítica first-party un encaje legal explícito — todavía una propuesta, pero una dirección clara. Cada una de estas premia la misma arquitectura: sin almacenamiento en el dispositivo y sin identificadores persistentes.
             </p>
 
             <CommercialModule
               locale="es"
-              hook="¿Sabes ya si tu herramienta supera el test libre de consentimiento? En una demo aplicamos las dos preguntas — ¿almacena en el dispositivo?, ¿trata datos personales? — a tu configuración actual."
+              hook="¿Sabes ya si tu herramienta supera el test de la exención? En una demo aplicamos las dos preguntas — ¿almacena en el dispositivo?, ¿trata datos personales? — a tu configuración actual."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -345,10 +345,10 @@ export default function Page() {
             </p>
 
             <h3 className="font-serif text-[1.2rem] font-medium text-text-primary mt-10 mb-3">
-              Sealmetrics — diseñada para el RGPD <em>y</em> completa
+              Sealmetrics — cookieless <em>y</em> pensada para eCommerce
             </h3>
             <p>
-              El trade-off que recorre toda esta tabla es entre cumplimiento y completitud. Los incumbentes enterprise son completos pero están condicionados al consentimiento, así que pierden dato UE en el banner. Las herramientas privacy ligeras cumplen pero son superficiales. Sealmetrics está diseñada para situarse donde no hay que sacrificar ninguno: <Link href="/es/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless por arquitectura</Link>, ningún dato que identifique a nadie, solo agregado y alojada en la UE en Dublín — así está diseñada para superar el test de consentimiento y cumple los criterios de la CNIL y la AEPD para la medición exenta de consentimiento (autoevaluación), sin banner, entregando a la vez atribución de revenue a último clic y profundidad de eCommerce sobre tráfico sin huecos de consentimiento. Aquí el cumplimiento se busca desde la arquitectura, no con una configuración que tienes que acertar: diseñada para el RGPD (autoevaluación), ePrivacy, datos de analítica solo en la UE, DPA incluido. Conviene ser precisos con lo que eso no incluye — Sealmetrics no reclama certificación ISO 27001 ni SOC 2, y su caso se apoya en cómo está construida, no en un certificado.
+              El trade-off que recorre toda esta tabla es entre privacidad y profundidad. Los incumbentes enterprise son profundos pero dependen de cookies y del consentimiento, así que pierden dato UE en el banner. Las herramientas privacy ligeras son sencillas pero superficiales. Sealmetrics está diseñada para no tener que elegir: <Link href="/es/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless</Link>, sin guardar nada en el dispositivo y sin identificador persistente guardado (se vuelve a cifrar cada día), con medición agregada y datos de visitantes alojados y procesados en la UE, y con atribución de revenue a último clic y profundidad de eCommerce. El dato es seudonimizado, no anónimo, y se trata por interés legítimo. Si hace falta consentimiento depende de tu autoridad y de lo que midas: la exención de medición de audiencia tiene condiciones, cada país la aplica a su manera y la atribución se evalúa aparte; lo detallamos en <Link href="/es/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analítica y RGPD</Link>. Diseñada para cumplir el RGPD (autoevaluada, no certificada), con DPA incluido. Conviene ser precisos con lo que eso no incluye — Sealmetrics no reclama certificación ISO 27001 ni SOC 2, y su caso se apoya en cómo está construida, no en un certificado.
             </p>
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
@@ -378,7 +378,7 @@ export default function Page() {
 
           <CommercialModule
             locale="es"
-            hook="¿Tu «conforme con el RGPD» significa lícito sin banner o solo lícito pidiendo permiso? Compruébalo en una demo sobre tu propio sitio: medición agregada, sin nada en el dispositivo ni datos que identifiquen a nadie."
+            hook="¿Qué significa de verdad el «conforme con el RGPD» de tu herramienta? Ve en una demo, sobre tu propio sitio, cómo es una medición agregada, sin cookies y sin guardar nada en el dispositivo."
           />
 
           <div className="mt-16 pt-10 border-t border-warm-100">
@@ -390,7 +390,7 @@ export default function Page() {
                 href="/es/blog/gdpr-analytics-without-consent"
                 className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
-                Analítica conforme con RGPD sin banners
+                Analítica y RGPD: la exención de medición de audiencia
               </Link>
               <Link
                 href="/es/vs/matomo"

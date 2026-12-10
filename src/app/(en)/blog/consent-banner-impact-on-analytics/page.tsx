@@ -11,11 +11,11 @@ import { CommercialModule } from "@/components/ui/CommercialModule";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "How Consent Banners Destroy Your Analytics Data",
+  title: "How Consent Banners Reduce What Your Analytics Measures",
   description:
     "In our experience with clients, 40–60% of traffic doesn't accept cookies, and many accept too late. The impact on attribution, conversions and revenue.",
   openGraph: {
-    title: "How Consent Banners Destroy Your Analytics Data",
+    title: "How Consent Banners Reduce What Your Analytics Measures",
     description:
       "In our experience with clients, 40–60% of traffic doesn't accept cookies. Here is what that does to your analytics.",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "How Consent Banners Destroy Your Analytics Data",
+    title: "How Consent Banners Reduce What Your Analytics Measures",
     description: "In our experience with clients, 40–60% of traffic doesn't accept cookies. Here is what that does to your analytics.",
     images: ["https://sealmetrics.com/og/blog/consent-banner-impact-on-analytics.png"],
   },
@@ -43,7 +43,7 @@ export default function ConsentBannerImpactPage() {
   return (
     <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Consent Banner Impact" }]} />
-      <JsonLd data={articleSchema({ headline: "How Consent Banners Destroy Your Analytics Data", description: "Consent banners hide part of your traffic from analytics — and even accepted cookies often arrive too late for attribution.", ...dates, url: "/blog/consent-banner-impact-on-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
+      <JsonLd data={articleSchema({ headline: "How Consent Banners Reduce What Your Analytics Measures", description: "Consent banners hide part of your traffic from analytics — and even accepted cookies often arrive too late for attribution.", ...dates, url: "/blog/consent-banner-impact-on-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Consent Banner Impact", url: "/blog/consent-banner-impact-on-analytics" }])} />
       <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
@@ -53,7 +53,7 @@ export default function ConsentBannerImpactPage() {
             Data Quality
           </span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-            How Consent Banners Destroy Your Analytics Data
+            How Consent Banners Reduce What Your Analytics Measures
           </h1>
           <PostByline
               {...dates}
@@ -82,8 +82,8 @@ export default function ConsentBannerImpactPage() {
             <Link href="/glossary/consent-management-platform" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consent banner</Link>{" "}
             was meant to protect user privacy. The side effect was to make web analytics
             deeply unreliable. The way out is{" "}
-            <Link href="/consentless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consentless analytics</Link>{" "}
-            — measurement that does not trigger the consent requirement in the first place.
+            <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>{" "}
+            — aggregate measurement that does not rely on cookies or store anything on the device.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -230,9 +230,19 @@ export default function ConsentBannerImpactPage() {
             >
               Cookieless analytics
             </Link>{" "}
-            measures traffic regardless of consent banner status — not
-            because it bypasses consent, but because it does not collect data
-            that requires consent.
+            stores nothing on the device. No persistent identifier is stored:
+            the device hash computed in the browser is re-keyed on our servers
+            with a daily key that is then destroyed, so visits cannot be linked
+            across days.
+            Whether consent is required depends on your authority and on what
+            you measure; see the{" "}
+            <Link
+              href="/gdpr-analytics"
+              className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
+            >
+              GDPR analytics guide
+            </Link>
+            .
           </p>
 
           <p>
@@ -254,7 +264,7 @@ export default function ConsentBannerImpactPage() {
           </p>
         </div>
 
-        <CommercialModule hook="Every rejected banner is a sale your analytics never saw. Measure the gap on your own site, live, in 30 minutes." />
+        <CommercialModule hook="Every rejected banner is a sale your cookie-based analytics never saw. See how cookieless measurement works on your own site, live, in 30 minutes." />
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">

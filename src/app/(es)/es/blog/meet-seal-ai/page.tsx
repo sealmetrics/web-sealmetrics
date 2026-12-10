@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/meet-seal-ai/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/meet-seal-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/meet-seal-ai.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Seal AI: la IA de analítica privada que solo se ejecuta en la UE",
     description: "Respuestas en lenguaje natural sobre tu analítica, con una inferencia que solo se ejecuta en la UE y que no retiene nada.",
-    images: ["https://sealmetrics.com/og/blog/meet-seal-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/meet-seal-ai.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),
@@ -214,7 +214,7 @@ export default function MeetSealAiPageEs() {
 
             <CommercialModule
               locale="es"
-              hook="¿Quieres ver a Seal AI responder sobre tu tráfico y no sobre capturas de pantalla? En una demo le haces tus propias preguntas, con los datos del día listos antes de las 6 AM y sin que tu dato salga de la UE."
+              hook="¿Quieres ver a Seal AI responder sobre tu tráfico y no sobre capturas de pantalla? En una demo le haces tus propias preguntas, con tus datos en tiempo real y sin que tu dato salga de la UE."
             />
 
             <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -249,8 +249,8 @@ export default function MeetSealAiPageEs() {
               </li>
               <li>
                 <strong>El prompt nace limpio.</strong> Sealmetrics es analítica
-                sin consentimiento: no guardamos IPs, no instalamos cookies ni
-                conservamos identificadores persistentes de visitante. De modo que no hay ningún
+                sin cookies: no guardamos IPs ni conservamos identificadores
+                persistentes de visitante. De modo que no hay ningún
                 identificador personal que enviar a la IA, ni siquiera antes de
                 aplicar controles de privacidad.
               </li>

@@ -373,7 +373,7 @@ export default function LighthouseScoresPage() {
               cookieless
             </Link>{" "}
             approach eliminates the need for these modules entirely. No cookie
-            management code. No consent-gating logic on the client. The result is a script that does less on the
+            management code on the client. The result is a script that does less on the
             client because it does not need to.
           </p>
 
@@ -407,10 +407,9 @@ export default function LighthouseScoresPage() {
           </p>
 
           <p>
-            A tool that requires no consent banner, no tag manager intermediary,
-            and no cookie management layer avoids this compounding entirely. The
-            performance score with Sealmetrics in that same stack scenario: 100.
-            Because there is no stack.
+            A script that sets no cookies and needs no tag manager intermediary
+            does not add to this compounding itself, although any consent
+            platform your other tools need still loads.
           </p>
 
           {/* --- How we measured --- */}
@@ -470,15 +469,15 @@ export default function LighthouseScoresPage() {
           </p>
 
           <p>
-            Sealmetrics measures traffic without depending on consent through{" "}
+            Sealmetrics measures traffic through{" "}
             <Link
               href="/how-it-works"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
             >
               cookieless first-party collection
             </Link>{" "}
-            with zero measurable impact on page performance. No consent banner
-            for its own analytics in our self-assessment. No tag manager dependency. The data isn&apos;t reduced by consent and the
+            with zero measurable impact on page performance. No cookies, nothing
+            stored on the device and no tag manager dependency. The
             Lighthouse score stays where it was before you added analytics.
           </p>
 

@@ -4,7 +4,7 @@ sidebar_label: What We Track vs What We Don’t
 description: Field-by-field list of what Sealmetrics records on every hit, how long each field is kept, and what it never collects.
 ---
 
-Sealmetrics records a small set of **non-identifying variables** per page view ("hit") — timestamp, user agent (for device classification), current URL, referral URL, browser timezone (for the country), and a session identifier that is re-keyed every day — and never sets cookies. **No IP address, user ID, name or email is stored, and nothing stored can link the same device across days.** During the day the session identifier is pseudonymised data, processed under legitimate interest (GDPR Art. 6(1)(f)); once the daily salt rotates, not even Sealmetrics can reconstruct it, and reports are always aggregated. Nothing is stored on the visitor's device. This page is the authority on what is collected and for how long; for the concept and the legal reasoning, see [What is Consentless Analytics?](/docs/security-privacy/consentless-analytics/).
+Sealmetrics records a small set of **variables with no direct identifier** per page view ("hit") — timestamp, user agent (for device classification), current URL, referral URL, browser timezone (for the country), and a session identifier re-keyed daily on our servers — and never sets cookies. **No IP address, user ID, name or email is stored, and nothing stored can link the same device across days.** During the day the session identifier is pseudonymised data, processed under legitimate interest (GDPR Art. 6(1)(f)); the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Reports are always aggregated. Nothing is stored on the visitor's device. This page is the authority on what is collected and for how long; for the concept and the legal reasoning, see [What is Cookieless Analytics?](/docs/security-privacy/cookieless-analytics/).
 
 ---
 
@@ -20,7 +20,7 @@ Each page view ("hit") carries the following data points. The tracker sends the 
 #### 2. User Agent
 - **Purpose:** device classification (browser family, OS family, mobile/desktop/tablet)
 - **What we keep:** only the derived categories (browser family, OS family, device type). The raw UA string is used in flight to derive them and to classify automated traffic, and is never written to analytics storage; the derived categories persist in aggregated reports for 24 months.
-- **What we never do:** the UA is never linked to an individual, never joined with any personal identifier (we don't have one), and never used to reconstruct a user's history across sessions. It's a **category signal**, not an identifier.
+- **What we never do:** the UA is never linked to an individual, never joined with any direct personal identifier, and never used to reconstruct a user's history across sessions. It's a **category signal**, not an identifier.
 
 #### 3. Current URL
 - Page path
@@ -40,7 +40,7 @@ Each page view ("hit") carries the following data points. The tracker sends the 
 - **What happens on the server:** before anything is stored, the pixel service replaces it with `HMAC-SHA256(server key, hash + salt of the day)`. The salt rotates every day at 04:00 in your site's timezone and the previous salt is destroyed on rotation, so the stored identifier changes every day and **two days of the same device cannot be re-linked — not even by Sealmetrics**. The raw hash is never stored.
 - **How long it lives:** the live session in the pixel service's memory expires after **2 hours** of inactivity (GA4-style); that window is what tells a second pageview from a new entrance, which bounce rate and engagement need. The daily pseudonym is also written to the per-hit log, which is purged after **1 day**. It cannot be used to recognise a returning visitor on another day.
 - **Site-isolated by design:** the account ID is part of the hash, so the same browser yields different identifiers on different publishers' sites — no cross-site correlation is possible at the identifier level.
-- **Why it needs no consent (our self-assessment):** the stored identifier changes every day and cannot be linked across days, so it does not enable tracking an individual over time, which is why analytics of this kind can operate without consent under the [CNIL's audience-measurement criteria](https://www.cnil.fr/en/sheet-ndeg16-use-analytics-your-websites-and-applications). Under the GDPR, the daily pseudonym is personal data while it can still be re-keyed ([Recital 26](https://eur-lex.europa.eu/eli/reg/2016/679/oj)); Sealmetrics processes it under legitimate interest (Art. 6(1)(f)) and it becomes unrecoverable when the salt rotates. Reports are aggregated.
+- **How the rules apply (our self-assessment):** the stored identifier changes every day and cannot be linked across days, so it does not enable tracking an individual over time; the [CNIL's audience-measurement criteria](https://www.cnil.fr/en/sheet-ndeg16-use-analytics-your-websites-and-applications) set out when analytics of this kind can operate without consent. Under the GDPR, the daily pseudonym is personal data while it can still be re-keyed ([Recital 26](https://eur-lex.europa.eu/eli/reg/2016/679/oj)); Sealmetrics processes it under legitimate interest (Art. 6(1)(f)) and it becomes unrecoverable when the salt rotates. Reports are aggregated.
 
 ---
 
@@ -124,12 +124,12 @@ With the standard tracker, screen resolution and browser languages are read only
 ## What We DO NOT Track
 
 ### No Identifying Data Stored
-- IP addresses (checked in flight against a public list of automated-traffic IPs to filter bots, never stored)
+- IP addresses (checked in flight against a public list of automated-traffic IPs to filter bots; never stored in the analytics database and not passed to the processing queues)
 - User IDs
 - Emails
 - Phone numbers
 - Names
-- Persistent identifiers (the session identifier is re-keyed daily; no cross-day or cross-device linking)
+- Persistent identifiers (the device hash is re-keyed daily on our servers; no cross-day or cross-device linking)
 
 ### No Individual-Level Tracking
 - User journeys across sessions
@@ -174,11 +174,11 @@ The tracker does compute a device-characteristics hash in the browser (see [Sess
 
 ---
 
-## Why does this dataset need no consent?
+## How do the GDPR and ePrivacy apply to this dataset?
 
-- **GDPR** — European company, customer analytics data stored only in Dublin, Ireland. No data that identifies anyone is stored: the session identifier is pseudonymised data during the day, processed under legitimate interest (Art. 6(1)(f)), with the per-hit log purged after one day; it becomes unrecoverable when the daily salt rotates. No identifier is carried across days or sessions, and reports are aggregated.
-- **ePrivacy Directive** — nothing is stored on the visitor's device (no cookies, no localStorage, no sessionStorage). The tracker does read standard browser properties to compute the session identifier described above; see [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/) for how the exemption criteria apply.
-- **CCPA / PECR** — nothing that identifies anyone is stored, and no user-level data is sold or shared.
+- **GDPR** — European company, customer analytics data hosted only in the EU. No persistent identifier is stored: the session identifier is pseudonymised data during the day, processed under legitimate interest (Art. 6(1)(f)), with the per-hit log purged after one day; it becomes unrecoverable when the daily salt rotates. No identifier is carried across days or sessions, and reports are aggregated.
+- **ePrivacy Directive** — nothing is stored on the visitor's device (no cookies, no localStorage, no sessionStorage). The tracker does read standard browser properties to compute the session identifier described above; see [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/) for the exemption criteria. Whether consent is required depends on your authority and on what you measure; see [/gdpr-analytics](/gdpr-analytics/).
+- **CCPA / PECR** — no persistent identifier is stored, and no user-level data is sold or shared.
 
 Sealmetrics holds no third-party security certification (no ISO 27001, no SOC 2), and no supervisory authority certifies analytics tools. The pages under [compliance](/docs/compliance/) are our own self-assessments against published criteria. A signed DPA is available at [sealmetrics.com/dpa](https://sealmetrics.com/dpa/).
 
@@ -200,21 +200,21 @@ Sealmetrics always chooses the **more restrictive option**.
 
 ## Summary
 
-Web analytics that answers business questions does not require identifying anyone. From the fields above, Sealmetrics reports:
+Web analytics that answers business questions does not require storing anything that identifies a person directly. From the fields above, Sealmetrics reports:
 
-- every hit, with no loss from consent rejection
+- traffic by page, source and country
 - channel and campaign attribution
 - conversions and revenue
 - aggregate engagement and funnel performance
 
-What it does not report is anything tied to an individual — that is the deliberate trade-off that removes the consent requirement.
+What it does not report is anything tied to an individual — that is the deliberate trade-off of aggregate measurement.
 
 ## Related documentation
 
-- [What is Consentless Analytics?](/docs/security-privacy/consentless-analytics/) — the concept and the reasoning in full
+- [What is Cookieless Analytics?](/docs/security-privacy/cookieless-analytics/) — the concept and the reasoning in full
 - [Data Location & Retention](/docs/security-privacy/data-location/) — where the data lives and the complete retention schedule
 - [How Attribution Works Without a User-ID](/docs/security-privacy/attribution-without-userid/) — how these variables still produce attribution
 - [How Sealmetrics determines the country without using IP addresses](/docs/security-privacy/country-detection/) — timezone-based geo without the IP address
-- [Why Sealmetrics Can Measure Without Consent](/docs/security-privacy/why-no-consent/) — why this minimal dataset needs no consent
+- [Sealmetrics and Consent](/docs/security-privacy/when-consent-is-required/) — how the consent rules apply to this minimal dataset
 - [Frequently Asked Questions](/docs/faq/privacy-security/) — common questions about what is and isn't collected
-- [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/) — the criteria that make consent-free analytics lawful
+- [Analytics Cookies: Consent Exemption Requirements](/docs/compliance/analytics-cookies-exemption/) — the criteria under which audience measurement can be exempt from consent

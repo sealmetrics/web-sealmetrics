@@ -38,10 +38,10 @@ export const cmoEn: ProblemLandingContent = {
   eyebrow: "Role · CMO and marketing leadership",
   h1: <>Three reports.<br />Three totals.<br /><em>One budget to defend.</em></>,
   heroBody:
-    "The ad platforms, GA4 and finance each bring a different revenue figure to the budget review, and the channel mix changes depending on which one you read. Sealmetrics gives marketing one measured total, without consent loss and reconciled with the orders the business recorded, so the meeting moves from whose number is right to where the next euro goes.",
+    "The ad platforms, GA4 and finance each bring a different revenue figure to the budget review, and the channel mix changes depending on which one you read. Sealmetrics gives marketing one measured total, counted without cookies and reconciled with the orders the business recorded, so the meeting moves from whose number is right to where the next euro goes.",
   heroPrimary: { label: "See how to defend the budget", href: "#method" },
   heroSecondary: { label: "Read the Dreamplace case", href: "/case-studies/dreamplace-hotels/" },
-  heroMicro: "Reconciled with your orders · last click per session · no cookies · EU-hosted in Dublin",
+  heroMicro: "Reconciled with your orders · last click per session · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -72,8 +72,8 @@ export const cmoEn: ProblemLandingContent = {
       ads, GA4 behind a consent banner does not record visitors who reject it,
       and finance books revenue without a dependable channel. Because consent
       loss is uneven by channel, the mix itself moves: in Incapto&apos;s parallel
-      run, GA4 put paid campaigns at 50% of traffic against 62% measured without
-      consent loss. Sealmetrics counts visits without cookies, credits each order
+      run, GA4 put paid campaigns at 50% of traffic against 62% measured by
+      Sealmetrics. It counts visits without cookies, credits each order
       to the last click of its session, and is reconciled with the order total
       before any channel is read; at Incapto it recorded 96% of real orders. It
       does not model multi-touch attribution or replace an incrementality test.
@@ -87,7 +87,7 @@ export const cmoEn: ProblemLandingContent = {
     headers: ["The question in the room", "Where it is answered today", "Why the answer is disputed", "What a measured base changes"],
     rows: [
       ["Is paid media working?", "Meta Ads Manager and Google Ads", "Each platform credits its own ads, with its own window and modelled conversions", "Revenue by campaign read from the landing page, the same way for every platform"],
-      ["Which channel is growing?", "GA4 channel report", "Consent loss is uneven, so channels that bring new visitors look smaller", "Channel shares on traffic measured without consent loss"],
+      ["Which channel is growing?", "GA4 channel report", "Consent loss is uneven, so channels that bring new visitors look smaller", "Channel shares on traffic measured without cookies"],
       ["Can we cut this channel?", "Last quarter's GA4 numbers", "The channel may be under-recorded rather than under-performing", "A measured share first, then a test before cutting"],
       ["Does marketing revenue match finance?", "A reconciliation spreadsheet", "Different definitions, different dates, no shared total", "A total reconciled with booked orders before anyone reads a channel"],
       ["Is the agency's report right?", "The agency's platform dashboards", "Built by the party being evaluated", "A layer neither marketing nor the agency produced"],
@@ -110,7 +110,7 @@ export const cmoEn: ProblemLandingContent = {
     title: <>The budget follows<br /><em>the loudest report.</em></>,
     body: "When no figure is trusted, the plan is set by whichever report arrives with the most confidence. It shows in three places.",
     items: [
-      ["01", "Media moved on a distorted mix", "At Incapto, paid campaigns were 50% of traffic in GA4 and 62% measured without consent loss. Twelve points in the line that decides media allocation."],
+      ["01", "Media moved on a distorted mix", "At Incapto, paid campaigns were 50% of traffic in GA4 and 62% measured by Sealmetrics. Twelve points in the line that decides media allocation."],
       ["02", "Growth channels under-credited", "Sealmetrics recorded 11% more direct traffic than GA4 at Incapto, but 62% more from organic search and 133% more from organic social. The channels that find new customers were the ones GA4 understated most."],
       ["03", "Reviews spent on the data", "Palladium Hotel Group's starting point was brand teams, departments and agencies arriving at the same meeting with different numbers and different incentives."],
     ],
@@ -146,7 +146,7 @@ export const cmoEn: ProblemLandingContent = {
     items: [
       { role: "CMO", need: "A channel split the board and finance do not dispute.", how: "Revenue by channel and campaign on a base reconciled with booked orders.", link: { label: "Single source of truth", href: "/use-cases/single-source-of-truth/" } },
       { role: "Head of performance", need: "Campaign results outside the platforms' own reports.", how: "Revenue by campaign and creative from the landing page's UTMs, joined with each platform's spend.", link: { label: "Revenue attribution", href: "/use-cases/revenue-attribution/" } },
-      { role: "CFO", need: "Marketing revenue that ties to the ledger.", how: "Measured totals reconciled with booked orders before any channel is read. It does not replace revenue recognition.", link: { label: "Complete data", href: "/complete-data/" } },
+      { role: "CFO", need: "Marketing revenue that ties to the ledger.", how: "Measured totals reconciled with booked orders before any channel is read. It does not replace revenue recognition.", link: { label: "What GA4 does not record", href: "/complete-data/" } },
       { role: "Agencies", need: "Results judged on a figure they did not produce.", how: "The client owns the organization; agency staff work inside it with their own login.", link: { label: "Analytics for agencies", href: "/for/agencies/" } },
     ],
   },
@@ -191,7 +191,7 @@ export const cmoEn: ProblemLandingContent = {
   faqTag: "Questions CMOs ask",
   faqTitle: <>Before the next<br /><em>budget review.</em></>,
   faq: [
-    { question: "How can a CMO defend the marketing budget with numbers finance accepts?", answer: "Agree the online order total with finance first, measure marketing on a base that does not lose visitors at the consent banner, and reconcile that measured total with finance's before reading any channel. Once the total holds, the channel split is a marketing decision rather than a dispute about data." },
+    { question: "How can a CMO defend the marketing budget with numbers finance accepts?", answer: "Agree the online order total with finance first, measure marketing on a cookieless base, and reconcile that measured total with finance's before reading any channel. Once the total holds, the channel split is a marketing decision rather than a dispute about data." },
     { question: "Why do GA4, the ad platforms and finance report different revenue?", answer: "Each counts something different. Ad platforms credit sales to their own ads within their own attribution windows, GA4 does not record visitors who reject the consent banner, and finance books revenue after refunds and taxes without a dependable channel. None of them is wrong on its own terms; they answer different questions." },
     { question: "Do we have to replace GA4 and the ad platforms' reports?", answer: "No. Keep the platforms for bidding and GA4 for the uses that need it, such as Google Ads audiences. What changes is the figure the budget between channels is decided on." },
     { question: "How long should we measure before moving budget?", answer: "At least one full commercial cycle, including a campaign period. Incapto reconciled 48 days of orders before comparing channels; Dreamplace has used Sealmetrics for almost two years to move paid-media budget." },
@@ -218,10 +218,10 @@ export const cmoEs: ProblemLandingContent = {
   eyebrow: "Rol · CMO y dirección de marketing",
   h1: <>Tres informes.<br />Tres totales.<br /><em>Un presupuesto que defender.</em></>,
   heroBody:
-    "Las plataformas publicitarias, GA4 y finanzas llevan cada una una cifra de ingresos distinta a la revisión de presupuesto, y el mix de canales cambia según cuál leas. Sealmetrics da a marketing un total medido, sin pérdida por consentimiento y conciliado con los pedidos que registró el negocio, para que la reunión pase de discutir de quién es la cifra buena a decidir dónde va el siguiente euro.",
+    "Las plataformas publicitarias, GA4 y finanzas llevan cada una una cifra de ingresos distinta a la revisión de presupuesto, y el mix de canales cambia según cuál leas. Sealmetrics da a marketing un total medido sin cookies y conciliado con los pedidos que registró el negocio, para que la reunión pase de discutir de quién es la cifra buena a decidir dónde va el siguiente euro.",
   heroPrimary: { label: "Ver cómo defender el presupuesto", href: "#method" },
   heroSecondary: { label: "Leer el caso Dreamplace", href: "/es/case-studies/dreamplace-hotels/" },
-  heroMicro: "Conciliado con tus pedidos · último clic por sesión · sin cookies · alojado en Dublín",
+  heroMicro: "Conciliado con tus pedidos · último clic por sesión · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -268,7 +268,7 @@ export const cmoEs: ProblemLandingContent = {
     headers: ["La pregunta en la sala", "Dónde se responde hoy", "Por qué se discute", "Qué cambia con una base medida"],
     rows: [
       ["¿Funciona la inversión en medios?", "Meta Ads Manager y Google Ads", "Cada plataforma se atribuye sus anuncios, con su ventana y sus conversiones modeladas", "Ingresos por campaña leídos en la página de llegada, igual para todas las plataformas"],
-      ["¿Qué canal crece?", "Informe de canales de GA4", "La pérdida por consentimiento es desigual y los canales que traen visitas nuevas parecen más pequeños", "Cuotas por canal sobre tráfico medido sin pérdida por consentimiento"],
+      ["¿Qué canal crece?", "Informe de canales de GA4", "La pérdida por consentimiento es desigual y los canales que traen visitas nuevas parecen más pequeños", "Cuotas por canal sobre tráfico medido sin cookies"],
       ["¿Podemos recortar este canal?", "Las cifras de GA4 del último trimestre", "Puede estar infrarregistrado, no rindiendo menos", "Primero una cuota medida, después un test antes de recortar"],
       ["¿Cuadran los ingresos de marketing con finanzas?", "Una hoja de conciliación", "Definiciones distintas, fechas distintas, ningún total común", "Un total conciliado con los pedidos contabilizados antes de leer ningún canal"],
       ["¿Tiene razón el informe de la agencia?", "Los paneles de plataforma de la agencia", "Los ha construido la parte evaluada", "Una capa que no ha producido ni marketing ni la agencia"],
@@ -292,7 +292,7 @@ export const cmoEs: ProblemLandingContent = {
     title: <>El presupuesto sigue<br /><em>al informe que más grita.</em></>,
     body: "Cuando nadie se fía de ninguna cifra, el plan lo decide el informe que llega con más seguridad. Se nota en tres sitios.",
     items: [
-      ["01", "Medios repartidos sobre un mix deformado", "En Incapto, las campañas de pago eran el 50% del tráfico en GA4 y el 62% medido sin pérdida por consentimiento. Doce puntos en la línea que decide la inversión en medios."],
+      ["01", "Medios repartidos sobre un mix deformado", "En Incapto, las campañas de pago eran el 50% del tráfico en GA4 y el 62% medido por Sealmetrics. Doce puntos en la línea que decide la inversión en medios."],
       ["02", "Canales de crecimiento infravalorados", "Sealmetrics registró en Incapto un 11% más de tráfico directo que GA4, pero un 62% más desde búsqueda orgánica y un 133% más desde social orgánico. Los canales que traen clientes nuevos eran los que GA4 más infravaloraba."],
       ["03", "Reuniones dedicadas a los datos", "El punto de partida de Palladium Hotel Group eran equipos de marca, departamentos y agencias llegando a la misma reunión con cifras distintas e intereses distintos."],
     ],
@@ -329,7 +329,7 @@ export const cmoEs: ProblemLandingContent = {
     items: [
       { role: "CMO", need: "Un reparto por canal que dirección y finanzas no discutan.", how: "Ingresos por canal y campaña sobre una base conciliada con los pedidos contabilizados.", link: { label: "Fuente única de verdad", href: "/es/use-cases/single-source-of-truth/" } },
       { role: "Responsable de performance", need: "Resultados de campaña fuera de los informes de las plataformas.", how: "Ingresos por campaña y creatividad a partir de las UTM de la página de llegada, cruzados con la inversión de cada plataforma.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
-      { role: "Director financiero", need: "Ingresos de marketing que cuadren con la contabilidad.", how: "Totales medidos y conciliados con los pedidos contabilizados antes de leer ningún canal. No sustituye al reconocimiento de ingresos.", link: { label: "Datos completos", href: "/es/complete-data/" } },
+      { role: "Director financiero", need: "Ingresos de marketing que cuadren con la contabilidad.", how: "Totales medidos y conciliados con los pedidos contabilizados antes de leer ningún canal. No sustituye al reconocimiento de ingresos.", link: { label: "Lo que GA4 no registra", href: "/es/complete-data/" } },
       { role: "Agencias", need: "Resultados evaluados con una cifra que no han producido.", how: "El cliente es dueño de la organización y la agencia trabaja dentro con su propio acceso.", link: { label: "Analítica para agencias", href: "/es/for/agencies/" } },
     ],
   },
@@ -375,7 +375,7 @@ export const cmoEs: ProblemLandingContent = {
   faqTag: "Lo que preguntan los CMOs",
   faqTitle: <>Antes de la próxima<br /><em>revisión de presupuesto.</em></>,
   faq: [
-    { question: "¿Cómo puede un CMO defender el presupuesto de marketing con cifras que finanzas acepte?", answer: "Acordando primero con finanzas el total de pedidos online, midiendo marketing sobre una base que no pierde visitas en el banner de consentimiento y conciliando ese total medido con el de finanzas antes de leer ningún canal. Cuando el total cuadra, el reparto por canal pasa a ser una decisión de marketing y no una discusión sobre los datos." },
+    { question: "¿Cómo puede un CMO defender el presupuesto de marketing con cifras que finanzas acepte?", answer: "Acordando primero con finanzas el total de pedidos online, midiendo marketing sobre una base sin cookies y conciliando ese total medido con el de finanzas antes de leer ningún canal. Cuando el total cuadra, el reparto por canal pasa a ser una decisión de marketing y no una discusión sobre los datos." },
     { question: "¿Por qué GA4, las plataformas publicitarias y finanzas dan ingresos distintos?", answer: "Porque cada una cuenta una cosa distinta. Las plataformas se atribuyen las ventas con su propia ventana de atribución, GA4 no registra a quien rechaza el banner de consentimiento y finanzas contabiliza ingresos después de devoluciones e impuestos, sin un canal fiable. Ninguna se equivoca en sus propios términos: responden preguntas distintas." },
     { question: "¿Tenemos que sustituir GA4 y los informes de las plataformas?", answer: "No. Mantén las plataformas para pujar y GA4 para los usos que lo necesitan, como las audiencias de Google Ads. Lo que cambia es la cifra con la que se decide el reparto de presupuesto entre canales." },
     { question: "¿Cuánto tiempo conviene medir antes de mover presupuesto?", answer: "Al menos un ciclo comercial completo, con un periodo de campaña dentro. Incapto concilió 48 días de pedidos antes de comparar canales, y Dreamplace lleva casi dos años usando Sealmetrics para mover la inversión en medios." },

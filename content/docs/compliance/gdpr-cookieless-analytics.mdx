@@ -1,6 +1,6 @@
 ---
 title: "GDPR and Cookieless Analytics"
-description: "How cookieless analytics comply with GDPR requirements and provide better data without consent banners"
+description: "How cookieless analytics can meet GDPR requirements and reduce consent-driven data loss"
 ---
 
 :::info[Important Notice]
@@ -9,7 +9,7 @@ Any statement here about how Sealmetrics meets a criterion is a **self-assessmen
 
 :::
 
-Cookieless analytics represent a fundamental shift in how websites measure traffic while complying with GDPR. By eliminating persistent user identifiers, cookieless solutions can provide comprehensive analytics without consent banners, consent-driven data loss, or privacy violations.
+Cookieless analytics represent a fundamental shift in how websites measure traffic while meeting GDPR requirements. By eliminating persistent user identifiers, cookieless solutions can provide comprehensive analytics designed to need no cookie banner; the exemption depends on the configuration and on each authority.
 
 ## The GDPR Challenge for Traditional Analytics
 
@@ -617,7 +617,7 @@ We use [Sealmetrics/other provider], which acts as our data processor and does n
 - Less data to transfer (no user profiles)
 - Can keep data in EU more easily (self-hosted or EU providers)
 
-**Sealmetrics**: customer analytics data stays in the EU (Dublin), so Chapter V transfer rules are not engaged for it.
+**Sealmetrics**: customer analytics data stays in the EU, so Chapter V transfer rules are not engaged for it.
 
 **US-based analytics**: Proceed with caution post-Schrems II; ensure SCCs and supplementary measures.
 
@@ -653,11 +653,11 @@ We use [Sealmetrics/other provider], which acts as our data processor and does n
 - [EU Digital Omnibus - Impact on Analytics](/docs/compliance/omnibus/impact-analytics/) - How regulations affect analytics industry
 - [Is Sealmetrics GDPR, ePrivacy, CCPA, and PECR Compliant?](/docs/compliance/compliance-overview/is-sealmetrics-privacy-compliant/) - How the isolated-hit model applies these principles
 - [Do Temporary Session Identifiers (Session IDs) Require Consent Under GDPR?](/docs/compliance/gdpr-and-eprivacy/do-session-ids-require-consent/) - When session identifiers stay consent-exempt
-- [Why Sealmetrics Can Measure Without Consent](/docs/security-privacy/why-no-consent/) - The technical basis for consentless measurement
+- [When Is Consent Required?](/docs/security-privacy/when-consent-is-required/) - how the GDPR and ePrivacy consent rules apply to analytics and to Sealmetrics
 
 ## Key Takeaways
 
-1. **Cookieless analytics can comply with GDPR** without consent banners
+1. **Cookieless analytics can comply with GDPR** and be designed to need no cookie banner; the exemption depends on the configuration and on each authority
 2. **Legitimate interest (Article 6(1)(f)) fits minimal, pseudonymised data** — Sealmetrics relies on it for its daily-rotating session identifier, which is unrecoverable after rotation; no consent under GDPR
 3. **ePrivacy consent not required** when nothing is stored on or read from the device; where browser properties are read, the audience-measurement exemption criteria decide
 4. **Data minimization by design**: Cookieless naturally satisfies GDPR principles

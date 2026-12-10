@@ -1,6 +1,6 @@
 ---
 title: How Sealmetrics determines the country without IP addresses
-description: "How Sealmetrics detects visitor country from the browser timezone instead of IP addresses — GDPR-friendly geo data with no IP address stored or looked up."
+description: "How Sealmetrics detects visitor country from the browser timezone instead of IP addresses — country-level geo data with no IP address stored or looked up."
 heading: "Country Determination Without Using IP Addresses"
 ---
 
@@ -50,14 +50,13 @@ This approach fully adheres to privacy and data-minimization principles:
     provided by the browser, never on the IP address.
 
 Thanks to this method, Sealmetrics can offer meaningful geographic
-insights while preserving user privacy and operating without requiring
-consent for tracking.
+insights while preserving user privacy.
 
 :::note[In short]
 
 - Country comes from the browser timezone (`Intl.DateTimeFormat().resolvedOptions().timeZone`) mapped against an IANA timezone table — no IP lookup is involved.
 - Unique timezones (e.g. Asia/Tokyo) resolve with high confidence; shared timezones (e.g. Europe/Paris) resolve to the most likely country, so precision is country-level only.
-- No persistent device identifiers are stored and the timezone does not identify the user, which is why this geo data needs no consent.
+- No persistent device identifiers are stored and the timezone does not identify the user.
 
 :::
 
@@ -65,6 +64,6 @@ consent for tracking.
 
 - [What We Track vs What We Don't](/docs/security-privacy/what-we-track/) — where timezone-based country fits in the data model
 - [How Sealmetrics Protects User Privacy](/docs/security-privacy/how-we-protect-privacy/) — the data-minimization approach behind this method
-- [Why Sealmetrics Can Measure Without Consent](/docs/security-privacy/why-no-consent/) — why non-IP geo needs no consent
+- [Sealmetrics and Consent](/docs/security-privacy/when-consent-is-required/) — how the GDPR and ePrivacy rules apply
 - [Geography Report](/docs/reports/geography/) — see the country-level insights this produces
 - [Frequently Asked Questions](/docs/faq/privacy-security/) — common privacy questions

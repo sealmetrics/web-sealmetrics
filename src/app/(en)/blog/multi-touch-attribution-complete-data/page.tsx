@@ -10,13 +10,13 @@ import { CommercialModule } from "@/components/ui/CommercialModule";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "Multi-Touch Attribution Fails Without Complete Data",
+  title: "Multi-Touch Attribution Fails When Data Is Missing",
   description:
     "Your attribution model is only as good as the data feeding it. When a share of touchpoints is missing, and not at random, every conclusion skews.",
   openGraph: {
-    title: "Why Multi-Touch Attribution Fails Without Complete Data",
+    title: "Why Multi-Touch Attribution Fails When Data Is Missing",
     description:
-      "Attribution models built on partial data produce misleading results. Here is why complete data changes everything.",
+      "Attribution models built on partial data produce misleading results. Here is why the missing share skews every conclusion.",
     type: "article",
     url: "https://sealmetrics.com/blog/multi-touch-attribution-complete-data/",
     siteName: "Sealmetrics",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Why Multi-Touch Attribution Fails Without Complete Data",
-    description: "Attribution models built on partial data produce misleading results. Here is why complete data changes everything.",
+    title: "Why Multi-Touch Attribution Fails When Data Is Missing",
+    description: "Attribution models built on partial data produce misleading results. Here is why the missing share skews every conclusion.",
     images: ["https://sealmetrics.com/og/blog/multi-touch-attribution-complete-data.png"],
   },
   alternates: {
@@ -41,7 +41,7 @@ export default function MultiTouchAttributionPage() {
   return (
     <V5Page>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Multi-Touch Attribution" }]} />
-      <JsonLd data={articleSchema({ headline: "Why Multi-Touch Attribution Fails Without Complete Data", description: "Attribution models need complete data to work.", ...dates, url: "/blog/multi-touch-attribution-complete-data", category: "Attribution", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
+      <JsonLd data={articleSchema({ headline: "Why Multi-Touch Attribution Fails When Data Is Missing", description: "Attribution models need complete data to work.", ...dates, url: "/blog/multi-touch-attribution-complete-data", category: "Attribution", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Multi-Touch Attribution", url: "/blog/multi-touch-attribution-complete-data" }])} />
       <article className="pt-12 pb-28 bg-paper-white">
         <div className="max-w-[936px] mx-auto px-5 sm:px-8">
@@ -51,7 +51,7 @@ export default function MultiTouchAttributionPage() {
             Attribution
           </span>
           <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
-            Why Multi-Touch Attribution Fails Without Complete Data
+            Why Multi-Touch Attribution Fails When Data Is Missing
           </h1>
           <PostByline
               {...dates}
@@ -69,7 +69,7 @@ export default function MultiTouchAttributionPage() {
             <li>Multi-touch attribution models only see the touchpoints that survive consent rejection, ad blockers, and browser restrictions — how many depends on the store; at Incapto, measured on Shopify over 48 days, GA4 did not record 29% of visits.</li>
             <li>Direct traffic is systematically inflated because it absorbs all untracked touchpoints, while top-of-funnel channels (organic, social, display) are undervalued because first touches are most likely to be lost.</li>
             <li>GA4 data-driven attribution uses ML on a biased sample — it learns patterns from cookie-accepting visitors and extrapolates to the full population, producing sophisticated but misleading results.</li>
-            <li>Complete data does not rescue multi-touch: without a persistent identifier there is no journey to split credit across. What it does is make last-click honest — credited whether or not the visitor accepted cookies, not only on the consenting fraction.</li>
+            <li>Cookieless measurement does not rescue multi-touch: without a persistent identifier there is no journey to split credit across. What it changes is the base last-click runs on — sessions counted without cookies, with channel totals you can check against real orders.</li>
           </ul>
         </div>
 
@@ -174,7 +174,7 @@ export default function MultiTouchAttributionPage() {
             ))}
           </ul>
 
-          <CommercialModule hook="Last click without consent gaps vs modelled multi-touch on the consenting fraction — see the difference on your own channel mix." />
+          <CommercialModule hook="Cookieless last click vs modelled multi-touch on the consenting fraction — see the difference on your own channel mix." />
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
             Google&rsquo;s data-driven attribution is not the answer
@@ -196,11 +196,11 @@ export default function MultiTouchAttributionPage() {
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
-            What complete data changes, and what it does not
+            What cookieless measurement changes, and what it does not
           </h2>
 
           <p>
-            Measuring traffic without depending on consent with{" "}
+            Measuring traffic with{" "}
             <Link
               href="/glossary/cookieless-analytics"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
@@ -214,12 +214,12 @@ export default function MultiTouchAttributionPage() {
           </p>
 
           <p>
-            What complete data changes is the base the simpler model runs on.
-            Sealmetrics credits each conversion to the source of the session in
-            which it happens, by last click, whether or not the visitor accepted cookies, not only
-            on the fraction that did. The channel totals are
-            measured rather than extrapolated, and they can be checked against
-            real orders.
+            What cookieless measurement changes is the base the simpler model
+            runs on. Sealmetrics credits each conversion to the source of the
+            session in which it happens, by last click, without relying on
+            cookies. The channel totals are aggregate counts rather than
+            modelled extrapolations, and they can be checked against real
+            orders.
           </p>
 
           <p>
@@ -238,7 +238,7 @@ export default function MultiTouchAttributionPage() {
           </p>
         </div>
 
-        <CommercialModule hook="We don't do multi-touch — deliberately. See what last-click on complete data tells you that models can't." />
+        <CommercialModule hook="We don't do multi-touch — deliberately. See what cookieless last-click tells you that models can't." />
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
@@ -250,7 +250,7 @@ export default function MultiTouchAttributionPage() {
               href="/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              How Consent Banners Destroy Your Analytics Data
+              How Consent Banners Reduce What Your Analytics Measures
             </Link>
             <Link
               href="/blog/ai-agent-traffic-analytics"

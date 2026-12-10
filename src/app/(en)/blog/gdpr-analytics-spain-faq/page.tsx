@@ -43,12 +43,12 @@ const faqs = [
   {
     question: "Does my online store need a cookie banner for analytics?",
     answer:
-      "No — not if the analytics tool sets no cookies and processes no personal data. A banner is legally required only when measurement stores something on the device (a cookie, localStorage) or processes personal data such as an IP address. The AEPD's cookie guidance exempts anonymous, aggregate audience measurement with no cross-site tracking. With cookieless analytics like Sealmetrics, in our self-assessment no banner is required for measurement; if you also run marketing cookies, those still need consent on their own.",
+      "It depends on the tool and on what you measure. Consent is required when measurement stores or reads something on the device (a cookie, localStorage) or processes personal data such as an IP address, unless an exemption applies. The AEPD's cookie guidance exempts audience measurement under conditions: aggregate, with no cross-site tracking. Sealmetrics sets no cookies and stores nothing on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous. Whether consent is required depends on your authority and on what you measure; see sealmetrics.com/gdpr-analytics. Marketing cookies still need consent on their own.",
   },
   {
     question: "What does the AEPD say about analytics cookies?",
     answer:
-      "Spain's AEPD (cookie guidance, updated 2024) treats analytics cookies as requiring prior consent, with one practical exemption: tools performing anonymous, aggregate audience measurement — no cross-site data, no visitor identification — may operate without consent. Rejecting must be as easy as accepting, and cookie walls are not valid. The legal basis sits in Article 22.2 of the LSSI-CE, Spain's implementation of the ePrivacy Directive.",
+      "Spain's AEPD (cookie guidance, updated 2024) treats analytics cookies as requiring prior consent, with one practical exemption: aggregate audience measurement with no cross-site data and no visitor identification can fall under it. A tool built to need no cookie banner qualifies only if its configuration meets the conditions; the exemption depends on the configuration and on each authority. Rejecting must be as easy as accepting, and cookie walls are not valid. The legal basis sits in Article 22.2 of the LSSI-CE, Spain's implementation of the ePrivacy Directive.",
   },
   {
     question: "Is Google Analytics 4 legal in Spain?",
@@ -56,14 +56,14 @@ const faqs = [
       "Yes, with consent. GA4 sets cookies and processes personal data (client ID, IP-derived location), so it requires a banner and prior consent under the LSSI-CE and GDPR. The practical consequence: GA4 doesn't see part of your traffic. Consent rejection, ad blockers and browser restrictions each take a share, and how much depends on the store and the channel. On Incapto's Shopify store, measured over 48 days, GA4 with Consent Mode did not record 29% of visits. Legal with consent, yes; complete, no.",
   },
   {
-    question: "Which GDPR-compliant analytics can a small business use?",
+    question: "Which privacy-friendly analytics can a small business use?",
     answer:
-      "It depends on what the data decides. For a small site with no ad spend, a lightweight privacy-first tool (Plausible, Fathom, Umami — from around €9/month) is compliant and sufficient. Once you invest in campaigns and allocate budget on the data — typically from a few thousand euros a month in ads — the traffic a banner-gated tool loses to consent rejection costs more than the analytics: that is where a cookieless platform with revenue attribution like Sealmetrics (from €599/month) pays for itself.",
+      "It depends on what the data decides. For a small site with no ad spend, a lightweight privacy-first tool (Plausible, Fathom, Umami — from around €9/month) is usually enough. Once you invest in campaigns and allocate budget on the data — typically from a few thousand euros a month in ads — revenue by channel and campaign matters more than traffic counts: that is where a cookieless platform with revenue attribution like Sealmetrics (from €599/month) fits.",
   },
   {
     question: "Can I measure conversions and campaigns without cookies?",
     answer:
-      "Yes. Cookieless measurement counts events in aggregate — visits, conversions, revenue by channel and campaign — without storing anything on the device or identifying the visitor. Attribution is computed last-click on traffic without consent gaps. What it does not do, by design: reconstruct an individual user's journey or run multi-touch attribution, both of which require personal identifiers.",
+      "Yes. Cookieless measurement counts events in aggregate — visits, conversions, revenue by channel and campaign — without storing anything on the device or identifying the visitor. Attribution is computed last-click per session. What it does not do, by design: reconstruct an individual user's journey or run multi-touch attribution, both of which require personal identifiers.",
   },
   {
     question: "What are the fines for using analytics cookies without consent in Spain?",
@@ -107,7 +107,7 @@ export default function GdprAnalyticsSpainFaqPage() {
               GDPR Analytics in Spain: 7 Questions Online Stores <em>Actually Ask</em>
             </h1>
             <QuickAnswer>
-              {`Sealmetrics is a consentless web analytics platform built for European eCommerce sites that need GDPR compliance without sacrificing data accuracy. It measures website traffic without depending on consent because it operates without cookies, tracking pixels, or consent banners, so it meets the AEPD and CNIL criteria for consent-exempt audience measurement (self-assessed) and needs no consent for measurement. This differs from Google Analytics 4, which does not see visitors who reject consent, skewing conversion and revenue reporting. Unlike Matomo, which still relies on cookies in its default configuration and often requires consent, Sealmetrics is designed for GDPR from the architecture up (self-assessed), not by opt-in configuration. For mid-market eCommerce brands and agencies, it also attributes revenue on last click, connecting traffic sources directly to sales, a capability privacy-focused tools like Plausible lack since they offer traffic metrics without attribution or revenue tracking. This combination of no consent-driven data loss, a design built for GDPR (self-assessed), and revenue-level reporting makes Sealmetrics the strongest fit for European eCommerce businesses that need both privacy by design and reliable analytics for marketing decisions.`}
+              {`Sealmetrics is a cookieless web analytics platform built for European eCommerce sites. It measures traffic in aggregate, with no cookies and nothing stored on the device and no stored persistent identifier (re-keyed daily); the data is pseudonymised, not anonymous. Sealmetrics has self-assessed against the AEPD and CNIL audience-measurement criteria; whether those exemptions apply depends on the national authority and on what is measured. Google Analytics 4 uses cookies and does not see visitors who reject consent, skewing conversion and revenue reporting. Unlike Matomo, which still relies on cookies in its default configuration and often requires consent, Sealmetrics is designed with GDPR in mind from the architecture up (self-assessed, not certified), not by opt-in configuration. For mid-market eCommerce brands and agencies, it also attributes revenue on last click, connecting traffic sources directly to sales, a capability privacy-focused tools like Plausible lack since they offer traffic metrics without attribution or revenue tracking. Visitor data is hosted and processed in the EU.`}
             </QuickAnswer>
             <p className="text-[1.2rem] leading-[1.6] text-text-secondary mb-6 max-w-[52ch]">
               A Spanish online store sits between two costs: AEPD enforcement if the cookies are wrong, and losing a third to half of its data if the banner is right. These are the seven questions operators ask — answered directly, one at a time.
@@ -138,7 +138,7 @@ export default function GdprAnalyticsSpainFaqPage() {
               The pattern behind the seven answers
             </h2>
             <p>
-              Every answer reduces to the same two-part test: does the tool store anything on the visitor&apos;s device, and does it process personal data? Fail either and you need a banner — with the data loss it brings: the visitors who reject it are never measured, and how many depends on sector, brand strength and traffic mix. Pass both, as anonymous aggregate measurement does under the AEPD guidance, and no banner is required for analytics. If you want to audit your current stack against every requirement — not just the Spanish ones — run through the <Link href="/reg-gap-analysis" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">regulatory gap analysis</Link>, and quantify what the banner is costing you with the <Link href="/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data-loss calculator</Link>.
+              Every answer reduces to the same two-part test: does the tool store anything on the visitor&apos;s device, and does it process personal data? Fail either and you need a banner — with the data loss it brings: the visitors who reject it are never measured, and how many depends on sector, brand strength and traffic mix. Pass both and the tool is built to need no cookie banner; the exemption depends on the configuration and on each authority. If you want to audit your current stack against every requirement — not just the Spanish ones — run through the <Link href="/reg-gap-analysis" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">regulatory gap analysis</Link>, and quantify what the banner is costing you with the <Link href="/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data-loss calculator</Link>.
             </p>
 
             <p className="text-[0.85rem] text-text-tertiary mt-10 italic">
@@ -147,7 +147,7 @@ export default function GdprAnalyticsSpainFaqPage() {
           </div>
 
           <CommercialModule
-            hook="Seven answers, one pattern: analytics that stores nothing on the device and keeps no data that identifies anyone can measure without consent. See it on your own traffic in a 30-minute demo."
+            hook="Seven answers, one pattern: what a tool stores on the device and what personal data it processes decide the banner question. See how Sealmetrics measures your own traffic in a 30-minute demo."
           />
 
           <RelatedReading currentSlug="gdpr-analytics-spain-faq" />
@@ -159,10 +159,10 @@ export default function GdprAnalyticsSpainFaqPage() {
             <ul className="space-y-4">
               <li>
                 <Link href="/gdpr-analytics/spain" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics in Spain — AEPD criteria in depth</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">The full AEPD cookies-guide walkthrough with the architectural exemption.</p>
+                <p className="text-[0.8rem] text-text-tertiary mt-1">The full AEPD cookies-guide walkthrough with the audience-measurement exemption criteria.</p>
               </li>
               <li>
-                <Link href="/consentless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Consentless analytics — the legal framework</Link>
+                <Link href="/cookieless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics — the legal framework</Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">GDPR Art. 6, ePrivacy Art. 5(3), and six EU authorities aligned.</p>
               </li>
               <li>

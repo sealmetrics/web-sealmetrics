@@ -79,6 +79,9 @@
 }
 .v5h .announce6:hover { color: #fff; }
 .v5h .h6 .h1 { margin-inline: auto; }
+.v5h .sub10 { margin: 18px auto 0; max-width: 760px; font-size: 18px; line-height: 1.5; color: #e6e7e2; text-align: center; }
+.v5h .proof10 { margin: 10px auto 0; max-width: 760px; font-size: 14px; color: var(--h-muted); text-align: center; }
+.v5h .proof10 a { color: var(--color-acid); text-decoration: none; }
 .v5h .use10 { margin: 16px 0 0; font-size: 15.5px; color: #e6e7e2; display: flex; align-items: center; justify-content: center; gap: 12px; }
 .v5h .use10 .ics { flex: none; display: inline-flex; gap: 10px; align-items: center; }
 .v5h .use10 .ics img { width: 20px; height: 20px; display: block; filter: brightness(0) invert(1); }
@@ -250,7 +253,7 @@
 
 /* ROAS */
 .v5h .roas11-wrap { overflow-x: auto; border: 1px solid rgba(17, 20, 18, 0.14); border-radius: 14px; background: var(--color-paper-white); margin: 8px 0 0; }
-.v5h .roas11-t { width: 100%; border-collapse: collapse; font: 14px var(--font-mono); color: var(--color-ink); min-width: 760px; }
+.v5h .roas11-t { width: 100%; border-collapse: collapse; font: 14px var(--font-mono); color: var(--color-ink); min-width: 520px; }
 .v5h .roas11-t th, .v5h .roas11-t td { padding: 12px; text-align: right; border-bottom: 1px solid rgba(17, 20, 18, 0.1); white-space: nowrap; }
 .v5h .roas11-t tbody tr:last-child th, .v5h .roas11-t tbody tr:last-child td { border-bottom: 0; font-weight: 600; }
 .v5h .roas11-t th[scope="row"] { text-align: left; font-family: var(--font-sans); font-weight: 600; }

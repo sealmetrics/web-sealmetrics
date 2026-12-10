@@ -69,5 +69,8 @@ jobs:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: node scripts/indexnow.mjs
 
+      # --archive=tgz uploads ONE tarball instead of ~6,200 files. Vercel caps file
+      # uploads at 40,000 per 24 h (api-upload-paid); ~6 deploys a day exhausted it
+      # on 9 Dec and every deploy after 20:24 UTC failed with "Too many requests".
       - name: Deploy
-        run: npx --yes ${{ env.VERCEL_CLI }} deploy --prebuilt ${{ env.TARGET == 'production' && '--prod' || '' }} --token=${{ secrets.VERCEL_TOKEN }}
+        run: npx --yes ${{ env.VERCEL_CLI }} deploy --prebuilt --archive=tgz ${{ env.TARGET == 'production' && '--prod' || '' }} --token=${{ secrets.VERCEL_TOKEN }}

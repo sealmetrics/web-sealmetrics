@@ -73,10 +73,10 @@ export const healthcareEn: ProblemLandingContent = {
   eyebrow: "Industry · Healthcare providers and health information",
   h1: <>The page a patient<br />reads is sensitive.<br /><em>So is the tag on it.</em></>,
   heroBody:
-    "Clinics, hospital groups and health publishers need to know which channels bring appointment requests. But a visit to a condition or treatment page can reveal health information once a tool ties it to an identifier, and a consent banner removes part of the traffic anyway. Sealmetrics counts visits and conversions in aggregate, without cookies or stored identifiers, and documents exactly what it stores so your DPO and counsel can decide.",
+    "Clinics, hospital groups and health publishers need to know which channels bring appointment requests. But a visit to a condition or treatment page can reveal health information once a tool ties it to an identifier, and cookie-based tools lose part of the traffic at the consent banner anyway. Sealmetrics counts visits and conversions in aggregate, without cookies or stored identifiers, and documents exactly what it stores so your DPO and counsel can decide.",
   heroPrimary: { label: "See the deployment path", href: "#method" },
   heroSecondary: { label: "Read the security overview", href: "/security/" },
-  heroMicro: "Aggregate counts · no cookies · no cross-session identifier · EU-hosted in Dublin · not legal advice",
+  heroMicro: "Aggregate counts · no cookies · no cross-session identifier · EU-hosted · not legal advice",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -94,7 +94,7 @@ export const healthcareEn: ProblemLandingContent = {
       ["Cross-session identifier", "None"],
       ["Page view", "Aggregate count"],
     ],
-    foot: "Event row with the full URL purged after 1 day · aggregates kept 24 months · processed in Dublin",
+    foot: "Event row with the full URL purged after 1 day · aggregates kept 24 months · processed in the EU",
   },
 
   answerLabel: "Quick answer",
@@ -107,7 +107,7 @@ export const healthcareEn: ProblemLandingContent = {
       person looked up a condition, which data protection law may treat as health
       data. Sealmetrics sets no cookies, stores no IP addresses, user IDs or
       cross-session identifiers, and keeps page views and conversions as aggregate
-      counts processed in Dublin; the event row with the full URL is purged after
+      counts processed in the EU; the event row with the full URL is purged after
       one day. That describes what it stores, not a legal conclusion. Whether your
       deployment involves health data depends on what your site sends, including
       URLs and custom properties, and on the assessment of your DPO and counsel.
@@ -125,7 +125,7 @@ export const healthcareEn: ProblemLandingContent = {
       ["An identifier linking visits", "A client or user ID that recognises the visitor next time", "No cross-session identifier; a session marker pseudonymised server-side expires after 2 hours of inactivity", "What we track · DPA Annex 1"],
       ["The IP address", "Received by the vendor, with retention set by the vendor", "Used in memory to handle the request, never stored", "What we track"],
       ["The page URL", "Sent together with the identifier, sometimes to an advertising platform", "Kept as an aggregate page count; the full URL sits in the event row for 1 day", "DPA Annex 1"],
-      ["Where it is processed", "Often a US provider, relying on a transfer framework", "Dublin, Ireland; no non-EU sub-processor receives visitor data", "DPA clause 7 · Annex 3"],
+      ["Where it is processed", "Often a US provider, relying on a transfer framework", "EU; no non-EU sub-processor receives visitor data", "DPA clause 7 · Annex 3"],
     ],
     note: (
       <>
@@ -187,7 +187,7 @@ export const healthcareEn: ProblemLandingContent = {
     title: <>Four desks,<br /><em>one data boundary.</em></>,
     body: "Each function has a different question about the same deployment. The boundary of what is stored is what they share.",
     items: [
-      { role: "Marketing and patient acquisition", need: "Know which channels bring appointment requests.", how: "Requests by source, medium and campaign, credited to the last click of each session, without consent loss.", link: { label: "Conversion tracking", href: "/use-cases/conversion-tracking/" } },
+      { role: "Marketing and patient acquisition", need: "Know which channels bring appointment requests.", how: "Requests by source, medium and campaign, credited to the last click of each session, measured without cookies.", link: { label: "Conversion tracking", href: "/use-cases/conversion-tracking/" } },
       { role: "DPO and legal", need: "Decide whether the deployment involves personal or health data.", how: "The DPA data inventory, the public field list and the country analyses, as material for your own assessment rather than a conclusion.", link: { label: "Analytics for DPOs", href: "/for/dpo/" } },
       { role: "IT and security", need: "Control what the tag sends and who can see the reports.", how: "Which pages run the tracker, which properties are sent, role-based access and 2FA; audit logs from Scale, IP allowlist on Enterprise.", link: { label: "Security overview", href: "/security/" } },
       { role: "Management", need: "Invest in patient acquisition without adding patient data to analytics.", how: "Channel decisions on measured counts, reconciled with the booking system before any channel is compared.", link: { label: "Single source of truth", href: "/use-cases/single-source-of-truth/" } },
@@ -232,7 +232,7 @@ export const healthcareEn: ProblemLandingContent = {
     { question: "Can we measure appointment requests without sending patient data?", answer: "Yes. Send each completed request as a conversion with generic properties agreed with your DPO, such as clinic or form name, and never the patient's name, contact details, symptoms or condition. Check that booking URLs carry no personal parameters. There is no server-side list of allowed properties, so what you send is your responsibility as controller." },
     { question: "Do we still need a cookie banner?", answer: "For the analytics itself, Sealmetrics sets no cookie and stores nothing on the visitor's device. Whether your deployment is exempt from consent depends on its configuration, the purposes you enable and your national authority's criteria. Advertising pixels, chat widgets and other tools on the site keep their own consent requirements, so a banner may still be needed for them." },
     { question: "Should Sealmetrics run on patient portals or logged-in areas?", answer: "Only after your DPO has reviewed that specific deployment. Logged-in areas are where URLs and events are most likely to carry patient information, and Sealmetrics does not analyse individual users in any case. A cautious deployment starts with public pages and appointment-request flows, which is where the acquisition questions are." },
-    { question: "Where is the data processed, and for how long is it kept?", answer: "Visitor data is stored and processed in Dublin, Ireland. Annex 3 of the DPA lists the sub-processors; the only one outside the EU sends service emails to account users and receives no visitor data. Event-level rows are purged after one day, hourly aggregates after 90 days, and daily aggregates and conversions after 24 months." },
+    { question: "Where is the data processed, and for how long is it kept?", answer: "Visitor data is hosted and processed in the EU. Annex 3 of the DPA lists the sub-processors; the only one outside the EU sends service emails to account users and receives no visitor data. Event-level rows are purged after one day, hourly aggregates after 90 days, and daily aggregates and conversions after 24 months." },
     { question: "Does Sealmetrics hold healthcare or security certifications?", answer: "No. Sealmetrics holds no ISO 27001 or SOC 2 certification and no health-sector certification, and it makes no claim about HIPAA or other health-data rules outside the EU. Its security measures are listed in Annex 2 of the DPA, and customers have audit rights under clause 4.7." },
     { question: "Does Sealmetrics replace our DPIA?", answer: "No. Sealmetrics assists with impact assessments under clause 4.6 of the DPA and provides the data inventory, retention periods and security measures as input. The assessment, and the decision, remain with you as controller." },
   ],
@@ -256,10 +256,10 @@ export const healthcareEs: ProblemLandingContent = {
   eyebrow: "Sector · Proveedores sanitarios e información de salud",
   h1: <>La página que lee<br />un paciente es sensible.<br /><em>La etiqueta, también.</em></>,
   heroBody:
-    "Clínicas, grupos hospitalarios y medios de salud necesitan saber qué canales traen peticiones de cita. Pero una visita a una página de una enfermedad o de un tratamiento puede revelar información de salud en cuanto una herramienta la liga a un identificador, y el banner de consentimiento se lleva además parte del tráfico. Sealmetrics cuenta visitas y conversiones en agregado, sin cookies ni identificadores guardados, y documenta exactamente qué guarda para que decidan tu DPO y tu asesoría jurídica.",
+    "Clínicas, grupos hospitalarios y medios de salud necesitan saber qué canales traen peticiones de cita. Pero una visita a una página de una enfermedad o de un tratamiento puede revelar información de salud en cuanto una herramienta la liga a un identificador, y las herramientas con cookies pierden además parte del tráfico en el banner de consentimiento. Sealmetrics cuenta visitas y conversiones en agregado, sin cookies ni identificadores guardados, y documenta exactamente qué guarda para que decidan tu DPO y tu asesoría jurídica.",
   heroPrimary: { label: "Ver el recorrido de implantación", href: "#method" },
   heroSecondary: { label: "Leer la visión general de seguridad", href: "/es/security/" },
-  heroMicro: "Recuentos agregados · sin cookies · sin identificador entre sesiones · alojado en Dublín · no es asesoramiento jurídico",
+  heroMicro: "Recuentos agregados · sin cookies · sin identificador entre sesiones · alojado en la UE · no es asesoramiento jurídico",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -277,7 +277,7 @@ export const healthcareEs: ProblemLandingContent = {
       ["Identificador entre sesiones", "Ninguno"],
       ["Página vista", "Recuento agregado"],
     ],
-    foot: "Fila de evento con la URL completa purgada al día · agregados durante 24 meses · tratado en Dublín",
+    foot: "Fila de evento con la URL completa purgada al día · agregados durante 24 meses · tratado en la UE",
   },
 
   answerLabel: "Respuesta rápida",
@@ -291,7 +291,7 @@ export const healthcareEs: ProblemLandingContent = {
       enfermedad, algo que la normativa de protección de datos puede considerar un
       dato de salud. Sealmetrics no instala cookies, no guarda direcciones IP,
       identificadores de usuario ni identificadores entre sesiones, y conserva
-      páginas vistas y conversiones como recuentos agregados tratados en Dublín; la
+      páginas vistas y conversiones como recuentos agregados tratados en la UE; la
       fila de evento con la URL completa se purga al día. Eso describe lo que
       guarda, no es una conclusión jurídica. Que tu implantación trate datos de
       salud depende de lo que envíe tu web, URLs y propiedades incluidas, y de la
@@ -310,7 +310,7 @@ export const healthcareEs: ProblemLandingContent = {
       ["Un identificador que une visitas", "Un identificador de cliente o de usuario que reconoce al visitante la próxima vez", "Ningún identificador entre sesiones; un marcador de sesión seudonimizado en servidor caduca tras 2 horas de inactividad", "What we track · Anexo 1 del DPA"],
       ["La dirección IP", "La recibe el proveedor, que fija cuánto la conserva", "Se usa en memoria para atender la petición y nunca se guarda", "What we track"],
       ["La URL de la página", "Se envía junto al identificador, a veces a una plataforma publicitaria", "Se conserva como recuento agregado por página; la URL completa está en la fila de evento durante 1 día", "Anexo 1 del DPA"],
-      ["Dónde se trata", "A menudo en un proveedor de EE. UU., apoyado en un marco de transferencias", "Dublín, Irlanda; los datos de analítica se alojan y procesan solo en la UE", "Cláusula 7 y Anexo 3 del DPA"],
+      ["Dónde se trata", "A menudo en un proveedor de EE. UU., apoyado en un marco de transferencias", "UE; los datos de analítica se alojan y procesan solo en la UE", "Cláusula 7 y Anexo 3 del DPA"],
     ],
     note: (
       <>
@@ -374,7 +374,7 @@ export const healthcareEs: ProblemLandingContent = {
     title: <>Cuatro mesas,<br /><em>un mismo perímetro.</em></>,
     body: "Cada función tiene una pregunta distinta sobre la misma implantación. Lo que comparten es el perímetro de lo que se guarda.",
     items: [
-      { role: "Marketing y captación de pacientes", need: "Saber qué canales traen peticiones de cita.", how: "Peticiones por source, medium y campaign, atribuidas al último clic de cada sesión y sin pérdida por consentimiento.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
+      { role: "Marketing y captación de pacientes", need: "Saber qué canales traen peticiones de cita.", how: "Peticiones por source, medium y campaign, atribuidas al último clic de cada sesión y medidas sin cookies.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
       { role: "DPO y asesoría jurídica", need: "Decidir si la implantación trata datos personales o de salud.", how: "El inventario de datos del DPA, la lista pública de campos y los análisis por país, como material para vuestra evaluación y no como conclusión.", link: { label: "Analítica para DPOs", href: "/es/for/dpo/" } },
       { role: "Sistemas y seguridad", need: "Controlar qué envía la etiqueta y quién ve los informes.", how: "En qué páginas corre el tracker, qué propiedades se envían, acceso por roles y doble factor; logs de auditoría desde Scale y lista de IP permitidas en Enterprise.", link: { label: "Visión general de seguridad", href: "/es/security/" } },
       { role: "Dirección", need: "Invertir en captación de pacientes sin añadir datos de pacientes a la analítica.", how: "Decisiones de canal sobre recuentos medidos y conciliados con el sistema de citas antes de comparar ningún canal.", link: { label: "Fuente única de verdad", href: "/es/use-cases/single-source-of-truth/" } },
@@ -420,7 +420,7 @@ export const healthcareEs: ProblemLandingContent = {
     { question: "¿Podemos medir peticiones de cita sin enviar datos del paciente?", answer: "Sí. Envía cada petición completada como una conversión con propiedades genéricas acordadas con tu DPO, como el centro o el nombre del formulario, y nunca el nombre, los datos de contacto, los síntomas ni la enfermedad del paciente. Comprueba que las URLs de cita no llevan parámetros personales. No existe una lista de propiedades permitidas en servidor, así que lo que envías es responsabilidad tuya como responsable del tratamiento." },
     { question: "¿Seguimos necesitando un banner de cookies?", answer: "Para la analítica en sí, Sealmetrics no instala cookies ni guarda nada en el dispositivo del visitante. Que tu implantación quede exenta de consentimiento depende de su configuración, de las finalidades que actives y de los criterios de tu autoridad nacional. Los píxeles publicitarios, los chats y las demás herramientas de la web mantienen sus propios requisitos de consentimiento, así que puede seguir haciendo falta un banner para ellos." },
     { question: "¿Debe funcionar Sealmetrics en portales del paciente o áreas con login?", answer: "Solo después de que tu DPO haya revisado esa implantación concreta. Las áreas con login son donde es más probable que las URLs y los eventos lleven información del paciente, y Sealmetrics tampoco analiza usuarios individuales. Una implantación prudente empieza por las páginas públicas y los flujos de petición de cita, que es donde están las preguntas de captación." },
-    { question: "¿Dónde se tratan los datos y cuánto tiempo se conservan?", answer: "El dato de visitante se almacena y trata en Dublín, Irlanda. El Anexo 3 del DPA enumera los subencargados; el único fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante. Las filas de evento se purgan al día, los agregados horarios a los 90 días y los agregados diarios y las conversiones a los 24 meses." },
+    { question: "¿Dónde se tratan los datos y cuánto tiempo se conservan?", answer: "El dato de visitante se aloja y trata en la UE. El Anexo 3 del DPA enumera los subencargados; el único fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante. Las filas de evento se purgan al día, los agregados horarios a los 90 días y los agregados diarios y las conversiones a los 24 meses." },
     { question: "¿Tiene Sealmetrics certificaciones sanitarias o de seguridad?", answer: "No. Sealmetrics no tiene certificación ISO 27001 ni SOC 2 ni ninguna certificación sanitaria, y no hace ninguna afirmación sobre HIPAA u otras normas de datos de salud fuera de la UE. Sus medidas de seguridad están en el Anexo 2 del DPA, y los clientes tienen derecho de auditoría según la cláusula 4.7." },
     { question: "¿Sustituye Sealmetrics nuestra evaluación de impacto?", answer: "No. Sealmetrics asiste con las evaluaciones de impacto según la cláusula 4.6 del DPA y aporta como material el inventario de datos, los plazos de conservación y las medidas de seguridad. La evaluación, y la decisión, siguen siendo tuyas como responsable del tratamiento." },
   ],

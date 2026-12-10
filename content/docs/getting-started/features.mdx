@@ -3,7 +3,7 @@ title: Features
 description: Explore the complete feature set of Sealmetrics - from core analytics reports to API access, conversion tracking, and privacy-first capabilities.
 ---
 
-Sealmetrics is a consentless analytics platform whose feature set covers core reports (Overview, Evolution, Pages, Sources, Geography, Devices, Conversions, Properties, Funnel), conversion and eCommerce tracking, custom event tracking, UTM attribution, a full REST API with CSV export, and 24 months of data retention. Every feature works cookielessly, needs no consent banner for Sealmetrics' own analytics (our self-assessment; in Germany an open question — see [Germany](/docs/compliance/germany-ttdsg-self-assessment/)), and runs on EU-only infrastructure in Dublin, Ireland.
+Sealmetrics is a cookieless analytics platform whose feature set covers core reports (Overview, Evolution, Pages, Sources, Geography, Devices, Conversions, Properties, Funnel), conversion and eCommerce tracking, custom event tracking, UTM attribution, a full REST API with CSV export, and 24 months of data retention. Every feature works cookielessly, stores nothing on the device, and runs on EU-only infrastructure in the EU.
 
 ## Which reports are included?
 
@@ -108,7 +108,7 @@ Enrich events with custom data:
 - Campaign IDs
 - Custom dimensions
 
-All without identifying anyone.
+All without storing anything that identifies a person directly.
 
 ## Attribution & Campaign Tracking
 
@@ -164,20 +164,20 @@ Automate reporting, or integrate with your existing tools.
 Export any report to CSV or PDF format for offline analysis, custom reporting, or presentation building.
 
 ### Data Retention
-24 months of historical data without requiring user consent. Analyze long-term trends and year-over-year performance.
+24 months of historical aggregate data. Analyze long-term trends and year-over-year performance.
 
 ## What makes Sealmetrics privacy-first? [#privacy-first-features]
 ### Cookieless by Design
 No cookies, no local storage, no persistent or stored fingerprint. Zero impact on page speed from privacy scripts.
 
-### No Consent Required
-No banner for its own analytics (self-assessed). Stop losing visits to consent rejection. Measure without storing anything on the device or anything that identifies anyone.
+### No Persistent Identifier
+No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. Measurement is aggregate, and the data is pseudonymised, not anonymous. Whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/).
 
 ### Less Exposed to Ad Blockers
-First-party tracking on your own subdomain reduces what ad blockers can hide, though some can still block visits. We measure all the traffic you lose today to the cookie banner, not just the users who allow tracking.
+First-party tracking on your own subdomain reduces what ad blockers can hide, though some can still block visits.
 
 ### EU-Only Infrastructure
-Analytics data is hosted and processed only in the EU (Dublin, Ireland). Designed to comply with the GDPR.
+Visitor data is hosted and processed only in the EU. Designed to comply with the GDPR (self-assessed, not certified).
 
 ## Framework & Platform Support
 
@@ -226,9 +226,9 @@ Clear visibility into your event consumption. No overage charges — if you cons
 
 ---
 
-**Every feature. Zero tracking. No consent banner for its own analytics (self-assessed).**
+**Every feature. No cookies. Nothing stored on the device.**
 
-Sealmetrics proves you don't need to compromise between analytics and privacy. Get consent-independent data, powerful insights, and peace of mind—all in one platform.
+Sealmetrics proves you don't need to compromise between analytics and privacy. Get cookieless aggregate data, powerful insights, and peace of mind—all in one platform.
 
 Ready to measure your traffic the right way? [Open your free account](https://my.sealmetrics.com/register) — your first 1M events are free, with no card.
 
@@ -236,7 +236,7 @@ Ready to measure your traffic the right way? [Open your free account](https://my
 
 - Nine core reports (Overview, Evolution, Pages, Sources, Geography, Devices, Conversions, Properties, Funnel) plus conversion, eCommerce and custom event tracking with last-click UTM attribution.
 - Full REST API with bearer token authentication, CSV/PDF export and 24 months of data retention; WordPress plugin, GTM and SPA support.
-- Cookieless by design with no consent banner for its own analytics (self-assessed); session duration and unique visitors are not measured; all data is processed in Dublin, Ireland. AI-agent classification is designed but not live.
+- Cookieless by design with no persistent identifier; session duration and unique visitors are not measured; all data is processed in the EU. AI-agent classification is designed but not live.
 
 :::
 

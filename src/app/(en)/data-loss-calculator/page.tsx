@@ -83,9 +83,9 @@ export default function Page() {
               29% of visits.
             </p>
             <p>
-              <Link href="/product">Sealmetrics</Link> measures the same traffic with a
-              lightweight first-party server-side pixel — no cookies, no consent dependency, no
-              sampling — and reconciles against your backend: at Incapto it recorded 95.7% of real
+              <Link href="/product">Sealmetrics</Link> measures with a lightweight first-party
+              server-side pixel — no cookies, nothing stored on the device, no sampling — and
+              reconciles against your backend: at Incapto it recorded 95.7% of real
               orders. Enter your monthly visitors and revenue above for an estimate, then measure your
               own store.
             </p>
@@ -93,8 +93,8 @@ export default function Page() {
               This calculator sizes what you are losing today. Once you know the
               gap, the{" "}
               <Link href="/growth-calculator/">growth calculator</Link> works the
-              other way round: it projects what recovering that share of
-              attributed revenue is worth against your current paid-media spend.
+              other way round: it projects what that share of attributed
+              revenue is worth against your current paid-media spend.
             </p>
           </QuickAnswer>
         </div>

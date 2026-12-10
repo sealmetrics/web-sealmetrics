@@ -34,14 +34,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/rival-model-as-judge/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/rival-model-as-judge.png"],
+    images: ["https://sealmetrics.com/og/es/blog/rival-model-as-judge.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Por qué dejamos que un modelo rival puntúe nuestro benchmark",
     description: "El sesgo de autopreferencia existe. La solución no es un prompt mejor: es un juez con motivos para bajarte la nota y evaluadores deterministas haciendo el trabajo objetivo.",
-    images: ["https://sealmetrics.com/og/blog/rival-model-as-judge.png"],
+    images: ["https://sealmetrics.com/og/es/blog/rival-model-as-judge.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),

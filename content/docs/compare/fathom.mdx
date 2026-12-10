@@ -1,14 +1,14 @@
 ---
-title: "Sealmetrics vs Fathom: EU Isolation vs EU-only storage"
-description: Fathom hashes IP and user agent daily and stores anonymised data in the US after EU processing. Sealmetrics never hashes the IP and keeps all data in Dublin.
+title: "Sealmetrics vs Fathom: EU Isolation vs EU hosting"
+description: Fathom hashes IP and user agent daily and stores anonymised data in the US after EU processing. Sealmetrics never hashes the IP and keeps analytics data in the EU.
 heading: "Sealmetrics vs Fathom"
 ---
 
-Sealmetrics and Fathom Analytics are both cookieless tools whose vendors say no consent banner is needed. The main difference is where the data goes and what the identifier is made of: Fathom builds a daily hash from the visitor's IP and user agent, processes EU IPs inside the EU and then stores the anonymised data on US servers; Sealmetrics builds no hash from the IP and stores everything in Dublin, Ireland.
+Sealmetrics and Fathom Analytics are both cookieless tools. The main difference is where the data goes and what the identifier is made of: Fathom builds a daily hash from the visitor's IP and user agent, processes EU IPs inside the EU and then stores the anonymised data on US servers; Sealmetrics builds no hash from the IP and hosts and processes all analytics data in the EU.
 
 ## Side-by-side
 
-Fathom facts checked 2026-09-04 on usefathom.com; each row links to the page it was read on.
+Fathom facts checked 2026-12-08 on usefathom.com; each row links to the page it was read on.
 
 | Criterion | Sealmetrics | Fathom Analytics |
 |---|---|---|
@@ -17,35 +17,38 @@ Fathom facts checked 2026-09-04 on usefathom.com; each row links to the page it 
 | Licence | Proprietary | Proprietary hosted product ([source](https://usefathom.com/about)) |
 | Identifier between pageviews | Hash of standard device characteristics computed in the browser, not derived from IP, never written to the device; re-keyed server-side with a daily salt destroyed on rotation; live session ~2 h ([details](/docs/security-privacy/what-we-track/)) | User signature hash of a per-site daily salt, IP address, user agent and hostname, deleted at midnight ([source](https://usefathom.com/data)) |
 | Visitor IP address | Never stored; country from browser timezone ([details](/docs/security-privacy/country-detection/)) | Input to the hash; raw IPs kept only for security, up to 24 h ([source](https://usefathom.com/data)) |
-| Data residency | Dublin, Ireland only ([details](/docs/security-privacy/data-location/)) | EU visitors' IPs stripped on EU infrastructure; anonymised data "stored on our main US servers" ([source](https://usefathom.com/features/eu-isolation)) |
-| Vendor's position on consent | No banner needed for its own measurement (self-assessed; Germany: open question) | "You don't need to clutter your site with a cookie banner for analytics" ([source](https://usefathom.com/features)) |
+| Data residency | EU only ([details](/docs/security-privacy/data-location/)) | EU visitors' IPs stripped on EU infrastructure; anonymised data "stored on our main US servers" ([source](https://usefathom.com/features/eu-isolation)) |
+| Vendor's position on consent | No blanket claim; see the FAQ below | "You don't need to clutter your site with a cookie banner for analytics" ([source](https://usefathom.com/features)) |
 | Cookies | None | "We don't use cookies or similar technology" ([source](https://usefathom.com/privacy)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | 6.8 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)); the vendor cites typical load times of about 30 ms ([source](https://usefathom.com/data)) |
+| AI referral traffic | Visits from people who click through from an AI assistant are measured; default "AI" channel in channel grouping ([details](/docs/platform/settings/tracking/channel-grouping/)) | Separate "AI referrals" view for ChatGPT, Claude, Perplexity, Gemini and others ([source](https://usefathom.com/features)) |
+| Data retention | 24 months on every plan ([billing](/docs/billing/)) | Unlimited data retention ([source](https://usefathom.com/pricing)) |
 | Free tier | Free tier of 1M events total (lifetime, not monthly), no credit card ([billing](/docs/billing/)) | 7-day free trial, no credit card; no free plan — see [pricing](https://usefathom.com/pricing) |
 
 ## How each one measures visitors
 
 Fathom's data page describes a "user signature hash" built from a salt that is unique per site and recycled at midnight, plus the IP address, user agent and hostname. The hash lets Fathom count unique visitors for a day and is deleted when the salt rotates. EU Isolation adds a routing layer: EU visitors' requests are handled on European infrastructure where the IP is stripped, and the resulting anonymised record is then stored in the US. Fathom's position is that no personal data is associated with what reaches the US servers.
 
-Sealmetrics never builds a hash from the IP. The tracker sends URL, referrer, timestamp and browser timezone per hit, with a session identifier: a hash of standard device characteristics computed in the browser, scoped to one site by design, never written to the device and re-keyed on the server with a daily salt that is destroyed on rotation, so it cannot link a device across days. The user agent is read in flight for bot and device detection; the raw string is not stored, only the derived browser, OS and device category. We don't store IPs: to filter bots we check the IP in flight against a public list of automated-traffic IPs, and don't keep it; country comes from the browser timezone. All processing and storage happens in Dublin — there is no second region for the aggregated data to move to. The trade-off is the same one every consentless design makes: no unique visitors, no session duration, no journeys.
+Sealmetrics never builds a hash from the IP. The tracker sends URL, referrer, timestamp and browser timezone per hit, with a session identifier: a hash of standard device characteristics computed in the browser, scoped to one site by design, never written to the device and re-keyed on the server with a daily salt that is destroyed on rotation, so it cannot link a device across days. The user agent is read in flight for bot and device detection; the raw string is not stored, only the derived browser, OS and device category. We don't store IPs: to filter bots we check the IP in flight against a public list of automated-traffic IPs, and don't keep it; country comes from the browser timezone. All processing and storage happens in the EU — there is no second region for the aggregated data to move to. The trade-off is the same one every design without a persistent identifier makes: no unique visitors, no session duration, no journeys.
 
 ## When Fathom is the better choice
 
 - You want daily unique visitor counts without cookies and accept a daily-rotated hash of the IP as the mechanism.
 - Your primary audience is outside the EU and a US-stored dashboard is not a review question for you.
 - You want a simple, single-dashboard product with a fast trial and a low entry price.
+- Fathom states unlimited data retention, while Sealmetrics keeps 24 months.
 
 ## When Sealmetrics is the better choice
 
 - Your data residency requirement is "EU only, one region", not "EU-processed then stored elsewhere".
 - You do not want any visitor hash derived from the IP, even one that expires at midnight.
-- You need conversion and revenue attribution with item-level properties, an API on every plan, and a read-only [MCP server](/docs/integrations/mcp-server/) for AI assistants.
+- You need conversion and revenue attribution with item-level properties, an API on every plan, and a read-only [MCP server](/docs/integrations/mcp-server/) for AI assistants, with BigQuery export included on every plan. Fathom's assistant, Luna, answers questions from inside its dashboard ([source](https://usefathom.com/features)); we found no MCP server on its pages as of 2026-12-08.
 
 ## Frequently asked questions
 
 ### Where does Fathom store EU visitor data?
 
-Per Fathom's EU Isolation page, EU visitors' IP addresses are stripped on EU-located infrastructure and the anonymised data is then stored on Fathom's main US servers. Sealmetrics stores all customer analytics data in Dublin and transfers none of it outside the EU.
+Per Fathom's EU Isolation page, EU visitors' IP addresses are stripped on EU-located infrastructure and the anonymised data is then stored on Fathom's main US servers. Sealmetrics hosts and processes all customer analytics data in the EU and transfers none of it outside the EU.
 
 ### Does Fathom process IP addresses?
 
@@ -53,7 +56,7 @@ Yes. The IP is one input to Fathom's daily user signature hash, and raw IPs are 
 
 ### Do either of these tools need a cookie banner?
 
-Both vendors say no for their own product. Neither claim has been validated by a supervisory authority — no such scheme exists for analytics tools — and Sealmetrics documents its reasoning as [self-assessments](/docs/compliance/).
+Fathom says no for its own product. For Sealmetrics, whether consent is required depends on your authority and on what you measure; see [GDPR analytics](/gdpr-analytics/). No supervisory authority validates such claims for analytics tools, and Sealmetrics documents its reasoning as [self-assessments](/docs/compliance/).
 
 ### Which reports does Sealmetrics not have that Fathom does?
 
@@ -61,9 +64,9 @@ Unique visitors and time on site. Sealmetrics reports entrances, bounce rate, en
 
 :::note[In short]
 
-- Both are cookieless with no banner required per their own docs.
-- Fathom hashes IP and user agent daily and stores anonymised data in the US; Sealmetrics hashes nothing from the IP and stores only in Dublin.
-- Fathom reports daily unique visitors; Sealmetrics reports entrances and adds eCommerce depth and AI.
+- Both are cookieless; Fathom says no banner is required for its product.
+- Fathom hashes IP and user agent daily and stores anonymised data in the US; Sealmetrics hashes nothing from the IP and hosts and processes analytics data only in the EU.
+- Fathom reports daily unique visitors; Sealmetrics reports entrances and adds item-level eCommerce data, with API, MCP and BigQuery on every plan.
 
 :::
 
@@ -72,4 +75,4 @@ Unique visitors and time on site. Sealmetrics reports entrances, bounce rate, en
 - [Data Location & Retention](/docs/security-privacy/data-location/)
 - [What We Track vs What We Don't](/docs/security-privacy/what-we-track/)
 - [How Sealmetrics determines the country without IP addresses](/docs/security-privacy/country-detection/)
-- [What is Consentless Analytics?](/docs/security-privacy/consentless-analytics/)
+- [Cookieless analytics and consent](/docs/security-privacy/cookieless-analytics/)

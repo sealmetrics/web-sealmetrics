@@ -14,13 +14,13 @@ import { mcpSetupStepsEs } from "@/lib/content/mcp-setup";
 import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
-  title: "Analítica con IA — IA privada sobre datos completos UE",
+  title: "Analítica con IA — IA privada sobre datos medidos en la UE",
   description:
-    "Analítica con IA fiable: dato cookieless completo, MCP semántico e IA privada en la UE. Pregúntale a Claude o ChatGPT por tu revenue — sin cookies, sin PII.",
+    "Analítica con IA fiable: dato medido sin cookies, MCP semántico e IA privada en la UE. Pregúntale a Claude o ChatGPT por tu revenue, sin cookies.",
   openGraph: {
-    title: "Analítica con IA — IA privada sobre datos completos y en la UE",
+    title: "Analítica con IA — IA privada sobre datos medidos en la UE",
     description:
-      "Apunta un LLM a datos incompletos de GA4 y se inventa las respuestas. Sealmetrics es analítica con IA bien hecha: dato completo, un MCP semántico e IA privada en la UE.",
+      "Apunta un LLM a datos incompletos de GA4 y se inventa las respuestas. Sealmetrics es analítica con IA bien hecha: dato medido, un MCP semántico e IA privada en la UE.",
     type: "website",
     images: [ogImage("/es/ai-analytics/")],
     url: "https://sealmetrics.com/es/ai-analytics/",
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Analítica con IA — IA privada sobre datos completos y en la UE",
-    description: "Dato completo. Un MCP semántico. IA privada en la UE. Pregunta a tu analítica en lenguaje natural.",
+    title: "Analítica con IA — IA privada sobre datos medidos en la UE",
+    description: "Dato medido, no modelado. Un MCP semántico. IA privada en la UE. Pregunta a tu analítica en lenguaje natural.",
     images: [ogImage("/es/ai-analytics/")],
   },
   alternates: {
@@ -54,11 +54,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "¿Qué es la analítica con IA?",
-    a: "La analítica con IA es la capacidad de consultar tu dato web y de revenue en lenguaje natural y obtener una respuesta directa — sin SQL, sin construir dashboards, sin abrir un ticket a un analista. Un modelo de lenguaje como Claude o ChatGPT lee tu analítica a través de un conector y devuelve el número, el diagnóstico o la siguiente acción. La trampa es que la respuesta solo es tan fiable como el dato de debajo: apunta un LLM a una analítica incompleta y basada en cookies y producirá respuestas seguras, bien formateadas y falsas. Sealmetrics es analítica con IA construida sobre dato cookieless sin huecos de consentimiento, así que las respuestas no dependen de quién aceptó el banner.",
+    a: "La analítica con IA es la capacidad de consultar tu dato web y de revenue en lenguaje natural y obtener una respuesta directa — sin SQL, sin construir dashboards, sin abrir un ticket a un analista. Un modelo de lenguaje como Claude o ChatGPT lee tu analítica a través de un conector y devuelve el número, el diagnóstico o la siguiente acción. La trampa es que la respuesta solo es tan fiable como el dato de debajo: apunta un LLM a una analítica incompleta y basada en cookies y producirá respuestas seguras, bien formateadas y falsas. Sealmetrics es analítica con IA construida sobre dato agregado y sin cookies, con una capa semántica que el modelo no puede malinterpretar.",
   },
   {
-    q: "¿Existe una herramienta de analítica con IA conforme con el RGPD?",
-    a: "Sealmetrics es analítica con IA diseñada para el RGPD desde la arquitectura; es nuestra autoevaluación, no una certificación. La capa de medición es cookieless y no guarda ningún dato que identifique a nadie, y la capa de IA corre sobre infraestructura privada y alojada en la UE. Con LENS private AI, la inferencia corre sobre un modelo open-weight (gpt-oss-120b, Apache 2.0) alojado por Scaleway en París, mientras tu dato analítico permanece en Dublín — ambos en la UE. Los datos de analítica se alojan y procesan solo en la UE, nunca se comparten con ninguna empresa y nunca se usa para entrenar modelos de terceros. No hay banner de consentimiento ni dato personal en juego.",
+    q: "¿Existe analítica con IA diseñada pensando en el RGPD?",
+    a: "Sealmetrics es analítica con IA diseñada para cumplir el RGPD desde la arquitectura (autoevaluado, no certificado). La capa de medición no usa cookies ni guarda identificadores persistentes (el dato está seudonimizado, no es anónimo), y la capa de IA corre sobre infraestructura privada y alojada en la UE. Con LENS private AI, la inferencia corre sobre un modelo open-weight (gpt-oss-120b, Apache 2.0) alojado por Scaleway en París, mientras tu dato analítico permanece en la UE. Los datos de analítica se alojan y procesan solo en la UE, nunca se comparten con ninguna empresa y nunca se usa para entrenar modelos de terceros.",
   },
   {
     q: "¿Puedo conectar ChatGPT o Claude a mi analítica?",
@@ -70,21 +70,21 @@ const faqs = [
   },
   {
     q: "¿En qué se diferencia esto de poner ChatGPT encima de GA4?",
-    a: "Dos diferencias, ambas estructurales. Primero, el dato: GA4 se basa en cookies y depende del consentimiento, así que en la UE suele capturar una fracción del tráfico real — un LLM que razona sobre él es seguro y falso. Sealmetrics mide el tráfico sin cookies y sin depender del consentimiento. Segundo, la interfaz: un warehouse abierto obliga al modelo a adivinar cuál de cientos de campos significa «revenue», lo que produce números plausibles pero falsos. El MCP de Sealmetrics expone herramientas con nombre y una definición canónica cada una, así que el modelo no puede malinterpretar el esquema. El dato completo más una superficie acotada eliminan ambos modos de fallo.",
+    a: "Dos diferencias, ambas estructurales. Primero, el dato: GA4 se basa en cookies y depende del consentimiento, así que en la UE suele capturar una fracción del tráfico real — un LLM que razona sobre él es seguro y falso. Sealmetrics mide el tráfico sin cookies y en agregado. Segundo, la interfaz: un warehouse abierto obliga al modelo a adivinar cuál de cientos de campos significa «revenue», lo que produce números plausibles pero falsos. El MCP de Sealmetrics expone herramientas con nombre y una definición canónica cada una, así que el modelo no puede malinterpretar el esquema. El dato agregado más una superficie acotada atajan ambos modos de fallo.",
   },
   {
     q: "¿La analítica con IA necesita cookies o dato personal?",
-    a: "No tiene por qué. Sealmetrics mide eventos agregados sin cookies, sin localStorage, sin identificador persistente (solo uno efímero que rota cada día) y sin ningún dato que identifique a nadie, y atribuye el revenue a último clic a nivel de evento. Como nada identifica a nadie por construcción, la capa de IA no puede sacar a una persona, reconstruir un journey individual ni ejecutar modelos multi-touch — solo responde lo que el dato agregado y completo puede responder, que es justo lo que mantiene las respuestas honestas y conformes.",
+    a: "No tiene por qué. Sealmetrics mide eventos agregados sin cookies, sin localStorage, sin identificador persistente guardado (el hash del dispositivo se vuelve a cifrar cada día en nuestros servidores con una clave que después se destruye), y atribuye el revenue a último clic a nivel de evento. Como no hay identificador persistente por construcción, la capa de IA no puede reconstruir un journey individual ni ejecutar modelos multi-touch — solo responde lo que el dato agregado puede responder, que es justo lo que mantiene las respuestas honestas.",
   },
 ];
 
 const pillars = [
   {
     eyebrow: "Los cimientos",
-    title: "Dato completo",
-    body: "La IA vale lo que vale su input. Cookieless, first-party, sin huecos de consentimiento, nunca muestreado — así cada respuesta describe tu tráfico, no solo la fracción que aceptó un banner.",
-    metric: "0 huecos",
-    metricLabel: "de consentimiento, nunca modelado",
+    title: "Dato sin cookies",
+    body: "La IA vale lo que vale su input. Sin cookies, first-party, agregado, nunca muestreado — nada se guarda en el dispositivo, así que la respuesta no es una estimación modelada.",
+    metric: "0 cookies",
+    metricLabel: "nada guardado en el dispositivo",
   },
   {
     eyebrow: "La interfaz",
@@ -96,49 +96,49 @@ const pillars = [
   {
     eyebrow: "El algoritmo",
     title: "IA privada, en la UE",
-    body: "LENS private AI ejecuta la inferencia sobre un modelo open-weight (gpt-oss-120b) alojado por Scaleway en París, mientras tu dato permanece en Dublín. Procesado solo en la UE, nunca se comparte, nunca entrena modelos de terceros.",
+    body: "LENS private AI ejecuta la inferencia sobre un modelo open-weight (gpt-oss-120b) alojado por Scaleway en París, mientras tu dato permanece en la UE. Procesado solo en la UE, nunca se comparte, nunca entrena modelos de terceros.",
     metric: "Solo UE",
     metricLabel: "inferencia + almacenamiento",
   },
   {
     eyebrow: "Tu elección",
     title: "Elige el algoritmo",
-    body: "Usa la IA privada de Sealmetrics, o trae tu propia clave de Anthropic, OpenAI o Gemini, o conecta el MCP alojado desde tu propio cliente. El mismo dato completo debajo — solo eliges el modelo.",
+    body: "Usa la IA privada de Sealmetrics, o trae tu propia clave de Anthropic, OpenAI o Gemini, o conecta el MCP alojado desde tu propio cliente. El mismo dato medido debajo — solo eliges el modelo.",
     metric: "BYOK",
     metricLabel: "o IA privada, o MCP",
   },
   {
     eyebrow: "El guardarraíl",
-    title: "Nadie identificable, respuestas honestas",
+    title: "Sin identificadores directos, respuestas honestas",
     body: "Medición solo agregada: sin journeys por usuario, sin identificadores entre sesiones, sin modelos multi-touch. El modelo no puede fabricar a una persona porque nunca se almacenó ninguna.",
-    metric: "0 PII",
-    metricLabel: "por construcción",
+    metric: "0 ID directos",
+    metricLabel: "guardados, por construcción",
   },
   {
     eyebrow: "El recibo",
     title: "Respuestas que puedes rastrear",
     body: "Cada respuesta se resuelve a una herramienta con nombre sobre un periodo explícito en tu zona horaria, y la atribución es a último clic a nivel de evento — así siempre puedes ver qué métrica produjo el número.",
     metric: "Último clic",
-    metricLabel: "sin huecos de consentimiento",
+    metricLabel: "por sesión, a nivel de evento",
   },
 ];
 
 const comparisonRows: Array<{ feature: string; generic: string; native: string }> = [
-  { feature: "Base de dato", generic: "Basada en cookies, con consentimiento (parcial)", native: "Cookieless, sin pérdida por consentimiento" },
+  { feature: "Base de dato", generic: "Basada en cookies, con consentimiento (parcial)", native: "Sin cookies, agregado, nunca muestreado" },
   { feature: "Cómo lo lee la IA", generic: "SQL en bruto contra tablas no vistas", native: "MCP semántico — herramientas con nombre" },
   { feature: "Respuestas plausibles pero falsas", generic: "Alto — una columna de staging parece real", native: "Acotado por estructura" },
-  { feature: "Exposición de dato personal", generic: "Posible — las filas en bruto llevan PII", native: "Ninguna — 0 PII por construcción" },
+  { feature: "Exposición de dato personal", generic: "Posible — las filas en bruto llevan PII", native: "No se guardan identificadores directos; el identificador de sesión está seudonimizado y es efímero" },
   { feature: "Dónde corre la inferencia", generic: "Credenciales del warehouse a un modelo de EE. UU.", native: "IA privada en la UE, o tu clave" },
-  { feature: "Ubicación del dato", generic: "Mayormente EE. UU.", native: "UE — Dublín + París" },
-  { feature: "Atribución", generic: "Lo que el esquema codifique", native: "Último clic sin huecos de consentimiento" },
+  { feature: "Ubicación del dato", generic: "Mayormente EE. UU.", native: "UE, con inferencia de IA en París" },
+  { feature: "Atribución", generic: "Lo que el esquema codifique", native: "Último clic por sesión" },
   { feature: "Tiempo a la primera respuesta", generic: "Construir pipelines + dashboards", native: "Conecta el MCP, pregunta en palabras" },
 ];
 
 const useCases = [
   {
     role: "CMO",
-    headline: "Pregunta por qué se movió el ROAS y obtén respuesta",
-    body: "«¿Por qué flojearon las ventas esta semana?» devuelve un diagnóstico — tráfico vs conversión, qué canal, qué landing page — apoyado en dato completo, no en una estimación modelada.",
+    headline: "Pregunta por qué cambiaron los ingresos por canal y obtén respuesta",
+    body: "«¿Por qué flojearon las ventas esta semana?» devuelve un diagnóstico — tráfico vs conversión, qué canal, qué landing page — apoyado en dato medido, no en una estimación modelada.",
   },
   {
     role: "eCommerce Manager",
@@ -148,7 +148,7 @@ const useCases = [
   {
     role: "CTO / DPO",
     headline: "Una capa de IA que compliance aprueba",
-    body: "IA privada alojada en la UE, ningún dato que identifique a nadie, sin entrenamiento de modelos de terceros, un DPA incluido. La IA nunca ve a una persona porque nunca se almacenó ninguna.",
+    body: "IA privada alojada en la UE, nada que identifique directamente a una persona, sin entrenamiento de modelos de terceros, un DPA incluido. La IA nunca ve a una persona porque nunca se almacenó ninguna.",
   },
   {
     role: "Constructor de IA",
@@ -191,8 +191,8 @@ export default function AiAnalyticsEsPage() {
             </h1>
             <p className="mt-8 text-[19px] leading-[1.6] text-ink-soft max-w-[68ch]">
               Apunta un LLM a una analítica incompleta y basada en cookies y se inventará respuestas
-              seguras y falsas. Sealmetrics es analítica con IA construida al revés — dato cookieless
-              completo, un MCP semántico que el modelo no puede malinterpretar e IA privada alojada en la
+              seguras y falsas. Sealmetrics es analítica con IA construida al revés — dato medido
+              sin cookies, un MCP semántico que el modelo no puede malinterpretar e IA privada alojada en la
               UE. Pregúntale a Claude o ChatGPT por tu revenue y obtén un número que puedes defender.
             </p>
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
@@ -210,7 +210,7 @@ export default function AiAnalyticsEsPage() {
               </Link>
             </div>
             <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.12em] mt-8">
-              IA privada · Alojada en la UE · 0 PII
+              IA privada · Alojada en la UE · Sin identificadores directos
             </p>
           </div>
         </div>
@@ -221,14 +221,14 @@ export default function AiAnalyticsEsPage() {
         answer={
           <>
             La analítica con IA solo es tan fiable como el dato de debajo. Sealmetrics combina{" "}
-            <strong>dato cookieless sin huecos de consentimiento</strong> con un <strong>MCP semántico</strong> e{" "}
+            <strong>dato agregado y sin cookies</strong> con un <strong>MCP semántico</strong> e{" "}
             <strong>IA privada alojada en la UE</strong> (LENS AI), así un LLM responde tus preguntas de
-            revenue desde dato completo que no puede malinterpretar — sin ningún dato que identifique a nadie en juego.
+            revenue desde un dato que no puede malinterpretar.
           </>
         }
         bullets={[
           <>IA genérica sobre GA4: dato parcial, riesgo de PII, inferencia en EE. UU., respuestas plausibles pero falsas.</>,
-          <>Sealmetrics: dato completo, 0 PII, IA privada UE, atribución a último clic sin huecos de consentimiento.</>,
+          <>Sealmetrics: dato sin cookies, sin identificadores directos guardados, IA privada UE, atribución a último clic.</>,
           <>Conecta Claude, ChatGPT, Cursor o Claude Code vía MCP — o trae tu propia clave de modelo.</>,
         ]}
       />
@@ -339,7 +339,7 @@ export default function AiAnalyticsEsPage() {
                 analítica cookieless
               </Link>
               . La inferencia corre sobre un modelo open-weight (gpt-oss-120b) alojado por Scaleway en París; tu
-              dato analítico permanece en Dublín. Ambos en la UE — nunca compartido, nunca usado para
+              dato analítico permanece en la UE. Nunca compartido, nunca usado para
               entrenar modelos de terceros. ¿Prefieres tu propia stack? Usa tu clave de Anthropic, OpenAI o
               Gemini.
             </p>
@@ -349,7 +349,7 @@ export default function AiAnalyticsEsPage() {
                 "40+ herramientas de solo lectura: overview, canales, conversiones, funnels, landing pages, propiedades",
                 "IA privada sobre gpt-oss-120b / Scaleway (París) o trae tu propia clave de modelo — eliges el algoritmo",
                 "Enterprise puede tener una instancia de IA privada dedicada y no compartida (por comercial)",
-                "Los hits llegan al informe normalmente en menos de 2 minutos, y el SLA garantiza el día completo antes de las 6 AM",
+                "Sealmetrics da datos en tiempo real: los hits llegan al informe normalmente en menos de 2 minutos",
               ].map((line) => (
                 <li key={line} className="flex gap-3 text-[15px] leading-[1.55] text-ink-soft">
                   <span className="text-brand font-bold mt-0.5" aria-hidden>
@@ -421,14 +421,14 @@ export default function AiAnalyticsEsPage() {
             ))}
           </div>
           <p className="mt-10 text-[15px] leading-[1.6] text-ink-soft max-w-[720px]">
-            El caso de cumplimiento se apoya en la arquitectura, no en un certificado — diseñado para el RGPD (autoevaluación),
-            ePrivacy limpio, alojado en la UE en Dublín, DPA incluido. Para la postura completa, ve{" "}
+            El caso de privacidad se apoya en la arquitectura, no en un certificado — diseñado para cumplir el RGPD (autoevaluado, no certificado),
+            datos de visitantes alojados y procesados en la UE, DPA incluido. Para la postura completa, ve{" "}
             <Link href="/es/security" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
               seguridad y cumplimiento
             </Link>{" "}
-            y cómo se sostiene como{" "}
+            y qué implica el{" "}
             <Link href="/es/glossary/gdpr-analytics-compliance" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-              analítica conforme con el RGPD
+              cumplimiento del RGPD en analítica
             </Link>
             .
           </p>
@@ -447,12 +447,12 @@ export default function AiAnalyticsEsPage() {
             </h2>
             <p className="mt-6 text-[16.5px] leading-[1.65] text-ink-soft">
               Cuatro pasos, unos dos minutos. Lo que distingue esto de cualquier otro MCP de analítica
-              es lo que hay detrás: el dato de visitante vive solo en la UE, alojado en Dublín; el
+              es lo que hay detrás: el dato de visitante vive solo en la UE; el
               modelo corre en Scaleway en París o con tu propia clave; y la medición es agregada y
-              no guarda datos que identifiquen a nadie, así que no hay identificador personal que entregar a un modelo. La atribución
-              es a último clic sobre el dato completo — mira{" "}
+              no guarda identificadores directos; el identificador de sesión está seudonimizado y es efímero, así que no hay identificador personal persistente que entregar a un modelo. La atribución
+              es a último clic sobre dato medido, no modelado — mira{" "}
               <Link href="/es/complete-data" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-                dato completo
+                medido, no modelado
               </Link>{" "}
               para entender por qué eso pesa más que el modelo que elijas.
             </p>
@@ -494,7 +494,7 @@ export default function AiAnalyticsEsPage() {
         locale="es"
         titleEn={
           <>
-            Give your AI complete data.{" "}
+            Give your AI measured data.{" "}
             <em className="not-italic font-medium text-acid">
               Then trust what it tells you.
             </em>
@@ -502,14 +502,14 @@ export default function AiAnalyticsEsPage() {
         }
         titleEs={
           <>
-            Dale a tu IA datos completos.{" "}
+            Dale a tu IA datos medidos.{" "}
             <em className="not-italic font-medium text-acid">
               Y fíate de lo que te diga.
             </em>
           </>
         }
-        ledeEn="Book a demo and ask LENS AI a question about your own traffic. Complete cookieless data, private AI in the EU, nothing that identifies anyone. Thirty minutes, on your numbers."
-        ledeEs="Reserva una demo y hazle a LENS AI una pregunta sobre tu propio tráfico. Dato cookieless completo, IA privada en la UE, ningún dato que identifique a nadie. Treinta minutos, sobre tus números."
+        ledeEn="Book a demo and ask LENS AI a question about your own traffic. Cookieless data, private AI in the EU. Thirty minutes, on your numbers."
+        ledeEs="Reserva una demo y hazle a LENS AI una pregunta sobre tu propio tráfico. Dato sin cookies, IA privada en la UE. Treinta minutos, sobre tus números."
         primaryTextEn="Book a Demo →"
         primaryTextEs="Reserva una demo →"
       />

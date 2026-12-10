@@ -265,7 +265,7 @@ export function FreeAuditForm() {
             className="w-full px-4 py-3 text-[0.95rem] border border-warm-200 rounded-box bg-white text-text-primary focus:border-text-body focus:outline-none focus-visible:outline-2 focus-visible:outline-quote focus-visible:outline-offset-2 transition-colors disabled:opacity-60"
           />
           <p className="text-[0.7rem] text-text-tertiary mt-1.5 leading-relaxed">
-            We send the report here. No newsletter spam — opt-out anytime.
+            We use this email only to send you the report.
           </p>
         </div>
 

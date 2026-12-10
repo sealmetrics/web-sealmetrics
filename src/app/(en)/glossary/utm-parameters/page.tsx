@@ -13,10 +13,10 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "What Are UTM Parameters? — Sealmetrics Glossary",
   description:
-    "UTM parameters are query-string tags that attribute visits to campaigns. The five tags, naming discipline, and why they work without cookies or consent.",
+    "UTM parameters are query-string tags that attribute visits to campaigns. The five tags, naming discipline, and why they work without cookies.",
   openGraph: {
     title: "What Are UTM Parameters?",
-    description: "The five query-string tags behind campaign attribution — and why they work without cookies or consent.",
+    description: "The five query-string tags behind campaign attribution — and why they work without cookies.",
     type: "article",
     url: "https://sealmetrics.com/glossary/utm-parameters/",
     siteName: "Sealmetrics",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "What Are UTM Parameters?",
-    description: "The five query-string tags behind campaign attribution — and why they work without cookies or consent.",
+    description: "The five query-string tags behind campaign attribution — and why they work without cookies.",
     images: [ogImage("/glossary/utm-parameters/")],
   },
   alternates: {
@@ -75,7 +75,7 @@ export default function UtmParametersPage() {
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Why UTMs survive the cookieless era</h2>
           <p>
-            Most attribution mechanisms depend on state stored in the browser — cookies, local storage, device identifiers — and all of that is consent-gated in the EU and actively restricted by Safari and Firefox. UTM parameters carry the attribution in the URL of the visit itself, so nothing needs to be stored or read back later. That is why they are the backbone of <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>: Sealmetrics reads the UTM set on each pageview and attributes conversions last-click at channel level, without depending on consent or a consent banner — while a cookie-based tool applies the same tags to only the minority of traffic it is allowed to observe.
+            Most attribution mechanisms depend on state stored in the browser — cookies, local storage, device identifiers — and all of that is consent-gated in the EU and actively restricted by Safari and Firefox. UTM parameters carry the attribution in the URL of the visit itself, so nothing needs to be stored or read back later. That is why they are the backbone of <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>: Sealmetrics reads the UTM set on each pageview and attributes conversions last-click at channel level, with no cookie and nothing stored on the device.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">What UTM parameters do not tell you</h2>
@@ -84,7 +84,7 @@ export default function UtmParametersPage() {
           </p>
         </div>
 
-        <CommercialModule hook="Your UTMs are only read on the visits your analytics is allowed to see. Sealmetrics doesn't lose them to consent rejection — no cookies, nothing on the device." />
+        <CommercialModule hook="Your UTMs are only read on the visits your analytics sees. Sealmetrics reads them cookieless — no cookies, nothing on the device." />
 
         <RelatedGlossaryTerms slug="utm-parameters" />
 

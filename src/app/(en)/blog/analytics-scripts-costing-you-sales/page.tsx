@@ -91,8 +91,8 @@ export default function AnalyticsScriptsPage() {
             , and traffic erased by tracker blocking. Each one is damaging on
             its own. Together, the compound effect is devastating. The
             architectural alternative — measurement on{" "}
-            <Link href="/complete-data" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">complete data</Link>
-            , not on the surviving fraction — sits on the pillar.
+            <Link href="/complete-data" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">measured, unmodelled data</Link>
+            , not only on the consented fraction — sits on the pillar.
           </p>
 
           <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
@@ -230,14 +230,14 @@ export default function AnalyticsScriptsPage() {
                   <td className="py-2.5 text-right font-mono text-[#267A5E]">2.2 KB</td>
                 </tr>
                 <tr className="border-b border-warm-100">
-                  <td className="py-2.5 pr-4 text-text-body">Consent required</td>
+                  <td className="py-2.5 pr-4 text-text-body">Cookies on the device</td>
                   <td className="py-2.5 text-right pr-6 font-mono text-text-body">Yes</td>
                   <td className="py-2.5 text-right font-mono text-[#267A5E]">No</td>
                 </tr>
                 <tr className="border-b border-warm-100">
-                  <td className="py-2.5 pr-4 text-text-body">Tracked visitors</td>
-                  <td className="py-2.5 text-right pr-6 font-mono text-negative-light">30-75%</td>
-                  <td className="py-2.5 text-right font-mono text-[#267A5E]">No consent loss</td>
+                  <td className="py-2.5 pr-4 text-text-body">Persistent identifier</td>
+                  <td className="py-2.5 text-right pr-6 font-mono text-negative-light">Yes · 2 years</td>
+                  <td className="py-2.5 text-right font-mono text-[#267A5E]">No stored persistent identifier (re-keyed daily)</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Ad blocker resistant</td>
@@ -281,7 +281,7 @@ export default function AnalyticsScriptsPage() {
               href="/blog/consent-banner-impact-on-analytics"
               className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
-              How Consent Banners Destroy Your Analytics Data
+              How Consent Banners Reduce What Your Analytics Measures
             </Link>
           </div>
         </div>

@@ -36,7 +36,7 @@ export const singleSourceOfTruthEn: ProblemLandingContent = {
     "The ad platform claims one figure, GA4 shows another, the order system records a third and finance books a fourth. Sealmetrics gives marketing, agencies, analytics and the CFO one measured total — checked against the orders that actually happened — so the meeting can move on to the decision.",
   heroPrimary: { label: "See the reconciliation method", href: "#method" },
   heroSecondary: { label: "Read the Palladium case", href: "/case-studies/palladium-hotel-group/" },
-  heroMicro: "Checked against real orders · last click per session · no cookies · EU-hosted in Dublin",
+  heroMicro: "Checked against real orders · last click per session · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -109,7 +109,7 @@ export const singleSourceOfTruthEn: ProblemLandingContent = {
     body: "When no figure is trusted, the loudest report sets the plan. The cost shows up in three places.",
     items: [
       ["01", "Meetings spent on the data", "Brand, departments and agencies arrive with different numbers and different incentives. The review ends as a debate about which figure is right, and the decision waits. That was Palladium Hotel Group's starting point."],
-      ["02", "Budget moved on the wrong base", "Consent loss is not even across channels. At Incapto, GA4 showed paid campaigns as 50% of traffic; measured without consent loss they were 62%. Twelve points of difference in the line that decides media allocation."],
+      ["02", "Budget moved on the wrong base", "Consent loss is not even across channels. At Incapto, GA4 showed paid campaigns as 50% of traffic; in Sealmetrics they were 62%. Twelve points of difference in the line that decides media allocation."],
       ["03", "Agencies optimising for their own report", "Each platform credits itself, so every partner can defend its results. Without a neutral layer there is no fair way to compare partners, placements and audiences on the same terms."],
     ],
   },
@@ -124,7 +124,7 @@ export const singleSourceOfTruthEn: ProblemLandingContent = {
         tool to a number none of them produces — the orders the business actually
         took — and only then compare. Why decisions skew on incomplete data is the
         argument behind{" "}
-        <Link className={link} href="/complete-data/">complete data</Link>.
+        <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
       </>
     ),
     howToName: "How to reconcile marketing data with the order total",
@@ -144,10 +144,10 @@ export const singleSourceOfTruthEn: ProblemLandingContent = {
     title: <>The same total,<br /><em>read four ways.</em></>,
     body: "Every team keeps the tools it needs. What changes is the figure the decision is made on.",
     items: [
-      { role: "CMO / Marketing", need: "Defend the budget with a number finance does not dispute.", how: "Channel revenue without consent loss, reconciled against orders before it reaches the board deck.", link: { label: "Analytics for CMOs", href: "/for/cmo/" } },
+      { role: "CMO / Marketing", need: "Defend the budget with a number finance does not dispute.", how: "Channel revenue measured without cookies, reconciled against orders before it reaches the board deck.", link: { label: "Analytics for CMOs", href: "/for/cmo/" } },
       { role: "Agency", need: "Show results on a figure the client does not have to take on trust.", how: "Agency staff can be members of each client's organization and switch between them. The platform still optimises bids; the result is judged on the neutral layer.", link: { label: "Analytics for agencies", href: "/for/agencies/" } },
       { role: "Analytics / BI", need: "Work from full-resolution data, not a sampled export.", how: "A BigQuery connector, the REST API and an MCP server read the same dataset the dashboard shows.", link: { label: "Integrations", href: "/integrations/" } },
-      { role: "CFO / Finance", need: "Tie marketing revenue to the ledger.", how: "Aggregate reconciliation against the order total, EU-only processing in Dublin and a signed DPA. It does not replace revenue recognition.", link: { label: "Revenue attribution", href: "/use-cases/revenue-attribution/" } },
+      { role: "CFO / Finance", need: "Tie marketing revenue to the ledger.", how: "Aggregate reconciliation against the order total, EU-only processing in the EU and a signed DPA. It does not replace revenue recognition.", link: { label: "Revenue attribution", href: "/use-cases/revenue-attribution/" } },
     ],
   },
 
@@ -222,7 +222,7 @@ export const singleSourceOfTruthEs: ProblemLandingContent = {
     "La plataforma de anuncios dice una cifra, GA4 otra, el sistema de pedidos registra una tercera y finanzas contabiliza una cuarta. Sealmetrics da a marketing, agencias, analítica y dirección financiera un único total medido —contrastado con los pedidos que ocurrieron de verdad— para que la reunión pueda pasar a la decisión.",
   heroPrimary: { label: "Ver el método de conciliación", href: "#method" },
   heroSecondary: { label: "Leer el caso Palladium", href: "/es/case-studies/palladium-hotel-group/" },
-  heroMicro: "Contrastado con pedidos reales · último clic por sesión · sin cookies · alojado en Dublín",
+  heroMicro: "Contrastado con pedidos reales · último clic por sesión · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -296,7 +296,7 @@ export const singleSourceOfTruthEs: ProblemLandingContent = {
     body: "Cuando ninguna cifra inspira confianza, el informe que más se oye marca el plan. El coste aparece en tres sitios.",
     items: [
       ["01", "Reuniones dedicadas al dato", "Marca, departamentos y agencias llegan con cifras distintas e incentivos distintos. La revisión acaba discutiendo qué número es el bueno y la decisión espera. Ese era el punto de partida de Palladium Hotel Group."],
-      ["02", "Presupuesto movido sobre una base equivocada", "La pérdida por consentimiento no es igual en todos los canales. En Incapto, GA4 mostraba las campañas de pago como el 50% del tráfico; medidas sobre todas las visitas eran el 62%. Doce puntos de diferencia en la línea que decide el reparto de medios."],
+      ["02", "Presupuesto movido sobre una base equivocada", "La pérdida por consentimiento no es igual en todos los canales. En Incapto, GA4 mostraba las campañas de pago como el 50% del tráfico; en Sealmetrics eran el 62%. Doce puntos de diferencia en la línea que decide el reparto de medios."],
       ["03", "Agencias optimizando para su propio informe", "Cada plataforma se atribuye resultados, así que cada partner puede defender los suyos. Sin una capa neutral no hay forma justa de comparar partners, soportes y audiencias con el mismo criterio."],
     ],
   },
@@ -310,8 +310,8 @@ export const singleSourceOfTruthEs: ProblemLandingContent = {
         Nada de esto depende de fiarse más de un proveedor que de otro. Anclas
         todas las herramientas a una cifra que ninguna produce —los pedidos que el
         negocio cobró de verdad— y solo entonces comparas. Por qué las decisiones se
-        tuercen con dato incompleto es el argumento de{" "}
-        <Link className={link} href="/es/complete-data/">datos completos</Link>.
+        tuercen con dato incompleto es el argumento del{" "}
+        <Link className={link} href="/es/complete-data/">pilar de dato medido</Link>.
       </>
     ),
     howToName: "Cómo conciliar el dato de marketing con el total de pedidos",
@@ -331,10 +331,10 @@ export const singleSourceOfTruthEs: ProblemLandingContent = {
     title: <>El mismo total,<br /><em>leído de cuatro formas.</em></>,
     body: "Cada equipo conserva las herramientas que necesita. Lo que cambia es la cifra sobre la que se decide.",
     items: [
-      { role: "CMO / Marketing", need: "Defender el presupuesto con una cifra que finanzas no discute.", how: "Ingresos por canal sobre cada sesión, conciliados con los pedidos antes de llegar al comité.", link: { label: "Analítica para CMOs", href: "/es/for/cmo/" } },
+      { role: "CMO / Marketing", need: "Defender el presupuesto con una cifra que finanzas no discute.", how: "Ingresos por canal medidos sin cookies, conciliados con los pedidos antes de llegar al comité.", link: { label: "Analítica para CMOs", href: "/es/for/cmo/" } },
       { role: "Agencia", need: "Enseñar resultados sobre una cifra que el cliente no tiene que creerse a ciegas.", how: "El equipo de la agencia puede ser miembro de la organización de cada cliente y cambiar entre ellas. La plataforma sigue optimizando pujas; el resultado se juzga en la capa neutral.", link: { label: "Analítica para agencias", href: "/es/for/agencies/" } },
       { role: "Analítica / BI", need: "Trabajar con dato a resolución completa, no con un export muestreado.", how: "El conector de BigQuery, la API REST y un servidor MCP leen el mismo dataset que muestra el dashboard.", link: { label: "Integraciones", href: "/es/integrations/" } },
-      { role: "CFO / Finanzas", need: "Atar los ingresos de marketing a la contabilidad.", how: "Conciliación agregada contra el total de pedidos, procesamiento solo en la UE (Dublín) y DPA firmado. No sustituye al reconocimiento de ingresos.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
+      { role: "CFO / Finanzas", need: "Atar los ingresos de marketing a la contabilidad.", how: "Conciliación agregada contra el total de pedidos, procesamiento solo en la UE y DPA firmado. No sustituye al reconocimiento de ingresos.", link: { label: "Atribución de ingresos", href: "/es/use-cases/revenue-attribution/" } },
     ],
   },
 

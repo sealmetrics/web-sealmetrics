@@ -14,9 +14,9 @@ import type { ProblemLandingContent } from "./types";
  * persisted IP, purposes A and B, clause 4.6 DPIA assistance, clause 4.7
  * audits, Annex 3 sub-processors), from sealmetrics.com/docs
  * (security-privacy/what-we-track and data-location: retention TTLs and
- * Dublin; compliance/cnil-self-assessment: recommended privacy notice text and
+ * EU; compliance/cnil-self-assessment: recommended privacy notice text and
  * opt-out through browser controls or the site's implementation) and from
- * /security (no ISO 27001 or SOC 2 claimed, TPSR package available).
+ * /security (no ISO 27001 or SOC 2 claimed, Security Overview published; no TPSR document exists yet).
  * The tone follows #186: exemption from consent depends on configuration and on
  * each national authority.
  *
@@ -47,7 +47,7 @@ export const dpoEn: ProblemLandingContent = {
   eyebrow: "Role · DPO and legal",
   h1: <>One data inventory.<br />Fixed retention.<br /><em>Nothing on the device.</em></>,
   heroBody:
-    "A DPO reviewing an analytics vendor needs to know what is collected, where it is processed, for how long and by whom, and most vendors answer with a policy page. Sealmetrics gives the review a closed scope: an Article 28 DPA whose annexes list the data processed, the retention periods and the sub-processors, no storage on the visitor's device, no stored IP addresses, and visitor data processed in Dublin.",
+    "A DPO reviewing an analytics vendor needs to know what is collected, where it is processed, for how long and by whom, and most vendors answer with a policy page. Sealmetrics gives the review a closed scope: an Article 28 DPA whose annexes list the data processed, the retention periods and the sub-processors, no storage on the visitor's device, no stored IP addresses, and visitor data processed in the EU.",
   heroPrimary: { label: "See the review steps", href: "#method" },
   heroSecondary: { label: "Read the DPA", href: "/dpa/" },
   heroMicro: "Article 28 DPA · retention by database TTL · no ISO 27001 or SOC 2 claimed · not legal advice",
@@ -80,7 +80,7 @@ export const dpoEn: ProblemLandingContent = {
       fixed scope. It writes no cookie or other storage on the visitor&apos;s
       device and keeps no IP address; the country comes from the browser time
       zone, and a session identifier is pseudonymised server-side with a daily
-      salt destroyed on rotation. Visitor data is processed in Dublin under an
+      salt destroyed on rotation. Visitor data is processed in the EU under an
       Article 28 DPA that lists the data processed, the retention periods and the
       sub-processors, the only non-EU one sending account emails with no visitor
       data. Event-level rows are deleted after one day and aggregates after 24
@@ -100,8 +100,8 @@ export const dpoEn: ProblemLandingContent = {
       ["Device access", "Is anything stored on or read from the device?", "No cookies, localStorage or other device storage", "What we track"],
       ["Purposes", "Is marketing attribution separate from audience measurement?", "Listed as separate purposes; attribution is optional and configured by you", "DPA"],
       ["Retention", "Fixed or configurable, and who enforces it?", "Fixed TTLs: event rows 1 day, hourly aggregates 90 days, daily aggregates and conversions 24 months", "Data location and retention"],
-      ["Location and transfers", "Where is visitor data processed, and who processes it?", "Dublin, Ireland; the only non-EU sub-processor sends account emails and receives no visitor data", "DPA Annex 3"],
-      ["Assurance", "Which certifications, audits and assistance?", "No ISO 27001 or SOC 2; audit rights and DPIA assistance in the DPA; TPSR package", "DPA clauses 4.6 and 4.7 · security"],
+      ["Location and transfers", "Where is visitor data processed, and who processes it?", "EU; the only non-EU sub-processor sends account emails and receives no visitor data", "DPA Annex 3"],
+      ["Assurance", "Which certifications, audits and assistance?", "No ISO 27001 or SOC 2; audit rights and DPIA assistance in the DPA; Security Overview published", "DPA clauses 4.6 and 4.7 · security"],
     ],
     note: (
       <>
@@ -134,7 +134,7 @@ export const dpoEn: ProblemLandingContent = {
           A banner-dependent tool records only visitors who accept. On a Shopify
           store measured side by side for 48 days, GA4 did not record 29% of visits.
           The trade-off between compliance and data is argued in{" "}
-          <Link className={link} href="/complete-data/">complete data</Link>.
+          <Link className={link} href="/complete-data/">what GA4 does not record</Link>.
         </>
       )],
     ],
@@ -171,7 +171,7 @@ export const dpoEn: ProblemLandingContent = {
     items: [
       { role: "DPO", need: "A record of processing entry that does not change every quarter.", how: "The DPA annexes: data processed, retention, sub-processors and the purposes listed separately.", link: { label: "Read the DPA", href: "/dpa/" } },
       { role: "Legal counsel", need: "The authority's criteria, not a vendor's conclusion.", how: "Analyses against the CNIL, DSK and AEPD criteria, stated as guidance and not as legal advice.", link: { label: "GDPR analytics by country", href: "/gdpr-analytics/" } },
-      { role: "CISO and security", need: "Controls and their boundaries, without claimed certifications.", how: "Encryption, isolation, retention by TTL and the Dublin operating boundary; no ISO 27001 or SOC 2.", link: { label: "Security overview", href: "/security/" } },
+      { role: "CISO and security", need: "Controls and their boundaries, without claimed certifications.", how: "Encryption, isolation, retention by TTL and the EU operating boundary; no ISO 27001 or SOC 2.", link: { label: "Security overview", href: "/security/" } },
       { role: "Marketing", need: "To know what can be sent without reopening the review.", how: "An audit of custom properties and campaign parameters for personal data, runnable from an AI assistant.", link: { label: "MCP prompt library", href: "/ai-analytics/prompts/" } },
     ],
   },
@@ -216,8 +216,8 @@ export const dpoEn: ProblemLandingContent = {
     { question: "Do we need a DPIA for Sealmetrics?", answer: "That is your assessment to make, based on your processing as a whole. Under clause 4.6 of the DPA, Sealmetrics assists with impact assessments and prior consultations and keeps the technical documentation of the processing available: architecture, data inventory, retention and the AEPD assessment." },
     { question: "What should our privacy notice say about Sealmetrics?", answer: "That the site uses Sealmetrics for audience measurement, which data it processes and for which purposes, and how visitors can object. The documentation includes recommended text in its CNIL self-assessment that you can adapt to your notice and your national rules." },
     { question: "Can visitors opt out?", answer: "Sealmetrics builds no individual profile, so there is no personal history to opt out of. Visitors can block analytics through their browser's privacy settings or an ad blocker, and a site can add its own opt-out mechanism, as the CNIL self-assessment in the documentation describes." },
-    { question: "Where is visitor data processed, and who are the sub-processors?", answer: "Visitor data is stored and processed in Dublin, Ireland. Annex 3 of the DPA lists the sub-processors: the only one outside the EU sends service emails to account users and receives no visitor data, and the managed AI inference for Private AI runs in Paris." },
-    { question: "Which certifications does Sealmetrics hold?", answer: "None. Sealmetrics does not hold ISO 27001 or SOC 2 certification and does not claim either. The security measures are listed in the DPA, customers have audit rights under clause 4.7, and a TPSR package is available for procurement reviews." },
+    { question: "Where is visitor data processed, and who are the sub-processors?", answer: "Visitor data is hosted and processed in the EU. Annex 3 of the DPA lists the sub-processors: the only one outside the EU sends service emails to account users and receives no visitor data, and the managed AI inference for Private AI runs in Paris." },
+    { question: "Which certifications does Sealmetrics hold?", answer: "None. Sealmetrics does not hold ISO 27001 or SOC 2 certification and does not claim either. The security measures are listed in the DPA, customers have audit rights under clause 4.7. DPA and Security Overview published; further documentation on request." },
   ],
 
   final: {
@@ -239,7 +239,7 @@ export const dpoEs: ProblemLandingContent = {
   eyebrow: "Rol · DPO y legal",
   h1: <>Un inventario de datos.<br />Conservación fija.<br /><em>Nada en el dispositivo.</em></>,
   heroBody:
-    "Un DPO que revisa un proveedor de analítica necesita saber qué se recoge, dónde se trata, durante cuánto tiempo y quién lo trata, y la mayoría responde con una página de política. Sealmetrics da a la revisión un alcance cerrado: un contrato de encargo del artículo 28 cuyos anexos enumeran los datos tratados, los plazos de conservación y los subencargados, nada guardado en el dispositivo del visitante, ninguna dirección IP almacenada y el dato de visitante tratado en Dublín.",
+    "Un DPO que revisa un proveedor de analítica necesita saber qué se recoge, dónde se trata, durante cuánto tiempo y quién lo trata, y la mayoría responde con una página de política. Sealmetrics da a la revisión un alcance cerrado: un contrato de encargo del artículo 28 cuyos anexos enumeran los datos tratados, los plazos de conservación y los subencargados, nada guardado en el dispositivo del visitante, ninguna dirección IP almacenada y el dato de visitante tratado en la UE.",
   heroPrimary: { label: "Ver los pasos de revisión", href: "#method" },
   heroSecondary: { label: "Leer el DPA", href: "/es/dpa/" },
   heroMicro: "DPA del artículo 28 · conservación por TTL de base de datos · sin ISO 27001 ni SOC 2 declarados · no es asesoramiento jurídico",
@@ -272,7 +272,7 @@ export const dpoEs: ProblemLandingContent = {
       almacenamiento en el dispositivo del visitante y no guarda la dirección IP;
       el país se obtiene de la zona horaria del navegador y un identificador de
       sesión se seudonimiza en el servidor con una sal diaria que se destruye al
-      rotar. El dato de visitante se trata en Dublín bajo un contrato de encargo
+      rotar. El dato de visitante se trata en la UE bajo un contrato de encargo
       del artículo 28 que enumera los datos tratados, los plazos de conservación y
       los subencargados, y el único fuera de la UE envía emails de cuenta sin
       dato de visitante. Las filas de evento se borran al día y los agregados a
@@ -292,8 +292,8 @@ export const dpoEs: ProblemLandingContent = {
       ["Acceso al dispositivo", "¿Se guarda o se lee algo en el dispositivo?", "Sin cookies, localStorage ni otro almacenamiento en el dispositivo", "Qué registramos"],
       ["Finalidades", "¿La atribución de marketing está separada de la medición de audiencia?", "Aparecen como finalidades distintas; la atribución es opcional y la configuras tú", "DPA"],
       ["Conservación", "¿Fija o configurable, y quién la aplica?", "TTL fijos: filas de evento 1 día, agregados por horas 90 días, agregados diarios y conversiones 24 meses", "Ubicación y conservación de datos"],
-      ["Ubicación y transferencias", "¿Dónde se trata el dato de visitante y quién lo trata?", "Dublín, Irlanda; el único subencargado fuera de la UE envía emails de cuenta y no recibe dato de visitante", "Anexo 3 del DPA"],
-      ["Garantías", "¿Qué certificaciones, auditorías y asistencia?", "Sin ISO 27001 ni SOC 2; derecho de auditoría y asistencia en EIPD en el DPA; paquete TPSR", "Cláusulas 4.6 y 4.7 del DPA · seguridad"],
+      ["Ubicación y transferencias", "¿Dónde se trata el dato de visitante y quién lo trata?", "UE; el único subencargado fuera de la UE envía emails de cuenta y no recibe dato de visitante", "Anexo 3 del DPA"],
+      ["Garantías", "¿Qué certificaciones, auditorías y asistencia?", "Sin ISO 27001 ni SOC 2; derecho de auditoría y asistencia en EIPD en el DPA; Security Overview publicado", "Cláusulas 4.6 y 4.7 del DPA · seguridad"],
     ],
     note: (
       <>
@@ -327,7 +327,7 @@ export const dpoEs: ProblemLandingContent = {
           Una herramienta que depende del banner solo registra a quien acepta. En
           una tienda Shopify medida en paralelo durante 48 días, GA4 no registró el
           29% de las visitas. El equilibrio entre cumplimiento y dato se explica en{" "}
-          <Link className={link} href="/es/complete-data/">datos completos</Link>.
+          <Link className={link} href="/es/complete-data/">lo que GA4 no registra</Link>.
         </>
       )],
     ],
@@ -364,7 +364,7 @@ export const dpoEs: ProblemLandingContent = {
     items: [
       { role: "DPO", need: "Una entrada del registro de actividades que no cambie cada trimestre.", how: "Los anexos del DPA: datos tratados, conservación, subencargados y finalidades por separado.", link: { label: "Leer el DPA", href: "/es/dpa/" } },
       { role: "Asesoría jurídica", need: "Los criterios de la autoridad, no la conclusión de un proveedor.", how: "Análisis frente a los criterios de la CNIL, la DSK y la AEPD, planteados como orientación y no como asesoramiento jurídico.", link: { label: "Analítica y RGPD por país", href: "/es/gdpr-analytics/" } },
-      { role: "CISO y seguridad", need: "Controles y sus límites, sin certificaciones declaradas.", how: "Cifrado, aislamiento, conservación por TTL y el perímetro operativo en Dublín; sin ISO 27001 ni SOC 2.", link: { label: "Seguridad", href: "/es/security/" } },
+      { role: "CISO y seguridad", need: "Controles y sus límites, sin certificaciones declaradas.", how: "Cifrado, aislamiento, conservación por TTL y el perímetro operativo en la UE; sin ISO 27001 ni SOC 2.", link: { label: "Seguridad", href: "/es/security/" } },
       { role: "Marketing", need: "Saber qué se puede enviar sin reabrir la revisión.", how: "Una auditoría de propiedades personalizadas y parámetros de campaña en busca de datos personales, que se lanza desde un asistente de IA.", link: { label: "Biblioteca de prompts MCP", href: "/es/ai-analytics/prompts/" } },
     ],
   },
@@ -409,8 +409,8 @@ export const dpoEs: ProblemLandingContent = {
     { question: "¿Necesitamos una EIPD para Sealmetrics?", answer: "Es una evaluación que te corresponde hacer a ti, según tu tratamiento en conjunto. Según la cláusula 4.6 del DPA, Sealmetrics asiste en las evaluaciones de impacto y las consultas previas y mantiene a tu disposición la documentación técnica del tratamiento: arquitectura, inventario de datos, conservación y la evaluación de la AEPD." },
     { question: "¿Qué debe decir nuestra política de privacidad sobre Sealmetrics?", answer: "Que el sitio usa Sealmetrics para medir la audiencia, qué datos trata y con qué finalidades, y cómo pueden oponerse los visitantes. La documentación incluye un texto recomendado en su autoevaluación frente a la CNIL que puedes adaptar a tu política y a tu normativa nacional." },
     { question: "¿Pueden los visitantes oponerse a la medición?", answer: "Sealmetrics no construye perfiles individuales, así que no hay un historial personal del que darse de baja. Los visitantes pueden bloquear la analítica con los ajustes de privacidad del navegador o un bloqueador, y el sitio puede añadir su propio mecanismo de oposición, como describe la autoevaluación frente a la CNIL de la documentación." },
-    { question: "¿Dónde se trata el dato de visitante y quiénes son los subencargados?", answer: "El dato de visitante se guarda y se trata en Dublín, Irlanda. El Anexo 3 del DPA enumera los subencargados: el único fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante, y la inferencia de IA gestionada de Private AI funciona en París." },
-    { question: "¿Qué certificaciones tiene Sealmetrics?", answer: "Ninguna. Sealmetrics no tiene certificación ISO 27001 ni SOC 2 y no declara ninguna. Las medidas de seguridad están en el DPA, los clientes tienen derecho de auditoría según la cláusula 4.7 y hay un paquete TPSR disponible para las revisiones de compras." },
+    { question: "¿Dónde se trata el dato de visitante y quiénes son los subencargados?", answer: "El dato de visitante se aloja y se trata en la UE. El Anexo 3 del DPA enumera los subencargados: el único fuera de la UE envía emails de servicio a los usuarios de la cuenta y no recibe dato de visitante, y la inferencia de IA gestionada de Private AI funciona en París." },
+    { question: "¿Qué certificaciones tiene Sealmetrics?", answer: "Ninguna. Sealmetrics no tiene certificación ISO 27001 ni SOC 2 y no declara ninguna. Las medidas de seguridad están en el DPA, los clientes tienen derecho de auditoría según la cláusula 4.7. DPA y Security Overview publicados; más documentación a petición." },
   ],
 
   final: {

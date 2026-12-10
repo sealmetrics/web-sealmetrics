@@ -33,9 +33,15 @@ export const metadata: Metadata = {
 };
 
 const ES_TRANSLATIONS: Record<string, { title: string; description: string; category: string; readTime: string }> = {
+  "from-cookieless-to-verified-analytics": {
+    title: "De cookieless a analítica verificada para agentes de IA",
+    description: "Los equipos consultan su analítica con agentes de IA y necesitan cifras que puedan comprobar con sus ventas. Por qué Sealmetrics cambia de enfoque y qué sigue igual.",
+    category: "Producto",
+    readTime: "7 min",
+  },
   "best-web-analytics-tool": {
     title: "La mejor herramienta de analítica web: los 12 requisitos que de verdad deciden",
-    description: "No es una lista de proveedores. Los 12 requisitos que debe cumplir una plataforma — píxel, tiempo real, dato sin huecos de consentimiento, API, MCP — y cómo verificarlos.",
+    description: "No es una lista de proveedores. Los 12 requisitos que debe cumplir una plataforma — píxel, tiempo real, recogida sin cookies, API, MCP — y cómo verificarlos.",
     category: "Comparativas",
     readTime: "12 min",
   },
@@ -65,7 +71,7 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
   },
   "self-service-analytics-lens-ai": {
     title: "Cómo Sealmetrics habilita la analítica self-service con LENS AI",
-    description: "Apunta un LLM a datos incompletos de GA4 y se inventa las respuestas. Cómo el dato cookieless completo más el MCP de Sealmetrics permiten consultar tu propia analítica.",
+    description: "Apunta un LLM a datos incompletos de GA4 y se inventa las respuestas. Cómo el dato cookieless más el MCP de Sealmetrics permiten consultar tu propia analítica.",
     category: "IA y Analítica",
     readTime: "10 min",
   },
@@ -83,7 +89,7 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
   },
   "last-click-vs-modelled-attribution": {
     title: "Último clic frente a atribución modelada: en qué acierta cada una",
-    description: "La atribución basada en datos responde mejor pregunta en los recorridos que ve; el último clic, una más estrecha sin consentimiento. Cuándo usar cada una.",
+    description: "La atribución basada en datos responde mejor pregunta en los recorridos que ve; el último clic, una más estrecha sin cookies. Cuándo usar cada una.",
     category: "Atribución",
     readTime: "10 min",
   },
@@ -112,14 +118,14 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
     readTime: "9 min",
   },
   "cookieless-analytics-for-ecommerce": {
-    title: "Cómo mide el eCommerce europeo sus ingresos sin esperar al banner de cookies",
+    title: "Cómo mide el eCommerce europeo sus ingresos sin cookies",
     description: "Cómo mide un eCommerce europeo visitas, pedidos e ingresos por canal sin cookies ni seguimiento de usuarios, y cómo lo contrasta con Shopify, WooCommerce o Magento.",
     category: "eCommerce",
     readTime: "10 min",
   },
-  "consentless-analytics-for-dtc": {
-    title: "Cómo miden las marcas DTC los ingresos de paid media sin esperar al banner",
-    description: "Qué es la analítica sin consentimiento, en qué se diferencia de la analítica sin cookies, cómo convive con los píxeles publicitarios y qué revisa un DPO.",
+  "cookieless-analytics-for-dtc": {
+    title: "Cómo miden las marcas DTC los ingresos de paid media sin cookies",
+    description: "Qué es la analítica sin cookies, qué guarda y qué no, cómo convive con los píxeles publicitarios y qué revisa un DPO.",
     category: "eCommerce",
     readTime: "7 min",
   },
@@ -131,12 +137,12 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
   },
   "cookieless-analytics-explained": {
     title: "Analítica cookieless explicada: cómo medir sin cookies",
-    description: "Las cookies están desapareciendo. Cómo funciona la analítica cookieless, por qué captura más data y qué implica para RGPD.",
+    description: "Las cookies están desapareciendo. Cómo funciona la analítica cookieless, qué cambia en tus datos y qué implica para el RGPD.",
     category: "Tecnología",
     readTime: "8 min",
   },
   "consent-banner-impact-on-analytics": {
-    title: "Cómo los banners de consentimiento destruyen tus datos",
+    title: "Cómo los banners de consentimiento reducen lo que mide tu analítica",
     description: "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies. El impacto real sobre atribución y revenue.",
     category: "Calidad del dato",
     readTime: "6 min",
@@ -154,8 +160,8 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
     readTime: "7 min",
   },
   "gdpr-analytics-without-consent": {
-    title: "Analítica conforme con RGPD sin banners de consentimiento",
-    description: "Hacer analítica sin banners es legalmente posible. Base jurídica RGPD, criterios CNIL y requisitos técnicos.",
+    title: "Cuándo necesita banner la analítica: qué dicen el RGPD y la ePrivacy",
+    description: "Cuándo puede la analítica quedar exenta del banner: base jurídica RGPD, criterios de la CNIL y requisitos técnicos.",
     category: "Regulación",
     readTime: "7 min",
   },
@@ -191,8 +197,8 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
     readTime: "6 min",
   },
   "the-prompt-is-born-clean": {
-    title: "El prompt nace limpio: por qué la analítica sin consentimiento hace sencilla la IA privada",
-    description: "Casi todo el trabajo de privacidad en IA es control de daños sobre datos que ya eran personales de origen. Si tu analítica nunca recogió una IP, una cookie ni un identificador de visitante, no hay nada personal que enmascarar antes de que el modelo lo vea.",
+    title: "El prompt nace limpio: por qué la analítica sin cookies hace sencilla la IA privada",
+    description: "Casi todo el trabajo de privacidad en IA es control de daños sobre datos que ya eran personales de origen. Si tu analítica no guarda IPs, no usa cookies y no conserva un identificador persistente de visitante, hay mucho menos que proteger antes de que el modelo lo vea.",
     category: "Privacidad",
     readTime: "5 min",
   },

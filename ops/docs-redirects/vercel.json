@@ -241,6 +241,36 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/docs/faq/consentless-analytics.txt",
+      "destination": "https://sealmetrics.com/docs-raw/faq/cookieless-analytics.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/security-privacy/consentless-analytics.txt",
+      "destination": "https://sealmetrics.com/docs-raw/security-privacy/cookieless-analytics.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/security-privacy/consentless-benefits.txt",
+      "destination": "https://sealmetrics.com/docs-raw/security-privacy/cookieless-benefits.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/security-privacy/how-consentless-works.txt",
+      "destination": "https://sealmetrics.com/docs-raw/security-privacy/how-cookieless-works.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/docs/security-privacy/why-no-consent.txt",
+      "destination": "https://sealmetrics.com/docs-raw/security-privacy/when-consent-is-required.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/faq/consentless-analytics.txt",
+      "destination": "https://sealmetrics.com/docs-raw/faq/cookieless-analytics.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/implementation/ecommerce-conversion-tracking/event-properties-guide.txt",
       "destination": "https://sealmetrics.com/docs-raw/implementation/ecommerce-conversion-tracking/event-properties.txt",
       "statusCode": 301
@@ -251,8 +281,28 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/security-privacy/consentless-analytics.txt",
+      "destination": "https://sealmetrics.com/docs-raw/security-privacy/cookieless-analytics.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/consentless-benefits.txt",
+      "destination": "https://sealmetrics.com/docs-raw/security-privacy/cookieless-benefits.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/security-privacy/first-party-tracking.txt",
       "destination": "https://sealmetrics.com/docs-raw/implementation/tracker/first-party.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/how-consentless-works.txt",
+      "destination": "https://sealmetrics.com/docs-raw/security-privacy/how-cookieless-works.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/security-privacy/why-no-consent.txt",
+      "destination": "https://sealmetrics.com/docs-raw/security-privacy/when-consent-is-required.txt",
       "statusCode": 301
     },
     {
@@ -346,6 +396,41 @@
       "statusCode": 301
     },
     {
+      "source": "/docs/faq/consentless-analytics{/}?",
+      "destination": "https://sealmetrics.com/docs/faq/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/consentless-analytics{/}?",
+      "destination": "https://sealmetrics.com/docs/security-privacy/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/consentless-benefits{/}?",
+      "destination": "https://sealmetrics.com/docs/security-privacy/cookieless-benefits/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/how-consentless-works{/}?",
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-cookieless-works/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/security-privacy/why-no-consent{/}?",
+      "destination": "https://sealmetrics.com/docs/security-privacy/when-consent-is-required/",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/consentless-analytics.md",
+      "destination": "https://sealmetrics.com/docs/faq/cookieless-analytics.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/consentless-analytics{/}?",
+      "destination": "https://sealmetrics.com/docs/faq/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
       "source": "/faq/legal-compliance{/}?",
       "destination": "https://sealmetrics.com/docs/compliance/compliance-overview/legal-faq/",
       "statusCode": 301
@@ -357,12 +442,12 @@
     },
     {
       "source": "/features/consentless-analytics/benefits-consentless-analytics{/}?",
-      "destination": "https://sealmetrics.com/docs/security-privacy/consentless-benefits/",
+      "destination": "https://sealmetrics.com/docs/security-privacy/cookieless-benefits/",
       "statusCode": 301
     },
     {
       "source": "/features/consentless-analytics/how-consentless-tracking-works{/}?",
-      "destination": "https://sealmetrics.com/docs/security-privacy/how-consentless-works/",
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-cookieless-works/",
       "statusCode": 301
     },
     {
@@ -387,7 +472,7 @@
     },
     {
       "source": "/features/privacy-first-tracking/super-privacy-mode-and-isolated-hits{/}?",
-      "destination": "https://sealmetrics.com/docs/security-privacy/how-consentless-works/",
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-cookieless-works/",
       "statusCode": 301
     },
     {
@@ -417,7 +502,7 @@
     },
     {
       "source": "/first-steps/how-superprivacy-tracking-works{/}?",
-      "destination": "https://sealmetrics.com/docs/security-privacy/how-consentless-works/",
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-cookieless-works/",
       "statusCode": 301
     },
     {
@@ -457,7 +542,7 @@
     },
     {
       "source": "/first-steps/why-sealmetrics-measures-without-consent{/}?",
-      "destination": "https://sealmetrics.com/docs/security-privacy/why-no-consent/",
+      "destination": "https://sealmetrics.com/docs/security-privacy/when-consent-is-required/",
       "statusCode": 301
     },
     {
@@ -627,7 +712,7 @@
     },
     {
       "source": "/platform/tracking-and-attribution-settings/global-vs-superprivacy-tracker{/}?",
-      "destination": "https://sealmetrics.com/docs/security-privacy/how-consentless-works/",
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-cookieless-works/",
       "statusCode": 301
     },
     {
@@ -687,12 +772,12 @@
     },
     {
       "source": "/privacy-and-consentless/key-benefits{/}?",
-      "destination": "https://sealmetrics.com/docs/security-privacy/consentless-benefits/",
+      "destination": "https://sealmetrics.com/docs/security-privacy/cookieless-benefits/",
       "statusCode": 301
     },
     {
       "source": "/privacy-and-consentless/what-is-consentless-analytics{/}?",
-      "destination": "https://sealmetrics.com/docs/security-privacy/consentless-analytics/",
+      "destination": "https://sealmetrics.com/docs/security-privacy/cookieless-analytics/",
       "statusCode": 301
     },
     {
@@ -741,18 +826,58 @@
       "statusCode": 301
     },
     {
+      "source": "/security-privacy/consentless-analytics.md",
+      "destination": "https://sealmetrics.com/docs/security-privacy/cookieless-analytics.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/consentless-analytics{/}?",
+      "destination": "https://sealmetrics.com/docs/security-privacy/cookieless-analytics/",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/consentless-benefits.md",
+      "destination": "https://sealmetrics.com/docs/security-privacy/cookieless-benefits.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/consentless-benefits{/}?",
+      "destination": "https://sealmetrics.com/docs/security-privacy/cookieless-benefits/",
+      "statusCode": 301
+    },
+    {
       "source": "/security-privacy/first-party-tracking{/}?",
       "destination": "https://sealmetrics.com/docs/implementation/tracker/first-party/",
       "statusCode": 301
     },
     {
+      "source": "/security-privacy/how-consentless-works.md",
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-cookieless-works.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/how-consentless-works{/}?",
+      "destination": "https://sealmetrics.com/docs/security-privacy/how-cookieless-works/",
+      "statusCode": 301
+    },
+    {
       "source": "/security-privacy/key-benefits{/}?",
-      "destination": "https://sealmetrics.com/docs/security-privacy/consentless-benefits/",
+      "destination": "https://sealmetrics.com/docs/security-privacy/cookieless-benefits/",
       "statusCode": 301
     },
     {
       "source": "/security-privacy/overview{/}?",
       "destination": "https://sealmetrics.com/docs/security-privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/why-no-consent.md",
+      "destination": "https://sealmetrics.com/docs/security-privacy/when-consent-is-required.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/security-privacy/why-no-consent{/}?",
+      "destination": "https://sealmetrics.com/docs/security-privacy/when-consent-is-required/",
       "statusCode": 301
     },
     {

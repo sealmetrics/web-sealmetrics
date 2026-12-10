@@ -38,10 +38,10 @@ export const revenueAttributionEn: ProblemLandingContent = {
   eyebrow: "Use case · Campaign revenue attribution",
   h1: <>Your campaigns are judged<br />on the visitors<br /><em>who clicked accept.</em></>,
   heroBody:
-    "Ad platforms grade their own ads, and GA4 only sees the visitors who accept the banner — a loss that hits paid traffic harder than most. Sealmetrics attributes every euro of revenue to channel, campaign and creative on every session it records, whether or not the visitor accepts cookies, so budget moves on what actually sold.",
+    "Ad platforms grade their own ads, and GA4 only sees the visitors who accept the banner — a loss that hits paid traffic harder than most. Sealmetrics attributes every euro of revenue to channel, campaign and creative on every session it records, without cookies, so budget moves on what actually sold.",
   heroPrimary: { label: "See the setup", href: "#method" },
   heroSecondary: { label: "Read the Dreamplace case", href: "/case-studies/dreamplace-hotels/" },
-  heroMicro: "Channel · campaign · creative · last click per session · no cookies · EU-hosted in Dublin",
+  heroMicro: "Channel · campaign · creative · last click per session · no cookies · EU-hosted",
   byline: {
     byLabel: "By",
     authorName: "Rafa Jiménez",
@@ -59,7 +59,7 @@ export const revenueAttributionEn: ProblemLandingContent = {
       ["GA4", "Only if cookies were accepted"],
       ["Sealmetrics", "Last click of the session"],
     ],
-    foot: "Same sale · up to three claimants · one of them measured without consent loss",
+    foot: "Same sale · up to three claimants · one of them measured without cookies",
   },
 
   answerLabel: "Quick answer",
@@ -112,7 +112,7 @@ export const revenueAttributionEn: ProblemLandingContent = {
     title: <>Budget follows<br /><em>the report you can see.</em></>,
     body: "When attribution runs on the consented share of traffic, the error is not noise. It has a direction, and it points away from the campaigns that bring new customers.",
     items: [
-      ["01", "Paid looks worse than it is", "At Incapto, GA4 put paid campaigns at 50% of traffic; measured without consent loss they were 62%. The range on paid visits was 37% to 52% more than GA4, because GA4 groups part of the spend under Cross-network."],
+      ["01", "Paid looks worse than it is", "At Incapto, GA4 put paid campaigns at 50% of traffic; measured by Sealmetrics they were 62%. The range on paid visits was 37% to 52% more than GA4, because GA4 groups part of the spend under Cross-network."],
       ["02", "Budget stays where it is visible", "Dreamplace Hotels attributes 15–20% more sales with Sealmetrics than with its previous tool, and used that view to shift budget toward a channel it was not seeing before. Meta and Google were the first budgets to move."],
       ["03", "Volume passes for performance", "Palladium Hotel Group could see platform activity but could not compare partners, placements and audiences on equal terms. Attributing each visit and judging the mix on cost per availability search improved Display Cost-per-Search by 165%."],
     ],
@@ -150,9 +150,9 @@ export const revenueAttributionEn: ProblemLandingContent = {
     title: <>The same revenue,<br /><em>four budget arguments.</em></>,
     body: "Platforms keep optimising. The decision about where the next euro goes moves to a report none of them produced.",
     items: [
-      { role: "Performance marketing", need: "Know which campaign and creative actually sold.", how: "Revenue by source, medium, campaign, content and term on every recorded session, including visitors who rejected cookies.", link: { label: "Conversion tracking", href: "/use-cases/conversion-tracking/" } },
+      { role: "Performance marketing", need: "Know which campaign and creative actually sold.", how: "Revenue by source, medium, campaign, content and term on every recorded session, with nothing stored on the device.", link: { label: "Conversion tracking", href: "/use-cases/conversion-tracking/" } },
       { role: "Agency", need: "Prove results on a number the client did not have to take on trust.", how: "The platforms still bid; the client judges the result on neutral, session-level attribution the agency did not produce.", link: { label: "Analytics for agencies", href: "/for/agencies/" } },
-      { role: "CMO", need: "Move budget between channels without a fight.", how: "A channel mix measured without consent loss, so paid, social and organic are compared on the same base.", link: { label: "Analytics for CMOs", href: "/for/cmo/" } },
+      { role: "CMO", need: "Move budget between channels without a fight.", how: "A channel mix measured without cookies, so paid, social and organic are compared on the same base.", link: { label: "Analytics for CMOs", href: "/for/cmo/" } },
       { role: "Analytics / BI", need: "Build ROAS and MMM inputs on full-resolution data.", how: "BigQuery connector, REST API and MCP server over the same aggregate revenue the dashboard shows.", link: { label: "Integrations", href: "/integrations/" } },
     ],
   },
@@ -180,7 +180,7 @@ export const revenueAttributionEn: ProblemLandingContent = {
     body: (
       <>
         Multi-touch models need to know that two visits were the same person,
-        which needs an identifier and brings back the consent loss. Sealmetrics
+        which needs an identifier that persists across visits. Sealmetrics
         does not build one. Earlier influence belongs in a{" "}
         <Link className={link} href="/glossary/attribution-model/">different attribution model</Link>{" "}
         built on aggregate spend and revenue.
@@ -199,10 +199,10 @@ export const revenueAttributionEn: ProblemLandingContent = {
   faqTag: "Common questions",
   faqTitle: <>Before you move<br /><em>the next budget.</em></>,
   faq: [
-    { question: "How do you attribute revenue without cookies?", answer: "Sealmetrics reads the UTM parameters and ad click IDs in the landing URL when a session starts, and credits any conversion in that session to its most recent source. No identifier is stored on the device, so the visit is measured whether or not the visitor accepts cookies. Revenue then rolls up by source, medium, campaign, content and term." },
+    { question: "How do you attribute revenue without cookies?", answer: "Sealmetrics reads the UTM parameters and ad click IDs in the landing URL when a session starts, and credits any conversion in that session to its most recent source. Nothing is stored on the device and no persistent identifier is kept. Revenue then rolls up by source, medium, campaign, content and term. Attribution with revenue is a separate purpose from audience measurement: whether consent is required depends on your authority and on what you measure; see /gdpr-analytics." },
     { question: "Can I see revenue by campaign and creative, not just by channel?", answer: "Yes, as long as the links carry the parameters. Revenue rolls up by utm_source, utm_medium, utm_campaign, utm_term and utm_content, and utm_content is where the creative goes. In Google Ads a ValueTrack tracking template adds campaign and keyword automatically; in Meta Ads the UTMs go in each ad's URL parameters." },
     { question: "Why does GA4 show fewer conversions for my paid campaigns than Meta or Google Ads?", answer: "The platforms credit conversions to their own ads inside their own attribution windows, and can include modelled and view-through conversions. GA4 only records visitors who accept the banner, and paid traffic loses more to it: on Incapto's Shopify store, Sealmetrics saw 37% to 52% more paid-campaign traffic than GA4." },
-    { question: "Why last click and not multi-touch?", answer: "Multi-touch needs to link visits to the same person across sessions, which needs a cookie, a fingerprint or a stitched ID, and that identifier brings back the consent requirement and the traffic lost to the banner. Last click within a session needs no persistent identifier, so it can be applied to each session Sealmetrics records. It does not measure earlier influence." },
+    { question: "Why last click and not multi-touch?", answer: "Multi-touch needs to link visits to the same person across sessions, which needs a cookie, a fingerprint or a stitched ID that persists across visits. Last click within a session needs no persistent identifier, so it can be applied to each session Sealmetrics records. It does not measure earlier influence." },
     { question: "What about view-through attribution?", answer: "Sealmetrics does not measure view-through, because linking an ad impression to a later visit needs a per-person identifier. View-through belongs in the ad platform or in a marketing-mix model built on aggregate spend and revenue, where Sealmetrics can provide the revenue side." },
     { question: "What happens if a customer comes back later through another channel?", answer: "The sale goes to the source of the session in which it happens. If the customer first came from Google Ads and returned through direct the next day, direct gets the credit. Sessions close after about two hours of inactivity and there is no lookback window, which is the explicit cost of not tracking individuals." },
     { question: "Can Sealmetrics send conversions back to Google Ads or Meta for bidding?", answer: "No. Sealmetrics does not push conversions or audiences to the ad platforms. Most teams keep the platform's own conversion setup, gated by consent, for automated bidding, and use Sealmetrics to decide how much budget each channel and campaign gets." },
@@ -227,10 +227,10 @@ export const revenueAttributionEs: ProblemLandingContent = {
   eyebrow: "Caso de uso · Atribución de ingresos por campaña",
   h1: <>Tus campañas se juzgan<br />con quien<br /><em>aceptó las cookies.</em></>,
   heroBody:
-    "Las plataformas de anuncios evalúan sus propios anuncios y GA4 solo ve a quien acepta el banner, una pérdida que golpea más al tráfico de pago que a casi ningún otro. Sealmetrics atribuye cada euro de ingresos a canal, campaña y creatividad en cada sesión que registra, acepte o no el visitante las cookies, para que el presupuesto se mueva según lo que vendió de verdad.",
+    "Las plataformas de anuncios evalúan sus propios anuncios y GA4 solo ve a quien acepta el banner, una pérdida que golpea más al tráfico de pago que a casi ningún otro. Sealmetrics atribuye cada euro de ingresos a canal, campaña y creatividad en cada sesión que registra, sin cookies, para que el presupuesto se mueva según lo que vendió de verdad.",
   heroPrimary: { label: "Ver la configuración", href: "#method" },
   heroSecondary: { label: "Leer el caso Dreamplace", href: "/es/case-studies/dreamplace-hotels/" },
-  heroMicro: "Canal · campaña · creatividad · último clic por sesión · sin cookies · alojado en Dublín",
+  heroMicro: "Canal · campaña · creatividad · último clic por sesión · sin cookies · alojado en la UE",
   byline: {
     byLabel: "Por",
     authorName: "Rafa Jiménez",
@@ -249,7 +249,7 @@ export const revenueAttributionEs: ProblemLandingContent = {
       ["GA4", "Solo si aceptó las cookies"],
       ["Sealmetrics", "Último clic de la sesión"],
     ],
-    foot: "Misma venta · hasta tres aspirantes · uno medido sin pérdida por consentimiento",
+    foot: "Misma venta · hasta tres aspirantes · uno medido sin cookies",
   },
 
   answerLabel: "Respuesta rápida",
@@ -299,7 +299,7 @@ export const revenueAttributionEs: ProblemLandingContent = {
     title: <>El presupuesto sigue<br /><em>al informe que se ve.</em></>,
     body: "Cuando la atribución se calcula sobre la parte del tráfico que dio su consentimiento, el error no es ruido. Tiene dirección, y apunta lejos de las campañas que traen clientes nuevos.",
     items: [
-      ["01", "El pago parece peor de lo que es", "En Incapto, GA4 situaba las campañas de pago en el 50% del tráfico; medidas sobre todas las visitas eran el 62%. En visitas de pago, Sealmetrics vio entre un 37% y un 52% más que GA4; es un rango porque GA4 agrupa parte de la inversión como Cross-network."],
+      ["01", "El pago parece peor de lo que es", "En Incapto, GA4 situaba las campañas de pago en el 50% del tráfico; medidas por Sealmetrics eran el 62%. En visitas de pago, Sealmetrics vio entre un 37% y un 52% más que GA4; es un rango porque GA4 agrupa parte de la inversión como Cross-network."],
       ["02", "El presupuesto se queda donde se ve", "Dreamplace Hotels atribuye un 15–20% más de ventas con Sealmetrics que con su herramienta anterior, y usó esa visión para mover presupuesto hacia un canal que antes no estaba viendo. Meta y Google fueron los primeros presupuestos en moverse."],
       ["03", "El volumen se confunde con rendimiento", "Palladium Hotel Group veía actividad en las plataformas, pero no podía comparar partners, soportes y audiencias con el mismo criterio. Atribuir cada visita y juzgar el mix por coste por búsqueda de disponibilidad mejoró un 165% el Coste por Búsqueda en Display."],
     ],
@@ -315,8 +315,8 @@ export const revenueAttributionEs: ProblemLandingContent = {
         atribución, así que la configuración consiste sobre todo en qué lleva esa
         URL. El funcionamiento de fondo, sin identificadores persistentes, está explicado en{" "}
         <Link className={link} href="/es/how-it-works/">cómo funciona</Link>, y la
-        pérdida que evita, en{" "}
-        <Link className={link} href="/es/complete-data/">datos completos</Link>.
+        pérdida de GA4, en{" "}
+        <Link className={link} href="/es/complete-data/">lo que GA4 no registra</Link>.
       </>
     ),
     howToName: "Cómo atribuir ingresos a campañas sin cookies",
@@ -336,9 +336,9 @@ export const revenueAttributionEs: ProblemLandingContent = {
     title: <>Los mismos ingresos,<br /><em>cuatro argumentos de presupuesto.</em></>,
     body: "Las plataformas siguen optimizando. La decisión de adónde va el siguiente euro pasa a un informe que ninguna de ellas ha producido.",
     items: [
-      { role: "Performance marketing", need: "Saber qué campaña y qué creatividad vendieron de verdad.", how: "Ingresos por source, medium, campaign, content y term en cada sesión registrada, incluidos quienes rechazaron las cookies.", link: { label: "Analítica para eCommerce", href: "/es/for/ecommerce/" } },
+      { role: "Performance marketing", need: "Saber qué campaña y qué creatividad vendieron de verdad.", how: "Ingresos por source, medium, campaign, content y term en cada sesión registrada, sin guardar nada en el dispositivo.", link: { label: "Analítica para eCommerce", href: "/es/for/ecommerce/" } },
       { role: "Agencia", need: "Demostrar resultados con una cifra que el cliente no tiene que creerse a ciegas.", how: "Las plataformas siguen pujando; el cliente juzga el resultado con una atribución neutral por sesión que la agencia no ha producido.", link: { label: "Analítica para agencias", href: "/es/for/agencies/" } },
-      { role: "CMO", need: "Mover presupuesto entre canales sin una pelea.", how: "Un mix de canales medido sin pérdida por consentimiento, para comparar pago, social y orgánico sobre la misma base.", link: { label: "Analítica para CMOs", href: "/es/for/cmo/" } },
+      { role: "CMO", need: "Mover presupuesto entre canales sin una pelea.", how: "Un mix de canales medido sin cookies, para comparar pago, social y orgánico sobre la misma base.", link: { label: "Analítica para CMOs", href: "/es/for/cmo/" } },
       { role: "Analítica / BI", need: "Construir ROAS y los datos de un MMM sobre dato a resolución completa.", how: "Conector de BigQuery, API REST y servidor MCP sobre los mismos ingresos agregados que muestra el dashboard.", link: { label: "Integraciones", href: "/es/integrations/" } },
     ],
   },
@@ -366,8 +366,8 @@ export const revenueAttributionEs: ProblemLandingContent = {
     body: (
       <>
         Los modelos multi-touch necesitan saber que dos visitas eran la misma
-        persona, lo que exige un identificador y devuelve la pérdida por
-        consentimiento. Sealmetrics no lo construye. La influencia anterior se
+        persona, lo que exige un identificador que persista entre
+        visitas. Sealmetrics no lo construye. La influencia anterior se
         analiza con un{" "}
         <Link className={link} href="/es/glossary/multi-touch-attribution/">modelo distinto</Link>{" "}
         construido sobre inversión e ingresos agregados.
@@ -386,10 +386,10 @@ export const revenueAttributionEs: ProblemLandingContent = {
   faqTag: "Preguntas frecuentes",
   faqTitle: <>Antes de mover<br /><em>el próximo presupuesto.</em></>,
   faq: [
-    { question: "¿Cómo se atribuyen ingresos sin cookies?", answer: "Sealmetrics lee los parámetros UTM y los identificadores de clic de la URL de llegada cuando empieza una sesión, y asigna cualquier conversión de esa sesión a su fuente más reciente. No se guarda ningún identificador en el dispositivo, así que la visita se mide acepte o no el visitante las cookies. Después los ingresos se agregan por source, medium, campaign, content y term." },
+    { question: "¿Cómo se atribuyen ingresos sin cookies?", answer: "Sealmetrics lee los parámetros UTM y los identificadores de clic de la URL de llegada cuando empieza una sesión, y asigna cualquier conversión de esa sesión a su fuente más reciente. No se guarda nada en el dispositivo ni se conserva un identificador persistente. Después los ingresos se agregan por source, medium, campaign, content y term. La atribución con importe es una finalidad distinta de la medición de audiencia: si hace falta consentimiento depende de tu autoridad y de lo que midas; ver /es/gdpr-analytics." },
     { question: "¿Puedo ver ingresos por campaña y creatividad, no solo por canal?", answer: "Sí, siempre que los enlaces lleven los parámetros. Los ingresos se agregan por utm_source, utm_medium, utm_campaign, utm_term y utm_content, y utm_content es donde va la creatividad. En Google Ads una plantilla de seguimiento con ValueTrack añade campaña y palabra clave automáticamente; en Meta Ads los UTM van en los parámetros de URL de cada anuncio." },
     { question: "¿Por qué GA4 muestra menos conversiones de mis campañas que Meta o Google Ads?", answer: "Las plataformas atribuyen conversiones a sus propios anuncios dentro de su ventana de atribución y pueden incluir conversiones modeladas y view-through. GA4 solo registra a quien acepta el banner, y el tráfico de pago pierde más por él: en la tienda Shopify de Incapto, Sealmetrics vio entre un 37% y un 52% más de tráfico de campañas de pago que GA4." },
-    { question: "¿Por qué último clic y no multi-touch?", answer: "El multi-touch necesita asociar visitas a la misma persona entre sesiones, lo que exige una cookie, un fingerprint o un ID unificado, y ese identificador devuelve el requisito de consentimiento y el tráfico que se pierde con el banner. El último clic dentro de una sesión no necesita identificador persistente, así que se puede aplicar a cada sesión que registra Sealmetrics. No mide la influencia anterior." },
+    { question: "¿Por qué último clic y no multi-touch?", answer: "El multi-touch necesita asociar visitas a la misma persona entre sesiones, lo que exige una cookie, un fingerprint o un ID unificado que persista entre visitas. El último clic dentro de una sesión no necesita identificador persistente, así que se puede aplicar a cada sesión que registra Sealmetrics. No mide la influencia anterior." },
     { question: "¿Y la atribución view-through?", answer: "Sealmetrics no mide view-through, porque asociar una impresión a una visita posterior exige un identificador por persona. El view-through se analiza en la plataforma de anuncios o en un marketing-mix model construido sobre inversión e ingresos agregados, donde Sealmetrics puede aportar el lado de los ingresos." },
     { question: "¿Qué pasa si el cliente vuelve más tarde por otro canal?", answer: "La venta va a la fuente de la sesión en la que ocurre. Si el cliente llegó primero desde Google Ads y volvió al día siguiente en directo, el mérito es de directo. Las sesiones se cierran tras unas dos horas de inactividad y no hay ventana de atribución, que es el coste explícito de no seguir a las personas." },
     { question: "¿Puede Sealmetrics devolver conversiones a Google Ads o Meta para las pujas?", answer: "No. Sealmetrics no envía conversiones ni audiencias a las plataformas de anuncios. La mayoría de equipos mantiene la configuración de conversiones de la propia plataforma, sujeta a consentimiento, para las pujas automáticas, y usa Sealmetrics para decidir cuánto presupuesto recibe cada canal y campaña." },

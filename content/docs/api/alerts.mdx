@@ -452,7 +452,8 @@ GET /alerts/stats?account_id={account_id}
 ```python
 import requests
 
-API_KEY = "sm_your_api_key"
+# Writes (create, update, acknowledge) need a user session: API keys cannot hold `write`.
+ACCESS_TOKEN = "your_jwt_access_token"  # from POST /auth/token
 BASE_URL = "https://my.sealmetrics.com/api/v1"
 ACCOUNT_ID = "my-account"
 
@@ -460,7 +461,7 @@ def create_alert_rule(name: str, metric: str, threshold: int) -> dict:
     """Create a new alert rule."""
     response = requests.post(
         f"{BASE_URL}/alerts/rules",
-        headers={"X-API-Key": API_KEY},
+        headers={"Authorization": f"Bearer {ACCESS_TOKEN}"},
         params={"account_id": ACCOUNT_ID},
         json={
             "name": name,
@@ -481,7 +482,7 @@ def get_active_alerts() -> list:
     """Get all active (unacknowledged) alerts."""
     response = requests.get(
         f"{BASE_URL}/alerts/history",
-        headers={"X-API-Key": API_KEY},
+        headers={"Authorization": f"Bearer {ACCESS_TOKEN}"},
         params={
             "account_id": ACCOUNT_ID,
             "status": "active"
@@ -494,7 +495,7 @@ def acknowledge_alert(alert_id: int, notes: str):
     """Acknowledge an alert."""
     response = requests.patch(
         f"{BASE_URL}/alerts/history/{alert_id}",
-        headers={"X-API-Key": API_KEY},
+        headers={"Authorization": f"Bearer {ACCESS_TOKEN}"},
         params={"account_id": ACCOUNT_ID},
         json={
             "status": "acknowledged",
@@ -517,6 +518,9 @@ for alert in alerts:
 ```javascript
 import { useState, useEffect } from 'react';
 
+// ACCESS_TOKEN is the user's JWT session token: acknowledging an alert is a write,
+// and API keys cannot hold the `write` scope.
+
 function useAlerts(accountId) {
   const [alerts, setAlerts] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -525,7 +529,7 @@ function useAlerts(accountId) {
     async function fetchAlerts() {
       const response = await fetch(
         `${BASE_URL}/alerts/history?account_id=${accountId}&status=active`,
-        { headers: { 'X-API-Key': API_KEY } }
+        { headers: { 'Authorization': `Bearer ${ACCESS_TOKEN}` } }
       );
       const data = await response.json();
       setAlerts(data.alerts);
@@ -544,7 +548,7 @@ function useAlerts(accountId) {
       {
         method: 'PATCH',
         headers: {
-          'X-API-Key': API_KEY,
+          'Authorization': `Bearer ${ACCESS_TOKEN}`,
           'Content-Type': 'application/json'
         },
         body: JSON.stringify({ status: 'acknowledged', notes })

@@ -161,13 +161,6 @@ export default function TrustPage() {
             </p>
             <ul className="list-disc pl-5 space-y-2 mt-3">
               <li>
-                Full Data Protection Impact Assessment (DPIA).
-              </li>
-              <li>
-                Legitimate interest assessment (LIA) for the attribution
-                layer.
-              </li>
-              <li>
                 Documented assessment of conformity with the AEPD
                 audience-measurement guide (section III.C.2).
               </li>

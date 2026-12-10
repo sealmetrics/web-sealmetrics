@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: "https://sealmetrics.com/es/blog/three-questions-to-ask-seal-ai/",
     siteName: "Sealmetrics",
     locale: "es_ES",
-    images: ["https://sealmetrics.com/og/blog/three-questions-to-ask-seal-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/three-questions-to-ask-seal-ai.png"],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Tres preguntas que hacerle hoy a tu IA de analítica",
     description: "¿Qué se le puede preguntar de verdad a un asistente de analítica con IA? Tres preguntas que merece la pena probar y cómo leer las respuestas.",
-    images: ["https://sealmetrics.com/og/blog/three-questions-to-ask-seal-ai.png"],
+    images: ["https://sealmetrics.com/og/es/blog/three-questions-to-ask-seal-ai.png"],
   },
   alternates: {
     languages: getAlternates(`/blog/${SLUG}`),
@@ -373,7 +373,7 @@ export default function ThreeQuestionsToAskSealAiPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Quieres pasar de las preguntas de ejemplo a las tuyas? Reserva una demo y lanza tus tres preguntas sobre tu propio dato, con los datos del día listos antes de las 6 AM."
+            hook="¿Quieres pasar de las preguntas de ejemplo a las tuyas? Reserva una demo y lanza tus tres preguntas sobre tu propio dato."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

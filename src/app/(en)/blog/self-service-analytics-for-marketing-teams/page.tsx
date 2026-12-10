@@ -14,11 +14,11 @@ const URL = "/blog/self-service-analytics-for-marketing-teams";
 
 export const metadata: Metadata = {
   title: "Self-Service Analytics for Marketing Teams",
-  description: "A marketing team gets a correct answer without opening a ticket. Complete cookieless data, 40+ named tools instead of SQL, and BYOK or private AI.",
+  description: "A marketing team gets a correct answer without opening a ticket. Cookieless aggregate data, 40+ named tools instead of SQL, and BYOK or private AI.",
   openGraph: {
     title: "Self-Service Analytics for Marketing Teams: How Sealmetrics Does It",
     description:
-      "Three moves: measure traffic without depending on consent, expose it to an AI agent as more than 40 named read-only tools, and let the customer choose BYOK or an isolated private instance.",
+      "Three moves: measure traffic without cookies, expose it to an AI agent as more than 40 named read-only tools, and let the customer choose BYOK or an isolated private instance.",
     type: "article",
     images: [ogImage("/blog/self-service-analytics-for-marketing-teams/")],
     url: "https://sealmetrics.com/blog/self-service-analytics-for-marketing-teams/",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Self-Service Analytics for Marketing Teams: How Sealmetrics Does It",
-    description: "Three moves: measure traffic without depending on consent, expose it to an AI agent as more than 40 named read-only tools, and let the customer choose BYOK or an isolated private instance.",
+    description: "Three moves: measure traffic without cookies, expose it to an AI agent as more than 40 named read-only tools, and let the customer choose BYOK or an isolated private instance.",
     images: [ogImage("/blog/self-service-analytics-for-marketing-teams/")],
   },
   alternates: {
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
 
 const preconditions = [
   {
-    aspect: "Share of EU traffic measured",
-    them: "Consented visitors only",
-    us: "Not reduced by consent",
+    aspect: "Cookie dependency",
+    them: "Measures consented visitors only",
+    us: "Does not rely on cookies",
   },
   {
     aspect: "Metric definitions",
@@ -61,7 +61,7 @@ const preconditions = [
   {
     aspect: "Data residency",
     them: "Varies by configuration",
-    us: "EU-hosted, Dublin",
+    us: "EU-hosted",
   },
 ];
 
@@ -118,7 +118,7 @@ const FAQ = [
   {
     question: "What is self-service analytics?",
     answer:
-      "Self-service analytics is when a business user gets a correct answer to a data question without a data analyst in the loop. It requires three things: complete data, one definition per metric, and a constrained interface the user can query in plain language.",
+      "Self-service analytics is when a business user gets a correct answer to a data question without a data analyst in the loop. It requires three things: measured, unmodelled data, one definition per metric, and a constrained interface the user can query in plain language.",
   },
   {
     question: "Can ChatGPT or Claude read my analytics data?",
@@ -133,7 +133,7 @@ const FAQ = [
   {
     question: "Is AI analytics GDPR compliant?",
     answer:
-      "It depends on what the AI reads. Sealmetrics is consentless by architecture and EU-hosted in Dublin, so the underlying data was never personal data. The MCP server runs locally and stores no analytics data on the machine, authenticating over an API key the customer generates from their own dashboard.",
+      "It depends on what the AI reads. Sealmetrics is cookieless and measures in aggregate, and visitor data is hosted and processed in the EU; that data is pseudonymised, not anonymous. The MCP server runs locally and stores no analytics data on the machine, authenticating over an API key the customer generates from their own dashboard.",
   },
   {
     question: "Do I need a data team to use it?",
@@ -143,7 +143,7 @@ const FAQ = [
   {
     question: "How is this different from asking GA4's AI features?",
     answer:
-      "The difference is the input, not the model. GA4 answers from consented traffic only. Sealmetrics answers from human traffic measured without consent gaps, which is why its numbers reconcile with Shopify and the CRM instead of sitting below them by the visitors who reject the consent banner — in our experience with clients, between 40% and 60% of traffic doesn't accept cookies.",
+      "The difference is the input, not the model. GA4 answers from consented traffic only, and in our experience with clients, between 40% and 60% of traffic doesn't accept cookies. Sealmetrics answers from cookieless, aggregate measurement of human traffic, and its numbers are checked against Shopify and the CRM.",
   },
 ];
 
@@ -200,7 +200,7 @@ export default function Page() {
               <p className="text-[1rem] leading-[1.75] text-text-body">
                 Self-service analytics means a marketing team gets a correct answer to a business
                 question without opening a ticket for the data team. At Sealmetrics it works in
-                three moves: the platform measures traffic without cookies or consent, it
+                three moves: the platform measures traffic in aggregate and without cookies, it
                 exposes that data to an AI agent as more than 40 named, read-only tools instead of raw SQL,
                 and the customer chooses whether that agent runs on their own model key (BYOK) or on
                 an isolated private instance.
@@ -220,17 +220,16 @@ export default function Page() {
             </p>
             <p>
               Completeness is where consent-based analytics breaks. In the EU, cookie-based tools
-              only measure the share of visitors who accept the banner. Sealmetrics measures visits
-              and sales whether or not the banner is accepted, with{" "}
+              only measure the share of visitors who accept the banner: in our experience with
+              clients, between 40% and 60% of traffic doesn&apos;t accept cookies. Sealmetrics
+              measures visits and sales with{" "}
               <Link
                 href="/glossary/cookieless-analytics"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
                 cookieless, first-party measurement
               </Link>
-              , which removes the consent blind spot that consent-gated setups
-              carry: in our experience with clients, between 40% and 60% of
-              traffic doesn&apos;t accept cookies.
+              , in aggregate and with nothing stored on the device.
             </p>
             <p>
               This is not a reporting detail. An agent that reads a partial dataset does not say
@@ -427,13 +426,13 @@ export default function Page() {
               Two more constraints hold regardless of tier. The MCP server runs locally and stores
               no analytics data on the machine, authenticating over an{" "}
               <code className="font-mono text-[0.85rem] bg-paper px-1.5 py-0.5 rounded-box">X-API-Key</code>{" "}
-              header the customer generates from their own dashboard. And the data underneath was
-              never personal data to begin with — Sealmetrics is consentless by architecture,{" "}
+              header the customer generates from their own dashboard. And the data underneath is
+              aggregate and pseudonymised, not anonymous: Sealmetrics is cookieless, with visitor data{" "}
               <Link
                 href="/security"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
-                EU-hosted in Dublin
+                hosted and processed in the EU
               </Link>
               .
             </p>
@@ -582,7 +581,7 @@ export default function Page() {
           </div>
 
           <CommercialModule
-            hook="Self-service only works when the data underneath is complete. See LENS answer marketing questions on traffic measured without consent, not a consented sample."
+            hook="Self-service only works when the data underneath can be trusted. See an AI assistant answer marketing questions on cookieless, aggregate measurement."
           />
 
           <RelatedReading currentSlug="self-service-analytics-for-marketing-teams" />
