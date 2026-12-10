@@ -36,7 +36,7 @@ export const CAVEAT: Record<L, string> = {
   en: "Verified means the figures can be compared with what your store's or hotel's backend records. It is not a third-party audit or a certification.",
   es: "Verificada significa que las cifras se pueden comparar con lo que registra el backend de tu tienda o de tu hotel. No es una auditoría de un tercero ni una certificación.",
 };
-const DISAMBIGUATION: Record<L, string> = {
+export const DISAMBIGUATION: Record<L, string> = {
   en: "We don't measure agents. We give your agents measured data.",
   es: "No medimos a los agentes. Damos a tus agentes datos medidos.",
 };
@@ -44,7 +44,7 @@ const INCAPTO: Record<L, string> = {
   en: "At Incapto, a Shopify store, Sealmetrics recorded 95.71% of the orders and 96.53% of the revenue of Shopify's Online Store channel between 14 June and 31 July 2026 (48 days): one store and one period, one case, not a benchmark. Over the same 48 days, GA4 did not record 29% of the visits and 45% of the page views that Sealmetrics measured ([Incapto case](/case-studies/incapto)).",
   es: "En Incapto, una tienda Shopify, Sealmetrics registró el 95,71 % de los pedidos y el 96,53 % de los ingresos del canal Online Store de Shopify entre el 14 de junio y el 31 de julio de 2026 (48 días): una tienda y un periodo, un caso, no un benchmark. En esos mismos 48 días, GA4 no registró el 29 % de las visitas ni el 45 % de las páginas vistas que midió Sealmetrics ([caso Incapto](/es/case-studies/incapto)).",
 };
-const OWNER: Record<L, string> = {
+export const OWNER: Record<L, string> = {
   en: "Published 10 December 2026. Owner: Sealmetrics Content team. Reviewed every quarter; next review: March 2027. Figures and sources are dated where they appear.",
   es: "Publicado el 10 de diciembre de 2026. Responsable: equipo de Content de Sealmetrics. Revisión trimestral; próxima revisión: marzo de 2027. Las cifras y las fuentes llevan su fecha donde aparecen.",
 };
@@ -582,7 +582,7 @@ export const hub: Record<L, Page> = {
           { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data", icon: "database" },
           { title: "Real-time data", text: "Aggregated data the agent can read as hits are processed, and how to check how fresh it is.", href: "/ai-agents/real-time", icon: "clock" },
           { title: "Data that explains itself", text: "Definitions, attribution rule and limits published in the docs, readable by an agent.", href: "/ai-agents/clear-semantics", icon: "book" },
-          { title: "Connects in minutes", text: "Hosted MCP server, REST API and BigQuery export. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics", icon: "plug" },
+          { title: "Connects in minutes", text: "Hosted MCP server, API key or local server. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics", icon: "plug" },
           { title: "Safe access", text: "Read-only access and one site per query. In preparation.", icon: "lock" },
           { title: "EU data, and honest limits", text: "Analytics data hosted in the EU and what we do not claim. In preparation.", icon: "scale" },
         ],
@@ -684,7 +684,7 @@ export const hub: Record<L, Page> = {
           { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos", icon: "database" },
           { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer según se procesan los hits, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real", icon: "clock" },
           { title: "Un dato que se explica solo", text: "Definiciones, regla de atribución y límites publicados en las docs, legibles por un agente.", href: "/es/agentes-ia/datos-sin-ambiguedad", icon: "book" },
-          { title: "Se conecta en minutos", text: "Servidor MCP alojado, API REST y exportación a BigQuery. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics", icon: "plug" },
+          { title: "Se conecta en minutos", text: "Servidor MCP alojado, clave de API o servidor local. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics", icon: "plug" },
           { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación.", icon: "lock" },
           { title: "Datos en la UE y límites honestos", text: "Datos de analítica alojados en la UE y lo que no afirmamos. En preparación.", icon: "scale" },
         ],
