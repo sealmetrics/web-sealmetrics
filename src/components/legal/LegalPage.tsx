@@ -55,7 +55,7 @@ export function LegalPage({
   return (
     <V5Page>
     <section className="pt-12 pb-20 bg-white">
-      <div className="max-w-text mx-auto px-5 sm:px-8">
+      <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
           {t.eyebrow}
         </span>

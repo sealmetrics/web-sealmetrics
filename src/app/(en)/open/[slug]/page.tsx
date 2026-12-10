@@ -105,7 +105,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
         locale="en"
       />
 
-      <div className="max-w-page mx-auto px-5 sm:px-8 pt-8 pb-20">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] pt-8 pb-20">
         <div className="grid grid-cols-1 lg:grid-cols-[220px_minmax(0,1fr)_200px] gap-x-10 xl:gap-x-12 gap-y-10">
           {/* LEFT — chapter sidebar */}
           <OpenChapterSidebar currentSlug={chapter.slug} />
@@ -241,7 +241,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
           proof/mechanism content links to /demo. */}
       {[1, 2, 11].includes(chapter.number) && (
         <section className="bg-paper-white border-t border-warm-100">
-          <div className="max-w-page mx-auto px-5 sm:px-8 py-14">
+          <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] py-14">
             <p className="text-body leading-[1.7] text-text-body max-w-[62ch]">
               {chapter.number === 1 && (
                 <>
@@ -296,7 +296,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
                 "radial-gradient(80% 60% at 20% 20%, rgba(203,255,61,0.16) 0%, transparent 60%)",
             }}
           />
-          <div data-md="skip" className="relative max-w-page mx-auto px-5 sm:px-8 py-16 sm:py-20">
+          <div data-md="skip" className="relative mx-auto w-[min(var(--container-page),calc(100%_-_32px))] py-16 sm:py-20">
             <div className="max-w-[640px]">
               <span className="eyebrow" style={{ color: "#CBFF3D" }}>
                 Next step

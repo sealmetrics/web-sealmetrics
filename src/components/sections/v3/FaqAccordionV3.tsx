@@ -33,8 +33,8 @@ export function FaqAccordionV3({
   const lede = locale === "es" ? (ledeEs || ledeEn) : ledeEn;
 
   return (
-    <section className={`py-28 border-t border-line-light ${bgClass}`}>
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+    <section className={`py-16 sm:py-20 border-t border-line-light ${bgClass}`}>
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-14">
           <div>
             <span className="eyebrow mb-5">{eyebrow}</span>

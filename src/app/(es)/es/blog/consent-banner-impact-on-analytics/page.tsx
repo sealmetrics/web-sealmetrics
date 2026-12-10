@@ -45,7 +45,7 @@ export default function ConsentBannerImpactPageEs() {
       <JsonLd data={articleSchema({ headline: "Cómo los banners de consentimiento reducen lo que mide tu analítica", description: "Los banners de consentimiento esconden parte de tu tráfico a la analítica — y las cookies aceptadas a menudo llegan tarde para atribuir.", ...dates, url: "/es/blog/consent-banner-impact-on-analytics", category: "Calidad del dato", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "Impacto de los banners de consentimiento", url: "/es/blog/consent-banner-impact-on-analytics" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
 
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">

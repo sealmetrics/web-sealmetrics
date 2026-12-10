@@ -59,7 +59,7 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-12">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           <span className="eyebrow mb-5">Auditoría gratuita de medición</span>
           <h1 className="h-display mt-5">
             Descubre cuánto revenue oculta <em>tu analytics.</em>
@@ -81,7 +81,7 @@ export default function Page() {
       {/* Copy editorial nativa, no traducción del inglés: la página tenía 101
           palabras visibles alrededor de un formulario. */}
       <section className="bg-paper border-t border-hairline py-16 sm:py-20">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           <h2 className="text-title md:text-h2 font-semibold tracking-[-0.045em] leading-[0.95] text-ink">
             Qué recibes
           </h2>
@@ -154,7 +154,7 @@ export default function Page() {
       </section>
 
       <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           <AuditForm locale="es" />
           <p className="text-center text-small text-ink-soft mt-6">
             Tus datos se quedan en la UE. No compartimos los envíos con

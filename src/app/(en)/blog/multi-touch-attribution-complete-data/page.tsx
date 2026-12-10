@@ -44,7 +44,7 @@ export default function MultiTouchAttributionPage() {
       <JsonLd data={articleSchema({ headline: "Why Multi-Touch Attribution Fails When Data Is Missing", description: "Attribution models need complete data to work.", ...dates, url: "/blog/multi-touch-attribution-complete-data", category: "Attribution", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Multi-Touch Attribution", url: "/blog/multi-touch-attribution-complete-data" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
 
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">

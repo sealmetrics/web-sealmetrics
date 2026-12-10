@@ -45,7 +45,7 @@ export default function ConsentManagementPlatformPage() {
       <JsonLd data={definedTermSchema({ name: "Consent Management Platform", description: "Software that manages cookie consent banners and user privacy preferences.", url: "/glossary/consent-management-platform", related: [{ name: "GDPR Analytics Compliance", url: "/glossary/gdpr-analytics-compliance" }, { name: "Cookieless Analytics", url: "/glossary/cookieless-analytics" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }, { name: "Analytics Data Residency", url: "/glossary/analytics-data-residency" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Consent Management Platform", url: "/glossary/consent-management-platform" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Consent Management Platform (CMP)</h1>

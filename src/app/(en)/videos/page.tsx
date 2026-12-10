@@ -83,7 +83,7 @@ export default function VideosPage() {
 
       {/* Hero */}
       <section className="pt-12 pb-16 bg-paper">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <div className="max-w-[640px] mx-auto">
             <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-muted-light mb-6">
               Video Library
@@ -106,7 +106,7 @@ export default function VideosPage() {
           videos are for — and what to read instead if you would rather read —
           is the part that makes it a destination rather than a directory. */}
       <section className="bg-paper border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           <h2 className="headline-section mb-6">Where to start</h2>
           <p className="text-body leading-[1.8] text-ink">
             If you are evaluating, watch the platform overview first: it shows
@@ -139,7 +139,7 @@ export default function VideosPage() {
 
       {/* CTA */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <h2 className="headline-section mb-4">
             Start tracking without cookies today
           </h2>

@@ -77,7 +77,7 @@ export default function Page() {
       />
       <LogosStrip />
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <QuickAnswer>
             <p>
               Google Analytics 360 (GA360) is the enterprise tier of Google Analytics. It is quote-based and scales with event volume — entry contracts start around $50,000/year and mid-market properties commonly land between $100,000 and $175,000 — on annual contracts, hosted in the United States, and requiring a cookie consent banner across the EU. Sealmetrics is an EU-hosted cookieless analytics platform that measures inbound traffic without cookies, attributes last-click on observed events, and starts at €499/month billed annually, or €599/month with no annual commitment.

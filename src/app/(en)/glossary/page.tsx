@@ -72,7 +72,7 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-16">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Glossary</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Analytics terms, <em>in plain language.</em>
@@ -84,7 +84,7 @@ export default function Page() {
       </section>
 
       <section className="py-10 bg-paper-white border-t border-warm-100 sticky top-0 z-10">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <nav aria-label="Jump to letter" className="flex flex-wrap gap-1.5">
             {letters.map((letter) => (
               <a
@@ -103,7 +103,7 @@ export default function Page() {
       </section>
 
       <section className="py-16 bg-paper-white">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           {letters.map((letter) => (
             <div key={letter} id={letter} className="mb-14 last:mb-0 scroll-mt-24">
               <h2 className="font-serif text-title font-medium text-ink mb-6 pb-3 border-b border-warm-100">

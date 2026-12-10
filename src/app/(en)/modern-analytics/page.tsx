@@ -174,7 +174,7 @@ export default function ModernAnalyticsPage() {
 
       {/* HERO */}
       <section className="bg-paper border-b border-line-light">
-        <div className="max-w-page mx-auto px-5 sm:px-10 pt-20 pb-20 md:pt-28 pb-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] pt-20 pb-20 md:pt-28 pb-20">
           <div className="max-w-mid">
             <span className="eyebrow mb-6 block">Modern web analytics</span>
             <h1
@@ -232,7 +232,7 @@ export default function ModernAnalyticsPage() {
 
       {/* SIX PILLARS */}
       <section className="border-t border-line-light bg-paper-white py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="max-w-text mb-16">
             <span className="eyebrow mb-5 block">What modern means</span>
             <h2
@@ -277,7 +277,7 @@ export default function ModernAnalyticsPage() {
 
       {/* COMPARISON TABLE */}
       <section className="border-t border-line-light bg-paper py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="max-w-text mb-14">
             <span className="eyebrow mb-5 block">Side by side</span>
             <h2
@@ -321,7 +321,7 @@ export default function ModernAnalyticsPage() {
 
       {/* AI AGENTS / MCP */}
       <section className="border-t border-line-light bg-paper-white py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10 grid md:grid-cols-2 gap-16 items-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] grid md:grid-cols-2 gap-16 items-center">
           <div>
             <span className="eyebrow mb-5 block">AI-agent ready</span>
             <h2
@@ -390,7 +390,7 @@ export default function ModernAnalyticsPage() {
 
       {/* USE CASES */}
       <section className="border-t border-line-light bg-paper py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="max-w-text mb-14">
             <span className="eyebrow mb-5 block">Built for the modern team</span>
             <h2

@@ -144,7 +144,7 @@ const notRight = [
 ];
 
 const linkClass = "text-brand no-underline border-b border-warm-200 hover:border-brand";
-const h2Style = { fontSize: "clamp(34px, 4vw, 52px)" } as const;
+const h2Style = { fontSize: "var(--text-h1)" } as const;
 const h2Class = "font-semibold leading-[1.1] tracking-[-0.03em] text-ink";
 
 export default function AiAnalyticsEsPage() {
@@ -177,16 +177,16 @@ export default function AiAnalyticsEsPage() {
 
       {/* HERO */}
       <section className="bg-paper-white border-b border-warm-100">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-20 pb-24 md:pt-28 md:pb-32">
-          <div className="max-w-[920px]">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] pt-20 pb-20 md:pt-28 pb-20">
+          <div className="max-w-mid">
             <h1
               className="font-semibold leading-[1.05] tracking-[-0.035em] text-ink"
-              style={{ fontSize: "clamp(44px, 6.4vw, 88px)" }}
+              style={{ fontSize: "var(--text-close)" }}
             >
               Conecta tu agente a tu analítica.{" "}
               <em className="not-italic font-medium text-acid-ink">Datos medidos, tres formas de entrar.</em>
             </h1>
-            <p className="mt-8 text-[19px] leading-[1.6] text-ink-soft max-w-[68ch]">
+            <p className="mt-8 text-lede leading-[1.6] text-ink-soft max-w-[68ch]">
               {DISAMBIGUATION.es} Esta página trata de cómo conectar. Qué significa &laquo;verificada&raquo;, y los seis
               pilares que hay detrás, están en{" "}
               <Link href="/es/analitica-verificada" className={linkClass}>
@@ -201,13 +201,13 @@ export default function AiAnalyticsEsPage() {
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
                 href="https://my.sealmetrics.com/register"
-                className="inline-flex items-center justify-center bg-acid text-black px-8 py-4 rounded-pill shadow-acid text-[15px] font-semibold no-underline hover:brightness-110"
+                className="inline-flex items-center justify-center bg-acid text-black px-8 py-4 rounded-pill shadow-acid text-small font-semibold no-underline hover:brightness-110"
               >
                 Abrir mi cuenta gratis →
               </Link>
               <Link
                 href="/es/demo"
-                className="inline-flex items-center justify-center border border-warm-200 text-ink px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:bg-paper"
+                className="inline-flex items-center justify-center border border-warm-200 text-ink px-8 py-4 rounded-md text-small font-semibold no-underline hover:bg-paper"
               >
                 Reserva una demo
               </Link>
@@ -229,14 +229,14 @@ export default function AiAnalyticsEsPage() {
       <LogosStripEs />
 
       {/* CONNECT */}
-      <section id="connect" className="py-24 border-t border-warm-100 bg-white">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
-          <div className="max-w-[760px] mb-12">
+      <section id="connect" className="border-t border-warm-100 bg-white py-16 sm:py-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+          <div className="max-w-text mb-12">
             <span className="eyebrow mb-5 block">Conéctalo</span>
             <h2 className={h2Class} style={h2Style}>
               ¿Cómo conectas tu agente?
             </h2>
-            <p className="mt-6 text-[16.5px] leading-[1.65] text-ink-soft">
+            <p className="mt-6 text-body leading-[1.65] text-ink-soft">
               Lo habitual es empezar con el servidor MCP alojado. Estos son sus pasos; la clave de API y el servidor local
               están en la tabla de abajo. El dato que hay detrás de las tres vías es{" "}
               <Link href="/es/agentes-ia/datos-medidos" className={linkClass}>
@@ -248,21 +248,21 @@ export default function AiAnalyticsEsPage() {
               </Link>
               ; el identificador de sesión se renueva con clave nueva cada día.
             </p>
-            <p className="mt-4 text-[16.5px] leading-[1.65] text-ink-soft">
+            <p className="mt-4 text-body leading-[1.65] text-ink-soft">
               Los resultados de las consultas llegan al asistente que eliges y su proveedor los trata bajo sus propias
               condiciones. Revisa dónde trata los datos y sus condiciones de uso antes de conectarlo.
             </p>
           </div>
-          <div className="max-w-[860px]">
+          <div className="max-w-mid">
             <HowToSteps steps={mcpSetupStepsEs} />
           </div>
         </div>
       </section>
 
       {/* THREE WAYS */}
-      <section className="py-24 border-t border-warm-100 bg-paper">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
-          <div className="max-w-[760px] mb-14">
+      <section className="border-t border-warm-100 bg-paper py-16 sm:py-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+          <div className="max-w-text mb-14">
             <span className="eyebrow mb-5 block">Tres formas de entrar</span>
             <h2 className={h2Class} style={h2Style}>
               ¿Qué vía te conviene?
@@ -273,7 +273,7 @@ export default function AiAnalyticsEsPage() {
               <thead className="bg-paper border-b border-warm-100">
                 <tr>
                   {["Vía", "Para quién", "Qué necesitas", "Alcance"].map((h) => (
-                    <th key={h} className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
+                    <th key={h} className="px-6 py-4 font-mono text-label uppercase tracking-[0.12em] text-ink-soft">
                       {h}
                     </th>
                   ))}
@@ -282,16 +282,16 @@ export default function AiAnalyticsEsPage() {
               <tbody>
                 {connectWays.map((row, i) => (
                   <tr key={row.way} className={i !== connectWays.length - 1 ? "border-b border-warm-100" : ""}>
-                    <td className="px-6 py-4 text-[15px] text-ink font-semibold align-top">{row.way}</td>
-                    <td className="px-6 py-4 text-[15px] text-ink-soft align-top">{row.who}</td>
-                    <td className="px-6 py-4 text-[15px] text-ink-soft align-top">{row.need}</td>
-                    <td className="px-6 py-4 text-[15px] text-ink-soft align-top">{row.scope}</td>
+                    <td className="px-6 py-4 text-small text-ink font-semibold align-top">{row.way}</td>
+                    <td className="px-6 py-4 text-small text-ink-soft align-top">{row.who}</td>
+                    <td className="px-6 py-4 text-small text-ink-soft align-top">{row.need}</td>
+                    <td className="px-6 py-4 text-small text-ink-soft align-top">{row.scope}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="mt-6 text-[14px] leading-[1.6] text-ink-soft max-w-[820px]">
+          <p className="mt-6 text-small leading-[1.6] text-ink-soft max-w-text">
             Comprobado con la documentación el 10 de diciembre de 2026. La configuración cliente por cliente está en la{" "}
             <a href="/docs/integrations/mcp-server/" className={linkClass}>
               referencia del servidor MCP
@@ -318,9 +318,9 @@ export default function AiAnalyticsEsPage() {
       </section>
 
       {/* COMPARISON */}
-      <section className="py-24 border-t border-warm-100 bg-white">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
-          <div className="max-w-[760px] mb-14">
+      <section className="border-t border-warm-100 bg-white py-16 sm:py-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+          <div className="max-w-text mb-14">
             <span className="eyebrow mb-5 block">Cara a cara</span>
             <h2 className={h2Class} style={h2Style}>
               IA genérica sobre un almacén de datos frente a analítica nativa para IA.
@@ -330,19 +330,19 @@ export default function AiAnalyticsEsPage() {
             <table className="w-full text-left min-w-[640px]">
               <thead className="bg-paper border-b border-warm-100">
                 <tr>
-                  <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">Propiedad</th>
-                  <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
+                  <th className="px-6 py-4 font-mono text-label uppercase tracking-[0.12em] text-ink-soft">Propiedad</th>
+                  <th className="px-6 py-4 font-mono text-label uppercase tracking-[0.12em] text-ink-soft">
                     LLM + almacén de datos en bruto
                   </th>
-                  <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-brand">Sealmetrics</th>
+                  <th className="px-6 py-4 font-mono text-label uppercase tracking-[0.12em] text-brand">Sealmetrics</th>
                 </tr>
               </thead>
               <tbody>
                 {comparisonRows.map((row, i) => (
                   <tr key={row.feature} className={i !== comparisonRows.length - 1 ? "border-b border-warm-100" : ""}>
-                    <td className="px-6 py-4 text-[15px] text-ink font-medium">{row.feature}</td>
-                    <td className="px-6 py-4 text-[15px] text-ink-soft">{row.generic}</td>
-                    <td className="px-6 py-4 text-[15px] text-ink font-semibold">{row.native}</td>
+                    <td className="px-6 py-4 text-small text-ink font-medium">{row.feature}</td>
+                    <td className="px-6 py-4 text-small text-ink-soft">{row.generic}</td>
+                    <td className="px-6 py-4 text-small text-ink font-semibold">{row.native}</td>
                   </tr>
                 ))}
               </tbody>
@@ -352,9 +352,9 @@ export default function AiAnalyticsEsPage() {
       </section>
 
       {/* USE CASES */}
-      <section className="py-24 border-t border-warm-100 bg-paper">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
-          <div className="max-w-[760px] mb-14">
+      <section className="border-t border-warm-100 bg-paper py-16 sm:py-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+          <div className="max-w-text mb-14">
             <span className="eyebrow mb-5 block">Para quién es</span>
             <h2 className={h2Class} style={h2Style}>
               Una conexión, todos los roles.
@@ -363,11 +363,11 @@ export default function AiAnalyticsEsPage() {
           <div className="grid md:grid-cols-2 gap-6">
             {useCases.map((u) => (
               <div key={u.role} className="rounded-2xl border border-warm-100 bg-white p-8">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
+                <span className="font-mono text-label uppercase tracking-[0.14em] font-semibold text-brand">
                   {u.role}
                 </span>
-                <h3 className="mt-3 text-[22px] font-semibold text-ink leading-[1.25]">{u.headline}</h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-ink-soft">{u.body}</p>
+                <h3 className="mt-3 text-h3 font-semibold text-ink leading-[1.25]">{u.headline}</h3>
+                <p className="mt-3 text-small leading-[1.6] text-ink-soft">{u.body}</p>
               </div>
             ))}
           </div>
@@ -375,17 +375,17 @@ export default function AiAnalyticsEsPage() {
       </section>
 
       {/* NOT THE RIGHT TOOL */}
-      <section className="py-24 border-t border-warm-100 bg-white">
-        <div className="max-w-[920px] mx-auto px-5 sm:px-10">
+      <section className="border-t border-warm-100 bg-white py-16 sm:py-20">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className={h2Class} style={h2Style}>
             ¿Cuándo Sealmetrics no es la herramienta adecuada?
           </h2>
-          <p className="mt-6 text-[16.5px] leading-[1.65] text-ink-soft">
+          <p className="mt-6 text-body leading-[1.65] text-ink-soft">
             Elige otra cosa si necesitas alguna de estas:
           </p>
           <ul className="mt-6 space-y-3">
             {notRight.map((line) => (
-              <li key={line} className="flex gap-3 text-[15px] leading-[1.55] text-ink-soft">
+              <li key={line} className="flex gap-3 text-small leading-[1.55] text-ink-soft">
                 <span className="text-brand font-bold mt-0.5" aria-hidden>
                   →
                 </span>
@@ -393,7 +393,7 @@ export default function AiAnalyticsEsPage() {
               </li>
             ))}
           </ul>
-          <p className="mt-10 text-[15px] leading-[1.6] text-ink-soft">
+          <p className="mt-10 text-small leading-[1.6] text-ink-soft">
             Relacionado:{" "}
             <Link href="/es/agentes-ia/datos-en-tiempo-real" className={linkClass}>
               datos en tiempo real
@@ -408,10 +408,10 @@ export default function AiAnalyticsEsPage() {
             </Link>
             .
           </p>
-          <p className="mt-6 text-[14px] leading-[1.6] text-ink-soft">
+          <p className="mt-6 text-small leading-[1.6] text-ink-soft">
             <strong>Qué significa &laquo;verificada&raquo; aquí.</strong> {CAVEAT.es}
           </p>
-          <p className="mt-3 text-[13px] leading-[1.6] text-ink-soft">{OWNER.es}</p>
+          <p className="mt-3 text-small leading-[1.6] text-ink-soft">{OWNER.es}</p>
         </div>
       </section>
 

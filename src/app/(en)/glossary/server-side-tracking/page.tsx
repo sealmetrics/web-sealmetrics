@@ -45,7 +45,7 @@ export default function ServerSideTrackingPage() {
       <JsonLd data={definedTermSchema({ name: "Server-Side Tracking", description: "Data collection method where events are processed on the server rather than the browser.", url: "/glossary/server-side-tracking", related: [{ name: "First-Party Data Collection", url: "/glossary/first-party-data-collection" }, { name: "Cookieless Analytics", url: "/glossary/cookieless-analytics" }, { name: "Ad Blocker Impact on Analytics", url: "/glossary/ad-blocker-analytics-impact" }, { name: "Event Tracking", url: "/glossary/event-tracking" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Server-Side Tracking", url: "/glossary/server-side-tracking" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Server-Side Tracking</h1>

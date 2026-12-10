@@ -42,7 +42,7 @@ export default function DataSamplingEsPage() {
       <JsonLd data={definedTermSchema({ name: "Muestreo de datos", description: "Técnica por la que una herramienta de analítica analiza un subconjunto de datos y extrapola el resultado.", url: "/es/glossary/data-sampling", related: [{ name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Tracking de eventos", url: glossaryHref("event-tracking", "es") }, { name: "Atribución de ingresos", url: glossaryHref("revenue-attribution", "es") }, { name: "Modelo de atribución", url: glossaryHref("attribution-model", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Muestreo de datos", url: "/es/glossary/data-sampling" }], "es")} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Qué es el muestreo de datos en analítica?</h1>

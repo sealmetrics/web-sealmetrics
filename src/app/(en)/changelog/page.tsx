@@ -193,7 +193,7 @@ export default function ChangelogPage() {
       <JsonLd data={breadcrumbSchema([{ name: "Changelog", url: "/changelog" }])} />
       {/* Hero */}
       <section className="pt-12 pb-20 bg-white">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="max-w-text">
             <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
               Changelog
@@ -209,7 +209,7 @@ export default function ChangelogPage() {
 
       {/* Entries */}
       <section className="pb-20 bg-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           {entries.map((entry) => (
             <div key={entry.date} className="mb-16 last:mb-0">
               <h2 className="font-serif text-lede font-medium text-text-primary mb-8 pb-3 border-b border-warm-200">

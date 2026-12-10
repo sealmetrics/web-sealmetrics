@@ -41,7 +41,7 @@ export default function Page() {
       <JsonLd data={definedTermSchema({ name: "Pérdida de datos en analítica", description: "La brecha entre tráfico real y tráfico observable por las herramientas con cookies.", url: "/es/glossary/data-loss-in-analytics", related: [{ name: "Plataforma de gestión de consentimiento", url: "/glossary/consent-management-platform" }, { name: "Impacto del bloqueador en analítica", url: "/glossary/ad-blocker-analytics-impact" }, { name: "Intelligent Tracking Prevention", url: "/glossary/intelligent-tracking-prevention" }, { name: "Analítica sin cookies", url: "/es/glossary/cookieless-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Pérdida de datos en analítica", url: "/es/glossary/data-loss-in-analytics" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Pérdida de datos en analítica</h1>

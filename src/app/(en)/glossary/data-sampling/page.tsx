@@ -44,7 +44,7 @@ export default function DataSamplingPage() {
       <JsonLd data={definedTermSchema({ name: "Data Sampling", description: "A technique where analytics tools analyze a subset of data and extrapolate results.", url: "/glossary/data-sampling", related: [{ name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }, { name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Bounce Rate", url: "/glossary/bounce-rate" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Data Sampling", url: "/glossary/data-sampling" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
 
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>

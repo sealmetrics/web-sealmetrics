@@ -24,7 +24,7 @@ export function CheckoutStatus({
 }) {
   return (
     <section className="bg-paper-white border-b border-hairline min-h-[70vh]">
-      <div className="max-w-page mx-auto px-5 sm:px-10 pt-16 pb-20 md:pt-20 pb-20">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] pt-16 pb-20 md:pt-20 pb-20">
         <div className="max-w-mid">
           <span className="eyebrow mb-6 block">{eyebrow}</span>
           <h1 className="h-display mt-4">

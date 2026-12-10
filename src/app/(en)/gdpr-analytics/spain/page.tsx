@@ -128,7 +128,7 @@ export default function GdprAnalyticsSpainPage() {
       />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Country — Spain · AEPD
           </span>
@@ -172,7 +172,7 @@ export default function GdprAnalyticsSpainPage() {
       />
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">The 4 conditions of the AEPD exemption</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             The AEPD guide is less prescriptive than the CNIL&rsquo;s
@@ -204,7 +204,7 @@ export default function GdprAnalyticsSpainPage() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">Public-sector and regulated industries</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             Spanish public-sector procurement (administraciones
@@ -231,7 +231,7 @@ export default function GdprAnalyticsSpainPage() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">Spanish primary sources</h2>
           <ul className="mt-8 space-y-3 text-small leading-[1.7] text-muted-light list-none pl-0">
             <li className="flex gap-3">
@@ -257,7 +257,7 @@ export default function GdprAnalyticsSpainPage() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section text-center">Common DPO questions</h2>
           <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
             {faqs.map((f) => (
@@ -273,7 +273,7 @@ export default function GdprAnalyticsSpainPage() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
             <Link href="/cookieless-analytics" className="group block border border-line-light rounded-card p-7 bg-paper-white no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">

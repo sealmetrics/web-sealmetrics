@@ -93,7 +93,7 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper pt-10 md:pt-12 pb-16">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <span className="eyebrow mb-5">Use cases</span>
           <h1 className="h-display mt-5" style={{ maxWidth: "24ch" }}>
             What teams actually <em>hire us to do.</em>
@@ -118,7 +118,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {useCases.map((u) => (
               <Link

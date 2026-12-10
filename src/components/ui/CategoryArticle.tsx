@@ -176,7 +176,7 @@ export function CategoryArticle(p: CategoryPageProps) {
 
       <article className="pb-20 bg-paper-white">
         <header className="bg-night text-text-dark pt-28 pb-10 sm:pb-12">
-          <div className="max-w-text mx-auto px-6 sm:px-10">
+          <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
             <div className="mb-8">
               <Breadcrumbs items={p.crumbs} locale={p.locale} tone="dark" flush />
             </div>
@@ -187,7 +187,7 @@ export function CategoryArticle(p: CategoryPageProps) {
             {p.pills?.length ? <Pills items={p.pills} /> : null}
           </div>
         </header>
-        <div className="max-w-text mx-auto px-6 sm:px-10 pt-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))] pt-8">
           <PostByline
             {...p.dates}
             readTime={p.readTime}
@@ -311,7 +311,7 @@ export function GlossaryArticle(p: {
       <JsonLd data={p.definedTermSchema} />
       <JsonLd data={breadcrumbSchema(p.crumbSchema, p.locale)} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           <header className="mb-12">
             <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               {es ? "Definición" : "Definition"}

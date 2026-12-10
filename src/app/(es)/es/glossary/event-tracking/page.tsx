@@ -42,7 +42,7 @@ export default function EventTrackingEsPage() {
       <JsonLd data={definedTermSchema({ name: "Tracking de eventos", description: "Registrar interacciones concretas del visitante más allá de las páginas vistas, como clics, envíos de formulario o reproducciones de vídeo.", url: "/es/glossary/event-tracking", related: [{ name: "Tracking server-side", url: glossaryHref("server-side-tracking", "es") }, { name: "Atribución de ingresos", url: glossaryHref("revenue-attribution", "es") }, { name: "Modelo de atribución", url: glossaryHref("attribution-model", "es") }, { name: "Muestreo de datos", url: glossaryHref("data-sampling", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Tracking de eventos", url: "/es/glossary/event-tracking" }], "es")} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Qué es el tracking de eventos?</h1>

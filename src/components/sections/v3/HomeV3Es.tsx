@@ -5,8 +5,8 @@ import { ClientLogosGrid } from "./ClientLogos";
 
 export function LogosStripEs() {
   return (
-    <section className="py-14 bg-paper-white border-t border-line-light">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+    <section className="py-16 sm:py-20 bg-paper-white border-t border-line-light">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="mb-9">
           <div className="flex justify-between items-baseline flex-wrap gap-4">
             {/* h2: encabezado de <section> de primer nivel, reutilizado en

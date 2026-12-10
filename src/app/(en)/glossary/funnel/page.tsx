@@ -43,7 +43,7 @@ export default function FunnelPage() {
       <JsonLd data={definedTermSchema({ name: "Funnel", description: "An ordered sequence of steps toward a conversion, measured by drop-off between the steps.", url: "/glossary/funnel", related: [{ name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }, { name: "Bounce Rate", url: "/glossary/bounce-rate" }, { name: "Cohort", url: "/glossary/cohort" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Funnel", url: "/glossary/funnel" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
 
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>

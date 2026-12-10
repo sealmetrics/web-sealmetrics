@@ -56,7 +56,7 @@ export function ScoreBanner({ answers }: ScoreBannerProps) {
 
   return (
     <section className="pt-28 pb-12 bg-warm-900 section-dark">
-      <div className="max-w-mid mx-auto px-5 sm:px-8">
+      <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
         <div className="flex flex-col md:flex-row md:items-center gap-8 md:gap-12">
           {/* Score */}
           <div className="flex items-end gap-3 flex-shrink-0">

@@ -91,7 +91,7 @@ export function VsGA4GapStatsV3({ locale = "en" as Locale }) {
 
   return (
     <section className="bg-paper border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
           <div>
             <span className="eyebrow mb-5">{data.eyebrow}</span>
@@ -203,7 +203,7 @@ export function DashboardPatternsV3({ locale = "en" as Locale }) {
 
   return (
     <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-14">
           <div>
             <span className="eyebrow mb-5">{t.eyebrow}</span>
@@ -424,7 +424,7 @@ export function VsGA4TableV3({ locale = "en" as Locale }) {
 
   return (
     <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
           <div>
             <span className="eyebrow mb-5">
@@ -572,7 +572,7 @@ export function RunBothV3({ locale = "en" as Locale }) {
 
   return (
     <section className="bg-paper border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
           <div>
             <span className="eyebrow mb-5">{data.eyebrow}</span>

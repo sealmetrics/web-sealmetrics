@@ -144,7 +144,7 @@ export default function McpDocsPage() {
       <JsonLd data={faqPageSchema(faqs, "/docs/mcp")} />
 
       <section className="bg-paper border-b border-line-light">
-        <div className="max-w-page mx-auto px-5 sm:px-10 pt-16 pb-20 md:pt-20 pb-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] pt-16 pb-20 md:pt-20 pb-20">
           <div className="max-w-mid">
             <span className="eyebrow mb-6 block">Connector reference</span>
             <h1 className="h-display mt-4">
@@ -168,7 +168,7 @@ export default function McpDocsPage() {
       </section>
 
       <section className="border-t border-line-light bg-paper py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "var(--text-h2)" }}>
             At a glance
           </h2>
@@ -190,7 +190,7 @@ export default function McpDocsPage() {
       </section>
 
       <section className="border-t border-line-light bg-paper-white py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "var(--text-h2)" }}>
             How authorisation works
           </h2>
@@ -220,7 +220,7 @@ export default function McpDocsPage() {
       </section>
 
       <section className="border-t border-line-light bg-paper py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10 grid md:grid-cols-2 gap-14">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] grid md:grid-cols-2 gap-14">
           <div>
             <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "var(--text-h2)" }}>
               What it can do
@@ -266,7 +266,7 @@ export default function McpDocsPage() {
       </section>
 
       <section className="border-t border-line-light bg-paper-white py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "var(--text-h2)" }}>
             Connecting a client
           </h2>
@@ -307,7 +307,7 @@ export default function McpDocsPage() {
       </section>
 
       <section className="border-t border-line-light bg-paper py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <h2 className="font-semibold text-ink tracking-[-0.03em] leading-[1.05]" style={{ fontSize: "var(--text-h2)" }}>
             Data handling
           </h2>
@@ -343,7 +343,7 @@ export default function McpDocsPage() {
       </section>
 
       <section className="border-t border-line-light bg-paper-white py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <FaqSection items={faqs} locale="en" />
           <div data-md="skip" className="mt-16 flex flex-col sm:flex-row gap-3 flex-wrap">
             <Link

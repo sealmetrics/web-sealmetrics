@@ -71,7 +71,7 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Author profile
           </span>
@@ -96,7 +96,7 @@ export default function Page() {
       />
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>Background</span>
           <h2 className="h-section mt-5">20 years watching teams decide with <em>data they didn&apos;t trust.</em></h2>
 
@@ -115,7 +115,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>Areas of expertise</span>
           <h2 className="h-section mt-5">What Rafa <em>writes and speaks about.</em></h2>
           <div className="grid md:grid-cols-2 gap-3 mt-10">
@@ -137,7 +137,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>Published on</span>
           <h2 className="h-section mt-5">Where to <em>read more.</em></h2>
           <ul className="mt-10 space-y-4 text-body text-ink">

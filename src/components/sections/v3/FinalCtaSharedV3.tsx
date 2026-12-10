@@ -45,7 +45,7 @@ export function FinalCtaSharedV3({
 
   return (
     <section className="bg-white border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="bg-night text-white rounded-card px-12 text-center relative overflow-hidden py-16 sm:py-20">
           <div
             aria-hidden

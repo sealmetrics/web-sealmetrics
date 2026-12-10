@@ -22,7 +22,7 @@ export function NotFoundContent() {
 
   return (
     <section className="pt-40 pb-20 bg-paper-white min-h-[70vh] flex items-center">
-      <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
         <p
           className="font-mono font-medium text-dim-light leading-none mb-8 tabular-nums"
           style={{ fontSize: "var(--text-close)" }}

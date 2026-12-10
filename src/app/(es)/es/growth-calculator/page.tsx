@@ -38,7 +38,7 @@ export default function Page() {
       <JsonLd data={webApplicationSchema({ name: "Calculadora de crecimiento", description: "Estima el crecimiento potencial al cambiar a una analítica medida, no modelada.", url: "/es/growth-calculator" })} />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-10">
-        <div className="max-w-mid mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Calculadora de crecimiento</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             ¿Cuánto crecimiento <em>se esconde</em> en tu tráfico sin medir?
@@ -50,7 +50,7 @@ export default function Page() {
       </section>
 
       <section className="pb-20 bg-paper-white">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <Calculator locale="es" />
         </div>
       </section>

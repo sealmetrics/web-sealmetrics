@@ -56,7 +56,7 @@ const LOST_HATCH = {
 function Hero() {
   return (
     <section className="relative overflow-hidden bg-paper pt-10 md:pt-14 pb-14">
-      <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
         <div className="inline-flex items-center gap-3 bg-paper-white border border-line-light rounded-full px-4 py-1.5 text-small text-ink mb-10">
           <span className="bg-line-light text-ink px-2.5 py-1 rounded-chip text-label font-semibold font-mono tracking-[0.08em] uppercase">
             Audited
@@ -136,7 +136,7 @@ function WhereDataDies() {
 
   return (
     <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="max-w-[52ch] mb-12">
           <span className="eyebrow mb-5">The problem, in one picture</span>
           <h2 className="h-section mt-5">
@@ -245,7 +245,7 @@ function ChannelDistortion() {
 
   return (
     <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="max-w-[54ch] mb-12">
           <span className="eyebrow mb-5">The shape of the loss</span>
           <h2 className="h-section mt-5">
@@ -381,7 +381,7 @@ function ChannelDistortion() {
 function CfoObjection() {
   return (
     <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="max-w-[54ch] mb-12">
           <span className="eyebrow mb-5">The legitimate objection</span>
           <h2 className="h-section mt-5">
@@ -441,7 +441,7 @@ function CfoObjection() {
 function FiveOutcomes() {
   return (
     <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="max-w-[52ch] mb-12">
           <span className="eyebrow mb-5">What changes with Sealmetrics</span>
           <h2 className="h-section mt-5">
@@ -616,7 +616,7 @@ function CmoOutcomes() {
 
   return (
     <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="max-w-[54ch] mb-12">
           <span className="eyebrow mb-5">What this buys you</span>
           <h2 className="h-section mt-5">
@@ -672,7 +672,7 @@ function Mechanism() {
 
   return (
     <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="max-w-[52ch] mb-12">
           <span className="eyebrow mb-5">The obvious question</span>
           <h2 className="h-section mt-5">
@@ -736,7 +736,7 @@ function ProofSlab() {
           background: "radial-gradient(circle,rgba(203,255,61,0.18),transparent 70%)",
         }}
       />
-      <div className="max-w-page mx-auto px-5 sm:px-10 relative">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] relative">
         <div className="max-w-[56ch] mb-12">
           <span className="eyebrow mb-5">Audited, not claimed</span>
           <h2 className="h-section mt-5 text-white">
@@ -803,7 +803,7 @@ function ComparisonAnchor() {
 
   return (
     <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <div className="grid md:grid-cols-[1.1fr_1fr] gap-10 md:gap-16 items-end mb-12">
           <div>
             <span className="eyebrow mb-5">The comparison that matters</span>
@@ -885,7 +885,7 @@ function CrossIcon() {
 }
 
 function PrivateAI() {
-  return <section className="bg-paper-white py-16 sm:py-20"><div className="max-w-mid mx-auto px-5"><h2 className="h-section">Your assistant, your processing terms</h2><p>The hosted Sealmetrics MCP server is read-only. Results go to the assistant you connect and are processed under its provider’s terms. Review its processing location and data-use policy.</p></div></section>;
+  return <section className="bg-paper-white py-16 sm:py-20"><div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]"><h2 className="h-section">Your assistant, your processing terms</h2><p>The hosted Sealmetrics MCP server is read-only. Results go to the assistant you connect and are processed under its provider’s terms. Review its processing location and data-use policy.</p></div></section>;
 }
 
 /* ============================================
@@ -979,7 +979,7 @@ export default function WhySealmetricsPage() {
       />
 
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <QuickAnswer>
             <p>
               Sealmetrics is cookieless, aggregate analytics for EU online retail and marketing

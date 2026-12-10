@@ -148,7 +148,7 @@ export default function RegGapAnalysisPage() {
 
       {/* HERO */}
       <section className="bg-paper border-b border-line-light">
-        <div className="max-w-page mx-auto px-5 sm:px-10 pt-20 pb-20 md:pt-28 pb-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] pt-20 pb-20 md:pt-28 pb-20">
           <div className="max-w-mid">
             <span className="eyebrow mb-6 block">Regulatory gap analysis</span>
             <h1
@@ -208,7 +208,7 @@ export default function RegGapAnalysisPage() {
 
       {/* REQUIREMENTS MATRIX */}
       <section className="border-t border-line-light bg-paper-white py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="max-w-text mb-16">
             <span className="eyebrow mb-5 block">The framework</span>
             <h2
@@ -259,7 +259,7 @@ export default function RegGapAnalysisPage() {
 
       {/* SELF-ASSESSMENT */}
       <section className="border-t border-line-light bg-paper py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10 grid md:grid-cols-[1fr_1.1fr] gap-16 items-start">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] grid md:grid-cols-[1fr_1.1fr] gap-16 items-start">
           <div>
             <span className="eyebrow mb-5 block">Score your stack</span>
             <h2
@@ -306,7 +306,7 @@ export default function RegGapAnalysisPage() {
 
       {/* CONTEXT / LINKS */}
       <section className="border-t border-line-light bg-paper-white py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="max-w-text">
             <span className="eyebrow mb-5 block">From analysis to evidence</span>
             <h2

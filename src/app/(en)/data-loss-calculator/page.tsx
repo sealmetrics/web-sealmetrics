@@ -44,7 +44,7 @@ export default function Page() {
       <JsonLd data={webApplicationSchema({ name: "Data Loss Calculator", description: "Estimate how much traffic and revenue GA4 would miss, based on the consent rejection we see across our clients.", url: "/data-loss-calculator" })} />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-10">
-        <div className="max-w-mid mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Data loss calculator
           </span>
@@ -58,13 +58,13 @@ export default function Page() {
       </section>
 
       <section className="pb-20 bg-paper-white">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <Calculator />
         </div>
       </section>
 
       <section className="bg-white border-t border-warm-100 py-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <QuickAnswer>
             <p>
               Cookie-based analytics like{" "}

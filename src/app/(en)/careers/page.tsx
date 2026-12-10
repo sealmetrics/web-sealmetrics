@@ -113,7 +113,7 @@ export default function CareersPage() {
 
       {/* Hero */}
       <section className="bg-paper-white pt-24 md:pt-28 pb-16">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Work with us
           </span>
@@ -142,7 +142,7 @@ export default function CareersPage() {
 
       {/* Why no CVs */}
       <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Why we hire this way
           </span>
@@ -183,7 +183,7 @@ export default function CareersPage() {
 
       {/* Teams */}
       <section className="bg-paper-white border-t border-warm-100 py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             The teams
           </span>
@@ -210,7 +210,7 @@ export default function CareersPage() {
 
       {/* What counts as signal */}
       <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             What we look at
           </span>
@@ -242,7 +242,7 @@ export default function CareersPage() {
 
       {/* Apply */}
       <section id="apply" className="bg-paper-white border-t border-warm-100 py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-14 lg:gap-20 items-start">
             <div>
               <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
@@ -294,7 +294,7 @@ export default function CareersPage() {
 
       {/* FAQ */}
       <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Questions
           </span>

@@ -53,7 +53,7 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-12">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           <span className="eyebrow mb-5">Free measurement audit</span>
           <h1 className="h-display mt-5">
             See how much revenue your analytics is{" "}
@@ -77,7 +77,7 @@ export default function Page() {
           thinnest indexable page on the site. What the audit actually is, and
           what it is not, is the part a reader and an AI engine both need. */}
       <section className="bg-paper border-t border-hairline py-16 sm:py-20">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           <h2 className="text-title md:text-h2 font-semibold tracking-[-0.045em] leading-[0.95] text-ink">
             What you get back
           </h2>
@@ -150,7 +150,7 @@ export default function Page() {
       </section>
 
       <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           <AuditForm locale="en" />
           <p className="text-center text-small text-ink-soft mt-6">
             Your data stays in the EU. We don&apos;t share submissions with

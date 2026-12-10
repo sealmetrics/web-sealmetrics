@@ -43,7 +43,7 @@ export default function UtmParametersPage() {
       <JsonLd data={definedTermSchema({ name: "UTM Parameters", description: "Query-string tags appended to links so the destination site can attribute the visit to a source, medium and campaign.", url: "/glossary/utm-parameters", related: [{ name: "Last-Click Attribution", url: "/glossary/last-click-attribution" }, { name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "UTM Parameters", url: "/glossary/utm-parameters" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
 
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>

@@ -62,7 +62,7 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "Integraciones", url: "/es/integrations" }])} />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Integraciones nativas</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Encaja en el <em>stack que ya usas.</em>
@@ -90,7 +90,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {groups.map((g) => (
               <article key={g.title} className="bg-paper-white border border-line-light rounded-card p-7">
@@ -112,7 +112,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="grid md:grid-cols-2 gap-14 md:gap-20 items-center">
             <div>
               <span className="inline-block font-mono text-label font-semibold uppercase tracking-[0.12em] text-brand bg-acid-dim px-3 py-1 rounded-chip mb-5">
