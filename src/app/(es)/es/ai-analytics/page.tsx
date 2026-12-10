@@ -179,7 +179,6 @@ export default function AiAnalyticsEsPage() {
       <section className="bg-paper-white border-b border-warm-100">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-20 pb-24 md:pt-28 md:pb-32">
           <div className="max-w-[920px]">
-            <span className="eyebrow mb-6 block">Analítica con IA · Pilar 4 de 6</span>
             <h1
               className="font-semibold leading-[1.05] tracking-[-0.035em] text-ink"
               style={{ fontSize: "clamp(44px, 6.4vw, 88px)" }}
@@ -248,6 +247,10 @@ export default function AiAnalyticsEsPage() {
                 sin cookies y sin guardar nada en el navegador
               </Link>
               ; el identificador de sesión se renueva con clave nueva cada día.
+            </p>
+            <p className="mt-4 text-[16.5px] leading-[1.65] text-ink-soft">
+              Los resultados de las consultas llegan al asistente que eliges y su proveedor los trata bajo sus propias
+              condiciones. Revisa dónde trata los datos y sus condiciones de uso antes de conectarlo.
             </p>
           </div>
           <div className="max-w-[860px]">
