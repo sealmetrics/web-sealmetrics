@@ -36,7 +36,7 @@ export const CAVEAT: Record<L, string> = {
   en: "Verified means the figures can be compared with what your store's or hotel's backend records. It is not a third-party audit or a certification.",
   es: "Verificada significa que las cifras se pueden comparar con lo que registra el backend de tu tienda o de tu hotel. No es una auditoría de un tercero ni una certificación.",
 };
-const DISAMBIGUATION: Record<L, string> = {
+export const DISAMBIGUATION: Record<L, string> = {
   en: "We don't measure agents. We give your agents measured data.",
   es: "No medimos a los agentes. Damos a tus agentes datos medidos.",
 };
@@ -44,7 +44,7 @@ const INCAPTO: Record<L, string> = {
   en: "At Incapto, a Shopify store, Sealmetrics recorded 95.71% of the orders and 96.53% of the revenue of Shopify's Online Store channel between 14 June and 31 July 2026 (48 days): one store and one period, one case, not a benchmark. Over the same 48 days, GA4 did not record 29% of the visits and 45% of the page views that Sealmetrics measured ([Incapto case](/case-studies/incapto)).",
   es: "En Incapto, una tienda Shopify, Sealmetrics registró el 95,71 % de los pedidos y el 96,53 % de los ingresos del canal Online Store de Shopify entre el 14 de junio y el 31 de julio de 2026 (48 días): una tienda y un periodo, un caso, no un benchmark. En esos mismos 48 días, GA4 no registró el 29 % de las visitas ni el 45 % de las páginas vistas que midió Sealmetrics ([caso Incapto](/es/case-studies/incapto)).",
 };
-const OWNER: Record<L, string> = {
+export const OWNER: Record<L, string> = {
   en: "Published 10 December 2026. Owner: Sealmetrics Content team. Reviewed every quarter; next review: March 2027. Figures and sources are dated where they appear.",
   es: "Publicado el 10 de diciembre de 2026. Responsable: equipo de Content de Sealmetrics. Revisión trimestral; próxima revisión: marzo de 2027. Las cifras y las fuentes llevan su fecha donde aparecen.",
 };

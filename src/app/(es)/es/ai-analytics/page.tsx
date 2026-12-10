@@ -11,16 +11,24 @@ import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
 import { HowToSteps } from "@/components/ui/HowToSteps";
 import { mcpSetupStepsEs } from "@/lib/content/mcp-setup";
+import { CAVEAT, DISAMBIGUATION, MODIFIED, OWNER } from "@/lib/content/verified-analytics";
 import { V5Page } from "@/components/v5";
 
+/**
+ * Brief 18, pilar 4 "Se conecta en minutos" (versión ES de /ai-analytics). Fuentes y comprobación: ver la página EN.
+ */
+
+const TITLE = "Analítica con IA: conecta tu agente en minutos | Sealmetrics";
+const DESCRIPTION =
+  "Conecta Claude, ChatGPT o tu propio agente a datos de analítica medidos: servidor MCP alojado, clave de API o servidor local. Solo lectura, con los límites a la vista.";
+
 export const metadata: Metadata = {
-  title: "Analítica con IA — IA privada sobre datos medidos en la UE",
-  description:
-    "Analítica con IA fiable: dato medido sin cookies, MCP semántico e IA privada en la UE. Pregúntale a Claude o ChatGPT por tu revenue, sin cookies.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   openGraph: {
-    title: "Analítica con IA — IA privada sobre datos medidos en la UE",
+    title: TITLE,
     description:
-      "Apunta un LLM a datos incompletos de GA4 y se inventa las respuestas. Sealmetrics es analítica con IA bien hecha: dato medido, un MCP semántico e IA privada en la UE.",
+      "Tres formas de conectar un agente de IA a datos de analítica medidos, no modelados: el servidor MCP alojado, una clave de API o el servidor MCP local, y qué puede leer y escribir cada una.",
     type: "website",
     images: [ogImage("/es/ai-analytics/")],
     url: "https://sealmetrics.com/es/ai-analytics/",
@@ -30,8 +38,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Analítica con IA — IA privada sobre datos medidos en la UE",
-    description: "Dato medido, no modelado. Un MCP semántico. IA privada en la UE. Pregunta a tu analítica en lenguaje natural.",
+    title: TITLE,
+    description:
+      "Conecta un agente de IA a datos de analítica medidos: servidor MCP alojado, clave de API o servidor local, solo lectura salvo reglas de canal.",
     images: [ogImage("/es/ai-analytics/")],
   },
   alternates: {
@@ -40,122 +49,103 @@ export const metadata: Metadata = {
   },
   keywords: [
     "analítica con ia",
-    "ai analytics",
-    "analítica ia privada",
-    "analítica ia rgpd",
+    "conectar claude a analítica",
     "mcp analítica",
     "chatgpt analítica",
     "claude analítica",
     "analítica cookieless ia",
-    "analítica ia ue",
   ],
 };
+
+const CITABLE =
+  "Puedes conectar un agente de IA a Sealmetrics de tres formas: el servidor MCP alojado (una URL, OAuth 2.1 y 42 herramientas de solo lectura), la API REST con una clave de API o el servidor MCP local. Todo es de solo lectura salvo las reglas de canal, y solo el servidor local puede escribirlas, como borradores.";
 
 const faqs = [
   {
     q: "¿Qué es la analítica con IA?",
-    a: "La analítica con IA es la capacidad de consultar tu dato web y de revenue en lenguaje natural y obtener una respuesta directa — sin SQL, sin construir dashboards, sin abrir un ticket a un analista. Un modelo de lenguaje como Claude o ChatGPT lee tu analítica a través de un conector y devuelve el número, el diagnóstico o la siguiente acción. La trampa es que la respuesta solo es tan fiable como el dato de debajo: apunta un LLM a una analítica incompleta y basada en cookies y producirá respuestas seguras, bien formateadas y falsas. Sealmetrics es analítica con IA construida sobre dato agregado y sin cookies, con una capa semántica que el modelo no puede malinterpretar.",
-  },
-  {
-    q: "¿Existe analítica con IA diseñada pensando en el RGPD?",
-    a: "Sealmetrics es analítica con IA diseñada para cumplir el RGPD desde la arquitectura (autoevaluado, no certificado). La capa de medición no usa cookies ni guarda identificadores persistentes (el dato está seudonimizado, no es anónimo), y la capa de IA corre sobre infraestructura privada y alojada en la UE. Con LENS private AI, la inferencia corre sobre un modelo open-weight (gpt-oss-120b, Apache 2.0) alojado por Scaleway en París, mientras tu dato analítico permanece en la UE. Los datos de analítica se alojan y procesan solo en la UE, nunca se comparten con ninguna empresa y nunca se usa para entrenar modelos de terceros.",
+    a: "La analítica con IA consiste en preguntar por tus datos web y de ingresos en lenguaje natural a través de un asistente como Claude o ChatGPT, que lee tu analítica mediante un conector y devuelve la cifra o el diagnóstico. La respuesta solo es tan fiable como el dato que hay debajo: un asistente que lee datos modelados o incompletos da respuestas seguras que no puedes comprobar. Sealmetrics da a tu asistente datos medidos, no modelados, agregados y seudonimizados.",
   },
   {
     q: "¿Puedo conectar ChatGPT o Claude a mi analítica?",
-    a: "Sí. Sealmetrics incluye un servidor Model Context Protocol (MCP) cuyo endpoint alojado ofrece más de 40 herramientas de solo lectura. Conéctalo desde Claude, ChatGPT, Cursor o Claude Code en mcp.sealmetrics.com y pregunta directamente a tu analítica — revenue por canal, conversiones, rendimiento de landing pages, desperdicio de campañas. Cada herramienta mapea un concepto de negocio a una métrica canónica, así que el modelo llama a un contrato documentado en lugar de adivinar sobre columnas en bruto. Puedes usar la IA privada de Sealmetrics o traer tu propia clave de Anthropic, OpenAI, Gemini o DeepSeek — eliges el algoritmo, no el dato.",
+    a: "Sí, de tres formas. El servidor MCP alojado en mcp.sealmetrics.com es una URL sin instalación y con 42 herramientas de solo lectura; funciona con Claude, ChatGPT, Cursor, Codex y cualquier cliente con MCP remoto. La API REST con una clave de API sirve para tu propio agente o script. El servidor MCP local se ejecuta en tu equipo y además permite que un asistente redacte borradores de reglas de canal. Los pasos están en esta página.",
   },
   {
-    q: "¿Qué es la IA privada para analítica?",
-    a: "IA privada significa que el modelo de lenguaje que lee tu dato corre sobre infraestructura de la que controlas los límites, no sobre un endpoint público compartido. Con Sealmetrics LENS private AI, la inferencia corre sobre el modelo open-weight gpt-oss-120b alojado por Scaleway en París — dentro de la UE, nunca compartido con terceros, nunca usado para entrenar modelos externos. Enterprise puede tener una instancia dedicada y no compartida — solo por contacto comercial. Está disponible y se puede contratar ahora, no es una beta.",
+    q: "¿En qué se diferencia de poner ChatGPT encima de GA4?",
+    a: "En dos cosas, comparadas en igualdad de condiciones. Primero, el dato: GA4 puede rellenar huecos con datos modelados, mientras que Sealmetrics informa solo de datos medidos, agregados y seudonimizados. Segundo, la interfaz: un asistente sobre un almacén de datos en bruto tiene que adivinar qué campo es el revenue, mientras que el MCP de Sealmetrics expone herramientas con nombre, cada una con su definición publicada en la documentación. La atribución es a último clic, por sesión.",
   },
   {
-    q: "¿En qué se diferencia esto de poner ChatGPT encima de GA4?",
-    a: "Dos diferencias, ambas estructurales. Primero, el dato: GA4 se basa en cookies y depende del consentimiento, así que en la UE suele capturar una fracción del tráfico real — un LLM que razona sobre él es seguro y falso. Sealmetrics mide el tráfico sin cookies y en agregado. Segundo, la interfaz: un warehouse abierto obliga al modelo a adivinar cuál de cientos de campos significa «revenue», lo que produce números plausibles pero falsos. El MCP de Sealmetrics expone herramientas con nombre y una definición canónica cada una, así que el modelo no puede malinterpretar el esquema. El dato agregado más una superficie acotada atajan ambos modos de fallo.",
+    q: "¿La conexión es de solo lectura?",
+    a: "El servidor MCP alojado es de solo lectura por diseño: no puede escribir nada. Una clave de API es de solo lectura salvo por dos permisos opcionales de reglas de canal. Solo el servidor MCP local puede escribir, y únicamente borradores de reglas de canal. Nada escribe en tu medición ni en tus informes.",
   },
   {
-    q: "¿La analítica con IA necesita cookies o dato personal?",
-    a: "No tiene por qué. Sealmetrics mide eventos agregados sin cookies, sin localStorage, sin identificador persistente guardado (el hash del dispositivo se vuelve a cifrar cada día en nuestros servidores con una clave que después se destruye), y atribuye el revenue a último clic a nivel de evento. Como no hay identificador persistente por construcción, la capa de IA no puede reconstruir un journey individual ni ejecutar modelos multi-touch — solo responde lo que el dato agregado puede responder, que es justo lo que mantiene las respuestas honestas.",
+    q: "¿Sealmetrics mide agentes de IA?",
+    a: "No. No medimos a los agentes. Damos a tus agentes datos medidos. La analítica verificada para agentes de IA trata del dato que lee un agente, no de detectar ni clasificar agentes o rastreadores.",
   },
 ];
 
-const pillars = [
+const connectWays = [
   {
-    eyebrow: "Los cimientos",
-    title: "Dato sin cookies",
-    body: "La IA vale lo que vale su input. Sin cookies, first-party, agregado, nunca muestreado — nada se guarda en el dispositivo, así que la respuesta no es una estimación modelada.",
-    metric: "0 cookies",
-    metricLabel: "nada guardado en el dispositivo",
+    way: "Servidor MCP alojado",
+    who: "Claude, ChatGPT, Cursor, Codex y cualquier cliente con MCP remoto.",
+    need: "Una cuenta y una URL: https://mcp.sealmetrics.com/mcp. El cliente muestra un paso de conexión OAuth 2.1 y tú apruebas los sitios.",
+    scope: "42 herramientas de solo lectura. El servidor alojado no puede escribir nada.",
   },
   {
-    eyebrow: "La interfaz",
-    title: "Un MCP semántico",
-    body: "Más de 40 herramientas de solo lectura con nombre, cada una mapeando un concepto de negocio a una métrica canónica. El modelo llama a un contrato documentado en lugar de adivinar sobre columnas en bruto. Nada que malinterpretar.",
-    metric: "40+ herramientas",
-    metricLabel: "vía MCP de fábrica",
+    way: "API REST con clave de API",
+    who: "Tu propio agente o script, sobre cuentas que controlas.",
+    need: "Una clave de API enviada en la cabecera X-API-Key.",
+    scope: "Solo lectura salvo dos permisos opcionales de reglas de canal. Una clave puede cubrir varios sitios con account_ids.",
   },
   {
-    eyebrow: "El algoritmo",
-    title: "IA privada, en la UE",
-    body: "LENS private AI ejecuta la inferencia sobre un modelo open-weight (gpt-oss-120b) alojado por Scaleway en París, mientras tu dato permanece en la UE. Procesado solo en la UE, nunca se comparte, nunca entrena modelos de terceros.",
-    metric: "Solo UE",
-    metricLabel: "inferencia + almacenamiento",
-  },
-  {
-    eyebrow: "Tu elección",
-    title: "Elige el algoritmo",
-    body: "Usa la IA privada de Sealmetrics, o trae tu propia clave de Anthropic, OpenAI o Gemini, o conecta el MCP alojado desde tu propio cliente. El mismo dato medido debajo — solo eliges el modelo.",
-    metric: "BYOK",
-    metricLabel: "o IA privada, o MCP",
-  },
-  {
-    eyebrow: "El guardarraíl",
-    title: "Sin identificadores directos, respuestas honestas",
-    body: "Medición solo agregada: sin journeys por usuario, sin identificadores entre sesiones, sin modelos multi-touch. El modelo no puede fabricar a una persona porque nunca se almacenó ninguna.",
-    metric: "0 ID directos",
-    metricLabel: "guardados, por construcción",
-  },
-  {
-    eyebrow: "El recibo",
-    title: "Respuestas que puedes rastrear",
-    body: "Cada respuesta se resuelve a una herramienta con nombre sobre un periodo explícito en tu zona horaria, y la atribución es a último clic a nivel de evento — así siempre puedes ver qué métrica produjo el número.",
-    metric: "Último clic",
-    metricLabel: "por sesión, a nivel de evento",
+    way: "Servidor MCP local (npx)",
+    who: "Editar reglas de canal con un asistente, instalar el tracker, fijar una versión.",
+    need: "Node.js 18 o posterior y una clave de API, una clave por proceso.",
+    scope: "52 herramientas de lectura, 4 de escritura de reglas de canal (solo borradores) y 8 de configuración.",
   },
 ];
 
 const comparisonRows: Array<{ feature: string; generic: string; native: string }> = [
-  { feature: "Base de dato", generic: "Basada en cookies, con consentimiento (parcial)", native: "Sin cookies, agregado, nunca muestreado" },
-  { feature: "Cómo lo lee la IA", generic: "SQL en bruto contra tablas no vistas", native: "MCP semántico — herramientas con nombre" },
-  { feature: "Respuestas plausibles pero falsas", generic: "Alto — una columna de staging parece real", native: "Acotado por estructura" },
-  { feature: "Exposición de dato personal", generic: "Posible — las filas en bruto llevan PII", native: "No se guardan identificadores directos; el identificador de sesión está seudonimizado y es efímero" },
-  { feature: "Dónde corre la inferencia", generic: "Credenciales del warehouse a un modelo de EE. UU.", native: "IA privada en la UE, o tu clave" },
-  { feature: "Ubicación del dato", generic: "Mayormente EE. UU.", native: "UE, con inferencia de IA en París" },
-  { feature: "Atribución", generic: "Lo que el esquema codifique", native: "Último clic por sesión" },
-  { feature: "Tiempo a la primera respuesta", generic: "Construir pipelines + dashboards", native: "Conecta el MCP, pregunta en palabras" },
+  { feature: "Base de datos", generic: "Lo que contenga la fuente; GA4 puede incluir datos modelados", native: "Medidos, no modelados; agregados y seudonimizados" },
+  { feature: "Cómo lo lee la IA", generic: "SQL en bruto sobre tablas que no conoce", native: "Herramientas con nombre a través de MCP" },
+  { feature: "Qué significa una cifra", generic: "El modelo adivina qué campo es el revenue", native: "Una definición por herramienta, publicada en la documentación" },
+  { feature: "Acceso de escritura", generic: "Lo que permitan las credenciales", native: "Servidor alojado: ninguno. Servidor local: solo borradores de reglas de canal" },
+  { feature: "Atribución", generic: "La que codifique el esquema", native: "Último clic, por sesión" },
+  { feature: "Primeros pasos", generic: "Montar pipelines y paneles", native: "Conectar el MCP y preguntar con palabras" },
 ];
 
 const useCases = [
   {
     role: "CMO",
-    headline: "Pregunta por qué cambiaron los ingresos por canal y obtén respuesta",
-    body: "«¿Por qué flojearon las ventas esta semana?» devuelve un diagnóstico — tráfico vs conversión, qué canal, qué landing page — apoyado en dato medido, no en una estimación modelada.",
+    headline: "Pregunta por qué se movió el revenue por canal",
+    body: "«¿Por qué las ventas fueron flojas esta semana?» se puede responder con datos medidos: tráfico o conversión, qué canal, qué landing. No con una estimación modelada.",
   },
   {
     role: "eCommerce Manager",
     headline: "Revenue por SKU, en lenguaje natural",
-    body: "Baja al revenue por categoría, variante y campaña preguntando, no construyendo un informe. Cada ítem es consultable — sin umbrales de muestreo escondiendo la cola larga.",
+    body: "Profundiza en el revenue por categoría, variante y campaña preguntando, no montando un informe.",
   },
   {
     role: "CTO / DPO",
-    headline: "Una capa de IA que compliance aprueba",
-    body: "IA privada alojada en la UE, nada que identifique directamente a una persona, sin entrenamiento de modelos de terceros, un DPA incluido. La IA nunca ve a una persona porque nunca se almacenó ninguna.",
+    headline: "Una conexión que puedes acotar",
+    body: "Un servidor alojado de solo lectura, acceso que apruebas sitio a sitio con OAuth 2.1, datos agregados y seudonimizados alojados en la UE, y un DPA. Seudonimizados, no anónimos.",
   },
   {
-    role: "Constructor de IA",
-    headline: "Monta un analista con Claude en una tarde",
-    body: "Conecta el MCP de Sealmetrics a Claude, ChatGPT, Cursor o Claude Code y deja que responda preguntas de revenue directamente — el mismo servidor puede incluso dar de alta un sitio nuevo desde el chat.",
+    role: "AI builder",
+    headline: "Da datos medidos a tu propio agente",
+    body: "Conecta el MCP de Sealmetrics a Claude, ChatGPT, Cursor o Codex, o llama a la API REST desde tu propio agente, y deja que responda preguntas de revenue directamente.",
   },
 ];
+
+const notRight = [
+  "Reconstruir el recorrido de un usuario concreto. Sealmetrics informa de datos agregados y seudonimizados y no reconstruye el recorrido de un usuario individual entre visitas.",
+  "Atribución multi-touch. Sealmetrics atribuye a último clic, a la fuente de tráfico de la sesión en la que se dispara la conversión.",
+  "Que un agente cambie tus informes o tu medición. El servidor alojado no puede escribir nada, y el local solo escribe borradores de reglas de canal.",
+  "Un modelo que funcione por ti. Tú traes el agente (Claude, ChatGPT o el tuyo); Sealmetrics le da datos medidos.",
+];
+
+const linkClass = "text-brand no-underline border-b border-warm-200 hover:border-brand";
+const h2Style = { fontSize: "clamp(34px, 4vw, 52px)" } as const;
+const h2Class = "font-semibold leading-[1.1] tracking-[-0.03em] text-ink";
 
 export default function AiAnalyticsEsPage() {
   return (
@@ -164,12 +154,22 @@ export default function AiAnalyticsEsPage() {
       <JsonLd data={breadcrumbSchema([{ name: "Analítica con IA", url: "/es/ai-analytics" }])} />
       <JsonLd data={faqPageSchema(faqs.map((f) => ({ question: f.q, answer: f.a })), "/es/ai-analytics")} />
       <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          name: TITLE,
+          description: DESCRIPTION,
+          url: "https://sealmetrics.com/es/ai-analytics/",
+          inLanguage: "es",
+          dateModified: MODIFIED,
+        }}
+      />
+      <JsonLd
         data={howToSchema({
-          name: "Conecta Claude o ChatGPT a tu analítica con el servidor MCP de Sealmetrics",
+          name: "Conecta un agente de IA a tu analítica con el servidor MCP de Sealmetrics",
           description:
-            "Conecta un asistente de IA a analítica cookieless alojada en la UE mediante Model Context Protocol: crea una cuenta Agentic gratuita, añade el endpoint remoto, verifica y pregunta por ingresos.",
+            "Conecta un asistente de IA a datos de analítica medidos mediante Model Context Protocol: crea una cuenta gratuita, añade el endpoint remoto, comprueba la conexión y pregunta por los ingresos.",
           url: "/es/ai-analytics",
-          totalTime: "PT2M",
           supply: ["Una cuenta gratuita de Sealmetrics", "Un asistente de IA compatible con MCP"],
           steps: mcpSetupStepsEs.map((step) => ({ name: step.name, text: step.text })),
         })}
@@ -179,133 +179,159 @@ export default function AiAnalyticsEsPage() {
       <section className="bg-paper-white border-b border-warm-100">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-20 pb-24 md:pt-28 md:pb-32">
           <div className="max-w-[920px]">
-            <span className="eyebrow mb-6 block">Analítica con IA</span>
+            <span className="eyebrow mb-6 block">Analítica con IA · Pilar 4 de 6</span>
             <h1
               className="font-semibold leading-[1.05] tracking-[-0.035em] text-ink"
               style={{ fontSize: "clamp(44px, 6.4vw, 88px)" }}
             >
-              Pregúntale lo que sea a tu analítica.{" "}
-              <em className="not-italic font-medium text-acid-ink">
-                Fíate de la respuesta.
-              </em>
+              Conecta tu agente a tu analítica.{" "}
+              <em className="not-italic font-medium text-acid-ink">Datos medidos, tres formas de entrar.</em>
             </h1>
             <p className="mt-8 text-[19px] leading-[1.6] text-ink-soft max-w-[68ch]">
-              Apunta un LLM a una analítica incompleta y basada en cookies y se inventará respuestas
-              seguras y falsas. Sealmetrics es analítica con IA construida al revés — dato medido
-              sin cookies, un MCP semántico que el modelo no puede malinterpretar e IA privada alojada en la
-              UE. Pregúntale a Claude o ChatGPT por tu revenue y obtén un número que puedes defender.
+              {DISAMBIGUATION.es} Esta página trata de cómo conectar. Qué significa &laquo;verificada&raquo;, y los seis
+              pilares que hay detrás, están en{" "}
+              <Link href="/es/analitica-verificada" className={linkClass}>
+                analítica verificada
+              </Link>{" "}
+              y en la{" "}
+              <Link href="/es/agentes-ia" className={linkClass}>
+                visión general de la categoría
+              </Link>
+              .
             </p>
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
-                href="/es/demo"
+                href="https://my.sealmetrics.com/register"
                 className="inline-flex items-center justify-center bg-acid text-black px-8 py-4 rounded-pill shadow-acid text-[15px] font-semibold no-underline hover:brightness-110"
               >
-                Reserva una demo →
+                Abrir mi cuenta gratis →
               </Link>
               <Link
-                href="https://lens-lite.sealmetrics.com"
+                href="/es/demo"
                 className="inline-flex items-center justify-center border border-warm-200 text-ink px-8 py-4 rounded-md text-[15px] font-semibold no-underline hover:bg-paper"
               >
-                Prueba la demo de LENS
+                Reserva una demo
               </Link>
             </div>
-            <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.12em] mt-8">
-              IA privada · Alojada en la UE · Sin identificadores directos
-            </p>
           </div>
         </div>
       </section>
 
       <TldrBlock
         label="En breve"
-        answer={
-          <>
-            La analítica con IA solo es tan fiable como el dato de debajo. Sealmetrics combina{" "}
-            <strong>dato agregado y sin cookies</strong> con un <strong>MCP semántico</strong> e{" "}
-            <strong>IA privada alojada en la UE</strong> (LENS AI), así un LLM responde tus preguntas de
-            revenue desde un dato que no puede malinterpretar.
-          </>
-        }
+        answer={CITABLE}
         bullets={[
-          <>IA genérica sobre GA4: dato parcial, riesgo de PII, inferencia en EE. UU., respuestas plausibles pero falsas.</>,
-          <>Sealmetrics: dato sin cookies, sin identificadores directos guardados, IA privada UE, atribución a último clic.</>,
-          <>Conecta Claude, ChatGPT, Cursor o Claude Code vía MCP — o trae tu propia clave de modelo.</>,
+          <>Servidor MCP alojado: una URL, sin instalar, 42 herramientas de solo lectura.</>,
+          <>API REST: una clave de API en la cabecera X-API-Key, una clave para varios sitios.</>,
+          <>Servidor MCP local: la única forma de redactar reglas de canal o registrar un sitio desde el chat.</>,
         ]}
       />
 
       <LogosStripEs />
 
-      {/* SEIS PILARES */}
-      <section className="py-24 border-t border-warm-100 bg-white">
+      {/* CONNECT */}
+      <section id="connect" className="py-24 border-t border-warm-100 bg-white">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
-          <div className="max-w-[760px] mb-16">
-            <span className="eyebrow mb-5 block">Qué hace a la analítica lista para IA</span>
-            <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
-              style={{ fontSize: "clamp(36px, 4.4vw, 60px)" }}
-            >
-              El LLM es la parte fácil.{" "}
-              <em className="not-italic font-medium text-acid-ink">
-                Las respuestas fiables son lo difícil.
-              </em>
+          <div className="max-w-[760px] mb-12">
+            <span className="eyebrow mb-5 block">Conéctalo</span>
+            <h2 className={h2Class} style={h2Style}>
+              ¿Cómo conectas tu agente?
             </h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-ink-soft">
-              Seis propiedades separan la analítica con IA sobre la que puedes actuar de un chatbot
-              adivinando sobre un warehouse. Escribimos la versión larga en{" "}
-              <Link href="/es/blog/self-service-analytics-lens-ai" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-                cómo Sealmetrics habilita la analítica self-service
+            <p className="mt-6 text-[16.5px] leading-[1.65] text-ink-soft">
+              Lo habitual es empezar con el servidor MCP alojado. Estos son sus pasos; la clave de API y el servidor local
+              están en la tabla de abajo. El dato que hay detrás de las tres vías es{" "}
+              <Link href="/es/agentes-ia/datos-medidos" className={linkClass}>
+                medido, no modelado
               </Link>
-              .
+              , recogido{" "}
+              <Link href="/es/cookieless-analytics/" className={linkClass}>
+                sin cookies y sin guardar nada en el navegador
+              </Link>
+              ; el identificador de sesión se renueva con clave nueva cada día.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {pillars.map((p) => (
-              <div
-                key={p.title}
-                className="rounded-2xl border border-warm-100 bg-paper p-7 hover:border-warm-200 transition-colors"
-              >
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
-                  {p.eyebrow}
-                </span>
-                <h3 className="mt-3 text-[22px] font-semibold text-ink leading-[1.2]">{p.title}</h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-ink-soft">{p.body}</p>
-                <div className="mt-6 pt-5 border-t border-warm-100">
-                  <span className="block text-[28px] font-semibold text-ink leading-none">{p.metric}</span>
-                  <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-soft mt-2 block">
-                    {p.metricLabel}
-                  </span>
-                </div>
-              </div>
-            ))}
+          <div className="max-w-[860px]">
+            <HowToSteps steps={mcpSetupStepsEs} />
           </div>
         </div>
       </section>
 
-      {/* TABLA COMPARATIVA */}
+      {/* THREE WAYS */}
       <section className="py-24 border-t border-warm-100 bg-paper">
         <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px] mb-14">
-            <span className="eyebrow mb-5 block">Lado a lado</span>
-            <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
-              style={{ fontSize: "clamp(34px, 4vw, 52px)" }}
-            >
-              IA genérica sobre un warehouse vs analítica AI-native.
+            <span className="eyebrow mb-5 block">Tres formas de entrar</span>
+            <h2 className={h2Class} style={h2Style}>
+              ¿Qué vía te conviene?
+            </h2>
+          </div>
+          <div className="overflow-x-auto rounded-2xl border border-warm-100 bg-white">
+            <table className="w-full text-left min-w-[760px]">
+              <thead className="bg-paper border-b border-warm-100">
+                <tr>
+                  {["Vía", "Para quién", "Qué necesitas", "Alcance"].map((h) => (
+                    <th key={h} className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
+                      {h}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {connectWays.map((row, i) => (
+                  <tr key={row.way} className={i !== connectWays.length - 1 ? "border-b border-warm-100" : ""}>
+                    <td className="px-6 py-4 text-[15px] text-ink font-semibold align-top">{row.way}</td>
+                    <td className="px-6 py-4 text-[15px] text-ink-soft align-top">{row.who}</td>
+                    <td className="px-6 py-4 text-[15px] text-ink-soft align-top">{row.need}</td>
+                    <td className="px-6 py-4 text-[15px] text-ink-soft align-top">{row.scope}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 text-[14px] leading-[1.6] text-ink-soft max-w-[820px]">
+            Comprobado con la documentación el 10 de diciembre de 2026. La configuración cliente por cliente está en la{" "}
+            <a href="/docs/integrations/mcp-server/" className={linkClass}>
+              referencia del servidor MCP
+            </a>
+            ; la autorización, en{" "}
+            <Link href="/docs/api/oauth/" className={linkClass}>
+              OAuth 2.1
+            </Link>{" "}
+            y las claves, en{" "}
+            <Link href="/docs/api/api-tokens/" className={linkClass}>
+              tokens de API
+            </Link>
+            . Para tu propio agente, mira la página{" "}
+            <Link href="/docs/api/for-agents/" className={linkClass}>
+              para agentes de IA
+            </Link>
+            . Las preguntas listas para pegar están en la{" "}
+            <Link href="/es/ai-analytics/prompts" className={linkClass}>
+              biblioteca de prompts MCP
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
+      {/* COMPARISON */}
+      <section className="py-24 border-t border-warm-100 bg-white">
+        <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
+          <div className="max-w-[760px] mb-14">
+            <span className="eyebrow mb-5 block">Cara a cara</span>
+            <h2 className={h2Class} style={h2Style}>
+              IA genérica sobre un almacén de datos frente a analítica nativa para IA.
             </h2>
           </div>
           <div className="overflow-x-auto rounded-2xl border border-warm-100 bg-white">
             <table className="w-full text-left min-w-[640px]">
               <thead className="bg-paper border-b border-warm-100">
                 <tr>
+                  <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">Propiedad</th>
                   <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
-                    Propiedad
+                    LLM + almacén de datos en bruto
                   </th>
-                  <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
-                    LLM + warehouse en bruto
-                  </th>
-                  <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-brand">
-                    Sealmetrics LENS AI
-                  </th>
+                  <th className="px-6 py-4 font-mono text-[11px] uppercase tracking-[0.12em] text-brand">Sealmetrics</th>
                 </tr>
               </thead>
               <tbody>
@@ -322,91 +348,13 @@ export default function AiAnalyticsEsPage() {
         </div>
       </section>
 
-      {/* IA PRIVADA / MCP */}
-      <section className="py-24 border-t border-warm-100 bg-white">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-10 grid md:grid-cols-2 gap-16 items-center">
-          <div>
-            <span className="eyebrow mb-5 block">IA privada, LENS AI</span>
-            <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
-              style={{ fontSize: "clamp(32px, 3.8vw, 48px)" }}
-            >
-              Tu dato responde tus preguntas — dentro de la UE.
-            </h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-ink-soft">
-              LENS AI es la capa de IA privada sobre tu{" "}
-              <Link href="/es/glossary/cookieless-analytics" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-                analítica cookieless
-              </Link>
-              . La inferencia corre sobre un modelo open-weight (gpt-oss-120b) alojado por Scaleway en París; tu
-              dato analítico permanece en la UE. Nunca compartido, nunca usado para
-              entrenar modelos de terceros. ¿Prefieres tu propia stack? Usa tu clave de Anthropic, OpenAI o
-              Gemini.
-            </p>
-            <ul className="mt-7 space-y-3">
-              {[
-                "Conecta Claude, ChatGPT, Cursor o Claude Code vía MCP en mcp.sealmetrics.com",
-                "40+ herramientas de solo lectura: overview, canales, conversiones, funnels, landing pages, propiedades",
-                "IA privada sobre gpt-oss-120b / Scaleway (París) o trae tu propia clave de modelo — eliges el algoritmo",
-                "Enterprise puede tener una instancia de IA privada dedicada y no compartida (por comercial)",
-                "Sealmetrics da datos en tiempo real: los hits llegan al informe normalmente en menos de 2 minutos",
-              ].map((line) => (
-                <li key={line} className="flex gap-3 text-[15px] leading-[1.55] text-ink-soft">
-                  <span className="text-brand font-bold mt-0.5" aria-hidden>
-                    →
-                  </span>
-                  <span>{line}</span>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-9 flex flex-col sm:flex-row gap-3">
-              <Link
-                href="/es/product"
-                className="inline-flex items-center justify-center bg-acid text-black px-7 py-3.5 rounded-pill shadow-acid text-[14px] font-semibold no-underline hover:brightness-110"
-              >
-                Ver LENS AI en la plataforma →
-              </Link>
-              <Link
-                href="/es/how-it-works"
-                className="inline-flex items-center justify-center border border-warm-200 text-ink px-7 py-3.5 rounded-md text-[14px] font-semibold no-underline hover:bg-paper"
-              >
-                Cómo se recoge el dato
-              </Link>
-            </div>
-          </div>
-          <div className="rounded-2xl border border-warm-100 bg-ink p-8 text-white shadow-[0_24px_60px_-24px_rgba(14,14,12,0.5)]">
-            <div className="font-mono text-[11px] text-white/50 uppercase tracking-[0.12em] mb-4">
-              Claude · MCP · Sealmetrics LENS AI
-            </div>
-            <p className="font-mono text-[13px] leading-[1.7] text-white/90">
-              <span className="text-brand-soft">{">"}</span> Las ventas pintan flojas esta semana frente a
-              la anterior. ¿Qué ha pasado y por dónde empiezo a mirar?
-            </p>
-            <div className="my-6 h-px bg-white/10" />
-            <p className="text-[13px] leading-[1.7] text-white/80">
-              El tráfico aguantó — esto es un problema de conversión, no de adquisición. Está aislado en tu
-              página de <code className="text-acid">/checkout</code>, donde la tasa cayó a mitad de semana
-              y arrastró las conversiones de directo, mientras la búsqueda de pago no se vio afectada. La
-              pérdida de revenue se concentra en una sola categoría. Empieza por la página de checkout, no
-              por el presupuesto de medios.
-            </p>
-            <div className="mt-6 font-mono text-[11px] text-white/40 leading-[1.7]">
-              → get_overview · get_channels · get_landing_pages · get_conversions
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CASOS DE USO */}
+      {/* USE CASES */}
       <section className="py-24 border-t border-warm-100 bg-paper">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
           <div className="max-w-[760px] mb-14">
             <span className="eyebrow mb-5 block">Para quién es</span>
-            <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
-              style={{ fontSize: "clamp(34px, 4vw, 52px)" }}
-            >
-              Una capa de IA, todos los roles.
+            <h2 className={h2Class} style={h2Style}>
+              Una conexión, todos los roles.
             </h2>
           </div>
           <div className="grid md:grid-cols-2 gap-6">
@@ -420,62 +368,47 @@ export default function AiAnalyticsEsPage() {
               </div>
             ))}
           </div>
-          <p className="mt-10 text-[15px] leading-[1.6] text-ink-soft max-w-[720px]">
-            El caso de privacidad se apoya en la arquitectura, no en un certificado — diseñado para cumplir el RGPD (autoevaluado, no certificado),
-            datos de visitantes alojados y procesados en la UE, DPA incluido. Para la postura completa, ve{" "}
-            <Link href="/es/security" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-              seguridad y cumplimiento
-            </Link>{" "}
-            y qué implica el{" "}
-            <Link href="/es/glossary/gdpr-analytics-compliance" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-              cumplimiento del RGPD en analítica
-            </Link>
-            .
-          </p>
         </div>
       </section>
 
-      <section id="connect" className="py-24 border-t border-warm-100 bg-white">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
-          <div className="max-w-[760px] mb-12">
-            <span className="eyebrow mb-5 block">Conéctalo</span>
-            <h2
-              className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
-              style={{ fontSize: "clamp(34px, 4vw, 52px)" }}
-            >
-              Conecta Claude o ChatGPT a tu analítica.
-            </h2>
-            <p className="mt-6 text-[16.5px] leading-[1.65] text-ink-soft">
-              Cuatro pasos, unos dos minutos. Lo que distingue esto de cualquier otro MCP de analítica
-              es lo que hay detrás: el dato de visitante vive solo en la UE; el
-              modelo corre en Scaleway en París o con tu propia clave; y la medición es agregada y
-              no guarda identificadores directos; el identificador de sesión está seudonimizado y es efímero, así que no hay identificador personal persistente que entregar a un modelo. La atribución
-              es a último clic sobre dato medido, no modelado — mira{" "}
-              <Link href="/es/complete-data" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-                medido, no modelado
-              </Link>{" "}
-              para entender por qué eso pesa más que el modelo que elijas.
-            </p>
-          </div>
-          <div className="max-w-[860px]">
-            <HowToSteps steps={mcpSetupStepsEs} />
-          </div>
-          <p className="mt-12 text-[15px] leading-[1.6] text-ink-soft max-w-[720px]">
-            ¿Prefieres ejecutar el servidor en tu máquina, o fijar una versión? El servidor local{" "}
-            <code className="font-mono text-[13.5px]">npx</code> usa una API key en su lugar — la{" "}
-            <a
-              href="/docs/integrations/mcp-server/"
-              className="text-brand no-underline border-b border-warm-200 hover:border-brand"
-            >
-              referencia del servidor MCP
-            </a>{" "}
-            cubre ambos, cliente por cliente. Doce preguntas listas para pegar, agrupadas por el problema que
-            resuelven, están en la{" "}
-            <Link href="/es/ai-analytics/prompts" className="text-brand no-underline border-b border-warm-200 hover:border-brand">
-              biblioteca de prompts MCP
+      {/* NOT THE RIGHT TOOL */}
+      <section className="py-24 border-t border-warm-100 bg-white">
+        <div className="max-w-[920px] mx-auto px-5 sm:px-10">
+          <h2 className={h2Class} style={h2Style}>
+            ¿Cuándo Sealmetrics no es la herramienta adecuada?
+          </h2>
+          <p className="mt-6 text-[16.5px] leading-[1.65] text-ink-soft">
+            Elige otra cosa si necesitas alguna de estas:
+          </p>
+          <ul className="mt-6 space-y-3">
+            {notRight.map((line) => (
+              <li key={line} className="flex gap-3 text-[15px] leading-[1.55] text-ink-soft">
+                <span className="text-brand font-bold mt-0.5" aria-hidden>
+                  →
+                </span>
+                <span>{line}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-10 text-[15px] leading-[1.6] text-ink-soft">
+            Relacionado:{" "}
+            <Link href="/es/agentes-ia/datos-en-tiempo-real" className={linkClass}>
+              datos en tiempo real
+            </Link>
+            ,{" "}
+            <Link href="/es/agentes-ia/datos-sin-ambiguedad" className={linkClass}>
+              datos que se explican solos
+            </Link>{" "}
+            y la entrada del glosario sobre{" "}
+            <Link href="/es/glossary/mcp" className={linkClass}>
+              MCP
             </Link>
             .
           </p>
+          <p className="mt-6 text-[14px] leading-[1.6] text-ink-soft">
+            <strong>Qué significa &laquo;verificada&raquo; aquí.</strong> {CAVEAT.es}
+          </p>
+          <p className="mt-3 text-[13px] leading-[1.6] text-ink-soft">{OWNER.es}</p>
         </div>
       </section>
 
@@ -484,34 +417,34 @@ export default function AiAnalyticsEsPage() {
         items={faqs}
         titleEs={
           <>
-            Las <em>preguntas</em> que los equipos hacen sobre analítica con IA.
+            Las <em>preguntas</em> que se hacen los equipos al conectar un agente.
           </>
         }
-        ledeEs="Respuestas honestas sobre analítica con IA, IA privada, MCP y qué tiene que ser cierto para que un LLM responda tus preguntas de revenue sin inventárselas."
+        ledeEs="Respuestas honestas sobre analítica con IA, MCP y qué puede leer y escribir cada conexión."
       />
 
       <FinalCtaSharedV3
         locale="es"
         titleEn={
           <>
-            Give your AI measured data.{" "}
-            <em className="not-italic font-medium text-acid">
-              Then trust what it tells you.
-            </em>
+            Give your agent measured data.{" "}
+            <em className="not-italic font-medium text-acid">Then check what it tells you.</em>
           </>
         }
         titleEs={
           <>
-            Dale a tu IA datos medidos.{" "}
-            <em className="not-italic font-medium text-acid">
-              Y fíate de lo que te diga.
-            </em>
+            Dale a tu agente datos medidos.{" "}
+            <em className="not-italic font-medium text-acid">Y comprueba lo que te diga.</em>
           </>
         }
-        ledeEn="Book a demo and ask LENS AI a question about your own traffic. Cookieless data, private AI in the EU. Thirty minutes, on your numbers."
-        ledeEs="Reserva una demo y hazle a LENS AI una pregunta sobre tu propio tráfico. Dato sin cookies, IA privada en la UE. Treinta minutos, sobre tus números."
-        primaryTextEn="Book a Demo →"
-        primaryTextEs="Reserva una demo →"
+        ledeEn="Open a free account (1 million human events in total, no card) and connect your assistant, or book a demo and ask a question about your own traffic."
+        ledeEs="Abre una cuenta gratis (1 millón de eventos humanos en total, sin tarjeta) y conecta tu asistente, o reserva una demo y pregunta sobre tu propio tráfico."
+        primaryHref="https://my.sealmetrics.com/register"
+        primaryTextEn="Open my free account →"
+        primaryTextEs="Abrir mi cuenta gratis →"
+        secondaryHref="/es/demo"
+        secondaryTextEn="Book a demo"
+        secondaryTextEs="Reserva una demo"
       />
     </V5Page>
   );
