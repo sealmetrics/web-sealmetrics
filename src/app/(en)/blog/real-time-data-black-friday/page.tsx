@@ -115,7 +115,7 @@ export default function RealTimeBlackFridayPage() {
               A person who sees a figure from yesterday waits, checks and decides on Monday. An agent that queries your analytics every hour does not wait: it acts on what it reads. If the figure is old, it decides late. That is why we treat real-time data as part of what makes data something an agent can act on. The full explanation is in <Link href="/ai-agents/real-time" className={link}>real-time data your agent can act on</Link>.
             </p>
             <p>
-              The agents are yours. We don&apos;t measure agents. We give your agents measured data (<Link href="/verified-analytics" className={link}>verified analytics</Link>), aggregated and pseudonymised, collected with <Link href="/cookieless-analytics/" className={link}>no cookies and nothing stored in the browser</Link>.
+              The agents are yours, and Sealmetrics gives them measured data (<Link href="/verified-analytics" className={link}>verified analytics</Link>), aggregated and pseudonymised, collected with <Link href="/cookieless-analytics/" className={link}>no cookies and nothing stored in the browser</Link>.
             </p>
             <h2 className={h2}>What does real time mean here, and what does it not?</h2>
             <ul className={`space-y-2 ${dashList}`}>
