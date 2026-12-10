@@ -99,24 +99,6 @@ export default function Page() {
             />
           </header>
 
-          <QuickAnswer>
-            Adobe Analytics can be deployed in a GDPR-compliant way, and many
-            European enterprises run it lawfully today. Compliance is a property
-            of the configuration, not of the product. A compliant Adobe
-            deployment needs four things: prior consent before the tracking
-            cookies are set, a signed Data Processing Agreement, a documented
-            transfer assessment covering Adobe&rsquo;s US parent company, and
-            retention and privacy settings configured deliberately rather than
-            left at default. The cost is not legal, it is statistical. Because
-            Adobe collects through cookies, the consent requirement is
-            load-bearing — and the visitors who reject it are never measured;
-            how many depends on sector, brand strength and traffic mix. You end
-            up with a lawful dataset that is missing a large part of your audience. The
-            question worth asking is not whether Adobe can be compliant, but
-            whether a compliant Adobe still answers the questions you bought it
-            for.
-          </QuickAnswer>
-
           <div className="space-y-6 text-body leading-[1.8] text-text-body mt-12">
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               The question hides two different laws
@@ -279,6 +261,24 @@ export default function Page() {
               conclusion for your deployment.
             </p>
           </div>
+
+          <QuickAnswer>
+            Adobe Analytics can be deployed in a GDPR-compliant way, and many
+            European enterprises run it lawfully today. Compliance is a property
+            of the configuration, not of the product. A compliant Adobe
+            deployment needs four things: prior consent before the tracking
+            cookies are set, a signed Data Processing Agreement, a documented
+            transfer assessment covering Adobe&rsquo;s US parent company, and
+            retention and privacy settings configured deliberately rather than
+            left at default. The cost is not legal, it is statistical. Because
+            Adobe collects through cookies, the consent requirement is
+            load-bearing — and the visitors who reject it are never measured;
+            how many depends on sector, brand strength and traffic mix. You end
+            up with a lawful dataset that is missing a large part of your audience. The
+            question worth asking is not whether Adobe can be compliant, but
+            whether a compliant Adobe still answers the questions you bought it
+            for.
+          </QuickAnswer>
 
           <CommercialModule
             hook="If the expensive part is making Adobe compliant, look at a cookieless architecture: nothing stored on the device, no persistent identifier, visitor data hosted in the EU. Compare the two costs."

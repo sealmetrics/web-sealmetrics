@@ -70,22 +70,6 @@ export default function Page() {
           <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             Módulos nativos para eCommerce, CMS, constructores web, frameworks y tag managers. Más conector BigQuery, webhooks, API REST completa y un MCP server para agentes IA.
           </p>
-          <SignalAnswer label="Respuesta rápida">
-            Sealmetrics se integra en dos direcciones: hacia el sitio que produce
-            los eventos y hacia las herramientas que los consumen. Del lado de la
-            recogida hay módulos nativos para Shopify, WooCommerce, Magento 2,
-            PrestaShop y OpenCart, para WordPress, Drupal y Joomla, para Webflow,
-            Wix y Squarespace, y para Next.js, React y Nuxt — más plantillas de
-            contenedor y de etiqueta de Google Tag Manager para equipos que
-            despliegan todo por GTM. Cualquier framework fuera de esa lista
-            funciona con un solo script. Del lado del consumo, ese mismo dato
-            agregado sale por API REST, webhooks,{" "}
-            <Link href="/es/integrations/bigquery" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">conector de BigQuery</Link>,{" "}
-            <Link href="/es/data-studio" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">Data Studio</Link> y un servidor MCP que permite a Claude, ChatGPT, Cursor o
-            Codex consultarlo en lenguaje natural. Nada de esto pide una cookie
-            ni un identificador de visitante, así que añadir Sealmetrics no añade
-            ninguna obligación de consentimiento a un stack que ya la tiene.
-          </SignalAnswer>
         </div>
       </section>
 
@@ -149,6 +133,27 @@ export default function Page() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="bg-paper border-t border-line-light pb-16 sm:pb-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+          <SignalAnswer label="Respuesta rápida">
+            Sealmetrics se integra en dos direcciones: hacia el sitio que produce
+            los eventos y hacia las herramientas que los consumen. Del lado de la
+            recogida hay módulos nativos para Shopify, WooCommerce, Magento 2,
+            PrestaShop y OpenCart, para WordPress, Drupal y Joomla, para Webflow,
+            Wix y Squarespace, y para Next.js, React y Nuxt — más plantillas de
+            contenedor y de etiqueta de Google Tag Manager para equipos que
+            despliegan todo por GTM. Cualquier framework fuera de esa lista
+            funciona con un solo script. Del lado del consumo, ese mismo dato
+            agregado sale por API REST, webhooks,{" "}
+            <Link href="/es/integrations/bigquery" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">conector de BigQuery</Link>,{" "}
+            <Link href="/es/data-studio" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">Data Studio</Link> y un servidor MCP que permite a Claude, ChatGPT, Cursor o
+            Codex consultarlo en lenguaje natural. Nada de esto pide una cookie
+            ni un identificador de visitante, así que añadir Sealmetrics no añade
+            ninguna obligación de consentimiento a un stack que ya la tiene.
+          </SignalAnswer>
         </div>
       </section>
 

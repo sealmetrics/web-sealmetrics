@@ -72,16 +72,6 @@ export default function FirstPartyDataCollectionEsPage() {
           </p>
         </div>
 
-        <CommercialModule locale="es" hook="Sealmetrics es first-party por diseño: tu dominio, tus datos, alojados en la UE. Mira qué cambia eso en tus cifras." />
-
-        <RelatedGlossaryTerms slug="first-party-data-collection" locale="es" />
-
-        <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-small text-text-tertiary">
-            Más: <Link href="/es/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo funciona Sealmetrics</Link> &middot; <Link href="/es/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Analítica sin cookies explicada</Link>
-          </p>
-        </div>
-
         <div className="mt-12">
           <QuickAnswer label="Respuesta rápida">
             <p>
@@ -91,6 +81,16 @@ export default function FirstPartyDataCollectionEsPage() {
               Para el eCommerce europeo esto importa porque los bloqueadores descartan en silencio parte de las llamadas de analítica de terceros antes de que se ejecuten, y Safari limita las cookies de terceros por completo. La recolección first-party reduce la primera pérdida y elimina la segunda. Combinada con no almacenar ninguna cookie ni identificador en el dispositivo, forma la base arquitectónica de la analítica sin cookies. Si esa medición necesita consentimiento es otra cuestión: depende de tu autoridad y de lo que midas.
             </p>
           </QuickAnswer>
+        </div>
+
+        <CommercialModule locale="es" hook="Sealmetrics es first-party por diseño: tu dominio, tus datos, alojados en la UE. Mira qué cambia eso en tus cifras." />
+
+        <RelatedGlossaryTerms slug="first-party-data-collection" locale="es" />
+
+        <div className="mt-10 pt-6 border-t border-warm-100">
+          <p className="text-small text-text-tertiary">
+            Más: <Link href="/es/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo funciona Sealmetrics</Link> &middot; <Link href="/es/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Analítica sin cookies explicada</Link>
+          </p>
         </div>
       </div>
     </article>

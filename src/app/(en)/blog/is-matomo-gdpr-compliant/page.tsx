@@ -96,25 +96,6 @@ export default function Page() {
             />
           </header>
 
-          <QuickAnswer>
-            Yes — and unusually among cookie-based analytics tools, Matomo can
-            run without a consent banner while still setting cookies. France&rsquo;s
-            CNIL publishes criteria under which audience measurement is exempt
-            from consent, and a correctly configured Matomo meets them. Six
-            conditions have to hold at once: the tool serves audience
-            measurement only, data is not cross-referenced with other
-            processing, nothing is transmitted to third parties, IP addresses
-            are anonymised, cookie lifetime is capped at 13 months and retention
-            at 25. Matomo ships a CNIL configuration mode to set this up. Two
-            things are usually left out of the answer. First, the exemption is
-            French: Germany&rsquo;s §25 TDDDG recognises no equivalent analytics
-            carve-out, so the same configuration still needs a banner there.
-            Second, the exempt configuration is not free — it costs you returning
-            visitor recognition, visit frequency, multi-session campaign
-            attribution and cohorts, because Matomo without a durable identifier
-            falls back to a hash that expires in about 30 minutes.
-          </QuickAnswer>
-
           <div className="space-y-6 text-body leading-[1.8] text-text-body mt-12">
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               The question involves two laws, and Matomo engages both
@@ -344,6 +325,25 @@ export default function Page() {
               conclusion for your deployment.
             </p>
           </div>
+
+          <QuickAnswer>
+            Yes — and unusually among cookie-based analytics tools, Matomo can
+            run without a consent banner while still setting cookies. France&rsquo;s
+            CNIL publishes criteria under which audience measurement is exempt
+            from consent, and a correctly configured Matomo meets them. Six
+            conditions have to hold at once: the tool serves audience
+            measurement only, data is not cross-referenced with other
+            processing, nothing is transmitted to third parties, IP addresses
+            are anonymised, cookie lifetime is capped at 13 months and retention
+            at 25. Matomo ships a CNIL configuration mode to set this up. Two
+            things are usually left out of the answer. First, the exemption is
+            French: Germany&rsquo;s §25 TDDDG recognises no equivalent analytics
+            carve-out, so the same configuration still needs a banner there.
+            Second, the exempt configuration is not free — it costs you returning
+            visitor recognition, visit frequency, multi-session campaign
+            attribution and cohorts, because Matomo without a durable identifier
+            falls back to a hash that expires in about 30 minutes.
+          </QuickAnswer>
 
           <CommercialModule hook="If the compliant Matomo configuration is the one that stops recognising returning visitors, the trade is measurement for paperwork. See what cookieless, aggregate measurement looks like on your own traffic." />
 

@@ -60,7 +60,6 @@ export default function WhyGA4MissesTrafficPage() {
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             {TITLE}
           </h1>
-          <QuickAnswer>{`GA4 doesn't see part of your traffic: visitors who reject the consent banner, visitors whose ad blocker stops the tag, and visitors whose browser cuts the cookie short. How much depends on the store and the channel, so it has to be measured on each site. In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview, which is the page that carries the traffic source. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 missed 29% of visits and 45% of pageviews, and the gap was uneven by channel. Sealmetrics measures without cookies and with nothing stored on the device; its session identifier is pseudonymised, not anonymous, and no persistent identifier is stored (it is re-keyed daily on our servers). In Shopify stores, the session value is also attached to the cart to attribute the order. Whether consent is required depends on your authority and on what you measure. It attributes revenue on last click, back to the campaign and keyword that earned it.`}</QuickAnswer>
           <PostByline
               {...dates}
               readTime="7 min read"
@@ -380,6 +379,8 @@ export default function WhyGA4MissesTrafficPage() {
             not the only difference.
           </p>
         </div>
+
+        <QuickAnswer>{`GA4 doesn't see part of your traffic: visitors who reject the consent banner, visitors whose ad blocker stops the tag, and visitors whose browser cuts the cookie short. How much depends on the store and the channel, so it has to be measured on each site. In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview, which is the page that carries the traffic source. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 missed 29% of visits and 45% of pageviews, and the gap was uneven by channel. Sealmetrics measures without cookies and with nothing stored on the device; its session identifier is pseudonymised, not anonymous, and no persistent identifier is stored (it is re-keyed daily on our servers). In Shopify stores, the session value is also attached to the cart to attribute the order. Whether consent is required depends on your authority and on what you measure. It attributes revenue on last click, back to the campaign and keyword that earned it.`}</QuickAnswer>
 
         <CommercialModule
           hook="There is no universal percentage, only yours. Measure it side by side with GA4, on your own traffic."

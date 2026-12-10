@@ -211,18 +211,6 @@ export default function Page() {
             </p>
           </header>
 
-          <QuickAnswer label="Respuesta rápida">
-            <p>
-              Las alternativas a Google Analytics se reparten en tres grupos. Las suites
-              enterprise (Adobe Analytics, Piwik PRO, Piano Analytics) sustituyen a GA con
-              más control y soporte. Las herramientas ligeras sin cookies (Plausible,
-              Fathom, Simple Analytics) dan cifras de tráfico sencillas sin cookies. La
-              atribución de ingresos sin cookies (Sealmetrics) liga los ingresos a cada
-              canal sin guardar nada en el dispositivo. Tres preguntas deciden cuál encaja:
-              cookies y consentimiento, atribución de ingresos y dónde viven los datos.
-            </p>
-          </QuickAnswer>
-
           <div className="space-y-6 text-body leading-[1.8] text-ink">
             <p>
               Esta página la publica Sealmetrics, que es una de las nueve. Está escrita
@@ -521,6 +509,18 @@ export default function Page() {
               <Link href="/es/for/ecommerce" className={link}>analítica para eCommerce</Link>.
             </p>
           </div>
+
+          <QuickAnswer label="Respuesta rápida">
+            <p>
+              Las alternativas a Google Analytics se reparten en tres grupos. Las suites
+              enterprise (Adobe Analytics, Piwik PRO, Piano Analytics) sustituyen a GA con
+              más control y soporte. Las herramientas ligeras sin cookies (Plausible,
+              Fathom, Simple Analytics) dan cifras de tráfico sencillas sin cookies. La
+              atribución de ingresos sin cookies (Sealmetrics) liga los ingresos a cada
+              canal sin guardar nada en el dispositivo. Tres preguntas deciden cuál encaja:
+              cookies y consentimiento, atribución de ingresos y dónde viven los datos.
+            </p>
+          </QuickAnswer>
 
           <FaqSection items={FAQ} locale="es" heading="Preguntas sobre alternativas a Google Analytics" />
         </div>

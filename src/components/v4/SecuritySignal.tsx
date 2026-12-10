@@ -154,8 +154,6 @@ export function SecuritySignal({ locale }: { locale: Locale }) {
         </aside>
       </section>
 
-      <SignalAnswer label={pillarAnswerLabel[locale]}>{securityAnswer[locale]}</SignalAnswer>
-
       <section className="sig-security-principles">
         <div className="sig-security-section-head"><div><p className="sig-security-tag">{t.principlesTag}</p><h2>{t.principlesTitle}</h2></div><p>{t.principlesBody}</p></div>
         <div className="sig-security-principle-grid">{t.principles.map(([number,title,body]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{body}</p></article>)}</div>
@@ -185,6 +183,8 @@ export function SecuritySignal({ locale }: { locale: Locale }) {
         <div className="sig-security-section-head"><div><p className="sig-security-tag">{t.documentsTag}</p><h2>{t.documentsTitle}</h2></div><p>{t.documentsBody}</p></div>
         <div className="sig-security-doc-grid">{t.docs.map(([name,description,href]) => <Link href={href} key={name}><span>{name}</span><p>{description}</p><Arrow /></Link>)}</div>
       </section>
+
+      <SignalAnswer label={pillarAnswerLabel[locale]}>{securityAnswer[locale]}</SignalAnswer>
 
       <section className="sig-security-final">
         <p className="sig-security-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p>

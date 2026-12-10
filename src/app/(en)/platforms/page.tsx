@@ -82,22 +82,6 @@ export default function Page() {
           <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             Shopify, Magento, WooCommerce, PrestaShop, OpenCart, WordPress, Webflow, Wix, Squarespace, Drupal, Joomla — plus any headless framework via one script tag.
           </p>
-          <SignalAnswer>
-            Sealmetrics installs on the main eCommerce and CMS platforms, and on
-            anything else through a single script tag. Shopify, Magento 2,
-            WooCommerce, PrestaShop and OpenCart have purpose-built modules, as
-            do WordPress, Drupal and Joomla; Webflow, Wix and Squarespace take
-            the tag through their custom-code settings, and BigCommerce is in
-            private beta. Headless and custom stacks — Next.js, Nuxt, Astro,
-            Remix, SvelteKit — use the standard tag plus the event API. Setup
-            takes 5 to 30 minutes depending on the platform, and the modules
-            send order events without manual configuration. The tracker weighs
-            about 2.2 KB uncompressed, roughly 202 times smaller than GA4 as measured
-            on 3 December 2026. It writes no cookie and no identifier to the
-            visitor&rsquo;s device; whether a deployment needs no consent
-            banner depends on its configuration and each national
-            authority&rsquo;s criteria.
-          </SignalAnswer>
         </div>
       </section>
 
@@ -140,6 +124,27 @@ export default function Page() {
           </div>
         </div>
       </section>
+
+      <div className="bg-paper-white border-t border-line-light pb-16 sm:pb-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+          <SignalAnswer>
+            Sealmetrics installs on the main eCommerce and CMS platforms, and on
+            anything else through a single script tag. Shopify, Magento 2,
+            WooCommerce, PrestaShop and OpenCart have purpose-built modules, as
+            do WordPress, Drupal and Joomla; Webflow, Wix and Squarespace take
+            the tag through their custom-code settings, and BigCommerce is in
+            private beta. Headless and custom stacks — Next.js, Nuxt, Astro,
+            Remix, SvelteKit — use the standard tag plus the event API. Setup
+            takes 5 to 30 minutes depending on the platform, and the modules
+            send order events without manual configuration. The tracker weighs
+            about 2.2 KB uncompressed, roughly 202 times smaller than GA4 as measured
+            on 3 December 2026. It writes no cookie and no identifier to the
+            visitor&rsquo;s device; whether a deployment needs no consent
+            banner depends on its configuration and each national
+            authority&rsquo;s criteria.
+          </SignalAnswer>
+        </div>
+      </div>
 
       <FinalCtaSharedV3
         locale="en"

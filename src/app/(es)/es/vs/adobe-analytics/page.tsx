@@ -56,7 +56,24 @@ export default function Page() {
           "Inclusión de export BigQuery",
         ],
       })} />
-      <VsComparisonV3 data={getVsData("adobe-analytics", "es")} dateModified="2026-09-21" />
+      <VsComparisonV3
+        data={getVsData("adobe-analytics", "es")}
+        dateModified="2026-09-21"
+        beforeFaq={
+          <section className="bg-paper-white border-t border-line-light py-12">
+            <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+              <QuickAnswer label="Respuesta rápida">
+                <p>
+                  Sealmetrics vs Adobe Analytics: Adobe Analytics es una suite de analítica enterprise con contratos anuales no publicados que van de unos 50.000 $/año en Select a 200.000 $+ en Ultimate, con una implementación pesada, hosting en EE. UU./híbrido y un banner de consentimiento en toda la UE. Sealmetrics es una plataforma cookieless alojada en la UE que mide el tráfico entrante sin cookies y atribuye cada conversión last-click sobre eventos observados — desde 499€/mes con facturación anual, sin compromiso anual.
+                </p>
+                <p>
+                  Para el eCommerce UE la diferencia está en el hueco de consentimiento y en la residencia del dato. Adobe sigue sin ver a quien rechaza el consentimiento — en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies — y arrastra overhead Schrems II por sus flujos de datos a EE. UU., además de meses de implementación. Sealmetrics se instala con un píxel, corre en paralelo desde el día uno, y su infraestructura solo en la UE, sin sub-procesadores fuera de la UE para el dato de visitante, mantiene los datos de visitantes alojados y procesados en la UE. Los equipos mantienen Adobe para análisis custom profundo donde lo necesitan y usan Sealmetrics como el número de revenue listo para el board.
+                </p>
+              </QuickAnswer>
+            </div>
+          </section>
+        }
+      />
       <RelatedPagesV3
         locale="es"
         eyebrow="Otras comparativas"
@@ -69,19 +86,6 @@ export default function Page() {
       ]}
       />
       <LogosStripEs />
-      
-      <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
-          <QuickAnswer label="Respuesta rápida">
-            <p>
-              Sealmetrics vs Adobe Analytics: Adobe Analytics es una suite de analítica enterprise con contratos anuales no publicados que van de unos 50.000 $/año en Select a 200.000 $+ en Ultimate, con una implementación pesada, hosting en EE. UU./híbrido y un banner de consentimiento en toda la UE. Sealmetrics es una plataforma cookieless alojada en la UE que mide el tráfico entrante sin cookies y atribuye cada conversión last-click sobre eventos observados — desde 499€/mes con facturación anual, sin compromiso anual.
-            </p>
-            <p>
-              Para el eCommerce UE la diferencia está en el hueco de consentimiento y en la residencia del dato. Adobe sigue sin ver a quien rechaza el consentimiento — en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies — y arrastra overhead Schrems II por sus flujos de datos a EE. UU., además de meses de implementación. Sealmetrics se instala con un píxel, corre en paralelo desde el día uno, y su infraestructura solo en la UE, sin sub-procesadores fuera de la UE para el dato de visitante, mantiene los datos de visitantes alojados y procesados en la UE. Los equipos mantienen Adobe para análisis custom profundo donde lo necesitan y usan Sealmetrics como el número de revenue listo para el board.
-            </p>
-          </QuickAnswer>
-        </div>
-      </section>
     </V5Page>
   );
 }

@@ -70,7 +70,20 @@
     "productOverview": "Product overview",
     "productOverviewDesc": "What Sealmetrics measures and how it reports it",
     "aiBrandMonitoring": "AI brand monitoring",
-    "aiBrandMonitoringDesc": "Free report: what nineteen AI models say about you"
+    "aiBrandMonitoringDesc": "Free report: what nineteen AI models say about you",
+    "verifiedAnalytics": "Verified analytics",
+    "verifiedAnalyticsDesc": "Data measured, not modeled, checked against your sales",
+    "aiAgents": "For AI agents",
+    "aiAgentsDesc": "What your agent gets when it reads Sealmetrics",
+    "pillars": "What your agent reads",
+    "pillarMeasured": "Measured, not modeled",
+    "pillarMeasuredDesc": "Recorded, not estimated, and checkable against your orders",
+    "pillarRealTime": "Real-time data",
+    "pillarRealTimeDesc": "Reports updated in minutes, with freshness you can check",
+    "pillarSemantics": "Data that explains itself",
+    "pillarSemanticsDesc": "Definitions and limits an agent can read",
+    "pillarConnect": "Connect your agent",
+    "pillarConnectDesc": "Hosted MCP server, API key or local server"
   },
   "footer": {
     "tagline": "Decision intelligence for eCommerce teams. No cookies, nothing stored on the device, designed with GDPR in mind.",

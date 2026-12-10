@@ -74,6 +74,16 @@ export default function LastClickAttributionPage() {
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Cookieless, session-scoped last-click</h2>
             <p>Cookie-based last-click attribution still loses data the moment the cookie disappears. Sealmetrics applies <strong>session-scoped</strong> last-click: the source of the session in which the conversion fires gets the credit, on every conversion recorded. No cookie required, no expiration risk, no &ldquo;direct&rdquo; bucket inflated by ITP. See the full pattern in the <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics pillar</Link>.</p>
           </div>
+
+          <QuickAnswer>
+            <p>
+              Last-click attribution is the attribution model that credits 100% of a conversion to the final marketing touchpoint observed before it. If the visitor arrives via Google CPC, browses, and converts in the same session, Google CPC gets the credit. If they leave and return via direct, direct gets the credit. Simple, deterministic, channel-level — the default reporting view of every analytics tool from GA Universal onward.
+            </p>
+            <p>
+              The cost of simplicity is honesty about what it does not measure: it does not credit earlier touchpoints (emails, influencer posts, retargeting impressions) that influenced the decision before the closing visit. Multi-touch attribution models attempt that — but require per-user tracking across sessions, which collides with consent rejection, ad blockers and Safari ITP. Sealmetrics applies last-click at the event level on observed conversions, in aggregate at channel scale, with no cookie and nothing stored on the device.
+            </p>
+          </QuickAnswer>
+
           <CommercialModule hook="See last-click attribution running on your traffic — cookieless, no modelling." />
 
           <RelatedGlossaryTerms slug="last-click-attribution" />
@@ -81,17 +91,6 @@ export default function LastClickAttributionPage() {
             <p className="text-small text-text-tertiary">
               Learn more: <Link href="/complete-data" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Measured Data Pillar</Link> &middot; <Link href="/product" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Product</Link>
             </p>
-          </div>
-
-          <div className="mt-12">
-            <QuickAnswer>
-              <p>
-                Last-click attribution is the attribution model that credits 100% of a conversion to the final marketing touchpoint observed before it. If the visitor arrives via Google CPC, browses, and converts in the same session, Google CPC gets the credit. If they leave and return via direct, direct gets the credit. Simple, deterministic, channel-level — the default reporting view of every analytics tool from GA Universal onward.
-              </p>
-              <p>
-                The cost of simplicity is honesty about what it does not measure: it does not credit earlier touchpoints (emails, influencer posts, retargeting impressions) that influenced the decision before the closing visit. Multi-touch attribution models attempt that — but require per-user tracking across sessions, which collides with consent rejection, ad blockers and Safari ITP. Sealmetrics applies last-click at the event level on observed conversions, in aggregate at channel scale, with no cookie and nothing stored on the device.
-              </p>
-            </QuickAnswer>
           </div>
         </div>
       </article>

@@ -55,8 +55,6 @@ export function PromptLibrarySignal({ content: t }: { content: PromptLibraryCont
         </aside>
       </section>
 
-      <SignalAnswer label={t.answerLabel}>{t.answer}</SignalAnswer>
-
       <section className="sig-problem-method">
         <div className="sig-problem-section-head"><div><p className="sig-problem-tag">{t.use.tag}</p><h2>{t.use.title}</h2></div><p>{t.use.body}</p></div>
         <ol className="sig-problem-steps sig-prompt-use">
@@ -100,6 +98,8 @@ export function PromptLibrarySignal({ content: t }: { content: PromptLibraryCont
           {t.limits.items.map(([title, body]) => <article key={title}><h3>— {title}</h3><p>{body}</p></article>)}
         </div>
       </section>
+
+      <SignalAnswer label={t.answerLabel}>{t.answer}</SignalAnswer>
 
       <section className="sig-problem-faq" aria-labelledby="prompt-faq-heading">
         <div className="sig-problem-section-head sig-problem-section-head-single"><div><p className="sig-problem-tag">{t.faqTag}</p><h2 id="prompt-faq-heading">{t.faqTitle}</h2></div></div>

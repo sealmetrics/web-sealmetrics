@@ -57,12 +57,6 @@ export default function ReturnOnAdSpendPage() {
             </p>
           </div>
 
-          <QuickAnswer>
-            <p>
-              Return on ad spend (ROAS) is the efficiency ratio for paid media: revenue attributed to a campaign divided by what the campaign cost. Spend €10,000 on Google Ads, measure €40,000 in attributed orders, and ROAS is 4 (often written 4:1 or 400%). The denominator comes from the ad platform and is exact; the numerator comes from your analytics and is only as complete as your measurement. In the EU, cookie-based tools observe a fraction of real traffic — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies, before ad blockers and browser restrictions remove more — so conversions go unmeasured and ROAS reads lower than reality. Because budgets follow the ratio, an understated ROAS does not just misreport a channel; it actively moves money away from campaigns that were working.
-            </p>
-          </QuickAnswer>
-
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">How ROAS is calculated</h2>
           <p>
             The formula is simple: attributed revenue ÷ ad spend. The complexity hides in the word &ldquo;attributed.&rdquo; Spend is a fact the ad platform bills you for. Revenue attributed to that spend depends on three measurement choices: which tool records the conversion, which <Link href="/glossary/attribution-model" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">attribution model</Link> assigns it to a channel, and which <Link href="/glossary/attribution-window" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">attribution window</Link> bounds the claim. Change any of the three and the same campaign produces a different ROAS — which is why Google Ads, Meta and your analytics rarely agree on the number.
@@ -80,6 +74,12 @@ export default function ReturnOnAdSpendPage() {
           <p>
             ROAS is a revenue ratio, not a profit ratio. It ignores margin, returns, shipping and the cost of goods — a ROAS of 4 on a 20%-margin product loses money. It is also blind to incrementality: it credits revenue that may have arrived anyway, which is why branded search campaigns post spectacular ratios. And because it measures a single transaction, it says nothing about <Link href="/glossary/customer-lifetime-value" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">customer lifetime value</Link> — a campaign with mediocre first-order ROAS can still be your best acquisition channel if those customers reorder. Treat ROAS as a comparative efficiency signal between campaigns measured the same way, not as a verdict on profitability.
           </p>
+
+          <QuickAnswer>
+            <p>
+              Return on ad spend (ROAS) is the efficiency ratio for paid media: revenue attributed to a campaign divided by what the campaign cost. Spend €10,000 on Google Ads, measure €40,000 in attributed orders, and ROAS is 4 (often written 4:1 or 400%). The denominator comes from the ad platform and is exact; the numerator comes from your analytics and is only as complete as your measurement. In the EU, cookie-based tools observe a fraction of real traffic — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies, before ad blockers and browser restrictions remove more — so conversions go unmeasured and ROAS reads lower than reality. Because budgets follow the ratio, an understated ROAS does not just misreport a channel; it actively moves money away from campaigns that were working.
+            </p>
+          </QuickAnswer>
         </div>
 
         <CommercialModule hook="A ROAS computed on the fraction of EU traffic that consents is a guess with two decimal places. See the revenue side measured cookieless." />

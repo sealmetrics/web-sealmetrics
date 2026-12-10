@@ -48,14 +48,14 @@ for (const route of routes) {
     if (html.includes("fonts.googleapis.com") || html.includes("fonts.gstatic.com")) failures.push(`${route}: v5 must self-host its fonts (Google Fonts found)`);
     if (/Instrument[ +]Serif/i.test(html)) failures.push(`${route}: v5 is sans only (serif font found)`);
     if (!html.includes("/fonts/geist-variable.woff2")) failures.push(`${route}: Geist is not preloaded`);
-    if (!/\/logos\/logo-sealmetrics(-white)?\.svg/.test(html)) failures.push(`${route}: repository brand asset missing`);
+    if (!/\/logos\/logo-sealmetrics(-white|-lime)?\.svg/.test(html)) failures.push(`${route}: repository brand asset missing`);
     continue;
   }
   if (!html.includes('data-design-system="signal-v4"')) failures.push(`${route}: Signal v4 marker missing`);
   if (h1 !== 1) failures.push(`${route}: expected one H1, found ${h1}`);
   if (html.includes("sm-brand-lockup")) failures.push(`${route}: retired generated wordmark is present`);
   // The v5 shell (phase 1) shows the white logo on its dark header and footer.
-  if (!/\/logos\/logo-sealmetrics(-white)?\.svg/.test(html)) failures.push(`${route}: repository brand asset missing`);
+  if (!/\/logos\/logo-sealmetrics(-white|-lime)?\.svg/.test(html)) failures.push(`${route}: repository brand asset missing`);
   // Redesign phase 1: page bodies are still Signal, but the shell is v5 site-wide.
   if (html.includes("fonts.googleapis.com") || html.includes("fonts.gstatic.com")) failures.push(`${route}: fonts must be self-hosted (Google Fonts found)`);
   if (!html.includes("/fonts/geist-variable.woff2")) failures.push(`${route}: Geist is not preloaded`);

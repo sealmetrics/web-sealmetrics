@@ -69,16 +69,6 @@ export default function ServerSideTrackingEsPage() {
           </p>
         </div>
 
-        <CommercialModule locale="es" hook="Sealmetrics cuenta los eventos en el servidor por una ruta first-party propia. Mira qué llega cuando nada lo bloquea." />
-
-        <RelatedGlossaryTerms slug="server-side-tracking" locale="es" />
-
-        <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-small text-text-tertiary">
-            Más: <Link href="/es/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo funciona Sealmetrics</Link> &middot; <Link href="/es/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Analítica sin cookies explicada</Link>
-          </p>
-        </div>
-
         <div className="mt-12">
           <QuickAnswer label="Respuesta rápida">
             <p>
@@ -88,6 +78,16 @@ export default function ServerSideTrackingEsPage() {
               Server-side no significa automáticamente «sin cookies». Un tracker server-side puede seguir fijando una cookie first-party o generar un identificador de visitante, y en ese momento activa el art. 5(3) de ePrivacy y requiere consentimiento. Sealmetrics es server-side Y sin cookies: los eventos se cuentan de forma agregada sin ningún identificador por visitante, y eso es lo que hace la arquitectura a la vez resistente y libre de consentimiento.
             </p>
           </QuickAnswer>
+        </div>
+
+        <CommercialModule locale="es" hook="Sealmetrics cuenta los eventos en el servidor por una ruta first-party propia. Mira qué llega cuando nada lo bloquea." />
+
+        <RelatedGlossaryTerms slug="server-side-tracking" locale="es" />
+
+        <div className="mt-10 pt-6 border-t border-warm-100">
+          <p className="text-small text-text-tertiary">
+            Más: <Link href="/es/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo funciona Sealmetrics</Link> &middot; <Link href="/es/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Analítica sin cookies explicada</Link>
+          </p>
         </div>
       </div>
     </article>

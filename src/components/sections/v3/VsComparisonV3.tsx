@@ -130,7 +130,16 @@ function VsTableCard({ cats, competitor, locale }: { cats: VsCategory[]; competi
   );
 }
 
-export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModified: string }) {
+export function VsComparisonV3({
+  data,
+  dateModified,
+  beforeFaq,
+}: {
+  data: VsData;
+  dateModified: string;
+  /** Optional block (e.g. the page's quick answer) rendered right before the FAQ. */
+  beforeFaq?: React.ReactNode;
+}) {
   const { locale, competitor } = data;
   const demoHref = locale === "es" ? "/es/demo" : "/demo";
 
@@ -280,6 +289,8 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
           </div>
         </Container>
       </Section>
+
+      {beforeFaq}
 
       {/* FAQ */}
       <FaqAccordionV3

@@ -220,18 +220,6 @@ export default function Page() {
             </p>
           </header>
 
-          <QuickAnswer>
-            <p>
-              Google Analytics alternatives fall into three groups. Enterprise suites (Adobe
-              Analytics, Piwik PRO, Piano Analytics) replace GA with more control and
-              support. Lightweight cookieless tools (Plausible, Fathom, Simple Analytics)
-              give simple traffic numbers without cookies. Cookieless revenue attribution
-              (Sealmetrics) sets no cookies and ties revenue to channels. Three questions
-              decide which fits: cookies and consent, revenue attribution, and where the
-              data lives.
-            </p>
-          </QuickAnswer>
-
           <div className="space-y-6 text-body leading-[1.8] text-ink">
             <p>
               This page is published by Sealmetrics, which is one of the nine. It is
@@ -529,6 +517,18 @@ export default function Page() {
               <Link href="/for/ecommerce" className={link}>analytics for eCommerce</Link>.
             </p>
           </div>
+
+          <QuickAnswer>
+            <p>
+              Google Analytics alternatives fall into three groups. Enterprise suites (Adobe
+              Analytics, Piwik PRO, Piano Analytics) replace GA with more control and
+              support. Lightweight cookieless tools (Plausible, Fathom, Simple Analytics)
+              give simple traffic numbers without cookies. Cookieless revenue attribution
+              (Sealmetrics) sets no cookies and ties revenue to channels. Three questions
+              decide which fits: cookies and consent, revenue attribution, and where the
+              data lives.
+            </p>
+          </QuickAnswer>
 
           <FaqSection items={FAQ} heading="Questions about Google Analytics alternatives" />
         </div>

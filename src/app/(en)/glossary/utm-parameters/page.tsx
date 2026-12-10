@@ -57,12 +57,6 @@ export default function UtmParametersPage() {
             </p>
           </div>
 
-          <QuickAnswer>
-            <p>
-              UTM parameters are five standardised query-string tags appended to a URL so the destination&rsquo;s analytics can attribute the visit to a campaign: utm_source names the origin (google, newsletter), utm_medium the mechanism (cpc, email), utm_campaign the initiative, and utm_term and utm_content distinguish keywords and creative variants. The convention dates to Urchin Tracking Module, the software Google acquired to build Google Analytics, and every major analytics tool reads it. Because the tags travel inside the URL itself, reading them requires no cookie and no storage on the visitor&rsquo;s device — which makes UTM-based campaign attribution one of the few measurement mechanisms that keeps working at full coverage when, as in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies. The tags are free-text, so their value depends entirely on consistent naming.
-            </p>
-          </QuickAnswer>
-
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">The five tags and what each one answers</h2>
           <p>
             utm_source answers &ldquo;where did the click originate?&rdquo; (google, meta, newsletter). utm_medium answers &ldquo;through what mechanism?&rdquo; (cpc, email, organic-social). utm_campaign names the initiative (spring-sale-2026). utm_term carries the paid keyword, and utm_content separates variants of the same placement — two banners in one email, two creatives in one ad set. Source and medium are the load-bearing pair: they feed channel grouping, and a visit tagged with them lands cleanly in <Link href="/glossary/last-click-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">last-click attribution</Link> instead of the referrer-guessing fallback.
@@ -82,6 +76,12 @@ export default function UtmParametersPage() {
           <p>
             UTMs describe the click, not the person. They cannot connect this visit to an earlier one, credit an ad that was seen but not clicked, or follow a journey across devices — and within a session, they only describe how it started. They are also self-reported: a UTM says what you wrote on the link, not what the traffic actually was, so a mislabelled link lies with complete confidence. Treat them as the input to channel-level <Link href="/glossary/revenue-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">revenue attribution</Link>, not as a record of user behaviour.
           </p>
+
+          <QuickAnswer>
+            <p>
+              UTM parameters are five standardised query-string tags appended to a URL so the destination&rsquo;s analytics can attribute the visit to a campaign: utm_source names the origin (google, newsletter), utm_medium the mechanism (cpc, email), utm_campaign the initiative, and utm_term and utm_content distinguish keywords and creative variants. The convention dates to Urchin Tracking Module, the software Google acquired to build Google Analytics, and every major analytics tool reads it. Because the tags travel inside the URL itself, reading them requires no cookie and no storage on the visitor&rsquo;s device — which makes UTM-based campaign attribution one of the few measurement mechanisms that keeps working at full coverage when, as in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies. The tags are free-text, so their value depends entirely on consistent naming.
+            </p>
+          </QuickAnswer>
         </div>
 
         <CommercialModule hook="Your UTMs are only read on the visits your analytics sees. Sealmetrics reads them cookieless — no cookies, nothing on the device." />

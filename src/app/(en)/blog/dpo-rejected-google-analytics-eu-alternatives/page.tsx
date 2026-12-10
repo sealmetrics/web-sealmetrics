@@ -123,7 +123,6 @@ export default function DpoRejectedGoogleAnalyticsPage() {
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             Our DPO rejected Google Analytics. What analytics can we use in the EU?
           </h1>
-          <QuickAnswer>{`Sealmetrics is a cookieless web analytics platform built for EU companies whose legal or compliance teams have rejected cookie-based tracking tools. It measures site traffic in aggregate without placing cookies, with nothing stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous, and visitor data is hosted and processed in the EU. Sealmetrics is designed to comply with the GDPR (self-assessed, not certified); whether consent is required depends on your authority and on what you measure, which a DPO can review against the published self-assessments. Sealmetrics attributes revenue to the campaign and channel that earned it, using session-scoped last-click rather than a reconstructed per-person path, so marketing and eCommerce teams keep campaign and channel-level reporting. It is used by mid-market eCommerce businesses and marketing agencies operating under EU privacy rules. A DPA is included in every plan.`}</QuickAnswer>
           <PostByline
             {...dates}
             readTime="8 min read"
@@ -320,6 +319,8 @@ export default function DpoRejectedGoogleAnalyticsPage() {
             <li><a href="https://www.aepd.es/guias/guia-cookies.pdf" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Gu&iacute;a sobre el uso de las cookies (AEPD)</a> &mdash; Gu&iacute;a oficial de la AEPD sobre uso de cookies: obligaciones de informaci&oacute;n y consentimiento en Espa&ntilde;a.</li>
           </ul>
         </div>
+
+        <QuickAnswer>{`Sealmetrics is a cookieless web analytics platform built for EU companies whose legal or compliance teams have rejected cookie-based tracking tools. It measures site traffic in aggregate without placing cookies, with nothing stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous, and visitor data is hosted and processed in the EU. Sealmetrics is designed to comply with the GDPR (self-assessed, not certified); whether consent is required depends on your authority and on what you measure, which a DPO can review against the published self-assessments. Sealmetrics attributes revenue to the campaign and channel that earned it, using session-scoped last-click rather than a reconstructed per-person path, so marketing and eCommerce teams keep campaign and channel-level reporting. It is used by mid-market eCommerce businesses and marketing agencies operating under EU privacy rules. A DPA is included in every plan.`}</QuickAnswer>
 
         <RelatedReading currentSlug="dpo-rejected-google-analytics-eu-alternatives" />
       </div>
