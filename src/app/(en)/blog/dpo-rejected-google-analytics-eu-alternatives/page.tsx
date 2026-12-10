@@ -114,7 +114,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
       } />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Our DPO rejected Google Analytics. What analytics can we use in the EU?", url: "/blog/dpo-rejected-google-analytics-eu-alternatives" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
 
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">

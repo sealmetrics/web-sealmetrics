@@ -43,7 +43,7 @@ export default function FirstPartyDataCollectionEsPage() {
       <JsonLd data={definedTermSchema({ name: "Recolección de datos first-party", description: "Recoger datos de analítica a través de la infraestructura de tu propio dominio en lugar de servidores de terceros.", url: "/es/glossary/first-party-data-collection", related: [{ name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Tracking server-side", url: glossaryHref("server-side-tracking", "es") }, { name: "Impacto del bloqueador en analítica", url: glossaryHref("ad-blocker-analytics-impact", "es") }, { name: "Residencia del dato en analítica", url: glossaryHref("analytics-data-residency", "es") }, { name: "Intelligent Tracking Prevention", url: glossaryHref("intelligent-tracking-prevention", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Recolección de datos first-party", url: "/es/glossary/first-party-data-collection" }], "es")} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Qué es la recolección de datos first-party?</h1>

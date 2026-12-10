@@ -42,7 +42,7 @@ export default function AnalyticsDataResidencyEsPage() {
       <JsonLd data={definedTermSchema({ name: "Residencia del dato en analítica", description: "La ubicación geográfica donde se procesa y almacena el dato de analítica, que determina el marco legal aplicable.", url: "/es/glossary/analytics-data-residency", related: [{ name: "Cumplimiento RGPD en analítica", url: glossaryHref("gdpr-analytics-compliance", "es") }, { name: "Recolección de datos first-party", url: glossaryHref("first-party-data-collection", "es") }, { name: "Plataforma de gestión de consentimiento", url: glossaryHref("consent-management-platform", "es") }, { name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Residencia del dato en analítica", url: "/es/glossary/analytics-data-residency" }], "es")} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Qué es la residencia del dato en analítica?</h1>

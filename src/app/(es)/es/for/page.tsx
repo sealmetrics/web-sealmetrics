@@ -62,7 +62,7 @@ export default function Page() {
       })} />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Para cada equipo</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Sealmetrics para <em>tu equipo.</em>
@@ -74,7 +74,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <h2 className="font-mono text-label font-bold uppercase tracking-[0.12em] text-muted-light mb-6">Por rol</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
             {roles.map((r) => (
@@ -90,7 +90,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <h2 className="font-mono text-label font-bold uppercase tracking-[0.12em] text-muted-light mb-6">Por industria</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
             {industries.map((i) => (

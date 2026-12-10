@@ -71,7 +71,7 @@ export default function Page() {
       />
       <LogosStrip />
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <QuickAnswer>
             <p>
               Sealmetrics vs Adobe Analytics: Adobe Analytics is an enterprise analytics suite on unpublished annual contracts that run from roughly $50,000/year for Select to $200,000+ for Ultimate, with a heavy implementation, US/hybrid hosting and a cookie consent banner across the EU. Sealmetrics is an EU-hosted cookieless analytics platform that measures inbound traffic without cookies and attributes each conversion last-click on observed events — from &euro;499/month billed annually, no annual commit.

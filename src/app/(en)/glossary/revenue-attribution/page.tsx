@@ -39,7 +39,7 @@ export default function RevenueAttributionPage() {
       <JsonLd data={definedTermSchema({ name: "Revenue Attribution", description: "Connecting revenue events to the marketing channels that drove them.", url: "/glossary/revenue-attribution", related: [{ name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }, { name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Revenue Attribution</h1>

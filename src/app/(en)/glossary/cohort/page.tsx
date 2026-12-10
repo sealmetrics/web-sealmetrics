@@ -43,7 +43,7 @@ export default function CohortPage() {
       <JsonLd data={definedTermSchema({ name: "Cohort", description: "A group sharing a starting characteristic, tracked over time to compare behaviour between groups.", url: "/glossary/cohort", related: [{ name: "Funnel", url: "/glossary/funnel" }, { name: "Customer Lifetime Value (LTV)", url: "/glossary/customer-lifetime-value" }, { name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Cohort", url: "/glossary/cohort" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
 
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>

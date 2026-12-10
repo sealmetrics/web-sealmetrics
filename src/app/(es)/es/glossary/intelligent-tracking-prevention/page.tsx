@@ -43,7 +43,7 @@ export default function ItpEsPage() {
       <JsonLd data={definedTermSchema({ name: "Intelligent Tracking Prevention", description: "La función de privacidad de Safari que limita la vida de las cookies y el seguimiento entre sitios.", url: "/es/glossary/intelligent-tracking-prevention", related: [{ name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Recolección de datos first-party", url: glossaryHref("first-party-data-collection", "es") }, { name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Impacto del bloqueador en analítica", url: glossaryHref("ad-blocker-analytics-impact", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Intelligent Tracking Prevention", url: "/es/glossary/intelligent-tracking-prevention" }], "es")} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Qué es Intelligent Tracking Prevention (ITP)?</h1>

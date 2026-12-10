@@ -75,7 +75,7 @@ export default function VsGA4PageEs() {
       })} />
 
       <VsGA4HeroV3 locale="es" />
-      <div className="-mt-12 mb-2 max-w-page mx-auto px-5 sm:px-8">
+      <div className="-mt-12 mb-2 mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <ComparisonByline dateModified={VS_GA4_DATE_MODIFIED} locale="es" />
       </div>
       <TldrBlock
@@ -102,7 +102,7 @@ export default function VsGA4PageEs() {
       />
       {/* Migración — Palladium Hotel Group cambió desde un stack GA */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <span className="font-mono text-label uppercase tracking-[0.14em] text-brand font-semibold">
             Cambiaron desde un stack Google Analytics
           </span>
@@ -151,7 +151,7 @@ export default function VsGA4PageEs() {
         dateModified={VS_GA4_DATE_MODIFIED}
       />
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <QuickAnswer label="Respuesta rápida">
             <p>
               Sealmetrics vs Google Analytics 4 (GA4): GA4 es la plataforma de analítica gratuita de Google — alojada en EE. UU., basada en cookies, muestreada a escala y dependiente de un banner de consentimiento en toda la UE. Sealmetrics es una plataforma cookieless alojada en la UE que mide el tráfico entrante sin cookies y atribuye cada conversión last-click sobre eventos observados, desde 499€/mes con facturación anual.

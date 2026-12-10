@@ -73,7 +73,7 @@ export default function Page() {
       />
       <LogosStrip />
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <QuickAnswer>
             <p>
               Sealmetrics is cookieless, aggregate web analytics for EU teams that need

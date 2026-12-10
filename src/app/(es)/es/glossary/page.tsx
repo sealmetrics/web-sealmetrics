@@ -64,7 +64,7 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-16">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Glosario</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Términos de analítica, <em>en lenguaje claro.</em>
@@ -80,7 +80,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-warm-100 py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           {categories.map((category) => (
             <div key={category} className="mb-16 last:mb-0">
               <h2 className="font-mono text-label font-bold uppercase tracking-[0.12em] text-ink-soft mb-6">{category}</h2>

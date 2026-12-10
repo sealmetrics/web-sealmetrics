@@ -139,7 +139,7 @@ export default function GdprAnalyticsFrancePage() {
 
       {/* HERO */}
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span
             className="eyebrow mb-5"
             style={{ display: "inline-flex", justifyContent: "center" }}
@@ -188,7 +188,7 @@ export default function GdprAnalyticsFrancePage() {
 
       {/* THE 5 CRITERIA */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">The 5 CNIL criteria</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             The CNIL exemption is not vague. Five operational
@@ -221,7 +221,7 @@ export default function GdprAnalyticsFrancePage() {
 
       {/* THE 14-POINT SELF-ASSESSMENT */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">The 14-point self-assessment</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             In July 2025 the CNIL published an{" "}
@@ -277,7 +277,7 @@ export default function GdprAnalyticsFrancePage() {
 
       {/* WHAT CHANGED WITH THE OMNIBUS */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">What the proposed Digital Omnibus would change</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             The EU Digital Omnibus (COM(2025) 837) was published by the
@@ -316,7 +316,7 @@ export default function GdprAnalyticsFrancePage() {
 
       {/* WHAT IT MEANS FOR YOUR FRENCH SITE */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">What it means for your French site</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             Two practical points for an operator running a French
@@ -350,7 +350,7 @@ export default function GdprAnalyticsFrancePage() {
 
       {/* AUTHORITY LINKS */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">CNIL primary sources</h2>
           <ul className="mt-8 space-y-3 text-small leading-[1.7] text-muted-light list-none pl-0">
             <li className="flex gap-3">
@@ -377,7 +377,7 @@ export default function GdprAnalyticsFrancePage() {
 
       {/* FAQ */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section text-center">Common DPO questions</h2>
           <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
             {faqs.map((f) => (
@@ -397,7 +397,7 @@ export default function GdprAnalyticsFrancePage() {
 
       {/* RELATED */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section text-center">Related reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-12">
             <Link

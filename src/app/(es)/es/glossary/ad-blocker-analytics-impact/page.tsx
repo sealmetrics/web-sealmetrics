@@ -42,7 +42,7 @@ export default function AdBlockerAnalyticsImpactEsPage() {
       <JsonLd data={definedTermSchema({ name: "Impacto del bloqueador en la analítica", description: "Pérdida de datos causada por extensiones del navegador que bloquean los scripts de analítica de terceros antes de que se ejecuten.", url: "/es/glossary/ad-blocker-analytics-impact", related: [{ name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Recolección de datos first-party", url: glossaryHref("first-party-data-collection", "es") }, { name: "Tracking server-side", url: glossaryHref("server-side-tracking", "es") }, { name: "Intelligent Tracking Prevention", url: glossaryHref("intelligent-tracking-prevention", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Impacto del bloqueador en la analítica", url: "/es/glossary/ad-blocker-analytics-impact" }], "es")} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Cómo afectan los bloqueadores a la analítica?</h1>

@@ -147,7 +147,7 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             País — España · AEPD
           </span>
@@ -194,7 +194,7 @@ export default function Page() {
       />
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">Las 4 condiciones de la excepción de la AEPD</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             La guía de la AEPD es menos prescriptiva que la autoevaluación de
@@ -230,7 +230,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">Sector público y sectores regulados</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             La contratación pública española — administraciones públicas,
@@ -257,7 +257,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">Fuentes primarias españolas</h2>
           <ul className="mt-8 space-y-3 text-small leading-[1.7] text-muted-light list-none pl-0">
             <li className="flex gap-3">
@@ -298,7 +298,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section text-center">Preguntas frecuentes de DPO</h2>
           <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
             {faqs.map((f) => (
@@ -317,7 +317,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section text-center">Para seguir leyendo</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
             <Link

@@ -43,7 +43,7 @@ export default function ConsentManagementPlatformEsPage() {
       <JsonLd data={definedTermSchema({ name: "Plataforma de gestión de consentimiento", description: "Software que gestiona los banners de consentimiento de cookies y las preferencias de privacidad del visitante.", url: "/es/glossary/consent-management-platform", related: [{ name: "Cumplimiento RGPD en analítica", url: glossaryHref("gdpr-analytics-compliance", "es") }, { name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Residencia del dato en analítica", url: glossaryHref("analytics-data-residency", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Plataforma de gestión de consentimiento", url: "/es/glossary/consent-management-platform" }], "es")} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Qué es una plataforma de gestión de consentimiento (CMP)?</h1>

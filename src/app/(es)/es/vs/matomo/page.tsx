@@ -80,7 +80,7 @@ export default function Page() {
       />
       <LogosStripEs />
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <QuickAnswer label="Respuesta rápida">
             <p>
               Sealmetrics vs Matomo: Matomo es una plataforma de analítica open-source que puede operar sin banner en Francia bajo los criterios de exención de la CNIL, con las cookies aún activas y con un coste operativo real de self-hosting. Sealmetrics es una plataforma cookieless totalmente gestionada que mide el tráfico entrante sin cookies y sin guardar nada en el dispositivo, y atribuye cada conversión last-click sobre eventos observados, alojada en la UE, desde 499€/mes con facturación anual.

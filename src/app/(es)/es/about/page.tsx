@@ -38,7 +38,7 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema([{ name: "Sobre nosotros", url: "/es/about" }])} />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Sobre Sealmetrics</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Construido para que equipos europeos <em>volvieran a fiarse de sus datos.</em>
@@ -53,7 +53,7 @@ export default function Page() {
       <WhatIsV3 locale="es" muted />
 
       <section className="bg-paper border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>El founder</span>
           <h2 className="h-section mt-5" style={{ maxWidth: "22ch" }}>
             20 años viendo a equipos decidir con <em>datos en los que no confiaban.</em>
@@ -86,7 +86,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-10">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="grid md:grid-cols-[1.1fr_1fr] gap-12 md:gap-16 items-end mb-12">
             <div>
               <span className="eyebrow mb-5">Los números</span>

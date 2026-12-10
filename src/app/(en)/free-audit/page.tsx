@@ -42,7 +42,7 @@ export default function FreeAuditPage() {
         ])}
       />
 
-      <section className="max-w-page mx-auto px-6 sm:px-10 py-16 sm:py-20">
+      <section className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] py-16 sm:py-20">
         {/* Hero */}
         <header className="max-w-text mb-12 sm:mb-16">
           <p className="text-label font-medium tracking-[0.06em] uppercase text-text-tertiary mb-4">
@@ -162,7 +162,7 @@ export default function FreeAuditPage() {
 
       {/* FAQ */}
       <section className="border-t border-warm-100 bg-paper-white">
-        <div className="max-w-text mx-auto px-6 sm:px-10 py-16 sm:py-20">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))] py-16 sm:py-20">
           <h2 className="font-serif text-title sm:text-h2 text-text-primary mb-10">
             Common questions
           </h2>

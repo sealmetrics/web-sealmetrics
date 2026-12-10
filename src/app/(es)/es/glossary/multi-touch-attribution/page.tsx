@@ -41,7 +41,7 @@ export default function Page() {
       <JsonLd data={definedTermSchema({ name: "Atribución multi-touch", description: "Modelo de atribución que reparte el crédito de conversión entre múltiples touchpoints.", url: "/es/glossary/multi-touch-attribution", related: [{ name: "Modelo de atribución", url: "/glossary/attribution-model" }, { name: "Atribución de ingresos", url: "/es/glossary/revenue-attribution" }, { name: "Tracking de eventos", url: "/glossary/event-tracking" }, { name: "Pérdida de datos en analítica", url: "/es/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Atribución multi-touch", url: "/es/glossary/multi-touch-attribution" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Atribución multi-touch</h1>

@@ -41,7 +41,7 @@ export default function Page() {
       <JsonLd data={definedTermSchema({ name: "Cumplimiento RGPD en analítica", description: "Cumplir los requisitos del RGPD para la recolección y tratamiento de datos en analítica web.", url: "/es/glossary/gdpr-analytics-compliance", related: [{ name: "Plataforma de gestión de consentimiento", url: "/glossary/consent-management-platform" }, { name: "Residencia de datos analítica", url: "/glossary/analytics-data-residency" }, { name: "Analítica sin cookies", url: "/es/glossary/cookieless-analytics" }, { name: "Recolección first-party", url: "/glossary/first-party-data-collection" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Cumplimiento RGPD analítica", url: "/es/glossary/gdpr-analytics-compliance" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Cumplimiento RGPD en analítica</h1>

@@ -75,7 +75,7 @@ export default function VsGA4Page() {
       })} />
 
       <VsGA4HeroV3 locale="en" />
-      <div className="-mt-12 mb-2 max-w-page mx-auto px-5 sm:px-8">
+      <div className="-mt-12 mb-2 mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <ComparisonByline dateModified={VS_GA4_DATE_MODIFIED} locale="en" />
       </div>
       <TldrBlock
@@ -90,7 +90,7 @@ export default function VsGA4Page() {
       />
       <LogosStrip />
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <QuickAnswer>
             <p>
               Sealmetrics vs Google Analytics 4 (GA4): GA4 is Google&rsquo;s free analytics platform — US-hosted, cookie-based, sampled at scale, and dependent on a cookie consent banner across the EU. Sealmetrics is an EU-hosted cookieless analytics platform that measures inbound traffic without cookies and attributes each conversion last-click on observed events, from &euro;499/month billed annually.
@@ -118,7 +118,7 @@ export default function VsGA4Page() {
       />
       {/* Migration callout — Palladium Hotel Group switched from GA-stack to Sealmetrics */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <span className="font-mono text-label uppercase tracking-[0.14em] text-brand font-semibold">
             Switched from a Google-Analytics stack
           </span>

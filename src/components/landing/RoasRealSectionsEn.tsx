@@ -25,7 +25,7 @@ export function Hero() {
     /* The landing header is sticky and takes up flow, and there is no
        announcement bar: no need to offset height like the site pages do. */
     <section className="bg-paper-white pt-14 md:pt-20 pb-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <p className="font-mono text-label uppercase tracking-[0.16em] text-ink-soft">
           Privacy-by-design analytics · No cookies, no persistent identifiers · Designed with GDPR in mind (self-assessed)
         </p>
@@ -85,7 +85,7 @@ const SYMPTOMS = [
 export function Symptoms() {
   return (
     <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <Eyebrow>01 · The symptom</Eyebrow>
         <h2 className="h-section mt-5 max-w-[22ch]">These are your words, not our claims.</h2>
 
@@ -106,7 +106,7 @@ export function Symptoms() {
 export function RoasMath() {
   return (
     <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <Eyebrow>02 · What changes the number</Eyebrow>
         <h2 className="h-section mt-5 max-w-[20ch]">
           You were not underperforming. <em>You were undermeasuring.</em>
@@ -193,7 +193,7 @@ const STEPS = [
 export function Mechanism() {
   return (
     <section className="bg-paper-white border-t border-warm-100 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <Eyebrow>03 · Why it happens</Eyebrow>
         <h2 className="h-section mt-5 max-w-[20ch]">Attribution in Europe is broken by design.</h2>
 
@@ -217,7 +217,7 @@ export function Mechanism() {
 export function WhatWeDo() {
   return (
     <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10 grid md:grid-cols-[0.9fr_1.1fr] gap-10 md:gap-16 items-start">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] grid md:grid-cols-[0.9fr_1.1fr] gap-10 md:gap-16 items-start">
         <div>
           <Eyebrow>04 · What we do differently</Eyebrow>
           <h2 className="h-section mt-5">
@@ -257,7 +257,7 @@ export function WhatWeDo() {
 export function Proof() {
   return (
     <section className="bg-paper-white border-t border-warm-100 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <Eyebrow>05 · The proof</Eyebrow>
         <h2 className="h-section mt-5 max-w-[24ch]">What surfaced when they stopped measuring half of it.</h2>
 
@@ -375,7 +375,7 @@ const COMPLIANCE_LINKS = [
 export function PrivacyByDesign() {
   return (
     <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <Eyebrow>06 · Privacy by design</Eyebrow>
         <h2 className="h-section mt-5 max-w-[26ch]">
           Privacy is not our policy. It is our <em>architecture.</em>
@@ -445,7 +445,7 @@ const TRADE_YES = [
 export function Tradeoff() {
   return (
     <section className="bg-paper-white border-t border-warm-100 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <Eyebrow>07 · The trade-off</Eyebrow>
         <h2 className="h-section mt-5 max-w-[24ch]">
           We tell you what you lose <em>before you find out yourself.</em>
@@ -582,7 +582,7 @@ const SPECS = [
 export function Machine() {
   return (
     <section id="machine" className="bg-night section-dark scroll-mt-24 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <span className="font-mono text-label uppercase tracking-[0.14em] text-acid">08 · The machine</span>
         <h2 className="h-section mt-5 max-w-[22ch]">
           It is not another analytics tool. It is <em>different engineering.</em>
@@ -705,7 +705,7 @@ const VAL = "text-acid";
 export function Implementation() {
   return (
     <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10 grid md:grid-cols-[0.9fr_1.1fr] gap-10 md:gap-16 items-start">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] grid md:grid-cols-[0.9fr_1.1fr] gap-10 md:gap-16 items-start">
         <div className="min-w-0">
           <Eyebrow>09 · The implementation</Eyebrow>
           <h2 className="h-section mt-5">
@@ -827,7 +827,7 @@ const USES = [
 export function UseCases() {
   return (
     <section className="bg-paper-white border-t border-warm-100 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <Eyebrow>10 · What you do with this on a Tuesday afternoon</Eyebrow>
         <h2 className="h-section mt-5 max-w-[24ch]">
           Decisions, <em>not reports.</em>
@@ -850,7 +850,7 @@ export function UseCases() {
 export function PriceDoors() {
   return (
     <section id="start" className="bg-white border-t border-warm-100 scroll-mt-24 py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <Eyebrow>11 · The price</Eyebrow>
         <h2 className="h-section mt-5 max-w-[24ch]">
           Enterprise-grade data without the <em>enterprise-grade contract.</em>
@@ -936,7 +936,7 @@ const CHECKS = [
 export function Close() {
   return (
     <section className="bg-night section-dark text-center py-16 sm:py-20">
-      <div className="max-w-page mx-auto px-5 sm:px-10">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
         <span className="font-mono text-label uppercase tracking-[0.14em] text-acid">12</span>
 
         <ul className="list-none max-w-[34ch] mx-auto mt-10 mb-10 text-left">

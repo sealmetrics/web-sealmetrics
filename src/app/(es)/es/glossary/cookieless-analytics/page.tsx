@@ -41,7 +41,7 @@ export default function Page() {
       <JsonLd data={definedTermSchema({ name: "Analítica sin cookies", description: "Analítica web que mide datos sin usar cookies del navegador.", url: "/es/glossary/cookieless-analytics", related: [{ name: "Recolección de datos first-party", url: "/glossary/first-party-data-collection" }, { name: "Tracking server-side", url: "/glossary/server-side-tracking" }, { name: "Cumplimiento RGPD analítica", url: "/es/glossary/gdpr-analytics-compliance" }, { name: "Pérdida de datos en analítica", url: "/es/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Analítica sin cookies", url: "/es/glossary/cookieless-analytics" }])} />
       <article className="pt-12 pb-20 bg-paper-white">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <header className="mb-12">
           <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Qué es la analítica sin cookies?</h1>

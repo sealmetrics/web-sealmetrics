@@ -64,7 +64,7 @@ export default function Page() {
       />
 
       <article className="pt-12 pb-20 bg-paper">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           <header className="mb-12">
             <span className="inline-block font-mono text-label font-medium tracking-[0.06em] uppercase text-acid-ink mb-4">
               Comparison
@@ -347,7 +347,7 @@ export default function Page() {
       </article>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-text mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
           <h2 className="text-title font-semibold tracking-[-0.03em] text-ink leading-[1.25] mb-4">
             See the gap on your own traffic
           </h2>

@@ -22,7 +22,7 @@ export function ComparisonReveal({ answers }: ComparisonRevealProps) {
 
   return (
     <section className="py-16 bg-paper-white border-t border-warm-100">
-      <div className="max-w-text mx-auto px-5 sm:px-8">
+      <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))]">
         <p className="text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-3">
           Your comparison
         </p>

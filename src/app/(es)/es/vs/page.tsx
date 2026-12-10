@@ -53,7 +53,7 @@ export default function Page() {
       })} />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Comparativas</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             Sealmetrics vs <em>las alternativas.</em>
@@ -65,7 +65,7 @@ export default function Page() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {comparisons.map((c) => (
               <Link key={c.slug} href={`/${c.slug}`} className="group block bg-paper-white border border-line-light rounded-card p-8 no-underline transition-all hover:border-line-light-2 hover:-translate-y-0.5">

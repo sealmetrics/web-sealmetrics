@@ -16,7 +16,7 @@ export function TldrBlock({ label = "TL;DR", answer, bullets }: TldrBlockProps) 
     <aside
       aria-label="Summary"
       data-speakable="true"
-      className="tldr max-w-mid mx-auto px-5 sm:px-8 -mt-4 mb-16"
+      className="tldr mx-auto w-[min(var(--container-mid),calc(100%_-_32px))] -mt-4 mb-16"
     >
       <div className="relative rounded-card border border-line-light bg-white p-7 sm:p-8 shadow-[0_1px_0_rgba(14,14,12,0.02)]">
         <div className="flex items-baseline gap-3 mb-3">

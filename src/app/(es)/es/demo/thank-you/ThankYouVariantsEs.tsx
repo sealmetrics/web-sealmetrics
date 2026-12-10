@@ -75,7 +75,7 @@ export function ThankYouVariantsEs() {
 
   return (
     <>
-      <div className="max-w-text mx-auto px-5 sm:px-8 text-center">
+      <div className="mx-auto w-[min(var(--container-text),calc(100%_-_32px))] text-center">
         <div
           className="w-14 h-14 mx-auto mb-7 rounded-full flex items-center justify-center"
           style={{ background: "rgba(45,139,109,0.12)" }}
@@ -115,7 +115,7 @@ export function ThankYouVariantsEs() {
       </div>
 
       <section className="mt-16 md:mt-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="text-center mb-8">
             <span className="font-mono text-label font-bold uppercase tracking-[0.14em] text-brand">
               Mientras esperas · 2 minutos
@@ -145,7 +145,7 @@ export function ThankYouVariantsEs() {
       </section>
 
       <section className="mt-16 md:mt-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <div className="bg-night text-white rounded-card px-8 md:px-14 py-12 md:py-16 relative overflow-hidden">
             <div
               aria-hidden
@@ -193,7 +193,7 @@ export function ThankYouVariantsEs() {
       </section>
 
       <section className="mt-16 md:mt-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <p className="text-center font-mono text-label font-bold uppercase tracking-[0.14em] text-brand mb-10">
             De equipos ya midiendo con datos reales
           </p>
@@ -236,7 +236,7 @@ export function ThankYouVariantsEs() {
       </section>
 
       <section className="mt-16 md:mt-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <p className="text-center font-mono text-label font-bold uppercase tracking-[0.14em] text-ink-soft mb-9">
             Marcas europeas midiendo lo que realmente pasa
           </p>
@@ -256,7 +256,7 @@ export function ThankYouVariantsEs() {
         </div>
       </section>
 
-      <div className="max-w-page mx-auto px-5 sm:px-8 mt-16 text-center">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] mt-16 text-center">
         <Link
           href="/es"
           className="inline-flex items-center gap-1.5 text-small font-semibold text-ink-soft no-underline border-b border-warm-200 pb-0.5 hover:text-ink hover:border-ink"

@@ -102,7 +102,7 @@ export default function ConversionTrackingPage() {
       />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>
             Use case — Conversion tracking
           </span>
@@ -147,7 +147,7 @@ export default function ConversionTrackingPage() {
       />
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">The two-layer model</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             The clearest way to think about conversion tracking
@@ -214,7 +214,7 @@ export default function ConversionTrackingPage() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">Conversion types covered</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             What can be tracked without cookies? In short: any event
@@ -296,7 +296,7 @@ export default function ConversionTrackingPage() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">What stays alongside</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             Conversion tracking without cookies is not a complete
@@ -330,7 +330,7 @@ export default function ConversionTrackingPage() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <CommercialModule
             hook="Counting conversions your current setup drops? See the two-layer model running on your own events — microconversions included."
             className="mb-12"
@@ -364,7 +364,7 @@ export default function ConversionTrackingPage() {
       </section>
 
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section text-center">Common questions</h2>
           <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
             {faqs.map((f) => (

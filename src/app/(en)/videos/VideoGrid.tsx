@@ -240,7 +240,7 @@ export function VideoGrid() {
   return (
     <>
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           {/* The grid had no heading at all, so the card titles below sat as
               h3 directly under the page h1. This names the section and
               restores the outline. */}

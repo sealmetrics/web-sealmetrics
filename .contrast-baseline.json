@@ -1,26 +1,3 @@
 {
-  "accepted": {
-    "#2d8b6d on #fffdf7": 1,
-    "#2d8b6d on #ffffff": 24,
-    "#6b6b5e on #111412": 4,
-    "#6b6b5e on #dedcd7": 5,
-    "#6b6b5e on #dedede": 1,
-    "#78786c on #0e0e0c": 1,
-    "#92978e on #f7fdd9": 1,
-    "#92978e on #faf7f0": 1,
-    "#92978e on #fffdf7": 1,
-    "#a3a396 on #f4f1e8": 1,
-    "#a3a396 on #fffdf7": 9,
-    "#a3a396 on #ffffff": 7,
-    "#b5423b on #dedcd7": 1,
-    "#b5423b on #f5e1de": 1,
-    "#b8ec30 on #e8ffaa": 5,
-    "#b8ec30 on #f2f8f6": 1,
-    "#bcbcb7 on #fffdf7": 1,
-    "#cbff3d on #e8b84b": 2,
-    "#cbff3d on #fffdf7": 1,
-    "#e8b84b on #cbff3d": 4,
-    "#fffdf7 on #cbff3d": 2,
-    "#ffffff on #2d8b6d": 2
-  }
+  "accepted": {}
 }

@@ -12,7 +12,7 @@ import { Picture } from "@/components/ui/Picture";
 export function LandingHeader({ ctaHref, ctaLabel }: { ctaHref: string; ctaLabel: string }) {
   return (
     <header className="sticky top-0 z-50 bg-paper-white/90 backdrop-blur-xl border-b border-warm-100">
-      <div className="max-w-page mx-auto px-5 sm:px-10 flex items-center justify-between h-16">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] flex items-center justify-between h-16">
         {/* El logo no enlaza: en una landing de pago, volver a la home es una fuga. */}
         <Picture
           src="/logos/logo-sealmetrics.svg"
@@ -56,7 +56,7 @@ export function LandingFooter({ locale = "es" }: { locale?: "es" | "en" }) {
   const t = FOOTER[locale];
   return (
     <footer className="bg-warm-900 py-9">
-      <div className="max-w-page mx-auto px-5 sm:px-10 flex flex-wrap gap-x-8 gap-y-4 justify-between items-center">
+      <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] flex flex-wrap gap-x-8 gap-y-4 justify-between items-center">
         <span className="text-small text-dark-text-secondary">
           Sealmetrics · Esfera Marketing SL · Barcelona
         </span>

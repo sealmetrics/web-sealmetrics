@@ -123,7 +123,7 @@
 }
 
 .sig-report-viewer-notice {
-  padding-block: clamp(40px, 5vw, 72px);
+  padding-block: var(--section-y);
   max-width: var(--container-text);
 }
 .sig-report-viewer-notice h2 {

@@ -116,7 +116,7 @@ export default function Ga4MigrationPage() {
 
       {/* HERO */}
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-12">
-        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] text-center">
           <span
             className="eyebrow mb-5"
             style={{ display: "inline-flex", justifyContent: "center" }}
@@ -166,7 +166,7 @@ export default function Ga4MigrationPage() {
 
       {/* WHY TEAMS ARE MIGRATING */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">Why teams are migrating in 2026</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             GA4 works. For Google Ads integration, for search-keyword
@@ -238,7 +238,7 @@ export default function Ga4MigrationPage() {
 
       {/* THE APPROACH */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">The approach: parallel-run, not cutover</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             Every migration plan that says &ldquo;rip out GA4 and
@@ -265,7 +265,7 @@ export default function Ga4MigrationPage() {
 
       {/* THE CHECKLIST */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section">The 30-day parallel-run checklist</h2>
           <p className="mt-6 text-body leading-[1.75] text-muted-light">
             One day of setup, four weeks of comparison, one meeting at
@@ -320,7 +320,7 @@ export default function Ga4MigrationPage() {
       </section>
 
       <section className="pb-4 bg-paper-white">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <CommercialModule
             hook="Ready for Day 0? We help you install the pixel alongside GA4 today — the parallel month starts the moment it fires."
           />
@@ -329,7 +329,7 @@ export default function Ga4MigrationPage() {
 
       {/* WHAT YOU KEEP / REPLACE */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-page mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <h2 className="h-section text-center">What you keep, what you replace</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
@@ -395,7 +395,7 @@ export default function Ga4MigrationPage() {
 
       {/* FAQ */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <h2 className="h-section text-center">Common migration questions</h2>
           <dl className="mt-12 divide-y divide-line-light border-y border-line-light">
             {faqs.map((f) => (
@@ -415,7 +415,7 @@ export default function Ga4MigrationPage() {
 
       {/* CASE STUDY */}
       <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
-        <div className="max-w-mid mx-auto px-5 sm:px-8">
+        <div className="mx-auto w-[min(var(--container-mid),calc(100%_-_32px))]">
           <span className="font-mono text-label uppercase tracking-[0.14em] text-brand font-semibold">
             Migrated past a Google-Analytics stack
           </span>
