@@ -49,6 +49,7 @@ const translatedPaths = new Set([
   "/alternatives/piwik-pro",
   "/for",
   "/blog",
+  "/blog/real-time-data-black-friday",
   "/blog/gdpr-analytics-spain-faq",
   "/blog/gdpr-eprivacy-analytics-legal-assessment",
   "/blog/is-matomo-gdpr-compliant",
