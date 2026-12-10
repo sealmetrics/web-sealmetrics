@@ -29,7 +29,7 @@ import { V5Page } from "@/components/v5";
 
 const TITLE = "AI Analytics: Connect Your Agent in Minutes | Sealmetrics";
 const DESCRIPTION =
-  "Connect Claude, ChatGPT or your own agent to measured analytics data: hosted MCP server, API key or local server. Read-only, with the limits stated.";
+  "Connect Claude, ChatGPT or your own agent to measured analytics data: hosted MCP server, API key or local server. Read-only by default, with the limits stated.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: TITLE,
     description:
-      "Connect an AI agent to measured analytics data: hosted MCP server, API key or local server, read-only apart from channel rules.",
+      "Connect an AI agent to measured analytics data: hosted MCP server, API key or local server, read-only by default.",
     images: [ogImage("/ai-analytics/")],
   },
   alternates: {
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
 };
 
 const CITABLE =
-  "You can connect an AI agent to Sealmetrics in three ways: the hosted MCP server (one URL, OAuth 2.1 and 42 read-only tools), the REST API with an API key, or the local MCP server. Everything is read-only except channel rules, and only the local server can write those, as drafts.";
+  "You can connect an AI agent to Sealmetrics in three ways: the hosted MCP server (one URL, OAuth 2.1 and 42 read-only tools), the REST API with an API key, or the local MCP server. The hosted server cannot write anything. The only writes are channel rules, which an API key can change only with a scope you choose, and drafts and site setup from the local server.";
 
 const faqs = [
   {
@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: "Is the connection read-only?",
-    a: "The hosted MCP server is read-only by design: it cannot write anything. An API key is read-only apart from two optional channel-rule scopes. Only the local MCP server can write, and only drafts of channel rules. Nothing writes to your tracking or your reports.",
+    a: "The hosted MCP server is read-only by design: it cannot write anything. An API key is read-only unless you give it one of the two optional channel-rule scopes: \"Drafts\" creates and edits drafts only, and \"Publish\" can create and change live rules, which change how traffic is grouped into channels in your reports. The local MCP server can draft channel rules, never publish them, and its setup tools can register a site and install the tracker. If you want no writes at all, use the hosted server, or a key with read scopes only.",
   },
   {
     q: "Does Sealmetrics measure AI agents?",
@@ -118,7 +118,7 @@ const comparisonRows: Array<{ feature: string; generic: string; native: string }
   { feature: "Data foundation", generic: "Whatever the source holds; GA4 can include modeled data", native: "Measured, not modeled; aggregated and pseudonymised" },
   { feature: "How the AI reads it", generic: "Raw SQL against tables it has not seen", native: "Named tools through MCP" },
   { feature: "What a figure means", generic: "The model guesses which field is revenue", native: "One definition per tool, published in the docs" },
-  { feature: "Write access", generic: "Whatever the credentials allow", native: "Hosted server: none. Local server: channel-rule drafts only" },
+  { feature: "Write access", generic: "Whatever the credentials allow", native: "Hosted server: none. API key: channel rules, only with the scope you give it. Local server: channel-rule drafts and site setup" },
   { feature: "Attribution", generic: "Whatever the schema encodes", native: "Last-click, per session" },
   { feature: "Getting started", generic: "Build pipelines and dashboards", native: "Connect the MCP and ask in words" },
 ];
@@ -149,7 +149,7 @@ const useCases = [
 const notRight = [
   "To rebuild the journey of a single user. Sealmetrics reports aggregated, pseudonymised data and does not rebuild the journey of an individual user across visits.",
   "Multi-touch attribution. Sealmetrics attributes last-click, to the traffic source of the session in which the conversion fires.",
-  "To let an agent change your reports or your tracking. The hosted server cannot write anything, and the local server writes only channel-rule drafts.",
+  "Full write access for an agent. The hosted server cannot write anything. The only writes are channel rules, through an API key scope you choose or as drafts from the local server, and site setup from the local server.",
   "A model that runs for you. You bring the agent (Claude, ChatGPT or your own); Sealmetrics gives it measured data.",
 ];
 
@@ -232,7 +232,7 @@ export default function AiAnalyticsPage() {
         bullets={[
           <>Hosted MCP server: one URL, no install, 42 read-only tools.</>,
           <>REST API: an API key in the X-API-Key header, one key for several sites.</>,
-          <>Local MCP server: the only way to draft channel rules or register a site from the chat.</>,
+          <>Local MCP server: the only MCP connection that can draft channel rules or register a site from the chat.</>,
         ]}
       />
 

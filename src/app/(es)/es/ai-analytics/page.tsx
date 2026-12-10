@@ -20,7 +20,7 @@ import { V5Page } from "@/components/v5";
 
 const TITLE = "Analítica con IA: conecta tu agente en minutos | Sealmetrics";
 const DESCRIPTION =
-  "Conecta Claude, ChatGPT o tu propio agente a datos de analítica medidos: servidor MCP alojado, clave de API o servidor local. Solo lectura, con los límites a la vista.";
+  "Conecta Claude, ChatGPT o tu propio agente a datos de analítica medidos: servidor MCP alojado, clave de API o servidor local. Solo lectura por defecto, con los límites a la vista.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: TITLE,
     description:
-      "Conecta un agente de IA a datos de analítica medidos: servidor MCP alojado, clave de API o servidor local, solo lectura salvo reglas de canal.",
+      "Conecta un agente de IA a datos de analítica medidos: servidor MCP alojado, clave de API o servidor local, solo lectura por defecto.",
     images: [ogImage("/es/ai-analytics/")],
   },
   alternates: {
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 };
 
 const CITABLE =
-  "Puedes conectar un agente de IA a Sealmetrics de tres formas: el servidor MCP alojado (una URL, OAuth 2.1 y 42 herramientas de solo lectura), la API REST con una clave de API o el servidor MCP local. Todo es de solo lectura salvo las reglas de canal, y solo el servidor local puede escribirlas, como borradores.";
+  "Puedes conectar un agente de IA a Sealmetrics de tres formas: el servidor MCP alojado (una URL, OAuth 2.1 y 42 herramientas de solo lectura), la API REST con una clave de API o el servidor MCP local. El servidor alojado no puede escribir nada. Lo único que se escribe son reglas de canal, que una clave de API solo puede cambiar con un permiso que eliges tú, y borradores y configuración del sitio desde el servidor local.";
 
 const faqs = [
   {
@@ -75,7 +75,7 @@ const faqs = [
   },
   {
     q: "¿La conexión es de solo lectura?",
-    a: "El servidor MCP alojado es de solo lectura por diseño: no puede escribir nada. Una clave de API es de solo lectura salvo por dos permisos opcionales de reglas de canal. Solo el servidor MCP local puede escribir, y únicamente borradores de reglas de canal. Nada escribe en tu medición ni en tus informes.",
+    a: "El servidor MCP alojado es de solo lectura por diseño: no puede escribir nada. Una clave de API es de solo lectura salvo que le des uno de los dos permisos opcionales de reglas de canal: \"Borradores\" solo crea y edita borradores, y \"Publicar\" puede crear y cambiar reglas en vivo, que cambian cómo se agrupa el tráfico por canales en tus informes. El servidor MCP local puede redactar borradores de reglas de canal, nunca publicarlas, y sus herramientas de configuración pueden registrar un sitio e instalar el tracker. Si no quieres ninguna escritura, usa el servidor alojado o una clave solo con permisos de lectura.",
   },
   {
     q: "¿Sealmetrics mide agentes de IA?",
@@ -108,7 +108,7 @@ const comparisonRows: Array<{ feature: string; generic: string; native: string }
   { feature: "Base de datos", generic: "Lo que contenga la fuente; GA4 puede incluir datos modelados", native: "Medidos, no modelados; agregados y seudonimizados" },
   { feature: "Cómo lo lee la IA", generic: "SQL en bruto sobre tablas que no conoce", native: "Herramientas con nombre a través de MCP" },
   { feature: "Qué significa una cifra", generic: "El modelo adivina qué campo es el revenue", native: "Una definición por herramienta, publicada en la documentación" },
-  { feature: "Acceso de escritura", generic: "Lo que permitan las credenciales", native: "Servidor alojado: ninguno. Servidor local: solo borradores de reglas de canal" },
+  { feature: "Acceso de escritura", generic: "Lo que permitan las credenciales", native: "Servidor alojado: ninguno. Clave de API: reglas de canal, solo con el permiso que le des. Servidor local: borradores de reglas de canal y configuración del sitio" },
   { feature: "Atribución", generic: "La que codifique el esquema", native: "Último clic, por sesión" },
   { feature: "Primeros pasos", generic: "Montar pipelines y paneles", native: "Conectar el MCP y preguntar con palabras" },
 ];
@@ -139,7 +139,7 @@ const useCases = [
 const notRight = [
   "Reconstruir el recorrido de un usuario concreto. Sealmetrics informa de datos agregados y seudonimizados y no reconstruye el recorrido de un usuario individual entre visitas.",
   "Atribución multi-touch. Sealmetrics atribuye a último clic, a la fuente de tráfico de la sesión en la que se dispara la conversión.",
-  "Que un agente cambie tus informes o tu medición. El servidor alojado no puede escribir nada, y el local solo escribe borradores de reglas de canal.",
+  "Acceso de escritura completo para un agente. El servidor alojado no puede escribir nada. Lo único que se escribe son reglas de canal, con un permiso de la clave de API que eliges tú o como borradores desde el servidor local, y la configuración del sitio desde el servidor local.",
   "Un modelo que funcione por ti. Tú traes el agente (Claude, ChatGPT o el tuyo); Sealmetrics le da datos medidos.",
 ];
 
@@ -223,7 +223,7 @@ export default function AiAnalyticsEsPage() {
         bullets={[
           <>Servidor MCP alojado: una URL, sin instalar, 42 herramientas de solo lectura.</>,
           <>API REST: una clave de API en la cabecera X-API-Key, una clave para varios sitios.</>,
-          <>Servidor MCP local: la única forma de redactar reglas de canal o registrar un sitio desde el chat.</>,
+          <>Servidor MCP local: la única conexión MCP que puede redactar borradores de reglas de canal o registrar un sitio desde el chat.</>,
         ]}
       />
 
