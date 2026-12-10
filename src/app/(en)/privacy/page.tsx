@@ -48,7 +48,7 @@ export default function PrivacyPage() {
         <div className="prose-sm space-y-8 text-[0.95rem] leading-[1.75] text-text-secondary">
           <p>
             <strong className="text-text-primary">Last updated:</strong> December
-            4, 2026 ·{" "}
+            10, 2026 ·{" "}
             <a href="/es/privacy/" className="underline">
               Versión en español
             </a>
@@ -84,7 +84,7 @@ export default function PrivacyPage() {
               <li className="flex items-start gap-3">
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 Analytics data via our own Sealmetrics script (page views,
-                events, referrer), grouped by a pseudonymised session
+                referrer and instrumented events), grouped by a pseudonymised session
                 identifier that rotates daily; nothing is stored on your device
               </li>
             </ul>
@@ -202,11 +202,7 @@ export default function PrivacyPage() {
               <strong className="text-text-primary">
                 On IP addresses:
               </strong>{" "}
-              We do not persist IP addresses in our analytics database. The IP
-              is used transitorily on the server for: (i) anti-abuse blocklist
-              matching, (ii) the GeoLite2 lookup described above when applicable,
-              and (iii) operational logging with limited retention. The IP is
-              never available to Clients in their reports.
+              The IP is used while handling the request to filter automated traffic and apply exclusions. It is not stored in the analytics database or sent to processing queues. The IP is never available to Clients in their reports.
             </p>
             <p className="mt-3">
               <strong className="text-text-primary">

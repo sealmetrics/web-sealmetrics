@@ -73,7 +73,7 @@ const alternatives = [
     euCompliance:
       "Designed with GDPR in mind (self-assessed, not certified) — no cookies, no persistent identifier, visitor data hosted and processed in the EU",
     ecommerceFeatures:
-      "Last-click revenue attribution per session, LENS AI natural-language querying, zero data sampling",
+      "Last-click revenue attribution per session, read-only MCP for natural-language queries, zero data sampling",
     chooseIf:
       "You want cookieless measurement with EU-hosted visitor data, accurate last-click revenue attribution, and enterprise analytics without six-figure pricing.",
   },
@@ -519,7 +519,7 @@ export default function GA4AlternativesEnterprisePage() {
                     eCommerce:
                   </span>{" "}
                   <span className="text-text-primary">
-                    Revenue attribution, LENS AI, BigQuery export
+                    Revenue attribution, read-only MCP, BigQuery export
                   </span>
                 </div>
               </div>
@@ -529,8 +529,7 @@ export default function GA4AlternativesEnterprisePage() {
               For EU eCommerce companies prioritizing measured, unmodelled data,
               Sealmetrics offers enterprise-grade capabilities at a fraction of
               legacy enterprise pricing. Last-click revenue attribution is built
-              on cookieless, aggregate data, not modeled estimates. LENS AI answers
-              analytics questions in plain language, grounded in your own data. Visitor data is hosted and
+              on cookieless, aggregate data, not modeled estimates. Your own assistant can query the data through read-only MCP. Visitor data is hosted and
               processed in the EU.
             </p>
 

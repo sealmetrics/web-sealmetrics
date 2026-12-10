@@ -99,15 +99,6 @@ These percentages are email alert thresholds only — reaching 120% in a single 
 
 Data retention is **fixed and identical for every plan** — it is enforced by database TTLs, not by plan tier: daily aggregates and conversion and microconversion events (one row per event) are kept **24 months**, hourly aggregates 90 days, and the per-hit log 1 day. See [Data Location & Retention](/docs/security-privacy/data-location/).
 
-### LENS AI usage
-
-LENS AI works in two modes, with different limits:
-
-- **[Seal AI Private](/docs/billing/seal-ai-private/)** (managed, EU-hosted, no API key — add-on on Growth, included in Scale/Enterprise): **5M tokens per calendar month**, plus any non-expiring token packs you purchase. When quota and packs run out, Seal AI stops until the monthly reset or a pack purchase (you can always fall back to BYOK).
-- **Bring-your-own-key (BYOK)**: connect your own Anthropic, OpenAI, DeepSeek, or Gemini API key under **My Account → LLM Providers**. Sealmetrics imposes **no quota** — usage is billed directly by your provider.
-
-See the [AI Assistant docs](/docs/lens/ai-assistant/) for setup.
-
 ### Websites and Users
 
 All plans include unlimited websites and unlimited users. There are no limits on the number of sites you can track or team members you can invite.

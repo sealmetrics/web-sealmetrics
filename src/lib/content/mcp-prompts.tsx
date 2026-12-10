@@ -226,15 +226,15 @@ List any campaign that appears in only one of the two sources. Do not guess a ma
           limit: "Credit for views or earlier sessions. On last click, prospecting and video look weaker; test before cutting them.",
         },
         {
-          title: "Where does each campaign lose shoppers in the funnel?",
-          when: "When a campaign brings traffic that does not buy, and you need to know where it stops.",
+          title: "How do funnel event ratios differ by campaign?",
+          when: "When campaign event volumes differ and you need hypotheses to investigate.",
           prompt: `Using the Sealmetrics MCP for my site, for the last 30 days:
 
-1. Show the purchase funnel with the conversion and drop-off rate at each step.
+1. Show the independent event total at each funnel step and the ratios between those totals. Do not interpret them as percentages of people who progressed or abandoned.
 2. For the ten campaigns with most entrances, show entrances, product views (view_item or view_product), add_to_cart, begin_checkout and purchases, with the rate between each step.
 3. Mark the step where each campaign drops furthest below the site average.
 
-End with the two campaigns where fixing one step would add most purchases, and name the step.`,
+End with two campaigns to investigate. Check event coverage and repeated events first, then propose hypotheses to test; do not forecast extra purchases from these ratios alone.`,
           tools: "get_funnel, get_campaigns, get_microconversion_details",
           limit: "The path of a single shopper. The funnel counts events per step over the period.",
         },
@@ -371,7 +371,7 @@ For each flag, show the parameter, a masked example, the entrances affected and 
     { question: "Do I need to name the MCP tools in the prompt?", answer: "No. The assistant chooses the tools from the question. The tool names on this page show what each prompt relies on, which helps when an answer looks wrong and you want to check what was called." },
     { question: "Can the assistant change my data or settings?", answer: "No. The analytics tools only read. Where channel-rule tools are available, they work on drafts only: the MCP can never change or publish a live rule, which stays a human action in the dashboard." },
     { question: "Do these prompts work on the free Agentic plan?", answer: "Yes. The REST API and the MCP server are included on every plan, the free Agentic tier among them. Prompts that also use Google Analytics, Google Ads or Meta Ads need a connection to those platforms as well." },
-    { question: "Where does the data go when the assistant answers?", answer: "The tool results go to the assistant you connected and are processed under that provider's terms. Sealmetrics returns aggregate data with no visitor identifiers. Teams that need the model inside the EU can use LENS with Private AI, which runs on EU-hosted inference." },
+    { question: "Where does the data go when the assistant answers?", answer: "The tool results go to the assistant you connected and are processed under that provider's terms. Sealmetrics returns aggregate data with no visitor identifiers. Choose an assistant whose processing location and data-use terms meet your requirements." },
     { question: "Is there a longer prompt library?", answer: "Yes. sealmetrics.com/docs keeps a catalogue of prompts in sixteen categories, each with a stable ID, including hotels, product properties, forecasting and combinations with Google Ads, Meta Ads and Search Console. This page keeps a short, checked set organised by problem." },
     { question: "How accurate are the answers?", answer: "The tools return the same data as the dashboard: visits counted without cookies and revenue credited to the last click of each session. The assistant can still misread a question or join two sources badly, which is why the prompts ask it to state periods, timezone and matching rules." },
   ],
@@ -547,15 +547,15 @@ Enumera las campañas que aparezcan solo en una de las dos fuentes. No supongas 
           limit: "El mérito de visualizaciones o sesiones anteriores. A último clic, la prospección y el vídeo parecen más débiles; haz un test antes de recortarlos.",
         },
         {
-          title: "¿Dónde pierde compradores cada campaña en el embudo?",
-          when: "Cuando una campaña trae tráfico que no compra y necesitas saber dónde se para.",
+          title: "¿Cómo cambian los ratios de eventos del embudo por campaña?",
+          when: "Cuando los volúmenes de eventos difieren por campaña y necesitas hipótesis que investigar.",
           prompt: `Con el MCP de Sealmetrics para mi web, en los últimos 30 días:
 
-1. Muestra el embudo de compra con la tasa de conversión y de abandono de cada paso.
+1. Muestra el total independiente de eventos de cada paso y los ratios entre esos totales. No los interpretes como porcentajes de personas que avanzaron o abandonaron.
 2. Para las diez campañas con más entradas, muestra entradas, vistas de producto (view_item o view_product), add_to_cart, begin_checkout y compras, con la tasa entre cada paso.
 3. Marca el paso en el que cada campaña queda más por debajo de la media del sitio.
 
-Termina con las dos campañas en las que arreglar un paso añadiría más compras, y di qué paso.`,
+Termina con dos campañas que investigar. Comprueba primero la cobertura y las repeticiones de eventos y después plantea hipótesis que contrastar; no pronostiques compras adicionales solo a partir de estos ratios.`,
           tools: "get_funnel, get_campaigns, get_microconversion_details",
           limit: "El recorrido de un comprador concreto. El embudo cuenta eventos por paso en el periodo.",
         },
@@ -692,7 +692,7 @@ Para cada caso, muestra el parámetro, un ejemplo enmascarado, las entradas afec
     { question: "¿Hay que nombrar las herramientas MCP en el prompt?", answer: "No. El asistente elige las herramientas a partir de la pregunta. Los nombres de herramienta de esta página indican en qué se apoya cada prompt, algo útil cuando una respuesta parece rara y quieres comprobar qué se llamó." },
     { question: "¿Puede el asistente cambiar mis datos o mi configuración?", answer: "No. Las herramientas de analítica solo leen. Donde hay herramientas de reglas de canal, trabajan solo con borradores: el MCP nunca puede cambiar ni publicar una regla activa, que sigue siendo una acción humana en el panel." },
     { question: "¿Funcionan estos prompts en el plan gratuito Agentic?", answer: "Sí. La API REST y el servidor MCP están incluidos en todos los planes, también en el Agentic gratuito. Los prompts que usan además Google Analytics, Google Ads o Meta Ads necesitan también una conexión con esas plataformas." },
-    { question: "¿A dónde van los datos cuando responde el asistente?", answer: "Los resultados de las herramientas van al asistente que hayas conectado y se tratan según las condiciones de ese proveedor. Sealmetrics devuelve datos agregados sin identificadores de visitante. Los equipos que necesitan el modelo dentro de la UE pueden usar LENS con Private AI, que funciona con inferencia alojada en la UE." },
+    { question: "¿A dónde van los datos cuando responde el asistente?", answer: "Los resultados de las herramientas van al asistente que hayas conectado y se tratan según las condiciones de ese proveedor. Sealmetrics devuelve datos agregados sin identificadores de visitante. Elige un asistente cuya ubicación de procesamiento y condiciones de uso del dato cumplan tus requisitos." },
     { question: "¿Hay una biblioteca de prompts más amplia?", answer: "Sí. sealmetrics.com/docs mantiene un catálogo de prompts en dieciséis categorías, cada uno con un ID estable, que incluye hoteles, propiedades de producto, previsiones y combinaciones con Google Ads, Meta Ads y Search Console. Esta página reúne una selección breve y revisada, organizada por problema." },
     { question: "¿Qué precisión tienen las respuestas?", answer: "Las herramientas devuelven los mismos datos que el panel: visitas contadas sin cookies e ingresos atribuidos al último clic de cada sesión. El asistente puede aun así malinterpretar una pregunta o cruzar mal dos fuentes, y por eso los prompts le piden indicar periodos, zona horaria y reglas de emparejamiento." },
   ],

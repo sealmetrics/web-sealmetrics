@@ -742,6 +742,26 @@
       "statusCode": 301
     },
     {
+      "source": "/docs-raw/api/llm-settings.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/api/llm-settings/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/billing/seal-ai-private.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/billing/seal-ai-private/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
       "source": "/docs-raw/compliance/GDPR-and-ePrivacy/do-session-ids-require-consent.txt",
       "destination": "/docs-raw/compliance/gdpr-and-eprivacy/do-session-ids-require-consent.txt",
       "statusCode": 301
@@ -769,6 +789,166 @@
     {
       "source": "/docs-raw/integrations/ecommerce/bigcommerce.txt",
       "destination": "/docs/integrations/ecommerce/bigcommerce/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/ai-assistant.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/ai-assistant/best-practices.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/ai-assistant/best-practices/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/ai-assistant/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/anomaly-detection.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/anomaly-detection/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/anomaly-detection/rule-types.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/anomaly-detection/rule-types/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/anomaly-detection/thresholds.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/anomaly-detection/thresholds/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/api/lens-endpoints.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/api/lens-endpoints/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/getting-started.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/getting-started/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/reports.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/reports/email-alerts.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/reports/email-alerts/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/reports/executive-summary.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/reports/executive-summary/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/reports/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/seal-ai/internal-benchmark.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/seal-ai/internal-benchmark/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/seal-ai/model-selection.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/seal-ai/model-selection/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/seal-ai/private-ai-architecture.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/lens/seal-ai/private-ai-architecture/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/platform/settings/llm.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/platform/settings/llm/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/platform/settings/seal-ai-usage.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs-raw/platform/settings/seal-ai-usage/index.txt",
+      "destination": "/docs-raw/integrations/mcp-server.txt",
       "statusCode": 301
     },
     {
@@ -1002,6 +1182,16 @@
       "statusCode": 301
     },
     {
+      "source": "/docs/api/llm-settings.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/api/llm-settings/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs/api/openapi-reference/",
       "destination": "/docs/api/",
       "statusCode": 301
@@ -1024,6 +1214,16 @@
     {
       "source": "/docs/billing/plans/starter/",
       "destination": "/docs/billing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/billing/seal-ai-private.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/billing/seal-ai-private/",
+      "destination": "/docs/integrations/mcp-server/",
       "statusCode": 301
     },
     {
@@ -1392,13 +1592,153 @@
       "statusCode": 301
     },
     {
+      "source": "/docs/lens.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/ai-assistant.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/ai-assistant/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/ai-assistant/best-practices.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/ai-assistant/best-practices/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
       "source": "/docs/lens/ai-assistant/question-limits/",
-      "destination": "/docs/billing/seal-ai-private/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/anomaly-detection.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/anomaly-detection/",
+      "destination": "/docs/integrations/mcp-server/",
       "statusCode": 301
     },
     {
       "source": "/docs/lens/anomaly-detection/custom-rules/",
-      "destination": "/docs/lens/anomaly-detection/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/anomaly-detection/rule-types.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/anomaly-detection/rule-types/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/anomaly-detection/thresholds.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/anomaly-detection/thresholds/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/api/lens-endpoints.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/api/lens-endpoints/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/getting-started.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/getting-started/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/reports.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/reports/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/reports/email-alerts.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/reports/email-alerts/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/reports/executive-summary.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/reports/executive-summary/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/seal-ai/internal-benchmark.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/seal-ai/internal-benchmark/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/seal-ai/model-selection.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/seal-ai/model-selection/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/seal-ai/private-ai-architecture.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/lens/seal-ai/private-ai-architecture/",
+      "destination": "/docs/integrations/mcp-server/",
       "statusCode": 301
     },
     {
@@ -1484,6 +1824,26 @@
     {
       "source": "/docs/platform/internals/using-subdomain-differentiation/",
       "destination": "/docs/platform/account-setup/how-to-add-domains/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/settings/llm.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/settings/llm/",
+      "destination": "/docs/integrations/mcp-server/",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/settings/seal-ai-usage.md",
+      "destination": "/docs/integrations/mcp-server.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/platform/settings/seal-ai-usage/",
+      "destination": "/docs/integrations/mcp-server/",
       "statusCode": 301
     },
     {

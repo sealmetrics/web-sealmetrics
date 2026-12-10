@@ -163,12 +163,12 @@
     },
     "public/og/ai-analytics.avif": {
       "source": "public/og/ai-analytics.png",
-      "sourceHash": "508609151b600ef0b0e94ac29f1b49c141d8620a28a9738765a65d1c04824fd9",
+      "sourceHash": "f03f1535ed7aea580e8e56bf04760a651c4925aed96812e5f57bb81754fb8f81",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/ai-analytics.webp": {
       "source": "public/og/ai-analytics.png",
-      "sourceHash": "508609151b600ef0b0e94ac29f1b49c141d8620a28a9738765a65d1c04824fd9",
+      "sourceHash": "f03f1535ed7aea580e8e56bf04760a651c4925aed96812e5f57bb81754fb8f81",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/ai-analytics/prompts.avif": {
@@ -791,6 +791,16 @@
       "sourceHash": "79be3a385b8e66d081d6ba83d243c14993f43765a5bd997e2c109f5719329a19",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/blog/real-time-data-black-friday.avif": {
+      "source": "public/og/blog/real-time-data-black-friday.png",
+      "sourceHash": "2f2914bbdbdcd977b85ba7b9f50fadbd1a2a4849f1aa040c145c7c1431df5595",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/real-time-data-black-friday.webp": {
+      "source": "public/og/blog/real-time-data-black-friday.png",
+      "sourceHash": "2f2914bbdbdcd977b85ba7b9f50fadbd1a2a4849f1aa040c145c7c1431df5595",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/blog/residency-is-not-sovereignty.avif": {
       "source": "public/og/blog/residency-is-not-sovereignty.png",
       "sourceHash": "194f84209ec1a5cd5212bc8b95f3b7959b4ec498f238e8cf021c394fc1665a8f",
@@ -1409,6 +1419,16 @@
     "public/og/es/blog/public-llm-benchmarks-vs-your-use-case.webp": {
       "source": "public/og/es/blog/public-llm-benchmarks-vs-your-use-case.png",
       "sourceHash": "d6b5b4e1867f6df21e00e5a186584655a144aff1b789792c8f9e05c3544403d0",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/real-time-data-black-friday.avif": {
+      "source": "public/og/es/blog/real-time-data-black-friday.png",
+      "sourceHash": "db9ae26b594bf3b0913c3edf6997cb91d8027db52883504cff0573a5789036b0",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/real-time-data-black-friday.webp": {
+      "source": "public/og/es/blog/real-time-data-black-friday.png",
+      "sourceHash": "db9ae26b594bf3b0913c3edf6997cb91d8027db52883504cff0573a5789036b0",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/es/blog/residency-is-not-sovereignty.avif": {

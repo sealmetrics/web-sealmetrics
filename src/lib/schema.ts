@@ -119,11 +119,10 @@ export function organizationSchema() {
         ],
         knowsAbout: [
           "Web Analytics",
-          "GDPR Compliance",
+          "Cookieless Analytics",
           "Cookieless Tracking",
           "Privacy-First Analytics",
           "eCommerce Analytics",
-          "Server-Side Tracking",
           "Revenue Attribution",
           "EU Data Residency",
           "MCP Protocol",

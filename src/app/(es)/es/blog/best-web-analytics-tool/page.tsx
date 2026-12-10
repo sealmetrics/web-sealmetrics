@@ -112,9 +112,9 @@ const requisitos = [
   {
     n: 8,
     id: "req-8",
-    title: "IA auditable y privada",
-    bar: "Detección de anomalías y previsión, siempre trazables a la consulta, BYOK o inferencia en tu jurisdicción",
-    seal: "LENS AI en todos los planes con tu propia clave, o Private AI — modelo abierto alojado en París, sin clave",
+    title: "Consultas de IA auditables",
+    bar: "Herramientas de solo lectura, métricas y límites documentados, proveedor del asistente elegido por el cliente",
+    seal: "MCP de solo lectura para tu propio asistente en todos los planes",
     score: 2,
   },
   {
@@ -753,7 +753,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
                 vivo, y repregunta sin que nadie vuelva a exportar nada. Esa es
                 la diferencia entre un asistente y la{" "}
                 <Link
-                  href="/es/blog/self-service-analytics-lens-ai"
+                  href="/es/ai-analytics"
                   className={linkClass}
                 >
                   analítica self-service de verdad

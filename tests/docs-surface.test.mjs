@@ -80,10 +80,10 @@ test("docs in the sitemap", { skip }, async (t) => {
     const missing = pages.filter((p) => !locs.has(p.url)).map((p) => p.url);
     assert.deepEqual(missing, [], "docs pages missing from sitemap.xml");
   });
-  await t.test("has 297 docs pages plus the MCP reference, no more", () => {
+  await t.test("has the indexable docs plus the MCP reference, no more", () => {
     const docs = [...locs].filter((u) => u.startsWith(`${SITE}/docs/`));
     assert.equal(docs.length, pages.length + 1, `sitemap has ${docs.length} /docs/ URLs`);
-    assert.ok(pages.length >= 297, `only ${pages.length} indexable docs pages`);
+    assert.ok(pages.length >= 279, `only ${pages.length} indexable docs pages`);
   });
   await t.test("keeps unlisted pages out", () => {
     for (const p of unlisted) assert.ok(!locs.has(p.url), `${p.url} is unlisted but in the sitemap`);
