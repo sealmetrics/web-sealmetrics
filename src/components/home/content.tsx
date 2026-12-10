@@ -36,7 +36,7 @@ export function homeCopy(l: Locale) {
         sub: "Sealmetrics mide a tus visitantes acepten o no las cookies, se actualiza en tiempo real y lo compruebas contra tus ventas. Los datos que tus agentes de IA necesitan para decidir, en tiendas online y hoteles.",
         proof: (
           <>
-            Caso medido: en Incapto, GA4 no registró el 29 % de las visitas en 48 días.{" "}
+            Caso medido: en Incapto, GA4 no registró en 48 días el 29 % de las visitas, ni las conversiones que llegaron con ellas.{" "}
             <A to={h("/for/ecommerce/")}>Para eCommerce</A> · <A to={h("/for/hotels/")}>Para hoteles</A>
           </>
         ),
@@ -271,7 +271,7 @@ export function homeCopy(l: Locale) {
       sub: "Sealmetrics measures your visitors whether or not they accept cookies, updates in real time and checks out against your sales. The data your AI agents need to decide, for online stores and hotels.",
       proof: (
         <>
-          Measured case: at Incapto, GA4 missed 29% of visits over 48 days.{" "}
+          Measured case: at Incapto, GA4 missed 29% of visits over 48 days, and the conversions that came with them.{" "}
           <A to={h("/for/ecommerce/")}>For eCommerce</A> · <A to={h("/for/hotels/")}>For hotels</A>
         </>
       ),
