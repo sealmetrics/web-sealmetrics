@@ -44,6 +44,11 @@ const h2Cls = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4
 
 const INLINE = /\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*/g;
 
+/** Strips [label](href) and **bold** markup so JSON-LD carries plain text. */
+function plainInline(text: string): string {
+  return text.replace(INLINE, (_m, label, _href, bold) => label ?? bold);
+}
+
 export function renderInline(text: string): ReactNode[] {
   const out: ReactNode[] = [];
   let last = 0;
@@ -140,7 +145,7 @@ export function CategoryArticle(p: CategoryPageProps) {
             name: p.sections.find((s) => s.steps)!.h2,
             description: p.description,
             url: p.url,
-            steps,
+            steps: steps.map((st) => ({ ...st, text: plainInline(st.text) })),
           })}
         />
       ) : null}
@@ -220,7 +225,7 @@ export function CategoryArticle(p: CategoryPageProps) {
                       {s.list.map((t) => <li key={t}>{renderInline(t)}</li>)}
                     </ul>
                   ) : null}
-                  {s.steps ? <HowToSteps steps={s.steps} /> : null}
+                  {s.steps ? <HowToSteps steps={s.steps} renderText={renderInline} /> : null}
                   {s.cards ? (
                     <ol className="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none p-0 lg:-mx-20">
                       {s.cards.map((c, i) => (
