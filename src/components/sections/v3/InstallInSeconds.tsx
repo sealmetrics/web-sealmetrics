@@ -200,7 +200,7 @@ export function InstallInSeconds() {
           <p className="mt-12 mx-auto max-w-[42ch] text-center font-medium text-ink leading-[1.3] tracking-[-0.02em]"
             style={{ fontSize: "clamp(22px, 2.6vw, 30px)" }}
           >
-            Everything you&rsquo;ve ever needed to grow — <em className="italic-accent">one prompt away</em>, from your own private AI.
+            Everything you&rsquo;ve ever needed to grow — <em className="italic-accent">one prompt away</em>, from your connected assistant.
           </p>
         </div>
       </Container>

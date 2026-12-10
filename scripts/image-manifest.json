@@ -163,12 +163,12 @@
     },
     "public/og/ai-analytics.avif": {
       "source": "public/og/ai-analytics.png",
-      "sourceHash": "508609151b600ef0b0e94ac29f1b49c141d8620a28a9738765a65d1c04824fd9",
+      "sourceHash": "f03f1535ed7aea580e8e56bf04760a651c4925aed96812e5f57bb81754fb8f81",
       "signature": "avif:{\"quality\":60,\"effort\":4}"
     },
     "public/og/ai-analytics.webp": {
       "source": "public/og/ai-analytics.png",
-      "sourceHash": "508609151b600ef0b0e94ac29f1b49c141d8620a28a9738765a65d1c04824fd9",
+      "sourceHash": "f03f1535ed7aea580e8e56bf04760a651c4925aed96812e5f57bb81754fb8f81",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/ai-analytics/prompts.avif": {

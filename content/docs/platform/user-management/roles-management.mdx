@@ -36,17 +36,16 @@ The table below reflects the actual permissions enforced by the platform for eac
 | Manage integrations | Yes | Yes | -- |
 | Manage pixels | Yes | Yes | -- |
 | Manage properties | Yes | Yes | -- |
-| Manage LLM providers | Yes | -- | -- |
 | Manage API tokens | Yes | Yes | -- |
 | Access account migration | Yes | Yes | -- |
 
 ### Owner
 
-The organization creator is automatically the Owner. Owners have unrestricted access to everything in the organization, including billing, member management, organization settings, LLM providers, and all sites.
+The organization creator is automatically the Owner. Owners have unrestricted access to everything in the organization, including billing, member management, organization settings, and all sites.
 
 ### Admin
 
-Admins can manage the day-to-day operations of the organization. They can invite and remove members, manage site access, edit sites, and manage integrations, pixels, properties, and API tokens. Admins **cannot** delete a site, manage billing, edit or delete the organization, manage LLM providers, or promote a member to Owner.
+Admins can manage the day-to-day operations of the organization. They can invite and remove members, manage site access, edit sites, and manage integrations, pixels, properties, and API tokens. Admins **cannot** delete a site, manage billing, edit or delete the organization, or promote a member to Owner.
 
 ### Member
 
@@ -79,8 +78,8 @@ A user's effective permissions are the combination of their organization role an
 
 | Org Role | Site Access | What They Can Do |
 |----------|-------------|------------------|
-| **Owner** | All sites | Full access to everything — all sites, billing, members, org settings, LLM providers |
-| **Admin** | All sites | All sites, member management, integrations, pixels, properties, API tokens — no billing, no org/site deletion, no LLM providers |
+| **Owner** | All sites | Full access to everything — all sites, billing, members, org settings |
+| **Admin** | All sites | All sites, member management, integrations, pixels, properties, API tokens — no billing, no org/site deletion |
 | **Member** | **Editor** | Only assigned sites; read-only access (the Editor level does not grant edit rights today) |
 | **Member** | **Viewer** | Only assigned sites; read-only access |
 

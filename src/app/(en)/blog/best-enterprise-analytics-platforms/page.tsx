@@ -75,7 +75,7 @@ const platforms = [
     pricing: "From \u20ac5,988/yr",
     euDataCapture: "Cookieless (no cookies to accept)",
     strengths:
-      "Cookieless architecture: no cookies and nothing stored on the device. Visitor data hosted and processed in the EU. Zero data sampling at any volume. LENS AI answers analytics questions in plain language, grounded in your own numbers. Last-click revenue attribution.",
+      "Cookieless architecture: no cookies and nothing stored on the device. Visitor data hosted and processed in the EU. Zero data sampling at any volume. Your own AI assistant can query the data through read-only MCP. Last-click revenue attribution.",
     limitations:
       "Smaller ecosystem than Google or Adobe. No native Google Ads integration (data export available). Newer platform with a growing feature set. Best suited for EU-focused operations.",
     bestFor: "EU eCommerce teams that want cookieless aggregate measurement, a design built with the GDPR in mind, and enterprise analytics without enterprise pricing.",
@@ -532,8 +532,8 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
             <p>
               For EU eCommerce companies prioritizing measured data,
               Sealmetrics offers enterprise-grade capabilities at a fraction of
-              legacy enterprise pricing. LENS AI answers analytics questions in
-              plain language, grounded in your own numbers. Last-click revenue attribution is built on
+              legacy enterprise pricing. Your own assistant can query the data
+              through read-only MCP. Last-click revenue attribution is built on
               measured hits, not modelled estimates. Visitor data is hosted and
               processed in the EU.
             </p>

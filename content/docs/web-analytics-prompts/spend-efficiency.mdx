@@ -12,6 +12,8 @@ Cut waste before scaling. These prompts surface candidates to pause, fix, or dei
 ## SEAL-034 — Pages with traffic but no conversion contribution
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 90 days:
 
 List every page with more than 1000 pageviews that contributed to zero conversions (neither as a landing nor as a path step). Include both landing pages and internal pages.
@@ -31,6 +33,8 @@ End with a count by tag and a "first 10 to deindex" list.
 ## SEAL-035 — Active campaigns with no micro-conversions
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 14 days.
 
 List every active utm_campaign with more than 200 entrances and zero micro-conversions (no add_to_cart, no signup, no view_product, no view_room, etc.).
@@ -45,13 +49,15 @@ Verdict per campaign: PAUSE NOW (low intent traffic) or FIX LANDING (intent OK b
 ## SEAL-036 — Worst entrance-to-conversion ratio landings
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 30 days:
 
 List the 10 landing pages with the worst entrance-to-conversion ratio AND more than 500 entrances.
 
 Columns: URL, entrances, conversions, CR, average bounce rate, top traffic source, dominant device.
 
-For each, classify the loss as: intent mismatch (CR low across all sources), UX issue (high bounce, low time on page), or pricing issue (high add_to_cart but low purchase).
+For each, classify the loss as: intent mismatch (CR low across all sources), UX issue (high bounce, low engagement rate), or pricing issue (high add_to_cart but low purchase).
 
 End with a prioritized fix list ordered by lost revenue potential = entrances × (site_avg_CR − landing_CR) × AOV.
 ```
@@ -61,6 +67,8 @@ End with a prioritized fix list ordered by lost revenue potential = entrances ×
 ## SEAL-037 — Indexed pages with no conversions in 90 days
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 90 days:
 
 List every URL that received at least 1 organic visit and contributed zero conversions.
@@ -77,6 +85,8 @@ Sort by organic entrances desc to prioritize the high-traffic noisy ones.
 ## SEAL-038 — Channel micro-conversion efficiency
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 30 days.
 
 For every channel (utm_source / utm_medium): entrances, micro-conversions, macro conversions, micro-to-macro ratio, revenue per session.

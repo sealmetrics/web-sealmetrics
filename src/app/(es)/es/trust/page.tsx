@@ -117,7 +117,7 @@ export default function TrustEsPage() {
               href="/es/dpa/"
               altHref="/dpa/"
               altLabel="English version (/dpa)"
-              version="v2.5 · 4 dic 2026"
+              version="v2.6 · 10 dic 2026"
             />
             <DocCard
               title="Términos del Servicio"
@@ -125,7 +125,7 @@ export default function TrustEsPage() {
               href="/es/terms/"
               altHref="/terms/"
               altLabel="English version (/terms)"
-              version="v2.3 · 4 dic 2026"
+              version="v2.4 · 10 dic 2026"
             />
             <DocCard
               title="Seguridad"

@@ -500,7 +500,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                     eCommerce:
                   </span>{" "}
                   <span className="text-text-primary">
-                    Atribución de revenue, LENS AI, analítica de agentes (en desarrollo)
+                    Atribución de ingresos, MCP de solo lectura y export a BigQuery
                   </span>
                 </div>
               </div>
@@ -511,9 +511,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               Sealmetrics ofrece capacidades enterprise a una fracción del precio
               enterprise heredado. La atribución de revenue a último clic se
               construye sobre dato agregado y sin cookies, no sobre estimaciones
-              modeladas. LENS AI responde preguntas sobre tu analítica en
-              lenguaje natural, ancladas en tu propio dato. La analítica de agentes, en desarrollo, separará el
-              tráfico de bots de IA de los visitantes humanos. El dato se aloja y
+              modeladas. Tu asistente puede consultar esos datos mediante el MCP de solo lectura. El dato se aloja y
               se trata en la UE.
             </p>
 

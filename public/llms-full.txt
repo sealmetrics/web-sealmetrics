@@ -1,7 +1,7 @@
 # Sealmetrics — Full Reference
 
 ## Company overview
-Sealmetrics is an enterprise analytics platform for eCommerce that measures website traffic without cookies and powers revenue decisions with LENS AI supervision and last-click revenue attribution. Data collection is cookieless, stores nothing on the device and keeps no persistent identifier; the data is pseudonymised, not anonymous, and Sealmetrics is designed to comply with the GDPR (self-assessed, not certified). Founded in 2024 and headquartered in Spain, Sealmetrics stores visitor analytics data exclusively in the EU. It is positioned in the enterprise analytics tier alongside Google Analytics 360, Adobe Analytics and Piwik PRO — not the lightweight privacy-analytics tier (Plausible, Fathom, Umami, Simple Analytics).
+Sealmetrics measures traffic, campaigns, conversions and revenue without analytics cookies, and makes observed data available through the dashboard, API, BigQuery and read-only MCP for your own assistant.
 
 ## Founder
 Rafa Jimenez, Founder of Sealmetrics. Based in Spain. Over a decade of experience in analytics, privacy, and ecommerce. Writes most of the content on sealmetrics.com and leads product and engineering. LinkedIn: https://www.linkedin.com/in/rafajimenez
@@ -33,7 +33,6 @@ Sealmetrics collects data with a lightweight first-party script that uses no coo
 - No data sampling at any volume
 
 ### Intelligence
-- LENS AI: ask business questions in plain language and get answers grounded in your analytics data. Automated rule-based anomaly detection, forecasting and growth opportunities are on the roadmap, not live today
 - Natural language queries: ask business questions in plain English, get data-driven answers
 - Last-click revenue attribution on observed, unmodelled data
 - 9 specialized report types including funnel analysis with drop-off diagnostics
@@ -58,11 +57,6 @@ Data: BigQuery, Google Sheets, Webhooks, REST API, Zapier
 
 ## Pricing
 - Agentic: free — up to 1M events total (one-time allowance), self-serve, set up from your AI assistant
-- Growth: €499/month billed annually (€599 monthly) — 5M human events/mo, API, MCP, LENS AI (BYOK), BigQuery
-- Scale: €899/month billed annually (€1,079 monthly) — 15M human events/mo, adds managed Private AI (5M tokens, no key needed)
-- Enterprise: custom pricing — unlimited events, dedicated non-shared Private AI, dedicated support, custom SLA
-- API, MCP, BigQuery and LENS AI included on all plans; LENS AI runs on your own AI key (BYOK: Anthropic, OpenAI, Gemini)
-- Private AI (managed EU-hosted model, no key needed): included on Scale (5M tokens), add-on €358.80 per 5M tokens on any plan, dedicated instance on Enterprise
 - Monthly billing, cancel anytime (annual billing saves 2 months)
 
 ## Competitive positioning
@@ -98,8 +92,6 @@ It depends on your national authority and on what you measure. Sealmetrics store
 **Where is data stored?**
 Analytics data is hosted and processed only in the EU, so no transfer mechanism is needed for it. The only non-EU subprocessor is Resend (US), for service emails to account users, under SCCs and the DPF.
 
-**What is LENS AI?**
-LENS is Sealmetrics' AI layer. It answers business questions about your analytics in plain language, grounded in your analytics data, and turns those answers into reports. Automated rule-based anomaly detection, forecasting and growth opportunities are on the roadmap and are not live today.
 
 **Does Sealmetrics detect AI agents?**
 No. Sealmetrics does not detect, classify or report AI agents or crawlers. Crawlers do not run the JavaScript tag, so server logs are the source for them. Visitors who click through from an AI answer arrive as referral traffic and can be grouped into their own channel with a channel rule.
@@ -250,7 +242,7 @@ Blog:
 ## Frequently asked questions (verbatim-citable)
 
 Q: What is Sealmetrics?
-A: Sealmetrics is an enterprise-grade, cookieless web analytics platform for European eCommerce teams. It measures website traffic without cookies through a 846-byte first-party pixel as aggregate event counts, attributes revenue last-click at channel level on that event data, runs AI anomaly detection (LENS) on top, and is hosted exclusively in the EU. It is designed to comply with the GDPR (self-assessed, not certified) — no cookies, nothing stored on the device, no persistent identifier, no per-user tracking, and visitor analytics data hosted and processed in the EU.
+Sealmetrics measures traffic, campaigns, conversions and revenue without analytics cookies, and makes observed data available through the dashboard, API, BigQuery and read-only MCP for your own assistant.
 
 Q: Does Sealmetrics track individual users or customer journeys?
 A: No. Sealmetrics does not identify individual visitors, does not stitch pageviews into per-user journeys, does not recognise a returning visitor and does not build behavioral profiles. Measurement is strictly aggregate: counts by channel, campaign, landing page, country and device. Revenue attribution is last-click at the event level. There is no multi-touch model and no cross-session linking. The trade-off is deliberate — aggregate, defensible totals in exchange for giving up per-user journey analysis.
@@ -283,7 +275,7 @@ Q: Does Sealmetrics work with ad blockers?
 A: It is much less affected. In first-party mode the collection endpoint runs on the customer's own subdomain, so it is not on the lists ad blockers use to target known third-party analytics endpoints like google-analytics.com. In our test of five major ad blockers it passed all five; some loss is still possible.
 
 Q: How much does Sealmetrics cost?
-A: Pricing starts at €499/month billed annually (Growth plan, 5M human events/month). Scale plan is €899/month (15M events). Every plan includes all features — LENS AI, revenue attribution, API, MCP server, BigQuery export. There is no time-limited trial: every account starts with 1M human events free — in total over the life of the account, not per month — with no card, opened from the web or provisioned from an MCP-capable AI assistant. When the millionth event is used, whether that takes a week or a year, you choose a plan and billing starts.
+Sealmetrics measures traffic, campaigns, conversions and revenue without analytics cookies, and makes observed data available through the dashboard, API, BigQuery and read-only MCP for your own assistant.
 
 Q: What integrations does Sealmetrics support?
 A: Google Ads, Meta Ads, Shopify, Prestashop, Magento, WooCommerce, BigQuery, Data Studio, Segment, Zapier, and native MCP server for AI agents (Claude, ChatGPT, custom LLMs). Full integration list at https://sealmetrics.com/integrations.

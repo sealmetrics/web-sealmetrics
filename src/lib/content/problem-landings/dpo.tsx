@@ -63,7 +63,7 @@ export const dpoEn: ProblemLandingContent = {
     title: "Review pack · what you can check",
     status: "Documented",
     rows: [
-      ["DPA-2026-v2.5", "Article 28 · annexes"],
+      ["DPA-2026-v2.6", "Article 28 · annexes"],
       ["Retention", "1 day · 90 days · 24 months"],
       ["Sub-processors", "Annex 3 · none outside the EU on visitor data"],
       ["Certifications", "None claimed"],
@@ -126,7 +126,7 @@ export const dpoEn: ProblemLandingContent = {
         <>
           When visitor data leaves the EU, the transfer basis has to be revisited
           each time the framework moves — the scenario in{" "}
-          <Link className={link} href="/blog/analytics-if-data-privacy-framework-falls/">what happens to analytics if the Data Privacy Framework falls</Link>.
+          <Link className={link} href="/ai-analytics/">what happens to analytics if the Data Privacy Framework falls</Link>.
         </>
       )],
       ["03", "Consent decides what marketing can see", (
@@ -156,7 +156,7 @@ export const dpoEn: ProblemLandingContent = {
     howToDescription:
       "Five steps to review an analytics vendor for GDPR and ePrivacy: read the DPA annexes, check the live site, audit what the site sends, assess purposes against your authority and record the decision.",
     steps: [
-      { name: "Read the DPA and its annexes", text: "Check the data processed and never stored, the retention periods, the security measures and the sub-processors. For Sealmetrics that is the Article 28 DPA-2026-v2.5 and its annexes, published at /dpa." },
+      { name: "Read the DPA and its annexes", text: "Check the data processed and never stored, the retention periods, the security measures and the sub-processors. For Sealmetrics that is the Article 28 DPA-2026-v2.6 and its annexes, published at /dpa." },
       { name: "Check the live site", text: "Open the site with the browser's developer tools and confirm that the analytics script writes no cookie, localStorage or other storage, and that requests go to the expected domain." },
       { name: "Audit what the site sends", text: "Custom properties, conversion values, URLs and campaign parameters are set by your own team. Confirm none of them carries names, emails, phone numbers or customer IDs; the Sealmetrics MCP prompt library includes an audit for this." },
       { name: "Assess each purpose against your authority's criteria", text: "Audience measurement and marketing attribution are separate purposes. Read the conditions your national authority publishes, such as the CNIL, DSK or AEPD criteria, and decide how each purpose is covered." },
@@ -255,7 +255,7 @@ export const dpoEs: ProblemLandingContent = {
     title: "Paquete de revisión · lo que puedes comprobar",
     status: "Documentado",
     rows: [
-      ["DPA-2026-v2.5", "Artículo 28 · anexos"],
+      ["DPA-2026-v2.6", "Artículo 28 · anexos"],
       ["Conservación", "1 día · 90 días · 24 meses"],
       ["Subencargados", "Anexo 3 · ninguno fuera de la UE con dato de visitante"],
       ["Certificaciones", "Ninguna declarada"],
@@ -319,7 +319,7 @@ export const dpoEs: ProblemLandingContent = {
           Cuando el dato de visitante sale de la UE, la base de la transferencia
           hay que revisarla cada vez que se mueve el marco, el escenario que se
           analiza en{" "}
-          <Link className={link} href="/es/blog/analytics-if-data-privacy-framework-falls/">qué pasa con la analítica si cae el Data Privacy Framework</Link>.
+          <Link className={link} href="/es/ai-analytics/">qué pasa con la analítica si cae el Data Privacy Framework</Link>.
         </>
       )],
       ["03", "El consentimiento decide qué ve marketing", (

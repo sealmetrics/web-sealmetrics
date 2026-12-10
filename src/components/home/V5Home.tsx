@@ -1,7 +1,7 @@
 /* ============================================================
    Home v5 (EN at /, ES at /es/), built from the mockup v44.
    Server component; the four interactive pieces are client islands:
-   HeroChat, SourceStage, AssistantPicker, ConnectDrawer (+ GuaranteeLink).
+   HeroChat, SourceStage, AssistantPicker, ConnectDrawer.
    Styles: ./home.css, scoped under .v5h.
    ============================================================ */
 import Link from "next/link";
@@ -13,7 +13,6 @@ import { HeroChat } from "./HeroChat";
 import { SourceStage } from "./SourceStage";
 import { AssistantPicker } from "./AssistantPicker";
 import { ConnectDrawer } from "./ConnectDrawer";
-import { GuaranteeLink } from "./GuaranteeLink";
 import "./home.css";
 
 const LOGOS: { src: string; alt: string; cls?: string }[] = [
@@ -95,9 +94,6 @@ export function V5Home({ locale }: { locale: Locale }) {
               </Button>
             </Actions>
             <p className="offer9">{c.hero.offer}</p>
-            <p className="guar6">
-              {c.hero.guarantee} <GuaranteeLink label={c.hero.guaranteeLink} />
-            </p>
             <p className="have10">
               <a href="#activate">{c.hero.have}</a>
             </p>
@@ -404,7 +400,7 @@ export function V5Home({ locale }: { locale: Locale }) {
           </div>
           <div className="faq">
             {faq.map((f) => (
-              <details key={f.question} id={f.id} open={f.open} className={f.id === "faq-g" ? "g" : undefined}>
+              <details key={f.question} id={f.id} open={f.open}>
                 <summary>{f.question}</summary>
                 <p className="faq-answer">{f.linked ?? f.answer}</p>
               </details>

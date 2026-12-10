@@ -44,8 +44,6 @@ export function homeCopy(l: Locale) {
         cta: "Abrir mi cuenta gratis",
         ghost: "Ver un agente en acción",
         offer: "Primer millón de eventos gratis, en total y sin caducidad. Sin tarjeta de crédito.",
-        guarantee: "Si Sealmetrics registra menos del 95 % de los ingresos de tus pedidos web, no pagas el primer periodo de pago.",
-        guaranteeLink: "Cómo funciona",
         have: "Ya tengo cuenta: conectar mi agente →",
       },
       logos: "Marcas que miden con Sealmetrics",
@@ -273,8 +271,6 @@ export function homeCopy(l: Locale) {
       cta: "Open my free account",
       ghost: "See an agent at work",
       offer: "First million events free, in total and with no expiry. No credit card.",
-      guarantee: "If Sealmetrics records less than 95% of the revenue from your web orders, you don't pay your first paid period.",
-      guaranteeLink: "How it works",
       have: "I already have an account: connect my agent →",
     },
     logos: "Brands measuring with Sealmetrics",
@@ -550,13 +546,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
     {
       question: "Where is the data, and what do you store?",
       answer:
-        "Analytics data is hosted and processed only in the EU. We store nothing on the device and no IPs. Data is pseudonymized and reports are always aggregated. Designed to comply with the GDPR (self-assessed, not certified).",
-    },
-    {
-      question: "How does the 95% guarantee work?",
-      answer:
-        "If the revenue Sealmetrics records for your web orders is below 95% of what your store recorded, you don't pay the first paid period. We compare over 30 days from a valid installation. The conditions and exclusions are still being defined.",
-      id: "faq-g",
+        "Analytics data is hosted and processed only in the EU. We store nothing on the device. The IP is used on receipt to filter automated traffic and apply exclusions; it is not stored in the analytics database or sent to processing queues. Data is pseudonymized and reports are always aggregated. Designed to comply with the GDPR (self-assessed, not certified).",
     },
   ],
   es: [
@@ -600,13 +590,7 @@ export const HOME_FAQ: Record<Locale, FaqItem[]> = {
     {
       question: "¿Dónde están los datos y qué guardáis?",
       answer:
-        "Los datos de analítica se alojan y procesan solo en la UE. No guardamos nada en el dispositivo ni IPs. Los datos están seudonimizados y los informes son siempre agregados. Diseñado para cumplir el RGPD (autoevaluación, no certificación).",
-    },
-    {
-      question: "¿Cómo funciona la garantía del 95 %?",
-      answer:
-        "Si los ingresos que Sealmetrics registra de tus pedidos web son inferiores al 95 % de los que registró tu tienda, no pagas el primer periodo de pago. Comparamos durante 30 días desde una instalación válida. Las condiciones y exclusiones están en preparación.",
-      id: "faq-g",
+        "Los datos de analítica se alojan y procesan solo en la UE. No guardamos nada en el dispositivo. La IP se usa al recibir la petición para filtrar tráfico automatizado y aplicar exclusiones; no se guarda en la base de analítica ni se envía a las colas de procesamiento. Los datos están seudonimizados y los informes son siempre agregados. Diseñado para cumplir el RGPD (autoevaluación, no certificación).",
     },
   ],
 };
