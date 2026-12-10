@@ -23,9 +23,14 @@ import {
 const CURSOR_INSTALL_URL =
   "cursor://anysphere.cursor-deeplink/mcp/install?name=sealmetrics&config=eyJ1cmwiOiJodHRwczovL21jcC5zZWFsbWV0cmljcy5jb20vbWNwIn0%3D";
 
-/** VS Code's MCP install link: the query is the URL-encoded server JSON. */
+/**
+ * VS Code's MCP install link, wrapped in vscode.dev's documented redirect so a
+ * visitor without VS Code lands on a page that explains it instead of a dead
+ * click. `url` is encodeURIComponent of the inner link
+ * `vscode:mcp/install?<URL-encoded {"name":"sealmetrics","type":"http","url":MCP_URL}>`.
+ */
 const VSCODE_INSTALL_URL =
-  "vscode:mcp/install?%7B%22name%22%3A%22sealmetrics%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.sealmetrics.com%2Fmcp%22%7D";
+  "https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522sealmetrics%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.sealmetrics.com%252Fmcp%2522%257D";
 
 export type StartOption = {
   /** Analytics key, sent as `assistant` on the `start_click` microconversion. */
