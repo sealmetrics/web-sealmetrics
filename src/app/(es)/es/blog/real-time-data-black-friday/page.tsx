@@ -103,7 +103,7 @@ export default function RealTimeBlackFridayEsPage() {
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
             <p>
-              La semana con más tráfico del año es la semana en que más necesitas saber qué pasa en tu web. También es la semana en que más puede flaquear una herramienta. Este año, durante el Black Friday y el Cyber Monday de 2026, nuestros datos en tiempo real aguantaron.
+              Aguanta el Black Friday. La semana con más tráfico del año es la semana en que más necesitas saber qué pasa en tu web. También es la semana en que más puede flaquear una herramienta. Este año, durante el Black Friday y el Cyber Monday de 2026, nuestros datos en tiempo real aguantaron.
             </p>
             <h2 className={h2}>¿Qué aguantó en el Black Friday y el Cyber Monday?</h2>
             <p>

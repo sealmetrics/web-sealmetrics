@@ -104,7 +104,7 @@ export default function RealTimeBlackFridayPage() {
 
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
             <p>
-              The week with the most traffic of the year is the week you most need to know what is happening on your site. It is also the week when a tool is most likely to struggle. This year, through Black Friday and Cyber Monday 2026, our real-time data held up.
+              It holds up on Black Friday. The week with the most traffic of the year is the week you most need to know what is happening on your site. It is also the week when a tool is most likely to struggle. This year, through Black Friday and Cyber Monday 2026, our real-time data held up.
             </p>
             <h2 className={h2}>What held up on Black Friday and Cyber Monday?</h2>
             <p>
