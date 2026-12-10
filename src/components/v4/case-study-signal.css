@@ -480,7 +480,7 @@
 
 /* -- methodology small print ---------------------------------------------- */
 .sig-case-notes {
-  padding-block: clamp(40px, 5vw, 64px);
+  padding-block: var(--section-y);
   padding-inline: var(--px);
   border-top: 1px solid var(--color-line-light);
   background: var(--paper);
