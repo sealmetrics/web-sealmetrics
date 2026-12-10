@@ -75,6 +75,12 @@ export const TileIcons = {
   server: (
     <svg {...LINE}><rect x="4" y="4" width="16" height="6" rx="1.5" /><rect x="4" y="14" width="16" height="6" rx="1.5" /><path d="M8 7h.01M8 17h.01M12 10v4" /></svg>
   ),
+  users: (
+    <svg {...LINE}><circle cx="9" cy="8" r="3" /><path d="M3.5 19a5.5 5.5 0 0 1 11 0" /><path d="M16 5.2a3 3 0 0 1 0 5.6" /><path d="M17.5 13.6A5.5 5.5 0 0 1 20.5 19" /></svg>
+  ),
+  clock: (
+    <svg {...LINE}><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></svg>
+  ),
   eyeOff: (
     <svg {...LINE}><path d="M3 3l18 18" /><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 8.5 4.5 9.5 7a13 13 0 0 1-2.4 3.4M6.6 6.6C4.6 8 3.2 10 2.5 12c1 2.5 4.5 7 9.5 7a9.6 9.6 0 0 0 4.3-1" /><path d="M9.9 10a3 3 0 0 0 4.2 4.2" /></svg>
   ),
