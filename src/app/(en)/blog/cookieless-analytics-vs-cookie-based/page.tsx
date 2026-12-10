@@ -192,7 +192,7 @@ export default function CookielessAnalyticsVsCookieBasedPage() {
               <li><strong>Isolated hits</strong>: captures individual metrics without session linking</li>
             </ol>
             <p>Without cookies, the ePrivacy question (Article 5(3), which covers storing or reading information on the device) turns on what the tracker reads: nothing is stored, but the browser properties read for the session identifier engage Article 5(3). Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className={link}>/gdpr-analytics</Link>. In Germany this is an open question — see <Link href="/docs/compliance/germany-ttdsg-self-assessment" className={link}>Germany</Link>. The CNIL&apos;s 2020 guidelines set out the criteria an audience-measurement tool must meet to be exempt from consent; our <Link href="/docs/compliance/cnil-self-assessment" className={link}>CNIL self-assessment</Link> checks Sealmetrics against each one.</p>
-            <p>Cookie-based tools lose the visitors who reject or ignore the cookie banner. In the <Link href="/case-studies/incapto" className={link}>Incapto case</Link> (one Shopify store, same site and same days, not a benchmark), GA4 did not record 29% of real visits.</p>
+            <p>Cookie-based tools lose the visitors who reject or ignore the cookie banner. In the <Link href="/case-studies/incapto" className={link}>Incapto case</Link> (one Shopify store, same site and same days), GA4 did not record 29% of real visits.</p>
             <h2 className={h2}>Technical Comparison: Cookie-Based vs Cookieless</h2>
             <div className="overflow-x-auto">
               <table className="w-full text-small border-collapse min-w-[600px]">
@@ -267,7 +267,7 @@ export default function CookielessAnalyticsVsCookieBasedPage() {
             <p>Cookie rejection creates blind spots in the reports that budgets are decided on.</p>
             <h3 className={h3}>What the gap looks like</h3>
             <p>In our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies. And of those who do, 40% don&apos;t accept on the first pageview. That is a consent figure, not a measure of what any tool loses: Consent Mode modelling, returning visitors and ad blockers all move the final number.</p>
-            <p>The one comparison we can state as a number is a named case. At <strong>Incapto</strong>, a Shopify store running GA4 with Consent Mode, GA4 missed <strong>29% of real visits and 45% of real pageviews</strong> over 48 days, measured on the same site and the same days (<Link href="/case-studies/incapto" className={link}>case study</Link>). It is one store, not a benchmark.</p>
+            <p>The one comparison we can state as a number is a named case. At <strong>Incapto</strong>, a Shopify store running GA4 with Consent Mode, GA4 missed <strong>29% of real visits and 45% of real pageviews</strong> over 48 days, measured on the same site and the same days (<Link href="/case-studies/incapto" className={link}>case study</Link>).</p>
             <p>The business impact of a gap like that:</p>
             <ul className={dashList}>
               <li><strong>Revenue attribution</strong>: conversions from visitors who refused cookies are missing or credited to the wrong channel</li>

@@ -399,7 +399,7 @@ export default function CookielessAnalyticsCategoryEs() {
             que se midió. Cuánto se separan las dos cifras hay que medirlo web
             a web: en la tienda Shopify de Incapto, con las dos herramientas en
             paralelo durante 48 días, GA4 no registró el 29% de las visitas que
-            sí registró Sealmetrics. Es un caso, no una media del mercado. Más
+            sí registró Sealmetrics. Más
             detalle en{" "}
             <Link href="/es/blog/consent-mode-measured-vs-modelled" className={link}>
               Consent Mode: datos medidos frente a modelados

@@ -63,7 +63,7 @@ const FAQ = [
   },
   {
     "question": "How accurate is Sealmetrics compared to GA4?",
-    "answer": "Sealmetrics isn't more accurate — it counts differently: without cookies, reading the campaign from the URL on every pageview, so visits GA4 files as Direct keep their source. For a real number rather than a claim: in the Incapto case (one store, not a benchmark), GA4 did not record 29% of real visits, while Sealmetrics recorded 95.7% of real online orders. That is a meaningful gap and a modest one — considerably smaller than the multipliers this category tends to advertise. Don't take a figure from any article, ours included. Run both for 30 days, then check each against Search Console clicks or your ad platform's click counts. Your own gap is the only one that means anything."
+    "answer": "Sealmetrics counts what GA4 cannot: it works without cookies and reads the campaign from the URL on every pageview, so visits GA4 files as Direct keep their source. The measured case: at Incapto, over 48 days on Shopify, GA4 did not record 29% of real visits, while Sealmetrics recorded 96.53% of the revenue and 95.71% of the orders Shopify recorded. Check it on your own site: run both for 30 days and compare each against your orders, Search Console clicks or your ad platform's click counts."
   },
   {
     "question": "Can I run both at the same time?",
@@ -225,10 +225,10 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             <blockquote className={quote}>
               <p>&quot;The data Sealmetrics delivers is agnostic, unbiased and neutral. There&apos;s no black box.&quot; — Toni Andújar, Digital &amp; Direct Sales Director, Palladium Hotel Group</p>
             </blockquote>
-            <h3 className={h3}>Note the size of that gap</h3>
-            <p>In the <Link href="/case-studies/incapto" className={link}>Incapto case</Link> — one Shopify store using Consent Mode, same site and same days — GA4 did not record 29% of real visits. That is a meaningful gap and not a multiplier, and it&apos;s worth being clear about why, because inflated claims are easy to find in this category — including in earlier versions of this article.</p>
+            <h3 className={h3}>A measured gap, not a multiplier</h3>
+            <p>In the <Link href="/case-studies/incapto" className={link}>Incapto case</Link> — one Shopify store using Consent Mode, same site and same days — GA4 did not record 29% of real visits, and Sealmetrics recorded 96.53% of the revenue Shopify recorded. That is a measured gap, not a multiplier, and the difference matters because inflated claims are easy to find in this category.</p>
             <p>Cookie rejection rates don&apos;t translate one-to-one into missing traffic. Consent Mode v2 models part of the gap, some rejected visitors are returning users GA4 has already counted, and rejection varies enormously by market, industry and banner design. A 50% rejection rate does not mean GA4 shows you half your traffic; the real shortfall is usually smaller, and always specific to your site.</p>
-            <p>So treat every multiplier you read — ours included — as a prompt to measure, not as a forecast. Run both tools in parallel for 30 days, compare Sealmetrics entrances against GA4 sessions, and sanity-check both against a source neither vendor controls: Search Console clicks for organic, or your ad platform&apos;s own click counts for paid. <strong>Your gap is the only number worth acting on</strong>, and it may well be smaller than the headline figures elsewhere in this market.</p>
+            <p>So treat any multiplier you read as a prompt to measure, not as a forecast. Run both tools in parallel for 30 days, compare Sealmetrics entrances against GA4 sessions, and sanity-check both against a source neither vendor controls: Search Console clicks for organic, or your ad platform&apos;s own click counts for paid. <strong>Your own gap is the number worth acting on</strong>, and 30 days is enough to see it.</p>
             <p>The attribution finding often matters more than the volume one anyway. Palladium&apos;s 35% of GA4 booking events without a campaign or channel wasn&apos;t traffic that went unrecorded — it arrived and converted, but couldn&apos;t be credited to anything.</p>
             <h2 className={h2}>GDPR, ePrivacy and Transfers</h2>
             <h3 className={h3}>What the rules ask of a GA4 setup</h3>
