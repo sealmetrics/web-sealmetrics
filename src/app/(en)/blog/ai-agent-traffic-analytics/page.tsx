@@ -180,16 +180,7 @@ export default function AIAgentTrafficPage() {
           </h2>
 
           <p>
-            Sealmetrics does not detect or classify AI agents, and does not
-            report crawler visits: a crawler that does not execute JavaScript
-            never reaches a{" "}
-            <Link href="/how-it-works" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">first-party</Link>{" "}
-            tag, ours included. For the machines themselves, your server logs
-            remain the source.
-          </p>
-
-          <p>
-            What it does measure is the people who click through from an
+            Sealmetrics measures the people who click through from an
             assistant&apos;s answer. Those visits arrive with a referrer such as
             chatgpt.com or perplexity.ai, or with a source parameter, and a
             channel rule can group them into their own channel, so you can see
@@ -202,6 +193,14 @@ export default function AIAgentTrafficPage() {
               See the full product capabilities
             </Link>
             .
+          </p>
+
+          <p>
+            The machines themselves are a job for your server logs. A crawler
+            that does not execute JavaScript never reaches a{" "}
+            <Link href="/how-it-works" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">first-party</Link>{" "}
+            tag, so Sealmetrics filters bots out of your reports instead of
+            classifying them, and keeps the numbers about people.
           </p>
         </div>
 

@@ -66,7 +66,7 @@ const FAQ = [
   },
   {
     "question": "What's the total data loss from ghosting plus rejection?",
-    "answer": "It depends on your sector, the strength of your brand and where your traffic comes from. Measure it side by side on your own site; in the Incapto case (one store, not a benchmark), GA4 did not record 29% of real visits. Don't reach a number by adding ghosting and rejection together — Consent Mode models part of the gap back in, and some ghosters accept on a later visit."
+    "answer": "It depends on your sector, the strength of your brand and where your traffic comes from. Measure it side by side on your own site; in the Incapto case, GA4 did not record 29% of real visits. Don't reach a number by adding ghosting and rejection together — Consent Mode models part of the gap back in, and some ghosters accept on a later visit."
   },
   {
     "question": "Can cookie-based analytics solve the ghosting problem?",
@@ -254,7 +254,7 @@ export default function CookieBannerGhostingDataLossPage() {
             <p><strong>The share of visitors who don&apos;t accept the banner is not the share of data you lose.</strong> Two things sit in between:</p>
             <p><strong>Consent Mode modelling.</strong> Google Consent Mode v2 sends cookieless pings for non-consenting users and models the missing conversions and sessions from them. That modelled data is an estimate rather than an observation — you cannot segment it, you cannot trust it at low volumes, and you should not present it to a board as measured fact — but it recovers part of the gap.</p>
             <p><strong>Repeat visits.</strong> A visitor who ghosts on Monday may accept on Thursday. Ghosting is per visit, so part of the ghosted population folds back into your measured data over time.</p>
-            <p>Net of both, the honest figure for a cookie-based setup is the consent gap you measure — not the larger number you get by adding ghosters and rejecters. <strong>The problem is real without inflation</strong>, and inflated numbers are the fastest way to lose an argument with a sceptical CFO. The one comparison we can state as a number is a named case: at Incapto, a Shopify store running GA4 with Consent Mode, GA4 missed 29% of real visits and 45% of real pageviews over 48 days (<Link href="/case-studies/incapto" className={link}>case study</Link>). One store, not a benchmark.</p>
+            <p>Net of both, the honest figure for a cookie-based setup is the consent gap you measure — not the larger number you get by adding ghosters and rejecters. <strong>The problem is real without inflation</strong>, and inflated numbers are the fastest way to lose an argument with a sceptical CFO. The one comparison we can state as a number is a named case: at Incapto, a Shopify store running GA4 with Consent Mode, GA4 missed 29% of real visits and 45% of real pageviews over 48 days (<Link href="/case-studies/incapto" className={link}>case study</Link>).</p>
             <h3 className={h3}>Site by Site: Why the Loss Varies</h3>
             <p>The profile of your business predicts more than the country does. Three sketches:</p>
             <p><strong>Profile A — strong consumer brand, mostly direct traffic</strong></p>

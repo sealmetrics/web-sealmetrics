@@ -407,7 +407,7 @@ export default function CookielessAnalyticsCategory() {
             what was measured. How far the two numbers drift apart has to be
             measured site by site: on Incapto&apos;s Shopify store, run side by
             side for 48 days, GA4 missed 29% of the visits that Sealmetrics
-            recorded. That is one case, not a benchmark. The full difference
+            recorded. The full difference
             between the two approaches is in{" "}
             <Link href="/blog/consent-mode-measured-vs-modelled" className={link}>
               Consent Mode: measured vs modelled data

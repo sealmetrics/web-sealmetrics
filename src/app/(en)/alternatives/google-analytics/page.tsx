@@ -237,7 +237,7 @@ export default function Page() {
               clients, between 40% and 60% of traffic doesn&apos;t accept cookies, and of
               those who do, 40% don&apos;t accept on the first pageview. At Incapto, a
               Shopify store, GA4 did not record 29% of visits and 45% of pageviews over 48
-              days compared with Sealmetrics; that is one case, not a benchmark. Consent
+              days compared with Sealmetrics. Consent
               Mode fills part of the gap with modelled data, as we explain in{" "}
               <Link href="/blog/consent-mode-measured-vs-modelled" className={link}>what GA4 measures and what it models</Link>.
             </p>

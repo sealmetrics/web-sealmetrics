@@ -188,7 +188,7 @@
     "date": "2026-12-10"
   },
   "/cookieless-analytics/": {
-    "hash": "192ad1c9c2a8aa16",
+    "hash": "8e49cce012126eab",
     "date": "2026-12-10"
   },
   "/open/what-we-wont-do/": {
@@ -224,7 +224,7 @@
     "date": "2026-12-10"
   },
   "/alternatives/google-analytics/": {
-    "hash": "e08b233074af0368",
+    "hash": "7fe3ff2d1a98f7b0",
     "date": "2026-12-10"
   },
   "/alternatives/adobe-analytics/": {
@@ -348,11 +348,11 @@
     "date": "2026-12-10"
   },
   "/es/cookieless-analytics/": {
-    "hash": "33fb11dabd4abe36",
+    "hash": "1fef4dcc529c8205",
     "date": "2026-12-10"
   },
   "/es/alternatives/google-analytics/": {
-    "hash": "aaaeac2e71d5ecdd",
+    "hash": "7b30ea286715b46d",
     "date": "2026-12-10"
   },
   "/es/glossary/server-side-tracking/": {
@@ -912,7 +912,7 @@
     "date": "2026-12-10"
   },
   "/blog/ai-agent-traffic-analytics/": {
-    "hash": "b46d1fdecbc84a88",
+    "hash": "4a39dc412562dd2f",
     "date": "2026-12-10"
   },
   "/blog/open-weights-exit-strategy/": {
@@ -2564,19 +2564,19 @@
     "date": "2026-12-10"
   },
   "/blog/cookie-banner-ghosting-data-loss/": {
-    "hash": "0aa2861f8d3712be",
+    "hash": "5b09cbe6758eb832",
     "date": "2026-12-10"
   },
   "/blog/cookieless-analytics-guide/": {
-    "hash": "3381c209dc4ddf07",
+    "hash": "07ffe562c9724969",
     "date": "2026-12-10"
   },
   "/blog/cookieless-analytics-vs-cookie-based/": {
-    "hash": "b011bd900938e91c",
+    "hash": "9957dcec383409f3",
     "date": "2026-12-10"
   },
   "/blog/cookieless-tracking-technical-deep-dive/": {
-    "hash": "9a73ae8fa24847f0",
+    "hash": "698163110972a573",
     "date": "2026-12-10"
   },
   "/blog/eu-digital-omnibus-regulation-cookie-consent-changes/": {
@@ -2588,7 +2588,7 @@
     "date": "2026-12-10"
   },
   "/blog/google-analytics-vs-sealmetrics/": {
-    "hash": "eb46e54428d039f5",
+    "hash": "cb457eb63ca7d53a",
     "date": "2026-12-10"
   },
   "/blog/long-term-analytics-data-retention/": {
