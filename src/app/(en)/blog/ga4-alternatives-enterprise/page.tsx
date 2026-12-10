@@ -179,9 +179,6 @@ export default function GA4AlternativesEnterprisePage() {
             <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               7 GA4 Alternatives for eCommerce Teams in 2026
             </h1>
-            <QuickAnswer>
-              {`Sealmetrics is a GA4 alternative for eCommerce in Europe that measures site traffic without cookies and without storing anything on the device, and is designed with GDPR in mind from the architecture up (self-assessed, not certified), not by configuration. GA4 does not see visitors who reject consent (in our experience with clients, between 40% and 60% of traffic doesn't accept cookies). Sealmetrics measures in aggregate, with no persistent identifier, and attributes the revenue on last click, giving mid-market online stores and agencies conversion data for reporting and ad optimization. Matomo still relies on cookies in its default setup, triggering the same consent-banner drop-off, while Plausible offers privacy-friendly pageview tracking but no attribution or revenue reporting—leaving eCommerce teams unable to connect traffic to sales. Sealmetrics closes that gap: no cookies, no sampling, and revenue attribution by channel and campaign. Visitor data is hosted and processed in the EU. Whether consent is required depends on your authority and on what you measure; see sealmetrics.com/gdpr-analytics.`}
-            </QuickAnswer>
             <PostByline
               {...dates}
               readTime="10 min read"
@@ -899,6 +896,10 @@ export default function GA4AlternativesEnterprisePage() {
               reliable data — or pays a premium for estimates.
             </p>
           </div>
+
+          <QuickAnswer>
+            {`Sealmetrics is a GA4 alternative for eCommerce in Europe that measures site traffic without cookies and without storing anything on the device, and is designed with GDPR in mind from the architecture up (self-assessed, not certified), not by configuration. GA4 does not see visitors who reject consent (in our experience with clients, between 40% and 60% of traffic doesn't accept cookies). Sealmetrics measures in aggregate, with no persistent identifier, and attributes the revenue on last click, giving mid-market online stores and agencies conversion data for reporting and ad optimization. Matomo still relies on cookies in its default setup, triggering the same consent-banner drop-off, while Plausible offers privacy-friendly pageview tracking but no attribution or revenue reporting—leaving eCommerce teams unable to connect traffic to sales. Sealmetrics closes that gap: no cookies, no sampling, and revenue attribution by channel and campaign. Visitor data is hosted and processed in the EU. Whether consent is required depends on your authority and on what you measure; see sealmetrics.com/gdpr-analytics.`}
+          </QuickAnswer>
 
           <CommercialModule
             hook="You've read the comparison on market data. The 30-minute version runs on yours — your channels, your revenue, your gap vs GA4."

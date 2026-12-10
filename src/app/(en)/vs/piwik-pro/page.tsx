@@ -58,7 +58,39 @@ export default function Page() {
           "Measured tracker performance",
         ],
       })} />
-      <VsComparisonV3 data={getVsData("piwik-pro", "en")} dateModified="2026-09-14" />
+      <VsComparisonV3
+        data={getVsData("piwik-pro", "en")}
+        dateModified="2026-09-14"
+        beforeFaq={
+          <section className="bg-paper-white border-t border-line-light py-12">
+            <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+              <QuickAnswer>
+                <p>
+                  Sealmetrics is cookieless, aggregate web analytics for EU teams that need
+                  campaign and revenue reporting without persistent browser identifiers. Piwik PRO is a
+                  broader analytics suite with consent management, flexible hosting and up to
+                  seven attribution models when identifiers are enabled. Its own{" "}
+                  <Link href="https://help.piwik.pro/support/privacy/collect-data-in-a-privacy-friendly-way/">
+                    privacy documentation
+                  </Link>{" "}
+                  says teams can disable visitor cookies and the 30-minute session hash; in
+                  that configuration, however, precision falls, every event becomes a new
+                  session, and traffic-source and channel-attribution reports are unavailable.
+                  That is a reporting trade-off, not a universal quality verdict.
+                </p>
+                <p>
+                  Choose Piwik PRO when you need visitor-level analysis, its activation suite or
+                  deployment flexibility. Evaluate Sealmetrics when the priority is EU-hosted
+                  aggregate measurement in the EU with last-click campaign and revenue
+                  reporting, without maintaining an identifier mode. Your implementation,
+                  purpose and jurisdiction still determine the legal basis; neither vendor
+                  choice alone guarantees GDPR compliance.
+                </p>
+              </QuickAnswer>
+            </div>
+          </section>
+        }
+      />
       <RelatedPagesV3
         locale="en"
         eyebrow="Other comparisons"
@@ -72,34 +104,6 @@ export default function Page() {
       ]}
       />
       <LogosStrip />
-      <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
-          <QuickAnswer>
-            <p>
-              Sealmetrics is cookieless, aggregate web analytics for EU teams that need
-              campaign and revenue reporting without persistent browser identifiers. Piwik PRO is a
-              broader analytics suite with consent management, flexible hosting and up to
-              seven attribution models when identifiers are enabled. Its own{" "}
-              <Link href="https://help.piwik.pro/support/privacy/collect-data-in-a-privacy-friendly-way/">
-                privacy documentation
-              </Link>{" "}
-              says teams can disable visitor cookies and the 30-minute session hash; in
-              that configuration, however, precision falls, every event becomes a new
-              session, and traffic-source and channel-attribution reports are unavailable.
-              That is a reporting trade-off, not a universal quality verdict.
-            </p>
-            <p>
-              Choose Piwik PRO when you need visitor-level analysis, its activation suite or
-              deployment flexibility. Evaluate Sealmetrics when the priority is EU-hosted
-              aggregate measurement in the EU with last-click campaign and revenue
-              reporting, without maintaining an identifier mode. Your implementation,
-              purpose and jurisdiction still determine the legal basis; neither vendor
-              choice alone guarantees GDPR compliance.
-            </p>
-          </QuickAnswer>
-        </div>
-      </section>
-      
     </V5Page>
   );
 }

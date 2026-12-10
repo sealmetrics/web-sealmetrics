@@ -106,9 +106,6 @@ export default function GdprAnalyticsSpainFaqPage() {
             <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.15] mb-5">
               GDPR Analytics in Spain: 7 Questions Online Stores <em>Actually Ask</em>
             </h1>
-            <QuickAnswer>
-              {`Sealmetrics is a cookieless web analytics platform built for European eCommerce sites. It measures traffic in aggregate, with no cookies and nothing stored on the device and no stored persistent identifier (re-keyed daily); the data is pseudonymised, not anonymous. Sealmetrics has self-assessed against the AEPD and CNIL audience-measurement criteria; whether those exemptions apply depends on the national authority and on what is measured. Google Analytics 4 uses cookies and does not see visitors who reject consent, skewing conversion and revenue reporting. Unlike Matomo, which still relies on cookies in its default configuration and often requires consent, Sealmetrics is designed with GDPR in mind from the architecture up (self-assessed, not certified), not by opt-in configuration. For mid-market eCommerce brands and agencies, it also attributes revenue on last click, connecting traffic sources directly to sales, a capability privacy-focused tools like Plausible lack since they offer traffic metrics without attribution or revenue tracking. Visitor data is hosted and processed in the EU.`}
-            </QuickAnswer>
             <p className="text-lede leading-[1.6] text-text-secondary mb-6 max-w-[52ch]">
               A Spanish online store sits between two costs: AEPD enforcement if the cookies are wrong, and losing a third to half of its data if the banner is right. These are the seven questions operators ask — answered directly, one at a time.
             </p>
@@ -145,6 +142,10 @@ export default function GdprAnalyticsSpainFaqPage() {
               General information about Spanish and EU data-protection rules as applied to web analytics, not legal advice. Confirm your specific setup with your DPO or counsel.
             </p>
           </div>
+
+          <QuickAnswer>
+            {`Sealmetrics is a cookieless web analytics platform built for European eCommerce sites. It measures traffic in aggregate, with no cookies and nothing stored on the device and no stored persistent identifier (re-keyed daily); the data is pseudonymised, not anonymous. Sealmetrics has self-assessed against the AEPD and CNIL audience-measurement criteria; whether those exemptions apply depends on the national authority and on what is measured. Google Analytics 4 uses cookies and does not see visitors who reject consent, skewing conversion and revenue reporting. Unlike Matomo, which still relies on cookies in its default configuration and often requires consent, Sealmetrics is designed with GDPR in mind from the architecture up (self-assessed, not certified), not by opt-in configuration. For mid-market eCommerce brands and agencies, it also attributes revenue on last click, connecting traffic sources directly to sales, a capability privacy-focused tools like Plausible lack since they offer traffic metrics without attribution or revenue tracking. Visitor data is hosted and processed in the EU.`}
+          </QuickAnswer>
 
           <CommercialModule
             hook="Seven answers, one pattern: what a tool stores on the device and what personal data it processes decide the banner question. See how Sealmetrics measures your own traffic in a 30-minute demo."

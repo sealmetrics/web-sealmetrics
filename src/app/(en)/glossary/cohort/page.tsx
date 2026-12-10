@@ -57,12 +57,6 @@ export default function CohortPage() {
             </p>
           </div>
 
-          <QuickAnswer>
-            <p>
-              A cohort is a group of customers or visitors who share a starting point — most commonly the week or month of their first purchase — whose later behaviour is tracked as a group. Cohort analysis compares those groups over time: do customers acquired in March retain, reorder or spend better than customers acquired in January? Averaged across everyone, such changes cancel out; broken into cohorts, they become visible, which is why the technique anchors retention and lifetime value work. Behavioural cohort tracking has a strict requirement: recognising the same individual across months, which in a browser means a persistent per-user identifier subject to EU consent rules. Purchase cohorts avoid this — they are built from order data, where the identity already exists. Sealmetrics keeps no per-user identifier, so it measures aggregates and leaves cohort-building to the order database.
-            </p>
-          </QuickAnswer>
-
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">How cohort analysis works</h2>
           <p>
             The classic output is a retention grid: rows are acquisition periods, columns are periods since acquisition, cells show what share of each cohort was still active — or how much it had spent — after one month, two months, three. Read down a column and you see whether newer cohorts behave better than older ones; that single view answers questions a blended average cannot, like whether last quarter&rsquo;s discount campaign bought customers who reorder or customers who churn. The same structure feeds <Link href="/glossary/customer-lifetime-value" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">customer lifetime value</Link>: LTV is only trustworthy when computed per cohort, because a blended figure mixes loyal 2023 customers with untested ones acquired last month.
@@ -82,6 +76,12 @@ export default function CohortPage() {
           <p>
             Cohorts show that groups differ, not why — attributing a retention gap to the campaign, the season or the product mix requires controlled testing. Small cohorts produce noisy curves that invite overreading, and cohorts built on incomplete browser data inherit its bias: a retention change can reflect a shift in who accepts consent banners rather than in who stays a customer.
           </p>
+
+          <QuickAnswer>
+            <p>
+              A cohort is a group of customers or visitors who share a starting point — most commonly the week or month of their first purchase — whose later behaviour is tracked as a group. Cohort analysis compares those groups over time: do customers acquired in March retain, reorder or spend better than customers acquired in January? Averaged across everyone, such changes cancel out; broken into cohorts, they become visible, which is why the technique anchors retention and lifetime value work. Behavioural cohort tracking has a strict requirement: recognising the same individual across months, which in a browser means a persistent per-user identifier subject to EU consent rules. Purchase cohorts avoid this — they are built from order data, where the identity already exists. Sealmetrics keeps no per-user identifier, so it measures aggregates and leaves cohort-building to the order database.
+            </p>
+          </QuickAnswer>
         </div>
 
         <CommercialModule hook="We don't do per-user cohorts — deliberately. See what cookieless aggregate trends show over time." />

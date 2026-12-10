@@ -96,26 +96,6 @@ export default function Page() {
             />
           </header>
 
-          <QuickAnswer>
-            Sí — y a diferencia de casi toda la analítica basada en cookies,
-            Matomo puede operar sin banner de consentimiento con las cookies
-            todavía activadas. La CNIL francesa publica criterios bajo los cuales
-            la medición de audiencia queda exenta de consentimiento, y un Matomo
-            bien configurado los cumple. Seis condiciones tienen que darse a la
-            vez: la herramienta sirve solo para medir audiencia, el dato no se
-            cruza con otros tratamientos, no se cede nada a terceros, las IP se
-            anonimizan, la cookie no vive más de 13 meses y la retención no pasa
-            de 25. Matomo incluye un modo de configuración CNIL en su propia
-            interfaz. Dos cosas suelen faltar en esta respuesta. La primera: la
-            exención es francesa. El §25 de la TDDDG alemana no reconoce nada
-            equivalente, así que la misma configuración sigue necesitando banner
-            allí. La segunda: esa configuración no es gratis — te cuesta el
-            reconocimiento de visitante recurrente, la frecuencia de visita, la
-            atribución de campaña multi-sesión y las cohortes, porque sin
-            identificador duradero Matomo cae a un hash que caduca en unos 30
-            minutos.
-          </QuickAnswer>
-
           <div className="space-y-6 text-body leading-[1.8] text-text-body mt-12">
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               Son dos leyes, y Matomo activa las dos
@@ -345,6 +325,26 @@ export default function Page() {
               firma tu DPO o tu asesoría.
             </p>
           </div>
+
+          <QuickAnswer>
+            Sí — y a diferencia de casi toda la analítica basada en cookies,
+            Matomo puede operar sin banner de consentimiento con las cookies
+            todavía activadas. La CNIL francesa publica criterios bajo los cuales
+            la medición de audiencia queda exenta de consentimiento, y un Matomo
+            bien configurado los cumple. Seis condiciones tienen que darse a la
+            vez: la herramienta sirve solo para medir audiencia, el dato no se
+            cruza con otros tratamientos, no se cede nada a terceros, las IP se
+            anonimizan, la cookie no vive más de 13 meses y la retención no pasa
+            de 25. Matomo incluye un modo de configuración CNIL en su propia
+            interfaz. Dos cosas suelen faltar en esta respuesta. La primera: la
+            exención es francesa. El §25 de la TDDDG alemana no reconoce nada
+            equivalente, así que la misma configuración sigue necesitando banner
+            allí. La segunda: esa configuración no es gratis — te cuesta el
+            reconocimiento de visitante recurrente, la frecuencia de visita, la
+            atribución de campaña multi-sesión y las cohortes, porque sin
+            identificador duradero Matomo cae a un hash que caduca en unos 30
+            minutos.
+          </QuickAnswer>
 
           <CommercialModule
             locale="es"

@@ -65,8 +65,6 @@ export function ProblemLandingSignal({ content: t }: { content: ProblemLandingCo
         </aside>
       </section>
 
-      <SignalAnswer label={t.answerLabel}>{t.answer}</SignalAnswer>
-
       <section className="sig-problem-divergence">
         <div className="sig-problem-section-head"><div><p className="sig-problem-tag">{t.divergence.tag}</p><h2>{t.divergence.title}</h2></div><p>{t.divergence.body}</p></div>
         <div className="sig-problem-table-wrap">
@@ -155,6 +153,8 @@ export function ProblemLandingSignal({ content: t }: { content: ProblemLandingCo
           {t.limits.items.map(([title, body]) => <article key={title}><h3>— {title}</h3><p>{body}</p></article>)}
         </div>
       </section>
+
+      <SignalAnswer label={t.answerLabel}>{t.answer}</SignalAnswer>
 
       <section className="sig-problem-faq" aria-labelledby="problem-faq-heading">
         <div className="sig-problem-section-head sig-problem-section-head-single"><div><p className="sig-problem-tag">{t.faqTag}</p><h2 id="problem-faq-heading">{t.faqTitle}</h2></div></div>

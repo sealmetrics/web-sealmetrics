@@ -62,6 +62,16 @@ export default function ServerSideTrackingPage() {
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Combined with first-party collection</h2>
           <p>Server-side tracking is most effective when combined with <Link href="/glossary/first-party-data-collection" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">first-party data collection</Link>. When the entire data path is first-party (your domain) and server-side (your server), the analytics infrastructure avoids the third-party lists blocking tools use and third-party cookie restrictions in browsers.</p>
         </div>
+
+        <QuickAnswer>
+          <p>
+            Server-side tracking processes analytics events on a server you control instead of inside the visitor&rsquo;s browser. A minimal client-side hook (or a server-to-server beacon for backend events like Shopify orders) ships the raw signal to your own endpoint; processing, enrichment and storage happen server-side. Because the request never leaves the first-party origin and no script is exposed to ad-blocker rule lists, the data path is far less exposed to the client-side data loss caused by uBlock, Brave and the analytics block-lists shipped with iOS Safari content blockers.
+          </p>
+          <p>
+            Server-side does not automatically mean &ldquo;cookieless.&rdquo; A server-side tracker can still set a first-party cookie or generate a visitor ID — at which point it triggers ePrivacy Art. 5(3) and requires consent. Sealmetrics is server-side AND cookieless: events are counted in aggregate, nothing is stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days.
+          </p>
+        </QuickAnswer>
+
         <CommercialModule hook="Sealmetrics counts events server-side over your own first-party path. See what reaches the server when nothing blocks the way." />
 
         <RelatedGlossaryTerms slug="server-side-tracking" />
@@ -69,17 +79,6 @@ export default function ServerSideTrackingPage() {
           <p className="text-small text-text-tertiary">
             Learn more: <Link href="/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">How Sealmetrics Works</Link> &middot; <Link href="/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cookieless Analytics Explained</Link>
           </p>
-        </div>
-
-        <div className="mt-12">
-          <QuickAnswer>
-            <p>
-              Server-side tracking processes analytics events on a server you control instead of inside the visitor&rsquo;s browser. A minimal client-side hook (or a server-to-server beacon for backend events like Shopify orders) ships the raw signal to your own endpoint; processing, enrichment and storage happen server-side. Because the request never leaves the first-party origin and no script is exposed to ad-blocker rule lists, the data path is far less exposed to the client-side data loss caused by uBlock, Brave and the analytics block-lists shipped with iOS Safari content blockers.
-            </p>
-            <p>
-              Server-side does not automatically mean &ldquo;cookieless.&rdquo; A server-side tracker can still set a first-party cookie or generate a visitor ID — at which point it triggers ePrivacy Art. 5(3) and requires consent. Sealmetrics is server-side AND cookieless: events are counted in aggregate, nothing is stored on the device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days.
-            </p>
-          </QuickAnswer>
         </div>
       </div>
     </article>

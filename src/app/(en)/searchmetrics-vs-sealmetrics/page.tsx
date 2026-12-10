@@ -64,21 +64,6 @@ export default function SearchmetricsVsSealmetricsPage() {
             </p>
           </header>
 
-          <QuickAnswer>
-            Sealmetrics and Searchmetrics are two unrelated companies with similar
-            names. Searchmetrics was an enterprise SEO and search-visibility
-            platform based in Berlin. Conductor announced its acquisition in
-            February 2023; searchmetrics.com now returns a permanent redirect to
-            conductor.com. Sealmetrics is a cookieless web analytics
-            platform for eCommerce, founded in 2024 and hosted in the EU.
-            It measures what visitors do on a site and attributes revenue using
-            last-click, in aggregate. It does not measure keyword rankings,
-            search visibility, or competitor SEO. If you are looking for
-            Searchmetrics pricing or a replacement for its SEO tooling, Conductor
-            is where that product went. If you arrived here because the two names
-            read alike, the rest of this page explains what Sealmetrics measures.
-          </QuickAnswer>
-
           <div className="space-y-6 text-body leading-[1.8] text-ink mt-12">
             <h2 className="text-h3 font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
               What happened to Searchmetrics
@@ -253,6 +238,21 @@ export default function SearchmetricsVsSealmetricsPage() {
               are the places to start.
             </p>
           </div>
+
+          <QuickAnswer>
+            Sealmetrics and Searchmetrics are two unrelated companies with similar
+            names. Searchmetrics was an enterprise SEO and search-visibility
+            platform based in Berlin. Conductor announced its acquisition in
+            February 2023; searchmetrics.com now returns a permanent redirect to
+            conductor.com. Sealmetrics is a cookieless web analytics
+            platform for eCommerce, founded in 2024 and hosted in the EU.
+            It measures what visitors do on a site and attributes revenue using
+            last-click, in aggregate. It does not measure keyword rankings,
+            search visibility, or competitor SEO. If you are looking for
+            Searchmetrics pricing or a replacement for its SEO tooling, Conductor
+            is where that product went. If you arrived here because the two names
+            read alike, the rest of this page explains what Sealmetrics measures.
+          </QuickAnswer>
         </div>
       </article>
 

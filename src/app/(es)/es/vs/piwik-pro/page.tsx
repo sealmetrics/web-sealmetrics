@@ -58,7 +58,39 @@ export default function Page() {
           "Rendimiento medido del tracker",
         ],
       })} />
-      <VsComparisonV3 data={getVsData("piwik-pro", "es")} dateModified="2026-09-14" />
+      <VsComparisonV3
+        data={getVsData("piwik-pro", "es")}
+        dateModified="2026-09-14"
+        beforeFaq={
+          <section className="bg-paper-white border-t border-line-light py-12">
+            <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+              <QuickAnswer label="Respuesta rápida">
+                <p>
+                  Sealmetrics es analítica web agregada y sin cookies para equipos europeos que
+                  necesitan reporting de campañas e ingresos sin identificadores persistentes del navegador.
+                  Piwik PRO es una suite más amplia, con gestión de consentimiento, hosting
+                  flexible y hasta siete modelos de atribución cuando se activan identificadores.
+                  Su propia{" "}
+                  <Link href="https://help.piwik.pro/support/privacy/collect-data-in-a-privacy-friendly-way/">
+                    documentación de privacidad
+                  </Link>{" "}
+                  permite desactivar las cookies de visitante y el hash de sesión de 30 minutos;
+                  en esa configuración baja la precisión, cada evento se convierte en una sesión
+                  nueva y desaparecen los informes de fuente de tráfico y atribución de canal.
+                </p>
+                <p>
+                  Elige Piwik PRO si necesitas análisis por visitante, su suite de activación o
+                  flexibilidad de despliegue. Evalúa Sealmetrics si priorizas medición agregada
+                  alojada en la UE y atribución last-click de campañas e ingresos sin mantener
+                  un modo de identificadores. La finalidad, la implementación y la jurisdicción
+                  determinan la base legal; elegir un proveedor no garantiza por sí solo el
+                  cumplimiento del RGPD.
+                </p>
+              </QuickAnswer>
+            </div>
+          </section>
+        }
+      />
       <RelatedPagesV3
         locale="es"
         eyebrow="Otras comparativas"
@@ -72,34 +104,6 @@ export default function Page() {
       ]}
       />
       <LogosStripEs />
-      
-      <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
-          <QuickAnswer label="Respuesta rápida">
-            <p>
-              Sealmetrics es analítica web agregada y sin cookies para equipos europeos que
-              necesitan reporting de campañas e ingresos sin identificadores persistentes del navegador.
-              Piwik PRO es una suite más amplia, con gestión de consentimiento, hosting
-              flexible y hasta siete modelos de atribución cuando se activan identificadores.
-              Su propia{" "}
-              <Link href="https://help.piwik.pro/support/privacy/collect-data-in-a-privacy-friendly-way/">
-                documentación de privacidad
-              </Link>{" "}
-              permite desactivar las cookies de visitante y el hash de sesión de 30 minutos;
-              en esa configuración baja la precisión, cada evento se convierte en una sesión
-              nueva y desaparecen los informes de fuente de tráfico y atribución de canal.
-            </p>
-            <p>
-              Elige Piwik PRO si necesitas análisis por visitante, su suite de activación o
-              flexibilidad de despliegue. Evalúa Sealmetrics si priorizas medición agregada
-              alojada en la UE y atribución last-click de campañas e ingresos sin mantener
-              un modo de identificadores. La finalidad, la implementación y la jurisdicción
-              determinan la base legal; elegir un proveedor no garantiza por sí solo el
-              cumplimiento del RGPD.
-            </p>
-          </QuickAnswer>
-        </div>
-      </section>
     </V5Page>
   );
 }

@@ -98,22 +98,6 @@ export default function Page() {
           <h1 className="h-display mt-5" style={{ maxWidth: "24ch" }}>
             What teams actually <em>hire us to do.</em>
           </h1>
-
-          <QuickAnswer>
-            <p>
-              Four measurement jobs account for almost every Sealmetrics
-              deployment: attributing revenue to channels, tracking conversions
-              on sites that cannot rely on cookies, replacing GA4 without
-              losing a quarter of reporting, and giving marketing and finance
-              one number that reconciles with real orders. Each page below covers the setup,
-              the data model, and the limits — including what the approach does
-              not measure. Sealmetrics is aggregate, event-level
-              measurement: it attributes revenue last-click across the full
-              dataset, and it does not reconstruct individual sessions or
-              customer journeys. If your requirement is per-user journey
-              analysis, this is the wrong tool and the pages say so.
-            </p>
-          </QuickAnswer>
         </div>
       </section>
 
@@ -166,6 +150,22 @@ export default function Page() {
             </Link>{" "}
             put Sealmetrics next to GA4, GA360, Adobe Analytics and Piwik PRO.
           </p>
+
+          <QuickAnswer>
+            <p>
+              Four measurement jobs account for almost every Sealmetrics
+              deployment: attributing revenue to channels, tracking conversions
+              on sites that cannot rely on cookies, replacing GA4 without
+              losing a quarter of reporting, and giving marketing and finance
+              one number that reconciles with real orders. Each page above covers the setup,
+              the data model, and the limits — including what the approach does
+              not measure. Sealmetrics is aggregate, event-level
+              measurement: it attributes revenue last-click across the full
+              dataset, and it does not reconstruct individual sessions or
+              customer journeys. If your requirement is per-user journey
+              analysis, this is the wrong tool and the pages say so.
+            </p>
+          </QuickAnswer>
         </div>
       </section>
 

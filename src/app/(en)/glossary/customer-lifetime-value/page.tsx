@@ -57,12 +57,6 @@ export default function CustomerLifetimeValuePage() {
             </p>
           </div>
 
-          <QuickAnswer>
-            <p>
-              Customer lifetime value (LTV) is the total margin a business expects from a customer relationship over its whole duration. A common retail formula is average order value × purchase frequency × gross margin × expected customer lifespan; subscription businesses divide margin per period by churn. LTV matters because it sets the ceiling on acquisition cost: a customer worth €300 over three years justifies spend that a €60 first order never would. It is properly calculated from order and CRM data, where a customer identity persists across years — not from web analytics, where cookie identifiers are deleted, blocked or expired within days. Web analytics contributes the acquisition side of the equation: which channels the orders came from. That input is only reliable when it covers 100% of orders, not the consenting fraction.
-            </p>
-          </QuickAnswer>
-
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">How LTV is calculated</h2>
           <p>
             The classic eCommerce version multiplies average order value by purchase frequency per year, gross margin, and expected years of relationship. A customer averaging €80 per order, 2.5 orders a year, at 40% margin, retained for 3 years, is worth €240. Subscription businesses use margin per period divided by churn rate. Sophisticated teams compute it per <Link href="/glossary/cohort" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cohort</Link> — customers acquired in the same period, tracked together in the order database — because LTV averaged across all customers hides whether recent acquisition is getting better or worse.
@@ -82,6 +76,12 @@ export default function CustomerLifetimeValuePage() {
           <p>
             LTV is a projection, not a fact: it extrapolates future behaviour from past cohorts, and a pricing change, product shift or churn spike invalidates the history it rests on. It also says nothing on its own about how much profit acquisition generates — that requires pairing it with acquisition cost per channel. And a high average LTV can mask a wide spread where a small group of loyal customers subsidises many one-time buyers.
           </p>
+
+          <QuickAnswer>
+            <p>
+              Customer lifetime value (LTV) is the total margin a business expects from a customer relationship over its whole duration. A common retail formula is average order value × purchase frequency × gross margin × expected customer lifespan; subscription businesses divide margin per period by churn. LTV matters because it sets the ceiling on acquisition cost: a customer worth €300 over three years justifies spend that a €60 first order never would. It is properly calculated from order and CRM data, where a customer identity persists across years — not from web analytics, where cookie identifiers are deleted, blocked or expired within days. Web analytics contributes the acquisition side of the equation: which channels the orders came from. That input is only reliable when it covers 100% of orders, not the consenting fraction.
+            </p>
+          </QuickAnswer>
         </div>
 
         <CommercialModule hook="LTV by channel is only as good as the channel data under it. Feed the model acquisition sources measured cookieless, at channel level." />

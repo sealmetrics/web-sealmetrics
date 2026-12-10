@@ -79,6 +79,15 @@ export default function CookielessAnalyticsPage() {
           </p>
         </div>
 
+        <QuickAnswer>
+          <p>
+            Cookieless analytics is a measurement approach that captures website traffic without browser cookies, localStorage or any persistent identifier. Events are counted on the server side from a first-party pixel on your own domain, then aggregated by channel, campaign, landing page and country — there is no per-visitor profile, no returning-user recognition, and no multi-touch journey reconstruction. Because nothing is stored on the device, no identifier persists and measurement serves only the site's own audience statistics, the architecture is designed with GDPR and the ePrivacy Directive in mind.
+          </p>
+          <p>
+            For European eCommerce running cookie-based GA4, this addresses the data loss caused by cookie restrictions such as Apple&rsquo;s Intelligent Tracking Prevention, whose size depends on the store and the channel. Sealmetrics&rsquo; implementation measures inbound traffic without cookies, attributes each conversion last-click at channel level, and lets you check aggregate orders and revenue against the Shopify, WooCommerce or Magento backend — in Incapto&rsquo;s 48-day parallel run on Shopify, it recorded 96% of real orders and 97% of revenue.
+          </p>
+        </QuickAnswer>
+
         <CommercialModule hook="This is what Sealmetrics does all day: cookieless, aggregate counting of visits. See it running on your own traffic." />
 
         <RelatedGlossaryTerms slug="cookieless-analytics" />
@@ -87,17 +96,6 @@ export default function CookielessAnalyticsPage() {
           <p className="text-small text-text-tertiary">
             Learn more: <Link href="/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cookieless Analytics Explained</Link> &middot; <Link href="/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">How Sealmetrics Works</Link>
           </p>
-        </div>
-
-        <div className="mt-12">
-          <QuickAnswer>
-            <p>
-              Cookieless analytics is a measurement approach that captures website traffic without browser cookies, localStorage or any persistent identifier. Events are counted on the server side from a first-party pixel on your own domain, then aggregated by channel, campaign, landing page and country — there is no per-visitor profile, no returning-user recognition, and no multi-touch journey reconstruction. Because nothing is stored on the device, no identifier persists and measurement serves only the site's own audience statistics, the architecture is designed with GDPR and the ePrivacy Directive in mind.
-            </p>
-            <p>
-              For European eCommerce running cookie-based GA4, this addresses the data loss caused by cookie restrictions such as Apple&rsquo;s Intelligent Tracking Prevention, whose size depends on the store and the channel. Sealmetrics&rsquo; implementation measures inbound traffic without cookies, attributes each conversion last-click at channel level, and lets you check aggregate orders and revenue against the Shopify, WooCommerce or Magento backend — in Incapto&rsquo;s 48-day parallel run on Shopify, it recorded 96% of real orders and 97% of revenue.
-            </p>
-          </QuickAnswer>
         </div>
       </div>
     </article>

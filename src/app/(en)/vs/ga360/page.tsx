@@ -62,7 +62,24 @@ export default function Page() {
         spokenByRole: "Digital & Direct Sales Director, Palladium Hotel Group",
         url: "/vs/ga360",
       })} />
-      <VsComparisonV3 data={getVsData("ga360", "en")} dateModified="2026-09-21" />
+      <VsComparisonV3
+        data={getVsData("ga360", "en")}
+        dateModified="2026-09-21"
+        beforeFaq={
+          <section className="bg-paper-white border-t border-line-light py-12">
+            <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+              <QuickAnswer>
+                <p>
+                  Google Analytics 360 (GA360) is the enterprise tier of Google Analytics. It is quote-based and scales with event volume — entry contracts start around $50,000/year and mid-market properties commonly land between $100,000 and $175,000 — on annual contracts, hosted in the United States, and requiring a cookie consent banner across the EU. Sealmetrics is an EU-hosted cookieless analytics platform that measures inbound traffic without cookies, attributes last-click on observed events, and starts at €499/month billed annually, or €599/month with no annual commitment.
+                </p>
+                <p>
+                  The architectural differences matter for EU eCommerce: GA360 still does not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies (Consent Mode v2 reconstructs the gap with statistical modelling, not measurement), and US hosting requires Schrems II SCCs with quarterly DPIA review. With Sealmetrics, analytics data is hosted and processed only in the EU, so visitor data is not transferred outside the EU. Customers typically run both for 30 days, reconcile against their CRM, and migrate revenue decisions to Sealmetrics while keeping GA360 as a Google Ads conduit.
+                </p>
+              </QuickAnswer>
+            </div>
+          </section>
+        }
+      />
 
       <RelatedPagesV3
         locale="en"
@@ -76,18 +93,6 @@ export default function Page() {
       ]}
       />
       <LogosStrip />
-      <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
-          <QuickAnswer>
-            <p>
-              Google Analytics 360 (GA360) is the enterprise tier of Google Analytics. It is quote-based and scales with event volume — entry contracts start around $50,000/year and mid-market properties commonly land between $100,000 and $175,000 — on annual contracts, hosted in the United States, and requiring a cookie consent banner across the EU. Sealmetrics is an EU-hosted cookieless analytics platform that measures inbound traffic without cookies, attributes last-click on observed events, and starts at €499/month billed annually, or €599/month with no annual commitment.
-            </p>
-            <p>
-              The architectural differences matter for EU eCommerce: GA360 still does not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies (Consent Mode v2 reconstructs the gap with statistical modelling, not measurement), and US hosting requires Schrems II SCCs with quarterly DPIA review. With Sealmetrics, analytics data is hosted and processed only in the EU, so visitor data is not transferred outside the EU. Customers typically run both for 30 days, reconcile against their CRM, and migrate revenue decisions to Sealmetrics while keeping GA360 as a Google Ads conduit.
-            </p>
-          </QuickAnswer>
-        </div>
-      </section>
     </V5Page>
   );
 }

@@ -66,7 +66,24 @@ export default function Page() {
           ],
         })}
       />
-      <VsComparisonV3 data={getVsData("matomo", "es")} dateModified="2026-08-27" />
+      <VsComparisonV3
+        data={getVsData("matomo", "es")}
+        dateModified="2026-08-27"
+        beforeFaq={
+          <section className="bg-paper-white border-t border-line-light py-12">
+            <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+              <QuickAnswer label="Respuesta rápida">
+                <p>
+                  Sealmetrics vs Matomo: Matomo es una plataforma de analítica open-source que puede operar sin banner en Francia bajo los criterios de exención de la CNIL, con las cookies aún activas y con un coste operativo real de self-hosting. Sealmetrics es una plataforma cookieless totalmente gestionada que mide el tráfico entrante sin cookies y sin guardar nada en el dispositivo, y atribuye cada conversión last-click sobre eventos observados, alojada en la UE, desde 499€/mes con facturación anual.
+                </p>
+                <p>
+                  El trade-off es lo que cuesta la exención. Matomo opera sin banner solo bajo una configuración de exención — permitida por los criterios de la CNIL en Francia, no por el &sect;25 de la TDDDG alemana — y esa configuración elimina los parámetros UTM y de campaña, reduce el referrer al dominio, deshabilita informes y APIs a nivel de visita y recomienda apagar el tracking de eCommerce. Fuera de ella, el banner pierde a todo visitante que rechaza, y la infraestructura la sigues llevando tú. Sealmetrics no usa cookies y conserva los parámetros UTM y de campaña: mide con un píxel first-party ligero, sin nada que self-hostear, y con un stack IA-nativo — un servidor MCP de solo lectura para tu asistente.
+                </p>
+              </QuickAnswer>
+            </div>
+          </section>
+        }
+      />
       <RelatedPagesV3
         locale="es"
         eyebrow="Otras comparativas"
@@ -79,18 +96,6 @@ export default function Page() {
         ]}
       />
       <LogosStripEs />
-      <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
-          <QuickAnswer label="Respuesta rápida">
-            <p>
-              Sealmetrics vs Matomo: Matomo es una plataforma de analítica open-source que puede operar sin banner en Francia bajo los criterios de exención de la CNIL, con las cookies aún activas y con un coste operativo real de self-hosting. Sealmetrics es una plataforma cookieless totalmente gestionada que mide el tráfico entrante sin cookies y sin guardar nada en el dispositivo, y atribuye cada conversión last-click sobre eventos observados, alojada en la UE, desde 499€/mes con facturación anual.
-            </p>
-            <p>
-              El trade-off es lo que cuesta la exención. Matomo opera sin banner solo bajo una configuración de exención — permitida por los criterios de la CNIL en Francia, no por el &sect;25 de la TDDDG alemana — y esa configuración elimina los parámetros UTM y de campaña, reduce el referrer al dominio, deshabilita informes y APIs a nivel de visita y recomienda apagar el tracking de eCommerce. Fuera de ella, el banner pierde a todo visitante que rechaza, y la infraestructura la sigues llevando tú. Sealmetrics no usa cookies y conserva los parámetros UTM y de campaña: mide con un píxel first-party ligero, sin nada que self-hostear, y con un stack IA-nativo — un servidor MCP de solo lectura para tu asistente.
-            </p>
-          </QuickAnswer>
-        </div>
-      </section>
     </V5Page>
   );
 }

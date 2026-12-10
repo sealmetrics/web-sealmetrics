@@ -76,6 +76,16 @@ export default function EPrivacyDirectivePage() {
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">The ePrivacy Regulation that never arrived</h2>
             <p>The proposed ePrivacy Regulation (intended to replace the Directive) has been in draft since 2017 and has never been adopted. The Digital Omnibus (COM(2025) 837, proposed 19 November 2025) would take a different route — moving the terminal-device rules into the GDPR under a new Article 88a and exempting first-party, aggregated audience measurement for the controller&apos;s own use. It is also still only a proposal: Parliament and Council have yet to agree a text, and adoption is realistically 2027&ndash;2028. Until then Article 5(3) of the Directive, as transposed by each member state, is the rule that applies.</p>
           </div>
+
+          <QuickAnswer>
+            <p>
+              The ePrivacy Directive (Directive 2002/58/EC) is the EU framework on privacy in electronic communications, distinct from but often co-applied with GDPR. Its Article 5(3) is the legal basis for cookie consent banners: storing or accessing information on a user&rsquo;s terminal device requires informed consent, except for strictly necessary functions and — per CNIL, AEPD, DSK and ICO guidance — anonymous audience measurement that does not enable cross-site tracking.
+            </p>
+            <p>
+              For analytics, the consequence is binary: if the tool sets a cookie or stores any identifier on the device, ePrivacy Art. 5(3) triggers and a consent banner is required regardless of GDPR posture. If the tool writes nothing on the device — cookieless, no localStorage — keeps no persistent identifier and uses what it reads only for the site's own audience statistics, it may fit the audience-measurement exemption, under the conditions each authority sets. Sealmetrics is built to the second pattern: server-side, first-party, aggregate-only, with a session identifier that is re-keyed daily, computed from standard browser properties it reads. Whether consent is required depends on your authority and on what you measure.
+            </p>
+          </QuickAnswer>
+
           <CommercialModule hook="ePrivacy is why the banners exist. Sealmetrics stores nothing on the device — see cookieless analytics running on your own site." />
 
           <RelatedGlossaryTerms slug="eprivacy-directive" />
@@ -83,17 +93,6 @@ export default function EPrivacyDirectivePage() {
             <p className="text-small text-text-tertiary">
               Learn more: <Link href="/blog/eu-digital-omnibus-cookie-banners-analytics" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">EU Digital Omnibus — Marketer Guide</Link>
             </p>
-          </div>
-
-          <div className="mt-12">
-            <QuickAnswer>
-              <p>
-                The ePrivacy Directive (Directive 2002/58/EC) is the EU framework on privacy in electronic communications, distinct from but often co-applied with GDPR. Its Article 5(3) is the legal basis for cookie consent banners: storing or accessing information on a user&rsquo;s terminal device requires informed consent, except for strictly necessary functions and — per CNIL, AEPD, DSK and ICO guidance — anonymous audience measurement that does not enable cross-site tracking.
-              </p>
-              <p>
-                For analytics, the consequence is binary: if the tool sets a cookie or stores any identifier on the device, ePrivacy Art. 5(3) triggers and a consent banner is required regardless of GDPR posture. If the tool writes nothing on the device — cookieless, no localStorage — keeps no persistent identifier and uses what it reads only for the site's own audience statistics, it may fit the audience-measurement exemption, under the conditions each authority sets. Sealmetrics is built to the second pattern: server-side, first-party, aggregate-only, with a session identifier that is re-keyed daily, computed from standard browser properties it reads. Whether consent is required depends on your authority and on what you measure.
-              </p>
-            </QuickAnswer>
           </div>
         </div>
       </article>

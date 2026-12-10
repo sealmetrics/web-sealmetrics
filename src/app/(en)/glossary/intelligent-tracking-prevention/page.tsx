@@ -62,6 +62,16 @@ export default function ITPPage() {
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Why first-party measurement is unaffected</h2 >
           <p><Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics</Link> does not store cookies on the visitor&rsquo;s device, so ITP and ETP have no effect on data collection. The <Link href="/glossary/first-party-data-collection" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">first-party cookieless</Link> approach keeps capturing sessions when ITP and ETP restrict cookies.</p>
         </div >
+
+        <QuickAnswer>
+          <p>
+            Intelligent Tracking Prevention (ITP) is Apple Safari&rsquo;s machine-learning-driven privacy system that caps first-party analytics cookies at 7 days, drops third-party cookies entirely, and shortens cookie lifespan to 24 hours when the cookie is set via JavaScript on a page that arrived with a tracking query parameter. Firefox ships an equivalent feature called Enhanced Tracking Protection (ETP).
+          </p>
+          <p>
+            For analytics that depend on cookies to recognise returning visitors or stitch multi-day attribution, ITP makes accurate measurement effectively impossible on the 20%+ of EU traffic that uses Safari. Cookieless first-party server-side collection sets no cookie, so ITP and ETP have no effect — visits are counted on the same aggregate basis regardless of browser, regardless of how many days have passed.
+          </p>
+        </QuickAnswer>
+
         <CommercialModule hook="ITP can't expire what was never stored. See your Safari traffic counted with no cookie to expire." />
 
         <RelatedGlossaryTerms slug="intelligent-tracking-prevention" />
@@ -69,17 +79,6 @@ export default function ITPPage() {
           <p className="text-small text-text-tertiary">
             Learn more: <Link href="/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cookieless Analytics Explained</Link> &middot; <Link href="/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">How Sealmetrics Works</Link>
           </p>
-        </div >
-
-        <div className="mt-12">
-          <QuickAnswer>
-            <p>
-              Intelligent Tracking Prevention (ITP) is Apple Safari&rsquo;s machine-learning-driven privacy system that caps first-party analytics cookies at 7 days, drops third-party cookies entirely, and shortens cookie lifespan to 24 hours when the cookie is set via JavaScript on a page that arrived with a tracking query parameter. Firefox ships an equivalent feature called Enhanced Tracking Protection (ETP).
-            </p>
-            <p>
-              For analytics that depend on cookies to recognise returning visitors or stitch multi-day attribution, ITP makes accurate measurement effectively impossible on the 20%+ of EU traffic that uses Safari. Cookieless first-party server-side collection sets no cookie, so ITP and ETP have no effect — visits are counted on the same aggregate basis regardless of browser, regardless of how many days have passed.
-            </p>
-          </QuickAnswer>
         </div >
       </div >
     </article>

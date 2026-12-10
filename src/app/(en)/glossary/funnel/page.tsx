@@ -57,12 +57,6 @@ export default function FunnelPage() {
             </p>
           </div>
 
-          <QuickAnswer>
-            <p>
-              A funnel is an ordered sequence of steps a visitor moves through on the way to a conversion, with a count at each step and a drop-off rate between steps. A typical eCommerce funnel runs product page → add to cart → checkout → purchase: if 10,000 sessions reach the product page and 400 end in purchase, the funnel shows exactly which transitions lost the other 9,600. Its diagnostic value depends entirely on coverage. In the EU, cookie-based analytics observes only the visitors who accepted the consent banner — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies, before ad blockers remove more — so the funnel describes the consenting subset, whose behaviour differs by market and device from the customers you actually lost. A funnel that does not rely on cookies, counted step by step in aggregate, avoids that cookie-acceptance bias.
-            </p>
-          </QuickAnswer>
-
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">How funnel analysis works</h2>
           <p>
             Each funnel step is a countable event — a pageview of a URL, or an explicit action recorded through <Link href="/glossary/event-tracking" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">event tracking</Link>, like add-to-cart or begin-checkout. The report counts how much traffic reached each step within a period and computes the transition rate between consecutive steps. Reading it is subtraction: a healthy product-to-cart rate followed by a collapse at checkout points at the checkout, not at marketing. That precision is the whole appeal — a single conversion rate says you have a problem, a funnel says where.
@@ -80,6 +74,12 @@ export default function FunnelPage() {
           <p>
             A funnel imposes a linear story on non-linear behaviour: real visitors skip steps, loop back, compare tabs and return days later, and an aggregate funnel compresses all of that into ordered totals. It cannot tell you why a step leaks — only that it does; the why needs qualitative work, testing, or session-level research tools built for that purpose. And step counts from different periods or segments are only comparable if measurement coverage was the same in both — which is precisely what consent-gated analytics cannot guarantee. See how Sealmetrics reports funnels, cookieless and in aggregate, on the <Link href="/product" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">product page</Link>.
           </p>
+
+          <QuickAnswer>
+            <p>
+              A funnel is an ordered sequence of steps a visitor moves through on the way to a conversion, with a count at each step and a drop-off rate between steps. A typical eCommerce funnel runs product page → add to cart → checkout → purchase: if 10,000 sessions reach the product page and 400 end in purchase, the funnel shows exactly which transitions lost the other 9,600. Its diagnostic value depends entirely on coverage. In the EU, cookie-based analytics observes only the visitors who accepted the consent banner — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies, before ad blockers remove more — so the funnel describes the consenting subset, whose behaviour differs by market and device from the customers you actually lost. A funnel that does not rely on cookies, counted step by step in aggregate, avoids that cookie-acceptance bias.
+            </p>
+          </QuickAnswer>
         </div>
 
         <CommercialModule hook="A funnel built on the consenting minority tells you where they drop off — not where your customers do. Count each step cookieless, in aggregate." />

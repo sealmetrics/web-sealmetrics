@@ -284,8 +284,6 @@ export function ProductSignal({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <SignalAnswer label={pillarAnswerLabel[locale]}>{productAnswer[locale]}</SignalAnswer>
-
       <section className="sig-product-problem">
         <div className="sig-product-section-head">
           <div><p className="sig-product-tag">{t.problemTag}</p><h2>{t.problemTitle}</h2></div>
@@ -401,6 +399,8 @@ export function ProductSignal({ locale }: { locale: Locale }) {
         <div><p className="sig-product-tag">{t.integrationsTag}</p><h2>{t.integrationsTitle}</h2><p>{t.integrationsBody}</p><Link href={`${prefix}/integrations/`}>{t.integrationsLink} <Arrow /></Link></div>
         <div className="sig-product-integration-grid">{integrations.map((name) => <span key={name}>{name}</span>)}</div>
       </section>
+
+      <SignalAnswer label={pillarAnswerLabel[locale]}>{productAnswer[locale]}</SignalAnswer>
 
       <section className="sig-product-final">
         <p className="sig-product-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p>

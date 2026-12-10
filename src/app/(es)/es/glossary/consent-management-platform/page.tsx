@@ -69,16 +69,6 @@ export default function ConsentManagementPlatformEsPage() {
           </p>
         </div>
 
-        <CommercialModule locale="es" hook="Un CMP decide qué ve tu analítica con cookies. Sealmetrics no guarda nada en el dispositivo — mira lo que muestra la medición sin cookies en tu web." />
-
-        <RelatedGlossaryTerms slug="consent-management-platform" locale="es" />
-
-        <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-small text-text-tertiary">
-            Más: <Link href="/es/blog/consent-banner-impact-on-analytics" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo los banners de consentimiento reducen lo que mide tu analítica</Link> &middot; <Link href="/es/security" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Seguridad y arquitectura de privacidad</Link>
-          </p>
-        </div>
-
         <div className="mt-12">
           <QuickAnswer label="Respuesta rápida">
             <p>
@@ -88,6 +78,16 @@ export default function ConsentManagementPlatformEsPage() {
               La consecuencia práctica: la analítica con cookies mide solo la fracción de visitantes que consiente, y eso produce una muestra autoseleccionada que sesga cada decisión de canal y cada tasa de conversión construida sobre ella. Una arquitectura sin cookies no guarda nada en el dispositivo. Sealmetrics sí lee características estándar del navegador para calcular un hash de sesión, que se vuelve a cifrar cada día en nuestros servidores, y ese hash es un dato personal seudonimizado según el RGPD; si esa lectura está exenta de consentimiento bajo el art. 5(3) se evalúa país por país (Alemania es el caso más estricto) y depende de lo que midas. Otras herramientas (píxel de Meta, píxel de Google Ads) sí siguen necesitando el banner si permanecen en el stack.
             </p>
           </QuickAnswer>
+        </div>
+
+        <CommercialModule locale="es" hook="Un CMP decide qué ve tu analítica con cookies. Sealmetrics no guarda nada en el dispositivo — mira lo que muestra la medición sin cookies en tu web." />
+
+        <RelatedGlossaryTerms slug="consent-management-platform" locale="es" />
+
+        <div className="mt-10 pt-6 border-t border-warm-100">
+          <p className="text-small text-text-tertiary">
+            Más: <Link href="/es/blog/consent-banner-impact-on-analytics" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo los banners de consentimiento reducen lo que mide tu analítica</Link> &middot; <Link href="/es/security" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Seguridad y arquitectura de privacidad</Link>
+          </p>
         </div>
       </div>
     </article>

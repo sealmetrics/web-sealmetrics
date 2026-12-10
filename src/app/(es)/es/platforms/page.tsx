@@ -63,23 +63,6 @@ export default function Page() {
           <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             Shopify, Magento, WooCommerce, PrestaShop, OpenCart, WordPress, Webflow, Wix, Squarespace, Drupal, Joomla — más cualquier framework headless vía un script.
           </p>
-          <SignalAnswer label="Respuesta rápida">
-            Sealmetrics se instala en las principales plataformas de eCommerce y
-            CMS, y en cualquier otra con un solo script. Shopify, Magento 2,
-            WooCommerce, PrestaShop y OpenCart tienen módulo propio, igual que
-            WordPress, Drupal y Joomla; Webflow, Wix y Squarespace reciben el
-            script desde sus ajustes de código personalizado, y BigCommerce está
-            en beta privada. Los stacks headless y a medida — Next.js, Nuxt,
-            Astro, Remix, SvelteKit — usan el script estándar más la API de
-            eventos. La instalación lleva entre 5 y 30 minutos según la
-            plataforma, y los módulos envían los eventos de pedido sin
-            configurarlos a mano. El tracker pesa unos 2,2 KB sin comprimir, unas
-            202 veces menos que GA4 según la medición del 3 de diciembre de 2026. No
-            escribe cookies ni identificadores en el dispositivo del visitante;
-            que un despliegue pueda prescindir del banner de consentimiento
-            depende de su configuración y del criterio de cada autoridad
-            nacional.
-          </SignalAnswer>
         </div>
       </section>
 
@@ -120,6 +103,28 @@ export default function Page() {
               );
             })}
           </div>
+        </div>
+      </section>
+
+      <section className="bg-paper-white border-t border-line-light pb-16 sm:pb-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+          <SignalAnswer label="Respuesta rápida">
+            Sealmetrics se instala en las principales plataformas de eCommerce y
+            CMS, y en cualquier otra con un solo script. Shopify, Magento 2,
+            WooCommerce, PrestaShop y OpenCart tienen módulo propio, igual que
+            WordPress, Drupal y Joomla; Webflow, Wix y Squarespace reciben el
+            script desde sus ajustes de código personalizado, y BigCommerce está
+            en beta privada. Los stacks headless y a medida — Next.js, Nuxt,
+            Astro, Remix, SvelteKit — usan el script estándar más la API de
+            eventos. La instalación lleva entre 5 y 30 minutos según la
+            plataforma, y los módulos envían los eventos de pedido sin
+            configurarlos a mano. El tracker pesa unos 2,2 KB sin comprimir, unas
+            202 veces menos que GA4 según la medición del 3 de diciembre de 2026. No
+            escribe cookies ni identificadores en el dispositivo del visitante;
+            que un despliegue pueda prescindir del banner de consentimiento
+            depende de su configuración y del criterio de cada autoridad
+            nacional.
+          </SignalAnswer>
         </div>
       </section>
 

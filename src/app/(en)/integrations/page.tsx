@@ -94,21 +94,6 @@ export default function Page() {
           <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             Native modules for eCommerce, CMS, website builders, frameworks and tag managers. Plus a BigQuery connector, webhooks, a full REST API and an MCP server for AI agents.
           </p>
-          <SignalAnswer>
-            Sealmetrics integrates in two directions: into the site that produces
-            the events, and into the tools that consume them. On the collection
-            side there are native modules for Shopify, WooCommerce, Magento 2,
-            PrestaShop and OpenCart, for WordPress, Drupal and Joomla, for
-            Webflow, Wix and Squarespace, and for Next.js, React and Nuxt — plus
-            Google Tag Manager container and tag templates for teams that deploy
-            everything through GTM. Any framework not on that list works from a
-            single script tag. On the consumption side the same aggregate data
-            leaves through a REST API, webhooks, a{" "}
-            <Link href="/integrations/bigquery" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">BigQuery connector</Link>,{" "}
-            <Link href="/data-studio" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">Data Studio</Link>, and an MCP server that lets Claude, ChatGPT, Cursor or Codex
-            query it in plain language. None of it sets a cookie or keeps a
-            persistent visitor identifier.
-          </SignalAnswer>
         </div>
       </section>
 
@@ -174,6 +159,26 @@ REST coverage of every metric, every property, at full resolution. Webhooks for 
           </div>
         </div>
       </section>
+
+      <div className="bg-paper border-t border-line-light pb-16 sm:pb-20">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+          <SignalAnswer>
+            Sealmetrics integrates in two directions: into the site that produces
+            the events, and into the tools that consume them. On the collection
+            side there are native modules for Shopify, WooCommerce, Magento 2,
+            PrestaShop and OpenCart, for WordPress, Drupal and Joomla, for
+            Webflow, Wix and Squarespace, and for Next.js, React and Nuxt — plus
+            Google Tag Manager container and tag templates for teams that deploy
+            everything through GTM. Any framework not on that list works from a
+            single script tag. On the consumption side the same aggregate data
+            leaves through a REST API, webhooks, a{" "}
+            <Link href="/integrations/bigquery" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">BigQuery connector</Link>,{" "}
+            <Link href="/data-studio" className="text-ink no-underline border-b border-line-light-2 hover:border-ink">Data Studio</Link>, and an MCP server that lets Claude, ChatGPT, Cursor or Codex
+            query it in plain language. None of it sets a cookie or keeps a
+            persistent visitor identifier.
+          </SignalAnswer>
+        </div>
+      </div>
 
       <FinalCtaSharedV3
         locale="en"

@@ -89,6 +89,10 @@ export default function VsGA4Page() {
         ]}
       />
       <LogosStrip />
+      <VsGA4GapStatsV3 locale="en" />
+      <DashboardPatternsV3 locale="en" />
+      <VsGA4TableV3 locale="en" />
+      <RunBothV3 locale="en" />
       <section className="bg-paper-white border-t border-line-light py-12">
         <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <QuickAnswer>
@@ -106,10 +110,6 @@ export default function VsGA4Page() {
           </p>
         </div>
       </section>
-      <VsGA4GapStatsV3 locale="en" />
-      <DashboardPatternsV3 locale="en" />
-      <VsGA4TableV3 locale="en" />
-      <RunBothV3 locale="en" />
       <FaqAccordionV3
         locale="en"
         items={faqs}

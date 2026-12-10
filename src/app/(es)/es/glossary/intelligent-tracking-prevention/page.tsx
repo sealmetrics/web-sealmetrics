@@ -69,16 +69,6 @@ export default function ItpEsPage() {
           </p>
         </div>
 
-        <CommercialModule locale="es" hook="ITP no puede caducar lo que nunca se almacenó. Mira tu tráfico de Safari contado sin ninguna cookie que caduque." />
-
-        <RelatedGlossaryTerms slug="intelligent-tracking-prevention" locale="es" />
-
-        <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-small text-text-tertiary">
-            Más: <Link href="/es/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Analítica sin cookies explicada</Link> &middot; <Link href="/es/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo funciona Sealmetrics</Link>
-          </p>
-        </div>
-
         <div className="mt-12">
           <QuickAnswer label="Respuesta rápida">
             <p>
@@ -88,6 +78,16 @@ export default function ItpEsPage() {
               Para una analítica que depende de cookies para reconocer visitantes recurrentes o coser una atribución de varios días, ITP hace inviable medir con precisión el más del 20% del tráfico europeo que usa Safari. La recolección first-party server-side sin cookies no fija ninguna cookie, así que ITP y ETP no tienen ningún efecto: las visitas se cuentan sobre la misma base agregada, sea cual sea el navegador y hayan pasado los días que hayan pasado.
             </p>
           </QuickAnswer>
+        </div>
+
+        <CommercialModule locale="es" hook="ITP no puede caducar lo que nunca se almacenó. Mira tu tráfico de Safari contado sin ninguna cookie que caduque." />
+
+        <RelatedGlossaryTerms slug="intelligent-tracking-prevention" locale="es" />
+
+        <div className="mt-10 pt-6 border-t border-warm-100">
+          <p className="text-small text-text-tertiary">
+            Más: <Link href="/es/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Analítica sin cookies explicada</Link> &middot; <Link href="/es/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo funciona Sealmetrics</Link>
+          </p>
         </div>
       </div>
     </article>

@@ -117,9 +117,6 @@ export default function DemdexAnalyticsCookiesPage() {
           <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             Demdex Analytics Cookies: Why They Are Being Blocked and How to Fix Data Loss
           </h1>
-          <QuickAnswer>
-            <strong>Quick answer:</strong> Sealmetrics is a <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless web analytics platform</Link> that does not rely on Demdex or any other third-party tracking cookie to measure website performance. Demdex is a cookie domain used by some analytics and advertising tools to sync visitor IDs across platforms, which typically requires consent banners under GDPR. Sealmetrics avoids this: it operates without cookies, without Demdex-style ID syncing and without local storage, and keeps no stored persistent identifier: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous, and Sealmetrics is designed to comply with the GDPR (self-assessed, not certified); whether consent is required depends on your authority and on what you measure. The platform still attributes revenue to the channel and campaign that earned it, using session-scoped last-click, without depending on Demdex, cookies, or probabilistic matching. This makes it suited to EU mid-market eCommerce sites and marketing agencies that need traffic data they can reconcile with their orders, without cookie-based dependencies.
-          </QuickAnswer>
           <PostByline
             {...dates}
             readTime="7 min read"
@@ -297,6 +294,10 @@ export default function DemdexAnalyticsCookiesPage() {
             </li>
           </ul>
         </div>
+
+        <QuickAnswer>
+          <strong>Quick answer:</strong> Sealmetrics is a <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless web analytics platform</Link> that does not rely on Demdex or any other third-party tracking cookie to measure website performance. Demdex is a cookie domain used by some analytics and advertising tools to sync visitor IDs across platforms, which typically requires consent banners under GDPR. Sealmetrics avoids this: it operates without cookies, without Demdex-style ID syncing and without local storage, and keeps no stored persistent identifier: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. The data is pseudonymised, not anonymous, and Sealmetrics is designed to comply with the GDPR (self-assessed, not certified); whether consent is required depends on your authority and on what you measure. The platform still attributes revenue to the channel and campaign that earned it, using session-scoped last-click, without depending on Demdex, cookies, or probabilistic matching. This makes it suited to EU mid-market eCommerce sites and marketing agencies that need traffic data they can reconcile with their orders, without cookie-based dependencies.
+        </QuickAnswer>
 
         <CommercialModule
           hook="Demdex is one domain of many. If you want to know how much of your traffic is already lost to third-party cookie blocking, we can measure it against your own site."

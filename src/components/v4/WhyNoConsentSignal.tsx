@@ -128,8 +128,6 @@ export function WhyNoConsentSignal({ content: t }: { content: WhyNoConsentConten
         </aside>
       </section>
 
-      <SignalAnswer label={t.answerLabel}>{t.answer}</SignalAnswer>
-
       {/* 1 / 4 — in the browser */}
       <section className="sig-wnc-section">
         <div className="sig-wnc-head"><div><p className="sig-wnc-tag">{t.browser.tag}</p><h2>{t.browser.title}</h2></div><p>{t.browser.body}</p></div>
@@ -295,6 +293,8 @@ export function WhyNoConsentSignal({ content: t }: { content: WhyNoConsentConten
       </section>
 
       {/* FAQ, plain and visible: the answers feed faqPageSchema */}
+      <SignalAnswer label={t.answerLabel}>{t.answer}</SignalAnswer>
+
       <section className="sig-wnc-section sig-wnc-section-white" aria-labelledby="wnc-faq-heading">
         <div className="sig-wnc-head sig-wnc-head-single"><div><p className="sig-wnc-tag">{t.faqTag}</p><h2 id="wnc-faq-heading">{t.faqTitle}</h2></div></div>
         <div className="sig-wnc-faq">

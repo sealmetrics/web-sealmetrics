@@ -62,6 +62,16 @@ export default function ConsentManagementPlatformPage() {
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">The alternative</h2>
           <p><Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless analytics</Link> stores nothing on the device. Whether it needs consent depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>. It does not take the data outside the GDPR: Sealmetrics&rsquo; daily session identifier is pseudonymised personal data, processed on legitimate interest and <Link href="/glossary/gdpr-analytics-compliance" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">designed to comply with the GDPR</Link> (self-assessed, not certified).</p>
         </div>
+
+        <QuickAnswer>
+          <p>
+            A Consent Management Platform (CMP) is software that displays a cookie banner, captures the visitor&rsquo;s consent decision, and signals downstream tools (analytics, ad pixels, A/B testing) whether they may store cookies or read terminal-device information. Required under GDPR Art. 7 and ePrivacy Art. 5(3) for any tool that uses cookies, localStorage, or fingerprinting. What that costs analytics varies by site: in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies.
+          </p>
+          <p>
+            The practical consequence: cookie-based analytics measure only the consenting fraction of visitors, creating a self-selected sample that biases every channel and conversion-rate decision built on it. Cookieless architecture stores nothing on the device. Sealmetrics still reads standard browser characteristics to compute a daily-rotating session hash, which is pseudonymised personal data under the GDPR; whether that read is exempt from consent under Art. 5(3) is assessed per country (Germany is the strictest case) and depends on what you measure. Other tools (Meta pixel, Google Ads pixel) still need the banner if they remain in the stack.
+          </p>
+        </QuickAnswer>
+
         <CommercialModule hook="A CMP decides what your cookie-based analytics sees. Sealmetrics stores nothing on the device — see what cookieless measurement shows on your site." />
 
         <RelatedGlossaryTerms slug="consent-management-platform" />
@@ -69,17 +79,6 @@ export default function ConsentManagementPlatformPage() {
           <p className="text-small text-text-tertiary">
             Learn more: <Link href="/blog/consent-banner-impact-on-analytics" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">How Consent Banners Reduce What Your Analytics Measures</Link> &middot; <Link href="/security" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Security & Privacy Architecture</Link>
           </p>
-        </div>
-
-        <div className="mt-12">
-          <QuickAnswer>
-            <p>
-              A Consent Management Platform (CMP) is software that displays a cookie banner, captures the visitor&rsquo;s consent decision, and signals downstream tools (analytics, ad pixels, A/B testing) whether they may store cookies or read terminal-device information. Required under GDPR Art. 7 and ePrivacy Art. 5(3) for any tool that uses cookies, localStorage, or fingerprinting. What that costs analytics varies by site: in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies.
-            </p>
-            <p>
-              The practical consequence: cookie-based analytics measure only the consenting fraction of visitors, creating a self-selected sample that biases every channel and conversion-rate decision built on it. Cookieless architecture stores nothing on the device. Sealmetrics still reads standard browser characteristics to compute a daily-rotating session hash, which is pseudonymised personal data under the GDPR; whether that read is exempt from consent under Art. 5(3) is assessed per country (Germany is the strictest case) and depends on what you measure. Other tools (Meta pixel, Google Ads pixel) still need the banner if they remain in the stack.
-            </p>
-          </QuickAnswer>
         </div>
       </div>
     </article>

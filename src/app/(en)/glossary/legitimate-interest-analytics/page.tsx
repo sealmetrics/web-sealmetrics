@@ -76,6 +76,16 @@ export default function LegitimateInterestAnalyticsPage() {
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Authority guidance</h2>
             <p>The CNIL, German DSK, AEPD, Italian Garante and UK ICO have all published guidance accepting legitimate interest for analytics — provided the architecture meets the exemption criteria (no per-user identification, no cross-site tracking, aggregate reporting, EU-only processing). The convergence makes legitimate interest the cleaner-than-consent path for analytics that is built correctly.</p>
           </div>
+
+          <QuickAnswer>
+            <p>
+              Legitimate interest is the GDPR Art. 6(1)(f) lawful basis that lets a controller process personal data without consent when it has a documented legitimate purpose, the processing is necessary for that purpose, and the data subject&rsquo;s rights do not override the interest. For analytics, the EDPB has accepted this reasoning when the processing is aggregate, anonymous, and does not enable cross-site tracking or per-user profiling.
+            </p>
+            <p>
+              The common mistake is to assume legitimate interest replaces the cookie banner. It does not. ePrivacy Article 5(3) requires consent for storage on or access to a terminal device regardless of GDPR&rsquo;s lawful basis. Legitimate interest only unlocks GDPR; the banner is still required for any analytics that uses cookies. The two rules combined produce a clean lawful path only when the architecture itself avoids cookies and identifiers — which is the basis on which the CNIL, DSK, AEPD, Garante and ICO have all written their analytics exemption guidance.
+            </p>
+          </QuickAnswer>
+
           <CommercialModule hook="Sealmetrics stores nothing on the device and keeps no persistent identifier, and its reports are always aggregated. See how that works on your own site." />
 
           <RelatedGlossaryTerms slug="legitimate-interest-analytics" />
@@ -83,17 +93,6 @@ export default function LegitimateInterestAnalyticsPage() {
             <p className="text-small text-text-tertiary">
               Learn more: <Link href="/blog/gdpr-analytics-without-consent" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">GDPR Analytics and Consent</Link>
             </p>
-          </div>
-
-          <div className="mt-12">
-            <QuickAnswer>
-              <p>
-                Legitimate interest is the GDPR Art. 6(1)(f) lawful basis that lets a controller process personal data without consent when it has a documented legitimate purpose, the processing is necessary for that purpose, and the data subject&rsquo;s rights do not override the interest. For analytics, the EDPB has accepted this reasoning when the processing is aggregate, anonymous, and does not enable cross-site tracking or per-user profiling.
-              </p>
-              <p>
-                The common mistake is to assume legitimate interest replaces the cookie banner. It does not. ePrivacy Article 5(3) requires consent for storage on or access to a terminal device regardless of GDPR&rsquo;s lawful basis. Legitimate interest only unlocks GDPR; the banner is still required for any analytics that uses cookies. The two rules combined produce a clean lawful path only when the architecture itself avoids cookies and identifiers — which is the basis on which the CNIL, DSK, AEPD, Garante and ICO have all written their analytics exemption guidance.
-              </p>
-            </QuickAnswer>
           </div>
         </div>
       </article>

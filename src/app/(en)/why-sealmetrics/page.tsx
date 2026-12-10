@@ -957,27 +957,6 @@ export default function WhySealmetricsPage() {
       <ComparisonAnchor />
       <PrivateAI />
       <InstallInSeconds />
-      <FinalCtaSharedV3
-        titleEn={
-          <>
-            The obvious choice is the one{" "}
-            <em className="italic-accent">
-              you can verify.
-            </em>
-          </>
-        }
-        titleEs={
-          <>
-            La elección obvia es la que{" "}
-            <em className="italic-accent">
-              puedes verificar.
-            </em>
-          </>
-        }
-        ledeEn="Run Sealmetrics side-by-side with GA4 — one tag or module, 5 to 30 minutes, first 1M events free. If the gap on your own traffic isn't worth acting on, keep GA4."
-        ledeEs="Ejecuta Sealmetrics en paralelo con GA4 — un tag o módulo, de 5 a 30 minutos, el primer millón de eventos gratis. Si el gap en tu propio tráfico no justifica actuar, quédate con GA4."
-      />
-
       <section className="bg-paper-white border-t border-line-light py-12">
         <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <QuickAnswer>
@@ -1010,6 +989,27 @@ export default function WhySealmetricsPage() {
           </QuickAnswer>
         </div>
       </section>
+
+      <FinalCtaSharedV3
+        titleEn={
+          <>
+            The obvious choice is the one{" "}
+            <em className="italic-accent">
+              you can verify.
+            </em>
+          </>
+        }
+        titleEs={
+          <>
+            La elección obvia es la que{" "}
+            <em className="italic-accent">
+              puedes verificar.
+            </em>
+          </>
+        }
+        ledeEn="Run Sealmetrics side-by-side with GA4 — one tag or module, 5 to 30 minutes, first 1M events free. If the gap on your own traffic isn't worth acting on, keep GA4."
+        ledeEs="Ejecuta Sealmetrics en paralelo con GA4 — un tag o módulo, de 5 a 30 minutos, el primer millón de eventos gratis. Si el gap en tu propio tráfico no justifica actuar, quédate con GA4."
+      />
     </V5Page>
   );
 }

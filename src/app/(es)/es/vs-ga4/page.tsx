@@ -94,6 +94,23 @@ export default function VsGA4PageEs() {
       <DashboardPatternsV3 locale="es" />
       <VsGA4TableV3 locale="es" />
       <RunBothV3 locale="es" />
+      <section className="bg-paper-white border-t border-line-light py-12">
+        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
+          <QuickAnswer label="Respuesta rápida">
+            <p>
+              Sealmetrics vs Google Analytics 4 (GA4): GA4 es la plataforma de analítica gratuita de Google — alojada en EE. UU., basada en cookies, muestreada a escala y dependiente de un banner de consentimiento en toda la UE. Sealmetrics es una plataforma cookieless alojada en la UE que mide el tráfico entrante sin cookies y atribuye cada conversión last-click sobre eventos observados, desde 499€/mes con facturación anual.
+            </p>
+            <p>
+              Para el eCommerce europeo el gap es estructural: GA4 no ve a quien rechaza el consentimiento — en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies — y reconstruye parte de ese hueco con modelado estadístico, mientras la ITP de Safari y los ad blockers erosionan más. Sealmetrics mide con un píxel first-party ligero — sin cookies, sin muestreo, con los datos de visitantes alojados y procesados en la UE — y puedes contrastar el revenue de sus informes con Shopify. La mayoría corre ambos en paralelo 30 días, concilia con su CRM y mueve las decisiones de revenue a Sealmetrics manteniendo GA4 como conducto de Google Ads.
+            </p>
+          </QuickAnswer>
+          <p className="mt-6 text-small leading-[1.65] text-ink">
+            ¿Comparas más de dos herramientas? Mira las{" "}
+            <Link href="/es/alternatives/google-analytics" className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors">alternativas a Google Analytics</Link>:
+            nueve opciones comparadas para empresas europeas, con los datos de cada fabricante fechados.
+          </p>
+        </div>
+      </section>
       <FaqAccordionV3
         locale="es"
         items={faqs}
@@ -150,23 +167,6 @@ export default function VsGA4PageEs() {
         competitor="Google Analytics 4"
         dateModified={VS_GA4_DATE_MODIFIED}
       />
-      <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
-          <QuickAnswer label="Respuesta rápida">
-            <p>
-              Sealmetrics vs Google Analytics 4 (GA4): GA4 es la plataforma de analítica gratuita de Google — alojada en EE. UU., basada en cookies, muestreada a escala y dependiente de un banner de consentimiento en toda la UE. Sealmetrics es una plataforma cookieless alojada en la UE que mide el tráfico entrante sin cookies y atribuye cada conversión last-click sobre eventos observados, desde 499€/mes con facturación anual.
-            </p>
-            <p>
-              Para el eCommerce europeo el gap es estructural: GA4 no ve a quien rechaza el consentimiento — en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies — y reconstruye parte de ese hueco con modelado estadístico, mientras la ITP de Safari y los ad blockers erosionan más. Sealmetrics mide con un píxel first-party ligero — sin cookies, sin muestreo, con los datos de visitantes alojados y procesados en la UE — y puedes contrastar el revenue de sus informes con Shopify. La mayoría corre ambos en paralelo 30 días, concilia con su CRM y mueve las decisiones de revenue a Sealmetrics manteniendo GA4 como conducto de Google Ads.
-            </p>
-          </QuickAnswer>
-          <p className="mt-6 text-small leading-[1.65] text-ink">
-            ¿Comparas más de dos herramientas? Mira las{" "}
-            <Link href="/es/alternatives/google-analytics" className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors">alternativas a Google Analytics</Link>:
-            nueve opciones comparadas para empresas europeas, con los datos de cada fabricante fechados.
-          </p>
-        </div>
-      </section>
     </V5Page>
   );
 }

@@ -78,29 +78,6 @@ export default function Page() {
             </p>
           </header>
 
-          <QuickAnswer>
-            Teams replacing Adobe Analytics in Europe evaluate five realistic
-            options: Google Analytics 360, Piwik PRO, Matomo, Google Analytics 4
-            and Sealmetrics. They separate on two axes. The first is cost, and
-            most of it is quote-only: Adobe runs from around $50,000 to $200,000+
-            a year plus implementation consulting, GA360 from about $50,000 and
-            commonly $100–175K for mid-market volumes, Piwik PRO sells Business
-            from €36 a month and Enterprise from €366 a month billed annually,
-            Matomo and GA4 are
-            cheap or free.
-            The second matters more and is easier to miss — how each one
-            collects. GA360 and GA4 depend on cookies and consent, as Adobe
-            does, so they do not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies.
-            Piwik PRO and Matomo set cookies by default but document cookieless
-            or consent-exempt configurations, and those have a price: with Piwik PRO&rsquo;s identifiers
-            off, traffic-source and channel-attribution reports are unavailable,
-            and Matomo&rsquo;s consent-exempt configuration strips campaign
-            parameters. Sealmetrics is cookieless by design and keeps campaign
-            and revenue reporting. This page is published by Sealmetrics, so
-            treat the last entry accordingly; the comparison points are
-            checkable either way.
-          </QuickAnswer>
-
           <div className="space-y-6 text-body leading-[1.8] text-ink mt-12">
             <h2 className="text-h3 font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
               Why teams leave Adobe Analytics
@@ -343,6 +320,29 @@ export default function Page() {
               estimates the gap on your own traffic.
             </p>
           </div>
+
+          <QuickAnswer>
+            Teams replacing Adobe Analytics in Europe evaluate five realistic
+            options: Google Analytics 360, Piwik PRO, Matomo, Google Analytics 4
+            and Sealmetrics. They separate on two axes. The first is cost, and
+            most of it is quote-only: Adobe runs from around $50,000 to $200,000+
+            a year plus implementation consulting, GA360 from about $50,000 and
+            commonly $100–175K for mid-market volumes, Piwik PRO sells Business
+            from €36 a month and Enterprise from €366 a month billed annually,
+            Matomo and GA4 are
+            cheap or free.
+            The second matters more and is easier to miss — how each one
+            collects. GA360 and GA4 depend on cookies and consent, as Adobe
+            does, so they do not see visitors who reject consent — in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies.
+            Piwik PRO and Matomo set cookies by default but document cookieless
+            or consent-exempt configurations, and those have a price: with Piwik PRO&rsquo;s identifiers
+            off, traffic-source and channel-attribution reports are unavailable,
+            and Matomo&rsquo;s consent-exempt configuration strips campaign
+            parameters. Sealmetrics is cookieless by design and keeps campaign
+            and revenue reporting. This page is published by Sealmetrics, so
+            treat the last entry accordingly; the comparison points are
+            checkable either way.
+          </QuickAnswer>
         </div>
       </article>
 

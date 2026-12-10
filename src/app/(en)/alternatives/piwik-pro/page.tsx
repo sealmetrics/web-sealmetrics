@@ -218,17 +218,6 @@ export default function Page() {
             </p>
           </header>
 
-          <QuickAnswer>
-            <p>
-              The right Piwik PRO alternative depends on why you are leaving. To stay on a
-              suite you can self-host, Matomo. For another enterprise suite, Adobe
-              Analytics or Piano Analytics. To attribute revenue by channel with a tool
-              that sets no cookies, Sealmetrics. For simple traffic numbers,
-              Plausible or Simple Analytics. Piwik PRO remains the stronger choice for
-              visitor-level analysis and data activation.
-            </p>
-          </QuickAnswer>
-
           <div className="space-y-6 text-body leading-[1.8] text-ink">
             <p>
               Sealmetrics publishes this page and is one of the alternatives, so read our
@@ -487,6 +476,17 @@ export default function Page() {
               <Link href="/blog/ga4-vs-piwik-pro-vs-sealmetrics" className={link}>GA4 vs Piwik PRO vs Sealmetrics</Link>.
             </p>
           </div>
+
+          <QuickAnswer>
+            <p>
+              The right Piwik PRO alternative depends on why you are leaving. To stay on a
+              suite you can self-host, Matomo. For another enterprise suite, Adobe
+              Analytics or Piano Analytics. To attribute revenue by channel with a tool
+              that sets no cookies, Sealmetrics. For simple traffic numbers,
+              Plausible or Simple Analytics. Piwik PRO remains the stronger choice for
+              visitor-level analysis and data activation.
+            </p>
+          </QuickAnswer>
 
           <FaqSection items={FAQ} heading="Questions about Piwik PRO alternatives" />
         </div>

@@ -73,6 +73,16 @@ export default function AttributionWindowPage() {
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Last-click on observed events</h2>
             <p>Sealmetrics applies <Link href="/glossary/last-click-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">last-click</Link> scoped to the session: each conversion is attributed to the source of the session in which it happened, not to a touchpoint days earlier. There is no window to collapse and no cookie to expire. This produces a different number than a 30-day window — typically simpler and closer to the channel that actually drove the action.</p>
           </div>
+
+          <QuickAnswer>
+            <p>
+              An attribution window is the configurable period — typically 1 to 90 days — during which a conversion gets credited to a prior marketing touchpoint. Google Ads default is 30 days click / 1 day view; Meta is 7 days click / 1 day view; GA4 varies 30 to 90 days by model. Windows are configuration choices, not facts: the &ldquo;right&rdquo; length depends on the buyer&rsquo;s actual decision cycle and on whether the tracking technology can survive that long.
+            </p>
+            <p>
+              On Safari (20%+ of EU mobile traffic), Intelligent Tracking Prevention caps first-party analytics cookies at 7 days, so any longer window collapses in practice — the cookie disappears and the original channel attribution defaults to &ldquo;direct&rdquo;. Cookieless first-party server-side measurement removes the dependency entirely: each conversion is attributed last-click to the channel observed on the page load where it happened, with no cookie to expire and no window to misrepresent.
+            </p>
+          </QuickAnswer>
+
           <CommercialModule hook="An attribution window only works on data you actually captured. See cookieless last-click attribution running on your traffic." />
 
           <RelatedGlossaryTerms slug="attribution-window" />
@@ -80,17 +90,6 @@ export default function AttributionWindowPage() {
             <p className="text-small text-text-tertiary">
               Learn more: <Link href="/complete-data" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Measured Data Pillar</Link> &middot; <Link href="/vs-ga4" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Sealmetrics vs GA4</Link>
             </p>
-          </div>
-
-          <div className="mt-12">
-            <QuickAnswer>
-              <p>
-                An attribution window is the configurable period — typically 1 to 90 days — during which a conversion gets credited to a prior marketing touchpoint. Google Ads default is 30 days click / 1 day view; Meta is 7 days click / 1 day view; GA4 varies 30 to 90 days by model. Windows are configuration choices, not facts: the &ldquo;right&rdquo; length depends on the buyer&rsquo;s actual decision cycle and on whether the tracking technology can survive that long.
-              </p>
-              <p>
-                On Safari (20%+ of EU mobile traffic), Intelligent Tracking Prevention caps first-party analytics cookies at 7 days, so any longer window collapses in practice — the cookie disappears and the original channel attribution defaults to &ldquo;direct&rdquo;. Cookieless first-party server-side measurement removes the dependency entirely: each conversion is attributed last-click to the channel observed on the page load where it happened, with no cookie to expire and no window to misrepresent.
-              </p>
-            </QuickAnswer>
           </div>
         </div>
       </article>

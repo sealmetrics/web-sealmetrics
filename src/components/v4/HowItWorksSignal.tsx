@@ -206,8 +206,6 @@ export function HowItWorksSignal({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <SignalAnswer label={pillarAnswerLabel[locale]}>{howItWorksAnswer[locale]}</SignalAnswer>
-
       <section className="sig-how-loss">
         <div className="sig-how-section-head"><div><p className="sig-how-tag">{t.problemTag}</p><h2>{t.problemTitle}</h2></div><p>{t.problemBody}</p></div>
         <div className="sig-how-loss-board">
@@ -234,6 +232,8 @@ export function HowItWorksSignal({ locale }: { locale: Locale }) {
       </section>
 
       <section className="sig-how-proof"><div><p className="sig-how-tag sig-how-tag-light">{t.proofTag}</p><h2>{t.proofTitle}</h2></div><div><p>{t.proofBody}</p><div data-md="skip" className="sig-how-actions"><Link className="sig-how-button sig-how-button-acid" href={`${prefix}/demo/`}>{t.proofPrimary} <Arrow /></Link><Link className="sig-how-dark-link" href={`${prefix}/security/`}>{t.proofSecondary} →</Link></div></div></section>
+
+      <SignalAnswer label={pillarAnswerLabel[locale]}>{howItWorksAnswer[locale]}</SignalAnswer>
 
       <section className="sig-how-faq">
         <div className="sig-how-section-head"><div><p className="sig-how-tag">{t.faqTag}</p><h2>{t.faqTitle}</h2></div><p>{t.faqBody}</p></div>
