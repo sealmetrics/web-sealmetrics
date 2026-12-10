@@ -34,15 +34,16 @@ const copy = {
   en: {
     home: "Home",
     breadcrumb: "Product",
-    eyebrow: "Platform overview · one measurement pipeline",
-    heroLine1: "Your analytics stack",
-    heroLine2: "is only as good as",
-    heroOutline: "the inputs it sees.",
+    eyebrow: "Product · verified analytics for AI agents",
+    heroLine1: "Your agents act on",
+    heroLine2: "what they read.",
+    heroOutline: "Make it measured, not modeled.",
     heroBody:
-      "Sealmetrics connects aggregate traffic, recorded revenue, decision-ready reports and AI supervision in one EU-hosted platform. No stitched-together evidence. No modeled fill-ins presented as observation.",
+      "Sealmetrics measures visitors whether or not they accept cookies, updates in minutes and lets you check every figure against your own orders. Reports for your team, the MCP server and the API for your agents, one EU-hosted platform. No sampling, no modeling.",
+    heroConsent: "When consent applies",
     heroLink: "Inspect the four layers",
     howLink: "See how measurement works",
-    heroProof: "Cookieless capture · declared last-click attribution · EU-hosted",
+    heroProof: "Cookies or not, measured · checked against your sales · updated in minutes · EU-hosted",
     boardTop: "Platform signal map",
     boardLive: "Defined inputs",
     boardLayers: [
@@ -66,14 +67,14 @@ const copy = {
       ["The compliance question", "The DPO asks what the tag collects, where it goes and for how long. A banner is not an answer anyone can check.", "Evidence for your DPO", "/gdpr-analytics/"],
     ],
     definitionTag: "What Sealmetrics is",
-    definitionLead: "One platform for measured, unmodelled analytics.",
+    definitionLead: "Verified analytics, for your team and your agents.",
     definitionBefore: "Sealmetrics is a ",
     cookieless: "cookieless web analytics platform",
     definitionMiddle: " for eCommerce that measures traffic in aggregate and attributes revenue using ",
     lastClick: "last-click on aggregate data",
     definitionAfter: ". Designed with GDPR in mind (self-assessed, not certified), with visitor data hosted and processed in the EU.",
     definitionCaveat:
-      "The useful claim is not “more data” in isolation. It is a reported total you can compare with backend revenue, under an attribution model your team can name.",
+      "Verified means every figure can be checked against what your store records: over 48 days, Sealmetrics recorded 96.53% of Incapto's real Shopify revenue. Your agent can run that check for you.",
     definitionAction: "Book a measurement walkthrough",
     definitionPricing: "Review pricing",
     definitionEraBefore: "The architectural shift behind that claim — unmodeled data, no cookies, output an AI agent can read — is set out in ",
@@ -96,9 +97,9 @@ const copy = {
     attributionTitle: "Revenue attribution that names its assumptions.",
     attributionBody:
       "Channel, campaign, ad set and creative totals use last-click on observed aggregate events. No per-user profile is needed to rank recorded outcomes.",
-    lensTitle: "Your AI assistant answers against defined metrics.",
+    lensTitle: "Your agents read the same numbers your team does.",
     lensBody:
-      "Connect Claude, ChatGPT or another MCP client to the read-only MCP server and ask why revenue moved or which products leak value. Inspect the metric and source before the answer changes spend.",
+      "Connect Claude, ChatGPT or another MCP client to the read-only MCP server and ask why revenue moved or which products leak value. Every tool carries its definition, so the answer can be checked before it moves spend.",
     apiTitle: "Your data leaves through documented doors.",
     apiBody:
       "Use the REST API, the native BigQuery export or the read-only MCP server. Each one reads the same metric definitions as the reports.",
@@ -107,9 +108,9 @@ const copy = {
     reportsBody:
       "Sources, pages, funnels and revenue do not live in separate products. The API, the BigQuery export and the MCP server read these same reports, not an invented tenth source of truth.",
     proofTag: "Published customer evidence",
-    proofTitle: <>The product has to survive<br /><em>a real comparison.</em></>,
+    proofTitle: <>Checked against real bookings<br /><em>and real orders.</em></>,
     proofBody:
-      "Palladium Hotel Group and Dreamplace Hotels compared Sealmetrics with their previous measurement and published the resulting figures.",
+      "Palladium Hotel Group and Dreamplace Hotels compared Sealmetrics with their previous measurement and published the figures. Incapto checked it against its Shopify orders: 96.53% of real revenue recorded.",
     palladiumStats: [
       ["40%", "of inbound traffic previously had no attribution"],
       ["35%", "of GA4 bookings had no channel assigned"],
@@ -127,8 +128,8 @@ const copy = {
     integrationsBody:
       "Start with a native commerce connector where available, or implement the documented event contract. Keep GA4 during the comparison period and change the stack only after the backend confirms the result.",
     integrationsLink: "See all integrations",
-    finalTag: "A fair product test",
-    finalTitle: <>Do not trust the product page.<br /><em>Trust the reconciliation.</em></>,
+    finalTag: "Check it yourself",
+    finalTitle: <>Run it next to your current stack.<br /><em>Let your orders decide.</em></>,
     finalBody:
       "Run Sealmetrics beside the current stack, define the same events and compare both reported totals with the revenue your store recorded.",
     finalPrimary: "Book a measurement walkthrough",
@@ -139,15 +140,16 @@ const copy = {
   es: {
     home: "Inicio",
     breadcrumb: "Producto",
-    eyebrow: "Vista de plataforma · un solo pipeline de medición",
-    heroLine1: "Tu stack analítico",
-    heroLine2: "solo es tan bueno como",
-    heroOutline: "los datos que alcanza a ver.",
+    eyebrow: "Producto · analítica verificada para agentes de IA",
+    heroLine1: "Tus agentes actúan",
+    heroLine2: "con lo que leen.",
+    heroOutline: "Que sea medido, no modelado.",
     heroBody:
-      "Sealmetrics conecta tráfico agregado, ingresos registrados, reporting para decidir y supervisión de IA en una plataforma alojada en la UE. Sin evidencias pegadas a posteriori. Sin presentar estimaciones como observación.",
+      "Sealmetrics mide a tus visitantes acepten o no las cookies, se actualiza en minutos y te deja cotejar cada cifra con tus propios pedidos. Informes para tu equipo, el servidor MCP y la API para tus agentes, en una plataforma alojada en la UE. Sin muestreo ni modelado.",
+    heroConsent: "Cuándo se aplica el consentimiento",
     heroLink: "Revisa las cuatro capas",
     howLink: "Mira cómo funciona la medición",
-    heroProof: "Captura sin cookies · atribución last-click declarada · alojado en la UE",
+    heroProof: "Con o sin cookies, medido · cotejado con tus ventas · actualizado en minutos · alojado en la UE",
     boardTop: "Mapa de señales de la plataforma",
     boardLive: "Inputs definidos",
     boardLayers: [
@@ -168,14 +170,14 @@ const copy = {
       ["La pregunta de cumplimiento", "El DPO pregunta qué recoge la etiqueta, adónde va y cuánto se guarda. Un banner no es una respuesta que se pueda comprobar.", "La evidencia para tu DPO", "/es/gdpr-analytics/"],
     ],
     definitionTag: "Qué es Sealmetrics",
-    definitionLead: "Una plataforma para analítica medida, no modelada.",
+    definitionLead: "Analítica verificada, para tu equipo y para tus agentes.",
     definitionBefore: "Sealmetrics es una ",
     cookieless: "plataforma de analítica web sin cookies",
     definitionMiddle: " para eCommerce que mide el tráfico de forma agregada y atribuye ingresos mediante ",
     lastClick: "last-click sobre datos agregados",
     definitionAfter: ". Diseñada para cumplir el RGPD (autoevaluado, no certificado), con los datos de visitantes alojados y procesados en la UE.",
     definitionCaveat:
-      "La afirmación útil no es “más datos” de forma aislada. Es un total que puedes comparar con los ingresos del backend, bajo un modelo de atribución que tu equipo sabe nombrar.",
+      "Verificada significa que cada cifra se puede cotejar con lo que registra tu tienda: en 48 días, Sealmetrics registró el 96,53 % de la facturación real de Shopify de Incapto. Tu agente puede hacer esa comprobación por ti.",
     definitionAction: "Reserva una revisión de medición",
     definitionPricing: "Consulta precios",
     definitionEraBefore: "El cambio de arquitectura detrás de esa afirmación — dato sin modelar, sin cookies, con una salida que un agente de IA puede leer — está explicado en ",
@@ -198,9 +200,9 @@ const copy = {
     attributionTitle: "Atribución de ingresos que declara sus supuestos.",
     attributionBody:
       "Los totales por canal, campaña, ad set y creatividad usan last-click sobre eventos agregados observados. No hace falta un perfil individual para ordenar resultados registrados.",
-    lensTitle: "Tu asistente de IA responde contra métricas definidas.",
+    lensTitle: "Tus agentes leen las mismas cifras que tu equipo.",
     lensBody:
-      "Conecta Claude, ChatGPT u otro cliente MCP al servidor MCP de solo lectura y pregunta por qué se movieron los ingresos o qué productos pierden valor. Revisa la métrica y la fuente antes de que la respuesta mueva inversión.",
+      "Conecta Claude, ChatGPT u otro cliente MCP al servidor MCP de solo lectura y pregunta por qué se movieron los ingresos o qué productos pierden valor. Cada herramienta lleva su definición, así que la respuesta se puede comprobar antes de mover inversión.",
     apiTitle: "Tus datos salen por puertas documentadas.",
     apiBody:
       "Usa la API REST, el export nativo a BigQuery o el servidor MCP de solo lectura. Todos leen las mismas definiciones de métrica que los informes.",
@@ -209,9 +211,9 @@ const copy = {
     reportsBody:
       "Fuentes, páginas, embudos e ingresos no viven en productos separados. La API, el export a BigQuery y el servidor MCP leen esos mismos informes, no una décima fuente de verdad inventada.",
     proofTag: "Evidencia publicada por clientes",
-    proofTitle: <>El producto debe superar<br /><em>una comparación real.</em></>,
+    proofTitle: <>Cotejado con reservas reales<br /><em>y pedidos reales.</em></>,
     proofBody:
-      "Palladium Hotel Group y Dreamplace Hotels compararon Sealmetrics con su medición anterior y publicaron las cifras resultantes.",
+      "Palladium Hotel Group y Dreamplace Hotels compararon Sealmetrics con su medición anterior y publicaron las cifras. Incapto lo cotejó con sus pedidos de Shopify: el 96,53 % de la facturación real, registrada.",
     palladiumStats: [
       ["40%", "del tráfico entrante no tenía atribución"],
       ["35%", "de las reservas en GA4 no tenían canal asignado"],
@@ -229,8 +231,8 @@ const copy = {
     integrationsBody:
       "Empieza con un conector de comercio nativo cuando exista o implementa el contrato de eventos documentado. Mantén GA4 durante la comparación y cambia el stack sólo cuando el backend confirme el resultado.",
     integrationsLink: "Ver todas las integraciones",
-    finalTag: "Una prueba justa del producto",
-    finalTitle: <>No confíes en la página de producto.<br /><em>Confía en la conciliación.</em></>,
+    finalTag: "Compruébalo tú",
+    finalTitle: <>Ponlo junto a tu stack actual.<br /><em>Que decidan tus pedidos.</em></>,
     finalBody:
       "Ejecuta Sealmetrics junto al stack actual, define los mismos eventos y compara ambos totales con los ingresos que registró tu tienda.",
     finalPrimary: "Reserva una revisión de medición",
@@ -261,7 +263,7 @@ export function ProductSignal({ locale }: { locale: Locale }) {
           </nav>
           <p className="sig-product-eyebrow"><span>{t.eyebrow}</span></p>
           <h1>{t.heroLine1}<br />{t.heroLine2}<br /><em>{t.heroOutline}</em></h1>
-          <p className="sig-product-hero-body">{t.heroBody}</p>
+          <p className="sig-product-hero-body">{t.heroBody} <Link href={`${prefix}/gdpr-analytics/`}>{t.heroConsent}</Link>.</p>
           <div data-md="skip" className="sig-product-hero-actions">
             <a className="sig-product-button sig-product-button-acid" href="#architecture">{t.heroLink} <Arrow /></a>
             <Link className="sig-product-text-link" href={`${prefix}/how-it-works/`}>{t.howLink} <span aria-hidden="true">→</span></Link>

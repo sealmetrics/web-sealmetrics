@@ -11,7 +11,7 @@ import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
 import { HowToSteps } from "@/components/ui/HowToSteps";
 import { mcpSetupSteps } from "@/lib/content/mcp-setup";
-import { CAVEAT, DISAMBIGUATION, MODIFIED, OWNER } from "@/lib/content/verified-analytics";
+import { CAVEAT, MODIFIED, OWNER } from "@/lib/content/verified-analytics";
 import { V5Page } from "@/components/v5";
 
 /**
@@ -29,7 +29,7 @@ import { V5Page } from "@/components/v5";
 
 const TITLE = "AI Analytics: Connect Your Agent in Minutes | Sealmetrics";
 const DESCRIPTION =
-  "Connect Claude, ChatGPT or your own agent to measured analytics data: hosted MCP server, API key or local server. Read-only by default, with the limits stated.";
+  "Connect Claude, ChatGPT or your own agent to verified analytics: hosted MCP server, API key or local server. Measured, not modeled, read-only by default.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -89,7 +89,7 @@ const faqs = [
   },
   {
     q: "Does Sealmetrics measure AI agents?",
-    a: "No. We don't measure agents. We give your agents measured data. Verified analytics for AI agents is about the data an agent reads, not about detecting or classifying agents or crawlers.",
+    a: "Sealmetrics is built for the agents that work for you. It gives them the data: visits measured, not modeled, and revenue they can check against your orders. Traditional bots are filtered out before they reach your reports.",
   },
 ];
 
@@ -197,8 +197,13 @@ export default function AiAnalyticsPage() {
               <em className="not-italic font-medium text-acid-ink">Measured data, three ways in.</em>
             </h1>
             <p className="mt-8 text-lede leading-[1.6] text-ink-soft max-w-[68ch]">
-              {DISAMBIGUATION.en} This page is about how to connect. What &ldquo;verified&rdquo; means, and the six
-              pillars behind it, are in{" "}
+              One URL connects Claude, ChatGPT or your own agent, and it starts answering your revenue questions in
+              plain language. It reads data measured, not modeled: visitors counted whether or not they accept cookies,
+              reports updated in minutes and figures it can check against your own orders.{" "}
+              <Link href="/gdpr-analytics/" className={linkClass}>
+                When consent applies
+              </Link>
+              . What &ldquo;verified&rdquo; means, and the six pillars behind it, are in{" "}
               <Link href="/verified-analytics" className={linkClass}>
                 verified analytics
               </Link>{" "}
@@ -432,7 +437,7 @@ export default function AiAnalyticsPage() {
             The <em>questions</em> teams ask about connecting an agent.
           </>
         }
-        ledeEn="Honest answers about AI analytics, MCP and what each connection can read and write."
+        ledeEn="Direct answers about AI analytics, MCP and what each connection can read and write."
       />
 
       <FinalCtaSharedV3

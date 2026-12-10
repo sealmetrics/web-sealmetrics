@@ -11,7 +11,7 @@ import { FinalCtaSharedV3 } from "@/components/sections/v3/FinalCtaSharedV3";
 import { ogImage } from "@/lib/seo/og";
 import { HowToSteps } from "@/components/ui/HowToSteps";
 import { mcpSetupStepsEs } from "@/lib/content/mcp-setup";
-import { CAVEAT, DISAMBIGUATION, MODIFIED, OWNER } from "@/lib/content/verified-analytics";
+import { CAVEAT, MODIFIED, OWNER } from "@/lib/content/verified-analytics";
 import { V5Page } from "@/components/v5";
 
 /**
@@ -79,7 +79,7 @@ const faqs = [
   },
   {
     q: "¿Sealmetrics mide agentes de IA?",
-    a: "No. No medimos a los agentes. Damos a tus agentes datos medidos. La analítica verificada para agentes de IA trata del dato que lee un agente, no de detectar ni clasificar agentes o rastreadores.",
+    a: "Sealmetrics está hecha para los agentes que trabajan para ti. Les da el dato: visitas medidas, no modeladas, e ingresos que pueden cotejar con tus pedidos. Los bots tradicionales se filtran antes de llegar a tus informes.",
   },
 ];
 
@@ -187,8 +187,13 @@ export default function AiAnalyticsEsPage() {
               <em className="not-italic font-medium text-acid-ink">Datos medidos, tres formas de entrar.</em>
             </h1>
             <p className="mt-8 text-lede leading-[1.6] text-ink-soft max-w-[68ch]">
-              {DISAMBIGUATION.es} Esta página trata de cómo conectar. Qué significa &laquo;verificada&raquo;, y los seis
-              pilares que hay detrás, están en{" "}
+              Con una URL conectas Claude, ChatGPT o tu propio agente, y empieza a responder tus preguntas de ingresos
+              en lenguaje natural. Lee datos medidos, no modelados: visitantes contados acepten o no las cookies,
+              informes que se actualizan en minutos y cifras que puede cotejar con tus propios pedidos.{" "}
+              <Link href="/es/gdpr-analytics/" className={linkClass}>
+                Cuándo se aplica el consentimiento
+              </Link>
+              . Qué significa &laquo;verificada&raquo;, y los seis pilares que hay detrás, están en{" "}
               <Link href="/es/analitica-verificada" className={linkClass}>
                 analítica verificada
               </Link>{" "}

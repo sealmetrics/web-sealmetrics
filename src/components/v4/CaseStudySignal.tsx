@@ -163,7 +163,7 @@ export function CaseStudyIndexSignal({ locale }: { locale: CaseStudyLocale }) {
   const cases = caseStudyOrder.map(slug => ({ slug, data:getCaseStudy(slug, locale) }));
   const label = locale === "es" ? "Casos de éxito" : "Case studies";
   const title = locale === "es" ? <>Equipos reales.<br/>Números <em>que se pueden defender.</em></> : <>Real teams.<br/>Numbers <em>worth defending.</em></>;
-  const intro = locale === "es" ? "Dos grupos hoteleros y un eCommerce han publicado las brechas que encontraron, el método que aplicaron y las decisiones que cambiaron. Clientes con nombre, cifras contrastables y contexto operativo." : "Two hotel groups and one eCommerce brand have published the gaps they found, the method they applied and the decisions that changed. Named clients, inspectable figures and operating context.";
+  const intro = locale === "es" ? "Dos grupos hoteleros y un eCommerce han publicado lo que encontraron al medir con Sealmetrics: las brechas, el cotejo con sus ventas reales y las decisiones que cambiaron. Clientes con nombre y cifras que puedes comprobar." : "Two hotel groups and one eCommerce brand have published what they found when they measured with Sealmetrics: the gaps, the check against their real sales and the decisions that changed. Named clients, and figures you can check.";
   return <V5Page>
     <JsonLd data={breadcrumbSchema([{ name:label, url:`${prefix}/case-studies` }], locale)} />
     <JsonLd data={collectionPageSchema({ name:label, description:intro, url:`${prefix}/case-studies` })} />

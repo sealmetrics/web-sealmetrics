@@ -60,7 +60,7 @@
     "date": "2026-12-10"
   },
   "/ai-analytics/": {
-    "hash": "c04c5d6d00d8a0ef",
+    "hash": "ce3fd27f5ae6e69b",
     "date": "2026-12-10"
   },
   "/data-loss-calculator/": {
@@ -96,8 +96,8 @@
     "date": "2026-12-10"
   },
   "/product/": {
-    "hash": "f546e6057a9681f5",
-    "date": "2026-12-08"
+    "hash": "6e3f7e1af65c732d",
+    "date": "2026-12-10"
   },
   "/how-it-works/": {
     "hash": "038182c90a020fc9",
@@ -112,8 +112,8 @@
     "date": "2026-12-05"
   },
   "/case-studies/": {
-    "hash": "c176b5b908fae621",
-    "date": "2026-09-02"
+    "hash": "6df254013581a641",
+    "date": "2026-12-10"
   },
   "/careers/": {
     "hash": "70eb985287c8d2e6",
@@ -172,7 +172,7 @@
     "date": "2026-04-25"
   },
   "/pricing/": {
-    "hash": "1c3cebc58f631db8",
+    "hash": "77d0c56a175f182d",
     "date": "2026-12-10"
   },
   "/open/": {
@@ -252,7 +252,7 @@
     "date": "2026-12-10"
   },
   "/es/ai-analytics/": {
-    "hash": "8ccc0a095a8a0efd",
+    "hash": "f7861da29b38b232",
     "date": "2026-12-10"
   },
   "/es/data-loss-calculator/": {
@@ -280,8 +280,8 @@
     "date": "2026-12-10"
   },
   "/es/product/": {
-    "hash": "270ab95cdfe46803",
-    "date": "2026-12-08"
+    "hash": "8a0b5a90654802d4",
+    "date": "2026-12-10"
   },
   "/es/how-it-works/": {
     "hash": "3af93b9f71f4bada",
@@ -292,8 +292,8 @@
     "date": "2026-12-10"
   },
   "/es/case-studies/": {
-    "hash": "88ddedafd810a690",
-    "date": "2026-09-02"
+    "hash": "41afc4c55f0a896b",
+    "date": "2026-12-10"
   },
   "/es/careers/": {
     "hash": "58a5a0ff04a95a89",
@@ -336,7 +336,7 @@
     "date": "2026-12-10"
   },
   "/es/pricing/": {
-    "hash": "0556a7d8518191a1",
+    "hash": "84225bd100a27dc1",
     "date": "2026-12-10"
   },
   "/es/diagnostic-result/": {
@@ -1064,12 +1064,12 @@
     "date": "2026-12-10"
   },
   "/case-studies/incapto/": {
-    "hash": "99372987a01636ad",
-    "date": "2026-09-27"
+    "hash": "fa00b5696cb476ec",
+    "date": "2026-12-10"
   },
   "/es/case-studies/incapto/": {
-    "hash": "a39a2bc1f5972500",
-    "date": "2026-09-14"
+    "hash": "63b6e8afb3de146c",
+    "date": "2026-12-10"
   },
   "/blog/dpo-rejected-google-analytics-eu-alternatives/": {
     "hash": "e312e3d19eb01351",
@@ -2692,7 +2692,7 @@
     "date": "2026-12-10"
   },
   "/es/glossary/verified-analytics/": {
-    "hash": "410e23f7876d3633",
+    "hash": "2a415ced1d8923cf",
     "date": "2026-12-10"
   },
   "/glossary/mcp/": {
@@ -2700,7 +2700,7 @@
     "date": "2026-12-10"
   },
   "/glossary/verified-analytics/": {
-    "hash": "4435d93f6ed2ce48",
+    "hash": "780898c057a9778d",
     "date": "2026-12-10"
   },
   "/verified-analytics/": {
@@ -2716,19 +2716,19 @@
     "date": "2026-12-10"
   },
   "/ai-agents/clear-semantics/": {
-    "hash": "2d843338f79f48e4",
+    "hash": "d018760643f7f631",
     "date": "2026-12-10"
   },
   "/es/agentes-ia/datos-sin-ambiguedad/": {
-    "hash": "035adbdc5df93cfe",
+    "hash": "ab8b281788d67734",
     "date": "2026-12-10"
   },
   "/blog/real-time-data-black-friday/": {
-    "hash": "fc7bda6c57da238e",
+    "hash": "20eeb4c4b374300d",
     "date": "2026-12-10"
   },
   "/es/blog/real-time-data-black-friday/": {
-    "hash": "f88adc552740e3f4",
+    "hash": "95871a26f43ff2c8",
     "date": "2026-12-10"
   }
 }

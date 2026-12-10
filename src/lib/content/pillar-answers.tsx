@@ -26,13 +26,16 @@ export const pillarAnswerLabel: Record<Locale, string> = {
 export const productAnswer: Record<Locale, ReactNode> = {
   en: (
     <p>
-      Sealmetrics is a cookieless web analytics platform for eCommerce. It
-      measures visits in aggregate, with no cookies and nothing stored on the
-      device. No persistent identifier is stored: the device hash computed in
+      Sealmetrics is verified analytics for AI agents and the teams that run
+      them: web analytics for eCommerce, measured and not modeled, with no
+      cookies and nothing stored on the device, so a visitor who rejects the
+      cookie banner is still measured (<a href="/gdpr-analytics/">when consent
+      applies</a>). No persistent identifier is stored: the device hash computed in
       the browser is re-keyed on our servers with a daily key that is then
       destroyed, so visits cannot be linked across days. On Incapto&apos;s Shopify store,
-      measured over 48 days, GA4 did not record 29% of visits, and the size of
-      that gap depends on the store and the channel. Revenue is attributed on last
+      over 48 days, Sealmetrics recorded 96.53% of real revenue, and GA4 did
+      not record 29% of the visits Sealmetrics measured. Reports update in
+      minutes, with no sampling. Revenue is attributed on last
       click, under one declared model your team can name and defend.
       Four layers run on the same defined inputs: collection, attribution, nine
       reporting surfaces, and activation through the REST API, the MCP server
@@ -43,14 +46,17 @@ export const productAnswer: Record<Locale, ReactNode> = {
   ),
   es: (
     <p>
-      Sealmetrics es una plataforma de analítica web sin cookies para
-      eCommerce. Mide las visitas de forma agregada, sin cookies y sin guardar
-      nada en el dispositivo. No se guarda ningún identificador persistente: el
+      Sealmetrics es analítica verificada para agentes de IA y para los
+      equipos que los dirigen: analítica web para eCommerce, medida y no
+      modelada, sin cookies y sin guardar nada en el dispositivo, así que un
+      visitante que rechaza el banner de cookies se sigue midiendo (<a
+      href="/es/gdpr-analytics/">cuándo se aplica el consentimiento</a>). No se guarda ningún identificador persistente: el
       hash del dispositivo que calcula el navegador se vuelve a cifrar en
       nuestros servidores con una clave diaria que después se destruye, así que
       no se pueden enlazar visitas de días distintos. En la tienda
-      Shopify de Incapto, medida durante 48 días, GA4 no registró el 29% de las
-      visitas, y el tamaño de ese hueco depende de la tienda y del canal. Los
+      Shopify de Incapto, en 48 días, Sealmetrics registró el 96,53 % de la
+      facturación real, y GA4 no registró el 29 % de las visitas que midió
+      Sealmetrics. Los informes se actualizan en minutos, sin muestreo. Los
       ingresos se atribuyen a último clic, bajo un modelo declarado que tu
       equipo puede nombrar y defender. Cuatro capas trabajan sobre las mismas
       entradas definidas: recogida, atribución, nueve superficies de reporting y
@@ -65,10 +71,11 @@ export const productAnswer: Record<Locale, ReactNode> = {
 export const pricingAnswer: Record<Locale, ReactNode> = {
   en: (
     <p>
-      Sealmetrics pricing is a fixed allowance, not a metered event bill. A free
-      start and three paid plans share one measurement architecture: the price moves with sustained
-      human-event volume, governance and support, never with access to the
-      underlying evidence. The Agentic tier is €0 for up to 1M human events in
+      Every Sealmetrics plan gets the same verified data, measured and not
+      modeled, with no sampling, and the MCP server for your agents. Pricing is
+      a fixed allowance, not a metered event bill: the price moves with
+      sustained human-event volume, governance and support, never with the
+      quality of the data. The Agentic tier is €0 for up to 1M human events in
       total and takes no card — an MCP-capable assistant can provision it from a
       chat. Growth is €499/month billed annually, €599 monthly, for 5M events;
       Scale is €899/month annually, €1,079 monthly, for 15M; Enterprise is a
@@ -82,10 +89,11 @@ export const pricingAnswer: Record<Locale, ReactNode> = {
   ),
   es: (
     <p>
-      El precio de Sealmetrics es una asignación fija, no una factura por
-      evento. Un inicio gratis y tres planes de pago comparten una sola arquitectura de medición: el
-      precio se mueve con el volumen sostenido de eventos humanos, la gobernanza
-      y el soporte, nunca con el acceso a la evidencia. El inicio Agentic cuesta
+      Todos los planes de Sealmetrics tienen el mismo dato verificado, medido
+      y no modelado, sin muestreo, y el servidor MCP para tus agentes. El precio
+      es una asignación fija, no una factura por evento: se mueve con el
+      volumen sostenido de eventos humanos, la gobernanza y el soporte, nunca
+      con la calidad del dato. El inicio Agentic cuesta
       €0 hasta 1M de eventos humanos en total y no pide tarjeta — un asistente
       compatible con MCP puede darlo de alta desde el chat. Growth son €499/mes
       facturados anualmente, €599 mensual, para 5M de eventos; Scale son
