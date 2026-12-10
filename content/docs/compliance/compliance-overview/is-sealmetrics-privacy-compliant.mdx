@@ -12,7 +12,7 @@ This is a **self-assessment**, not a certification. No supervisory authority cer
 
 :::
 
-Sealmetrics is built to keep personal data to the minimum: we store nothing on the device and no data that identifies anyone. The session identifier is ephemeral: it rotates daily and, once rotated, not even we can reconstruct it. Reports are always aggregated. This is our own assessment against:
+Sealmetrics is built to keep personal data to the minimum: we store nothing on the device and no data that identifies anyone. The session identifier is ephemeral: it is re-keyed daily and the daily key is destroyed, so after that day the stored data cannot normally be matched to a person (in Shopify stores the session value is also attached to the cart to attribute the order). Reports are always aggregated. This is our own assessment against:
 
 - **[GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj)** (European Union)  
 - **[ePrivacy Directive](https://eur-lex.europa.eu/eli/dir/2002/58/oj)** (EU)  
@@ -107,7 +107,7 @@ Sealmetrics is **designed for GDPR, ePrivacy, CCPA and PECR** from the architect
 
 - 0 data that identifies anyone  
 - 0 cookies  
-- 0 persistent or cross-day identifiers (the session identifier is ephemeral and rotates daily)  
+- 0 persistent or cross-day identifiers (the session identifier is ephemeral and re-keyed daily, with no persistent identifier stored)  
 - Hits that are never joined to a person, or to each other across sessions or days  
 
 Those zeros describe **measurement**: what the tracking script does on your site. Signing in to the Sealmetrics dashboard uses a session cookie on `my.sealmetrics.com`, like any web application — it is not part of measurement and never reaches your visitors.

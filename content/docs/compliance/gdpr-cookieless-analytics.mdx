@@ -1,6 +1,6 @@
 ---
 title: "GDPR and Cookieless Analytics"
-description: "How cookieless analytics can meet GDPR requirements and reduce consent-driven data loss"
+description: "How cookieless analytics relate to GDPR requirements: legal bases, what to document and where Sealmetrics self-assesses"
 ---
 
 :::info[Important Notice]
@@ -106,7 +106,7 @@ When a cookie contains a unique identifier that can be linked to an individualâ€
 
 **Most cookieless tools still process some personal data** â€” a hashed IP address, or a session identifier derived from device characteristics. Both remain personal data while anyone holds the means to link them back. An Article 6 basis is required, and the one these tools rely on is legitimate interest.
 
-**This is Sealmetrics' position.** Nothing is stored on the device and no IP address is stored (not even hashed). The tracker computes a session identifier in the browser, which the server re-keys with a salt that rotates daily; the old salt is destroyed. During the day Sealmetrics holds key and salt, so the identifier is a **pseudonym** â€” personal data under GDPR (Recital 26). After the daily rotation it cannot be reconstructed, not even by Sealmetrics. The per-hit log is purged after 1 day and reports are aggregated. Sealmetrics processes these pseudonymised operational data under **legitimate interest, Article 6(1)(f)**.
+**This is Sealmetrics' position.** Nothing is stored on the device and no IP address is stored (not even hashed). The tracker computes a session identifier in the browser, which the server re-keys with a salt that is re-keyed daily; the old salt is destroyed. During the day Sealmetrics holds key and salt, so the identifier is a **pseudonym** â€” personal data under GDPR (Recital 26). After the daily rotation it cannot be reconstructed, not even by Sealmetrics. The per-hit log is purged after 1 day and reports are aggregated. Sealmetrics processes these pseudonymised operational data under **legitimate interest, Article 6(1)(f)**.
 
 **Legitimate interest (Article 6(1)(f)) is a stronger case** for such tools than for cookie-based tracking:
 
@@ -120,7 +120,7 @@ When a cookie contains a unique identifier that can be linked to an individualâ€
 - Transparency: Easy to explain and understand
 - No high risk to data subjects
 
-**Outcome**: Legitimate interest is likely valid for a minimal cookieless tool â€” a hashed IP, or a daily-rotating session pseudonym like Sealmetrics' â€” where it may not be for cookie-based tracking. The less data, the shorter its life and the less linkable it is, the stronger the balancing test.
+**Outcome**: Legitimate interest is likely valid for a minimal cookieless tool â€” a hashed IP, or a session pseudonym re-keyed daily like Sealmetrics' â€” where it may not be for cookie-based tracking. The less data, the shorter its life and the less linkable it is, the stronger the balancing test.
 
 ### Where GDPR Article 6 Fits
 
@@ -151,7 +151,7 @@ When a cookie contains a unique identifier that can be linked to an individualâ€
 
 **Question**: Does the controller have a legitimate interest?
 
-**For a minimal analytics tool that still processes personal data** (e.g., a hashed IP or a daily-rotating session pseudonym):
+**For a minimal analytics tool that still processes personal data** (e.g., a hashed IP or a session pseudonym re-keyed daily):
 - Understanding website performance
 - Improving user experience
 - Optimizing content
@@ -171,7 +171,7 @@ When a cookie contains a unique identifier that can be linked to an individualâ€
 **For a minimal analytics tool that still processes personal data**:
 - Cannot understand traffic without measurement
 - Cookieless approach is far less intrusive than cookie-based tracking
-- Check for less invasive alternatives: a tool that stores no IP and whose session identifier rotates daily and becomes unrecoverable is less intrusive than one that keeps a hashed IP
+- Check for less invasive alternatives: a tool that stores no IP and whose session identifier is re-keyed daily, with the daily key destroyed is less intrusive than one that keeps a hashed IP
 
 **[Article 5(1)(c)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679)**: Data minimizationâ€”collect only what is necessary
 
@@ -192,7 +192,7 @@ When a cookie contains a unique identifier that can be linked to an individualâ€
 **Nature of data**:
 - Basic traffic metrics (not sensitive)
 - No special categories (Article 9)
-- Minimal personal data (e.g., a hashed IP, or a session pseudonym that rotates daily)
+- Minimal personal data (e.g., a hashed IP, or a session pseudonym that is re-keyed daily)
 
 **Reasonable expectations**:
 - Users expect websites measure traffic
@@ -216,7 +216,7 @@ When a cookie contains a unique identifier that can be linked to an individualâ€
 
 | Factor | Cookieless Analytics (no IP, no persistent identifier) | Cookie-Based Tracking |
 |--------|----------------------|----------------------|
-| **Personal data processed** | Minimal and pseudonymised (a session identifier that rotates daily)  | Yes (persistent unique identifiers) No |
+| **Personal data processed** | Minimal and pseudonymised (a session identifier that is re-keyed daily)  | Yes (persistent unique identifiers) No |
 | **Article 6 basis needed** | Yes â€” legitimate interest, with a strong balancing test  | Yes â€” consent, or a contested legitimate interest claim  |
 | **Legitimate interest assessment** | Required, and short  | Required if relying on 6(1)(f)  |
 | **Privacy impact** | Low (no tracking)  | High (persistent tracking) No |
@@ -262,7 +262,7 @@ When a cookie contains a unique identifier that can be linked to an individualâ€
 - No persistent user IDs (eliminates unnecessary tracking)
 - Aggregated metrics (only what's needed for statistics)
 - No individual profiles (unnecessary for traffic measurement)
-- Minimal, pseudonymised data (no IP stored, no persistent identifier, no cross-session linking; the session identifier rotates daily)
+- Minimal, pseudonymised data (no IP stored, no persistent identifier, no cross-session linking; the session identifier is re-keyed daily)
 
 **Gold standard**: Cookieless is **data minimization by design**.
 
@@ -320,7 +320,7 @@ When a cookie contains a unique identifier that can be linked to an individualâ€
 **User request**: "What personal data do you have about me?"
 
 **Cookieless analytics response**:
-- **If the identifier rotates and becomes unrecoverable** (Sealmetrics): "Our analytics store nothing on your device and no data that identifies you. The session identifier rotates daily and cannot be reconstructed afterwards, so we cannot match your request to any record (GDPR Article 11)."
+- **If the identifier is re-keyed and the key is destroyed** (Sealmetrics): "Our analytics store nothing on your device and no data that identifies you. The session identifier is re-keyed daily and the key is destroyed afterwards, so we cannot match your request to any record (GDPR Article 11)."
 - **If minimal data (IP in logs)**: "We have server logs with your IP address from [date/time], used for traffic measurement. This data will be deleted after [retention period]."
 
 **Advantage**: Simple response; no extensive user profiles to provide.
@@ -366,7 +366,7 @@ When a cookie contains a unique identifier that can be linked to an individualâ€
 **Article 21 applies to processing based on Article 6(1)(e) or (f)** â€” so it applies to cookieless tools relying on legitimate interest, Sealmetrics included.
 
 **Cookieless analytics response**:
-- **If the identifier rotates daily and becomes unrecoverable** (Sealmetrics): the right applies, but in practice a request cannot be matched to a person (Article 11). Offer the forward-looking route: not loading the tracker for that visitor (see the options below).
+- **If the identifier is re-keyed daily, with the daily key destroyed** (Sealmetrics): the right applies, but in practice a request cannot be matched to a person (Article 11). Offer the forward-looking route: not loading the tracker for that visitor (see the options below).
 - **If minimal data (hashed IP)**: The right applies. Provide a mechanism (e.g., email address in privacy policy) and honor objections.
 
 **Implementation options for tools where the right applies**:
@@ -420,7 +420,7 @@ When a cookie contains a unique identifier that can be linked to an individualâ€
 
 How Article 88a would replace today's consent rules is set out in [EU Digital Omnibus - Cookie Consent Reform](/docs/compliance/omnibus/cookies-eprivacy/).
 
-## Practical Implementation: GDPR-Compliant Cookieless Analytics
+## Practical Implementation: Cookieless Analytics Designed for GDPR
 
 ### Step 1: Choose Cookieless Solution
 
@@ -466,7 +466,7 @@ Accountability (Article 5(2)) calls for a short legitimate interest assessment, 
 2. **Why the impact is minimal**:
    - No IP address stored, not even hashed
    - No cookie, local storage or other stored identifier on the device
-   - No cross-session linking; the session identifier rotates daily and cannot be reconstructed after rotation, not even by Sealmetrics
+   - No cross-session linking; the session identifier is re-keyed daily and the daily key is destroyed, so the identifier cannot normally be recomputed afterwards
    - Per-hit log purged after 1 day; reports are aggregated
 
 3. **Conclusion**: Pseudonymised operational data, processed under legitimate interest (Article 6(1)(f)); the three-part test above is passed.
@@ -498,10 +498,10 @@ We use cookieless analytics to understand how visitors use our website. This hel
 - We do not use your data for advertising
 
 ### Legal Basis
-Our website analytics store nothing on your device and no data that identifies you. No IP address is stored and no cookie is set. A session identifier is used in pseudonymised form: it rotates daily and, once rotated, cannot be reconstructed, not even by our provider. We process this pseudonymised data on the basis of our legitimate interest in understanding how our website is used (GDPR Article 6(1)(f)). Per-hit data is kept for 1 day; reports are aggregated.
+Our website analytics store nothing on your device and no data that identifies you. No IP address is stored and no cookie is set. A session identifier is used in pseudonymised form: it is re-keyed daily and the daily key is destroyed, so after that day the stored data cannot normally be matched to a person (in Shopify stores the session value is also attached to the cart to attribute the order). We process this pseudonymised data on the basis of our legitimate interest in understanding how our website is used (GDPR Article 6(1)(f)). Per-hit data is kept for 1 day; reports are aggregated.
 
 ### Your Rights
-You have the rights of access, rectification, erasure, restriction and objection under the GDPR. Because the session identifier rotates daily and cannot be reconstructed, in practice we cannot match a request to the analytics records (GDPR Article 11). You keep every right over any other personal data we process (for example an account or a support request).
+You have the rights of access, rectification, erasure, restriction and objection under the GDPR. Because the session identifier is re-keyed daily and the key is destroyed, in practice we cannot match a request to the analytics records (GDPR Article 11). You keep every right over any other personal data we process (for example an account or a support request).
 
 For any question, contact: [privacy@example.com]
 
@@ -544,7 +544,7 @@ We use [Sealmetrics/other provider], which acts as our data processor and does n
 
 **Not necessarily.** If nothing is stored on or read from the device, the ePrivacy consent requirement does not apply. If the script reads browser properties (as Sealmetrics does to compute its session identifier), Article 5(3) is engaged and the exemption depends on the audience-measurement criteria â€” see [Analytics Cookies Exemption](/docs/compliance/analytics-cookies-exemption/). For Sealmetrics' own analytics our self-assessment is that no banner is needed; in Germany that is an open question, because the DSK does not extend Â§25(2) TDDDG to audience measurement â€” see [Germany](/docs/compliance/germany-ttdsg-self-assessment/).
 
-**On the GDPR side**, a cookieless tool that stores no IP and no persistent identifier still processes minimal pseudonymised data (Sealmetrics: a session identifier that rotates daily and is unrecoverable after rotation). It relies on legitimate interest (Article 6(1)(f)), not consent.
+**On the GDPR side**, a cookieless tool that stores no IP and no persistent identifier still processes minimal pseudonymised data (Sealmetrics: a session identifier that is re-keyed daily, with the daily key destroyed). It relies on legitimate interest (Article 6(1)(f)), not consent.
 
 ### Can I use cookieless Google Analytics?
 
@@ -658,9 +658,9 @@ We use [Sealmetrics/other provider], which acts as our data processor and does n
 ## Key Takeaways
 
 1. **Cookieless analytics can comply with GDPR** and be designed to need no cookie banner; the exemption depends on the configuration and on each authority
-2. **Legitimate interest (Article 6(1)(f)) fits minimal, pseudonymised data** â€” Sealmetrics relies on it for its daily-rotating session identifier, which is unrecoverable after rotation; no consent under GDPR
+2. **Legitimate interest (Article 6(1)(f)) fits minimal, pseudonymised data** â€” Sealmetrics relies on it for its session identifier re-keyed daily, which is unrecoverable after rotation; no consent under GDPR
 3. **ePrivacy consent not required** when nothing is stored on or read from the device; where browser properties are read, the audience-measurement exemption criteria decide
-4. **Data minimization by design**: Cookieless naturally satisfies GDPR principles
+4. **Data minimization by design**: Cookieless is built around the GDPR principle of data minimisation
 5. **Simpler data subject rights**: Minimal data = minimal rights management
 6. **No cookie banner needed where the exemption criteria are met** (in Germany an open question): Better UX, no visits lost to consent rejection, lower costs
 7. **Future-proof**: Aligns with Digital Omnibus Article 88a(3)(c)

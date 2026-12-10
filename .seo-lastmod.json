@@ -1472,8 +1472,8 @@
     "date": "2026-12-09"
   },
   "/docs/": {
-    "hash": "357b235a1c66361f",
-    "date": "2026-12-09"
+    "hash": "2888c58a028d864f",
+    "date": "2026-12-10"
   },
   "/docs/ai-usage/": {
     "hash": "c20e684ac1fe4837",
@@ -1500,8 +1500,8 @@
     "date": "2026-12-09"
   },
   "/docs/api/authentication/": {
-    "hash": "3fbb30a553530e61",
-    "date": "2026-12-09"
+    "hash": "12fd20326a48ea50",
+    "date": "2026-12-10"
   },
   "/docs/api/batch/": {
     "hash": "2887e78ad8639fa6",
@@ -1692,72 +1692,72 @@
     "date": "2026-12-09"
   },
   "/docs/compare/fathom/": {
-    "hash": "82157b536349c53e",
-    "date": "2026-12-09"
+    "hash": "125c0f8dc7624b85",
+    "date": "2026-12-10"
   },
   "/docs/compare/google-analytics-4/": {
-    "hash": "064e2cab3fdbdb11",
-    "date": "2026-12-09"
+    "hash": "7912bbfb33ad5be2",
+    "date": "2026-12-10"
   },
   "/docs/compare/": {
-    "hash": "eb1a706061ab0a82",
-    "date": "2026-12-09"
+    "hash": "215537e0ac3ba79b",
+    "date": "2026-12-10"
   },
   "/docs/compare/matomo/": {
-    "hash": "c37c06161ced69e0",
-    "date": "2026-12-09"
+    "hash": "4a34d34ff6faae8e",
+    "date": "2026-12-10"
   },
   "/docs/compare/piwik-pro/": {
-    "hash": "7b9b7d27b5c1bbf9",
-    "date": "2026-12-09"
+    "hash": "b3130a66280f4a35",
+    "date": "2026-12-10"
   },
   "/docs/compare/plausible/": {
-    "hash": "b502e1e835523151",
-    "date": "2026-12-09"
+    "hash": "b3d327c71efeaa9c",
+    "date": "2026-12-10"
   },
   "/docs/compare/simple-analytics/": {
-    "hash": "44aabae6c19c7863",
-    "date": "2026-12-09"
+    "hash": "c334962c8cf8da5f",
+    "date": "2026-12-10"
   },
   "/docs/compliance/analytics-cookies-exemption/": {
-    "hash": "828179a3cee27d62",
-    "date": "2026-12-09"
+    "hash": "4e06fb82324eee40",
+    "date": "2026-12-10"
   },
   "/docs/compliance/cnil-self-assessment/": {
-    "hash": "7cf51fb9ee9a747e",
-    "date": "2026-12-09"
+    "hash": "4efdde7534b3ca03",
+    "date": "2026-12-10"
   },
   "/docs/compliance/compliance-overview/how-sealmetrics-blocks-bot-traffic/": {
-    "hash": "64612a930f40e3d4",
-    "date": "2026-12-09"
+    "hash": "5fefa9ffda274ce2",
+    "date": "2026-12-10"
   },
   "/docs/compliance/compliance-overview/": {
-    "hash": "2c630c463d8aa2c3",
-    "date": "2026-12-09"
+    "hash": "09b5fe1e5a260126",
+    "date": "2026-12-10"
   },
   "/docs/compliance/compliance-overview/is-sealmetrics-privacy-compliant/": {
-    "hash": "0f74b766ef14daf8",
-    "date": "2026-12-09"
+    "hash": "0f9d85a001112640",
+    "date": "2026-12-10"
   },
   "/docs/compliance/compliance-overview/legal-faq/": {
     "hash": "c6a96ea707ccd450",
     "date": "2026-12-09"
   },
   "/docs/compliance/data-subject-rights/": {
-    "hash": "5b5b06ce6dfc91a4",
-    "date": "2026-12-09"
+    "hash": "0834e62a0dae214f",
+    "date": "2026-12-10"
   },
   "/docs/compliance/gdpr-and-eprivacy/do-session-ids-require-consent/": {
     "hash": "2500abec6ecb5be9",
     "date": "2026-12-09"
   },
   "/docs/compliance/gdpr-and-eprivacy/": {
-    "hash": "86c10675f1a38f09",
-    "date": "2026-12-09"
+    "hash": "d994086126bbc510",
+    "date": "2026-12-10"
   },
   "/docs/compliance/gdpr-cookieless-analytics/": {
-    "hash": "69f2c6a9940d3ef7",
-    "date": "2026-12-09"
+    "hash": "ace07a33f798ab2f",
+    "date": "2026-12-10"
   },
   "/docs/compliance/germany-ttdsg-self-assessment/": {
     "hash": "a62a52b874860425",
@@ -1768,12 +1768,12 @@
     "date": "2026-12-09"
   },
   "/docs/compliance/": {
-    "hash": "1951bd73ed89c55e",
-    "date": "2026-12-09"
+    "hash": "72d413f1e1d8df18",
+    "date": "2026-12-10"
   },
   "/docs/compliance/italy-garante-self-assessment/": {
-    "hash": "43a6e4aa377fae90",
-    "date": "2026-12-09"
+    "hash": "34402754d600b39f",
+    "date": "2026-12-10"
   },
   "/docs/compliance/omnibus/ai-act-amendments/": {
     "hash": "a2a5dd15ab7a3096",
@@ -1824,12 +1824,12 @@
     "date": "2026-12-10"
   },
   "/docs/compliance/switzerland-fadp-self-assessment/": {
-    "hash": "4e1b271ffc8cd88f",
-    "date": "2026-12-09"
+    "hash": "4490e90873f9f9e4",
+    "date": "2026-12-10"
   },
   "/docs/compliance/uk-pecr-self-assessment/": {
-    "hash": "42682bdffa00fd4d",
-    "date": "2026-12-09"
+    "hash": "7cb357ba1dfe3e1b",
+    "date": "2026-12-10"
   },
   "/docs/faq/attribution/": {
     "hash": "a591e3976cb52200",
@@ -1868,8 +1868,8 @@
     "date": "2026-12-09"
   },
   "/docs/getting-started/features/": {
-    "hash": "58c527c9c933aa48",
-    "date": "2026-12-09"
+    "hash": "4364c0766192ab80",
+    "date": "2026-12-10"
   },
   "/docs/getting-started/how-it-works/": {
     "hash": "778f9a40e51a6524",
@@ -1904,8 +1904,8 @@
     "date": "2026-12-09"
   },
   "/docs/guides/complete-guide-cookieless-analytics/": {
-    "hash": "6c1ea48cedec19f6",
-    "date": "2026-12-09"
+    "hash": "f68517e92b75e999",
+    "date": "2026-12-10"
   },
   "/docs/guides/ga4-migration-checklist/": {
     "hash": "9893582735b8b5df",
@@ -2264,8 +2264,8 @@
     "date": "2026-12-09"
   },
   "/docs/platform/settings/tracking/ip-exclusions/": {
-    "hash": "4866ef817c58f6b9",
-    "date": "2026-12-09"
+    "hash": "3d08fafaa5e1334e",
+    "date": "2026-12-10"
   },
   "/docs/platform/settings/tracking/pixel-builder/": {
     "hash": "cc6e71439f266bc7",
@@ -2368,8 +2368,8 @@
     "date": "2026-12-09"
   },
   "/docs/reports/insights/how-sealmetrics-calculates-entrances/": {
-    "hash": "cfeb6742f2643da3",
-    "date": "2026-12-09"
+    "hash": "aedf2b050e0e726c",
+    "date": "2026-12-10"
   },
   "/docs/reports/insights/how-sealmetrics-calculates-seo-traffic/": {
     "hash": "822e12ede8753a42",
@@ -2464,7 +2464,7 @@
     "date": "2026-12-09"
   },
   "/docs/security-privacy/data-location/": {
-    "hash": "c145b6d53a894f0c",
+    "hash": "52b61517a7df3499",
     "date": "2026-12-10"
   },
   "/docs/security-privacy/demdex-net-cookies/": {
@@ -2472,8 +2472,8 @@
     "date": "2026-12-09"
   },
   "/docs/security-privacy/how-we-protect-privacy/": {
-    "hash": "654485364eeb5d32",
-    "date": "2026-12-09"
+    "hash": "316513c4813d4ff7",
+    "date": "2026-12-10"
   },
   "/docs/security-privacy/": {
     "hash": "743ed15070df3c36",
@@ -2484,8 +2484,8 @@
     "date": "2026-12-09"
   },
   "/docs/security-privacy/privacy-by-design/": {
-    "hash": "4389ab4b4c2e5c10",
-    "date": "2026-12-09"
+    "hash": "d901d15dda075159",
+    "date": "2026-12-10"
   },
   "/docs/security-privacy/third-party-analytics-domains/": {
     "hash": "2c6f2ba34513bac5",
@@ -2692,20 +2692,20 @@
     "date": "2026-12-08"
   },
   "/docs/faq/cookieless-analytics/": {
-    "hash": "f3709e4c2e7dff9c",
-    "date": "2026-12-09"
+    "hash": "3f3885918900af88",
+    "date": "2026-12-10"
   },
   "/docs/security-privacy/cookieless-analytics/": {
-    "hash": "a3e72a9a06dd9d37",
-    "date": "2026-12-09"
+    "hash": "4038c6d97dcd1655",
+    "date": "2026-12-10"
   },
   "/docs/security-privacy/cookieless-benefits/": {
     "hash": "7eafe0a7b2116e94",
     "date": "2026-12-09"
   },
   "/docs/security-privacy/how-cookieless-works/": {
-    "hash": "29ade31433dc7ae0",
-    "date": "2026-12-09"
+    "hash": "709ea686a1df6504",
+    "date": "2026-12-10"
   },
   "/es/blog/cookieless-analytics-for-dtc/": {
     "hash": "19dce336b0b86cdd",
@@ -2720,8 +2720,8 @@
     "date": "2026-12-08"
   },
   "/docs/security-privacy/when-consent-is-required/": {
-    "hash": "37d8d12cd2a3a26c",
-    "date": "2026-12-09"
+    "hash": "e036f7d02de32551",
+    "date": "2026-12-10"
   },
   "/es/cuando-hace-falta-consentimiento/": {
     "hash": "6702354e568684ce",

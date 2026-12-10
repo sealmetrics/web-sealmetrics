@@ -1901,6 +1901,16 @@
       "sourceHash": "6403a6b5d7be02d621d28085d807c0b0cffc15cd1f6452be8ce210328c80ca3a",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/glossary/mcp.avif": {
+      "source": "public/og/glossary/mcp.png",
+      "sourceHash": "7f2e239d94d41c5e7c2e4e31ef3668f7356e5163d0b32415ec321ea8dd053cb0",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/glossary/mcp.webp": {
+      "source": "public/og/glossary/mcp.png",
+      "sourceHash": "7f2e239d94d41c5e7c2e4e31ef3668f7356e5163d0b32415ec321ea8dd053cb0",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/glossary/multi-touch-attribution.avif": {
       "source": "public/og/glossary/multi-touch-attribution.png",
       "sourceHash": "31f3d70c61fa3bcaadbf8dd3da24898b4543ed2cb7a113f0b7af66fdc3fc7e18",
@@ -1959,6 +1969,16 @@
     "public/og/glossary/utm-parameters.webp": {
       "source": "public/og/glossary/utm-parameters.png",
       "sourceHash": "c7406e679125d3d9a7d981b544c11642c0c75d735011a5671e81aaa06b35f851",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/glossary/verified-analytics.avif": {
+      "source": "public/og/glossary/verified-analytics.png",
+      "sourceHash": "efbf8ac12fa2584fb1db469120edef7567e5a3bb522b118c5bbcf22f6c906a94",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/glossary/verified-analytics.webp": {
+      "source": "public/og/glossary/verified-analytics.png",
+      "sourceHash": "efbf8ac12fa2584fb1db469120edef7567e5a3bb522b118c5bbcf22f6c906a94",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/growth-calculator.avif": {
