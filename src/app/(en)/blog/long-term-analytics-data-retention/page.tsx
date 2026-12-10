@@ -98,13 +98,13 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const h3 = "font-serif text-[1.15rem] font-medium text-text-primary mt-8 mb-3";
-const h4 = "font-serif text-[1rem] font-semibold text-text-primary mt-6 mb-2";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const h3 = "font-serif text-lede font-medium text-text-primary mt-8 mb-3";
+const h4 = "font-serif text-body font-semibold text-text-primary mt-6 mb-2";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 const code = "font-mono text-[0.9em] bg-paper-white px-1 rounded-chip [overflow-wrap:anywhere]";
-const pre = "font-mono text-[0.85rem] leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
+const pre = "font-mono text-small leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
 const quote = "border-l-2 border-warm-200 pl-5 text-text-secondary";
 
 export default function LongTermAnalyticsDataRetentionPage() {
@@ -127,25 +127,25 @@ export default function LongTermAnalyticsDataRetentionPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".tldr", ".key-takeaways"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Product
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="11 min read" authorName="Rafa Jiménez" authorUrl="/authors/rafa-jimenez" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Sealmetrics keeps 24 months of aggregated, non-identifying reports with no cookies and nothing stored on the device; the per-hit log is purged after one day.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li><strong>24-month retention without cookies</strong>: Sealmetrics stores aggregated, non-identifying analytics for two years; the per-hit log is purged after one day</li>
               <li><strong>No cookie lifetimes</strong>: the aggregate history is not tied to a cookie that expires</li>
               <li><strong>Two years of aggregated history</strong>: seasonal trends, year-over-year growth and long-tail content, in aggregate</li>
@@ -153,7 +153,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>Long-term trends are where many marketing decisions are made, but consent-based analytics has a structural limit: it only ever holds the history of the visitors who accepted cookies, and that history is cut every time a cookie expires or consent has to be asked again. Sealmetrics keeps <strong>24 months of aggregated reports without cookies</strong>.</p>
             <h2 className={h2}>The Data Retention Problem in Consent-Based Analytics</h2>
             <p>Consent-based analytics does not lose history because of one rule. It loses it through three mechanisms that add up.</p>
@@ -211,7 +211,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
             <p>After 24 months, data is automatically purged from Sealmetrics systems, in line with the GDPR&apos;s storage limitation principle.</p>
             <h2 className={h2}>Retention at a Glance</h2>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}></th><th className={th}>Sealmetrics</th></tr>
                 </thead>

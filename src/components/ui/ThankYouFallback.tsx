@@ -31,11 +31,11 @@ export function ThankYouFallback({ locale = "en" }: { locale?: "en" | "es" }) {
       </span>
       <h1
         className="font-semibold text-ink leading-[1.1] tracking-[-0.025em] mt-4"
-        style={{ fontSize: "clamp(28px, 3.6vw, 44px)" }}
+        style={{ fontSize: "var(--text-h2)" }}
       >
         {copy.headline}
       </h1>
-      <p className="text-[16.5px] leading-[1.6] text-muted-light mt-5 mx-auto max-w-[58ch]">
+      <p className="text-body leading-[1.6] text-muted-light mt-5 mx-auto max-w-[58ch]">
         {copy.lede}
       </p>
     </div>

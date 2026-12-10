@@ -95,16 +95,16 @@ export default function GdprAnalyticsSpainFaqEsPage() {
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "Analítica RGPD en España: FAQ", url: "/es/blog/gdpr-analytics-spain-faq" }])} />
       <JsonLd data={faqPageSchema(faqs, "/es/blog/gdpr-analytics-spain-faq")} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Regulación
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.15] mb-5">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.15] mb-5">
               Analítica RGPD en España: las 7 preguntas que las tiendas online <em>hacen de verdad</em>
             </h1>
-            <p className="text-[1.2rem] leading-[1.6] text-text-secondary mb-6 max-w-[52ch]">
+            <p className="text-lede leading-[1.6] text-text-secondary mb-6 max-w-[52ch]">
               Una tienda online española vive entre dos costes: la sanción de la AEPD si las cookies están mal, y perder de un tercio a la mitad de su dato si el banner está bien. Estas son las siete preguntas que hacen quienes la operan — respondidas en directo, una a una.
             </p>
             <PostByline
@@ -116,28 +116,28 @@ export default function GdprAnalyticsSpainFaqEsPage() {
             />
           </header>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Cada respuesta de abajo es autocontenida — el formato es deliberado, porque estas son las preguntas literales que un responsable de tienda escribe en un buscador o le hace a un asistente de IA. Para el razonamiento legal completo detrás de las respuestas cortas, la pieza compañera es nuestro <Link href="/es/blog/gdpr-eprivacy-analytics-legal-assessment" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">análisis legal de RGPD y ePrivacy</Link>; para los criterios específicos de España en profundidad, la guía <Link href="/gdpr-analytics/spain" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics in Spain — la guía AEPD explicada</Link> (en inglés).
             </p>
 
             {faqs.map((f, i) => (
               <div key={f.question}>
-                <h2 className="font-serif text-[1.4rem] font-medium text-text-primary mt-10 mb-3">
+                <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-3">
                   {i + 1}. {f.question}
                 </h2>
                 <p>{f.answer}</p>
               </div>
             ))}
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               El patrón detrás de las siete respuestas
             </h2>
             <p>
               Todas las respuestas se reducen al mismo test en dos partes: ¿la herramienta almacena algo en el dispositivo del visitante? y ¿trata datos personales? Falla cualquiera de las dos y necesitas banner — con la pérdida de dato que trae consigo: quien lo rechaza nunca se mide, y cuántos son depende del sector, la fuerza de la marca y el mix de tráfico. Supera las dos y la herramienta está pensada para no necesitar banner de cookies; la exención depende de la configuración y de cada autoridad. Si quieres auditar tu stack actual contra todos los requisitos — no solo los españoles — recorre el <Link href="/es/reg-gap-analysis" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">análisis de brechas regulatorias</Link>, y cuantifica lo que te cuesta el banner con la <Link href="/es/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">calculadora de pérdida de datos</Link>.
             </p>
 
-            <p className="text-[0.85rem] text-text-tertiary mt-10 italic">
+            <p className="text-small text-text-tertiary mt-10 italic">
               Información general sobre cómo las normas españolas y de la UE aplican a la analítica web, no asesoramiento legal. Confirma tu configuración concreta con tu DPO o asesoría.
             </p>
           </div>
@@ -148,31 +148,31 @@ export default function GdprAnalyticsSpainFaqEsPage() {
           />
 
           <div className="mt-16 pt-10 border-t border-warm-100">
-            <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+            <h3 className="font-serif text-body font-medium text-text-primary mb-4">
               Sigue leyendo
             </h3>
             <div className="space-y-3">
               <Link
                 href="/es/blog/gdpr-eprivacy-analytics-legal-assessment"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 ¿Tu analítica cumple de verdad el RGPD? Un análisis legal
               </Link>
               <Link
                 href="/es/blog/gdpr-analytics-without-consent"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Analítica web y RGPD: cuándo hace falta el banner
               </Link>
               <Link
                 href="/es/reg-gap-analysis"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Análisis de brechas regulatorias — auditoría requisito a requisito
               </Link>
               <Link
                 href="/es/glossary/gdpr-analytics-compliance"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Cumplimiento RGPD en analítica — definición
               </Link>

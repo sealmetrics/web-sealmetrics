@@ -134,10 +134,10 @@ export function Pills({ items }: { items: Pill[] }) {
           key={p.label}
           className="rounded-[14px] border border-line-dark-2 bg-surface-2 px-4 py-3.5"
         >
-          <span className="block font-mono text-[1.15rem] font-medium leading-tight text-acid sm:text-[1.3rem]">
+          <span className="block font-mono text-lede font-medium leading-tight text-acid sm:text-lede">
             {p.value}
           </span>
-          <span className="mt-1.5 block text-[0.8rem] leading-[1.4] text-muted-dark">{p.label}</span>
+          <span className="mt-1.5 block text-small leading-[1.4] text-muted-dark">{p.label}</span>
         </li>
       ))}
     </ul>
@@ -156,7 +156,7 @@ export type Flow = { caption: string; steps: FlowStep[] };
 export function FlowDiagram({ flow }: { flow: Flow }) {
   return (
     <figure className="mx-0 my-8 rounded-card border border-line-light bg-paper-white p-5 shadow-float sm:p-6">
-      <figcaption className="mb-4 font-mono text-[12px] uppercase tracking-[0.06em] text-acid-ink">
+      <figcaption className="mb-4 font-mono text-label uppercase tracking-[0.06em] text-acid-ink">
         {flow.caption}
       </figcaption>
       <ol className="m-0 flex list-none flex-col items-stretch gap-2 p-0 sm:flex-row sm:items-stretch sm:gap-0">
@@ -167,9 +167,9 @@ export function FlowDiagram({ flow }: { flow: Flow }) {
                 <Icon name={s.icon} className="h-[18px] w-[18px]" />
               </span>
               <span className="min-w-0">
-                <span className="block text-[0.95rem] font-semibold leading-tight text-ink">{s.label}</span>
+                <span className="block text-small font-semibold leading-tight text-ink">{s.label}</span>
                 {s.text ? (
-                  <span className="mt-1 block text-[0.8rem] leading-[1.4] text-muted-light">{s.text}</span>
+                  <span className="mt-1 block text-small leading-[1.4] text-muted-light">{s.text}</span>
                 ) : null}
               </span>
             </div>
@@ -207,7 +207,7 @@ export function IsIsNotBlock({ data, render }: { data: IsIsNot; render: (t: stri
         ok ? "border-[rgba(79,105,0,0.35)] bg-acid-dim" : "border-line-light-2 bg-paper-white"
       }`}
     >
-      <p className="m-0 mb-3 flex items-center gap-2 font-mono text-[12px] uppercase tracking-[0.06em] text-ink">
+      <p className="m-0 mb-3 flex items-center gap-2 font-mono text-label uppercase tracking-[0.06em] text-ink">
         <span
           className={`inline-flex h-6 w-6 items-center justify-center rounded-full ${
             ok ? "bg-acid-ink text-paper-white" : "bg-negative-light text-paper-white"
@@ -217,7 +217,7 @@ export function IsIsNotBlock({ data, render }: { data: IsIsNot; render: (t: stri
         </span>
         {label}
       </p>
-      <ul className="m-0 list-none space-y-2.5 p-0 text-[0.92rem] leading-[1.55] text-text-body">
+      <ul className="m-0 list-none space-y-2.5 p-0 text-small leading-[1.55] text-text-body">
         {items.map((t) => (
           <li key={t} className="flex gap-2.5">
             <span aria-hidden className={`mt-[0.55em] h-1.5 w-1.5 shrink-0 rounded-full ${ok ? "bg-acid-ink" : "bg-negative-light"}`} />

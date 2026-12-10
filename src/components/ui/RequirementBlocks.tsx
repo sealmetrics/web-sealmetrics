@@ -22,7 +22,7 @@ export function Chip({
 }) {
   return (
     <span
-      className={`inline-block rounded-full px-2.5 py-1 font-mono text-[0.68rem] font-medium uppercase tracking-[0.06em] ${TONES[tone]}`}
+      className={`inline-block rounded-full px-2.5 py-1 font-mono text-label font-medium uppercase tracking-[0.06em] ${TONES[tone]}`}
     >
       {children}
     </span>
@@ -42,9 +42,9 @@ export function ReqHeading({
   return (
     <h2
       id={id}
-      className="mt-14 mb-5 flex items-baseline gap-3 scroll-mt-28 font-semibold tracking-[-0.03em] text-[1.5rem] leading-[1.25] text-ink"
+      className="mt-14 mb-5 flex items-baseline gap-3 scroll-mt-28 font-semibold tracking-[-0.03em] text-h3 leading-[1.25] text-ink"
     >
-      <span className="shrink-0 rounded-full bg-mint px-2.5 py-1 font-mono text-[0.78rem] font-semibold text-[#1F5C48]">
+      <span className="shrink-0 rounded-full bg-mint px-2.5 py-1 font-mono text-label font-semibold text-[#1F5C48]">
         {String(n).padStart(2, "0")}
       </span>
       <span>{children}</span>
@@ -62,7 +62,7 @@ export function ReqIndex({
 }) {
   return (
     <nav className="my-10 rounded-[14px] border border-line-light bg-paper-white p-6">
-      <span className="block font-mono text-[0.7rem] font-medium uppercase tracking-[0.08em] text-muted-light">
+      <span className="block font-mono text-label font-medium uppercase tracking-[0.08em] text-muted-light">
         {label}
       </span>
       <ul className="mt-4 flex list-none flex-wrap gap-2 p-0">
@@ -70,9 +70,9 @@ export function ReqIndex({
           <li key={r.id}>
             <a
               href={`#${r.id}`}
-              className="inline-flex items-center gap-2 rounded-full border border-line-light-2 bg-white px-3 py-1.5 text-[0.82rem] text-muted-light no-underline transition-colors hover:border-acid-ink hover:text-ink"
+              className="inline-flex items-center gap-2 rounded-full border border-line-light-2 bg-white px-3 py-1.5 text-small text-muted-light no-underline transition-colors hover:border-acid-ink hover:text-ink"
             >
-              <span className="font-mono text-[0.7rem] font-semibold text-acid-ink">
+              <span className="font-mono text-label font-semibold text-acid-ink">
                 {String(r.n).padStart(2, "0")}
               </span>
               {r.title}
@@ -95,7 +95,7 @@ export function TestBox({
   return (
     <div className="my-6 rounded-[12px] border border-warn/40 bg-warn/10 p-5">
       <Chip tone="test">{label}</Chip>
-      <div className="mt-3 space-y-3 text-[0.98rem] leading-[1.75] text-ink">
+      <div className="mt-3 space-y-3 text-body leading-[1.75] text-ink">
         {children}
       </div>
     </div>
@@ -121,11 +121,11 @@ export function StatRow({
           className="rounded-[12px] border border-line-light bg-white p-5"
         >
           <span
-            className={`block font-mono text-[1.6rem] font-semibold leading-none ${colour[s.tone || "neutral"]}`}
+            className={`block font-mono text-h3 font-semibold leading-none ${colour[s.tone || "neutral"]}`}
           >
             {s.value}
           </span>
-          <span className="mt-2.5 block text-[0.82rem] leading-[1.5] text-muted-light">
+          <span className="mt-2.5 block text-small leading-[1.5] text-muted-light">
             {s.label}
           </span>
         </div>
@@ -158,10 +158,10 @@ export function ScoreBands({
           "radial-gradient(110% 80% at 88% 0%, rgba(232,184,75,0.22) 0%, rgba(232,184,75,0) 60%)",
       }}
     >
-      <span className="inline-block rounded-full border border-white/15 px-3 py-1 font-mono text-[0.7rem] uppercase tracking-[0.08em] text-white/60">
+      <span className="inline-block rounded-full border border-white/15 px-3 py-1 font-mono text-label uppercase tracking-[0.08em] text-white/60">
         {eyebrow}
       </span>
-      <h2 className="mt-5 font-semibold tracking-[-0.03em] text-[1.6rem] leading-[1.2] text-white">
+      <h2 className="mt-5 font-semibold tracking-[-0.03em] text-h3 leading-[1.2] text-white">
         {title}
       </h2>
       <div className="mt-8 grid gap-3 sm:grid-cols-3">
@@ -170,13 +170,13 @@ export function ScoreBands({
             key={b.range}
             className={`rounded-[14px] border-t-2 bg-white/[0.04] p-5 ${accent[b.tone]}`}
           >
-            <span className="block font-mono text-[1.35rem] font-semibold leading-none">
+            <span className="block font-mono text-h3 font-semibold leading-none">
               {b.range}
             </span>
-            <span className="mt-3 block text-[0.95rem] font-medium text-white">
+            <span className="mt-3 block text-small font-medium text-white">
               {b.verdict}
             </span>
-            <span className="mt-1.5 block text-[0.84rem] leading-[1.6] text-white/55">
+            <span className="mt-1.5 block text-small leading-[1.6] text-white/55">
               {b.detail}
             </span>
           </div>
@@ -200,7 +200,7 @@ export function ScrollableTable({
       {/* Below 824px a 760px table stops fitting the prose column (936 max-width
           minus 2×32 padding). Tailwind's max-* variant is `width < N`, so 824
           turns the hint on at exactly 823 and down. */}
-      <p className="mb-2.5 hidden items-center gap-1.5 font-mono text-[0.7rem] uppercase tracking-[0.06em] text-muted-light max-[824px]:flex">
+      <p className="mb-2.5 hidden items-center gap-1.5 font-mono text-label uppercase tracking-[0.06em] text-muted-light max-[824px]:flex">
         {hint}
         <svg
           width="16"
@@ -229,7 +229,7 @@ export function ScorePill({ score }: { score: number }) {
   const met = score === 2;
   return (
     <span
-      className={`inline-flex h-7 w-7 items-center justify-center rounded-full font-mono text-[0.8rem] font-semibold ${
+      className={`inline-flex h-7 w-7 items-center justify-center rounded-full font-mono text-small font-semibold ${
         met ? "bg-mint text-[#1F5C48]" : "bg-warn/15 text-[#7A5B12]"
       }`}
     >

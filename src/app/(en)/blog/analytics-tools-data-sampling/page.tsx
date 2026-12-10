@@ -43,14 +43,14 @@ export default function DataSamplingComparedPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Data Sampling Thresholds Compared" }]} />
       <JsonLd data={articleSchema({ headline: "When Your Analytics Starts Guessing: Data Sampling Thresholds Compared", description: "We reviewed sampling thresholds for GA4, Adobe Analytics, Piwik PRO, Mixpanel, PostHog, and more. Here is when each tool starts guessing your data.", ...dates, url: "/blog/analytics-tools-data-sampling", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Data Sampling Thresholds Compared", url: "/blog/analytics-tools-data-sampling" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Data Quality
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             When Your Analytics Starts Guessing: Data Sampling Thresholds Compared
           </h1>
           <PostByline
@@ -62,10 +62,10 @@ export default function DataSamplingComparedPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>GA4 (free) starts sampling at ~10M events per query in Exploration reports; avoiding it requires upgrading to GA360, a quote-based contract that starts around $50K/year.</li>
             <li>A 10% sample introduces approximately +/-3% margin of error — at $10M revenue, that represents a $200K uncertainty in business decisions.</li>
             <li>Zero-sampling tools split into two categories: lightweight privacy tools for simple reporting, and Sealmetrics for enterprise revenue attribution.</li>
@@ -73,7 +73,7 @@ export default function DataSamplingComparedPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             When your analytics tool says &ldquo;10,432 conversions last month,&rdquo;
             is that a count or an estimate? For GA4 users above a certain traffic
@@ -88,7 +88,7 @@ export default function DataSamplingComparedPage() {
             it costs to avoid.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What is data sampling?
           </h2>
 
@@ -112,12 +112,12 @@ export default function DataSamplingComparedPage() {
             trust the number.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Sampling thresholds compared
           </h2>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-[0.9rem] border-collapse">
+            <table className="w-full text-small border-collapse">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-2.5 pr-4 text-text-secondary font-medium">Tool</th>
@@ -213,7 +213,7 @@ export default function DataSamplingComparedPage() {
             hook="The Sealmetrics row reads Never — no sampling by design, at any volume. Check whether your own GA4 reports are already estimates."
           />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             GA4&apos;s sampling problem in detail
           </h2>
 
@@ -241,7 +241,7 @@ export default function DataSamplingComparedPage() {
             .
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why sampling matters for business decisions
           </h2>
 
@@ -268,7 +268,7 @@ export default function DataSamplingComparedPage() {
             an approximation of your funnel.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The enterprise pricing wall
           </h2>
 
@@ -287,7 +287,7 @@ export default function DataSamplingComparedPage() {
             thresholds without the budget to escape them.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The alternative: no sampling by design
           </h2>
 
@@ -319,7 +319,7 @@ export default function DataSamplingComparedPage() {
             , and full funnel analysis — all unsampled.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How to check if you are being sampled
           </h2>
 
@@ -357,7 +357,7 @@ export default function DataSamplingComparedPage() {
             sampled, but truncated.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The bottom line
           </h2>
 
@@ -394,19 +394,19 @@ export default function DataSamplingComparedPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/ga4-data-sampling-problem"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               GA4 Data Sampling: Why Your Numbers Are Wrong
             </Link>
             <Link
               href="/blog/ga4-alternatives-enterprise"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               GA4 Alternatives for Enterprise: A 2026 Comparison
             </Link>

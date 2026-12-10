@@ -235,20 +235,20 @@ export function AccessForm() {
   if (status.kind === "success") {
     return (
       <div className="bg-white border border-warm-100 rounded-xl p-8 md:p-9">
-        <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-brand">
+        <span className="font-mono text-label font-bold uppercase tracking-[0.12em] text-brand">
           Request received
         </span>
         <h2
           className="font-semibold text-ink leading-[1.15] tracking-[-0.02em] mt-3"
-          style={{ fontSize: "clamp(22px, 2.4vw, 28px)" }}
+          style={{ fontSize: "var(--text-title)" }}
         >
           Check your inbox — <em className="italic-accent">credentials are on the way.</em>
         </h2>
-        <p className="text-[15px] text-ink-soft leading-[1.6] mt-4">
+        <p className="text-small text-ink-soft leading-[1.6] mt-4">
           If your domain checks out, you&apos;ll receive your demo account user and password at{" "}
           <span className="text-ink font-semibold">{email}</span> within a few minutes. The email may land in spam — search for &ldquo;Sealmetrics&rdquo;.
         </p>
-        <p className="text-[13.5px] text-ink-soft leading-[1.55] mt-5">
+        <p className="text-small text-ink-soft leading-[1.55] mt-5">
           Want a guided tour instead?{" "}
           <a
             href="/demo"
@@ -273,7 +273,7 @@ export function AccessForm() {
       <div>
         <label
           htmlFor="name"
-          className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5"
+          className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5"
         >
           Full name
         </label>
@@ -284,14 +284,14 @@ export function AccessForm() {
           required
           value={name}
           onChange={(e) => setName(e.target.value)}
-          className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+          className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
         />
       </div>
 
       <div>
         <label
           htmlFor="company"
-          className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5"
+          className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5"
         >
           Company
         </label>
@@ -302,14 +302,14 @@ export function AccessForm() {
           required
           value={company}
           onChange={(e) => setCompany(e.target.value)}
-          className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+          className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
         />
       </div>
 
       <div>
         <label
           htmlFor="website"
-          className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5"
+          className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5"
         >
           Company website
         </label>
@@ -321,14 +321,14 @@ export function AccessForm() {
           placeholder="https://yourcompany.com"
           value={website}
           onChange={(e) => setWebsite(e.target.value)}
-          className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+          className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
         />
       </div>
 
       <div>
         <label
           htmlFor="email"
-          className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5"
+          className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5"
         >
           Corporate email
         </label>
@@ -340,9 +340,9 @@ export function AccessForm() {
           placeholder="you@yourcompany.com"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+          className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
         />
-        <p className="text-[12px] text-ink-soft leading-[1.5] mt-1.5">
+        <p className="text-label text-ink-soft leading-[1.5] mt-1.5">
           Must match the website domain. Gmail, Outlook, Yahoo, etc. are not accepted.
         </p>
       </div>
@@ -358,7 +358,7 @@ export function AccessForm() {
         />
         <label
           htmlFor="gdpr"
-          className="text-[12.5px] text-ink-soft leading-relaxed cursor-pointer"
+          className="text-label text-ink-soft leading-relaxed cursor-pointer"
         >
           I agree to the{" "}
           <a
@@ -384,7 +384,7 @@ export function AccessForm() {
       <LeadTurnstile onToken={setTurnstileToken} resetKey={turnstileResetKey} />
 
       {errorMsg && (
-        <p className="text-[13px] text-negative-light leading-[1.5]" role="alert">
+        <p className="text-small text-negative-light leading-[1.5]" role="alert">
           {errorMsg}
         </p>
       )}
@@ -392,11 +392,11 @@ export function AccessForm() {
       <button
         type="submit"
         disabled={submitting || !turnstileToken}
-        className="w-full py-3.5 text-[15px] font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+        className="w-full py-3.5 text-small font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {submitting ? "Sending…" : "Send Me Demo Credentials →"}
       </button>
-      <p className="text-[12px] text-ink-soft text-center font-mono tracking-[0.04em]">
+      <p className="text-label text-ink-soft text-center font-mono tracking-[0.04em]">
         Credentials arrive by email within minutes.
       </p>
     </form>

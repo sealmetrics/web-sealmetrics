@@ -75,7 +75,7 @@ export default function VsGA4PageEs() {
       })} />
 
       <VsGA4HeroV3 locale="es" />
-      <div className="-mt-12 mb-2 max-w-[1200px] mx-auto px-5 sm:px-8">
+      <div className="-mt-12 mb-2 max-w-page mx-auto px-5 sm:px-8">
         <ComparisonByline dateModified={VS_GA4_DATE_MODIFIED} locale="es" />
       </div>
       <TldrBlock
@@ -101,26 +101,26 @@ export default function VsGA4PageEs() {
         ledeEs="Lo que CMOs y CTOs realmente preguntan antes de reemplazar (o complementar) GA4."
       />
       {/* Migración — Palladium Hotel Group cambió desde un stack GA */}
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[860px] mx-auto px-5 sm:px-8">
-          <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand font-semibold">
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
+          <span className="font-mono text-label uppercase tracking-[0.14em] text-brand font-semibold">
             Cambiaron desde un stack Google Analytics
           </span>
-          <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.02em] text-ink mt-3 mb-6 leading-[1.15]">
+          <h2 className="text-h3 sm:text-title font-semibold tracking-[-0.02em] text-ink mt-3 mb-6 leading-[1.15]">
             Cómo Palladium Hotel Group recuperó <em className="italic-accent">el 40% de tráfico sin atribuir</em>.
           </h2>
           <blockquote
             className="border-l-[3px] pl-6 py-1 italic"
             style={{ borderColor: "var(--color-quote)", color: "var(--color-ink)" }}
           >
-            <p className="text-[20px] leading-[1.45] tracking-[-0.01em] font-medium">
+            <p className="text-lede leading-[1.45] tracking-[-0.01em] font-medium">
               &ldquo;Los datos que da Sealmetrics son agnósticos, no están sesgados y son neutrales. No hay caja negra.&rdquo;
             </p>
-            <cite className="block mt-4 not-italic font-mono text-[11px] uppercase tracking-[0.1em] text-muted-light font-semibold">
+            <cite className="block mt-4 not-italic font-mono text-label uppercase tracking-[0.1em] text-muted-light font-semibold">
               Toni Andújar · Director Digital y Venta Directa · Palladium Hotel Group
             </cite>
           </blockquote>
-          <p className="mt-6 text-[15.5px] leading-[1.65] text-ink">
+          <p className="mt-6 text-small leading-[1.65] text-ink">
             Palladium corrió Sealmetrics junto a su stack GA. La auditoría reveló un
             40% del tráfico entrante sin atribución de source/medium, un 35% de las
             reservas sin asignar a canal en GA4, y una mejora del +165% en
@@ -151,7 +151,7 @@ export default function VsGA4PageEs() {
         dateModified={VS_GA4_DATE_MODIFIED}
       />
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <QuickAnswer label="Respuesta rápida">
             <p>
               Sealmetrics vs Google Analytics 4 (GA4): GA4 es la plataforma de analítica gratuita de Google — alojada en EE. UU., basada en cookies, muestreada a escala y dependiente de un banner de consentimiento en toda la UE. Sealmetrics es una plataforma cookieless alojada en la UE que mide el tráfico entrante sin cookies y atribuye cada conversión last-click sobre eventos observados, desde 499€/mes con facturación anual.
@@ -160,7 +160,7 @@ export default function VsGA4PageEs() {
               Para el eCommerce europeo el gap es estructural: GA4 no ve a quien rechaza el consentimiento — en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies — y reconstruye parte de ese hueco con modelado estadístico, mientras la ITP de Safari y los ad blockers erosionan más. Sealmetrics mide con un píxel first-party ligero — sin cookies, sin muestreo, con los datos de visitantes alojados y procesados en la UE — y puedes contrastar el revenue de sus informes con Shopify. La mayoría corre ambos en paralelo 30 días, concilia con su CRM y mueve las decisiones de revenue a Sealmetrics manteniendo GA4 como conducto de Google Ads.
             </p>
           </QuickAnswer>
-          <p className="mt-6 text-[15.5px] leading-[1.65] text-ink">
+          <p className="mt-6 text-small leading-[1.65] text-ink">
             ¿Comparas más de dos herramientas? Mira las{" "}
             <Link href="/es/alternatives/google-analytics" className="text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors">alternativas a Google Analytics</Link>:
             nueve opciones comparadas para empresas europeas, con los datos de cada fabricante fechados.

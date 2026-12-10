@@ -49,16 +49,16 @@ export default function SearchmetricsVsSealmetricsPage() {
         ])}
       />
 
-      <article className="pt-12 pb-28 bg-paper">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block font-mono text-[12px] font-medium tracking-[0.06em] uppercase text-acid-ink mb-4">
+            <span className="inline-block font-mono text-label font-medium tracking-[0.06em] uppercase text-acid-ink mb-4">
               Disambiguation
             </span>
             <h1 className="text-[length:var(--text-h1)] font-semibold tracking-[-0.055em] text-ink leading-[0.98] mb-6">
               Searchmetrics vs Sealmetrics
             </h1>
-            <p className="text-[1.15rem] leading-[1.7] text-muted-light">
+            <p className="text-lede leading-[1.7] text-muted-light">
               Two companies with similar names in adjacent industries. One of them
               no longer exists under that name. Here is what happened to each.
             </p>
@@ -79,8 +79,8 @@ export default function SearchmetricsVsSealmetricsPage() {
             read alike, the rest of this page explains what Sealmetrics measures.
           </QuickAnswer>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-ink mt-12">
-            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
+          <div className="space-y-6 text-body leading-[1.8] text-ink mt-12">
+            <h2 className="text-h3 font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
               What happened to Searchmetrics
             </h2>
             <p>
@@ -142,7 +142,7 @@ export default function SearchmetricsVsSealmetricsPage() {
               no interest in your answer.
             </p>
 
-            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
+            <h2 className="text-h3 font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
               Two names, two categories
             </h2>
             <p>
@@ -152,7 +152,7 @@ export default function SearchmetricsVsSealmetricsPage() {
             </p>
 
             <div className="overflow-x-auto my-8">
-              <table className="w-full border-collapse text-[0.95rem]">
+              <table className="w-full border-collapse text-small">
                 <thead>
                   <tr className="border-b border-line-light-2">
                     <th className="text-left py-3 pr-4 font-medium text-ink"></th>
@@ -200,7 +200,7 @@ export default function SearchmetricsVsSealmetricsPage() {
               what happens after the click. Neither replaces the other.
             </p>
 
-            <h2 className="text-[1.5rem] font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
+            <h2 className="text-h3 font-semibold tracking-[-0.03em] text-ink mt-10 mb-4">
               What Sealmetrics measures
             </h2>
             <p>
@@ -256,12 +256,12 @@ export default function SearchmetricsVsSealmetricsPage() {
         </div>
       </article>
 
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
-          <h2 className="text-[1.75rem] font-semibold tracking-[-0.03em] text-ink leading-[1.25] mb-4">
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
+          <h2 className="text-title font-semibold tracking-[-0.03em] text-ink leading-[1.25] mb-4">
             If it was analytics you were looking for
           </h2>
-          <p className="text-[1.05rem] leading-[1.8] text-ink mb-8">
+          <p className="text-body leading-[1.8] text-ink mb-8">
             Most people who land on this page wanted an SEO platform, and
             Conductor is the honest answer for them. If you came looking for
             cookieless analytics that measures in aggregate and stores nothing
@@ -270,18 +270,18 @@ export default function SearchmetricsVsSealmetricsPage() {
           <div data-md="skip" className="flex flex-col sm:flex-row sm:items-center gap-4">
             <Link
               href="/demo"
-              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-[15px] font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
             >
               Book a Demo
             </Link>
             <Link
               href="/pricing"
-              className="text-[0.95rem] text-ink no-underline border-b border-line-light-2 pb-0.5 hover:text-ink transition-colors w-fit"
+              className="text-small text-ink no-underline border-b border-line-light-2 pb-0.5 hover:text-ink transition-colors w-fit"
             >
               See pricing — from €499/mo billed annually
             </Link>
           </div>
-          <p className="text-[0.9rem] leading-[1.7] text-muted-light mt-6">
+          <p className="text-small leading-[1.7] text-muted-light mt-6">
             Not sure yet? Start with{" "}
             <Link href="/complete-data" className="underline">
               what measured, not modelled, means

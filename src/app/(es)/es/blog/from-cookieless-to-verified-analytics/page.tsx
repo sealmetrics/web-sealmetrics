@@ -83,7 +83,7 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
 
 export default function FromCookielessToVerifiedAnalyticsPage() {
   const dates = postDates(SLUG, "es");
@@ -104,17 +104,17 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Producto
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">{HEADLINE}</h1>
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">{HEADLINE}</h1>
             <PostByline {...dates} readTime="7 min de lectura" authorName="Sealmetrics" authorUrl="/es/about" locale="es" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             <Link href="/es" className={link}>Sealmetrics, analítica verificada para agentes de IA</Link>, cambió su
             enfoque en diciembre de 2026. Apostamos a que el próximo lector de tu analítica es un agente que decide con
             ella cada hora, y que un agente es tan bueno como los datos en los que confía. Por eso construimos para
@@ -123,8 +123,8 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Conclusiones clave</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Nuestra apuesta: el próximo lector de tu analítica es un agente que decide con ella, hora tras hora.</li>
               <li>Un agente que actúa con datos incorrectos se desvía más con cada decisión. Necesita datos en los que confiar: medidos, no modelados.</li>
               <li>Verificada significa que puedes comparar las cifras con tus propios registros. No es una certificación.</li>
@@ -133,7 +133,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <h2 className={h2}>El próximo lector de tu analítica es un agente</h2>
             <p>
               Un equipo ya no tiene que abrir un panel para encontrar una respuesta. Puede preguntar a un asistente de
@@ -203,7 +203,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             <blockquote className="border-l-2 border-warm-200 pl-5 font-serif italic text-text-secondary">
               «Nunca dejaremos de ser privacy-first. Siempre lo seremos. Pero privacy ya no es nuestro motor, es nuestro
               core.»
-              <footer className="mt-2 text-[0.9rem] not-italic text-text-tertiary">Rafa Jiménez, fundador</footer>
+              <footer className="mt-2 text-small not-italic text-text-tertiary">Rafa Jiménez, fundador</footer>
             </blockquote>
             <p>
               No dejamos atrás la privacidad. La pasamos del argumento de venta a la base del producto. Sealmetrics no
@@ -255,17 +255,17 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Lecturas relacionadas
             </h2>
             <div className="space-y-4">
               <div>
-                <Link href="/es/blog/consent-mode-measured-vs-modelled" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/consent-mode-measured-vs-modelled" className={`text-small ${link}`}>
                   Consent Mode: qué mide GA4 y qué modela
                 </Link>
               </div>
               <div>
-                <Link href="/es/blog/last-click-vs-modelled-attribution" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/last-click-vs-modelled-attribution" className={`text-small ${link}`}>
                   Último clic frente a atribución modelada: en qué acierta cada una
                 </Link>
               </div>

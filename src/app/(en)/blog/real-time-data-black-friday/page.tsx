@@ -56,7 +56,7 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
 
 export default function RealTimeBlackFridayPage() {
   const dates = postDates(SLUG);
@@ -78,23 +78,23 @@ export default function RealTimeBlackFridayPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Product
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">{HEADLINE}</h1>
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">{HEADLINE}</h1>
             <PostByline {...dates} readTime="4 min read" authorName="Rafa Jiménez" authorUrl="/authors/rafa-jimenez" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Real-time data held up through Black Friday and Cyber Monday 2026: reports and the API kept reading hits as they were processed during the busiest days of the year for online retail. It matters more with AI agents, which decide on the data they read each time they ask. There is no separate live view: it is the same aggregated report, without waiting for a daily batch.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Real-time data held up through Black Friday and Cyber Monday 2026, in the reports and the API.</li>
               <li>An AI agent decides with what it reads each time it asks, so yesterday&apos;s figure arrives late.</li>
               <li>New hits normally appear in reports within 2 minutes. That is a typical figure, not a guaranteed latency.</li>
@@ -102,7 +102,7 @@ export default function RealTimeBlackFridayPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               It holds up on Black Friday. The week with the most traffic of the year is the week you most need to know what is happening on your site. It is also the week when a tool is most likely to struggle. This year, through Black Friday and Cyber Monday 2026, our real-time data held up.
             </p>

@@ -45,14 +45,14 @@ export default function ConsentBannerImpactPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Consent Banner Impact" }]} />
       <JsonLd data={articleSchema({ headline: "How Consent Banners Reduce What Your Analytics Measures", description: "Consent banners hide part of your traffic from analytics — and even accepted cookies often arrive too late for attribution.", ...dates, url: "/blog/consent-banner-impact-on-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Consent Banner Impact", url: "/blog/consent-banner-impact-on-analytics" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Data Quality
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             How Consent Banners Reduce What Your Analytics Measures
           </h1>
           <PostByline
@@ -64,10 +64,10 @@ export default function ConsentBannerImpactPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>In our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies, and the share varies by country, sector and banner design. These visitors become completely invisible to cookie-based analytics.</li>
             <li>Of those who do accept cookies, 40% don&apos;t accept on the first pageview — the landing page where the traffic source is captured — so part of the traffic you do track arrives with no source.</li>
             <li>Cookie rejection is not random: privacy-conscious users tend to be more tech-savvy with higher purchasing power, introducing systematic demographic bias into your data.</li>
@@ -75,7 +75,7 @@ export default function ConsentBannerImpactPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             Since <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener noreferrer">GDPR</a> enforcement began in 2018, every European website that
             uses cookies must ask for consent before tracking. The{" "}
@@ -86,7 +86,7 @@ export default function ConsentBannerImpactPage() {
             — aggregate measurement that does not rely on cookies or store anything on the device.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The numbers: how much data consent banners cost
           </h2>
 
@@ -105,7 +105,7 @@ export default function ConsentBannerImpactPage() {
               ].map((item) => (
                 <div
                   key={item.label}
-                  className="flex justify-between gap-4 text-[0.9rem]"
+                  className="flex justify-between gap-4 text-small"
                 >
                   <span className="text-text-secondary">{item.label}</span>
                   <span className="font-mono text-text-primary font-medium">
@@ -114,7 +114,7 @@ export default function ConsentBannerImpactPage() {
                 </div>
               ))}
             </div>
-            <p className="text-[0.8rem] text-text-tertiary mt-4">
+            <p className="text-small text-text-tertiary mt-4">
               Our experience with clients, not a study. Rejection varies by
               country and by banner design; we don&apos;t publish per-country
               figures. Measure your own site to know.
@@ -134,7 +134,7 @@ export default function ConsentBannerImpactPage() {
             compound on top of this.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The hidden bias: who rejects cookies?
           </h2>
 
@@ -155,7 +155,7 @@ export default function ConsentBannerImpactPage() {
 
           <CommercialModule hook="Consent rejection is different on every site — see where your own traffic sits." />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The impact on attribution and revenue
           </h2>
 
@@ -181,7 +181,7 @@ export default function ConsentBannerImpactPage() {
             conversions&rdquo; and &ldquo;the CRM shows 340.&rdquo;
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The second-page problem: when cookies arrive too late
           </h2>
 
@@ -209,7 +209,7 @@ export default function ConsentBannerImpactPage() {
             Sealmetrics.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The solution is architectural, not tactical
           </h2>
 
@@ -268,19 +268,19 @@ export default function ConsentBannerImpactPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/cookieless-analytics-explained"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Cookieless Analytics Explained: How to Measure Without Cookies
             </Link>
             <Link
               href="/blog/ga4-data-sampling-problem"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               GA4 Data Sampling: Why Your Traffic Numbers Are Wrong
             </Link>

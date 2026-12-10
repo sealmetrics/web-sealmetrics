@@ -44,14 +44,14 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Cuándo necesita banner la analítica" }]} locale="es" />
       <JsonLd data={articleSchema({ headline: "Cuándo necesita banner la analítica: qué dicen el RGPD y la ePrivacy", description: "¿Cuándo puede funcionar la analítica sin banner de consentimiento según el RGPD y ePrivacy? Base jurídica, criterios de la CNIL y condiciones técnicas.", ...dates, url: "/es/blog/gdpr-analytics-without-consent", category: "Regulación", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "Analítica RGPD sin consentimiento", url: "/es/blog/gdpr-analytics-without-consent" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Regulación
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             Cuándo necesita banner la analítica: qué dicen el RGPD y la ePrivacy
           </h1>
           <PostByline
@@ -64,10 +64,10 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Conclusiones clave
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>La analítica sin consentimiento puede ser posible con condiciones: el RGPD ofrece el interés legítimo (art. 6(1)(f)) y, en ePrivacy, leer información del dispositivo sigue siendo acceso según el art. 5(3), así que todo depende de la exención de medición de audiencia que aplique tu autoridad.</li>
             <li>La CNIL ha publicado criterios específicos para analítica exenta de consentimiento: solo output estadístico anónimo, sin cross-site tracking, sin uso publicitario y, como mínimo, anonimización de IP.</li>
             <li>Hay que cumplir seis requisitos técnicos: sin cookies, sin localStorage, sin identificador persistente, nada que identifique directamente a una persona, solo first-party y residencia de dato en UE — cualquier fallo invalida el enfoque.</li>
@@ -76,7 +76,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             La idea de que la analítica web siempre requiere un banner de
             consentimiento está extendida&mdash; y es errónea. Bajo condiciones
@@ -96,7 +96,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
             dispositivos de los usuarios).
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             La base jurídica para analítica sin consentimiento
           </h2>
 
@@ -132,7 +132,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
             dispositivos.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Qué dice realmente la directiva ePrivacy
           </h2>
 
@@ -165,7 +165,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
             resuelta.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Criterios de exención de la CNIL para medición de audiencia
           </h2>
 
@@ -182,27 +182,27 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
           </p>
 
           <ul className="space-y-2 pl-0 list-none">
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               La herramienta debe usarse exclusivamente para producir datos estadísticos anónimos
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               El dato debe limitarse a lo estrictamente necesario para medir audiencia
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               El dato no debe combinarse con otras operaciones de tratamiento ni compartirse con terceros
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               Cualquier identificador de visitante debe limitarse a un único sitio o app y no usarse para tracking entre sitios
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               Las direcciones IP deben anonimizarse o no almacenarse más allá de lo necesario para geolocalización a nivel de ciudad
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               Los usuarios deben ser informados sobre el tracking y se les debe ofrecer un mecanismo para optar por no participar
             </li>
@@ -229,7 +229,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
             hook="¿Tu analítica actual guarda algo en el dispositivo de tus visitantes? En una demo repasamos qué recoge Sealmetrics y nuestra autoevaluación frente a los criterios de la CNIL."
           />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Requisitos técnicos para analítica sin consentimiento
           </h2>
 
@@ -240,27 +240,27 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
           </p>
 
           <ul className="space-y-2 pl-0 list-none">
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">Sin cookies</strong> &mdash; ni first-party ni third-party de ningún tipo
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">Sin localStorage ni sessionStorage</strong> &mdash; sin persistencia de dato cliente
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">Sin huella persistente</strong> &mdash; sin ningún identificador construido con características del dispositivo que persista en el tiempo o se pueda enlazar entre días o entre webs
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">Nada que identifique directamente a una persona</strong> &mdash; sin almacenar IPs, sin perfiles a nivel de usuario
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">Solo first-party</strong> &mdash; dato recogido por el dueño del sitio, sin compartir con plataformas de terceros
             </li>
-            <li className="flex items-start gap-3 text-[0.95rem]">
+            <li className="flex items-start gap-3 text-small">
               <span className="text-text-tertiary shrink-0">&mdash;</span>
               <strong className="font-semibold text-text-primary">Residencia UE</strong> &mdash; todo el procesamiento y almacenamiento dentro de la Unión Europea
             </li>
@@ -281,7 +281,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
             debe ser cookieless por arquitectura, no por configuración.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             ¿Y el EU Digital Omnibus?
           </h2>
 
@@ -312,7 +312,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
             no hacia restringirla más.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Cómo está construido Sealmetrics
           </h2>
 
@@ -386,19 +386,19 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
         />
 
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Artículos relacionados
           </h3>
           <div className="space-y-3">
             <Link
               href="/es/blog/consent-banner-impact-on-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Cómo los banners de consentimiento reducen lo que mide tu analítica
             </Link>
             <Link
               href="/es/blog/cookieless-analytics-explained"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Analítica cookieless explicada: cómo medir sin cookies
             </Link>

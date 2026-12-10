@@ -74,7 +74,7 @@ export default function Page() {
       <LogosStripEs />
       
       <section className="bg-paper-white border-t border-line-light py-12">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <QuickAnswer label="Respuesta rápida">
             <p>
               Sealmetrics es analítica web agregada y sin cookies para equipos europeos que

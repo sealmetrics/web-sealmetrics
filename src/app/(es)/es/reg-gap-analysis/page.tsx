@@ -148,19 +148,19 @@ export default function RegGapAnalysisEsPage() {
 
       {/* HERO */}
       <section className="bg-paper border-b border-line-light">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-10 pt-20 pb-24 md:pt-28 md:pb-32">
-          <div className="max-w-[920px]">
+        <div className="max-w-page mx-auto px-5 sm:px-10 pt-20 pb-20 md:pt-28 pb-20">
+          <div className="max-w-mid">
             <span className="eyebrow mb-6 block">Análisis de brechas regulatorias</span>
             <h1
               className="font-semibold leading-[1.05] tracking-[-0.035em] text-ink"
-              style={{ fontSize: "clamp(44px, 6.4vw, 88px)" }}
+              style={{ fontSize: "var(--text-close)" }}
             >
               Encuentra dónde tu analítica{" "}
               <em className="italic-accent">
                 se sale del cumplimiento.
               </em>
             </h1>
-            <p className="mt-8 text-[19px] leading-[1.6] text-muted-light max-w-[68ch]">
+            <p className="mt-8 text-lede leading-[1.6] text-muted-light max-w-[68ch]">
               «Conforme con el RGPD» es una afirmación, no una auditoría. Un análisis de brechas mapea tu
               stack de analítica contra cada requisito que realmente debe cumplir —ePrivacy, RGPD, la AEPD
               española, PECR del Reino Unido— y muestra exactamente dónde se queda corto. Abajo está el
@@ -169,18 +169,18 @@ export default function RegGapAnalysisEsPage() {
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
                 href="/es/audit"
-                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-[15px] font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
+                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
               >
                 Consigue una auditoría gratis →
               </Link>
               <Link
                 href="/es/demo"
-                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-[15px] font-medium text-ink no-underline transition hover:bg-paper-white"
+                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white"
               >
                 Reserva una demo
               </Link>
             </div>
-            <p className="font-mono text-[11px] text-muted-light uppercase tracking-[0.12em] mt-8">
+            <p className="font-mono text-label text-muted-light uppercase tracking-[0.12em] mt-8">
               RGPD · ePrivacy · AEPD · PECR (Reino Unido)
             </p>
           </div>
@@ -208,20 +208,20 @@ export default function RegGapAnalysisEsPage() {
       <LogosStripEs />
 
       {/* MATRIZ DE REQUISITOS */}
-      <section className="py-24 border-t border-line-light bg-paper-white">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-10">
-          <div className="max-w-[760px] mb-16">
+      <section className="border-t border-line-light bg-paper-white py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-10">
+          <div className="max-w-text mb-16">
             <span className="eyebrow mb-5 block">El marco</span>
             <h2
               className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
-              style={{ fontSize: "clamp(36px, 4.4vw, 60px)" }}
+              style={{ fontSize: "var(--text-h1)" }}
             >
               Ocho requisitos,{" "}
               <em className="italic-accent">
                 una auditoría honesta.
               </em>
             </h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-muted-light">
+            <p className="mt-6 text-body leading-[1.6] text-muted-light">
               Para cada requisito: qué exige la ley, dónde abre una brecha un stack típico de GA4 o Adobe, y
               cómo la aborda Sealmetrics. Es la capa de cumplimiento detrás del{" "}
               <Link href="/es/glossary/gdpr-analytics-compliance" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">
@@ -233,20 +233,20 @@ export default function RegGapAnalysisEsPage() {
           <div className="grid md:grid-cols-2 gap-6">
             {requirements.map((r) => (
               <div key={r.title} className="rounded-card border border-line-light bg-paper p-7">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] font-semibold text-brand">
+                <span className="font-mono text-label uppercase tracking-[0.14em] font-semibold text-brand">
                   {r.reg}
                 </span>
-                <h3 className="mt-3 text-[21px] font-semibold text-ink leading-[1.2]">{r.title}</h3>
-                <p className="mt-3 text-[14px] leading-[1.6] text-muted-light">{r.demand}</p>
+                <h3 className="mt-3 text-lede font-semibold text-ink leading-[1.2]">{r.title}</h3>
+                <p className="mt-3 text-small leading-[1.6] text-muted-light">{r.demand}</p>
                 <div className="mt-5 pt-5 border-t border-line-light space-y-3">
-                  <div className="flex gap-3 text-[14px] leading-[1.5]">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.1em] font-semibold text-negative-light pt-0.5 w-[62px] shrink-0">
+                  <div className="flex gap-3 text-small leading-[1.5]">
+                    <span className="font-mono text-label uppercase tracking-[0.1em] font-semibold text-negative-light pt-0.5 w-[62px] shrink-0">
                       Brecha
                     </span>
                     <span className="text-muted-light">{r.gap}</span>
                   </div>
-                  <div className="flex gap-3 text-[14px] leading-[1.5]">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.1em] font-semibold text-brand pt-0.5 w-[62px] shrink-0">
+                  <div className="flex gap-3 text-small leading-[1.5]">
+                    <span className="font-mono text-label uppercase tracking-[0.1em] font-semibold text-brand pt-0.5 w-[62px] shrink-0">
                       Sealmetrics
                     </span>
                     <span className="text-ink font-medium">{r.close}</span>
@@ -259,22 +259,22 @@ export default function RegGapAnalysisEsPage() {
       </section>
 
       {/* AUTOEVALUACIÓN */}
-      <section className="py-24 border-t border-line-light bg-paper">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-10 grid md:grid-cols-[1fr_1.1fr] gap-16 items-start">
+      <section className="border-t border-line-light bg-paper py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-10 grid md:grid-cols-[1fr_1.1fr] gap-16 items-start">
           <div>
             <span className="eyebrow mb-5 block">Puntúa tu stack</span>
             <h2
               className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
-              style={{ fontSize: "clamp(32px, 3.8vw, 48px)" }}
+              style={{ fontSize: "var(--text-h1)" }}
             >
               Una autoevaluación de dos minutos.
             </h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-muted-light">
+            <p className="mt-6 text-body leading-[1.6] text-muted-light">
               Responde estas seis preguntas sobre tu analítica actual. Cada <strong>«sí»</strong> es una
               brecha abierta contra uno de los requisitos de arriba.
             </p>
             <div className="mt-8 rounded-card border border-line-light-2 bg-paper-white p-6">
-              <p className="text-[14px] leading-[1.6] text-muted-light">
+              <p className="text-small leading-[1.6] text-muted-light">
                 <strong className="text-ink">0 brechas</strong> — ninguna de estas seis brechas habituales está abierta en tu medición.{" "}
                 <br />
                 <strong className="text-ink">1–2 brechas</strong> — riesgo de configuración; conviene una
@@ -286,7 +286,7 @@ export default function RegGapAnalysisEsPage() {
             <div className="mt-8">
               <Link
                 href="/es/audit"
-                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-[15px] font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
+                className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
               >
                 Consigue una auditoría gratis →
               </Link>
@@ -295,10 +295,10 @@ export default function RegGapAnalysisEsPage() {
           <ol className="space-y-4">
             {scoreQuestions.map((q, i) => (
               <li key={q} className="flex gap-4 rounded-card border border-line-light bg-paper-white p-5">
-                <span className="font-mono text-[13px] font-semibold text-brand pt-0.5 tabular-nums">
+                <span className="font-mono text-small font-semibold text-brand pt-0.5 tabular-nums">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="text-[15px] leading-[1.5] text-ink">{q}</span>
+                <span className="text-small leading-[1.5] text-ink">{q}</span>
               </li>
             ))}
           </ol>
@@ -306,17 +306,17 @@ export default function RegGapAnalysisEsPage() {
       </section>
 
       {/* CONTEXTO / ENLACES */}
-      <section className="py-24 border-t border-line-light bg-paper-white">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-10">
-          <div className="max-w-[760px]">
+      <section className="border-t border-line-light bg-paper-white py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-10">
+          <div className="max-w-text">
             <span className="eyebrow mb-5 block">Del análisis a la evidencia</span>
             <h2
               className="font-semibold leading-[1.1] tracking-[-0.03em] text-ink"
-              style={{ fontSize: "clamp(32px, 3.8vw, 48px)" }}
+              style={{ fontSize: "var(--text-h1)" }}
             >
               Un análisis de brechas solo sirve si puedes probar el cierre.
             </h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-muted-light">
+            <p className="mt-6 text-body leading-[1.6] text-muted-light">
               Cerrar una brecha sobre el papel es una cosa; producir la documentación que un DPO o un
               regulador aceptará es otra. Nosotros publicamos la evidencia: la postura de{" "}
               <Link href="/es/security" className="text-brand no-underline border-b border-line-light-2 hover:border-acid-ink">

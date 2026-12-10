@@ -170,13 +170,13 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
           })),
         })}
       />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Comparisons
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               8 Best Enterprise Analytics Platforms in 2026
             </h1>
             <PostByline
@@ -187,10 +187,10 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
           </header>
 
           <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">
               Key Takeaways
             </h2>
-            <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+            <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>
                 Enterprise analytics in 2026 splits into two categories:
                 cookie-dependent platforms (GA4, GA360, Adobe, Piwik PRO,
@@ -221,7 +221,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Choosing an enterprise analytics platform in 2026 is more
               complicated than it was five years ago. The market has fragmented.
@@ -246,7 +246,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               to help you match the right tool to your specific requirements.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What makes enterprise analytics different
             </h2>
 
@@ -292,7 +292,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
 
             {/* Summary table */}
             <div className="overflow-x-auto my-8">
-              <table className="w-full text-[0.8rem]">
+              <table className="w-full text-small">
                 <thead>
                   <tr className="border-b border-warm-200">
                     <th className="text-left py-3 pr-4 text-text-tertiary font-medium">
@@ -318,10 +318,10 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
                       <td className="py-3 pr-4 text-text-body font-medium">
                         {p.name}
                       </td>
-                      <td className="py-3 pr-4 text-text-body font-mono text-[0.75rem]">
+                      <td className="py-3 pr-4 text-text-body font-mono text-label">
                         {p.pricing}
                       </td>
-                      <td className="py-3 pr-4 text-text-body font-mono text-[0.75rem]">
+                      <td className="py-3 pr-4 text-text-body font-mono text-label">
                         {p.euDataCapture}
                       </td>
                       <td className="py-3 pr-4 text-text-secondary">
@@ -334,7 +334,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
             </div>
 
             {/* Individual platform sections */}
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               1. Google Analytics 4 (GA4)
             </h2>
 
@@ -393,7 +393,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               pricing.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               2. Google Analytics 360 (GA360)
             </h2>
 
@@ -443,7 +443,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               </Link>
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               3. Adobe Analytics
             </h2>
 
@@ -493,7 +493,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
             hook="Shortlisting enterprise platforms? See cookieless analytics at \u20ac499/mo, billed annually, next to the six-figure incumbents — live, on your traffic."
           />
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               4. Sealmetrics
             </h2>
 
@@ -565,7 +565,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               </Link>
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               5. Piwik PRO
             </h2>
 
@@ -618,7 +618,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               </Link>
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               6. Matomo
             </h2>
 
@@ -654,7 +654,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               open-source transparency over managed convenience.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               7. Amplitude
             </h2>
 
@@ -690,7 +690,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               handled by a separate tool.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               8. Mixpanel
             </h2>
 
@@ -726,7 +726,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
               evaluation.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               How to choose the right platform
             </h2>
 
@@ -789,25 +789,25 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
 
           {/* Related */}
           <div className="mt-16 pt-10 border-t border-warm-100">
-            <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+            <h3 className="font-serif text-body font-medium text-text-primary mb-4">
               Related articles
             </h3>
             <div className="space-y-3">
               <Link
                 href="/blog/ga4-alternatives-enterprise"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 7 GA4 Alternatives for eCommerce Teams in 2026
               </Link>
               <Link
                 href="/blog/why-ga4-misses-traffic"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Why GA4 Doesn&apos;t See Part of Your Traffic
               </Link>
               <Link
                 href="/blog/cookieless-analytics-explained"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Cookieless Analytics Explained: How to Measure Without Cookies
               </Link>

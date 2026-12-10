@@ -113,7 +113,7 @@ export default function CareersPage() {
 
       {/* Hero */}
       <section className="bg-paper-white pt-24 md:pt-28 pb-16">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8 text-center">
+        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Work with us
           </span>
@@ -122,7 +122,7 @@ export default function CareersPage() {
           </h1>
           <p
             className="text-ink-soft mt-8 mx-auto max-w-[62ch] leading-[1.55]"
-            style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
+            style={{ fontSize: "var(--text-lede)" }}
           >
             No PDF uploads. No cover letters. No forms asking for your address
             and your salary history. Pick the team you want to join and share
@@ -132,7 +132,7 @@ export default function CareersPage() {
           <div className="mt-9">
             <a
               href="#apply"
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-pill shadow-acid text-[15px] font-semibold text-black bg-acid no-underline hover:-translate-y-px transition"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-pill shadow-acid text-small font-semibold text-black bg-acid no-underline hover:-translate-y-px transition"
             >
               Apply With Public Links →
             </a>
@@ -141,15 +141,15 @@ export default function CareersPage() {
       </section>
 
       {/* Why no CVs */}
-      <section className="bg-white border-t border-warm-100 py-24">
-        <div className="max-w-[900px] mx-auto px-5 sm:px-8">
+      <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Why we hire this way
           </span>
           <h2 className="h-section mt-5" style={{ maxWidth: "24ch" }}>
             The standard hiring funnel collects data <em>it never needed.</em>
           </h2>
-          <div className="mt-8 space-y-6 text-[17px] leading-[1.7] text-ink">
+          <div className="mt-8 space-y-6 text-body leading-[1.7] text-ink">
             <p>
               A typical application asks for a PDF with your address, your
               photo, your full employment history — then stores it in an ATS
@@ -182,8 +182,8 @@ export default function CareersPage() {
       </section>
 
       {/* Teams */}
-      <section className="bg-paper-white border-t border-warm-100 py-24">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
+      <section className="bg-paper-white border-t border-warm-100 py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             The teams
           </span>
@@ -196,10 +196,10 @@ export default function CareersPage() {
                 key={team.name}
                 className="bg-white border border-warm-100 rounded-xl p-7"
               >
-                <h3 className="text-[17px] font-semibold text-ink tracking-[-0.01em]">
+                <h3 className="text-body font-semibold text-ink tracking-[-0.01em]">
                   {team.name}
                 </h3>
-                <p className="text-[14.5px] text-ink-soft leading-[1.6] mt-2.5">
+                <p className="text-small text-ink-soft leading-[1.6] mt-2.5">
                   {team.desc}
                 </p>
               </div>
@@ -209,8 +209,8 @@ export default function CareersPage() {
       </section>
 
       {/* What counts as signal */}
-      <section className="bg-white border-t border-warm-100 py-24">
-        <div className="max-w-[900px] mx-auto px-5 sm:px-8">
+      <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             What we look at
           </span>
@@ -227,10 +227,10 @@ export default function CareersPage() {
                   —
                 </span>
                 <div>
-                  <h3 className="text-[16px] font-semibold text-ink tracking-[-0.01em]">
+                  <h3 className="text-body font-semibold text-ink tracking-[-0.01em]">
                     {s.label}
                   </h3>
-                  <p className="text-[15px] text-ink-soft leading-[1.6] mt-1">
+                  <p className="text-small text-ink-soft leading-[1.6] mt-1">
                     {s.desc}
                   </p>
                 </div>
@@ -241,8 +241,8 @@ export default function CareersPage() {
       </section>
 
       {/* Apply */}
-      <section id="apply" className="bg-paper-white border-t border-warm-100 py-24">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <section id="apply" className="bg-paper-white border-t border-warm-100 py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-14 lg:gap-20 items-start">
             <div>
               <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
@@ -270,14 +270,14 @@ export default function CareersPage() {
                   },
                 ].map((step) => (
                   <div key={step.n} className="flex gap-5">
-                    <span className="font-mono text-[12px] font-semibold text-brand tracking-[0.08em] pt-1">
+                    <span className="font-mono text-label font-semibold text-brand tracking-[0.08em] pt-1">
                       {step.n}
                     </span>
                     <div>
-                      <h3 className="text-[16px] font-semibold text-ink tracking-[-0.01em]">
+                      <h3 className="text-body font-semibold text-ink tracking-[-0.01em]">
                         {step.t}
                       </h3>
-                      <p className="text-[14.5px] text-ink-soft leading-[1.6] mt-1">
+                      <p className="text-small text-ink-soft leading-[1.6] mt-1">
                         {step.d}
                       </p>
                     </div>
@@ -293,8 +293,8 @@ export default function CareersPage() {
       </section>
 
       {/* FAQ */}
-      <section className="bg-white border-t border-warm-100 py-24">
-        <div className="max-w-[900px] mx-auto px-5 sm:px-8">
+      <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
             Questions
           </span>
@@ -307,16 +307,16 @@ export default function CareersPage() {
                 key={item.question}
                 className="pb-8 border-b border-warm-100 last:border-0 last:pb-0"
               >
-                <h3 className="text-[17px] font-semibold text-ink tracking-[-0.01em]">
+                <h3 className="text-body font-semibold text-ink tracking-[-0.01em]">
                   {item.question}
                 </h3>
-                <p className="text-[15px] text-ink-soft leading-[1.65] mt-2.5">
+                <p className="text-small text-ink-soft leading-[1.65] mt-2.5">
                   {item.answer}
                 </p>
               </div>
             ))}
           </div>
-          <p className="text-[15px] text-ink-soft leading-[1.65] mt-10">
+          <p className="text-small text-ink-soft leading-[1.65] mt-10">
             Curious about the product itself? Get the dashboard with the{" "}
             <Link href="/demo-access" className="text-brand">
               demo account

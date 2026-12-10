@@ -115,13 +115,13 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const h3 = "font-serif text-[1.15rem] font-medium text-text-primary mt-8 mb-3";
-const h4 = "font-serif text-[1rem] font-semibold text-text-primary mt-6 mb-2";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const h3 = "font-serif text-lede font-medium text-text-primary mt-8 mb-3";
+const h4 = "font-serif text-body font-semibold text-text-primary mt-6 mb-2";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 const code = "font-mono text-[0.9em] bg-paper-white px-1 rounded-chip [overflow-wrap:anywhere]";
-const pre = "font-mono text-[0.85rem] leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
+const pre = "font-mono text-small leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
 const quote = "border-l-2 border-warm-200 pl-5 text-text-secondary";
 
 export default function PrivacyFirstAnalytics2025Page() {
@@ -144,25 +144,25 @@ export default function PrivacyFirstAnalytics2025Page() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".tldr", ".key-takeaways"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Guides
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="16 min read" authorName="Rafa Jiménez" authorUrl="/authors/rafa-jimenez" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Consent banners cost cookie-based analytics part of its data, and not at random. What privacy-first analytics is, the rules behind it, and how to move to it.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li><strong>Browser tracking protections</strong> (Safari&apos;s ITP, Firefox&apos;s ETP) already limit cookie-based measurement; Google dropped its plan to remove third-party cookies from Chrome, so the consent banner — not the browser — is the main source of data loss in the EU</li>
               <li><strong>Cookie rejection</strong> in the EU translates into consent-driven data loss for cookie-based analytics</li>
               <li><strong>Privacy-first analytics</strong> uses cookieless, aggregate measurement: no cookies, nothing stored on the device and no persistent identifier</li>
@@ -170,7 +170,7 @@ export default function PrivacyFirstAnalytics2025Page() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>Sealmetrics is a cookieless analytics platform built for EU eCommerce and hotels. Choose it over Plausible or Matomo when you need aggregate measurement that does not rely on cookies, with last-click revenue attribution and visitor data hosted and processed in the EU.</p>
             <p>Browsers restrict tracking (Safari&apos;s ITP, Firefox&apos;s ETP) and European regulators keep enforcing the GDPR and the cookie rules. Privacy-first analytics is no longer a niche preference; for EU marketing teams it is a data-quality question.</p>
             <p>Cookie-based analytics tools lose data in the EU. Many visitors reject or ignore cookie consent banners — and while a rejection rate is not the same thing as a data loss rate, a real shortfall still reaches your reports, sized by your sector, your brand and your traffic mix. Privacy-first, cookieless analytics takes a different route: no cookies and nothing stored on the device.</p>

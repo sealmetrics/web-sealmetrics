@@ -68,20 +68,20 @@ export function RedirectStub({ to, label }: { to: string; label?: string }) {
       />
       {/* Real meta refresh: works without JS. React hoists <meta> to <head>. */}
       <meta httpEquiv="refresh" content={`0; url=${to}`} />
-      <section className="min-h-[50vh] flex items-center justify-center px-5 py-20 bg-paper-white">
+      <section className="min-h-[50vh] flex items-center justify-center px-5 bg-paper-white py-16 sm:py-20">
         <div className="text-center max-w-[480px]">
-          <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft mb-3">
+          <p className="font-mono text-label uppercase tracking-[0.12em] text-ink-soft mb-3">
             Page moved
           </p>
-          <h1 className="text-[28px] font-semibold text-ink tracking-[-0.02em] mb-4">
-            Redirecting you to <code className="font-mono text-[20px]">{shown}</code>
+          <h1 className="text-title font-semibold text-ink tracking-[-0.02em] mb-4">
+            Redirecting you to <code className="font-mono text-lede">{shown}</code>
           </h1>
           <p className="text-ink-soft mb-6">
             If your browser doesn&apos;t redirect automatically, click below.
           </p>
           <Link
             href={to}
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-ink text-white text-[15px] font-semibold no-underline hover:bg-brand transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-3.5 bg-ink text-white text-small font-semibold no-underline hover:bg-brand transition-colors"
           >
             Continue to {shown} →
           </Link>

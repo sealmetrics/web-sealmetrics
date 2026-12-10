@@ -68,7 +68,7 @@ export function Section({
 
 /** The 1200px column with a 16px gutter, as in the mockup. */
 export function Container({ children, className, narrow }: { children: ReactNode; className?: string; narrow?: boolean }) {
-  return <div className={cx("mx-auto w-[min(1200px,calc(100%_-_32px))]", narrow && "max-w-[760px]", className)}>{children}</div>;
+  return <div className={cx("mx-auto w-[min(var(--container-page),calc(100%_-_32px))]", narrow && "max-w-text", className)}>{children}</div>;
 }
 
 /** Mono uppercase label above a heading. `onDark` uses acid, otherwise acid-ink. */
@@ -76,7 +76,7 @@ export function Eyebrow({ children, onDark, className }: { children: ReactNode; 
   return (
     <p
       className={cx(
-        "m-0 mb-3.5 font-mono text-[12px] uppercase tracking-[0.06em]",
+        "m-0 mb-3.5 font-mono text-label uppercase tracking-[0.06em]",
         onDark ? "text-acid" : "text-acid-ink",
         className,
       )}
@@ -105,7 +105,7 @@ export function H2({ children, className, id }: { children: ReactNode; className
 
 export function H3({ children, className, id }: { children: ReactNode; className?: string; id?: string }) {
   return (
-    <h3 id={id} className={cx("m-0 text-[22px] font-semibold leading-[1.2] tracking-[-0.02em]", className)}>
+    <h3 id={id} className={cx("m-0 text-h3 font-semibold leading-[1.2] tracking-[-0.02em]", className)}>
       {children}
     </h3>
   );
@@ -150,7 +150,7 @@ export function Button({
   "href" | "className" | "children"
 >) {
   const cls = cx(
-    "inline-flex h-[46px] items-center gap-2.5 whitespace-nowrap rounded-pill px-5 text-[15px] font-medium no-underline transition",
+    "inline-flex h-[46px] items-center gap-2.5 whitespace-nowrap rounded-pill px-5 text-small font-medium no-underline transition",
     BUTTON[variant],
     className,
   );
@@ -182,7 +182,7 @@ export function Badge({ children, className }: { children: ReactNode; className?
   return (
     <span
       className={cx(
-        "inline-flex items-center gap-[7px] whitespace-nowrap rounded-pill border border-[rgba(203,255,61,0.35)] bg-acid-dim px-[11px] py-[5px] font-mono text-[12.5px] font-medium text-acid",
+        "inline-flex items-center gap-[7px] whitespace-nowrap rounded-pill border border-[rgba(203,255,61,0.35)] bg-acid-dim px-[11px] py-[5px] font-mono text-label font-medium text-acid",
         className,
       )}
     >

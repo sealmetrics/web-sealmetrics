@@ -82,7 +82,7 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
 
 export default function CookielessAnalyticsForEcommercePageEs() {
   const dates = postDates(SLUG, "es");
@@ -104,13 +104,13 @@ export default function CookielessAnalyticsForEcommercePageEs() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               eCommerce
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline
@@ -122,7 +122,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Las herramientas basadas en cookies pierden a los visitantes que
             rechazan el banner y, con ellos, la foto por canal de la que depende el
             presupuesto de un eCommerce. La analítica sin cookies cuenta visitas y pedidos sin
@@ -133,8 +133,8 @@ export default function CookielessAnalyticsForEcommercePageEs() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Conclusiones clave</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>El rechazo del consentimiento, los ad-blockers y las restricciones de Safari se suman. Cuánto se llevan depende de la tienda y del canal. Medido en la tienda Shopify de Incapto durante 48 días, GA4 no registró el 29% de las visitas ni el 45% de las páginas vistas.</li>
               <li>La analítica sin cookies cuenta eventos de forma agregada, sin identificadores persistentes ni seguimiento individual, y atribuye cada conversión a último clic por canal.</li>
               <li>No guarda nada en el dispositivo y no hay identificador persistente guardado (se vuelve a cifrar cada día en nuestros servidores). Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver{" "}<Link href="/es/gdpr-analytics" className={link}>analítica y RGPD</Link>.</li>
@@ -143,7 +143,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Si llevas un eCommerce en Europa, conoces alguna versión de esta
               reunión. Meta Ads se atribuye 340 conversiones, GA4 enseña 120 y
@@ -309,27 +309,27 @@ export default function CookielessAnalyticsForEcommercePageEs() {
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Lecturas relacionadas
             </h2>
             <div className="space-y-4">
               <div>
-                <Link href="/es/blog/cookieless-analytics-for-dtc" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/cookieless-analytics-for-dtc" className={`text-small ${link}`}>
                   Cómo miden las marcas DTC los ingresos de paid media sin cookies
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">7 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">7 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/why-ga4-misses-traffic" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/why-ga4-misses-traffic" className={`text-small ${link}`}>
                   Por qué GA4 no ve parte de tu tráfico
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Calidad del dato</p>
+                <p className="text-small text-text-tertiary mt-1">Calidad del dato</p>
               </div>
               <div>
-                <Link href="/es/case-studies/incapto" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/case-studies/incapto" className={`text-small ${link}`}>
                   Incapto: lo que GA4 no estaba enseñando
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Caso de éxito</p>
+                <p className="text-small text-text-tertiary mt-1">Caso de éxito</p>
               </div>
             </div>
           </section>

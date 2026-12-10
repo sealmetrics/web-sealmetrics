@@ -30,7 +30,7 @@ export function DiagnosticResultClient() {
       <div className="pt-40 pb-20 text-center">
         <h1
           className="font-semibold text-ink leading-[1.1] tracking-[-0.025em]"
-          style={{ fontSize: "clamp(28px, 3.6vw, 44px)" }}
+          style={{ fontSize: "var(--text-h2)" }}
         >
           Your analytics diagnostic
         </h1>

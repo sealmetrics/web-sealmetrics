@@ -51,33 +51,33 @@ export default function AttributionWindowPage() {
         })}
       />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Attribution Window", url: "/glossary/attribution-window" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Attribution Window</h1>
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Attribution Window</h1>
           </header>
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-              <p className="text-[1rem] text-text-primary font-medium">
+              <p className="text-body text-text-primary font-medium">
                 The time period after a marketing touchpoint during which a subsequent conversion is credited to that touchpoint. Outside the window, the touchpoint receives no credit.
               </p>
             </div>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Default windows by channel</h2>
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Default windows by channel</h2>
             <p>Every channel ships an opinionated default. Google Ads attribution windows default to 30 days for clicks and 1 day for view-through. Meta Ads defaults to 7 days click + 1 day view. GA4 defaults vary by attribution model — 30 days for paid search and social, 90 days for organic. These defaults are configuration choices, not facts; the &ldquo;real&rdquo; window depends on your customer&rsquo;s actual decision cycle.</p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Why the window collapses on Safari</h2>
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Why the window collapses on Safari</h2>
             <p>Cookie-based attribution windows assume the cookie that recorded the original touchpoint survives until the conversion. <Link href="/glossary/intelligent-tracking-prevention" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Safari ITP</Link> caps first-party analytics cookies at 7 days. Any window longer than that is fictional on Safari: the conversion fires after the cookie is gone, the channel attribution defaults to &ldquo;direct&rdquo;, and your dashboard under-counts the original source. Firefox ETP applies the same cap.</p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Last-click on observed events</h2>
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Last-click on observed events</h2>
             <p>Sealmetrics applies <Link href="/glossary/last-click-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">last-click</Link> scoped to the session: each conversion is attributed to the source of the session in which it happened, not to a touchpoint days earlier. There is no window to collapse and no cookie to expire. This produces a different number than a 30-day window — typically simpler and closer to the channel that actually drove the action.</p>
           </div>
           <CommercialModule hook="An attribution window only works on data you actually captured. See cookieless last-click attribution running on your traffic." />
 
           <RelatedGlossaryTerms slug="attribution-window" />
           <div className="mt-10 pt-6 border-t border-warm-100">
-            <p className="text-[0.85rem] text-text-tertiary">
+            <p className="text-small text-text-tertiary">
               Learn more: <Link href="/complete-data" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Measured Data Pillar</Link> &middot; <Link href="/vs-ga4" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Sealmetrics vs GA4</Link>
             </p>
           </div>

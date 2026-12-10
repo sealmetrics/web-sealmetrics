@@ -142,9 +142,9 @@ function normalizeUrl(value: string): string | null {
 const MAX_OTHER_LINKS = 4;
 
 const inputClass =
-  "w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors";
+  "w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors";
 const labelClass =
-  "block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5";
+  "block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5";
 
 export function CareersForm({ locale = "en" }: { locale?: Locale }) {
   const t = COPY[locale];
@@ -227,11 +227,11 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
       <div className="bg-white border border-warm-100 rounded-xl p-8 md:p-9">
         <h3
           className="font-semibold text-ink leading-[1.2] tracking-[-0.02em]"
-          style={{ fontSize: "clamp(20px, 2.2vw, 26px)" }}
+          style={{ fontSize: "var(--text-h3)" }}
         >
           {t.successTitle}
         </h3>
-        <p className="text-[15px] text-ink-soft leading-[1.6] mt-3">
+        <p className="text-small text-ink-soft leading-[1.6] mt-3">
           {t.successBody}
         </p>
       </div>
@@ -254,7 +254,7 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
                 type="button"
                 aria-pressed={selected}
                 onClick={() => setTeam(id)}
-                className={`px-4 py-2.5 rounded-full border text-[14px] leading-none transition-all cursor-pointer ${
+                className={`px-4 py-2.5 rounded-full border text-small leading-none transition-all cursor-pointer ${
                   selected
                     ? "bg-brand text-ink border-brand"
                     : "bg-paper border-warm-100 text-ink hover:border-brand hover:bg-white"
@@ -268,10 +268,10 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
       </fieldset>
 
       <div>
-        <p className="text-[15px] font-semibold text-ink tracking-[-0.01em]">
+        <p className="text-small font-semibold text-ink tracking-[-0.01em]">
           {t.linksTitle}
         </p>
-        <p className="text-[13px] text-ink-soft leading-[1.55] mt-1">
+        <p className="text-small text-ink-soft leading-[1.55] mt-1">
           {t.linksHelper}
         </p>
       </div>
@@ -338,7 +338,7 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
                   onClick={() =>
                     setOthers((prev) => prev.filter((_, j) => j !== i))
                   }
-                  className="w-9 h-9 flex-shrink-0 flex items-center justify-center rounded-md border border-warm-200 text-ink-soft text-[18px] leading-none hover:border-negative-light hover:text-negative-light transition-colors cursor-pointer"
+                  className="w-9 h-9 flex-shrink-0 flex items-center justify-center rounded-md border border-warm-200 text-ink-soft text-body leading-none hover:border-negative-light hover:text-negative-light transition-colors cursor-pointer"
                 >
                   ×
                 </button>
@@ -354,19 +354,19 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
                 prev.length < MAX_OTHER_LINKS ? [...prev, ""] : prev
               )
             }
-            className="mt-2.5 inline-flex items-center gap-2 px-3.5 py-2 rounded-md border border-dashed border-warm-200 text-[13px] font-semibold text-ink-soft hover:border-brand hover:text-brand transition-colors cursor-pointer bg-transparent"
+            className="mt-2.5 inline-flex items-center gap-2 px-3.5 py-2 rounded-md border border-dashed border-warm-200 text-small font-semibold text-ink-soft hover:border-brand hover:text-brand transition-colors cursor-pointer bg-transparent"
           >
-            <span aria-hidden className="text-[15px] leading-none">
+            <span aria-hidden className="text-small leading-none">
               +
             </span>
             {t.addLink}
           </button>
         ) : (
-          <p className="text-[12.5px] text-ink-soft leading-[1.55] mt-2.5">
+          <p className="text-label text-ink-soft leading-[1.55] mt-2.5">
             {t.maxLinks}
           </p>
         )}
-        <p className="text-[12.5px] text-ink-soft leading-[1.55] mt-1.5">
+        <p className="text-label text-ink-soft leading-[1.55] mt-1.5">
           {t.otherHelper}
         </p>
       </div>
@@ -382,7 +382,7 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
         />
         <label
           htmlFor="careers-gdpr"
-          className="text-[12.5px] text-ink-soft leading-relaxed cursor-pointer"
+          className="text-label text-ink-soft leading-relaxed cursor-pointer"
         >
           {t.consent}{" "}
           <a
@@ -403,16 +403,16 @@ export function CareersForm({ locale = "en" }: { locale?: Locale }) {
         locale={locale}
       />
 
-      {error && <p className="text-[13px] text-negative-light">{error}</p>}
+      {error && <p className="text-small text-negative-light">{error}</p>}
 
       <button
         type="submit"
         disabled={submitting || !turnstileToken}
-        className="w-full py-3.5 text-[15px] font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+        className="w-full py-3.5 text-small font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {submitting ? t.submitting : t.submit}
       </button>
-      <p className="text-[12px] text-ink-soft text-center font-mono tracking-[0.04em]">
+      <p className="text-label text-ink-soft text-center font-mono tracking-[0.04em]">
         {t.footnote}
       </p>
     </form>

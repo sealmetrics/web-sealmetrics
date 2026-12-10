@@ -83,8 +83,8 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 
 export default function ConsentModeMeasuredVsModelledPageEs() {
@@ -107,19 +107,19 @@ export default function ConsentModeMeasuredVsModelledPageEs() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Calidad del dato
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="9 min de lectura" authorName="Rafa Jiménez" authorUrl="/es/authors/rafa-jimenez" locale="es" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Con Consent Mode, GA4 mide a los visitantes que aceptan las cookies de
             analítica. Para quienes las rechazan, el modo avanzado envía pings sin
             cookies, y GA4 estima sus usuarios, sesiones y usuarios nuevos con modelado
@@ -129,8 +129,8 @@ export default function ConsentModeMeasuredVsModelledPageEs() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Conclusiones clave</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>El modo básico no envía nada a Google si se rechaza el consentimiento. El avanzado envía pings sin cookies: hora, user agent, referrer, estado del consentimiento e identificadores de clic en anuncios.</li>
               <li>GA4 solo modela usuarios, sesiones y usuarios nuevos por encima de un umbral: 1.000 eventos al día con el almacenamiento de analítica denegado durante 7 días y 1.000 usuarios diarios con él concedido durante 7 de los 28 días anteriores.</li>
               <li>El dato modelado se ve con la identidad de informes Blended y no está en la exportación a BigQuery, las audiencias, los informes de retención ni los segmentos con secuencias.</li>
@@ -139,7 +139,7 @@ export default function ConsentModeMeasuredVsModelledPageEs() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Se suele describir Consent Mode como lo que &ldquo;recupera&rdquo; el dato
               que se lleva el banner de cookies. La descripción es verdad a medias, y la
@@ -172,7 +172,7 @@ export default function ConsentModeMeasuredVsModelledPageEs() {
             </p>
             <p>Cómo se comportan las etiquetas depende de la implantación:</p>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[620px]">
+              <table className="w-full text-small border-collapse min-w-[620px]">
                 <thead>
                   <tr>
                     <th className={th}></th>
@@ -282,27 +282,27 @@ export default function ConsentModeMeasuredVsModelledPageEs() {
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Lecturas relacionadas
             </h2>
             <div className="space-y-4">
               <div>
-                <Link href="/es/blog/why-ga4-shows-direct-none" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/why-ga4-shows-direct-none" className={`text-small ${link}`}>
                   Por qué GA4 muestra tanto tráfico (direct) / (none), y qué lo arregla
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">9 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">9 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/consent-banner-impact-on-analytics" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/consent-banner-impact-on-analytics" className={`text-small ${link}`}>
                   Cómo los banners de consentimiento reducen lo que mide tu analítica
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">6 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">6 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/measure-roas-after-cookie-consent" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/measure-roas-after-cookie-consent" className={`text-small ${link}`}>
                   Cómo medir el ROAS después del consentimiento de cookies: un método en siete pasos
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">10 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">10 min de lectura</p>
               </div>
             </div>
           </section>

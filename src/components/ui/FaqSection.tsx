@@ -28,7 +28,7 @@ export function FaqSection({
     <section className="mt-16 pt-10 border-t border-line-light" aria-labelledby="faq-heading">
       <h2
         id="faq-heading"
-        className="font-semibold tracking-[-0.03em] text-[1.5rem] text-ink mb-8"
+        className="font-semibold tracking-[-0.03em] text-h3 text-ink mb-8"
       >
         {title}
       </h2>
@@ -38,12 +38,12 @@ export function FaqSection({
       <div className="space-y-8">
         {items.map((item) => (
           <div key={item.question}>
-            <h3 className="text-[1.05rem] font-semibold text-ink leading-[1.45] mb-2">
+            <h3 className="text-body font-semibold text-ink leading-[1.45] mb-2">
               {item.question}
             </h3>
             <p
               data-speakable
-              className="faq-answer text-[1rem] leading-[1.75] text-ink"
+              className="faq-answer text-body leading-[1.75] text-ink"
             >
               {item.answer}
             </p>

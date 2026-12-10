@@ -103,13 +103,13 @@ export default function CookielessAnalyticsForHotelsPageEs() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Hoteles
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline
@@ -121,7 +121,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
             />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Un grupo hotelero sabe cuántas reservas directas ha vendido. Lo que no
             sabe es de qué canal vino una parte grande de ellas: en Palladium Hotel
             Group, el 35% de las reservas que registraba GA4. La salida no es otra
@@ -130,8 +130,8 @@ export default function CookielessAnalyticsForHotelsPageEs() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Conclusiones clave</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Con GA4, los grupos hoteleros pierden el canal de una parte relevante de la venta directa: en Palladium Hotel Group, el 35% de las reservas registradas no tenía canal.</li>
               <li>El origen se pierde en tres puntos: el rechazo del consentimiento, la caducidad de cookies que impone Safari y el salto al motor de reservas o a la pasarela de pago.</li>
               <li>La analítica sin cookies cuenta las reservas de forma agregada, sin identificar huéspedes, y atribuye cada una a último clic al origen de la sesión en la que ocurre.</li>
@@ -140,7 +140,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Los directores de venta directa conviven con una versión muy concreta
               del problema de la analítica. El PMS sabe exactamente cuántas reservas
@@ -165,7 +165,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
               cuadra con el PMS.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Por qué una reserva de hotel pierde el origen más que una compra online
             </h2>
             <p>
@@ -204,7 +204,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
               no el huésped el banner.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Cómo cuenta reservas la analítica sin cookies, sin seguir a nadie
             </h2>
             <p>
@@ -233,7 +233,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
               cada sesión.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               El patrón de conciliación con el PMS
             </h2>
             <p>La configuración habitual en un grupo hotelero tiene cinco pasos:</p>
@@ -250,7 +250,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
               <Link href="/es/for/hotels" className={link}>Sealmetrics para hoteles</Link>.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Qué entra en la comparación y qué se queda fuera
             </h2>
             <p>
@@ -270,7 +270,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
               cualquier diferencia.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Qué esperar: lo que midieron Palladium y Dreamplace
             </h2>
             <p>
@@ -288,7 +288,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
               microconversión que más cerca está de la reserva.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               ¿Y el banner de consentimiento?
             </h2>
             <p>
@@ -310,27 +310,27 @@ export default function CookielessAnalyticsForHotelsPageEs() {
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Lecturas relacionadas
             </h2>
             <div className="space-y-4">
               <div>
-                <Link href="/es/blog/cookieless-analytics-explained" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/cookieless-analytics-explained" className={`text-small ${link}`}>
                   Analítica cookieless explicada: cómo medir sin cookies
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">8 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">8 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/consent-banner-impact-on-analytics" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/consent-banner-impact-on-analytics" className={`text-small ${link}`}>
                   Cómo los banners de consentimiento reducen lo que mide tu analítica
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">6 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">6 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/case-studies/dreamplace-hotels" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/case-studies/dreamplace-hotels" className={`text-small ${link}`}>
                   Dreamplace Hotels: paid media con dato real
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Caso de éxito</p>
+                <p className="text-small text-text-tertiary mt-1">Caso de éxito</p>
               </div>
             </div>
           </section>

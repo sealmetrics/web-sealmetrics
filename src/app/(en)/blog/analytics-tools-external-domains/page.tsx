@@ -43,14 +43,14 @@ export default function ExternalDomainsPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Analytics Tools External Domains" }]} />
       <JsonLd data={articleSchema({ headline: "Your Analytics Tool Contacts 7 Domains. Here Is Why That Matters.", description: "Every external domain is a DNS lookup, a privacy risk, and a GDPR liability. We mapped every domain contacted by 9 analytics tools.", ...dates, url: "/blog/analytics-tools-external-domains", category: "Privacy", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Analytics Tools External Domains", url: "/blog/analytics-tools-external-domains" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Privacy
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             Your Analytics Tool Contacts 7 Domains. Here Is Why That Matters.
           </h1>
           <PostByline
@@ -62,10 +62,10 @@ export default function ExternalDomainsPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Adobe Analytics contacts 4 third-party domains per page load, adding 600-1,200 ms of network overhead; GA4 contacts 3 domains costing 450-900 ms.</li>
             <li>Sealmetrics contacts only 1 domain — your own subdomain — with zero third-party requests, zero cross-border transfers, and zero additional DNS lookups.</li>
             <li>Each third-party US domain is a GDPR legal surface requiring Standard Contractual Clauses and a Transfer Impact Assessment.</li>
@@ -73,7 +73,7 @@ export default function ExternalDomainsPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
 
           {/* --- Intro --- */}
           <p>
@@ -93,7 +93,7 @@ export default function ExternalDomainsPage() {
           </p>
 
           {/* --- What we mapped --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What we mapped
           </h2>
 
@@ -106,12 +106,12 @@ export default function ExternalDomainsPage() {
           </p>
 
           {/* --- Results table --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The results
           </h2>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-[0.9rem] border-collapse">
+            <table className="w-full text-small border-collapse">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-2.5 pr-4 text-text-secondary font-medium">Tool</th>
@@ -127,63 +127,63 @@ export default function ExternalDomainsPage() {
                   <td className="py-2.5 px-3 text-center font-mono text-[#267A5E]">1</td>
                   <td className="py-2.5 px-3 text-center font-mono text-[#267A5E]">0</td>
                   <td className="py-2.5 px-3 text-text-body">EU (customer&apos;s subdomain)</td>
-                  <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">collect.yourdomain.com</td>
+                  <td className="py-2.5 font-mono text-small text-text-secondary">collect.yourdomain.com</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Plausible</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">1</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">1</td>
                   <td className="py-2.5 px-3 text-text-body">EU</td>
-                  <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">plausible.io</td>
+                  <td className="py-2.5 font-mono text-small text-text-secondary">plausible.io</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Fathom</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">1</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">1</td>
                   <td className="py-2.5 px-3 text-text-body">US/EU</td>
-                  <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">cdn.usefathom.com</td>
+                  <td className="py-2.5 font-mono text-small text-text-secondary">cdn.usefathom.com</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Simple Analytics</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">1</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">1</td>
                   <td className="py-2.5 px-3 text-text-body">EU</td>
-                  <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">queue.simpleanalyticscdn.com</td>
+                  <td className="py-2.5 font-mono text-small text-text-secondary">queue.simpleanalyticscdn.com</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Piwik PRO</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-text-body">EU/US</td>
-                  <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">yourname.piwik.pro, yourname.containers.piwik.pro</td>
+                  <td className="py-2.5 font-mono text-small text-text-secondary">yourname.piwik.pro, yourname.containers.piwik.pro</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Mixpanel</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-text-body">US</td>
-                  <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">cdn.mxpnl.com, api-js.mixpanel.com</td>
+                  <td className="py-2.5 font-mono text-small text-text-secondary">cdn.mxpnl.com, api-js.mixpanel.com</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">PostHog</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-center font-mono text-text-body">2</td>
                   <td className="py-2.5 px-3 text-text-body">US/EU</td>
-                  <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">us.posthog.com, us-assets.i.posthog.com</td>
+                  <td className="py-2.5 font-mono text-small text-text-secondary">us.posthog.com, us-assets.i.posthog.com</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Google Analytics 4</td>
                   <td className="py-2.5 px-3 text-center font-mono text-negative-light">3</td>
                   <td className="py-2.5 px-3 text-center font-mono text-negative-light">3</td>
                   <td className="py-2.5 px-3 text-text-body">US/EU (CDN)</td>
-                  <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">googletagmanager.com (US), google-analytics.com (EU CDN), region1.google-analytics.com (US)</td>
+                  <td className="py-2.5 font-mono text-small text-text-secondary">googletagmanager.com (US), google-analytics.com (EU CDN), region1.google-analytics.com (US)</td>
                 </tr>
                 <tr className="border-b border-warm-100">
                   <td className="py-2.5 pr-4 text-text-body">Adobe Analytics</td>
                   <td className="py-2.5 px-3 text-center font-mono text-negative-light">4</td>
                   <td className="py-2.5 px-3 text-center font-mono text-negative-light">4</td>
                   <td className="py-2.5 px-3 text-text-body">EU (CDN/AWS)</td>
-                  <td className="py-2.5 font-mono text-[0.82rem] text-text-secondary">assets.adobedtm.com (Akamai CDN), dpm.demdex.net (AWS Dublin), sc.omtrdc.net, d1.sc.omtrdc.net</td>
+                  <td className="py-2.5 font-mono text-small text-text-secondary">assets.adobedtm.com (Akamai CDN), dpm.demdex.net (AWS Dublin), sc.omtrdc.net, d1.sc.omtrdc.net</td>
                 </tr>
               </tbody>
             </table>
@@ -192,67 +192,67 @@ export default function ExternalDomainsPage() {
           {/* Visual: domain count chart */}
           <div className="my-8 space-y-1.5" aria-label="External domain count comparison chart">
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
+              <span className="text-small font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-[#267A5E] w-[80px] shrink-0 text-right">1 (0 3P)</span>
+              <span className="text-label font-mono text-[#267A5E] w-[80px] shrink-0 text-right">1 (0 3P)</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">1 (1 3P)</span>
+              <span className="text-label font-mono text-text-tertiary w-[80px] shrink-0 text-right">1 (1 3P)</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">1 (1 3P)</span>
+              <span className="text-label font-mono text-text-tertiary w-[80px] shrink-0 text-right">1 (1 3P)</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '25%', minWidth: '6px', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">1 (1 3P)</span>
+              <span className="text-label font-mono text-text-tertiary w-[80px] shrink-0 text-right">1 (1 3P)</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '50%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">2 (2 3P)</span>
+              <span className="text-label font-mono text-text-tertiary w-[80px] shrink-0 text-right">2 (2 3P)</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '50%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">2 (2 3P)</span>
+              <span className="text-label font-mono text-text-tertiary w-[80px] shrink-0 text-right">2 (2 3P)</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '50%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[80px] shrink-0 text-right">2 (2 3P)</span>
+              <span className="text-label font-mono text-text-tertiary w-[80px] shrink-0 text-right">2 (2 3P)</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '75%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-negative-light w-[80px] shrink-0 text-right">3 (3 3P)</span>
+              <span className="text-label font-mono text-negative-light w-[80px] shrink-0 text-right">3 (3 3P)</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '100%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-negative-light w-[80px] shrink-0 text-right">4 (4 3P)</span>
+              <span className="text-label font-mono text-negative-light w-[80px] shrink-0 text-right">4 (4 3P)</span>
             </div>
           </div>
 
@@ -263,7 +263,7 @@ export default function ExternalDomainsPage() {
           </p>
 
           {/* --- Performance cost --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The performance cost
           </h2>
 
@@ -297,7 +297,7 @@ export default function ExternalDomainsPage() {
             hook="One domain, zero third parties — collection runs on your own subdomain. Compare that with the domain map your current stack just produced."
           />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The privacy and GDPR cost
           </h2>
 
@@ -331,7 +331,7 @@ export default function ExternalDomainsPage() {
           </p>
 
           {/* --- Data residency --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The data residency question
           </h2>
 
@@ -378,7 +378,7 @@ export default function ExternalDomainsPage() {
           </p>
 
           {/* --- First-party vs third-party --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             First-party vs third-party collection
           </h2>
 
@@ -415,7 +415,7 @@ export default function ExternalDomainsPage() {
           </p>
 
           {/* --- How we mapped --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How we mapped this
           </h2>
 
@@ -423,7 +423,7 @@ export default function ExternalDomainsPage() {
             The test is reproducible. Here are the steps:
           </p>
 
-          <ol className="list-decimal pl-6 space-y-2 text-[1.05rem] leading-[1.8] text-text-body">
+          <ol className="list-decimal pl-6 space-y-2 text-body leading-[1.8] text-text-body">
             <li>
               Open Chrome with a clean profile (no extensions, no cached data).
             </li>
@@ -458,7 +458,7 @@ export default function ExternalDomainsPage() {
           </p>
 
           {/* --- Bottom line --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The bottom line
           </h2>
 
@@ -497,19 +497,19 @@ export default function ExternalDomainsPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/analytics-tools-cookies-cataloged"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Every Cookie Set by Every Major Analytics Tool, Cataloged
             </Link>
             <Link
               href="/blog/analytics-tools-ad-blocker-test"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               We Tested 9 Analytics Tools Against Every Major Ad Blocker
             </Link>

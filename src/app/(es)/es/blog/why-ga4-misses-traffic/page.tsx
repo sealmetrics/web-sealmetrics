@@ -48,14 +48,14 @@ export default function WhyGA4MissesTrafficPageEs() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: TITLE }]} locale="es" />
       <JsonLd data={articleSchema({ headline: TITLE, description: "El rechazo de cookies, los bloqueadores y las restricciones del navegador esconden a GA4 parte de tu tráfico. Cuánto depende de la tienda y del canal; un caso medido enseña la forma del hueco.", ...dates, url: "/es/blog/why-ga4-misses-traffic", category: "Calidad del dato", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: TITLE, url: "/es/blog/why-ga4-misses-traffic" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Calidad del dato
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             {TITLE}
           </h1>
           <PostByline
@@ -68,10 +68,10 @@ export default function WhyGA4MissesTrafficPageEs() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Conclusiones clave
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>GA4 no ve parte de tu tráfico: el rechazo de cookies, los bloqueadores y las restricciones del navegador se llevan cada uno una parte, y el muestreo degrada lo que queda. Cuánto, depende de la tienda y del canal.</li>
             <li>En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y de quienes las aceptan, el 40% no lo hace en la primera página vista, que es donde se registra la fuente del tráfico.</li>
             <li>En Incapto (Shopify, con Consent Mode, 48 días), GA4 no registró el 29% de las visitas ni el 45% de las páginas vistas. El tráfico extra que vio Sealmetrics fue del +11% en directo al +133% en social orgánico.</li>
@@ -80,7 +80,7 @@ export default function WhyGA4MissesTrafficPageEs() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             Abre GA4 y mira las sesiones de ayer. El número que ves no está
             mal, exactamente. Son datos reales de visitantes reales. El
@@ -97,7 +97,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             está en el pilar; este artículo explica el mecanismo que hay debajo.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Tres formas en que GA4 pierde de vista una visita
           </h2>
 
@@ -113,7 +113,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             medirlo, no buscarlo en una tabla.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Capa 1: los visitantes que dicen que no
           </h2>
 
@@ -142,7 +142,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             visitan, así que perderlos no solo encoge tus datos. Los tuerce.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             La capa oculta: cookies que llegan tarde
           </h2>
 
@@ -167,7 +167,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             origen con el que puedas decidir nada.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Capa 2: los bloqueadores paran la etiqueta
           </h2>
 
@@ -192,7 +192,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             entre compradores generalistas.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Capa 3: el navegador erosiona lo que queda
           </h2>
 
@@ -222,7 +222,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             en pie.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Cómo fue el hueco en una tienda concreta
           </h2>
 
@@ -235,10 +235,10 @@ export default function WhyGA4MissesTrafficPageEs() {
           </p>
 
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box my-8">
-            <p className="text-[0.85rem] font-medium text-text-primary mb-4 uppercase tracking-[0.06em]">
+            <p className="text-small font-medium text-text-primary mb-4 uppercase tracking-[0.06em]">
               Incapto: GA4 junto a Sealmetrics
             </p>
-            <div className="space-y-3 font-mono text-[0.9rem]">
+            <div className="space-y-3 font-mono text-small">
               <div className="flex justify-between gap-4">
                 <span className="text-text-secondary">Visitas que GA4 no registró</span>
                 <span className="text-negative-light font-medium">29%</span>
@@ -260,7 +260,7 @@ export default function WhyGA4MissesTrafficPageEs() {
                 <span className="text-text-primary font-medium">95,7%</span>
               </div>
             </div>
-            <p className="text-[0.8rem] text-text-tertiary mt-4">
+            <p className="text-small text-text-tertiary mt-4">
               Una tienda, un periodo. Visitas, páginas vistas y pedidos cubren
               del 14 de junio al 31 de julio de 2026; los datos por canal, del 28
               de julio al 6 de agosto de 2026. Tu hueco será otro: mídelo sobre
@@ -286,7 +286,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             tiene el desglose completo por canal y las salvedades de cada cifra.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Por qué esto no se resuelve dentro de GA4
           </h2>
 
@@ -319,7 +319,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             ping, ni modelado ni de ningún otro tipo.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Cómo es la medición sin cookies
           </h2>
 
@@ -359,7 +359,7 @@ export default function WhyGA4MissesTrafficPageEs() {
             a partir de tu mercado y tus tasas de consentimiento antes de medirla.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             ¿Le pasa solo a GA4?
           </h2>
 
@@ -388,25 +388,25 @@ export default function WhyGA4MissesTrafficPageEs() {
         />
 
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Artículos relacionados
           </h3>
           <div className="space-y-3">
             <Link
               href="/es/blog/consent-banner-impact-on-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Cómo los banners de consentimiento reducen lo que mide tu analítica
             </Link>
             <Link
               href="/es/blog/ga4-data-sampling-problem"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Muestreo de datos en GA4: por qué tus números de tráfico están mal
             </Link>
             <Link
               href="/es/blog/cookieless-analytics-explained"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Analítica cookieless explicada: cómo medir sin cookies
             </Link>

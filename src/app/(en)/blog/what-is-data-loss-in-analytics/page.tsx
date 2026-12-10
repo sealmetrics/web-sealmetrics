@@ -43,14 +43,14 @@ export default function WhatIsDataLossInAnalyticsPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "What Is Data Loss in Analytics?" }]} />
       <JsonLd data={articleSchema({ headline: "What Is Data Loss in Analytics? Causes, Impact, and Solutions", description: "The 4 causes of analytics data loss and how to eliminate them.", ...dates, url: "/blog/what-is-data-loss-in-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "What Is Data Loss in Analytics?", url: "/blog/what-is-data-loss-in-analytics" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Data Quality
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             What Is Data Loss in Analytics? Causes, Impact, and Solutions
           </h1>
           <PostByline
@@ -62,10 +62,10 @@ export default function WhatIsDataLossInAnalyticsPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Analytics data loss compounds through 4 layers: consent rejection, ad blockers, browser restrictions (ITP/ETP) and data sampling. How much each removes depends on the store and the channel. At Incapto, measured over 48 days on Shopify, GA4 did not record 29% of visits.</li>
             <li>Data loss is not inaccuracy — an inaccurate tool misattributes a visit, but a tool with data loss has no record the visit happened at all.</li>
             <li>Revenue attribution built on partial data systematically over-credits channels correlated with cookie acceptance and under-credits channels used by privacy-conscious visitors.</li>
@@ -73,7 +73,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             Open your analytics dashboard. The number it shows for
             yesterday&rsquo;s traffic is almost certainly too low. On
@@ -93,7 +93,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             .
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What is analytics data loss?
           </h2>
 
@@ -119,7 +119,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             analytics platform has no record of any of it.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The four causes of analytics data loss
           </h2>
 
@@ -130,7 +130,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             why the total loss is far greater than any single cause suggests.
           </p>
 
-          <h3 className="text-[1.1rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="text-body font-medium text-text-primary mt-8 mb-3">
             1. Consent rejection &mdash; the visitors who say no
           </h3>
 
@@ -150,7 +150,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             becomes invisible to your analytics.
           </p>
 
-          <h3 className="text-[1.1rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="text-body font-medium text-text-primary mt-8 mb-3">
             2. Ad blockers &mdash; the script never loads
           </h3>
 
@@ -169,7 +169,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             normally but generate zero analytics data.
           </p>
 
-          <h3 className="text-[1.1rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="text-body font-medium text-text-primary mt-8 mb-3">
             3. Browser privacy restrictions &mdash; additional erosion
           </h3>
 
@@ -189,7 +189,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             visitor counts and broken multi-session journeys.
           </p>
 
-          <h3 className="text-[1.1rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="text-body font-medium text-text-primary mt-8 mb-3">
             4. Data sampling &mdash; the final cut
           </h3>
 
@@ -212,7 +212,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             hook="Four causes, one compounding gap, and its size is different on every site. Quantify the loss on your own site, live."
           />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Quantifying the damage
           </h2>
 
@@ -236,7 +236,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
               ].map((item) => (
                 <div
                   key={item.stage}
-                  className="flex justify-between items-center gap-4 text-[0.9rem]"
+                  className="flex justify-between items-center gap-4 text-small"
                 >
                   <span className="text-text-secondary">{item.stage}</span>
                   <span className={`font-mono font-medium ${item.color}`}>
@@ -245,7 +245,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
                 </div>
               ))}
             </div>
-            <p className="text-[0.8rem] text-text-tertiary mt-4">
+            <p className="text-small text-text-tertiary mt-4">
               Incapto, one Shopify store. Visits and pageviews cover 48 days
               (14 Jun &rarr; 31 Jul 2026); channel figures cover 28 Jul &rarr;
               6 Aug 2026. Not a typical rate: estimate yours with the{" "}
@@ -266,7 +266,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             corrected by a single multiplier would still be wrong.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The business impact of incomplete data
           </h2>
 
@@ -275,7 +275,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             decision that depends on analytics data.
           </p>
 
-          <h3 className="text-[1.1rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="text-body font-medium text-text-primary mt-8 mb-3">
             Wrong attribution
           </h3>
 
@@ -295,7 +295,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             privacy-conscious visitors.
           </p>
 
-          <h3 className="text-[1.1rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="text-body font-medium text-text-primary mt-8 mb-3">
             Bad budget allocation
           </h3>
 
@@ -308,7 +308,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             higher cookie acceptance rates.
           </p>
 
-          <h3 className="text-[1.1rem] font-medium text-text-primary mt-8 mb-3">
+          <h3 className="text-body font-medium text-text-primary mt-8 mb-3">
             Missed revenue signals
           </h3>
 
@@ -328,7 +328,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             privacy adoption increases.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How to eliminate analytics data loss
           </h2>
 
@@ -358,7 +358,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             ].map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 text-[0.95rem]"
+                className="flex items-start gap-3 text-small"
               >
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 {item}
@@ -393,19 +393,19 @@ export default function WhatIsDataLossInAnalyticsPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/ga4-data-sampling-problem"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               GA4 Data Sampling: Why Your Traffic Numbers Are Wrong
             </Link>
             <Link
               href="/blog/consent-banner-impact-on-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               How Consent Banners Reduce What Your Analytics Measures
             </Link>

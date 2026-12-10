@@ -113,13 +113,13 @@ export function ComparisonLinks({ locale = "en" }: { locale?: Locale }) {
             "radial-gradient(120% 90% at 12% 0%, rgba(45,139,109,0.30) 0%, rgba(45,139,109,0) 58%)",
         }}
       >
-        <span className="inline-block rounded-full border border-white/15 px-3 py-1 font-mono text-[0.7rem] uppercase tracking-[0.08em] text-white/60">
+        <span className="inline-block rounded-full border border-white/15 px-3 py-1 font-mono text-label uppercase tracking-[0.08em] text-white/60">
           {eyebrow}
         </span>
-        <h2 className="mt-5 font-semibold tracking-[-0.03em] text-[1.75rem] leading-[1.15] text-white">
+        <h2 className="mt-5 font-semibold tracking-[-0.03em] text-title leading-[1.15] text-white">
           {title}
         </h2>
-        <p className="mt-4 max-w-[62ch] text-[0.95rem] leading-[1.75] text-white/65">
+        <p className="mt-4 max-w-[62ch] text-small leading-[1.75] text-white/65">
           {lede}
         </p>
 
@@ -130,10 +130,10 @@ export function ComparisonLinks({ locale = "en" }: { locale?: Locale }) {
                 href={c.href}
                 className="group flex h-full flex-col rounded-[14px] border border-white/10 bg-white/[0.04] p-5 no-underline transition-colors hover:border-white/25 hover:bg-paper-white/[0.07]"
               >
-                <span className="inline-flex w-fit rounded-full bg-warn/15 px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.05em] text-warn">
+                <span className="inline-flex w-fit rounded-full bg-warn/15 px-2.5 py-1 font-mono text-label uppercase tracking-[0.05em] text-warn">
                   {c.tag}
                 </span>
-                <span className="mt-3 flex items-center gap-2 text-[1rem] font-medium text-white">
+                <span className="mt-3 flex items-center gap-2 text-body font-medium text-white">
                   {c.label}
                   <svg
                     width="14"
@@ -152,7 +152,7 @@ export function ComparisonLinks({ locale = "en" }: { locale?: Locale }) {
                     />
                   </svg>
                 </span>
-                <span className="mt-1.5 text-[0.85rem] leading-[1.6] text-white/55">
+                <span className="mt-1.5 text-small leading-[1.6] text-white/55">
                   {c.blurb}
                 </span>
               </Link>

@@ -44,14 +44,14 @@ export default function ConsentBannerImpactPageEs() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Impacto de los banners de consentimiento" }]} locale="es" />
       <JsonLd data={articleSchema({ headline: "Cómo los banners de consentimiento reducen lo que mide tu analítica", description: "Los banners de consentimiento esconden parte de tu tráfico a la analítica — y las cookies aceptadas a menudo llegan tarde para atribuir.", ...dates, url: "/es/blog/consent-banner-impact-on-analytics", category: "Calidad del dato", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "Impacto de los banners de consentimiento", url: "/es/blog/consent-banner-impact-on-analytics" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Calidad del dato
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             Cómo los banners de consentimiento reducen lo que mide tu analítica
           </h1>
           <PostByline
@@ -64,10 +64,10 @@ export default function ConsentBannerImpactPageEs() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Conclusiones clave
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y la proporción cambia según el país, el sector y el diseño del banner. Esos visitantes son completamente invisibles para la analítica con cookies.</li>
             <li>De quienes aceptan las cookies, el 40% no lo hace en la primera página vista — el landing donde se captura la fuente del tráfico —, así que parte del tráfico que sí mides llega sin origen.</li>
             <li>El rechazo de cookies no es aleatorio: los usuarios sensibles a la privacidad suelen ser más tech-savvy y con mayor poder adquisitivo, introduciendo un sesgo demográfico sistemático en tu data.</li>
@@ -75,7 +75,7 @@ export default function ConsentBannerImpactPageEs() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             Desde que el{" "}
             <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener noreferrer">RGPD</a>{" "}
@@ -84,7 +84,7 @@ export default function ConsentBannerImpactPageEs() {
             se concibió para proteger la privacidad del usuario. El efecto colateral fue volver la analítica web profundamente poco fiable.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Los números: cuánto cuestan los banners de consentimiento
           </h2>
 
@@ -103,7 +103,7 @@ export default function ConsentBannerImpactPageEs() {
               ].map((item) => (
                 <div
                   key={item.label}
-                  className="flex justify-between gap-4 text-[0.9rem]"
+                  className="flex justify-between gap-4 text-small"
                 >
                   <span className="text-text-secondary">{item.label}</span>
                   <span className="font-mono text-text-primary font-medium">
@@ -112,7 +112,7 @@ export default function ConsentBannerImpactPageEs() {
                 </div>
               ))}
             </div>
-            <p className="text-[0.8rem] text-text-tertiary mt-4">
+            <p className="text-small text-text-tertiary mt-4">
               Nuestra experiencia con clientes, no un estudio. El rechazo varía
               según el país y el diseño del banner; no publicamos cifras por país.
               Mide tu propia web para saberlo.
@@ -131,7 +131,7 @@ export default function ConsentBannerImpactPageEs() {
             se acumulan encima.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             El sesgo oculto: ¿quién rechaza las cookies?
           </h2>
 
@@ -144,7 +144,7 @@ export default function ConsentBannerImpactPageEs() {
             sobrerrepresenta a usuarios que aceptan tracking (menos sensibles a la privacidad, a menudo más jóvenes o menos tech-savvy) y subrepresenta exactamente a la audiencia que muchos negocios eCommerce quieren entender.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             El impacto en atribución y revenue
           </h2>
 
@@ -163,7 +163,7 @@ export default function ConsentBannerImpactPageEs() {
             El impacto en revenue es real: las conversiones de visitantes que rechazan cookies aparecen en tu CRM pero no en tu analítica. De ahí el gap persistente entre &ldquo;analytics dice 200 conversiones&rdquo; y &ldquo;el CRM muestra 340&rdquo;.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             El problema de la segunda página: cuando las cookies llegan tarde
           </h2>
 
@@ -191,7 +191,7 @@ export default function ConsentBannerImpactPageEs() {
             frente al 0,3% en Sealmetrics.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             La solución es arquitectónica, no táctica
           </h2>
 
@@ -249,19 +249,19 @@ export default function ConsentBannerImpactPageEs() {
         />
 
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Artículos relacionados
           </h3>
           <div className="space-y-3">
             <Link
               href="/es/blog/cookieless-analytics-explained"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Analítica cookieless explicada: cómo medir sin cookies
             </Link>
             <Link
               href="/es/blog/ga4-data-sampling-problem"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Muestreo de datos en GA4: por qué tus números de tráfico están mal
             </Link>

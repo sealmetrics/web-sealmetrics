@@ -35,7 +35,7 @@ export function ComparisonByline({
     { year: "numeric", month: "long", day: "numeric" }
   );
   return (
-    <p className="font-mono text-[12px] uppercase tracking-[0.06em] text-muted-light mt-5 mb-0 text-center">
+    <p className="font-mono text-label uppercase tracking-[0.06em] text-muted-light mt-5 mb-0 text-center">
       {t.updated} <time dateTime={dateModified}>{formatted}</time>
       {" · "}
       {t.by}{" "}

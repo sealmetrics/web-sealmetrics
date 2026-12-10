@@ -157,7 +157,7 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
             type="button"
             onClick={() => pick("ga")}
             aria-pressed={isGa}
-            className={`font-mono text-[12px] tracking-[0.06em] px-4 py-2.5 transition-colors ${
+            className={`font-mono text-label tracking-[0.06em] px-4 py-2.5 transition-colors ${
               isGa ? "bg-ink text-white" : "bg-transparent text-ink hover:bg-paper"
             }`}
           >
@@ -167,7 +167,7 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
             type="button"
             onClick={() => pick("seal")}
             aria-pressed={!isGa}
-            className={`font-mono text-[12px] tracking-[0.06em] px-4 py-2.5 transition-colors ${
+            className={`font-mono text-label tracking-[0.06em] px-4 py-2.5 transition-colors ${
               !isGa ? "bg-ink text-white" : "bg-transparent text-ink hover:bg-paper"
             }`}
           >
@@ -178,15 +178,15 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
         <div className="flex flex-wrap items-baseline gap-2.5">
           {isGa ? (
             <>
-              <span className="font-mono font-semibold text-[34px] leading-none tracking-[-0.03em] tabular-nums transition-colors text-negative-light">
+              <span className="font-mono font-semibold text-h2 leading-none tracking-[-0.03em] tabular-nums transition-colors text-negative-light">
                 {pct}%
               </span>
-              <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft">
+              <span className="font-mono text-label uppercase tracking-[0.14em] text-ink-soft">
                 {t.readout}
               </span>
             </>
           ) : null}
-          <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft">
+          <span className="font-mono text-label uppercase tracking-[0.14em] text-ink-soft">
             {t.illustrative}
           </span>
         </div>
@@ -219,7 +219,7 @@ export function ScopeToggle({ locale = "es" }: { locale?: "es" | "en" }) {
         })}
       </div>
 
-      <p className="px-5 py-3.5 border-t border-warm-100 font-mono text-[11.5px] text-ink-soft">
+      <p className="px-5 py-3.5 border-t border-warm-100 font-mono text-label text-ink-soft">
         {isGa ? (
           <>
             {t.footGa[0]}

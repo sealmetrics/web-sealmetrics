@@ -146,13 +146,13 @@ export default function GA4AlternativesEnterpriseEsPage() {
           })),
         })}
       />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Comparativas
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               7 alternativas a GA4 para equipos de eCommerce en 2026
             </h1>
             <PostByline
@@ -165,10 +165,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
           </header>
 
           <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">
               Puntos clave
             </h2>
-            <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+            <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>
                 GA4 depende del consentimiento, así que no ve parte de tu
                 tráfico: el rechazo del banner, los ad blockers y las
@@ -200,7 +200,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               GA4 funciona bien para webs pequeñas y medianas con necesidades de
               reporting modestas. Es gratis, está bien documentado y profundamente
@@ -242,12 +242,12 @@ export default function GA4AlternativesEnterpriseEsPage() {
               se construyen sobre una fracción de la realidad.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Comparativa rápida
             </h2>
 
             <div className="overflow-x-auto my-6">
-              <table className="w-full text-[0.8rem]">
+              <table className="w-full text-small">
                 <thead>
                   <tr className="border-b border-warm-200">
                     <th className="text-left py-3 pr-4 text-text-tertiary font-medium">
@@ -273,10 +273,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
                       <td className="py-3 pr-4 text-text-body font-medium">
                         {alt.name}
                       </td>
-                      <td className="py-3 pr-4 text-text-body font-mono text-[0.75rem]">
+                      <td className="py-3 pr-4 text-text-body font-mono text-label">
                         {alt.pricing}
                       </td>
-                      <td className="py-3 pr-4 text-text-body font-mono text-[0.75rem]">
+                      <td className="py-3 pr-4 text-text-body font-mono text-label">
                         {alt.dataCompleteness}
                       </td>
                       <td className="py-3 pr-4 text-text-secondary">
@@ -289,7 +289,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
             </div>
 
             {/* Alternativas individuales */}
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               1. Google Analytics 360
             </h2>
 
@@ -308,10 +308,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
               ofrece una integración que ningún competidor iguala.
             </p>
 
-            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
+            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-small">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Precio:
                   </span>{" "}
                   <span className="font-mono text-text-primary">
@@ -319,13 +319,13 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Captura UE:
                   </span>{" "}
                   <span className="font-mono text-text-primary">Depende del consentimiento</span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Cumplimiento UE:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -333,7 +333,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     eCommerce:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -366,7 +366,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               </Link>
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               2. Adobe Analytics
             </h2>
 
@@ -384,10 +384,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
               unificada de inteligencia de marketing.
             </p>
 
-            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
+            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-small">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Precio:
                   </span>{" "}
                   <span className="font-mono text-text-primary">
@@ -395,13 +395,13 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Captura UE:
                   </span>{" "}
                   <span className="font-mono text-text-primary">Depende del consentimiento</span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Cumplimiento UE:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -409,7 +409,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     eCommerce:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -448,7 +448,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               hook="¿Comparando alternativas sobre folletos de proveedor? Ve la siguiente de esta lista — Sealmetrics — corriendo sobre tu propio tráfico en una demo."
             />
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               3. Sealmetrics
             </h2>
 
@@ -471,10 +471,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
               guarda ningún identificador persistente: el hash del dispositivo que calcula el navegador se vuelve a cifrar en nuestros servidores con una clave diaria que después se destruye, así que no se pueden enlazar visitas de días distintos. El dato está seudonimizado, no es anónimo.
             </p>
 
-            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
+            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-small">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Precio:
                   </span>{" "}
                   <span className="font-mono text-text-primary">
@@ -482,13 +482,13 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Captura UE:
                   </span>{" "}
                   <span className="font-mono text-text-primary">Sin cookies; nada guardado en el dispositivo</span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Cumplimiento UE:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -496,7 +496,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     eCommerce:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -546,7 +546,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               </Link>
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               4. Piwik PRO
             </h2>
 
@@ -565,10 +565,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
               postura de cumplimiento de Piwik PRO es un diferenciador real.
             </p>
 
-            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
+            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-small">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Precio:
                   </span>{" "}
                   <span className="font-mono text-text-primary">
@@ -576,13 +576,13 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Captura UE:
                   </span>{" "}
                   <span className="font-mono text-text-primary">Depende del consentimiento</span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Cumplimiento UE:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -590,7 +590,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     eCommerce:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -624,7 +624,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               </Link>
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               5. Matomo
             </h2>
 
@@ -642,10 +642,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
               tracking a nivel de visitante y el análisis entre sesiones.
             </p>
 
-            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
+            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-small">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Precio:
                   </span>{" "}
                   <span className="font-mono text-text-primary">
@@ -653,7 +653,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Captura UE:
                   </span>{" "}
                   <span className="font-mono text-text-primary">
@@ -661,7 +661,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Cumplimiento UE:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -669,7 +669,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     eCommerce:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -694,7 +694,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               {alternatives[4].chooseIf}
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               6. Amplitude
             </h2>
 
@@ -712,10 +712,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
               plataforma de experimentación está entre las más fuertes disponibles.
             </p>
 
-            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
+            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-small">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Precio:
                   </span>{" "}
                   <span className="font-mono text-text-primary">
@@ -723,13 +723,13 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Captura UE:
                   </span>{" "}
                   <span className="font-mono text-text-primary">Variable</span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Cumplimiento UE:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -737,7 +737,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     eCommerce:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -761,7 +761,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               {alternatives[5].chooseIf}
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               7. Mixpanel
             </h2>
 
@@ -780,10 +780,10 @@ export default function GA4AlternativesEnterpriseEsPage() {
               disponible.
             </p>
 
-            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.85rem]">
+            <div className="my-5 p-5 bg-paper-white border border-warm-100 rounded-box text-small">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Precio:
                   </span>{" "}
                   <span className="font-mono text-text-primary">
@@ -791,13 +791,13 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Captura UE:
                   </span>{" "}
                   <span className="font-mono text-text-primary">Variable</span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     Cumplimiento UE:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -805,7 +805,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="text-text-tertiary text-[0.75rem] uppercase tracking-[0.04em]">
+                  <span className="text-text-tertiary text-label uppercase tracking-[0.04em]">
                     eCommerce:
                   </span>{" "}
                   <span className="text-text-primary">
@@ -830,7 +830,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
               {alternatives[6].chooseIf}
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Cómo elegir la alternativa correcta
             </h2>
 
@@ -890,31 +890,31 @@ export default function GA4AlternativesEnterpriseEsPage() {
 
           {/* Relacionados */}
           <div className="mt-16 pt-10 border-t border-warm-100">
-            <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+            <h3 className="font-serif text-body font-medium text-text-primary mb-4">
               Artículos relacionados
             </h3>
             <div className="space-y-3">
               <Link
                 href="/blog/best-enterprise-analytics-platforms"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 8 mejores plataformas de analítica enterprise en 2026
               </Link>
               <Link
                 href="/es/blog/why-ga4-misses-traffic"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Por qué GA4 no ve parte de tu tráfico
               </Link>
               <Link
                 href="/es/blog/cookieless-analytics-explained"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Analítica cookieless explicada: cómo medir sin cookies
               </Link>
               <Link
                 href="/es/alternatives/google-analytics"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Alternativas a Google Analytics: 9 opciones comparadas
               </Link>

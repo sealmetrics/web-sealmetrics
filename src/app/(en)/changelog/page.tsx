@@ -193,13 +193,13 @@ export default function ChangelogPage() {
       <JsonLd data={breadcrumbSchema([{ name: "Changelog", url: "/changelog" }])} />
       {/* Hero */}
       <section className="pt-12 pb-20 bg-white">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-          <div className="max-w-[700px]">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
+          <div className="max-w-text">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
               Changelog
             </span>
             <h1 className="headline-hero mb-8">What we have shipped.</h1>
-            <p className="text-[1.2rem] leading-[1.75] text-text-secondary">
+            <p className="text-lede leading-[1.75] text-text-secondary">
               Product updates, new features, and improvements. We ship
               continuously and document everything.
             </p>
@@ -208,11 +208,11 @@ export default function ChangelogPage() {
       </section>
 
       {/* Entries */}
-      <section className="pb-28 bg-white">
-        <div className="max-w-[800px] mx-auto px-5 sm:px-8">
+      <section className="pb-20 bg-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           {entries.map((entry) => (
             <div key={entry.date} className="mb-16 last:mb-0">
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-8 pb-3 border-b border-warm-200">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-8 pb-3 border-b border-warm-200">
                 {entry.date}
               </h2>
               <div className="space-y-8">
@@ -220,15 +220,15 @@ export default function ChangelogPage() {
                   <div key={update.title}>
                     <div className="flex items-baseline gap-3 mb-2">
                       <span
-                        className={`text-[0.7rem] font-medium uppercase tracking-wider ${typeBadgeColor(update.type)}`}
+                        className={`text-label font-medium uppercase tracking-wider ${typeBadgeColor(update.type)}`}
                       >
                         {update.type}
                       </span>
-                      <h3 className="font-serif text-[1.1rem] font-medium text-text-primary">
+                      <h3 className="font-serif text-body font-medium text-text-primary">
                         {update.title}
                       </h3>
                     </div>
-                    <p className="text-[0.9rem] leading-[1.7] text-text-secondary ml-0">
+                    <p className="text-small leading-[1.7] text-text-secondary ml-0">
                       {update.desc}
                     </p>
                   </div>
@@ -239,16 +239,16 @@ export default function ChangelogPage() {
         </div>
 
         <div data-md="skip" className="mt-16 pt-10 border-t border-warm-100 text-center">
-          <p className="text-[0.9rem] text-text-secondary mb-4">
+          <p className="text-small text-text-secondary mb-4">
             Want to see these features in action?
           </p>
           <a
             href="https://my.sealmetrics.com/register"
-            className="inline-flex items-center px-7 py-3 text-[0.9rem] font-medium text-black bg-acid shadow-acid rounded-pill no-underline hover:-translate-y-px transition"
+            className="inline-flex items-center px-7 py-3 text-small font-medium text-black bg-acid shadow-acid rounded-pill no-underline hover:-translate-y-px transition"
           >
             Start free
           </a>
-          <p className="mt-4 text-[0.8rem] text-text-tertiary">
+          <p className="mt-4 text-small text-text-tertiary">
             Or explore the{" "}
             <Link href="/product" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">full product</Link>
             {" "}and{" "}

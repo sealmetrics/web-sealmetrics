@@ -220,16 +220,16 @@ export function SignupQualifier({
   const isDark = theme === "dark";
 
   const labelClass = isDark
-    ? "block text-[0.8rem] text-dark-text-secondary mb-1.5"
-    : "block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5";
+    ? "block text-small text-dark-text-secondary mb-1.5"
+    : "block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5";
 
   const inputClass = isDark
-    ? "w-full px-4 py-3 bg-white/5 border border-white/15 rounded-[4px] text-[0.95rem] text-dark-text placeholder:text-dark-text-tertiary focus:outline-none focus:border-green-muted/50 transition-colors"
-    : "w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors";
+    ? "w-full px-4 py-3 bg-white/5 border border-white/15 rounded-[4px] text-small text-dark-text placeholder:text-dark-text-tertiary focus:outline-none focus:border-green-muted/50 transition-colors"
+    : "w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors";
 
   const radioRowClass = isDark
-    ? "flex items-center gap-3 cursor-pointer text-[0.9rem] text-dark-text-secondary"
-    : "flex items-center gap-3 cursor-pointer text-[14px] text-ink";
+    ? "flex items-center gap-3 cursor-pointer text-small text-dark-text-secondary"
+    : "flex items-center gap-3 cursor-pointer text-small text-ink";
 
   if (collapsible && !open) {
     return (
@@ -238,8 +238,8 @@ export function SignupQualifier({
         onClick={() => setOpen(true)}
         className={
           isDark
-            ? "w-full text-left px-4 py-3 border border-dashed border-white/20 rounded-md text-[0.85rem] text-dark-text-secondary hover:border-green-muted/40 transition-colors"
-            : "w-full text-left px-4 py-3 border border-dashed border-warm-200 rounded-md text-[13px] text-ink-soft hover:border-brand hover:text-ink transition-colors"
+            ? "w-full text-left px-4 py-3 border border-dashed border-white/20 rounded-md text-small text-dark-text-secondary hover:border-green-muted/40 transition-colors"
+            : "w-full text-left px-4 py-3 border border-dashed border-warm-200 rounded-md text-small text-ink-soft hover:border-brand hover:text-ink transition-colors"
         }
       >
         + {t.toggleOpen}
@@ -259,8 +259,8 @@ export function SignupQualifier({
         <p
           className={
             isDark
-              ? "text-[0.85rem] text-dark-text-secondary leading-relaxed flex-1"
-              : "text-[13px] text-ink-soft leading-relaxed flex-1"
+              ? "text-small text-dark-text-secondary leading-relaxed flex-1"
+              : "text-small text-ink-soft leading-relaxed flex-1"
           }
         >
           {t.intro}
@@ -271,8 +271,8 @@ export function SignupQualifier({
             onClick={() => setOpen(false)}
             className={
               isDark
-                ? "text-[0.75rem] text-dark-text-tertiary underline hover:text-dark-text-secondary"
-                : "text-[12px] text-ink-soft underline hover:text-ink"
+                ? "text-label text-dark-text-tertiary underline hover:text-dark-text-secondary"
+                : "text-label text-ink-soft underline hover:text-ink"
             }
           >
             {t.toggleClose}
@@ -365,8 +365,8 @@ export function SignupQualifier({
           <p
             className={
               isDark
-                ? "text-[0.75rem] text-dark-text-tertiary mt-0 mb-3 leading-relaxed"
-                : "text-[12px] text-ink-soft mt-0 mb-3 leading-relaxed"
+                ? "text-label text-dark-text-tertiary mt-0 mb-3 leading-relaxed"
+                : "text-label text-ink-soft mt-0 mb-3 leading-relaxed"
             }
           >
             {t.fields.pain_score_helper}
@@ -389,8 +389,8 @@ export function SignupQualifier({
             <span
               className={
                 isDark
-                  ? "font-mono text-[14px] font-semibold text-dark-text w-8 text-right tabular-nums"
-                  : "font-mono text-[14px] font-semibold text-ink w-8 text-right tabular-nums"
+                  ? "font-mono text-small font-semibold text-dark-text w-8 text-right tabular-nums"
+                  : "font-mono text-small font-semibold text-ink w-8 text-right tabular-nums"
               }
             >
               {value.pain_score ?? "–"}
@@ -400,8 +400,8 @@ export function SignupQualifier({
             <p
               className={
                 isDark
-                  ? "text-[0.75rem] text-dark-text-secondary mt-2 font-mono uppercase tracking-[0.08em]"
-                  : "text-[12px] text-ink-soft mt-2 font-mono uppercase tracking-[0.08em] font-semibold"
+                  ? "text-label text-dark-text-secondary mt-2 font-mono uppercase tracking-[0.08em]"
+                  : "text-label text-ink-soft mt-2 font-mono uppercase tracking-[0.08em] font-semibold"
               }
             >
               {painLabel(value.pain_score, t)}
@@ -413,8 +413,8 @@ export function SignupQualifier({
               onClick={() => update("pain_score", 5)}
               className={
                 isDark
-                  ? "text-[0.75rem] text-dark-text-tertiary underline mt-2"
-                  : "text-[12px] text-ink-soft underline mt-2"
+                  ? "text-label text-dark-text-tertiary underline mt-2"
+                  : "text-label text-ink-soft underline mt-2"
               }
             >
               {locale === "es" ? "Tocar para responder" : "Tap to answer"}

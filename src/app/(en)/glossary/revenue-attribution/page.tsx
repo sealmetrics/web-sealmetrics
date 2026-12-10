@@ -38,19 +38,19 @@ export default function RevenueAttributionPage() {
       <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Revenue Attribution" }]} />
       <JsonLd data={definedTermSchema({ name: "Revenue Attribution", description: "Connecting revenue events to the marketing channels that drove them.", url: "/glossary/revenue-attribution", related: [{ name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }, { name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Revenue Attribution</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Revenue Attribution</h1>
         </header>
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               The process of connecting revenue events (purchases, subscriptions) to the marketing channels and campaigns that drove them. Accuracy depends on how many events the analytics system actually observes.
             </p>
           </div>
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">How does revenue attribution work?</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">How does revenue attribution work?</h2>
           <p>Revenue attribution assigns conversion credit to a traffic source. Different <Link href="/glossary/attribution-model" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">attribution models</Link> assign that credit differently:</p>
           <ul className="space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li><strong>Last-click:</strong> the most recent source before the conversion gets full credit.</li>
@@ -59,17 +59,17 @@ export default function RevenueAttributionPage() {
           </ul>
           <p>Last-click and first-touch models work with aggregate event data. Multi-touch models require the analytics system to identify a visitor across sessions — which, in Europe, usually requires cookies and consent.</p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">What does revenue attribution require to be accurate?</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">What does revenue attribution require to be accurate?</h2>
           <p>Revenue attribution is uniquely sensitive to <Link href="/glossary/data-loss-in-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data loss</Link>. If your analytics miss pageviews to consent rejection, ad blockers and browser restrictions &mdash; 45% of pageviews on <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto&rsquo;s Shopify store over 48 days</Link> &mdash; what remains is what the attribution model operates on, so the channel totals it produces are biased by whatever demographic survived the filter. The typical result: direct traffic is inflated, top-of-funnel channels are undervalued, and budget allocation follows the bias.</p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">How does Sealmetrics handle revenue attribution?</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">How does Sealmetrics handle revenue attribution?</h2>
           <p>Sealmetrics does <strong>cookieless, last-click revenue attribution on observed events</strong>. When a conversion event fires, it is credited to the source of the session in which it happened. Channel totals roll up by campaign, landing page and creative. There is no multi-touch model and no cross-session stitching — because there is no cookie, no persistent identifier and no way to recognise a returning visitor. The trade-off is deliberate: aggregate channel totals that reconcile with your backend, in exchange for giving up per-user journey analysis.</p>
         </div>
         <CommercialModule hook="See your revenue attributed last-click, cookieless and at channel level." />
 
         <RelatedGlossaryTerms slug="revenue-attribution" />
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Learn more: <Link href="/blog/multi-touch-attribution-complete-data" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Why Multi-Touch Attribution Fails When Data Is Missing</Link> &middot; <Link href="/product" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Sealmetrics Revenue Attribution</Link>
           </p>
         </div>

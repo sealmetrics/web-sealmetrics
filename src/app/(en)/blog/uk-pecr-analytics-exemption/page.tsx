@@ -43,14 +43,14 @@ export default function UkPecrPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "UK PECR Analytics Exemption" }]} />
       <JsonLd data={articleSchema({ headline: "UK Analytics Exemption — PECR Self-Assessment", description: "The DUAA 2025 exempts certain analytics from UK consent requirements.", ...dates, url: "/blog/uk-pecr-analytics-exemption", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "UK PECR Analytics Exemption", url: "/blog/uk-pecr-analytics-exemption" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Regulation
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             UK Analytics Exemption — PECR Self-Assessment
           </h1>
           <PostByline
@@ -62,10 +62,10 @@ export default function UkPecrPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>The UK Data Use and Access Act 2025 (effective February 5, 2026) creates a new analytics exemption under PECR — certain analytics no longer require consent.</li>
             <li>Four conditions must be met: sole purpose is aggregate statistics, users are informed, a free opt-out exists, and data is not used for advertising.</li>
             <li>We published a self-assessment of Sealmetrics against the four conditions. It is a self-assessment, not a certification: no supervisory authority certifies analytics tools.</li>
@@ -73,7 +73,7 @@ export default function UkPecrPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             February 5, 2026 was a significant date for UK website operators.
             The <a href="https://www.legislation.gov.uk/ukpga/2025/25/contents" target="_blank" rel="noopener noreferrer">Data Use and Access Act 2025</a> came into effect, and with it, a
@@ -94,7 +94,7 @@ export default function UkPecrPage() {
             pillar.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What the DUAA 2025 changes
           </h2>
 
@@ -103,7 +103,7 @@ export default function UkPecrPage() {
             conditions are met:
           </p>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">1.</span> Sole
               purpose is generating aggregate statistics
@@ -134,7 +134,7 @@ export default function UkPecrPage() {
             .
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Our self-assessment
           </h2>
 
@@ -144,7 +144,7 @@ export default function UkPecrPage() {
             each requirement:
           </p>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6 space-y-3">
             <p>
               — Architecture ensuring aggregate-only output
             </p>
@@ -164,7 +164,7 @@ export default function UkPecrPage() {
             &pound;17.5 million or 4% of worldwide turnover.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What UK website operators should do
           </h2>
 
@@ -173,7 +173,7 @@ export default function UkPecrPage() {
             deploy it, not only on the tool. Four practical steps:
           </p>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">1.</span>{" "}
               Check your own configuration and purposes against the four conditions
@@ -216,19 +216,19 @@ export default function UkPecrPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/cnil-self-assessment-published"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               We Published Our CNIL Self-Assessment
             </Link>
             <Link
               href="/blog/eu-digital-omnibus-cookie-banners-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               The EU Digital Omnibus: What It Means for Cookie Banners and Analytics
             </Link>

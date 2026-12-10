@@ -111,13 +111,13 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const h3 = "font-serif text-[1.15rem] font-medium text-text-primary mt-8 mb-3";
-const h4 = "font-serif text-[1rem] font-semibold text-text-primary mt-6 mb-2";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const h3 = "font-serif text-lede font-medium text-text-primary mt-8 mb-3";
+const h4 = "font-serif text-body font-semibold text-text-primary mt-6 mb-2";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 const code = "font-mono text-[0.9em] bg-paper-white px-1 rounded-chip [overflow-wrap:anywhere]";
-const pre = "font-mono text-[0.85rem] leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
+const pre = "font-mono text-small leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
 const quote = "border-l-2 border-warm-200 pl-5 text-text-secondary";
 
 export default function GoogleAnalyticsVsSealmetricsPage() {
@@ -140,23 +140,23 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Comparisons
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="21 min read" authorName="Rafa Jiménez" authorUrl="/authors/rafa-jimenez" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             GA4 measures the EU visitors who accept its cookies; Sealmetrics measures without cookies. Data capture, IP handling, retention, AI, pricing and what you give up, with GA4 facts linked to Google.
           </p>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>Google Analytics has been the default in web analytics for two decades, but in EU markets it measures only the visitors who accept its cookies. Every visitor who rejects a cookie banner — or simply ignores it — leaves no trace in GA4.</p>
             <p>Sealmetrics takes a different approach: <Link href="/docs/intro" className={link}>cookieless analytics</Link> that stores nothing on the device and keeps no persistent identifier: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. While the session identifier exists it is pseudonymised data, not anonymous, and reports are always aggregated (<Link href="/docs/compliance" className={link}>compliance</Link>).</p>
             <p>This comparison covers data capture, the GDPR and Schrems II as a topic, the full feature set including AI, pricing, and what a migration actually involves — including an honest account of what you give up. Every statement about GA4 links to Google&apos;s own documentation and was checked on <strong>3 December 2026</strong>. Built to be useful even if you don&apos;t choose us.</p>
@@ -170,7 +170,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             </ul>
             <h2 className={h2}>Quick Comparison</h2>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Aspect</th><th className={th}>Google Analytics 4</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
@@ -245,7 +245,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             <h2 className={h2}>Feature Comparison</h2>
             <h3 className={h3}>Privacy &amp; compliance</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Feature</th><th className={th}>Google Analytics 4</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
@@ -261,7 +261,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             </div>
             <h3 className={h3}>Core analytics</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Feature</th><th className={th}>Google Analytics 4</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
@@ -285,7 +285,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             <p>Use <strong>entrances</strong> where you would have used unique visitors — it measures distinct sessions, which is what most decisions actually need.</p>
             <h3 className={h3}>Analysis &amp; attribution</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Feature</th><th className={th}>Google Analytics 4</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
@@ -308,7 +308,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             </div>
             <h3 className={h3}>AI &amp; agent capabilities</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Capability</th><th className={th}>Google Analytics 4</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
@@ -322,7 +322,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             <p>Connect <code className={code}>https://mcp.sealmetrics.com/mcp</code> to Claude, ChatGPT, Cursor or Codex and ask <em>&quot;why did conversions drop last week?&quot;</em> against live data. Connections are OAuth-based, scoped to a single site, and revocable from <Link href="/docs/platform/settings/account/connected-apps" className={link}>Connected Apps</Link>.</p>
             <h3 className={h3}>Integration, export &amp; governance</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Feature</th><th className={th}>Google Analytics 4</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
@@ -343,7 +343,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             </div>
             <h3 className={h3}>Cost</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}></th><th className={th}>GA4 (free)</th><th className={th}>Analytics 360</th><th className={th}>Sealmetrics Growth</th><th className={th}>Sealmetrics Scale</th></tr>
                 </thead>

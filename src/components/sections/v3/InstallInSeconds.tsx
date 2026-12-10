@@ -78,7 +78,7 @@ export function InstallInSeconds() {
           <H2>
             One prompt. From the AI you <em>already use.</em>
           </H2>
-          <p className="text-[17px] leading-[1.6] text-muted-light mt-5">
+          <p className="text-body leading-[1.6] text-muted-light mt-5">
             No install project, no tag-manager maze. Pick your assistant, paste one prompt, and it
             connects to Sealmetrics, creates your account and wires the pixel — for you.
           </p>
@@ -122,10 +122,10 @@ export function InstallInSeconds() {
                     </svg>
                   )}
                 </div>
-                <div className={`text-[15px] font-semibold ${active ? "text-ink" : "text-ink"}`}>
+                <div className={`text-small font-semibold ${active ? "text-ink" : "text-ink"}`}>
                   {name}
                 </div>
-                <div className="font-mono text-[10px] uppercase tracking-[0.1em] text-muted-light mt-1.5">
+                <div className="font-mono text-label uppercase tracking-[0.1em] text-muted-light mt-1.5">
                   MCP
                 </div>
               </button>
@@ -149,22 +149,22 @@ export function InstallInSeconds() {
           />
           <div className="relative">
             <div className="flex items-center justify-between gap-4 mb-4">
-              <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-dark">
+              <div className="font-mono text-label uppercase tracking-[0.12em] text-muted-dark">
                 Connect to {tool}
               </div>
               <button
                 type="button"
                 onClick={handleCopy}
                 aria-label="Copy prompt"
-                className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-pill font-mono text-[11px] font-semibold uppercase tracking-[0.06em] text-white/80 bg-white/10 hover:bg-white/20 transition-colors"
+                className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-pill font-mono text-label font-semibold uppercase tracking-[0.06em] text-white/80 bg-white/10 hover:bg-white/20 transition-colors"
               >
                 {copied ? "Copied" : "Copy prompt"}
               </button>
             </div>
-            <p className="font-mono text-[13px] leading-[1.75] text-white/90 whitespace-pre-wrap">
+            <p className="font-mono text-small leading-[1.75] text-white/90 whitespace-pre-wrap">
               {prompt}
             </p>
-            <div className="mt-5 pt-5 border-t border-white/10 flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[12px]">
+            <div className="mt-5 pt-5 border-t border-white/10 flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-label">
               <span className="text-white/80">{HOSTED_MCP}</span>
               <span className="text-white/25">·</span>
               <a
@@ -181,24 +181,24 @@ export function InstallInSeconds() {
         <div className="mt-16">
           <h3
             className="font-semibold text-ink tracking-[-0.02em] leading-[1.2] mb-8"
-            style={{ fontSize: "clamp(20px, 2.2vw, 28px)" }}
+            style={{ fontSize: "var(--text-title)" }}
           >
             What you can do with the <em className="italic-accent">Sealmetrics MCP</em>
           </h3>
           <div className="grid md:grid-cols-3 gap-4">
             {CAPABILITIES.map((c) => (
               <article key={c.n} className="bg-paper border border-line-light rounded-card p-7 flex flex-col min-h-[180px]">
-                <span className="font-mono text-[12px] font-medium uppercase tracking-[0.06em] text-acid-ink">
+                <span className="font-mono text-label font-medium uppercase tracking-[0.06em] text-acid-ink">
                   {c.n}
                 </span>
-                <h4 className="text-[18px] font-semibold text-ink leading-[1.3] mt-3 mb-2">{c.t}</h4>
-                <p className="text-[14.5px] leading-[1.6] text-muted-light">{c.d}</p>
+                <h4 className="text-body font-semibold text-ink leading-[1.3] mt-3 mb-2">{c.t}</h4>
+                <p className="text-small leading-[1.6] text-muted-light">{c.d}</p>
               </article>
             ))}
           </div>
 
           <p className="mt-12 mx-auto max-w-[42ch] text-center font-medium text-ink leading-[1.3] tracking-[-0.02em]"
-            style={{ fontSize: "clamp(22px, 2.6vw, 30px)" }}
+            style={{ fontSize: "var(--text-title)" }}
           >
             Everything you&rsquo;ve ever needed to grow — <em className="italic-accent">one prompt away</em>, from your connected assistant.
           </p>

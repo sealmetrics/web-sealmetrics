@@ -102,16 +102,16 @@ export default function Page() {
         }}
       />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               eCommerce
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               How EU eCommerce Measures Revenue Without Cookies
             </h1>
-            <p className="text-[1.05rem] leading-[1.8] text-text-body mb-6">
+            <p className="text-body leading-[1.8] text-text-body mb-6">
               Cookie-based tools lose the visitors who reject the cookie banner, and with them the channel picture an eCommerce budget depends on. Cookieless analytics counts visits and orders without storing anything on the device, attributes revenue last-click at channel level, and can be checked against the store's own orders: on Incapto's Shopify store, GA4 missed 29% of visits while Sealmetrics recorded 96% of real orders.
             </p>
             <PostByline
@@ -123,8 +123,8 @@ export default function Page() {
           </header>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>Consent rejection, ad blockers and Safari restrictions compound. How much they remove depends on the store and the channel. Measured on Incapto&apos;s Shopify store over 48 days, GA4 did not record 29% of visits or 45% of pageviews.</li>
               <li>Cookieless analytics counts events in aggregate — no cookies, no persistent identifiers, no per-user tracking — and attributes each conversion last-click at channel level.</li>
               <li>Nothing is stored on the device and there is no stored persistent identifier (re-keyed daily). Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>.</li>
@@ -133,7 +133,7 @@ export default function Page() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               If you run eCommerce in Europe, you know some version of this meeting. Meta Ads claims 340 conversions, GA4 shows 120 and Shopify recorded 180. Your CFO asks which is real. Your agency defends the marketing number. You defend neither, because you can&apos;t reconcile them, and the meeting ends the way it always ends — with a decision that waits another week.
             </p>
@@ -141,7 +141,7 @@ export default function Page() {
               This is not an eCommerce problem. It is an <Link href="/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">architecture problem</Link>. Cookie-based analytics does not see the visitors who reject the banner or block the tag, so the channel totals it reports cannot reconcile with the backend. The fix is not a better banner or a smarter attribution model. The fix is to stop depending on cookies — and to stop trying to track individuals at all. The full category overview lives on the <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics pillar</Link>; this piece is the eCommerce-specific reading.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               The three layers of data loss in eCommerce
             </h2>
             <p>
@@ -160,7 +160,7 @@ export default function Page() {
               There is no universal figure for how much the three layers remove together; <Link href="/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">why GA4 doesn&apos;t see part of your traffic</Link> walks through the mechanism. What a measurement shows is how uneven it is: running both tools on <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto&apos;s Shopify store</Link> for 48 days, GA4 did not record 29% of visits, and paid campaigns lost three to five times more than direct traffic.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               How cookieless analytics works — without tracking anyone
             </h2>
             <p>
@@ -179,7 +179,7 @@ export default function Page() {
               <strong>4. No cookies, nothing stored on the device.</strong> Nothing is written to the visitor&apos;s device. No persistent identifier is stored: the device hash computed in the browser is re-keyed on our servers with a daily key that is then destroyed, so visits cannot be linked across days. In Shopify stores, the session value is also attached to the cart to attribute the order. That removes the cookie, not the legal question: whether consent is required still depends on your authority and on what you measure, as the takeaways above note.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What changes for the eCommerce team
             </h2>
             <p>
@@ -194,7 +194,7 @@ export default function Page() {
 
             <CommercialModule hook="Pixel says 340, Shopify says 180? The demo reconciles your numbers against your backend, live." />
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What you give up — on purpose
             </h2>
             <p>
@@ -209,7 +209,7 @@ export default function Page() {
               The trade is deliberate: you give up the illusion of per-user insight (which GA4 provides on a fraction of your traffic) in exchange for defensible aggregate totals that reconcile with your backend.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Implementation: what it actually takes
             </h2>
             <p>
@@ -226,7 +226,7 @@ export default function Page() {
               No migration. GA4 keeps running for Google Ads conversion import. Sealmetrics becomes the source of truth for channel-level decisions.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Who this is not for
             </h2>
             <p>
@@ -243,21 +243,21 @@ export default function Page() {
           <RelatedReading currentSlug="cookieless-analytics-for-ecommerce" />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Go deeper
             </h2>
             <ul className="space-y-4">
               <li>
-                <Link href="/for/ecommerce" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics for eCommerce</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Vertical page with pains, outcomes and Shopify-specific integration details.</p>
+                <Link href="/for/ecommerce" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics for eCommerce</Link>
+                <p className="text-small text-text-tertiary mt-1">Vertical page with pains, outcomes and Shopify-specific integration details.</p>
               </li>
               <li>
-                <Link href="/glossary/cookieless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless Analytics — definition</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">The glossary term, with related concepts and technical detail.</p>
+                <Link href="/glossary/cookieless-analytics" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless Analytics — definition</Link>
+                <p className="text-small text-text-tertiary mt-1">The glossary term, with related concepts and technical detail.</p>
               </li>
               <li>
-                <Link href="/vs-ga4" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics vs GA4</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Feature-by-feature comparison for eCommerce teams.</p>
+                <Link href="/vs-ga4" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics vs GA4</Link>
+                <p className="text-small text-text-tertiary mt-1">Feature-by-feature comparison for eCommerce teams.</p>
               </li>
             </ul>
           </section>

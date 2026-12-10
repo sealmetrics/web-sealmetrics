@@ -93,13 +93,13 @@ export default function Page() {
       <JsonLd data={faqPageSchema(faqs, "/blog/cookieless-analytics-for-hotels")} />
       <JsonLd data={speakableWebPageSchema({ url: "/blog/cookieless-analytics-for-hotels", name: "How Hotel Groups Reconcile Direct Bookings With the PMS in 2026", selectors: [".key-takeaways"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Hotels
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               How Hotel Groups Reconcile Direct Bookings With the PMS in 2026
             </h1>
             <PostByline
@@ -111,8 +111,8 @@ export default function Page() {
           </header>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>Hotel groups running GA4 lose the channel behind a large share of direct bookings: at Palladium Hotel Group, 35% of the bookings GA4 recorded had no channel.</li>
               <li>The gap comes from consent rejection on mobile, ITP-induced cookie expiry and the jump to an external booking engine or payment gateway.</li>
               <li>Cookieless analytics counts booking events in aggregate — no cookies, nothing that identifies a guest directly, no per-guest journey — and attributes each booking last-click to the source of the session in which it happens.</li>
@@ -121,7 +121,7 @@ export default function Page() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Hotel revenue directors live with a specific version of the analytics problem. The PMS knows exactly how many reservations came through the direct channel. The analytics cannot say where a large share of them came from. At <Link href="/case-studies/palladium-hotel-group" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Palladium Hotel Group</Link>, 40% of inbound traffic had no source or medium in the previous stack, and 35% of the bookings GA4 recorded could not be assigned to the channel that generated them. Consent rejection on mobile, ITP and the jump to an external booking engine each break the path — a bug in the measurement architecture, not the marketing.
             </p>
@@ -129,7 +129,7 @@ export default function Page() {
               That gap is budget you cannot defend. At <Link href="/case-studies/dreamplace-hotels" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Dreamplace Hotels</Link>, Sealmetrics measures roughly 30% more traffic than Google Analytics and attributes 15–20% more sales than the previous tool — a difference large enough to change which channel gets the next euro. The fix is not another GA4 channel grouping rule. The fix is to stop depending on cookies — and to stop trying to identify individual guests at all. The architectural argument and trade-offs live on the <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics pillar</Link>; this piece focuses on the hotel-specific reconciliation patterns.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Why standard market tools miss hotel bookings more than other verticals
             </h2>
             <p>
@@ -145,7 +145,7 @@ export default function Page() {
               <strong>3. Long decision windows.</strong> Days or weeks can pass between the first search and the booking, across meta-search, campaign and brand visits. By the time the booking happens, the original source pageview has been lost to ITP, cookie rejection or browser restart. Cookieless analytics does not fix this by remembering the first visit — it credits the session that books — but it does see that session, whether or not the guest accepted a banner.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               How cookieless analytics counts bookings — without tracking guests
             </h2>
             <p>
@@ -172,7 +172,7 @@ export default function Page() {
               The trade is deliberate: the system gives up the fiction of a &ldquo;full guest journey&rdquo; (which GA4 provides on only a fraction of bookings anyway) in exchange for channel totals that don&apos;t lose bookings to consent rejection.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What cookieless analytics for hotels delivers
             </h2>
             <p>
@@ -185,7 +185,7 @@ export default function Page() {
               <li><strong>Paid-media ROI against real bookings.</strong> When channel-attributed revenue reconciles with the PMS total, paid-media ROAS becomes a number you can defend.</li>
             </ul>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Implementation: the PMS reconciliation pattern
             </h2>
             <p>
@@ -202,7 +202,7 @@ export default function Page() {
               What to expect: Dreamplace Hotels uses the CRM total as the reconciliation point and treats the remaining gap as a quality signal. On that basis Sealmetrics attributes 15–20% more sales than their previous tool, and the reconciled view is what moved their Meta and Google budget.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What goes into the comparison, and what stays out
             </h2>
             <p>
@@ -218,7 +218,7 @@ export default function Page() {
               If the engine runs on the provider&apos;s domain and never returns the guest to a page on yours, the booking cannot be recorded in the browser. Resolve that with the provider before reading any difference. Each step of the path, with what to configure, is on <Link href="/for/hotels" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics for hotels</Link>.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               The consent-banner UX bonus
             </h2>
             <p>
@@ -234,21 +234,21 @@ export default function Page() {
           <RelatedReading currentSlug="cookieless-analytics-for-hotels" />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Go deeper
             </h2>
             <ul className="space-y-4">
               <li>
-                <Link href="/for/hotels" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics for Hotels</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">The booking path step by step: booking engines, payment gateways, limits and case figures.</p>
+                <Link href="/for/hotels" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics for Hotels</Link>
+                <p className="text-small text-text-tertiary mt-1">The booking path step by step: booking engines, payment gateways, limits and case figures.</p>
               </li>
               <li>
-                <Link href="/glossary/cookieless-analytics" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless Analytics — definition</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">The technical definition and related concepts.</p>
+                <Link href="/glossary/cookieless-analytics" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless Analytics — definition</Link>
+                <p className="text-small text-text-tertiary mt-1">The technical definition and related concepts.</p>
               </li>
               <li>
-                <Link href="/blog/cookieless-analytics-for-ecommerce" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless Analytics for eCommerce</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Sister guide for DTC and retail teams.</p>
+                <Link href="/blog/cookieless-analytics-for-ecommerce" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless Analytics for eCommerce</Link>
+                <p className="text-small text-text-tertiary mt-1">Sister guide for DTC and retail teams.</p>
               </li>
             </ul>
           </section>

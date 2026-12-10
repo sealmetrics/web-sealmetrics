@@ -63,7 +63,7 @@ export function PostByline({
     "text-ink no-underline border-b border-line-light-2 pb-0.5 hover:border-ink transition-colors";
 
   return (
-    <div className="flex flex-wrap items-center gap-4 text-[0.8rem] text-muted-light">
+    <div className="flex flex-wrap items-center gap-4 text-small text-muted-light">
       <time className="font-mono" dateTime={datePublished}>
         {formatPostDate(datePublished, locale)}
       </time>

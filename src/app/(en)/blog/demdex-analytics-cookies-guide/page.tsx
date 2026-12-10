@@ -107,14 +107,14 @@ export default function DemdexAnalyticsCookiesPage() {
         }
       } />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Demdex Analytics Cookies: Why They Are Being Blocked and How to Fix Data Loss", url: "/blog/demdex-analytics-cookies-guide" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Analytics Compliance
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             Demdex Analytics Cookies: Why They Are Being Blocked and How to Fix Data Loss
           </h1>
           <QuickAnswer>
@@ -128,8 +128,8 @@ export default function DemdexAnalyticsCookiesPage() {
           />
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             1. What are demdex analytics cookies and how do they function?
           </h2>
 
@@ -157,7 +157,7 @@ export default function DemdexAnalyticsCookiesPage() {
             If a user rejects your consent banner, you cannot legally drop those demdex cookies. Given that EU rejection rates often hover between 60% and 70%, any analytics setup dependent on third-party identifiers like demdex is effectively blind to the majority of your actual traffic.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             2. Why are demdex cookies being blocked by modern browsers and privacy tools?
           </h2>
 
@@ -181,7 +181,7 @@ export default function DemdexAnalyticsCookiesPage() {
             You are left with a massive data delta. You aren't measuring your actual business; you are measuring the small fraction of users who happen to click &ldquo;Accept&rdquo; on a banner.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             3. How does relying on demdex analytics impact eCommerce data accuracy?
           </h2>
 
@@ -205,7 +205,7 @@ export default function DemdexAnalyticsCookiesPage() {
             This isn't just a technical hurdle; it's a compliance-driven reality. The <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Reglamento (UE) 2016/679 (GDPR)</a> and guidance from authorities like the <a href="https://www.aepd.es/guias/guia-cookies.pdf" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">AEPD</a> make it clear that tracking without a valid legal basis is a liability. Relying on cookies forces you into a trade-off: either risk non-compliance or accept a 60&ndash;70% loss in data visibility.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             4. Can I measure my traffic without demdex cookies?
           </h2>
 
@@ -241,7 +241,7 @@ export default function DemdexAnalyticsCookiesPage() {
             You get a number you can reconcile with your orders, without third-party cookies or ID syncing.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             5. What is the best cookieless alternative to demdex-based web analytics?
           </h2>
 
@@ -281,11 +281,11 @@ export default function DemdexAnalyticsCookiesPage() {
             Don't let privacy regulations turn your data into guesswork. It is time to move beyond traditional cookie-dependency and embrace a more resilient measurement framework. To understand the true scale of your impact, use the <Link href="/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics Data Loss Calculator</Link> to quantify your current visibility gap, or visit the Sealmetrics home page to explore how our cookieless enterprise analytics can restore your data integrity.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Sources
           </h2>
 
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>
               <a href="https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Guidelines 05/2020 on consent under Regulation 2016/679</a> &mdash; Criterios del EDPB sobre consentimiento válido: libre, específico, informado e inequ&iacute;voco; cookie walls y scrolling no valen.
             </li>

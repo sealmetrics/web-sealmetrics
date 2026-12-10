@@ -39,26 +39,26 @@ export default function MultiTouchAttributionPage() {
       <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Multi-Touch Attribution" }]} />
       <JsonLd data={definedTermSchema({ name: "Multi-Touch Attribution", description: "An attribution model that distributes conversion credit across multiple touchpoints.", url: "/glossary/multi-touch-attribution", related: [{ name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Multi-Touch Attribution</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Multi-Touch Attribution</h1>
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               An attribution model that splits conversion credit across multiple observed touchpoints of the same identified visitor, instead of giving all credit to the first or last interaction. It requires per-user tracking to link touchpoints across sessions.
             </p>
           </div>
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">What are the common multi-touch attribution models?</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">What are the common multi-touch attribution models?</h2>
           <p>Multi-touch attribution comes in several variants: linear (equal credit to all touchpoints), time-decay (more credit to recent touchpoints), position-based (40% first, 40% last, 20% middle), and data-driven (ML-determined weights). Each has trade-offs, but all share a fundamental requirement: visibility into every touchpoint of the same identified visitor — which means a persistent per-user identifier must exist.</p>
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Why does multi-touch attribution break with incomplete data?</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Why does multi-touch attribution break with incomplete data?</h2>
           <p>Multi-touch attribution is only as accurate as the touchpoint data feeding it. When cookie-based analytics miss visitor interactions &mdash; 29% of visits on <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto&rsquo;s Shopify store over 48 days</Link> &mdash; due to <Link href="/glossary/consent-management-platform" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consent rejection</Link>, ad blockers, and browser restrictions, the model distributes credit across a fragment of the observed data.</p>
           <p>This systematically undervalues top-of-funnel channels (organic, social, display) because first touches are most likely to be lost when cookies are not yet active.</p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Why does Sealmetrics not implement multi-touch attribution?</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Why does Sealmetrics not implement multi-touch attribution?</h2>
           <p>Multi-touch attribution requires the analytics system to identify the same visitor across multiple sessions so the touchpoints can be linked. That identification requires a persistent per-user identifier — a cookie, a device fingerprint or another tracking mechanism that makes the analytics subject to GDPR consent rules.</p>
           <p>Sealmetrics is designed as aggregate event measurement. No per-user identifier is ever created, so there is no basis for linking touchpoints of the same person across sessions. <Link href="/glossary/revenue-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Attribution</Link> is last-click on the observed conversion event: whichever source was recorded on the pageview where the conversion fired gets credit. Channel totals roll up from those events.</p>
           <p>The trade-off is deliberate: you give up modelled credit-splitting across touchpoints, and in exchange you get aggregate channel totals with no cookies and no persistent identifier.</p>
@@ -67,7 +67,7 @@ export default function MultiTouchAttributionPage() {
 
         <RelatedGlossaryTerms slug="multi-touch-attribution" />
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Learn more: <Link href="/blog/multi-touch-attribution-complete-data" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Why Multi-Touch Attribution Fails When Data Is Missing</Link> &middot; <Link href="/product" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Sealmetrics Product</Link>
           </p>
         </div>

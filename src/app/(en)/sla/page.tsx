@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 
 function H({ children }: { children: React.ReactNode }) {
   return (
-    <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3 mt-10">
+    <h2 className="font-serif text-lede font-medium text-text-primary mb-3 mt-10">
       {children}
     </h2>
   );
@@ -43,7 +43,7 @@ function H({ children }: { children: React.ReactNode }) {
 function Tbl({ rows }: { rows: string[][] }) {
   return (
     <div className="overflow-x-auto my-4">
-      <table className="w-full text-[0.88rem] border border-warm-100">
+      <table className="w-full text-small border border-warm-100">
         <tbody>
           {rows.map((r, i) => (
             <tr
@@ -72,13 +72,13 @@ export default function SlaPage() {
     <V5Page>
       <Breadcrumbs width={800} items={[{ label: "SLA" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "SLA", url: "/sla" }])} />
-      <section className="pt-12 pb-28 bg-white">
-        <div className="max-w-[800px] mx-auto px-5 sm:px-8">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
+      <section className="pt-12 pb-20 bg-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
             Legal
           </span>
           <h1 className="headline-hero mb-4">Service Level Agreement</h1>
-          <p className="text-[0.9rem] text-text-tertiary mb-10">
+          <p className="text-small text-text-tertiary mb-10">
             Version 1.1 · Last updated: August 24, 2026 ·{" "}
             <a href="/es/sla/" className="underline">
               Versión en español
@@ -87,7 +87,7 @@ export default function SlaPage() {
             provided for convenience)
           </p>
 
-          <div className="space-y-4 text-[0.95rem] leading-[1.75] text-text-secondary">
+          <div className="space-y-4 text-small leading-[1.75] text-text-secondary">
             <p>
               This Service Level Agreement applies to the{" "}
               <strong className="text-text-primary">Scale and Enterprise</strong>{" "}
@@ -207,7 +207,7 @@ export default function SlaPage() {
                 ["< 95.0%", "20%"],
               ]}
             />
-            <p className="text-[0.85rem] text-text-tertiary">
+            <p className="text-small text-text-tertiary">
               * For annual plans, one twelfth of the annual fee. If both planes
               fall short in the same month, the higher credit applies (credits
               do not stack).
@@ -296,7 +296,7 @@ export default function SlaPage() {
               renewal.
             </p>
 
-            <p className="pt-6 border-t border-warm-100 text-[0.85rem] text-text-tertiary">
+            <p className="pt-6 border-t border-warm-100 text-small text-text-tertiary">
               This SLA forms part of the{" "}
               <a href="/terms/" className="underline">
                 Terms of Service

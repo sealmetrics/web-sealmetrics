@@ -42,17 +42,17 @@ export default function FunnelPage() {
       <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Funnel" }]} />
       <JsonLd data={definedTermSchema({ name: "Funnel", description: "An ordered sequence of steps toward a conversion, measured by drop-off between the steps.", url: "/glossary/funnel", related: [{ name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }, { name: "Bounce Rate", url: "/glossary/bounce-rate" }, { name: "Cohort", url: "/glossary/cohort" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Funnel", url: "/glossary/funnel" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Funnel</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Funnel</h1>
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               An ordered sequence of steps toward a conversion — product page, cart, checkout, purchase — measured by the drop-off between them. The shape tells you where you lose buyers; the coverage decides whether the shape is true.
             </p>
           </div>
@@ -63,7 +63,7 @@ export default function FunnelPage() {
             </p>
           </QuickAnswer>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">How funnel analysis works</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">How funnel analysis works</h2>
           <p>
             Each funnel step is a countable event — a pageview of a URL, or an explicit action recorded through <Link href="/glossary/event-tracking" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">event tracking</Link>, like add-to-cart or begin-checkout. The report counts how much traffic reached each step within a period and computes the transition rate between consecutive steps. Reading it is subtraction: a healthy product-to-cart rate followed by a collapse at checkout points at the checkout, not at marketing. That precision is the whole appeal — a single conversion rate says you have a problem, a funnel says where.
           </p>
@@ -71,12 +71,12 @@ export default function FunnelPage() {
             Funnels can be counted in two ways. Aggregate step counts compare totals at each stage over a period. Per-user path analysis instead follows identified individuals across sessions to establish that the same person completed each step in order. The second requires a persistent per-visitor identifier — which is exactly what consent rules gate. Sealmetrics measures funnels the first way: each step is an aggregate count on traffic measured without cookies, with no individual followed through the sequence.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Why incomplete data bends the funnel</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Why incomplete data bends the funnel</h2>
           <p>
             When analytics observes only consenting visitors, every funnel step is scaled down — but not uniformly. Consent acceptance varies by device, market and audience, and the missing majority does not behave like the visible minority. The result is a funnel with distorted transition rates: a checkout step can look weaker than it is simply because the segment most likely to buy is also the segment most likely to have rejected the banner or run an ad blocker. Teams then spend redesign cycles on a step that was never broken. This is the general problem of <Link href="/glossary/data-loss-in-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data loss in analytics</Link> applied to the report where it does the most operational damage — the one that decides what gets rebuilt.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">What a funnel does not tell you</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">What a funnel does not tell you</h2>
           <p>
             A funnel imposes a linear story on non-linear behaviour: real visitors skip steps, loop back, compare tabs and return days later, and an aggregate funnel compresses all of that into ordered totals. It cannot tell you why a step leaks — only that it does; the why needs qualitative work, testing, or session-level research tools built for that purpose. And step counts from different periods or segments are only comparable if measurement coverage was the same in both — which is precisely what consent-gated analytics cannot guarantee. See how Sealmetrics reports funnels, cookieless and in aggregate, on the <Link href="/product" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">product page</Link>.
           </p>
@@ -87,7 +87,7 @@ export default function FunnelPage() {
         <RelatedGlossaryTerms slug="funnel" />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Learn more: <Link href="/blog/what-is-data-loss-in-analytics" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">What Is Data Loss in Analytics</Link> &middot; <Link href="/product" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Sealmetrics Product</Link>
           </p>
         </div>

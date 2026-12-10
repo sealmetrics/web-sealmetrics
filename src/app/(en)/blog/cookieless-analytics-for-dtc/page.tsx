@@ -92,13 +92,13 @@ export default function Page() {
       <JsonLd data={faqPageSchema(faqs, "/blog/cookieless-analytics-for-dtc")} />
       <JsonLd data={speakableWebPageSchema({ url: "/blog/cookieless-analytics-for-dtc", name: "How DTC Brands Measure Paid-Media Revenue Without Cookies", selectors: [".key-takeaways"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               DTC
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               How DTC Brands Measure Paid-Media Revenue Without Cookies
             </h1>
             <PostByline
@@ -110,8 +110,8 @@ export default function Page() {
           </header>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Key Takeaways</h2>
-            <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
+            <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>Cookieless analytics = no cookies, no localStorage, nothing stored on the device, no persistent identifier, no cross-site tracking. Whether consent is required is a legal conclusion on top of that, and it depends on your authority and on what you measure.</li>
               <li>For DTC brands, consent-gated tools miss part of the channel picture in Europe — on Incapto&apos;s Shopify store, GA4 did not record 29% of visits.</li>
               <li>It works alongside advertising pixels (Meta, Google Ads), which stay consent-gated.</li>
@@ -120,7 +120,7 @@ export default function Page() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               For European DTC brands, the measurement problem is specific: paid media is the growth engine, and paid-media ROAS is measured against conversions the system actually observes. Visitors who reject the cookie banner never become observable to consent-gated analytics, and the ones who accept are partly lost again to ad blockers and ITP. The loss is not even: on <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto&apos;s Shopify store</Link>, Sealmetrics recorded 37–52% more paid-campaign traffic than GA4, against 11% more direct traffic.
             </p>
@@ -128,7 +128,7 @@ export default function Page() {
               The fix is often described as an exemption from consent. It is better read as a design goal than as a guarantee: an architecture where nothing is stored on the device, no persistent identifier exists and the data serves only the site&apos;s own audience statistics — the conditions regulators such as the CNIL and the AEPD set for exempting audience measurement. Whether a given deployment meets them depends on the authority and on what is measured; revenue attribution, for example, is a separate purpose. The country-by-country authority guidance lives on the <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analytics and consent guide</Link>; the architecture sits on <Link href="/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">cookieless analytics</Link>.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Aggregate, not anonymous
             </h2>
             <p>
@@ -138,7 +138,7 @@ export default function Page() {
               The implication matters: with this model, you will never see a report that says &ldquo;this customer visited three times before buying.&rdquo; The system does not know. It knows: &ldquo;Channel A drove X visits, Y conversions, €Z revenue this week.&rdquo; That is what rolls up to a CFO.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Cookieless is a fact; consent is a legal question
             </h2>
             <p>
@@ -148,7 +148,7 @@ export default function Page() {
               Some &ldquo;cookieless&rdquo; analytics tools still use localStorage or a persistent device fingerprint that recognises visitors over time, and clearly need consent. Storing nothing on the device and keeping no persistent identifier narrows the question but does not close it: reading browser properties to compute even a short-lived identifier is an access to the device under ePrivacy, so the exemption has to cover it, and authorities read it differently — in Germany it is an open question. Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What cookieless analytics looks like in a DTC stack
             </h2>
             <p>
@@ -164,7 +164,7 @@ export default function Page() {
               The net effect at Incapto: paid campaigns were 50% of traffic in GA4 and 62% in Sealmetrics — the kind of difference that decides whether a paid-media budget is signed off or defended.
             </p>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What the compliance review looks like
             </h2>
             <p>
@@ -180,7 +180,7 @@ export default function Page() {
               <li>Is security documentation published (a DPA and a security overview), with more available on request? (Should be yes for enterprise procurement.)</li>
             </ol>
 
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What cookieless analytics does not fix
             </h2>
             <p>
@@ -204,21 +204,21 @@ export default function Page() {
           <RelatedReading currentSlug="cookieless-analytics-for-dtc" />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Go deeper
             </h2>
             <ul className="space-y-4">
               <li>
-                <Link href="/blog/cookieless-analytics-for-ecommerce" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless Analytics for eCommerce</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">The full eCommerce guide with Shopify integration detail.</p>
+                <Link href="/blog/cookieless-analytics-for-ecommerce" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Cookieless Analytics for eCommerce</Link>
+                <p className="text-small text-text-tertiary mt-1">The full eCommerce guide with Shopify integration detail.</p>
               </li>
               <li>
-                <Link href="/glossary/gdpr-analytics-compliance" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics compliance — definition</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">What GDPR actually requires of web analytics.</p>
+                <Link href="/glossary/gdpr-analytics-compliance" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics compliance — definition</Link>
+                <p className="text-small text-text-tertiary mt-1">What GDPR actually requires of web analytics.</p>
               </li>
               <li>
-                <Link href="/for/ecommerce" className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics for eCommerce</Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Vertical page with DTC-specific pains and outcomes.</p>
+                <Link href="/for/ecommerce" className="text-small text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics for eCommerce</Link>
+                <p className="text-small text-text-tertiary mt-1">Vertical page with DTC-specific pains and outcomes.</p>
               </li>
             </ul>
           </section>

@@ -46,7 +46,7 @@ export function Breadcrumbs({
       style={flush ? undefined : { maxWidth: width }}
       className={flush ? "min-w-0" : "mx-auto w-full px-5 sm:px-8 pt-28 pb-0"}
     >
-      <ol className={`m-0 flex min-w-0 flex-nowrap items-center gap-2 p-0 text-[0.75rem] leading-5 list-none ${text}`}>
+      <ol className={`m-0 flex min-w-0 flex-nowrap items-center gap-2 p-0 text-label leading-5 list-none ${text}`}>
         {all.map((item, i) => {
           const last = i === all.length - 1;
           const root = i === 0;

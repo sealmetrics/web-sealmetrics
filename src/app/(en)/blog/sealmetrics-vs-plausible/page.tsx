@@ -92,13 +92,13 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const h3 = "font-serif text-[1.15rem] font-medium text-text-primary mt-8 mb-3";
-const h4 = "font-serif text-[1rem] font-semibold text-text-primary mt-6 mb-2";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const h3 = "font-serif text-lede font-medium text-text-primary mt-8 mb-3";
+const h4 = "font-serif text-body font-semibold text-text-primary mt-6 mb-2";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 const code = "font-mono text-[0.9em] bg-paper-white px-1 rounded-chip [overflow-wrap:anywhere]";
-const pre = "font-mono text-[0.85rem] leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
+const pre = "font-mono text-small leading-[1.6] bg-night text-text-dark p-4 rounded-box overflow-x-auto";
 const quote = "border-l-2 border-warm-200 pl-5 text-text-secondary";
 
 export default function SealmetricsVsPlausiblePage() {
@@ -121,23 +121,23 @@ export default function SealmetricsVsPlausiblePage() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Comparisons
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="19 min read" authorName="Rafa Jiménez" authorUrl="/authors/rafa-jimenez" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             Both are cookieless. Plausible derives a daily identifier from IP and User-Agent; Sealmetrics derives none from the IP. Features, AI, pricing and retention compared, with Plausible&apos;s facts sourced and dated.
           </p>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>Both <strong>Sealmetrics</strong> and <strong>Plausible Analytics</strong> are privacy-first alternatives to Google Analytics, and both are cookieless. But they solve different problems for different buyers.</p>
             <p>The core technical difference is narrow but consequential: <strong>Plausible derives a daily visitor identifier from the visitor&apos;s IP address and User-Agent</strong>, as its <a href="https://plausible.io/data-policy" className={link} target="_blank" rel="noopener noreferrer">data policy</a> explains, while <strong>Sealmetrics never derives any identifier from the IP at all</strong> — not for sessions, not even for geolocation.</p>
             <p>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</p>
@@ -250,7 +250,7 @@ export default function SealmetricsVsPlausiblePage() {
             <p>Plausible column checked on 3 December 2026 against its <a href="https://plausible.io/#pricing" className={link} target="_blank" rel="noopener noreferrer">pricing</a>, <a href="https://plausible.io/docs/subscription-plans" className={link} target="_blank" rel="noopener noreferrer">plans</a> and <a href="https://plausible.io/data-policy" className={link} target="_blank" rel="noopener noreferrer">data policy</a> pages, unless another source is linked.</p>
             <h3 className={h3}>Core Analytics Metrics</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Metric</th><th className={th}>Plausible</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
@@ -274,7 +274,7 @@ export default function SealmetricsVsPlausiblePage() {
             </ul>
             <h3 className={h3}>Analysis &amp; Attribution</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Feature</th><th className={th}>Plausible</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
@@ -303,7 +303,7 @@ export default function SealmetricsVsPlausiblePage() {
             </ul>
             <h3 className={h3}>AI &amp; Agent Capabilities</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Capability</th><th className={th}>Plausible</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
@@ -317,7 +317,7 @@ export default function SealmetricsVsPlausiblePage() {
             <p>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</p>
             <h3 className={h3}>Integrations &amp; Technical</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Feature</th><th className={th}>Plausible</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
@@ -343,7 +343,7 @@ export default function SealmetricsVsPlausiblePage() {
             </ul>
             <h3 className={h3}>Team, Access &amp; Governance</h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
+              <table className="w-full text-small border-collapse min-w-[600px]">
                 <thead>
                   <tr><th className={th}>Feature</th><th className={th}>Plausible</th><th className={th}>Sealmetrics</th></tr>
                 </thead>

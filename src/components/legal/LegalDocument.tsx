@@ -42,7 +42,7 @@ export function LegalDocument({
   const blocks = parseBlocks(markdown) as Block[];
   const r = new Renderer(locale);
   return (
-    <div className="space-y-4 text-[0.95rem] leading-[1.75] text-text-secondary">
+    <div className="space-y-4 text-small leading-[1.75] text-text-secondary">
       {copyBlocks ? r.withCopyBlocks(blocks) : blocks.map((block, i) => r.block(block, i))}
     </div>
   );
@@ -100,7 +100,7 @@ class Renderer {
       case "table":
         return (
           <div key={key} className="overflow-x-auto my-4">
-            <table className="w-full text-[0.88rem] border border-warm-100">
+            <table className="w-full text-small border border-warm-100">
               <thead>
                 <tr className="bg-warm-white font-medium text-text-primary text-left">
                   {block.header.map((cell, i) => (
@@ -126,7 +126,7 @@ class Renderer {
         );
       case "quote":
         return (
-          <blockquote key={key} className="border-l-[3px] border-warm-200 pl-4 text-[0.9rem] text-text-tertiary space-y-2">
+          <blockquote key={key} className="border-l-[3px] border-warm-200 pl-4 text-small text-text-tertiary space-y-2">
             {block.children.map((child, i) => this.block(child, i))}
           </blockquote>
         );
@@ -139,20 +139,20 @@ class Renderer {
     const text = this.inline(block.text);
     if (block.level <= 2) {
       return (
-        <h2 key={key} id={block.id} className="font-serif text-[1.3rem] font-medium text-text-primary mb-3 mt-10 scroll-mt-24">
+        <h2 key={key} id={block.id} className="font-serif text-lede font-medium text-text-primary mb-3 mt-10 scroll-mt-24">
           {text}
         </h2>
       );
     }
     if (block.level === 3) {
       return (
-        <h3 key={key} id={block.id} className="text-[1.02rem] font-semibold text-text-primary mt-6 mb-2 scroll-mt-24">
+        <h3 key={key} id={block.id} className="text-body font-semibold text-text-primary mt-6 mb-2 scroll-mt-24">
           {text}
         </h3>
       );
     }
     return (
-      <h4 key={key} id={block.id} className="text-[0.95rem] font-semibold text-text-primary mt-5 mb-1 scroll-mt-24">
+      <h4 key={key} id={block.id} className="text-small font-semibold text-text-primary mt-5 mb-1 scroll-mt-24">
         {text}
       </h4>
     );

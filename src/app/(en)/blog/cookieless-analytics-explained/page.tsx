@@ -45,14 +45,14 @@ export default function CookielessAnalyticsExplainedPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Cookieless Analytics Explained" }]} />
       <JsonLd data={articleSchema({ headline: "Cookieless Analytics Explained: How to Measure Without Cookies", description: "How cookieless analytics works and why it matters.", ...dates, url: "/blog/cookieless-analytics-explained", category: "Technology", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Cookieless Analytics", url: "/blog/cookieless-analytics-explained" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Technology
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             How Web Analytics Works Without Cookies or Persistent Identifiers
           </h1>
           <PostByline
@@ -64,10 +64,10 @@ export default function CookielessAnalyticsExplainedPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Cookie-based analytics fails at three structural levels: browsers block third-party cookies by default, GDPR consent means that, in our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies, and ad blockers strip scripts from part of what is left.</li>
             <li>Cookieless analytics replaces cookies with first-party data collection through your own infrastructure — no third-party server, no blocked scripts, nothing stored on the device.</li>
             <li>Cookie-based tracking doesn&apos;t see part of your traffic, and how much depends on the store: at Incapto, measured on Shopify over 48 days, GA4 did not record 29% of visits; cookieless tracking does not rely on cookies, so cookie expiry and browser cookie limits do not apply.</li>
@@ -75,7 +75,7 @@ export default function CookielessAnalyticsExplainedPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             The cookie — the small text file that has powered web analytics
             since 1994 — is reaching the end of its useful life. Safari blocks
@@ -91,7 +91,7 @@ export default function CookielessAnalyticsExplainedPage() {
             understand your traffic is increasingly blind to most of it.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why cookies fail at measurement
           </h2>
 
@@ -111,7 +111,7 @@ export default function CookielessAnalyticsExplainedPage() {
             ].map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 text-[0.95rem]"
+                className="flex items-start gap-3 text-small"
               >
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 {item}
@@ -134,7 +134,7 @@ export default function CookielessAnalyticsExplainedPage() {
             gives an estimate for your specific traffic; measuring gives the real number.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How cookieless analytics works
           </h2>
 
@@ -160,7 +160,7 @@ export default function CookielessAnalyticsExplainedPage() {
           <p>The key differences:</p>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-[0.85rem]">
+            <table className="w-full text-small">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-3 pr-6 text-text-tertiary font-medium">
@@ -216,7 +216,7 @@ export default function CookielessAnalyticsExplainedPage() {
 
           <CommercialModule hook="See cookieless measurement running on a real store — your own, in a 30-minute walkthrough." />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Cookieless is not a consent workaround
           </h2>
 
@@ -246,7 +246,7 @@ export default function CookielessAnalyticsExplainedPage() {
             page covers how visitor data is handled.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What this means for your analytics
           </h2>
 
@@ -282,19 +282,19 @@ export default function CookielessAnalyticsExplainedPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/consent-banner-impact-on-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               How Consent Banners Reduce What Your Analytics Measures
             </Link>
             <Link
               href="/blog/ga4-data-sampling-problem"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               GA4 Data Sampling: Why Your Traffic Numbers Are Wrong
             </Link>

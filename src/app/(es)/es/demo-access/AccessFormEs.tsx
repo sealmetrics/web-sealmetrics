@@ -180,20 +180,20 @@ export function AccessFormEs() {
   if (status.kind === "success") {
     return (
       <div className="bg-white border border-warm-100 rounded-xl p-8 md:p-9">
-        <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-brand">
+        <span className="font-mono text-label font-bold uppercase tracking-[0.12em] text-brand">
           Solicitud recibida
         </span>
         <h2
           className="font-semibold text-ink leading-[1.15] tracking-[-0.02em] mt-3"
-          style={{ fontSize: "clamp(22px, 2.4vw, 28px)" }}
+          style={{ fontSize: "var(--text-title)" }}
         >
           Revisa tu inbox — <em className="italic-accent">credenciales en camino.</em>
         </h2>
-        <p className="text-[15px] text-ink-soft leading-[1.6] mt-4">
+        <p className="text-small text-ink-soft leading-[1.6] mt-4">
           Si tu dominio pasa la validación, recibirás usuario y contraseña en{" "}
           <span className="text-ink font-semibold">{email}</span> en pocos minutos. Si no llega, revisa spam y busca &ldquo;Sealmetrics&rdquo;.
         </p>
-        <p className="text-[13.5px] text-ink-soft leading-[1.55] mt-5">
+        <p className="text-small text-ink-soft leading-[1.55] mt-5">
           ¿Prefieres un tour guiado?{" "}
           <a
             href="/es/demo"
@@ -216,7 +216,7 @@ export function AccessFormEs() {
       className="bg-white border border-warm-100 rounded-xl p-8 md:p-9 space-y-5"
     >
       <div>
-        <label htmlFor="es-name" className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
+        <label htmlFor="es-name" className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
           Nombre completo
         </label>
         <input
@@ -226,12 +226,12 @@ export function AccessFormEs() {
           required
           value={name}
           onChange={(e) => setName(e.target.value)}
-          className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+          className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
         />
       </div>
 
       <div>
-        <label htmlFor="es-company" className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
+        <label htmlFor="es-company" className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
           Empresa
         </label>
         <input
@@ -241,12 +241,12 @@ export function AccessFormEs() {
           required
           value={company}
           onChange={(e) => setCompany(e.target.value)}
-          className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+          className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
         />
       </div>
 
       <div>
-        <label htmlFor="es-website" className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
+        <label htmlFor="es-website" className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
           Web de la empresa
         </label>
         <input
@@ -257,12 +257,12 @@ export function AccessFormEs() {
           placeholder="https://tuempresa.com"
           value={website}
           onChange={(e) => setWebsite(e.target.value)}
-          className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+          className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
         />
       </div>
 
       <div>
-        <label htmlFor="es-email" className="block text-[12px] font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
+        <label htmlFor="es-email" className="block text-label font-mono uppercase tracking-[0.08em] text-ink-soft font-semibold mb-1.5">
           Email corporativo
         </label>
         <input
@@ -273,9 +273,9 @@ export function AccessFormEs() {
           placeholder="tu@tuempresa.com"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="w-full px-4 py-3 text-[15px] border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
+          className="w-full px-4 py-3 text-small border border-warm-200 rounded-md bg-white focus:border-brand focus:outline-none transition-colors"
         />
-        <p className="text-[12px] text-ink-soft leading-[1.5] mt-1.5">
+        <p className="text-label text-ink-soft leading-[1.5] mt-1.5">
           Debe coincidir con el dominio de la web. Gmail, Outlook, Yahoo, etc. no se aceptan.
         </p>
       </div>
@@ -289,7 +289,7 @@ export function AccessFormEs() {
           onChange={(e) => setGdpr(e.target.checked)}
           className="mt-1 w-4 h-4 rounded border border-warm-200 accent-brand cursor-pointer flex-shrink-0"
         />
-        <label htmlFor="es-gdpr" className="text-[12.5px] text-ink-soft leading-relaxed cursor-pointer">
+        <label htmlFor="es-gdpr" className="text-label text-ink-soft leading-relaxed cursor-pointer">
           Acepto el{" "}
           <a
             href="/privacy/"
@@ -318,7 +318,7 @@ export function AccessFormEs() {
       />
 
       {errorMsg && (
-        <p className="text-[13px] text-negative-light leading-[1.5]" role="alert">
+        <p className="text-small text-negative-light leading-[1.5]" role="alert">
           {errorMsg}
         </p>
       )}
@@ -326,11 +326,11 @@ export function AccessFormEs() {
       <button
         type="submit"
         disabled={submitting || !turnstileToken}
-        className="w-full py-3.5 text-[15px] font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+        className="w-full py-3.5 text-small font-semibold text-black bg-acid rounded-pill shadow-acid hover:-translate-y-px transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {submitting ? "Enviando…" : "Enviarme credenciales demo →"}
       </button>
-      <p className="text-[12px] text-ink-soft text-center font-mono tracking-[0.04em]">
+      <p className="text-label text-ink-soft text-center font-mono tracking-[0.04em]">
         Las credenciales llegan por email en minutos.
       </p>
     </form>

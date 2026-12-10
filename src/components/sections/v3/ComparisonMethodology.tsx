@@ -279,16 +279,16 @@ export function ComparisonMethodology({
     <Section ground="paper" className="border-t border-line-light">
       <Container narrow>
         <Eyebrow>{t.eyebrow}</Eyebrow>
-        <h2 className="text-[26px] sm:text-[30px] font-semibold tracking-[-0.02em] text-ink mb-8 leading-[1.15]">
+        <h2 className="text-h3 sm:text-title font-semibold tracking-[-0.02em] text-ink mb-8 leading-[1.15]">
           {t.title}
         </h2>
         <dl className="space-y-6">
           {t.items.map((item) => (
             <div key={item.h} className="grid sm:grid-cols-[180px_1fr] gap-3 sm:gap-8">
-              <dt className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink font-semibold pt-1">
+              <dt className="font-mono text-label uppercase tracking-[0.1em] text-ink font-semibold pt-1">
                 {item.h}
               </dt>
-              <dd className="text-[15px] leading-[1.6] text-ink m-0">
+              <dd className="text-small leading-[1.6] text-ink m-0">
                 {item.b(competitor, dateModified)}
               </dd>
             </div>

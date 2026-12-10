@@ -22,7 +22,7 @@
      on /platforms and /integrations, and 140 words of centred body text is
      unreadable. */
   text-align: left;
-  max-width: 1180px;
+  max-width: var(--container-page);
   margin: 0 auto;
   background: var(--answer-white);
   border: 1px solid var(--answer-ink);
@@ -42,7 +42,7 @@
   color: var(--answer-acid);
   font-family: var(--font-mono);
   font-weight: 650;
-  font-size: 10px;
+  font-size: var(--text-label);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   padding: 4px 8px;
@@ -51,7 +51,7 @@
 .sig-answer-body {
   margin: 0;
   max-width: 68ch;
-  font-size: 17px;
+  font-size: var(--text-body);
   line-height: 1.6;
   color: var(--answer-ink);
 }
@@ -76,7 +76,7 @@
     padding: 22px 20px 24px;
   }
   .sig-answer-body {
-    font-size: 16px;
+    font-size: var(--text-body);
   }
 }
 

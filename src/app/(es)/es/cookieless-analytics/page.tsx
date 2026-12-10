@@ -94,8 +94,8 @@ const FAQ = [
 
 const link = "text-acid-ink underline decoration-1 underline-offset-2";
 const linkDark = "text-acid underline decoration-1 underline-offset-2";
-const body = "mt-5 text-[17px] leading-[1.7] text-muted-light max-w-[72ch]";
-const bodyDark = "mt-4 text-[16px] leading-[1.7] text-muted-dark max-w-[72ch]";
+const body = "mt-5 text-body leading-[1.7] text-muted-light max-w-[72ch]";
+const bodyDark = "mt-4 text-body leading-[1.7] text-muted-dark max-w-[72ch]";
 
 const MEASURE_ROWS: [string, string, string][] = [
   [
@@ -256,16 +256,16 @@ export default function CookielessAnalyticsCategoryEs() {
           </p>
 
           <div className="mt-10 overflow-x-auto">
-            <table className="w-full min-w-[640px] border-collapse text-left text-[15px]">
+            <table className="w-full min-w-[640px] border-collapse text-left text-small">
               <thead>
                 <tr className="border-b border-line-light-2">
-                  <th scope="col" className="py-3 pr-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-muted-light">
+                  <th scope="col" className="py-3 pr-4 font-mono text-label font-normal uppercase tracking-[0.06em] text-muted-light">
                     Área
                   </th>
-                  <th scope="col" className="py-3 px-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-acid-ink">
+                  <th scope="col" className="py-3 px-4 font-mono text-label font-normal uppercase tracking-[0.06em] text-acid-ink">
                     Sealmetrics mide
                   </th>
-                  <th scope="col" className="py-3 pl-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-negative-light">
+                  <th scope="col" className="py-3 pl-4 font-mono text-label font-normal uppercase tracking-[0.06em] text-negative-light">
                     No mide
                   </th>
                 </tr>
@@ -306,7 +306,7 @@ export default function CookielessAnalyticsCategoryEs() {
 
           <div className="mt-10 grid gap-4 md:grid-cols-2">
             <Card ground="night">
-              <H3 className="text-[19px] text-white">Un tracker JavaScript de 2,2 KB</H3>
+              <H3 className="text-lede text-white">Un tracker JavaScript de 2,2 KB</H3>
               <p className={bodyDark}>
                 La etiqueta pesa 2,2 KB sin comprimir (medido el 3 de diciembre
                 de 2026) y se instala en 5 a 30 minutos en Shopify, WooCommerce,
@@ -316,7 +316,7 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </Card>
             <Card ground="night">
-              <H3 className="text-[19px] text-white">Nada guardado en el dispositivo</H3>
+              <H3 className="text-lede text-white">Nada guardado en el dispositivo</H3>
               <p className={bodyDark}>
                 Ni cookies, ni localStorage, ni sessionStorage, ni IndexedDB.
                 Para distinguir sesiones, el tracker lee algunas propiedades
@@ -326,7 +326,7 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </Card>
             <Card ground="night">
-              <H3 className="text-[19px] text-white">Una clave diaria que se destruye</H3>
+              <H3 className="text-lede text-white">Una clave diaria que se destruye</H3>
               <p className={bodyDark}>
                 No se guarda ningún identificador persistente: el hash del
                 dispositivo que calcula el navegador se vuelve a cifrar en
@@ -336,7 +336,7 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </Card>
             <Card ground="night">
-              <H3 className="text-[19px] text-white">Pedidos de Shopify por webhook</H3>
+              <H3 className="text-lede text-white">Pedidos de Shopify por webhook</H3>
               <p className={bodyDark}>
                 En las tiendas Shopify, el valor de sesión también se asocia al
                 carrito para atribuir el pedido, y la compra llega a Sealmetrics
@@ -345,7 +345,7 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </Card>
             <Card ground="night" className="md:col-span-2">
-              <H3 className="text-[19px] text-white">Datos seudonimizados, alojados en la UE</H3>
+              <H3 className="text-lede text-white">Datos seudonimizados, alojados en la UE</H3>
               <p className={bodyDark}>
                 Lo que trata Sealmetrics son datos personales seudonimizados, no
                 anónimos, y así lo dice el DPA que incluyen todos los planes.
@@ -408,16 +408,16 @@ export default function CookielessAnalyticsCategoryEs() {
           </p>
 
           <div className="mt-10 overflow-x-auto">
-            <table className="w-full min-w-[640px] border-collapse text-left text-[15px]">
+            <table className="w-full min-w-[640px] border-collapse text-left text-small">
               <thead>
                 <tr className="border-b border-line-light-2">
-                  <th scope="col" className="py-3 pr-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-muted-light">
+                  <th scope="col" className="py-3 pr-4 font-mono text-label font-normal uppercase tracking-[0.06em] text-muted-light">
                     Pregunta
                   </th>
-                  <th scope="col" className="py-3 px-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-muted-light">
+                  <th scope="col" className="py-3 px-4 font-mono text-label font-normal uppercase tracking-[0.06em] text-muted-light">
                     GA4 con Consent Mode v2
                   </th>
-                  <th scope="col" className="py-3 pl-4 font-mono text-[12px] font-normal uppercase tracking-[0.06em] text-acid-ink">
+                  <th scope="col" className="py-3 pl-4 font-mono text-label font-normal uppercase tracking-[0.06em] text-acid-ink">
                     Sealmetrics
                   </th>
                 </tr>
@@ -433,7 +433,7 @@ export default function CookielessAnalyticsCategoryEs() {
               </tbody>
             </table>
           </div>
-          <p className="mt-4 text-[14px] leading-[1.6] text-muted-light">
+          <p className="mt-4 text-small leading-[1.6] text-muted-light">
             Conservación en GA4:{" "}
             <a
               href="https://support.google.com/analytics/answer/7667196"
@@ -467,8 +467,8 @@ export default function CookielessAnalyticsCategoryEs() {
 
           <div className="mt-10 grid gap-4 md:grid-cols-2">
             <Card>
-              <H3 className="text-[19px]">1. ¿Atribuye ingresos?</H3>
-              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+              <H3 className="text-lede">1. ¿Atribuye ingresos?</H3>
+              <p className="mt-3 text-body leading-[1.7] text-muted-light">
                 Comprueba que las conversiones lleven importe, que los ingresos
                 se repartan por canal, campaña y creatividad, y cómo llega el
                 pedido. Sealmetrics atribuye a último clic
@@ -478,8 +478,8 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </Card>
             <Card>
-              <H3 className="text-[19px]">2. ¿Dónde se tratan los datos?</H3>
-              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+              <H3 className="text-lede">2. ¿Dónde se tratan los datos?</H3>
+              <p className="mt-3 text-body leading-[1.7] text-muted-light">
                 Pregunta dónde se procesan, qué subencargados intervienen y si
                 el DPA va incluido. Sealmetrics aloja y procesa los datos de
                 visitantes en la UE e incluye el DPA en todos los planes. Tiene
@@ -488,8 +488,8 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </Card>
             <Card>
-              <H3 className="text-[19px]">3. ¿Puedes sacar los datos?</H3>
-              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+              <H3 className="text-lede">3. ¿Puedes sacar los datos?</H3>
+              <p className="mt-3 text-body leading-[1.7] text-muted-light">
                 Sealmetrics incluye API REST, exportación a BigQuery y un
                 servidor MCP de solo lectura que pueden consultar Claude,
                 ChatGPT o Cursor, en todos los planes, también en el inicio
@@ -499,8 +499,8 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </Card>
             <Card>
-              <H3 className="text-[19px]">4. ¿Cuánto cuesta con tu volumen?</H3>
-              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+              <H3 className="text-lede">4. ¿Cuánto cuesta con tu volumen?</H3>
+              <p className="mt-3 text-body leading-[1.7] text-muted-light">
                 Si solo necesitas páginas vistas, referentes y objetivos
                 sencillos, una herramienta ligera de privacidad te costará menos
                 y puede ser mejor opción. Sealmetrics tiene precio para equipos
@@ -556,9 +556,9 @@ export default function CookielessAnalyticsCategoryEs() {
 
           <div className="mt-10 grid gap-4 md:grid-cols-2">
             <Card>
-              <p className="m-0 font-mono text-[12px] uppercase tracking-[0.06em] text-acid-ink">eCommerce</p>
-              <H3 className="mt-3 text-[19px]">Ingresos por canal que cuadran con tus pedidos</H3>
-              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+              <p className="m-0 font-mono text-label uppercase tracking-[0.06em] text-acid-ink">eCommerce</p>
+              <H3 className="mt-3 text-lede">Ingresos por canal que cuadran con tus pedidos</H3>
+              <p className="mt-3 text-body leading-[1.7] text-muted-light">
                 Sealmetrics registra cada compra con su importe y la asigna a la
                 fuente de la sesión. Incapto tuvo GA4 y Sealmetrics en paralelo
                 en su tienda Shopify durante 48 días, y GA4 no registró el 29%
@@ -574,9 +574,9 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </Card>
             <Card>
-              <p className="m-0 font-mono text-[12px] uppercase tracking-[0.06em] text-acid-ink">Hoteles</p>
-              <H3 className="mt-3 text-[19px]">Reservas directas que no pierden el canal</H3>
-              <p className="mt-3 text-[16px] leading-[1.7] text-muted-light">
+              <p className="m-0 font-mono text-label uppercase tracking-[0.06em] text-acid-ink">Hoteles</p>
+              <H3 className="mt-3 text-lede">Reservas directas que no pierden el canal</H3>
+              <p className="mt-3 text-body leading-[1.7] text-muted-light">
                 Una reserva puede perder su origen entre la web, el motor de
                 reservas y la pasarela de pago. Palladium Hotel Group descubrió
                 que el 35% de las reservas que registraba GA4 no tenía canal.{" "}
@@ -609,8 +609,8 @@ export default function CookielessAnalyticsCategoryEs() {
           </p>
           <div className="mt-8 space-y-6 max-w-[72ch]">
             <div>
-              <H3 className="text-[19px]">La regla general</H3>
-              <p className="mt-2 text-[17px] leading-[1.7] text-muted-light">
+              <H3 className="text-lede">La regla general</H3>
+              <p className="mt-2 text-body leading-[1.7] text-muted-light">
                 Si hace falta consentimiento{" "}
                 <Link href="/es/gdpr-analytics" className={link}>
                   depende de tu autoridad de control y de lo que midas
@@ -620,8 +620,8 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </div>
             <div>
-              <H3 className="text-[19px]">Nuestra autoevaluación</H3>
-              <p className="mt-2 text-[17px] leading-[1.7] text-muted-light">
+              <H3 className="text-lede">Nuestra autoevaluación</H3>
+              <p className="mt-2 text-body leading-[1.7] text-muted-light">
                 En Francia: según nuestra autoevaluación, la medición de audiencia de
                 Sealmetrics cumple los{" "}
                 <a
@@ -640,8 +640,8 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </div>
             <div>
-              <H3 className="text-[19px]">País por país</H3>
-              <p className="mt-2 text-[17px] leading-[1.7] text-muted-light">
+              <H3 className="text-lede">País por país</H3>
+              <p className="mt-2 text-body leading-[1.7] text-muted-light">
                 España, Francia, Italia y Reino Unido contemplan una excepción
                 para la medición de audiencia, cada uno con sus condiciones. En
                 Alemania no está resuelto: la guía de las autoridades alemanas
@@ -651,8 +651,8 @@ export default function CookielessAnalyticsCategoryEs() {
               </p>
             </div>
             <div>
-              <H3 className="text-[19px]">El resto de tus etiquetas</H3>
-              <p className="mt-2 text-[17px] leading-[1.7] text-muted-light">
+              <H3 className="text-lede">El resto de tus etiquetas</H3>
+              <p className="mt-2 text-body leading-[1.7] text-muted-light">
                 Si tu web también carga GA4, un píxel de Meta, etiquetas de
                 remarketing o un chat de terceros, esas siguen necesitando su
                 propio consentimiento, decidas lo que decidas sobre Sealmetrics.

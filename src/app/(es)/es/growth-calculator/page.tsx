@@ -38,19 +38,19 @@ export default function Page() {
       <JsonLd data={webApplicationSchema({ name: "Calculadora de crecimiento", description: "Estima el crecimiento potencial al cambiar a una analítica medida, no modelada.", url: "/es/growth-calculator" })} />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-10">
-        <div className="max-w-[900px] mx-auto px-5 sm:px-8 text-center">
+        <div className="max-w-mid mx-auto px-5 sm:px-8 text-center">
           <span className="eyebrow mb-5" style={{ display: "inline-flex", justifyContent: "center" }}>Calculadora de crecimiento</span>
           <h1 className="h-display mx-auto mt-5" style={{ maxWidth: "22ch" }}>
             ¿Cuánto crecimiento <em>se esconde</em> en tu tráfico sin medir?
           </h1>
-          <p className="text-ink-soft mt-8 mx-auto max-w-[58ch] leading-[1.55]" style={{ fontSize: "clamp(16px, 1.3vw, 19px)" }}>
+          <p className="text-ink-soft mt-8 mx-auto max-w-[58ch] leading-[1.55]" style={{ fontSize: "var(--text-lede)" }}>
             Tu analítica captura una fracción del tráfico real. Mete tus números y ve dónde el dato medido te dice que escales.
           </p>
         </div>
       </section>
 
-      <section className="pb-28 bg-paper-white">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <section className="pb-20 bg-paper-white">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <Calculator locale="es" />
         </div>
       </section>

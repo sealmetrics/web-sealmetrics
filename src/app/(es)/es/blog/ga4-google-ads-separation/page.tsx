@@ -74,13 +74,13 @@ export default function GA4GoogleAdsSeparationPage() {
           { name: "GA4 y Google Ads", url: "/es/blog/ga4-google-ads-separation" },
         ], "es")}
       />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Privacidad
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               GA4 y Google Ads: la separación que nadie vio venir
             </h1>
             <PostByline
@@ -93,10 +93,10 @@ export default function GA4GoogleAdsSeparationPage() {
 
           {/* Key Takeaways */}
           <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">
               Puntos clave
             </h2>
-            <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+            <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>
                 Google eliminara Google Signals como mecanismo de control del
                 flujo de datos de GA4 a Google Ads el 16 de febrero de 2025
@@ -125,9 +125,9 @@ export default function GA4GoogleAdsSeparationPage() {
           </div>
 
           {/* Body */}
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             {/* 1. La historia */}
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Google anuncia una &ldquo;simplificacion&rdquo;
             </h2>
 
@@ -151,7 +151,7 @@ export default function GA4GoogleAdsSeparationPage() {
             </p>
 
             {/* 2. Matriz antes/después */}
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               La matriz antes y después
             </h2>
 
@@ -181,12 +181,12 @@ export default function GA4GoogleAdsSeparationPage() {
               </li>
             </ul>
 
-            <h3 className="font-serif text-[1.15rem] font-medium text-text-primary mt-8 mb-3">
+            <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-3">
               Antes: 4 combinaciones posibles
             </h3>
 
             <div className="overflow-x-auto my-6">
-              <table className="w-full text-[0.9rem] border-collapse">
+              <table className="w-full text-small border-collapse">
                 <thead>
                   <tr className="border-b border-warm-200">
                     <th className="text-left py-3 pr-4 font-medium text-text-primary">
@@ -245,12 +245,12 @@ export default function GA4GoogleAdsSeparationPage() {
               porque Signals actuaba como segunda cerradura.
             </p>
 
-            <h3 className="font-serif text-[1.15rem] font-medium text-text-primary mt-8 mb-3">
+            <h3 className="font-serif text-lede font-medium text-text-primary mt-8 mb-3">
               Después (junio 2026): 2 combinaciones
             </h3>
 
             <div className="overflow-x-auto my-6">
-              <table className="w-full text-[0.9rem] border-collapse">
+              <table className="w-full text-small border-collapse">
                 <thead>
                   <tr className="border-b border-warm-200">
                     <th className="text-left py-3 pr-4 font-medium text-text-primary">
@@ -293,7 +293,7 @@ export default function GA4GoogleAdsSeparationPage() {
             />
 
             {/* 3. Impacto en datos */}
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Impacto real en los datos: moderado
             </h2>
 
@@ -325,7 +325,7 @@ export default function GA4GoogleAdsSeparationPage() {
             </p>
 
             {/* 4. Impacto en riesgo legal */}
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               Impacto real en el riesgo legal: significativo
             </h2>
 
@@ -349,7 +349,7 @@ export default function GA4GoogleAdsSeparationPage() {
             <ul className="list-none space-y-2 pl-0">
               <li className="text-text-secondary">
                 &mdash; CMP mal configurado que envia{" "}
-                <span className="font-mono text-[0.85rem]">granted</span> por
+                <span className="font-mono text-small">granted</span> por
                 defecto
               </li>
               <li className="text-text-secondary">
@@ -380,13 +380,13 @@ export default function GA4GoogleAdsSeparationPage() {
             </p>
 
             {/* 5. El dato que nadie cuenta */}
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               El dato que nadie cuenta
             </h2>
 
             <p>
               Incluso con{" "}
-              <span className="font-mono text-[0.85rem]">ad_storage = denied</span>,
+              <span className="font-mono text-small">ad_storage = denied</span>,
               Google Analytics sigue enviando pings a los servidores de Google.
               Estos pings contienen la IP del usuario, el User-Agent, timestamps
               y la URL visitada.
@@ -409,7 +409,7 @@ export default function GA4GoogleAdsSeparationPage() {
             </p>
 
             {/* 6. GA4 no es necesario para Google Ads */}
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               GA4 ya no es necesario para Google Ads
             </h2>
 
@@ -465,7 +465,7 @@ export default function GA4GoogleAdsSeparationPage() {
             </p>
 
             {/* 7. La salida lógica */}
-            <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               La salida lógica: Sealmetrics + tag de Google Ads
             </h2>
 
@@ -536,25 +536,25 @@ export default function GA4GoogleAdsSeparationPage() {
 
           {/* Related articles */}
           <div className="mt-16 pt-10 border-t border-warm-100">
-            <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+            <h3 className="font-serif text-body font-medium text-text-primary mb-4">
               Articulos relacionados
             </h3>
             <div className="space-y-3">
               <Link
                 href="/blog/consent-banner-impact-on-analytics"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 How Consent Banners Reduce What Your Analytics Measures
               </Link>
               <Link
                 href="/blog/gdpr-analytics-without-consent"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 GDPR and Analytics: When a Consent Banner Is Required
               </Link>
               <Link
                 href="/blog/cookieless-analytics-explained"
-                className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+                className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
               >
                 Cookieless Analytics Explained: How to Measure Without Cookies
               </Link>

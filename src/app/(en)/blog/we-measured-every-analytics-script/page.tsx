@@ -43,14 +43,14 @@ export default function MeasuredScriptsPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "We Measured Every Analytics Script" }]} />
       <JsonLd data={articleSchema({ headline: "We Measured Every Analytics Script. Here Is What We Found.", description: "We downloaded major analytics scripts from production CDNs and measured their real size.", ...dates, url: "/blog/we-measured-every-analytics-script", category: "Performance", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "We Measured Every Analytics Script", url: "/blog/we-measured-every-analytics-script" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Performance
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             We Measured Every Analytics Script. Here Is What We Found.
           </h1>
           <PostByline
@@ -62,16 +62,16 @@ export default function MeasuredScriptsPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>GA4 is about 202x larger than Sealmetrics (437 KB vs 2.2 KB uncompressed), and the Adobe stack about 330x larger at ~730 KB parsed. Sealmetrics was the smallest measured, ahead of Plausible at 2.8 KB.</li>
             <li>Enterprise analytics scripts carry legacy code for cross-site tracking and fingerprinting — features now illegal under GDPR or blocked by browsers.</li>
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             We downloaded the main analytics scripts from every major provider
             — directly from their production CDNs. Not from documentation
@@ -79,9 +79,9 @@ export default function MeasuredScriptsPage() {
             your visitors&apos; browsers.
           </p>
 
-          <p className="text-[0.95rem] text-text-tertiary border-l-2 border-warm-200 pl-4">
+          <p className="text-small text-text-tertiary border-l-2 border-warm-200 pl-4">
             <strong className="text-text-secondary">Method.</strong> One GET per
-            script with <code className="font-mono text-[0.85rem]">Accept-Encoding: gzip</code>,
+            script with <code className="font-mono text-small">Accept-Encoding: gzip</code>,
             bytes counted on disk, response headers read from the same request.
             The table shows the size after decompression for every script, so
             all rows measure the same thing: the code the browser has to parse.
@@ -90,7 +90,7 @@ export default function MeasuredScriptsPage() {
             than fixed constants.
           </p>
 
-          <p className="text-[0.95rem] text-text-tertiary border-l-2 border-warm-200 pl-4">
+          <p className="text-small text-text-tertiary border-l-2 border-warm-200 pl-4">
             <strong className="text-text-secondary">† Adobe is measured
             differently.</strong> Adobe Analytics has no single public script to
             fetch: it loads as a per-customer Launch container plus
@@ -103,12 +103,12 @@ export default function MeasuredScriptsPage() {
             above.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The raw numbers
           </h2>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-[0.9rem] border-collapse">
+            <table className="w-full text-small border-collapse">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-2.5 pr-4 text-text-secondary font-medium">Tool</th>
@@ -173,74 +173,74 @@ export default function MeasuredScriptsPage() {
           {/* Visual bar chart */}
           <div className="my-8 space-y-1.5" aria-label="Script size comparison chart">
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
+              <span className="text-small font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '0.3%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-primary w-[65px] shrink-0 text-right">2.2 KB</span>
+              <span className="text-label font-mono text-text-primary w-[65px] shrink-0 text-right">2.2 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '0.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">2.8 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">2.8 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '0.9%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">6.8 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">6.8 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '1.3%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">9.4 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">9.4 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '9.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">69 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">69 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '17.2%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">126 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">126 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Matomo</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Matomo</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '30.4%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">222 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">222 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '54.8%', minWidth: '4px', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[65px] shrink-0 text-right">400 KB</span>
+              <span className="text-label font-mono text-text-tertiary w-[65px] shrink-0 text-right">400 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Google Analytics 4</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Google Analytics 4</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '59.9%', minWidth: '4px', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-negative-light w-[65px] shrink-0 text-right">437 KB</span>
+              <span className="text-label font-mono text-negative-light w-[65px] shrink-0 text-right">437 KB</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe Analytics</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Adobe Analytics</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '100.0%', minWidth: '4px', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-negative-light w-[65px] shrink-0 text-right">~730 KB</span>
+              <span className="text-label font-mono text-negative-light w-[65px] shrink-0 text-right">~730 KB</span>
             </div>
           </div>
 
@@ -257,7 +257,7 @@ export default function MeasuredScriptsPage() {
             hook="GA4 is about 202x larger than the 2.2 KB Sealmetrics script in this test (uncompressed). Weigh your own stack on your own pages and compare."
           />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What these numbers actually mean
           </h2>
 
@@ -276,7 +276,7 @@ export default function MeasuredScriptsPage() {
             delays, and bandwidth competition with your actual content.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why are enterprise scripts so heavy?
           </h2>
 
@@ -288,7 +288,7 @@ export default function MeasuredScriptsPage() {
             legally use.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The environmental cost
           </h2>
 
@@ -304,7 +304,7 @@ export default function MeasuredScriptsPage() {
             significant.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How we measured
           </h2>
 
@@ -316,7 +316,7 @@ export default function MeasuredScriptsPage() {
             Just the actual bytes.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The bottom line
           </h2>
 
@@ -350,19 +350,19 @@ export default function MeasuredScriptsPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/analytics-scripts-costing-you-sales"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               The Hidden Conversion Killer: How Analytics Scripts Are Costing You Sales
             </Link>
             <Link
               href="/blog/cookieless-analytics-explained"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               Cookieless Analytics Explained: How to Measure Without Cookies
             </Link>

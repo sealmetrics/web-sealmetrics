@@ -42,7 +42,7 @@
 /* Answer-first block (shared v4 component, restyled here for v5 pages). */
 .sig-product-page .sig-answer { --answer-rule: var(--color-line-light); border-top: 0; background: var(--sig-paper); padding: 56px var(--px) 8px; font-family: var(--font-sans); }
 .sig-product-page .sig-answer-inner { max-width: none; border: 1px solid var(--color-line-light); border-radius: var(--radius-card); background: var(--sig-white); box-shadow: var(--shadow-float); }
-.sig-product-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--sig-acid-ink); font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: var(--tracking-label); }
+.sig-product-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--sig-acid-ink); font-family: var(--font-mono); font-size: var(--text-label); font-weight: 500; letter-spacing: var(--tracking-label); }
 .sig-product-page .sig-answer-body { max-width: 72ch; }
 
 /* Hero — night */
@@ -65,7 +65,7 @@
   margin-bottom: 40px;
   color: var(--color-muted-dark);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -76,7 +76,7 @@
 .sig-product-tag {
   margin-bottom: 14px !important;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: var(--tracking-label);
   line-height: 1.5;
@@ -89,7 +89,7 @@
 .sig-product-final .sig-product-tag { color: var(--color-acid); }
 
 .sig-product-hero h1 {
-  max-width: 900px;
+  max-width: var(--container-mid);
   color: var(--color-text-dark);
   font-size: var(--text-h1);
   font-weight: 600;
@@ -129,7 +129,7 @@
   height: 46px;
   padding: 0 20px;
   border-radius: var(--radius-pill);
-  font-size: 15px;
+  font-size: var(--text-small);
   font-weight: 500;
   white-space: nowrap;
   transition: transform 140ms ease;
@@ -144,7 +144,7 @@
 .sig-product-integrations > div > a,
 .sig-product-case-grid article > a {
   border-bottom: 1px solid currentColor;
-  font-size: 15px;
+  font-size: var(--text-small);
   font-weight: 500;
 }
 
@@ -152,7 +152,7 @@
   margin-top: 24px !important;
   color: var(--color-muted-dark);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: 0.04em;
   line-height: 1.7;
@@ -178,7 +178,7 @@
   padding: 15px 20px;
   border-bottom: 1px solid var(--color-line-dark);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: 0.05em;
   line-height: 1.4;
@@ -202,22 +202,22 @@
 .sig-product-layer-list b,
 .sig-product-board-foot {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .sig-product-layer-list span { color: var(--color-muted-dark); }
-.sig-product-layer-list strong { font-size: 16px; font-weight: 600; }
+.sig-product-layer-list strong { font-size: var(--text-body); font-weight: 600; }
 .sig-product-layer-list b { color: var(--color-acid); }
 .sig-product-board-foot { border-bottom: 0; color: var(--color-muted-dark); }
 
 /* Sections */
 .sig-product-problem,
 .sig-product-layers,
-.sig-product-reports { padding-block: clamp(64px, 8vw, 104px); background: var(--sig-paper); }
+.sig-product-reports { padding-block: var(--section-y); background: var(--sig-paper); }
 .sig-product-features,
-.sig-product-integrations { padding-block: clamp(64px, 8vw, 104px); background: var(--sig-white); }
+.sig-product-integrations { padding-block: var(--section-y); background: var(--sig-white); }
 
 .sig-product-section-head {
   display: grid;
@@ -245,7 +245,7 @@
 .sig-product-proof-copy > p:last-child,
 .sig-product-final > p:not(.sig-product-tag) {
   color: var(--sig-muted);
-  font-size: 17px;
+  font-size: var(--text-body);
   line-height: 1.6;
 }
 
@@ -277,7 +277,7 @@
 .sig-product-report-grid article > span {
   color: var(--sig-acid-ink);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -289,11 +289,11 @@
   margin-top: auto;
   padding-top: 22px;
   border-bottom: 1px solid currentColor;
-  font-size: 14px;
+  font-size: var(--text-small);
   font-weight: 500;
 }
 
-.sig-product-problem-grid h3 { margin-top: 48px !important; font-size: 24px; font-weight: 600; letter-spacing: -0.03em; }
+.sig-product-problem-grid h3 { margin-top: 48px !important; font-size: var(--text-h3); font-weight: 600; letter-spacing: -0.03em; }
 
 .sig-product-problem-grid p,
 .sig-product-layer-grid p,
@@ -302,7 +302,7 @@
 .sig-product-feature-card > p {
   margin-top: 16px !important;
   color: var(--sig-muted);
-  font-size: 15px;
+  font-size: var(--text-small);
   line-height: 1.6;
 }
 
@@ -311,12 +311,12 @@
   display: grid;
   grid-template-columns: minmax(280px, 0.72fr) minmax(0, 1.28fr);
   gap: clamp(40px, 8vw, 128px);
-  padding-block: clamp(64px, 8vw, 104px);
+  padding-block: var(--section-y);
   background: var(--color-night-2);
   color: var(--color-text-dark);
 }
 .sig-product-definition-lead {
-  font-size: clamp(26px, 3vw, 44px);
+  font-size: var(--text-h2);
   font-weight: 500;
   letter-spacing: -0.04em;
   line-height: 1.1;
@@ -328,15 +328,15 @@
   text-underline-offset: 4px;
 }
 .sig-product-definition-lead + p {
-  max-width: 700px;
+  max-width: var(--container-text);
   margin-top: 28px !important;
   color: var(--color-muted-dark);
-  font-size: 16px;
+  font-size: var(--text-body);
   line-height: 1.65;
 }
 .sig-product-dark-link { color: var(--color-text-dark) !important; }
 
-.sig-product-layer-grid h3 { margin-top: 84px !important; font-size: 24px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; }
+.sig-product-layer-grid h3 { margin-top: 84px !important; font-size: var(--text-h3); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; }
 
 /* Features */
 .sig-product-feature {
@@ -354,7 +354,7 @@
 .sig-product-feature-copy h3,
 .sig-product-feature-card h3 {
   margin-top: 36px !important;
-  font-size: clamp(28px, 3.4vw, 46px);
+  font-size: var(--text-h2);
   font-weight: 600;
   letter-spacing: -0.045em;
   line-height: 1;
@@ -368,7 +368,7 @@
   align-items: center;
   padding: 14px 20px 0;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
 }
 .sig-product-bar > i { display: block; height: 14px; border-radius: var(--radius-pill); background: var(--color-line-dark); overflow: hidden; }
 .sig-product-bar > i > b { display: block; height: 100%; border-radius: var(--radius-pill); background: var(--color-acid); }
@@ -402,14 +402,14 @@
 .sig-product-feature-card small,
 .sig-product-final small {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .sig-product-question span { color: var(--sig-acid-ink); }
-.sig-product-question b { display: block; margin-top: 10px; font-size: 15px; font-weight: 600; }
-.sig-product-question p { margin-top: 8px !important; color: var(--sig-muted); font-size: 14px; line-height: 1.55; }
+.sig-product-question b { display: block; margin-top: 10px; font-size: var(--text-small); font-weight: 600; }
+.sig-product-question p { margin-top: 8px !important; color: var(--sig-muted); font-size: var(--text-small); line-height: 1.55; }
 .sig-product-feature-card small { display: block; margin-top: 24px; color: var(--sig-muted); }
 
 .sig-product-api-card pre {
@@ -422,18 +422,18 @@
   box-shadow: var(--shadow-window);
   color: var(--color-acid);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   line-height: 1.7;
 }
 
-.sig-product-report-grid h3 { margin-top: 36px !important; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+.sig-product-report-grid h3 { margin-top: 36px !important; font-size: var(--text-h3); font-weight: 600; letter-spacing: -0.02em; }
 
 /* Proof — night-2 */
 .sig-product-proof {
   display: grid;
   grid-template-columns: minmax(300px, 0.65fr) minmax(0, 1.35fr);
   gap: clamp(40px, 7vw, 112px);
-  padding-block: clamp(64px, 8vw, 104px);
+  padding-block: var(--section-y);
   background: var(--color-night-2);
   color: var(--color-text-dark);
 }
@@ -458,14 +458,14 @@
   border-bottom: 1px solid var(--color-line-dark);
 }
 .sig-product-stat:first-of-type { margin-top: 24px; border-top: 1px solid var(--color-line-dark); }
-.sig-product-stat strong { min-width: 88px; white-space: nowrap; color: var(--color-acid); font-family: var(--font-mono); font-size: 30px; font-weight: 500; }
-.sig-product-stat p { color: var(--color-muted-dark); font-size: 14px; line-height: 1.5; }
+.sig-product-stat strong { min-width: 88px; white-space: nowrap; color: var(--color-acid); font-family: var(--font-mono); font-size: var(--text-title); font-weight: 500; }
+.sig-product-stat p { color: var(--color-muted-dark); font-size: var(--text-small); line-height: 1.5; }
 
 .sig-product-case-grid blockquote {
   margin-top: 32px;
   padding-left: 18px;
   border-left: 3px solid var(--color-quote);
-  font-size: 17px;
+  font-size: var(--text-body);
   line-height: 1.55;
 }
 .sig-product-case-grid cite {
@@ -473,7 +473,7 @@
   margin: 18px 0 30px;
   color: var(--color-muted-dark);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: var(--text-label);
   font-style: normal;
   letter-spacing: 0.04em;
   line-height: 1.6;
@@ -499,7 +499,7 @@
   border-radius: var(--radius-box);
   background: var(--sig-paper);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   font-weight: 500;
   letter-spacing: 0.04em;
   text-align: center;
@@ -508,14 +508,14 @@
 
 /* Closing CTA — night */
 .sig-product-final {
-  padding-block: clamp(72px, 9vw, 120px);
+  padding-block: var(--section-y);
   background: var(--color-night);
   color: var(--color-text-dark);
 }
-.sig-product-final h2 { max-width: 1050px; font-size: var(--text-close); }
+.sig-product-final h2 { max-width: var(--container-page); font-size: var(--text-close); }
 /* :not(.sig-product-tag): the eyebrow is a <p> too; this two-class rule would repaint its label. */
 .sig-product-final > p:not(.sig-product-tag) {
-  max-width: 720px;
+  max-width: var(--container-text);
   margin-top: 28px !important;
   color: var(--color-muted-dark);
   font-size: var(--text-lede);
@@ -528,7 +528,7 @@
   .sig-product-proof,
   .sig-product-integrations,
   .sig-product-feature { grid-template-columns: 1fr; }
-  .sig-product-board { max-width: 680px; }
+  .sig-product-board { max-width: var(--container-text); }
   .sig-product-section-head { grid-template-columns: 1fr; }
   .sig-product-section-head > p { max-width: 660px; }
   .sig-product-layer-grid,
@@ -552,9 +552,9 @@
   .sig-product-layer-grid h3 { margin-top: 56px !important; }
   .sig-product-feature { padding: 24px 20px; }
   .sig-product-feature-card { min-height: 0; }
-  .sig-product-bar { grid-template-columns: 72px 1fr 54px; gap: 8px; padding-inline: 12px; font-size: 11px; }
+  .sig-product-bar { grid-template-columns: 72px 1fr 54px; gap: 8px; padding-inline: 12px; font-size: var(--text-label); }
   .sig-product-stat { grid-template-columns: auto 1fr; }
-  .sig-product-stat strong { min-width: 72px; font-size: 26px; }
+  .sig-product-stat strong { min-width: 72px; font-size: var(--text-h3); }
   .sig-product-integration-grid { grid-template-columns: repeat(2, 1fr); }
   .sig-product-page .sig-answer { padding-top: 40px; }
 }

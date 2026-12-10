@@ -59,20 +59,20 @@ export default function Page() {
       />
 
       <section className="relative overflow-hidden bg-paper-white pt-28 md:pt-32 pb-12">
-        <div className="max-w-[760px] mx-auto px-5 sm:px-8">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <span className="eyebrow mb-5">Auditoría gratuita de medición</span>
           <h1 className="h-display mt-5">
             Descubre cuánto revenue oculta <em>tu analytics.</em>
           </h1>
           <p
             className="text-ink-soft mt-7 leading-[1.55] max-w-[60ch]"
-            style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}
+            style={{ fontSize: "var(--text-lede)" }}
           >
             Responde 7 preguntas y te enviamos un análisis personalizado del gap
             entre lo que mide GA4 y lo que realmente vende tu eCommerce. Escrito
             por una persona y entregado en 24h — sin secuencias automatizadas.
           </p>
-          <p className="font-mono text-[12px] uppercase tracking-[0.1em] text-ink-soft font-semibold mt-6">
+          <p className="font-mono text-label uppercase tracking-[0.1em] text-ink-soft font-semibold mt-6">
             3 minutos · sin instalar nada
           </p>
         </div>
@@ -80,12 +80,12 @@ export default function Page() {
 
       {/* Copy editorial nativa, no traducción del inglés: la página tenía 101
           palabras visibles alrededor de un formulario. */}
-      <section className="bg-paper border-t border-hairline py-16 md:py-20">
-        <div className="max-w-[760px] mx-auto px-5 sm:px-8">
-          <h2 className="text-[32px] md:text-[40px] font-semibold tracking-[-0.045em] leading-[0.95] text-ink">
+      <section className="bg-paper border-t border-hairline py-16 sm:py-20">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
+          <h2 className="text-title md:text-h2 font-semibold tracking-[-0.045em] leading-[0.95] text-ink">
             Qué recibes
           </h2>
-          <p className="text-ink-soft mt-6 leading-[1.6] text-[17px] max-w-[62ch]">
+          <p className="text-ink-soft mt-6 leading-[1.6] text-body max-w-[62ch]">
             En Europa, GA4 solo cuenta a los visitantes que aceptan el banner y
             no lo bloquean. En la{" "}
             <Link href="/es/case-studies/incapto" className="underline">
@@ -99,7 +99,7 @@ export default function Page() {
             sobre una muestra que nadie eligió. La auditoría pone un número a tu
             versión concreta de ese gap antes de que instales nada.
           </p>
-          <ul className="mt-8 space-y-4 text-[16px] leading-[1.6] text-ink-soft">
+          <ul className="mt-8 space-y-4 text-body leading-[1.6] text-ink-soft">
             <li className="flex gap-3">
               <span className="text-acid-ink shrink-0">—</span>
               <span>
@@ -131,10 +131,10 @@ export default function Page() {
             </li>
           </ul>
 
-          <h2 className="text-[32px] md:text-[40px] font-semibold tracking-[-0.045em] leading-[0.95] text-ink mt-16">
+          <h2 className="text-title md:text-h2 font-semibold tracking-[-0.045em] leading-[0.95] text-ink mt-16">
             Qué no es
           </h2>
-          <p className="text-ink-soft mt-6 leading-[1.6] text-[17px] max-w-[62ch]">
+          <p className="text-ink-soft mt-6 leading-[1.6] text-body max-w-[62ch]">
             No es un escaneo técnico de tus etiquetas: para eso está la{" "}
             <Link href="/free-audit/" className="underline">
               auditoría gratuita de píxeles y RGPD
@@ -153,10 +153,10 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bg-white border-t border-warm-100 py-16 md:py-20">
-        <div className="max-w-[760px] mx-auto px-5 sm:px-8">
+      <section className="bg-white border-t border-warm-100 py-16 sm:py-20">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <AuditForm locale="es" />
-          <p className="text-center text-[13px] text-ink-soft mt-6">
+          <p className="text-center text-small text-ink-soft mt-6">
             Tus datos se quedan en la UE. No compartimos los envíos con
             terceros.
           </p>

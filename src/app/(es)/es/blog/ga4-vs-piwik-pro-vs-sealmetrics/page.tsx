@@ -83,8 +83,8 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 
 const ROWS: [string, string, string, string][] = [
@@ -120,19 +120,19 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Comparativas
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="11 min de lectura" authorName="Rafa Jiménez" authorUrl="/es/authors/rafa-jimenez" locale="es" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             GA4, Piwik PRO y Sealmetrics son tres arquitecturas distintas. GA4 es una
             suite gratuita de Google cuyo dato depende del consentimiento. Piwik PRO es
             una suite de pago con analítica, gestor de etiquetas, gestor de
@@ -143,8 +143,8 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Conclusiones clave</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 es la opción por defecto de los equipos construidos alrededor de Google Ads. Sin consentimiento no mide nada en modo básico y modela usuarios y sesiones en modo avanzado, por encima de los umbrales de Google.</li>
               <li>Piwik PRO es la más amplia de las tres. Su privacidad es configurable, y su propia documentación es clara sobre el coste: con los dos identificadores desactivados, cada evento es una sesión nueva.</li>
               <li>Sealmetrics hace menos, a propósito: sin identificadores de usuario, sin gestor de etiquetas, sin gestor de consentimiento y solo con último clic. A cambio no guarda nada en el dispositivo y se concilia con los pedidos.</li>
@@ -153,7 +153,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               Cuando un equipo de marketing europeo empieza a mirar más allá de GA4, la
               lista corta suele incluir Piwik PRO y, cada vez más, una opción sin cookies.
@@ -176,7 +176,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
 
             <h2 className={h2}>La comparativa, lado a lado</h2>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.9rem] border-collapse min-w-[760px]">
+              <table className="w-full text-small border-collapse min-w-[760px]">
                 <thead>
                   <tr>
                     <th className={th}></th>
@@ -197,7 +197,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
                 </tbody>
               </table>
             </div>
-            <p className="text-[0.9rem] text-text-tertiary">
+            <p className="text-small text-text-tertiary">
               Datos de la competencia contrastados con la documentación de cada fabricante
               el 14 de septiembre de 2026; pesos de los trackers medidos el 27 de agosto de
               2026. Los fabricantes cambian planes y valores por defecto, así que vuelve a
@@ -286,27 +286,27 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Lecturas relacionadas
             </h2>
             <div className="space-y-4">
               <div>
-                <Link href="/es/blog/consent-mode-measured-vs-modelled" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/consent-mode-measured-vs-modelled" className={`text-small ${link}`}>
                   Consent Mode: qué mide GA4 y qué modela
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">9 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">9 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/ga4-alternatives-enterprise" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/ga4-alternatives-enterprise" className={`text-small ${link}`}>
                   7 alternativas a GA4 para equipos de eCommerce en 2026
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">Comparativas</p>
+                <p className="text-small text-text-tertiary mt-1">Comparativas</p>
               </div>
               <div>
-                <Link href="/es/blog/last-click-vs-modelled-attribution" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/last-click-vs-modelled-attribution" className={`text-small ${link}`}>
                   Último clic frente a atribución modelada: en qué acierta cada una
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">10 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">10 min de lectura</p>
               </div>
             </div>
           </section>

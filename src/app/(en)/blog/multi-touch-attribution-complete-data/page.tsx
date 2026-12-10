@@ -43,14 +43,14 @@ export default function MultiTouchAttributionPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Multi-Touch Attribution" }]} />
       <JsonLd data={articleSchema({ headline: "Why Multi-Touch Attribution Fails When Data Is Missing", description: "Attribution models need complete data to work.", ...dates, url: "/blog/multi-touch-attribution-complete-data", category: "Attribution", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Multi-Touch Attribution", url: "/blog/multi-touch-attribution-complete-data" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Attribution
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             Why Multi-Touch Attribution Fails When Data Is Missing
           </h1>
           <PostByline
@@ -62,10 +62,10 @@ export default function MultiTouchAttributionPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Multi-touch attribution models only see the touchpoints that survive consent rejection, ad blockers, and browser restrictions — how many depends on the store; at Incapto, measured on Shopify over 48 days, GA4 did not record 29% of visits.</li>
             <li>Direct traffic is systematically inflated because it absorbs all untracked touchpoints, while top-of-funnel channels (organic, social, display) are undervalued because first touches are most likely to be lost.</li>
             <li>GA4 data-driven attribution uses ML on a biased sample — it learns patterns from cookie-accepting visitors and extrapolates to the full population, producing sophisticated but misleading results.</li>
@@ -73,7 +73,7 @@ export default function MultiTouchAttributionPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             Multi-touch attribution is supposed to answer the most important
             question in marketing: which channels and campaigns actually drive
@@ -82,7 +82,7 @@ export default function MultiTouchAttributionPage() {
             feeding the models is fatally incomplete.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Attribution requires complete journeys
           </h2>
 
@@ -92,7 +92,7 @@ export default function MultiTouchAttributionPage() {
             final conversion. A typical eCommerce purchase might involve:
           </p>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box my-6 text-[0.9rem] space-y-2">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box my-6 text-small space-y-2">
             <p>
               <span className="font-mono text-text-tertiary mr-3">Day 1</span>
               <span className="text-text-body">
@@ -127,7 +127,7 @@ export default function MultiTouchAttributionPage() {
             visit on Day 7 and assigns 100% of credit to &ldquo;direct.&rdquo;
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The data gap
           </h2>
 
@@ -166,7 +166,7 @@ export default function MultiTouchAttributionPage() {
             ].map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 text-[0.95rem]"
+                className="flex items-start gap-3 text-small"
               >
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 {item}
@@ -176,7 +176,7 @@ export default function MultiTouchAttributionPage() {
 
           <CommercialModule hook="Cookieless last click vs modelled multi-touch on the consenting fraction — see the difference on your own channel mix." />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Google&rsquo;s data-driven attribution is not the answer
           </h2>
 
@@ -195,7 +195,7 @@ export default function MultiTouchAttributionPage() {
             sophisticated answer to the wrong question.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What cookieless measurement changes, and what it does not
           </h2>
 
@@ -242,19 +242,19 @@ export default function MultiTouchAttributionPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/consent-banner-impact-on-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               How Consent Banners Reduce What Your Analytics Measures
             </Link>
             <Link
               href="/blog/ai-agent-traffic-analytics"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               AI Agent Traffic: The Invisible Channel Your Analytics Miss
             </Link>

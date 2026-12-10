@@ -40,8 +40,8 @@ export default function DemoAccessPage() {
       <Breadcrumbs items={[{ label: "Demo account access" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Demo account access", url: "/demo-access" }])} />
 
-      <section className="pt-24 md:pt-28 pb-24 bg-paper-white">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <section className="pt-24 md:pt-28 pb-20 bg-paper-white">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-14 lg:gap-20 items-start">
             {/* Left: info */}
             <div>
@@ -50,13 +50,13 @@ export default function DemoAccessPage() {
               </span>
               <h1
                 className="h-display mt-5"
-                style={{ maxWidth: "20ch", fontSize: "clamp(40px, 5.4vw, 72px)" }}
+                style={{ maxWidth: "20ch", fontSize: "var(--text-close)" }}
               >
                 Try the live demo — <em>with real data.</em>
               </h1>
               <p
                 className="text-ink-soft mt-7 leading-[1.55] max-w-[52ch]"
-                style={{ fontSize: "clamp(16px, 1.3vw, 19px)" }}
+                style={{ fontSize: "var(--text-lede)" }}
               >
                 Get credentials to log in to a working Sealmetrics dashboard. Real traffic, real revenue attribution, real reports — so you can click around at your own pace before talking to anyone.
               </p>
@@ -82,10 +82,10 @@ export default function DemoAccessPage() {
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-brand mt-2 shrink-0" />
                     <div>
-                      <h3 className="text-[16px] font-semibold text-ink tracking-[-0.01em] mb-1">
+                      <h3 className="text-body font-semibold text-ink tracking-[-0.01em] mb-1">
                         {item.t}
                       </h3>
-                      <p className="text-[14px] text-ink-soft leading-[1.55]">{item.d}</p>
+                      <p className="text-small text-ink-soft leading-[1.55]">{item.d}</p>
                     </div>
                   </div>
                 ))}
@@ -95,10 +95,10 @@ export default function DemoAccessPage() {
                 className="mt-8 p-6 bg-white rounded-xl"
                 style={{ borderLeft: "3px solid #2E5C8A" }}
               >
-                <p className="text-[15px] text-ink leading-[1.6] italic">
+                <p className="text-small text-ink leading-[1.6] italic">
                   &ldquo;Want a guided walkthrough on your own data instead? Book a 30-minute session and we&apos;ll run the gap calculator on your real site.&rdquo;
                 </p>
-                <p className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.08em] font-semibold mt-3">
+                <p className="font-mono text-label text-ink-soft uppercase tracking-[0.08em] font-semibold mt-3">
                   <Link
                     href="/demo"
                     className="text-ink hover:text-brand transition-colors"
@@ -108,7 +108,7 @@ export default function DemoAccessPage() {
                 </p>
               </div>
 
-              <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-[13.5px]">
+              <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-small">
                 <Link
                   href="/how-it-works"
                   className="text-ink-soft no-underline border-b border-warm-200 pb-0.5 hover:text-ink transition-colors"
@@ -133,16 +133,16 @@ export default function DemoAccessPage() {
             {/* Right: form */}
             <div className="lg:sticky lg:top-24">
               <div className="mb-5">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-brand">
+                <span className="font-mono text-label font-bold uppercase tracking-[0.12em] text-brand">
                   Request access
                 </span>
                 <h2
                   className="font-semibold text-ink leading-[1.15] tracking-[-0.02em] mt-2"
-                  style={{ fontSize: "clamp(22px, 2.4vw, 28px)" }}
+                  style={{ fontSize: "var(--text-title)" }}
                 >
                   Fill in 4 fields — <em className="italic-accent">credentials by email.</em>
                 </h2>
-                <p className="text-[14px] text-ink-soft leading-[1.55] mt-2">
+                <p className="text-small text-ink-soft leading-[1.55] mt-2">
                   Your email domain must match your website. Free email providers are not accepted.
                 </p>
               </div>

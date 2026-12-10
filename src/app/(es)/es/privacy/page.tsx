@@ -43,14 +43,14 @@ export default function PrivacyPageEs() {
           { name: "Política de Privacidad", url: "/es/privacy" },
         ])}
       />
-      <section className="pt-12 pb-28 bg-white">
-        <div className="max-w-[800px] mx-auto px-5 sm:px-8">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
+      <section className="pt-12 pb-20 bg-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
             Legal
           </span>
           <h1 className="headline-hero mb-12">Política de Privacidad</h1>
 
-          <div className="prose-sm space-y-8 text-[0.95rem] leading-[1.75] text-text-secondary">
+          <div className="prose-sm space-y-8 text-small leading-[1.75] text-text-secondary">
             <p>
               <strong className="text-text-primary">
                 Última actualización:
@@ -62,7 +62,7 @@ export default function PrivacyPageEs() {
             </p>
 
             <div>
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 1. Quiénes somos
               </h2>
               <p>
@@ -77,7 +77,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div>
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 2. Datos que recogemos en sealmetrics.com
               </h2>
               <p className="mb-3">Cuando visitas sealmetrics.com, recogemos:</p>
@@ -177,7 +177,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div>
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 3. Datos que recogemos en los sitios web de los Clientes
               </h2>
               <p className="mb-3">
@@ -266,7 +266,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div>
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 4. Base jurídica del tratamiento
               </h2>
               <p>
@@ -289,7 +289,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div>
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 5. Almacenamiento y residencia de los datos
               </h2>
               <p>
@@ -323,7 +323,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div>
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 6. Retención de datos
               </h2>
               <p>
@@ -345,7 +345,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div>
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 7. Tus derechos
               </h2>
               <p>
@@ -361,7 +361,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div>
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 8. Compartición con terceros
               </h2>
               <p>
@@ -374,7 +374,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div id="informe-de-marca">
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 9. Informe de monitorización de marca en IA
               </h2>
               <p className="mb-3">
@@ -511,7 +511,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div id="estudios">
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 10. Estudios sectoriales descargables
               </h2>
               <p className="mb-3">
@@ -570,7 +570,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div id="datos-de-google">
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 11. Conector de Looker Studio y datos de usuario de Google
               </h2>
               <p className="mb-3">
@@ -652,7 +652,7 @@ export default function PrivacyPageEs() {
             </div>
 
             <div>
-              <h2 className="font-serif text-[1.3rem] font-medium text-text-primary mb-3">
+              <h2 className="font-serif text-lede font-medium text-text-primary mb-3">
                 12. Contacto
               </h2>
               <p>
@@ -674,7 +674,7 @@ export default function PrivacyPageEs() {
               </p>
             </div>
 
-            <div className="mt-12 pt-8 border-t border-warm-100 flex flex-wrap gap-6 text-[0.85rem]">
+            <div className="mt-12 pt-8 border-t border-warm-100 flex flex-wrap gap-6 text-small">
               <Link
                 href="/es/terms"
                 className="text-text-secondary no-underline hover:text-text-primary transition-colors"

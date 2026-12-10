@@ -83,15 +83,15 @@ export default function VideosPage() {
 
       {/* Hero */}
       <section className="pt-12 pb-16 bg-paper">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
+        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
           <div className="max-w-[640px] mx-auto">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-muted-light mb-6">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-muted-light mb-6">
               Video Library
             </span>
             <h1 className="headline-hero mb-6">
               See it. Understand it. Start tracking.
             </h1>
-            <p className="text-[1.15rem] leading-[1.75] text-muted-light">
+            <p className="text-lede leading-[1.75] text-muted-light">
               Product demos and step-by-step tutorials to help you get the
               most out of Sealmetrics.
             </p>
@@ -105,10 +105,10 @@ export default function VideosPage() {
       {/* The page was 100 words wrapped around a thumbnail grid. What the
           videos are for — and what to read instead if you would rather read —
           is the part that makes it a destination rather than a directory. */}
-      <section className="py-16 md:py-20 bg-paper border-t border-line-light">
-        <div className="max-w-[760px] mx-auto px-5 sm:px-8">
+      <section className="bg-paper border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <h2 className="headline-section mb-6">Where to start</h2>
-          <p className="text-[1.05rem] leading-[1.8] text-ink">
+          <p className="text-body leading-[1.8] text-ink">
             If you are evaluating, watch the platform overview first: it shows
             what the reports look like side by side with a consent-based tool —
             on one Shopify store we measured, GA4 missed 29% of visits — which
@@ -118,7 +118,7 @@ export default function VideosPage() {
             covers installation end to end — one script, no cookies, no tag
             manager gymnastics.
           </p>
-          <p className="text-[1.05rem] leading-[1.8] text-ink mt-6">
+          <p className="text-body leading-[1.8] text-ink mt-6">
             Video is the fastest way to see the interface, but it is the slowest
             way to check a claim. If you are here to verify rather than to watch,
             the written material is denser: <Link href="/how-it-works" className="underline">how it works</Link>{" "}
@@ -128,7 +128,7 @@ export default function VideosPage() {
             <Link href="/vs-ga4" className="underline">Sealmetrics vs GA4</Link>{" "}
             puts the two side by side without softening the trade-offs.
           </p>
-          <p className="text-[1.05rem] leading-[1.8] text-ink mt-6">
+          <p className="text-body leading-[1.8] text-ink mt-6">
             Product changes ship faster than we re-record, so the{" "}
             <Link href="/changelog" className="underline">changelog</Link> is the
             authority when a screen in a video no longer matches what you see in
@@ -138,19 +138,19 @@ export default function VideosPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-paper-white border-t border-line-light">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center">
+      <section className="bg-paper-white border-t border-line-light py-16 sm:py-20">
+        <div className="max-w-page mx-auto px-5 sm:px-8 text-center">
           <h2 className="headline-section mb-4">
             Start tracking without cookies today
           </h2>
-          <p className="text-[1.05rem] text-muted-light mb-8 max-w-[480px] mx-auto leading-relaxed">
+          <p className="text-body text-muted-light mb-8 max-w-[480px] mx-auto leading-relaxed">
             No cookies. Nothing stored on the device. Just clear, accurate analytics
             that respects your visitors.
           </p>
           <div data-md="skip" className="flex flex-wrap justify-center gap-4">
             <Link
               href="/demo"
-              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-[15px] font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
             >
               Book a Demo →
             </Link>
@@ -158,7 +158,7 @@ export default function VideosPage() {
               href="https://my.sealmetrics.com/register"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-[15px] font-medium text-ink no-underline transition hover:bg-paper-white"
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white"
             >
               Start free
             </a>

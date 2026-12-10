@@ -41,20 +41,20 @@ export default function AdBlockerAnalyticsImpactEsPage() {
       <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Impacto del bloqueador en la analítica" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Impacto del bloqueador en la analítica", description: "Pérdida de datos causada por extensiones del navegador que bloquean los scripts de analítica de terceros antes de que se ejecuten.", url: "/es/glossary/ad-blocker-analytics-impact", related: [{ name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Recolección de datos first-party", url: glossaryHref("first-party-data-collection", "es") }, { name: "Tracking server-side", url: glossaryHref("server-side-tracking", "es") }, { name: "Intelligent Tracking Prevention", url: glossaryHref("intelligent-tracking-prevention", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Impacto del bloqueador en la analítica", url: "/es/glossary/ad-blocker-analytics-impact" }], "es")} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">¿Cómo afectan los bloqueadores a la analítica?</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">¿Cómo afectan los bloqueadores a la analítica?</h1>
         </header>
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               Pérdida de datos causada por extensiones del navegador que bloquean los scripts de analítica de terceros antes de que se ejecuten. A cuántos visitantes afecta depende del país, del dispositivo y de la audiencia, y por eso conviene medirlo en tu propio sitio en lugar de tomarlo prestado de una encuesta.
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Cómo actúan los bloqueadores</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Cómo actúan los bloqueadores</h2>
           <p>
             Los bloqueadores mantienen listas de filtros —EasyList, EasyPrivacy o las listas por defecto de uBlock Origin— que comparan las peticiones de red contra dominios de rastreo conocidos. Cuando un visitante con bloqueador carga tu sitio, las peticiones a dominios como google-analytics.com o googletagmanager.com se cancelan en silencio antes de enviar ningún dato.
           </p>
@@ -62,7 +62,7 @@ export default function AdBlockerAnalyticsImpactEsPage() {
             El resultado: tu herramienta de analítica nunca se entera de que esos visitantes existieron. Ni páginas vistas, ni eventos, ni conversiones. El visitante completa su recorrido —navega, añade al carrito, incluso compra— y tu panel no muestra nada.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">La magnitud del problema</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">La magnitud del problema</h2>
           <p>
             El uso de bloqueadores es desigual: mayor en escritorio que en móvil, y mayor en audiencias técnicas que entre compradores generalistas. Y no es la única pérdida. En una herramienta que depende del consentimiento se suma al rechazo del <Link href={glossaryHref("consent-management-platform", "es")} className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">banner de consentimiento</Link> (en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies) y a las restricciones de los navegadores. Cuánto se llevan entre todas depende de cada web: en la <Link href="/es/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">tienda Shopify de Incapto, medida durante 48 días</Link>, GA4 no registró el 29% de las visitas.
           </p>
@@ -70,7 +70,7 @@ export default function AdBlockerAnalyticsImpactEsPage() {
             No es un error de redondeo. Significa equipos de marketing decidiendo presupuesto sobre un fragmento de su dato real, y ese fragmento contamina cada informe, cada modelo de atribución y cada cálculo de retorno.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">First-party frente a terceros</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">First-party frente a terceros</h2>
           <p>
             Los bloqueadores apuntan a scripts de terceros. La <Link href={glossaryHref("first-party-data-collection", "es")} className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">recolección de datos first-party</Link> funciona distinto: el endpoint de medición vive en tu propio dominio, así que no figura en las listas de terceros con las que trabajan los bloqueadores. Una regla escrita para ese subdominio concreto aún podría bloquearlo. Combinada con <Link href={glossaryHref("cookieless-analytics", "es")} className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analítica sin cookies</Link>, mide la actividad de forma agregada, sin cookies y sin guardar nada en el dispositivo.
           </p>
@@ -81,7 +81,7 @@ export default function AdBlockerAnalyticsImpactEsPage() {
         <RelatedGlossaryTerms slug="ad-blocker-analytics-impact" locale="es" />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Más: <Link href="/es/blog/cookieless-analytics-explained" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Analítica sin cookies explicada</Link> &middot; <Link href="/es/how-it-works" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Cómo funciona Sealmetrics</Link>
           </p>
         </div>

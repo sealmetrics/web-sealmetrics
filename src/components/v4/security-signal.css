@@ -36,7 +36,7 @@
 /* Answer-first block (shared v4 component, restyled here for v5 pages). */
 .sig-security-page .sig-answer { --answer-rule: var(--color-line-light); border-top: 0; background: var(--paper); padding: 56px var(--px) 8px; font-family: var(--font-sans); }
 .sig-security-page .sig-answer-inner { max-width: none; border: 1px solid var(--color-line-light); border-radius: var(--radius-card); background: var(--white); box-shadow: var(--shadow-float); }
-.sig-security-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--acid-ink); font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: var(--tracking-label); }
+.sig-security-page .sig-answer-eyebrow span { padding: 0; background: none; color: var(--acid-ink); font-family: var(--font-mono); font-size: var(--text-label); font-weight: 500; letter-spacing: var(--tracking-label); }
 .sig-security-page .sig-answer-body { max-width: 72ch; }
 
 /* Hero — night */
@@ -57,7 +57,7 @@
   align-items: center;
   margin-bottom: 40px;
   color: var(--color-muted-dark);
-  font: 500 12px/1.5 var(--font-mono);
+  font: 500 var(--text-label)/1.5 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -65,7 +65,7 @@
 .sig-security-eyebrow,
 .sig-security-tag {
   margin-bottom: 14px !important;
-  font: 500 12px/1.5 var(--font-mono);
+  font: 500 var(--text-label)/1.5 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -75,7 +75,7 @@
 .sig-security-tag-light,
 .sig-security-final .sig-security-tag { color: var(--color-acid); }
 .sig-security-hero h1 {
-  max-width: 900px;
+  max-width: var(--container-mid);
   color: var(--color-text-dark);
   font-size: var(--text-h1);
   font-weight: 600;
@@ -110,7 +110,7 @@
   height: 46px;
   padding: 0 20px;
   border-radius: var(--radius-pill);
-  font-size: 15px;
+  font-size: var(--text-small);
   font-weight: 500;
   white-space: nowrap;
   transition: transform 140ms ease;
@@ -119,11 +119,11 @@
 /* Two classes, to outrank `.sig-security-page a { color: inherit }`. */
 .sig-security-page .sig-security-button-acid,
 .sig-security-page .sig-security-button-dark { background: var(--color-acid); box-shadow: var(--shadow-acid); color: #000; }
-.sig-security-text-link { border-bottom: 1px solid currentColor; font-size: 15px; font-weight: 500; }
+.sig-security-text-link { border-bottom: 1px solid currentColor; font-size: var(--text-small); font-weight: 500; }
 .sig-security-micro {
   margin-top: 24px !important;
   color: var(--color-muted-dark);
-  font: 500 12px/1.7 var(--font-mono);
+  font: 500 var(--text-label)/1.7 var(--font-mono);
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -144,7 +144,7 @@
   padding: 15px 20px;
   border-bottom: 1px solid var(--color-line-dark);
   background: var(--color-night-3);
-  font: 500 11px/1.4 var(--font-mono);
+  font: 500 var(--text-label)/1.4 var(--font-mono);
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -157,18 +157,18 @@
   padding: 18px 20px;
   border-bottom: 1px solid var(--color-line-dark);
 }
-.sig-security-boundary > div > span { color: var(--color-acid); font: 500 12px/1 var(--font-mono); }
-.sig-security-boundary strong { font-size: 17px; font-weight: 600; }
+.sig-security-boundary > div > span { color: var(--color-acid); font: 500 var(--text-label)/1 var(--font-mono); }
+.sig-security-boundary strong { font-size: var(--text-body); font-weight: 600; }
 .sig-security-boundary b {
   color: var(--color-muted-dark);
-  font: 500 11px/1.5 var(--font-mono);
+  font: 500 var(--text-label)/1.5 var(--font-mono);
   text-align: right;
   text-transform: uppercase;
 }
 .sig-security-boundary > p {
   padding: 16px 20px;
   color: var(--color-muted-dark);
-  font: 500 11px/1.5 var(--font-mono);
+  font: 500 var(--text-label)/1.5 var(--font-mono);
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -176,10 +176,10 @@
 /* Sections */
 .sig-security-principles,
 .sig-security-controls,
-.sig-security-governance { padding-block: clamp(64px, 8vw, 104px); background: var(--paper); }
-.sig-security-documents { padding-block: clamp(64px, 8vw, 104px); background: var(--white); }
+.sig-security-governance { padding-block: var(--section-y); background: var(--paper); }
+.sig-security-documents { padding-block: var(--section-y); background: var(--white); }
 .sig-security-flow,
-.sig-security-retention { padding-block: clamp(64px, 8vw, 104px); background: var(--color-night-2); color: var(--color-text-dark); }
+.sig-security-retention { padding-block: var(--section-y); background: var(--color-night-2); color: var(--color-text-dark); }
 .sig-security-section-head {
   display: grid;
   grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.55fr);
@@ -187,7 +187,7 @@
   align-items: end;
   margin-bottom: clamp(40px, 5vw, 64px);
 }
-.sig-security-section-head > p { color: var(--muted); font-size: 17px; line-height: 1.6; }
+.sig-security-section-head > p { color: var(--muted); font-size: var(--text-body); line-height: 1.6; }
 .sig-security-flow .sig-security-section-head > p,
 .sig-security-retention .sig-security-section-head > p { color: var(--color-muted-dark); }
 
@@ -203,10 +203,10 @@
   background: var(--white);
   box-shadow: var(--shadow-float);
 }
-.sig-security-principle-grid span { color: var(--acid-ink); font: 500 12px/1 var(--font-mono); letter-spacing: var(--tracking-label); }
-.sig-security-principle-grid h3 { margin-top: 88px !important; font-size: 24px; font-weight: 600; letter-spacing: -0.03em; }
+.sig-security-principle-grid span { color: var(--acid-ink); font: 500 var(--text-label)/1 var(--font-mono); letter-spacing: var(--tracking-label); }
+.sig-security-principle-grid h3 { margin-top: 88px !important; font-size: var(--text-h3); font-weight: 600; letter-spacing: -0.03em; }
 .sig-security-principle-grid p,
-.sig-security-governance-grid p { margin-top: 16px !important; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.sig-security-governance-grid p { margin-top: 16px !important; color: var(--muted); font-size: var(--text-small); line-height: 1.6; }
 
 /* Flow — night-2 */
 .sig-security-flow-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
@@ -219,13 +219,13 @@
 }
 .sig-security-flow-grid > article > span {
   color: var(--color-acid);
-  font: 500 12px/1.4 var(--font-mono);
+  font: 500 var(--text-label)/1.4 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 .sig-security-flow-grid article div { margin-top: 100px; }
-.sig-security-flow-grid h3 { font-size: 24px; font-weight: 600; letter-spacing: -0.03em; }
-.sig-security-flow-grid p { margin-top: 14px !important; color: var(--color-muted-dark); font-size: 14px; line-height: 1.58; }
+.sig-security-flow-grid h3 { font-size: var(--text-h3); font-weight: 600; letter-spacing: -0.03em; }
+.sig-security-flow-grid p { margin-top: 14px !important; color: var(--color-muted-dark); font-size: var(--text-small); line-height: 1.58; }
 
 /* Tables */
 .sig-security-table-wrap {
@@ -249,12 +249,12 @@
   background: var(--color-night-2);
   border-color: var(--color-line-dark);
   color: var(--color-text-dark);
-  font: 500 12px/1.5 var(--font-mono);
+  font: 500 var(--text-label)/1.5 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
-.sig-security-table-wrap tbody th { font-size: 14px; font-weight: 600; }
-.sig-security-table-wrap td { color: var(--muted); font-size: 14px; line-height: 1.5; }
+.sig-security-table-wrap tbody th { font-size: var(--text-small); font-weight: 600; }
+.sig-security-table-wrap td { color: var(--muted); font-size: var(--text-small); line-height: 1.5; }
 .sig-security-table-dark { border-color: var(--color-line-dark-2); background: var(--color-night-3); box-shadow: none; }
 .sig-security-table-dark table { min-width: 620px; }
 .sig-security-table-dark th,
@@ -267,14 +267,14 @@
 .sig-security-governance-grid { grid-template-columns: repeat(3, 1fr); }
 .sig-security-governance-grid article { min-height: 210px; }
 .sig-security-governance-grid article > div { display: flex; gap: 16px; justify-content: space-between; align-items: start; }
-.sig-security-governance-grid article span { font-size: 22px; font-weight: 600; letter-spacing: -0.03em; }
+.sig-security-governance-grid article span { font-size: var(--text-h3); font-weight: 600; letter-spacing: -0.03em; }
 .sig-security-governance-grid article b {
   padding: 6px 10px;
   border-radius: var(--radius-pill);
   background: var(--color-acid-dim);
   box-shadow: inset 0 0 0 1px rgba(79, 105, 0, 0.4);
   color: var(--acid-ink);
-  font: 500 11px/1.2 var(--font-mono);
+  font: 500 var(--text-label)/1.2 var(--font-mono);
   letter-spacing: 0.04em;
   text-align: right;
   text-transform: uppercase;
@@ -290,19 +290,19 @@
   transition: box-shadow 140ms ease, transform 140ms ease;
 }
 .sig-security-doc-grid a:hover { box-shadow: var(--shadow-float); transform: translateY(-2px); }
-.sig-security-doc-grid span { font-size: 26px; font-weight: 600; letter-spacing: -0.03em; }
-.sig-security-doc-grid p { margin-top: 72px !important; color: var(--muted); font-size: 14px; }
+.sig-security-doc-grid span { font-size: var(--text-h3); font-weight: 600; letter-spacing: -0.03em; }
+.sig-security-doc-grid p { margin-top: 72px !important; color: var(--muted); font-size: var(--text-small); }
 .sig-security-doc-grid a > span:last-child { position: absolute; right: 24px; bottom: 20px; }
 
 /* Closing CTA — night */
 .sig-security-final {
-  padding-block: clamp(72px, 9vw, 120px);
+  padding-block: var(--section-y);
   background: var(--color-night);
   color: var(--color-text-dark);
 }
-.sig-security-final h2 { max-width: 1100px; font-size: var(--text-close); }
+.sig-security-final h2 { max-width: var(--container-page); font-size: var(--text-close); }
 .sig-security-final > p:not(.sig-security-tag) {
-  max-width: 720px;
+  max-width: var(--container-text);
   margin-top: 28px !important;
   color: var(--color-muted-dark);
   font-size: var(--text-lede);
@@ -310,9 +310,9 @@
 }
 @media (max-width: 1100px) {
   .sig-security-hero { grid-template-columns: 1fr; }
-  .sig-security-boundary { max-width: 720px; }
+  .sig-security-boundary { max-width: var(--container-text); }
   .sig-security-section-head { grid-template-columns: 1fr; }
-  .sig-security-section-head > p { max-width: 700px; }
+  .sig-security-section-head > p { max-width: var(--container-text); }
   .sig-security-principle-grid,
   .sig-security-flow-grid { grid-template-columns: repeat(2, 1fr); }
   .sig-security-governance-grid,

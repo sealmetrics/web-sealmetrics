@@ -44,14 +44,14 @@ export default function LighthouseScoresPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Analytics Tools Lighthouse Scores" }]} />
       <JsonLd data={articleSchema({ headline: "We Added 9 Analytics Tools to the Same Page. Here Are the Lighthouse Scores.", description: "We installed 9 analytics scripts on the same baseline page and ran Google Lighthouse 5 times each. The performance impact ranges from zero to devastating.", ...dates, url: "/blog/analytics-tools-lighthouse-scores", category: "Performance", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "Analytics Tools Lighthouse Scores", url: "/blog/analytics-tools-lighthouse-scores" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Performance
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             We Added 9 Analytics Tools to the Same Page. Here Are the Lighthouse Scores.
           </h1>
           <PostByline
@@ -62,7 +62,7 @@ export default function LighthouseScoresPage() {
             />
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
 
           {/* --- Intro --- */}
           <p>
@@ -78,7 +78,7 @@ export default function LighthouseScoresPage() {
           </p>
 
           {/* --- Methodology --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Methodology
           </h2>
 
@@ -120,12 +120,12 @@ export default function LighthouseScoresPage() {
           </ul>
 
           {/* --- Results table --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The results
           </h2>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-[0.9rem] border-collapse">
+            <table className="w-full text-small border-collapse">
               <thead>
                 <tr className="border-b border-warm-200">
                   <th className="text-left py-2.5 pr-4 text-text-secondary font-medium">Tool</th>
@@ -224,74 +224,74 @@ export default function LighthouseScoresPage() {
           {/* Visual score bars */}
           <div className="my-8 space-y-1.5" aria-label="Lighthouse score comparison chart">
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-tertiary italic w-[110px] shrink-0 text-right">Baseline</span>
+              <span className="text-small text-text-tertiary italic w-[110px] shrink-0 text-right">Baseline</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '100%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">100</span>
+              <span className="text-label font-mono text-text-tertiary w-[32px] shrink-0 text-right">100</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
+              <span className="text-small font-medium text-text-primary w-[110px] shrink-0 text-right">Sealmetrics</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '100%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-[#267A5E] w-[32px] shrink-0 text-right">100</span>
+              <span className="text-label font-mono text-[#267A5E] w-[32px] shrink-0 text-right">100</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Plausible</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '99%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">99</span>
+              <span className="text-label font-mono text-text-tertiary w-[32px] shrink-0 text-right">99</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Fathom</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '99%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">99</span>
+              <span className="text-label font-mono text-text-tertiary w-[32px] shrink-0 text-right">99</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Simple Analytics</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '98%', backgroundColor: 'var(--color-green-muted)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">98</span>
+              <span className="text-label font-mono text-text-tertiary w-[32px] shrink-0 text-right">98</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Piwik PRO</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '94%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">94</span>
+              <span className="text-label font-mono text-text-tertiary w-[32px] shrink-0 text-right">94</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Mixpanel</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '93%', backgroundColor: 'var(--color-warm-400)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-text-tertiary w-[32px] shrink-0 text-right">93</span>
+              <span className="text-label font-mono text-text-tertiary w-[32px] shrink-0 text-right">93</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">GA4</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '92%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-negative-light w-[32px] shrink-0 text-right">92</span>
+              <span className="text-label font-mono text-negative-light w-[32px] shrink-0 text-right">92</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">PostHog</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '91%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-negative-light w-[32px] shrink-0 text-right">91</span>
+              <span className="text-label font-mono text-negative-light w-[32px] shrink-0 text-right">91</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[0.8rem] text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
+              <span className="text-small text-text-secondary w-[110px] shrink-0 text-right">Adobe</span>
               <div className="flex-1 bg-paper rounded-box h-6">
                 <div className="h-full rounded-box" style={{ width: '88%', backgroundColor: 'var(--color-negative-light)' }} />
               </div>
-              <span className="text-[0.75rem] font-mono text-negative-light w-[32px] shrink-0 text-right">88</span>
+              <span className="text-label font-mono text-negative-light w-[32px] shrink-0 text-right">88</span>
             </div>
           </div>
 
@@ -310,7 +310,7 @@ export default function LighthouseScoresPage() {
             hook="Sealmetrics scored 100 with zero performance impact in this test. Run Lighthouse on your own site before and after removing the heavy scripts."
           />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What the numbers mean
           </h2>
 
@@ -344,7 +344,7 @@ export default function LighthouseScoresPage() {
           </p>
 
           {/* --- Why enterprise scripts are heavy --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Why are enterprise scripts so heavy?
           </h2>
 
@@ -378,7 +378,7 @@ export default function LighthouseScoresPage() {
           </p>
 
           {/* --- The compounding problem --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The compounding problem
           </h2>
 
@@ -413,7 +413,7 @@ export default function LighthouseScoresPage() {
           </p>
 
           {/* --- How we measured --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             How we measured
           </h2>
 
@@ -423,27 +423,27 @@ export default function LighthouseScoresPage() {
 
           <ol className="space-y-3 pl-1 list-none">
             <li className="flex gap-3">
-              <span className="font-mono text-text-tertiary text-[0.9rem] select-none shrink-0">1.</span>
+              <span className="font-mono text-text-tertiary text-small select-none shrink-0">1.</span>
               <span>Created a static HTML page with a single heading, one paragraph of body text, and a 40 KB hero image. No CSS framework, no JavaScript.</span>
             </li>
             <li className="flex gap-3">
-              <span className="font-mono text-text-tertiary text-[0.9rem] select-none shrink-0">2.</span>
+              <span className="font-mono text-text-tertiary text-small select-none shrink-0">2.</span>
               <span>Deployed to a clean Cloudflare Pages instance with standard caching headers.</span>
             </li>
             <li className="flex gap-3">
-              <span className="font-mono text-text-tertiary text-[0.9rem] select-none shrink-0">3.</span>
+              <span className="font-mono text-text-tertiary text-small select-none shrink-0">3.</span>
               <span>Added each analytics tool&apos;s default installation snippet (from official documentation) to the page&apos;s &lt;head&gt; or &lt;body&gt; as instructed by the vendor.</span>
             </li>
             <li className="flex gap-3">
-              <span className="font-mono text-text-tertiary text-[0.9rem] select-none shrink-0">4.</span>
+              <span className="font-mono text-text-tertiary text-small select-none shrink-0">4.</span>
               <span>Ran Google Lighthouse (Chrome DevTools, version 12.x) 5 times per configuration using default mobile throttling (Moto G Power, Slow 4G).</span>
             </li>
             <li className="flex gap-3">
-              <span className="font-mono text-text-tertiary text-[0.9rem] select-none shrink-0">5.</span>
+              <span className="font-mono text-text-tertiary text-small select-none shrink-0">5.</span>
               <span>Recorded the median of each metric across the 5 runs.</span>
             </li>
             <li className="flex gap-3">
-              <span className="font-mono text-text-tertiary text-[0.9rem] select-none shrink-0">6.</span>
+              <span className="font-mono text-text-tertiary text-small select-none shrink-0">6.</span>
               <span>Removed the script, verified the baseline score returned to 100, then added the next tool.</span>
             </li>
           </ol>
@@ -457,7 +457,7 @@ export default function LighthouseScoresPage() {
           </p>
 
           {/* --- Bottom line --- */}
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             The bottom line
           </h2>
 
@@ -507,19 +507,19 @@ export default function LighthouseScoresPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/we-measured-every-analytics-script"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               We Measured Every Analytics Script. Here Is What We Found.
             </Link>
             <Link
               href="/blog/analytics-scripts-costing-you-sales"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               The Hidden Conversion Killer: How Analytics Scripts Are Costing You Sales
             </Link>

@@ -77,11 +77,11 @@ const FAQ = [
 
 const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
 const th =
-  "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+  "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 
 export default function ConsentModeV2PageEs() {
@@ -105,16 +105,16 @@ export default function ConsentModeV2PageEs() {
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Google Consent Mode v2", url: URL }])} />
       <JsonLd data={faqPageSchema(FAQ, URL)} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Google Consent Mode v2</h1>
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definición</span>
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Google Consent Mode v2</h1>
           </header>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <div className="p-6 bg-paper-white border border-warm-100">
-              <p data-speakable className="text-[1rem] text-text-primary font-medium">
+              <p data-speakable className="text-body text-text-primary font-medium">
                 Google Consent Mode v2 es la API con la que el banner de consentimiento de una web comunica a las etiquetas de Google Analytics y Google Ads lo que eligió el visitante, mediante cuatro tipos de consentimiento. Si el consentimiento se deniega, las etiquetas no envían nada en el modo básico o envían pings sin cookies en el avanzado, y Google modela parte de lo que falta.
               </p>
             </div>
@@ -140,7 +140,7 @@ export default function ConsentModeV2PageEs() {
             <h2 className={h2}>Modo básico y modo avanzado</h2>
             <p>Los mismos cuatro parámetros dan dos flujos de datos distintos según cuándo cargan las etiquetas de Google:</p>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[560px]">
+              <table className="w-full text-small border-collapse min-w-[560px]">
                 <thead>
                   <tr>
                     <th className={th}></th>

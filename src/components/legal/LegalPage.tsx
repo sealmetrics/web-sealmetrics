@@ -54,13 +54,13 @@ export function LegalPage({
 
   return (
     <V5Page>
-    <section className="pt-12 pb-28 bg-white">
-      <div className="max-w-[800px] mx-auto px-5 sm:px-8">
-        <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
+    <section className="pt-12 pb-20 bg-white">
+      <div className="max-w-text mx-auto px-5 sm:px-8">
+        <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-6">
           {t.eyebrow}
         </span>
         <h1 className="headline-hero mb-4">{title}</h1>
-        <p className="text-[0.9rem] text-text-tertiary mb-6">
+        <p className="text-small text-text-tertiary mb-6">
           {t.version} {facts.version} · {t.updated}: {formatLegalDate(facts.updated, locale)} ·{" "}
           <a href={alternate} className="underline">
             {t.other}
@@ -68,7 +68,7 @@ export function LegalPage({
         </p>
         {intro}
         <LegalDocument markdown={body} locale={locale} copyBlocks={copyBlocks} />
-        <div className="mt-12 pt-8 border-t border-warm-100 flex flex-wrap gap-6 text-[0.85rem]">
+        <div className="mt-12 pt-8 border-t border-warm-100 flex flex-wrap gap-6 text-small">
           {related.map((id) => (
             <Link
               key={id}

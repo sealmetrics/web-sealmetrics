@@ -70,7 +70,7 @@ function VsTableCard({ cats, competitor, locale }: { cats: VsCategory[]; competi
           <col style={{ width: "28%" }} />
         </colgroup>
         <thead>
-          <tr className="border-b border-line-light bg-paper font-mono text-[12px] uppercase tracking-[0.06em] text-muted-light font-medium">
+          <tr className="border-b border-line-light bg-paper font-mono text-label uppercase tracking-[0.06em] text-muted-light font-medium">
             <th scope="col" className="p-5 text-left align-middle">
               {locale === "es" ? "Capacidad" : "Capability"}
             </th>
@@ -92,7 +92,7 @@ function VsTableCard({ cats, competitor, locale }: { cats: VsCategory[]; competi
               <th
                 scope="rowgroup"
                 colSpan={3}
-                className="px-5 py-3 bg-paper-white border-b border-line-light font-mono text-[12px] uppercase tracking-[0.06em] text-ink font-medium text-left"
+                className="px-5 py-3 bg-paper-white border-b border-line-light font-mono text-label uppercase tracking-[0.06em] text-ink font-medium text-left"
               >
                 {section.category}
               </th>
@@ -105,14 +105,14 @@ function VsTableCard({ cats, competitor, locale }: { cats: VsCategory[]; competi
                   key={row.feature}
                   className={isLastOverall ? "" : "border-b border-line-light"}
                 >
-                  <th scope="row" className="p-4 md:p-5 text-[14px] text-ink font-semibold leading-[1.4] text-left align-top">
+                  <th scope="row" className="p-4 md:p-5 text-small text-ink font-semibold leading-[1.4] text-left align-top">
                     {row.feature}
                   </th>
-                  <td className="p-4 md:p-5 text-[13.5px] text-muted-light leading-[1.5] align-top">
+                  <td className="p-4 md:p-5 text-small text-muted-light leading-[1.5] align-top">
                     {row.them}
                   </td>
                   <td
-                    className="p-4 md:p-5 text-[13.5px] text-ink leading-[1.5] font-medium align-top"
+                    className="p-4 md:p-5 text-small text-ink leading-[1.5] font-medium align-top"
                     style={{
                       background: "rgba(203,255,61,0.08)",
                       borderLeft: "2px solid var(--color-acid-ink)",
@@ -149,7 +149,7 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
               {locale === "es" ? "Empieza gratis" : "Start free"}
             </Button>
           </Actions>
-          <p className="mt-4 font-mono text-[12px] text-muted-light uppercase tracking-[0.06em]">
+          <p className="mt-4 font-mono text-label text-muted-light uppercase tracking-[0.06em]">
             {locale === "es"
               ? "Sin migración · Corre en paralelo · Decides tú"
               : "No migration · Run in parallel · You decide"}
@@ -176,7 +176,7 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
                 )}
               </H2>
             </div>
-            <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">
+            <p className="text-body leading-[1.55] text-muted-light max-w-[54ch]">
               {data.hook}
             </p>
           </div>
@@ -188,14 +188,14 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
               >
                 <div
                   className="font-semibold tracking-[-0.025em] leading-none tabular-nums mb-2 text-negative-light"
-                  style={{ fontSize: "clamp(26px, 3vw, 36px)" }}
+                  style={{ fontSize: "var(--text-h2)" }}
                 >
                   {s.n}
                 </div>
-                <div className="font-mono text-[11px] font-medium uppercase tracking-[0.06em] text-muted-light mb-2">
+                <div className="font-mono text-label font-medium uppercase tracking-[0.06em] text-muted-light mb-2">
                   {s.label}
                 </div>
-                <p className="text-[13.5px] leading-[1.55] text-ink">{s.detail}</p>
+                <p className="text-small leading-[1.55] text-ink">{s.detail}</p>
               </article>
             ))}
           </div>
@@ -214,7 +214,7 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
                   : <>Feature by feature. <em>No spin.</em></>}
               </H2>
             </div>
-            <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">
+            <p className="text-body leading-[1.55] text-muted-light max-w-[54ch]">
               {locale === "es"
                 ? `La comparación honesta contra ${competitor}. Acepta sus fortalezas; destaca dónde queda corto para el eCommerce europeo moderno.`
                 : `The honest comparison against ${competitor}. Acknowledges its strengths; clear about where it falls short for modern European eCommerce.`}
@@ -231,7 +231,7 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
                   <a
                     key={b.id}
                     href={`#${b.id}`}
-                    className="px-4 py-2 rounded-pill border border-line-light-2 bg-paper-white font-mono text-[12px] uppercase tracking-[0.06em] font-medium text-ink no-underline hover:border-ink transition-colors"
+                    className="px-4 py-2 rounded-pill border border-line-light-2 bg-paper-white font-mono text-label uppercase tracking-[0.06em] font-medium text-ink no-underline hover:border-ink transition-colors"
                   >
                     {locale === "es" ? b.es : b.en}
                   </a>
@@ -245,7 +245,7 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
                     <H3 className="mb-5">{locale === "es" ? b.es : b.en}</H3>
                     <VsTableCard cats={cats} competitor={competitor} locale={locale} />
                     {b.id === "technical" && data.techReportHref ? (
-                      <p className="mt-4 text-[14px] text-ink">
+                      <p className="mt-4 text-small text-ink">
                         <a
                           href={data.techReportHref}
                           className="text-ink font-semibold no-underline border-b border-line-light-2 pb-px hover:border-ink"
@@ -265,7 +265,7 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
             <VsTableCard cats={data.comparison} competitor={competitor} locale={locale} />
           )}
 
-          <div className="mt-6 p-6 bg-paper-white border border-line-light rounded-card text-center text-[15px] text-ink leading-[1.55]">
+          <div className="mt-6 p-6 bg-paper-white border border-line-light rounded-card text-center text-small text-ink leading-[1.55]">
             <b className="text-ink font-semibold">
               {locale === "es"
                 ? `No es "${competitor} está roto".`
@@ -297,18 +297,18 @@ export function VsComparisonV3({ data, dateModified }: { data: VsData; dateModif
         <Section ground="paper-white" className="border-t border-line-light">
           <Container narrow>
             <Eyebrow>{data.caseStudy.eyebrow}</Eyebrow>
-            <h2 className="text-[26px] sm:text-[32px] font-semibold tracking-[-0.03em] text-ink mb-6 leading-[1.15]">
+            <h2 className="text-h3 sm:text-title font-semibold tracking-[-0.03em] text-ink mb-6 leading-[1.15]">
               {data.caseStudy.title}
             </h2>
             <blockquote className="border-l-[3px] border-quote pl-6 py-1 text-ink">
-              <p className="text-[20px] leading-[1.45] tracking-[-0.01em] font-medium">
+              <p className="text-lede leading-[1.45] tracking-[-0.01em] font-medium">
                 &ldquo;{data.caseStudy.quote}&rdquo;
               </p>
-              <cite className="block mt-4 not-italic font-mono text-[12px] uppercase tracking-[0.06em] text-muted-light font-medium">
+              <cite className="block mt-4 not-italic font-mono text-label uppercase tracking-[0.06em] text-muted-light font-medium">
                 {data.caseStudy.quoteAuthor}
               </cite>
             </blockquote>
-            <p className="mt-6 text-[15.5px] leading-[1.65] text-ink">
+            <p className="mt-6 text-small leading-[1.65] text-ink">
               {data.caseStudy.body}
             </p>
             <Link

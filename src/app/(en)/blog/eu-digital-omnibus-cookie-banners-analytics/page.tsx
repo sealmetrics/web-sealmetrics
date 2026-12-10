@@ -43,14 +43,14 @@ export default function OmnibusShortPage() {
       <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "EU Digital Omnibus and Analytics" }]} />
       <JsonLd data={articleSchema({ headline: "The EU Digital Omnibus: What It Means for Cookie Banners and Analytics", description: "The European Commission proposed the biggest change to EU data law since GDPR.", ...dates, url: "/blog/eu-digital-omnibus-cookie-banners-analytics", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "EU Digital Omnibus and Analytics", url: "/blog/eu-digital-omnibus-cookie-banners-analytics" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
             Regulation
           </span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
             The EU Digital Omnibus: What It Means for Cookie Banners and Analytics
           </h1>
           <PostByline
@@ -62,10 +62,10 @@ export default function OmnibusShortPage() {
         </header>
 
         <div className="mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-          <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">
+          <h2 className="font-serif text-body font-medium text-text-primary mb-3">
             Key Takeaways
           </h2>
-          <ul className="space-y-2 text-[0.9rem] leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
+          <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>The EU Digital Omnibus (COM(2025) 837) would repeal the ePrivacy Directive cookie rules and move them into GDPR — first-party analytics for your own use would not require consent if data is aggregated.</li>
             <li>Cookie consent banners must include single-click refuse buttons with equal prominence to "accept," and re-asking is prohibited for 6 months after a decline.</li>
             <li>Browser-based consent signals (similar to Global Privacy Control) become mandatory — websites must respect them within 24 months, browsers must implement within 48 months.</li>
@@ -73,7 +73,7 @@ export default function OmnibusShortPage() {
           </ul>
         </div>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <p>
             On November 19, 2025, the European Commission released proposal{" "}
             <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0837" target="_blank" rel="noopener noreferrer">COM(2025) 837</a> — the Digital Omnibus. If adopted, it would be the
@@ -91,7 +91,7 @@ export default function OmnibusShortPage() {
             see the pillar.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Five laws become two
           </h2>
 
@@ -114,7 +114,7 @@ export default function OmnibusShortPage() {
             interpretations, and a single set of rules for the entire EU.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Cookie consent moves to GDPR
           </h2>
 
@@ -157,7 +157,7 @@ export default function OmnibusShortPage() {
             provided it meets the proposal&rsquo;s conditions.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Stricter rules for consent banners
           </h2>
 
@@ -197,7 +197,7 @@ export default function OmnibusShortPage() {
             hook="Cookieless, aggregate measurement stores nothing on the device and keeps no persistent identifier. See how it works on your own traffic."
           />
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Browser signals are coming
           </h2>
 
@@ -226,7 +226,7 @@ export default function OmnibusShortPage() {
             current losses look modest.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Countries already ahead of the Omnibus
           </h2>
 
@@ -260,11 +260,11 @@ export default function OmnibusShortPage() {
             of national interpretations.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Timeline
           </h2>
 
-          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] my-6 space-y-3">
+          <div className="p-6 bg-paper-white border border-warm-100 rounded-box text-small my-6 space-y-3">
             <p>
               <span className="font-medium text-text-primary">Commission proposal:</span>{" "}
               November 19, 2025 (published)
@@ -299,7 +299,7 @@ export default function OmnibusShortPage() {
             has broad political support.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             What this means for your analytics
           </h2>
 
@@ -355,25 +355,25 @@ export default function OmnibusShortPage() {
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">
-          <h3 className="font-serif text-[1.1rem] font-medium text-text-primary mb-4">
+          <h3 className="font-serif text-body font-medium text-text-primary mb-4">
             Related articles
           </h3>
           <div className="space-y-3">
             <Link
               href="/blog/eu-digital-omnibus-marketer-guide-2026"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               The EU Digital Omnibus Explained: What Every Marketer Needs to Know in 2026
             </Link>
             <Link
               href="/blog/uk-pecr-analytics-exemption"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               UK Analytics Exemption Is Now Live: Our PECR Self-Assessment
             </Link>
             <Link
               href="/blog/cnil-self-assessment-published"
-              className="block text-[0.9rem] text-text-secondary no-underline hover:text-text-primary transition-colors"
+              className="block text-small text-text-secondary no-underline hover:text-text-primary transition-colors"
             >
               We Published Our CNIL Self-Assessment
             </Link>

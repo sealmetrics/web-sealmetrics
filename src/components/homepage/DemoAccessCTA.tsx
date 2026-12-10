@@ -69,22 +69,22 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
   }
 
   return (
-    <section className="py-20 bg-warm-900 section-dark">
+    <section className="bg-warm-900 section-dark py-16 sm:py-20">
       <div className="max-w-[560px] mx-auto px-5 sm:px-8">
-        <h2 className="text-[1.5rem] sm:text-[1.75rem] font-normal text-dark-text text-center leading-snug mb-3">
+        <h2 className="text-h3 sm:text-title font-normal text-dark-text text-center leading-snug mb-3">
           Your data. Your dashboard. See it live.
         </h2>
-        <p className="text-[0.95rem] text-dark-text-secondary text-center mb-10">
+        <p className="text-small text-dark-text-secondary text-center mb-10">
           Access our interactive demo account — enter your details and we will
           send you credentials within minutes.
         </p>
 
         {status === "success" ? (
           <div className="text-center p-8 border border-green-muted/30 rounded-[4px]">
-            <p className="text-[1.1rem] text-green-muted font-medium mb-2">
+            <p className="text-body text-green-muted font-medium mb-2">
               Check your inbox
             </p>
-            <p className="text-[0.9rem] text-dark-text-secondary">
+            <p className="text-small text-dark-text-secondary">
               We have sent your demo credentials to{" "}
               <span className="text-dark-text">{email}</span>. They should
               arrive within a few minutes.
@@ -95,7 +95,7 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
             <div>
               <label
                 htmlFor="demo-name"
-                className="block text-[0.8rem] text-dark-text-secondary mb-1.5"
+                className="block text-small text-dark-text-secondary mb-1.5"
               >
                 Your name
               </label>
@@ -105,7 +105,7 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 required
-                className="w-full px-4 py-3 bg-white/5 border border-white/15 rounded-[4px] text-[0.95rem] text-dark-text placeholder:text-dark-text-tertiary focus:outline-none focus:border-green-muted/50 transition-colors"
+                className="w-full px-4 py-3 bg-white/5 border border-white/15 rounded-[4px] text-small text-dark-text placeholder:text-dark-text-tertiary focus:outline-none focus:border-green-muted/50 transition-colors"
                 placeholder="Jane Doe"
               />
             </div>
@@ -113,7 +113,7 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
             <div>
               <label
                 htmlFor="demo-email"
-                className="block text-[0.8rem] text-dark-text-secondary mb-1.5"
+                className="block text-small text-dark-text-secondary mb-1.5"
               >
                 Work email
               </label>
@@ -123,7 +123,7 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="w-full px-4 py-3 bg-white/5 border border-white/15 rounded-[4px] text-[0.95rem] text-dark-text placeholder:text-dark-text-tertiary focus:outline-none focus:border-green-muted/50 transition-colors"
+                className="w-full px-4 py-3 bg-white/5 border border-white/15 rounded-[4px] text-small text-dark-text placeholder:text-dark-text-tertiary focus:outline-none focus:border-green-muted/50 transition-colors"
                 placeholder="jane@company.com"
               />
             </div>
@@ -131,7 +131,7 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
             <div>
               <label
                 htmlFor="demo-company"
-                className="block text-[0.8rem] text-dark-text-secondary mb-1.5"
+                className="block text-small text-dark-text-secondary mb-1.5"
               >
                 Company name
               </label>
@@ -141,7 +141,7 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
                 value={company}
                 onChange={(e) => setCompany(e.target.value)}
                 required
-                className="w-full px-4 py-3 bg-white/5 border border-white/15 rounded-[4px] text-[0.95rem] text-dark-text placeholder:text-dark-text-tertiary focus:outline-none focus:border-green-muted/50 transition-colors"
+                className="w-full px-4 py-3 bg-white/5 border border-white/15 rounded-[4px] text-small text-dark-text placeholder:text-dark-text-tertiary focus:outline-none focus:border-green-muted/50 transition-colors"
                 placeholder="Acme Corp"
               />
             </div>
@@ -153,7 +153,7 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
                 onChange={(e) => setGdprConsent(e.target.checked)}
                 className="mt-0.5 accent-green-muted w-4 h-4 cursor-pointer"
               />
-              <span className="text-[0.8rem] text-dark-text-tertiary leading-relaxed">
+              <span className="text-small text-dark-text-tertiary leading-relaxed">
                 I agree to receive demo access credentials and occasional
                 product updates. You can unsubscribe at any time.{" "}
                 <a
@@ -168,7 +168,7 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
             <LeadTurnstile onToken={setTurnstileToken} resetKey={turnstileResetKey} />
 
             {status === "error" && (
-              <p className="text-[0.85rem] text-negative-light">
+              <p className="text-small text-negative-light">
                 Something went wrong. Please try again.
               </p>
             )}
@@ -176,14 +176,14 @@ export function DemoAccessCTA({ answers }: DemoAccessCTAProps) {
             <button
               type="submit"
               disabled={!canSubmit}
-              className="w-full mt-2 px-7 py-3.5 text-[0.95rem] font-medium text-warm-900 bg-green-muted rounded-[4px] transition-colors hover:bg-green-muted/90 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+              className="w-full mt-2 px-7 py-3.5 text-small font-medium text-warm-900 bg-green-muted rounded-[4px] transition-colors hover:bg-green-muted/90 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
             >
               {status === "submitting"
                 ? "Sending..."
                 : "Access interactive demo"}
             </button>
 
-            <p className="text-[0.75rem] text-dark-text-tertiary text-center pt-1">
+            <p className="text-label text-dark-text-tertiary text-center pt-1">
               Demo account expires after 7 days.
             </p>
           </form>

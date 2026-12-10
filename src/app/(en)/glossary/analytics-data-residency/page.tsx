@@ -43,22 +43,22 @@ export default function AnalyticsDataResidencyPage() {
       <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Analytics Data Residency" }]} />
       <JsonLd data={definedTermSchema({ name: "Analytics Data Residency", description: "The geographic location where analytics data is processed and stored, determining the applicable legal framework.", url: "/glossary/analytics-data-residency", related: [{ name: "GDPR Analytics Compliance", url: "/glossary/gdpr-analytics-compliance" }, { name: "First-Party Data Collection", url: "/glossary/first-party-data-collection" }, { name: "Consent Management Platform (CMP)", url: "/glossary/consent-management-platform" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Analytics Data Residency", url: "/glossary/analytics-data-residency" }])} />
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-text mx-auto px-5 sm:px-8">
 
         <header className="mb-12">
-          <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
-          <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">Analytics Data Residency</h1>
+          <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">Definition</span>
+          <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">Analytics Data Residency</h1>
         </header>
 
-        <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+        <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
-            <p className="text-[1rem] text-text-primary font-medium">
+            <p className="text-body text-text-primary font-medium">
               The geographic location where analytics data is processed and stored. Data residency determines which legal framework governs the data, what transfer mechanisms are required, and whether the processing meets regional compliance standards such as GDPR.
             </p>
           </div>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Why data residency matters</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Why data residency matters</h2>
           <p>
             Analytics data &mdash; even aggregated, pseudonymized web traffic data &mdash; is subject to the data protection laws of the jurisdiction where it is processed. When a European company uses standard market analytics tools, visitor data is often transmitted to servers in the United States. This creates a cross-border data transfer that must comply with specific legal mechanisms under GDPR Chapter V.
           </p>
@@ -66,7 +66,7 @@ export default function AnalyticsDataResidencyPage() {
             The practical consequences of non-compliance are significant. Since 2022, Data Protection Authorities (DPAs) in Austria, France, Italy, Denmark, Finland, and Norway have all issued rulings against the use of standard market analytics tools, citing inadequate transfer safeguards (see, for example, the <a href="https://www.edpb.europa.eu/system/files/2022-08/fr_2022-02_decisionpublic_redacted_0.pdf" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">French CNIL decision</a>). The French CNIL ordered organizations to stop using such tools within one month of its <a href="https://www.edpb.europa.eu/system/files/2022-08/fr_2022-02_decisionpublic_redacted_0.pdf" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">February 2022 decision</a>. Fines under GDPR Article 83 can reach 4% of global annual turnover or 20 million EUR &mdash; whichever is higher.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">EU data residency under GDPR</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">EU data residency under GDPR</h2>
           <p>
             <Link href="/glossary/gdpr-analytics-compliance" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR-compliant analytics</Link> requires that personal data of EU residents is either processed within the EU/EEA, or transferred to a third country under an approved mechanism (adequacy decision, Standard Contractual Clauses, or Binding Corporate Rules).
           </p>
@@ -77,7 +77,7 @@ export default function AnalyticsDataResidencyPage() {
             For analytics specifically, the cleanest compliance path is processing data on EU-based infrastructure operated by an EU-headquartered company. This avoids the reach of foreign surveillance laws (such as US FISA 702 and Executive Order 12333) that were central to the Schrems II ruling.
           </p>
 
-          <h2 className="font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4">Schrems II implications</h2>
+          <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Schrems II implications</h2>
           <p>
             The <a href="https://curia.europa.eu/juris/liste.jsf?num=C-311/18" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">July 2020 Schrems II ruling</a> by the Court of Justice of the European Union (CJEU) invalidated the EU-US Privacy Shield and raised the bar for Standard Contractual Clauses (SCCs). The court found that US surveillance laws do not provide EU citizens with equivalent data protection, and that SCCs alone cannot bridge this gap without &ldquo;supplementary measures.&rdquo;
           </p>
@@ -97,7 +97,7 @@ export default function AnalyticsDataResidencyPage() {
         <RelatedGlossaryTerms slug="analytics-data-residency" />
 
         <div className="mt-10 pt-6 border-t border-warm-100">
-          <p className="text-[0.85rem] text-text-tertiary">
+          <p className="text-small text-text-tertiary">
             Learn more: <Link href="/blog/gdpr-analytics-without-consent" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">GDPR Analytics and Consent</Link> &middot; <Link href="/security" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">Sealmetrics Security &amp; Compliance</Link>
           </p>
         </div>

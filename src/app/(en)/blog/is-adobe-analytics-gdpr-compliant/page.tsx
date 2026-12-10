@@ -82,13 +82,13 @@ export default function Page() {
         ])}
       />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Regulation
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               Is Adobe Analytics GDPR Compliant?
             </h1>
             <PostByline
@@ -117,8 +117,8 @@ export default function Page() {
             for.
           </QuickAnswer>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body mt-12">
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body mt-12">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               The question hides two different laws
             </h2>
             <p>
@@ -145,7 +145,7 @@ export default function Page() {
               when you have satisfied both, and neither is satisfied by default.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               What a compliant Adobe deployment actually requires
             </h2>
             <p>
@@ -187,7 +187,7 @@ export default function Page() {
               when.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               None of that is the expensive part
             </h2>
             <p>
@@ -214,7 +214,7 @@ export default function Page() {
               load, so any visit that bounces earlier never existed.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               The architectural answer
             </h2>
             <p>
@@ -258,7 +258,7 @@ export default function Page() {
               they inherit the same consent gap.
             </p>
 
-            <h2 className="font-serif text-[1.6rem] font-medium text-text-primary mt-12 mb-4">
+            <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
               So — is it compliant?
             </h2>
             <p>
@@ -273,7 +273,7 @@ export default function Page() {
               reports have stopped reconciling with revenue, that number is where
               to look first — before you blame the attribution model.
             </p>
-            <p className="text-[0.95rem] text-text-tertiary pt-4">
+            <p className="text-small text-text-tertiary pt-4">
               This is an assessment of how the technology interacts with the
               regulation, not legal advice. Your DPO or counsel owns the
               conclusion for your deployment.

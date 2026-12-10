@@ -51,17 +51,17 @@ export default function DemoPageEs() {
       <Breadcrumbs items={[{ label: "Pide una demo" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Pide una demo", url: "/es/demo" }])} />
 
-      <section className="pt-24 md:pt-28 pb-24 bg-paper-white">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <section className="pt-24 md:pt-28 pb-20 bg-paper-white">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-14 lg:gap-20 items-start">
             <div>
               <span className="eyebrow mb-5" style={{ display: "inline-flex" }}>
                 Pide una demo
               </span>
-              <h1 className="h-display mt-5" style={{ maxWidth: "18ch", fontSize: "clamp(40px, 5.4vw, 72px)" }}>
+              <h1 className="h-display mt-5" style={{ maxWidth: "18ch", fontSize: "var(--text-close)" }}>
                 Ve lo que tu analítica <em>te está ocultando.</em>
               </h1>
-              <p className="text-ink-soft mt-7 leading-[1.55] max-w-[50ch]" style={{ fontSize: "clamp(16px, 1.3vw, 19px)" }}>
+              <p className="text-ink-soft mt-7 leading-[1.55] max-w-[50ch]" style={{ fontSize: "var(--text-lede)" }}>
                 En 30 minutos pasamos tu web por la calculadora de gap — en directo. Ves cuánto dato está perdiendo tu setup actual y dónde. Sin slides. Sin pitch comercial.
               </p>
 
@@ -74,8 +74,8 @@ export default function DemoPageEs() {
                   <div key={item.t} className="flex gap-4 pb-4 border-b border-warm-100 last:border-0">
                     <span className="w-1.5 h-1.5 rounded-full bg-brand mt-2 shrink-0" />
                     <div>
-                      <p className="text-[16px] font-semibold text-ink tracking-[-0.01em] mb-1">{item.t}</p>
-                      <p className="text-[14px] text-ink-soft leading-[1.55]">{item.d}</p>
+                      <p className="text-body font-semibold text-ink tracking-[-0.01em] mb-1">{item.t}</p>
+                      <p className="text-small text-ink-soft leading-[1.55]">{item.d}</p>
                     </div>
                   </div>
                 ))}
@@ -83,16 +83,16 @@ export default function DemoPageEs() {
 
               <div className="mt-8 grid grid-cols-2 gap-3">
                 <div className="p-5 bg-white border border-warm-100 rounded-xl text-center">
-                  <div className="font-semibold text-ink tabular-nums leading-none" style={{ fontSize: "clamp(28px, 3.5vw, 40px)" }}>
+                  <div className="font-semibold text-ink tabular-nums leading-none" style={{ fontSize: "var(--text-h2)" }}>
                     <em className="italic-accent">58</em>%
                   </div>
-                  <div className="text-[12px] text-ink-soft mt-2 leading-[1.4]">Conversiones sin trackear recuperadas de media</div>
+                  <div className="text-label text-ink-soft mt-2 leading-[1.4]">Conversiones sin trackear recuperadas de media</div>
                 </div>
                 <div className="p-5 bg-white border border-warm-100 rounded-xl text-center">
-                  <div className="font-semibold text-ink tabular-nums leading-none" style={{ fontSize: "clamp(28px, 3.5vw, 40px)" }}>
+                  <div className="font-semibold text-ink tabular-nums leading-none" style={{ fontSize: "var(--text-h2)" }}>
                     <em className="italic-accent">30</em> min
                   </div>
-                  <div className="text-[12px] text-ink-soft mt-2 leading-[1.4]">Para ver tu gap de datos en directo</div>
+                  <div className="text-label text-ink-soft mt-2 leading-[1.4]">Para ver tu gap de datos en directo</div>
                 </div>
               </div>
 
@@ -101,10 +101,10 @@ export default function DemoPageEs() {
                   const c = getCaseStudy(slug, "es");
                   return (
                     <figure key={slug} className="m-0 p-6 bg-white rounded-xl" style={{ borderLeft: "3px solid #2E5C8A" }}>
-                      <blockquote className="m-0 text-[15px] text-ink leading-[1.6] italic">
+                      <blockquote className="m-0 text-small text-ink leading-[1.6] italic">
                         &ldquo;{c.quote}&rdquo;
                       </blockquote>
-                      <figcaption className="font-mono text-[11px] text-ink-soft uppercase tracking-[0.08em] font-semibold mt-3">
+                      <figcaption className="font-mono text-label text-ink-soft uppercase tracking-[0.08em] font-semibold mt-3">
                         {c.person} · {c.role} · {c.client} ·{" "}
                         <Link href={href} className="text-ink-soft no-underline border-b border-warm-200 hover:text-ink transition-colors">
                           Ver el caso
@@ -115,7 +115,7 @@ export default function DemoPageEs() {
                 })}
               </div>
 
-              <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-[13.5px]">
+              <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-small">
                 <Link href="/es/how-it-works" className="text-ink-soft no-underline border-b border-warm-200 pb-0.5 hover:text-ink transition-colors">Cómo funciona</Link>
                 <Link href="/es/product" className="text-ink-soft no-underline border-b border-warm-200 pb-0.5 hover:text-ink transition-colors">Producto completo</Link>
                 <Link href="/es/data-loss-calculator" className="text-ink-soft no-underline border-b border-warm-200 pb-0.5 hover:text-ink transition-colors">Calcula tu pérdida de datos</Link>
@@ -127,41 +127,41 @@ export default function DemoPageEs() {
                 lo primero que ofrece debe ser un calendario, no una espera. */}
             <div className="lg:sticky lg:top-24">
               <div className="p-6 bg-ink text-white rounded-xl">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-acid">
+                <span className="font-mono text-label font-bold uppercase tracking-[0.12em] text-acid">
                   Reserva directa
                 </span>
                 <h2
                   className="font-semibold text-white leading-[1.15] tracking-[-0.02em] mt-2"
-                  style={{ fontSize: "clamp(22px, 2.4vw, 28px)" }}
+                  style={{ fontSize: "var(--text-title)" }}
                 >
                   Elige hora — <em>ahora mismo.</em>
                 </h2>
-                <p className="text-[14px] text-white/70 leading-[1.55] mt-2 mb-5">
+                <p className="text-small text-white/70 leading-[1.55] mt-2 mb-5">
                   30 minutos con el founder, sobre tu propio tráfico. Sin
                   formulario de cualificación, sin esperar respuesta.
                 </p>
                 <a
                   href="https://cal.sealmetrics.com/rafa/30min"
-                  className="inline-flex w-full items-center justify-center gap-2 bg-white text-ink px-6 py-3.5 rounded-md text-[15px] font-semibold no-underline hover:brightness-95"
+                  className="inline-flex w-full items-center justify-center gap-2 bg-white text-ink px-6 py-3.5 rounded-md text-small font-semibold no-underline hover:brightness-95"
                 >
                   Reserva un walkthrough con Rafa →
                 </a>
-                <p className="font-mono text-[10.5px] text-white/50 uppercase tracking-[0.08em] font-semibold mt-3 text-center">
+                <p className="font-mono text-label text-white/50 uppercase tracking-[0.08em] font-semibold mt-3 text-center">
                   Reserva instantánea · 30 min · sin compromiso
                 </p>
               </div>
 
               <div className="mt-7 mb-5">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-brand">
+                <span className="font-mono text-label font-bold uppercase tracking-[0.12em] text-brand">
                   ¿Prefieres una sesión a medida?
                 </span>
                 <h3
                   className="font-semibold text-ink leading-[1.15] tracking-[-0.02em] mt-2"
-                  style={{ fontSize: "clamp(19px, 2vw, 24px)" }}
+                  style={{ fontSize: "var(--text-h3)" }}
                 >
                   Cuéntanos tu setup — <em className="italic-accent">preparamos tu audit antes.</em>
                 </h3>
-                <p className="text-[14px] text-ink-soft leading-[1.55] mt-2">
+                <p className="text-small text-ink-soft leading-[1.55] mt-2">
                   6 preguntas rápidas y llegamos a la llamada con tus números
                   reales delante, no con un deck genérico. Respondemos en un día
                   laborable.
@@ -169,7 +169,7 @@ export default function DemoPageEs() {
               </div>
               <DemoFormEs />
 
-              <p className="text-[13.5px] text-ink-soft leading-[1.55] mt-5">
+              <p className="text-small text-ink-soft leading-[1.55] mt-5">
                 ¿Prefieres explorar por tu cuenta antes de hablar?{" "}
                 <Link href="/es/demo-access" className="text-ink underline">
                   Accede a la cuenta demo

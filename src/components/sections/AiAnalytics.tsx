@@ -27,14 +27,14 @@ export function AiAnalytics({ locale }: { locale: "en" | "es" }) {
       <JsonLd data={breadcrumbSchema([{ name: title, url }])} />
       <JsonLd data={speakableWebPageSchema({ url, name: title })} />
       <JsonLd data={faqPageSchema(faq, url)} />
-      <Section ground="night" className="py-20">
+      <Section ground="night" className="py-16 sm:py-20">
         <Container narrow>
           <Eyebrow onDark>{es ? "Analítica con IA" : "AI analytics"}</Eyebrow>
           <H1>{title}</H1>
           <Lede onDark>{es ? "Una respuesta solo sirve si puedes comprobar de dónde sale. Consulta los datos observados de Sealmetrics desde el asistente que ya usas y contrasta sus cifras con el panel." : "An answer is useful when you can check where it came from. Query Sealmetrics' observed data from the assistant you already use, then check its figures against the dashboard."}</Lede>
         </Container>
       </Section>
-      <Section ground="paper" className="py-20">
+      <Section ground="paper" className="py-16 sm:py-20">
         <Container narrow>
           <H2>{es ? "Tus datos, en el asistente que elijas" : "Your data, in the assistant you choose"}</H2>
           <p>{es ? "El " : "The "}<Link href={`${base}/glossary/mcp/`} className="underline">Model Context Protocol (MCP)</Link>{es ? " permite que asistentes como Claude, ChatGPT, Cursor o Codex consulten las herramientas de Sealmetrics. El servidor remoto es de solo lectura; tu asistente interpreta los resultados bajo las condiciones de su proveedor." : " lets assistants such as Claude, ChatGPT, Cursor or Codex query Sealmetrics tools. The remote server is read-only; your assistant interprets the results under its provider's terms."}</p>
@@ -42,8 +42,8 @@ export function AiAnalytics({ locale }: { locale: "en" | "es" }) {
           <p className="mt-6"><Link href="/docs/integrations/mcp-server/" className="underline">{es ? "Configura la conexión MCP" : "Configure the MCP connection"}</Link>{" · "}<Link href={`${base}/ai-analytics/prompts/`} className="underline">{es ? "Consulta los prompts de analítica" : "Browse analytics prompts"}</Link></p>
         </Container>
       </Section>
-      <Section ground="paper-white" className="py-20"><Container narrow><FaqSection items={faq} locale={locale} /></Container></Section>
-      <Section ground="night" className="py-20"><Container narrow><H2>{es ? "Comprueba las respuestas con tus datos" : "Check the answers against your data"}</H2><Actions><Button href="https://my.sealmetrics.com/register" variant="acid">{es ? "Abrir mi cuenta gratis" : "Open my free account"}</Button><Button href={`${base}/demo/`} variant="ghost-dark">{es ? "Reserva una demo" : "Book a demo"}</Button></Actions></Container></Section>
+      <Section ground="paper-white" className="py-16 sm:py-20"><Container narrow><FaqSection items={faq} locale={locale} /></Container></Section>
+      <Section ground="night" className="py-16 sm:py-20"><Container narrow><H2>{es ? "Comprueba las respuestas con tus datos" : "Check the answers against your data"}</H2><Actions><Button href="https://my.sealmetrics.com/register" variant="acid">{es ? "Abrir mi cuenta gratis" : "Open my free account"}</Button><Button href={`${base}/demo/`} variant="ghost-dark">{es ? "Reserva una demo" : "Book a demo"}</Button></Actions></Container></Section>
     </V5Page>
   );
 }

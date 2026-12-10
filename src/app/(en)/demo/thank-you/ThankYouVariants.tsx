@@ -76,7 +76,7 @@ export function ThankYouVariants() {
   return (
     <>
       {/* Thank-you header */}
-      <div className="max-w-[760px] mx-auto px-5 sm:px-8 text-center">
+      <div className="max-w-text mx-auto px-5 sm:px-8 text-center">
         <div
           className="w-14 h-14 mx-auto mb-7 rounded-full flex items-center justify-center"
           style={{ background: "rgba(45,139,109,0.12)" }}
@@ -103,32 +103,32 @@ export function ThankYouVariants() {
         </span>
         <h1
           className="font-semibold text-ink leading-[1.1] tracking-[-0.025em] mt-4"
-          style={{ fontSize: "clamp(28px, 3.6vw, 44px)" }}
+          style={{ fontSize: "var(--text-h2)" }}
         >
           {v.headline}
         </h1>
-        <p className="text-[16.5px] leading-[1.6] text-ink-soft mt-5 mx-auto max-w-[58ch]">
+        <p className="text-body leading-[1.6] text-ink-soft mt-5 mx-auto max-w-[58ch]">
           {v.lede}
         </p>
-        <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft font-semibold mt-6">
+        <p className="font-mono text-label uppercase tracking-[0.12em] text-ink-soft font-semibold mt-6">
           Check your inbox shortly · reply lands within one business day
         </p>
       </div>
 
       {/* Video block */}
       <section className="mt-16 md:mt-20">
-        <div className="max-w-[1080px] mx-auto px-5 sm:px-8">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <div className="text-center mb-8">
-            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-brand">
+            <span className="font-mono text-label font-bold uppercase tracking-[0.14em] text-brand">
               While you wait · 2 minutes
             </span>
             <h2
               className="font-semibold text-ink leading-[1.15] tracking-[-0.02em] mt-3 mx-auto max-w-[26ch]"
-              style={{ fontSize: "clamp(24px, 3vw, 36px)" }}
+              style={{ fontSize: "var(--text-h2)" }}
             >
               Watch how Sealmetrics gets <em className="italic-accent">live data on your site.</em>
             </h2>
-            <p className="text-[15px] leading-[1.6] text-ink-soft mt-4 mx-auto max-w-[56ch]">
+            <p className="text-small leading-[1.6] text-ink-soft mt-4 mx-auto max-w-[56ch]">
               Getting Started — a 2-minute walkthrough showing how to create your account, add your site and install the script. So when we call, your data is already flowing.
             </p>
           </div>
@@ -148,7 +148,7 @@ export function ThankYouVariants() {
 
       {/* Register CTA */}
       <section className="mt-16 md:mt-20">
-        <div className="max-w-[1080px] mx-auto px-5 sm:px-8">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
           <div className="bg-night text-white rounded-card px-8 md:px-14 py-12 md:py-16 relative overflow-hidden">
             <div
               aria-hidden
@@ -164,16 +164,16 @@ export function ThankYouVariants() {
             />
             <div className="relative grid md:grid-cols-[1.4fr_1fr] gap-8 md:gap-12 items-center">
               <div>
-                <span className="inline-flex items-center gap-2 bg-acid text-black px-3 py-1 rounded-pill text-[11px] font-mono font-bold uppercase tracking-[0.1em] mb-5">
+                <span className="inline-flex items-center gap-2 bg-acid text-black px-3 py-1 rounded-pill text-label font-mono font-bold uppercase tracking-[0.1em] mb-5">
                   Stop the ROAS bleed today
                 </span>
                 <h2
                   className="text-white font-semibold leading-[1.15] tracking-[-0.02em]"
-                  style={{ fontSize: "clamp(24px, 3vw, 36px)" }}
+                  style={{ fontSize: "var(--text-h2)" }}
                 >
                   Don&apos;t wait for the call. <em className="not-italic font-medium text-acid">Install the pixel now.</em>
                 </h2>
-                <p className="text-white/75 text-[15.5px] leading-[1.6] mt-5 max-w-[52ch]">
+                <p className="text-white/75 text-small leading-[1.6] mt-5 max-w-[52ch]">
                   Create a free account and paste the 846-byte script today. By the time we talk, your data will already be flowing — so the conversation is about <em>your</em> numbers, not a generic deck. Every day without measured, unmodelled data is paid media spent on a partial view.
                 </p>
               </div>
@@ -182,11 +182,11 @@ export function ThankYouVariants() {
                   href={REGISTER_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 bg-white text-ink px-7 py-4 rounded-md text-[15px] font-semibold no-underline hover:brightness-95 transition w-full md:w-auto"
+                  className="inline-flex items-center justify-center gap-2 bg-white text-ink px-7 py-4 rounded-md text-small font-semibold no-underline hover:brightness-95 transition w-full md:w-auto"
                 >
                   Create free account →
                 </a>
-                <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-white/60 font-semibold text-center md:text-right">
+                <p className="font-mono text-label uppercase tracking-[0.1em] text-white/60 font-semibold text-center md:text-right">
                   First 1M events free · No card · 5–30 min setup by platform
                 </p>
               </div>
@@ -197,8 +197,8 @@ export function ThankYouVariants() {
 
       {/* Quotes */}
       <section className="mt-16 md:mt-20">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
-          <p className="text-center font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-brand mb-10">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
+          <p className="text-center font-mono text-label font-bold uppercase tracking-[0.14em] text-brand mb-10">
             From teams already running on real data
           </p>
           <div className="grid md:grid-cols-2 gap-5">
@@ -206,15 +206,15 @@ export function ThankYouVariants() {
               className="bg-white border border-warm-100 rounded-[16px] p-8 md:p-9 border-l-[3px]"
               style={{ borderLeftColor: "#2E5C8A" }}
             >
-              <p className="text-[17px] leading-[1.55] text-ink font-medium tracking-[-0.01em] italic">
+              <p className="text-body leading-[1.55] text-ink font-medium tracking-[-0.01em] italic">
                 &ldquo;The data Sealmetrics delivers is agnostic, unbiased and neutral. There&apos;s no black box.&rdquo;
               </p>
               <footer className="mt-5 flex items-center gap-3">
                 <div>
-                  <p className="text-[14px] font-semibold text-ink leading-[1.3]">
+                  <p className="text-small font-semibold text-ink leading-[1.3]">
                     Toni Andújar
                   </p>
-                  <p className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-ink-soft font-semibold mt-1">
+                  <p className="font-mono text-label uppercase tracking-[0.1em] text-ink-soft font-semibold mt-1">
                     Digital &amp; Direct Sales Director · Palladium Hotel Group
                   </p>
                 </div>
@@ -225,15 +225,15 @@ export function ThankYouVariants() {
               className="bg-white border border-warm-100 rounded-[16px] p-8 md:p-9 border-l-[3px]"
               style={{ borderLeftColor: "#2E5C8A" }}
             >
-              <p className="text-[17px] leading-[1.55] text-ink font-medium tracking-[-0.01em] italic">
+              <p className="text-body leading-[1.55] text-ink font-medium tracking-[-0.01em] italic">
                 &ldquo;What it gives us is what we&apos;ve always needed: data as real as possible, as close to reality as possible.&rdquo;
               </p>
               <footer className="mt-5 flex items-center gap-3">
                 <div>
-                  <p className="text-[14px] font-semibold text-ink leading-[1.3]">
+                  <p className="text-small font-semibold text-ink leading-[1.3]">
                     Eduardo Martin
                   </p>
-                  <p className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-ink-soft font-semibold mt-1">
+                  <p className="font-mono text-label uppercase tracking-[0.1em] text-ink-soft font-semibold mt-1">
                     Analytics &amp; Campaigns Lead · Dreamplace Hotels
                   </p>
                 </div>
@@ -245,8 +245,8 @@ export function ThankYouVariants() {
 
       {/* Client logos */}
       <section className="mt-16 md:mt-20">
-        <div className="max-w-[1100px] mx-auto px-5 sm:px-8">
-          <p className="text-center font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-ink-soft mb-9">
+        <div className="max-w-page mx-auto px-5 sm:px-8">
+          <p className="text-center font-mono text-label font-bold uppercase tracking-[0.14em] text-ink-soft mb-9">
             European brands measuring what actually happened
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-12 gap-y-8 opacity-90">
@@ -266,10 +266,10 @@ export function ThankYouVariants() {
       </section>
 
       {/* Footer link back home */}
-      <div className="max-w-[1100px] mx-auto px-5 sm:px-8 mt-16 text-center">
+      <div className="max-w-page mx-auto px-5 sm:px-8 mt-16 text-center">
         <Link
           href="/"
-          className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-ink-soft no-underline border-b border-warm-200 pb-0.5 hover:text-ink hover:border-ink"
+          className="inline-flex items-center gap-1.5 text-small font-semibold text-ink-soft no-underline border-b border-warm-200 pb-0.5 hover:text-ink hover:border-ink"
         >
           ← Back to homepage
         </Link>

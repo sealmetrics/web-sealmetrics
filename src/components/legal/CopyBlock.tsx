@@ -84,7 +84,7 @@ export function CopyBlock({
         <button
           type="button"
           onClick={copy}
-          className="border border-ink bg-white px-3 py-1 font-mono text-[0.72rem] font-semibold uppercase tracking-[0.08em] text-ink transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5"
+          className="border border-ink bg-white px-3 py-1 font-mono text-label font-semibold uppercase tracking-[0.08em] text-ink transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5"
         >
           <span aria-live="polite">
             {state === "copied" ? copiedLabel : state === "failed" ? failedLabel : label}

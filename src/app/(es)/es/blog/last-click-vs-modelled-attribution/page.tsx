@@ -83,8 +83,8 @@ const link =
   "text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors";
 const dashList =
   "space-y-2 list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary";
-const h2 = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4";
-const th = "text-left font-mono text-[11px] uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
+const h2 = "font-serif text-h3 font-medium text-text-primary mt-10 mb-4";
+const th = "text-left font-mono text-label uppercase tracking-[0.08em] text-text-tertiary font-semibold py-2 pr-4 border-b border-warm-200 align-bottom";
 const td = "py-2 pr-4 border-b border-warm-100 align-top";
 
 export default function LastClickVsModelledAttributionPageEs() {
@@ -107,19 +107,19 @@ export default function LastClickVsModelledAttributionPageEs() {
       <JsonLd data={faqPageSchema(FAQ, URL)} />
       <JsonLd data={speakableWebPageSchema({ url: URL, name: HEADLINE, selectors: [".key-takeaways", ".tldr"] })} />
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+      <article className="pt-12 pb-20 bg-paper-white">
+        <div className="max-w-mid mx-auto px-5 sm:px-8">
           <header className="mb-12">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+            <span className="inline-block text-label font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               Atribución
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">
+            <h1 className="font-serif text-h2 font-medium text-text-primary leading-[1.2] mb-6">
               {HEADLINE}
             </h1>
             <PostByline {...dates} readTime="10 min de lectura" authorName="Rafa Jiménez" authorUrl="/es/authors/rafa-jimenez" locale="es" />
           </header>
 
-          <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="tldr mb-12 text-lede leading-[1.7] text-text-secondary font-serif italic">
             El último clic da una conversión al clic final antes de ella. La atribución
             modelada estima cuánto aportó cada punto de contacto. El modelo responde a la
             mejor pregunta, pero un modelo a nivel de usuario solo ve los recorridos que
@@ -130,8 +130,8 @@ export default function LastClickVsModelledAttributionPageEs() {
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
-            <h2 className="font-serif text-[1rem] font-medium text-text-primary mb-3">Conclusiones clave</h2>
-            <ul className={`text-[0.9rem] leading-[1.7] text-text-secondary ${dashList}`}>
+            <h2 className="font-serif text-body font-medium text-text-primary mb-3">Conclusiones clave</h2>
+            <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>GA4 ofrece hoy tres modelos: basado en datos, último clic en canales de pago y orgánicos, y último clic en canales de pago de Google. Primer clic, lineal, deterioro temporal y basado en la posición desaparecieron en noviembre de 2023.</li>
               <li>La atribución basada en datos hace algo que el último clic no puede: acredita las asistencias comparando recorridos que convierten y que no. Es una ventaja real, no marketing.</li>
               <li>Su debilidad está en lo que la alimenta. Un modelo a nivel de usuario aprende de los recorridos que puede seguir, y seguir a una persona exige un identificador persistente y, en Europa, consentimiento.</li>
@@ -140,7 +140,7 @@ export default function LastClickVsModelledAttributionPageEs() {
             </ul>
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-body leading-[1.8] text-text-body">
             <p>
               El debate sobre atribución suele llegar en forma de veredicto: el último clic
               está obsoleto y la atribución basada en datos es la respuesta moderna. Es una
@@ -158,7 +158,7 @@ export default function LastClickVsModelledAttributionPageEs() {
 
             <h2 className={h2}>Las familias de atribución que se usan hoy</h2>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[640px]">
+              <table className="w-full text-small border-collapse min-w-[640px]">
                 <thead>
                   <tr>
                     <th className={th}>Enfoque</th>
@@ -228,7 +228,7 @@ export default function LastClickVsModelledAttributionPageEs() {
 
             <h2 className={h2}>Elige por decisión, no por modelo</h2>
             <div className="overflow-x-auto">
-              <table className="w-full text-[0.95rem] border-collapse min-w-[560px]">
+              <table className="w-full text-small border-collapse min-w-[560px]">
                 <thead>
                   <tr>
                     <th className={th}>Decisión</th>
@@ -288,27 +288,27 @@ export default function LastClickVsModelledAttributionPageEs() {
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">
-            <h2 className="text-[0.75rem] font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
+            <h2 className="text-label font-medium uppercase tracking-[0.06em] text-text-tertiary mb-5">
               Lecturas relacionadas
             </h2>
             <div className="space-y-4">
               <div>
-                <Link href="/es/blog/measure-roas-after-cookie-consent" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/measure-roas-after-cookie-consent" className={`text-small ${link}`}>
                   Cómo medir el ROAS después del consentimiento de cookies: un método en siete pasos
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">10 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">10 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/meta-ads-conversions-vs-crm" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/meta-ads-conversions-vs-crm" className={`text-small ${link}`}>
                   Conversiones de Meta Ads frente al CRM: por qué nunca cuadran y cómo conciliarlas
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">9 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">9 min de lectura</p>
               </div>
               <div>
-                <Link href="/es/blog/consent-mode-measured-vs-modelled" className={`text-[0.95rem] ${link}`}>
+                <Link href="/es/blog/consent-mode-measured-vs-modelled" className={`text-small ${link}`}>
                   Consent Mode: qué mide GA4 y qué modela
                 </Link>
-                <p className="text-[0.8rem] text-text-tertiary mt-1">9 min de lectura</p>
+                <p className="text-small text-text-tertiary mt-1">9 min de lectura</p>
               </div>
             </div>
           </section>
