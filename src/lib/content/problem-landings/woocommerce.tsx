@@ -109,8 +109,8 @@ export const woocommerceEn: ProblemLandingContent = {
     items: [
       ["01", "Rejected visitors take their channel with them", (
         <>
-          On the one store we have measured side by side — a Shopify shop — GA4
-          did not record 29% of visits. The mechanism does not depend on the
+          On the one store we have measured side by side — a Shopify shop — Sealmetrics
+          recorded 41% more visits than GA4. The mechanism does not depend on the
           platform: a tag that waits for consent never sees the visitor who says
           no. The argument in full is on{" "}
           <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
@@ -161,7 +161,7 @@ export const woocommerceEn: ProblemLandingContent = {
     body: "No WooCommerce customer case is published yet, and this page does not pretend otherwise. The reconciliation method above is the one Incapto used on Shopify, where both tools were checked against real orders before anything was compared.",
     figures: [
       { value: "96%", label: "of real orders recorded in Incapto's 48-day parallel run, on Shopify", client: "Incapto · Shopify", href: "/case-studies/incapto/" },
-      { value: "29%", label: "of real visits that GA4 did not record on the same store", client: "Incapto · Shopify", href: "/case-studies/incapto/" },
+      { value: "+41%", label: "more visits recorded than GA4 on the same store", client: "Incapto · Shopify", href: "/case-studies/incapto/" },
       { value: "5", label: "funnel events the WooCommerce plugin sends with no custom setup", client: "Plugin documentation", href: "/platforms/woocommerce/#method" },
     ],
     readCase: "Open",
@@ -292,8 +292,8 @@ export const woocommerceEs: ProblemLandingContent = {
     items: [
       ["01", "Quien rechaza se lleva su canal", (
         <>
-          En la única tienda que hemos medido en paralelo —una tienda Shopify—, GA4
-          no registró el 29% de las visitas. El mecanismo no depende de la
+          En la única tienda que hemos medido en paralelo —una tienda Shopify—, Sealmetrics
+          registró un 41% más de visitas que GA4. El mecanismo no depende de la
           plataforma: una etiqueta que espera al consentimiento nunca ve al visitante
           que dice que no. El argumento completo está en{" "}
           <Link className={link} href="/es/complete-data/">el pilar de dato medido</Link>.
@@ -345,7 +345,7 @@ export const woocommerceEs: ProblemLandingContent = {
     body: "Todavía no hay publicado ningún caso de cliente en WooCommerce, y esta página no finge lo contrario. El método de conciliación de arriba es el que usó Incapto en Shopify, donde las dos herramientas se contrastaron con pedidos reales antes de comparar nada.",
     figures: [
       { value: "96%", label: "de los pedidos reales registrados en la medición en paralelo de Incapto, 48 días, en Shopify", client: "Incapto · Shopify", href: "/es/case-studies/incapto/" },
-      { value: "29%", label: "de las visitas reales que GA4 no registró en esa misma tienda", client: "Incapto · Shopify", href: "/es/case-studies/incapto/" },
+      { value: "+41%", label: "más visitas registradas que GA4 en esa misma tienda", client: "Incapto · Shopify", href: "/es/case-studies/incapto/" },
       { value: "5", label: "eventos de funnel que envía el plugin de WooCommerce sin configuración a medida", client: "Documentación del plugin", href: "/es/platforms/woocommerce/#method" },
     ],
     readCase: "Abrir",

@@ -44,8 +44,8 @@ export const NOT_CERTIFIED: Record<L, string> = {
 };
 /** Every visitor, cookies or not (founder decision 10 Dec 2026, wording option a). */
 export const EVERY_VISITOR: Record<L, string> = {
-  en: "Sealmetrics uses no cookies and stores nothing on the device, so a visitor who rejects the cookie banner is still measured. Cookie analytics loses that visit: at Incapto, GA4 missed 29% of the visits Sealmetrics measured. Whether your setup needs consent depends on your authority and on what you measure: [when consent applies](/gdpr-analytics).",
-  es: "Sealmetrics no usa cookies ni guarda nada en el dispositivo, así que un visitante que rechaza el banner de cookies se sigue midiendo. La analítica con cookies pierde esa visita: en Incapto, GA4 no registró el 29 % de las visitas que midió Sealmetrics. Si tu instalación necesita consentimiento depende de tu autoridad y de lo que midas: [cuándo se aplica el consentimiento](/es/gdpr-analytics).",
+  en: "Sealmetrics uses no cookies and stores nothing on the device, so a visitor who rejects the cookie banner is still measured. Cookie analytics loses that visit: at Incapto, Sealmetrics recorded 41% more visits than GA4. Whether your setup needs consent depends on your authority and on what you measure: [when consent applies](/gdpr-analytics).",
+  es: "Sealmetrics no usa cookies ni guarda nada en el dispositivo, así que un visitante que rechaza el banner de cookies se sigue midiendo. La analítica con cookies pierde esa visita: en Incapto, Sealmetrics registró un 41 % más de visitas que GA4. Si tu instalación necesita consentimiento depende de tu autoridad y de lo que midas: [cuándo se aplica el consentimiento](/es/gdpr-analytics).",
 };
 /** Hero lead for the category pages: what the agent gets. */
 export const POWER_LEAD: Record<L, string> = {
@@ -57,8 +57,8 @@ export const DISAMBIGUATION: Record<L, string> = {
   es: "Hecha para los agentes que trabajan para ti: Sealmetrics les da datos medidos, no modelados.",
 };
 const INCAPTO: Record<L, string> = {
-  en: "At Incapto, a Shopify store, Sealmetrics recorded 95.71% of the orders and 96.53% of the revenue of Shopify's Online Store channel over 48 days, from 14 June to 31 July 2026. Over the same 48 days, GA4 did not record 29% of the visits and 45% of the page views that Sealmetrics measured ([Incapto case](/case-studies/incapto)).",
-  es: "En Incapto, una tienda Shopify, Sealmetrics registró el 95,71 % de los pedidos y el 96,53 % de los ingresos del canal Online Store de Shopify en 48 días, del 14 de junio al 31 de julio de 2026. En esos mismos 48 días, GA4 no registró el 29 % de las visitas ni el 45 % de las páginas vistas que midió Sealmetrics ([caso Incapto](/es/case-studies/incapto)).",
+  en: "At Incapto, a Shopify store, Sealmetrics recorded 95.71% of the orders and 96.53% of the revenue of Shopify's Online Store channel over 48 days, from 14 June to 31 July 2026. Over the same 48 days, Sealmetrics recorded 41% more visits and 83% more page views than GA4 ([Incapto case](/case-studies/incapto)).",
+  es: "En Incapto, una tienda Shopify, Sealmetrics registró el 95,71 % de los pedidos y el 96,53 % de los ingresos del canal Online Store de Shopify en 48 días, del 14 de junio al 31 de julio de 2026. En esos mismos 48 días, Sealmetrics registró un 41 % más de visitas y un 83 % más de páginas vistas que GA4 ([caso Incapto](/es/case-studies/incapto)).",
 };
 export const OWNER: Record<L, string> = {
   en: "Published 10 December 2026. Owner: Sealmetrics Content team. Reviewed every quarter; next review: March 2027. Figures and sources are dated where they appear.",
@@ -190,13 +190,13 @@ const IS_NOT_VERIFIED: Record<L, NonNullable<Section["isNot"]>> = {
 const PILLS_VERIFIED: Record<L, NonNullable<Page["pills"]>> = {
   en: [
     { value: "96.53%", label: "of Incapto's Shopify revenue recorded by Sealmetrics over 48 days" },
-    { value: "29%", label: "of the visits Sealmetrics measured at Incapto that GA4 missed" },
+    { value: "+41%", label: "more visits recorded by Sealmetrics than by GA4 at Incapto over 48 days" },
     { value: "<2 min", label: "for a new visit to reach your reports and your agent, normally" },
     { value: "42", label: "read-only tools on the hosted MCP server" },
   ],
   es: [
     { value: "96,53 %", label: "de los ingresos de Shopify de Incapto registrados por Sealmetrics en 48 días" },
-    { value: "29 %", label: "de las visitas que midió Sealmetrics en Incapto y que GA4 no vio" },
+    { value: "+41 %", label: "más visitas registradas por Sealmetrics que por GA4 en Incapto en 48 días" },
     { value: "<2 min", label: "para que una visita nueva llegue a tus informes y a tu agente, normalmente" },
     { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
   ],

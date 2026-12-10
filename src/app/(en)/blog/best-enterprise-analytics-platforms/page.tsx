@@ -378,7 +378,7 @@ export default function BestEnterpriseAnalyticsPlatformsPage() {
                 href="/case-studies/incapto"
                 className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
               >
-                GA4 did not record 29% of visits
+                Sealmetrics recorded 41% more visits than GA4
               </Link>
               . For enterprise teams making budget allocation decisions, that
               margin of error is significant.

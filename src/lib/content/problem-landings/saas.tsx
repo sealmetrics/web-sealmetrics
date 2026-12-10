@@ -156,7 +156,7 @@ export const saasEn: ProblemLandingContent = {
         sites. When{" "}
         <Link className={link} href="/case-studies/incapto/">Incapto</Link>, an
         eCommerce brand on Shopify, ran GA4 and Sealmetrics side by side for 48
-        days, GA4 did not record 29% of visits, and the gap was uneven by channel.
+        days: Sealmetrics recorded 41% more visits than GA4, and the gap was uneven by channel.
         How GA4 fills part of it with estimates is covered under{" "}
         <Link className={link} href="/glossary/consent-mode-v2/">Consent Mode v2</Link>;
         the event model behind sign-up steps is explained in{" "}
@@ -234,7 +234,7 @@ export const saasEn: ProblemLandingContent = {
     tag: "Evidence so far",
     body: "No SaaS customer case is published, so this page quotes none. The figures below come from Incapto, a specialty coffee eCommerce brand on Shopify, measured in parallel with GA4. They show how uneven consent loss is by channel on a real site; they are context for the method, not a SaaS result.",
     figures: [
-      { value: "29%", label: "of visits GA4 did not record over 48 days on a Shopify store", client: "Incapto · eCommerce", href: "/case-studies/incapto/" },
+      { value: "+41%", label: "more visits recorded than GA4 over 48 days on a Shopify store", client: "Incapto · eCommerce", href: "/case-studies/incapto/" },
       { value: "+62%", label: "more organic search traffic recorded than GA4, against +11% for direct", client: "Incapto · eCommerce", href: "/case-studies/incapto/" },
       { value: "96%", label: "of real online-store orders recorded, reconciled before any channel was compared", client: "Incapto · eCommerce", href: "/case-studies/incapto/" },
     ],
@@ -354,7 +354,7 @@ export const saasEs: ProblemLandingContent = {
         pérdida se puede medir en otras webs. Cuando{" "}
         <Link className={link} href="/es/case-studies/incapto/">Incapto</Link>, una
         marca de eCommerce en Shopify, midió con GA4 y Sealmetrics a la vez durante
-        48 días, GA4 no registró el 29% de las visitas, y la diferencia fue desigual
+        48 días: Sealmetrics registró un 41% más de visitas que GA4, y la diferencia fue desigual
         por canal. Por qué las herramientas que dependen del consentimiento pierden
         ese tráfico se explica en{" "}
         <Link className={link} href="/es/glossary/data-loss-in-analytics/">pérdida de datos en analítica</Link>;
@@ -433,7 +433,7 @@ export const saasEs: ProblemLandingContent = {
     tag: "Lo que hay medido",
     body: "No hay publicado ningún caso de cliente SaaS, así que esta página no cita ninguno. Las cifras de abajo son de Incapto, una marca de café de especialidad que vende en Shopify, medida en paralelo con GA4. Enseñan lo desigual que es la pérdida por consentimiento según el canal en una web real; son contexto para el método, no un resultado de SaaS.",
     figures: [
-      { value: "29%", label: "de las visitas que GA4 no registró en 48 días en una tienda Shopify", client: "Incapto · eCommerce", href: "/es/case-studies/incapto/" },
+      { value: "+41%", label: "más visitas registradas que GA4 en 48 días en una tienda Shopify", client: "Incapto · eCommerce", href: "/es/case-studies/incapto/" },
       { value: "+62%", label: "más tráfico de búsqueda orgánica registrado que GA4, frente a un +11% en directo", client: "Incapto · eCommerce", href: "/es/case-studies/incapto/" },
       { value: "96%", label: "de los pedidos reales de la tienda online registrados, conciliados antes de comparar canales", client: "Incapto · eCommerce", href: "/es/case-studies/incapto/" },
     ],

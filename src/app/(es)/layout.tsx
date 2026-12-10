@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Sealmetrics — Analítica sin cookies para eCommerce",
     description:
-      "GA4 no registró el 29% de las visitas en una tienda Shopify medida. Sealmetrics mide sin cookies, sin muros de consentimiento y sin muestreo.",
+      "En una tienda Shopify medida, Sealmetrics registró un 41% más de visitas que GA4. Mide sin cookies, sin muros de consentimiento y sin muestreo.",
     url: "https://sealmetrics.com/es",
     siteName: "Sealmetrics",
     type: "website",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     site: "@sealmetrics",
     title: "Sealmetrics — Analítica sin cookies para eCommerce",
     description:
-      "GA4 no registró el 29% de las visitas en una tienda Shopify medida. Sealmetrics mide sin cookies y sin muros de consentimiento.",
+      "En una tienda Shopify medida, Sealmetrics registró un 41% más de visitas que GA4. Mide sin cookies y sin muros de consentimiento.",
     images: [ogImage("/es/")],
   },
   alternates: {

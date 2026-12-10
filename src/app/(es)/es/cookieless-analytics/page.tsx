@@ -79,7 +79,7 @@ const FAQ = [
   {
     question: "¿Es precisa la analítica sin cookies?",
     answer:
-      "Es medida, no modelada: Sealmetrics cuenta las sesiones y conversiones que recibe, sin muestreo. Pero no tiene cobertura total: los bloqueadores de anuncios, el JavaScript desactivado y el filtrado de bots quitan tráfico, y el resultado depende de la implantación. Compárala con tus pedidos o reservas. En la tienda Shopify de Incapto, con las dos herramientas en paralelo durante 48 días, GA4 no registró el 29% de las visitas.",
+      "Es medida, no modelada: Sealmetrics cuenta las sesiones y conversiones que recibe, sin muestreo. Pero no tiene cobertura total: los bloqueadores de anuncios, el JavaScript desactivado y el filtrado de bots quitan tráfico, y el resultado depende de la implantación. Compárala con tus pedidos o reservas. En la tienda Shopify de Incapto, con las dos herramientas en paralelo durante 48 días, Sealmetrics registró un 41% más de visitas que GA4.",
   },
   {
     question: "¿La analítica sin cookies necesita banner de consentimiento?",
@@ -399,8 +399,8 @@ export default function CookielessAnalyticsCategoryEs() {
             conversiones que recibe y no modela nada, así que lo que ves es lo
             que se midió. Cuánto se separan las dos cifras hay que medirlo web
             a web: en la tienda Shopify de Incapto, con las dos herramientas en
-            paralelo durante 48 días, GA4 no registró el 29% de las visitas que
-            sí registró Sealmetrics. Más
+            paralelo durante 48 días, Sealmetrics registró un 41% más de visitas
+            que GA4. Más
             detalle en{" "}
             <Link href="/es/blog/consent-mode-measured-vs-modelled" className={link}>
               Consent Mode: datos medidos frente a modelados
@@ -559,8 +559,8 @@ export default function CookielessAnalyticsCategoryEs() {
               <p className="mt-3 text-body leading-[1.7] text-muted-light">
                 Sealmetrics registra cada compra con su importe y la asigna a la
                 fuente de la sesión. Incapto tuvo GA4 y Sealmetrics en paralelo
-                en su tienda Shopify durante 48 días, y GA4 no registró el 29%
-                de las visitas.{" "}
+                en su tienda Shopify durante 48 días, y Sealmetrics registró un
+                41% más de visitas que GA4.{" "}
                 <Link href="/es/case-studies/incapto" className={link}>
                   Lee el caso de Incapto
                 </Link>{" "}

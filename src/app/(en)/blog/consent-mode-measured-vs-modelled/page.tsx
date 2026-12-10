@@ -177,7 +177,7 @@ export default function ConsentModeMeasuredVsModelledPage() {
               seeing, but we had no way to size it.&rdquo; When they ran GA4 with Consent
               Mode next to Sealmetrics on their{" "}
               <Link href="/case-studies/incapto" className={link}>Shopify store</Link>{" "}
-              for 48 days, GA4 did not record 29% of visits or 45% of pageviews. This
+              for 48 days, Sealmetrics recorded 41% more visits and 83% more pageviews than GA4. This
               piece explains which part of that gap Consent Mode can estimate, and which
               part it cannot.
             </p>

@@ -70,7 +70,7 @@ export default function CookielessAnalyticsExplainedPage() {
           <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Cookie-based analytics fails at three structural levels: browsers block third-party cookies by default, GDPR consent means that, in our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies, and ad blockers strip scripts from part of what is left.</li>
             <li>Cookieless analytics replaces cookies with first-party data collection through your own infrastructure — no third-party server, no blocked scripts, nothing stored on the device.</li>
-            <li>Cookie-based tracking doesn&apos;t see part of your traffic, and how much depends on the store: at Incapto, measured on Shopify over 48 days, GA4 did not record 29% of visits; cookieless tracking does not rely on cookies, so cookie expiry and browser cookie limits do not apply.</li>
+            <li>Cookie-based tracking doesn&apos;t see part of your traffic, and how much depends on the store: at Incapto, measured on Shopify over 48 days, Sealmetrics recorded 41% more visits than GA4; cookieless tracking does not rely on cookies, so cookie expiry and browser cookie limits do not apply.</li>
             <li>Cookieless is not a consent workaround. The CNIL and the AEPD exempt audience measurement only under conditions; in Germany the DSK does not extend the exemption to audience measurement. Whether consent is required depends on your authority and on what you measure.</li>
           </ul>
         </div>
@@ -123,7 +123,7 @@ export default function CookielessAnalyticsExplainedPage() {
             The cumulative effect is large, and its size depends on the store
             and the channel, so there is no universal figure to quote. On
             Incapto&apos;s Shopify store, tracked side by side for 48 days,{" "}
-            <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 did not record 29% of visits</Link>
+            <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics recorded 41% more visits than GA4</Link>
             . The{" "}
             <Link
               href="/data-loss-calculator"

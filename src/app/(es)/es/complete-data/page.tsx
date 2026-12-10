@@ -16,7 +16,7 @@ const TITLE = "Medido, no modelado — cuando GA4 no refleja la realidad";
 const DESCRIPTION =
   "GA4 pierde una parte grande y desigual del tráfico europeo. Lo que mostró una tienda Shopify medida 48 días, por qué ocurre y cómo medir tu brecha.";
 const SOCIAL =
-  "En una tienda Shopify medida en paralelo durante 48 días, GA4 no registró el 29% de las visitas. Por qué ocurre, qué cuesta y cómo medir la tuya.";
+  "En una tienda Shopify medida en paralelo durante 48 días, Sealmetrics registró un 41% más de visitas que GA4. Por qué ocurre, qué cuesta y cómo medir la tuya.";
 
 export const metadata: Metadata = {
   title: TITLE,

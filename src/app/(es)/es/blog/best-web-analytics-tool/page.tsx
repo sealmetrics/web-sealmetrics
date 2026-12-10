@@ -66,7 +66,7 @@ const requisitos = [
     id: "req-2",
     title: "Dato sin cookies y sin muestreo",
     bar: "Sin cookies ni almacenamiento en el dispositivo, sin identificador persistente, no bloqueado, sin muestreo",
-    seal: "Sin cookies y sin guardar nada en el dispositivo. En una medición en paralelo de 48 días sobre Shopify, GA4 no vio el 29% de las visitas y Sealmetrics registró el 96% de los pedidos reales",
+    seal: "Sin cookies y sin guardar nada en el dispositivo. En una medición en paralelo de 48 días sobre Shopify en Incapto, Sealmetrics registró un 41% más de visitas que GA4 y el 96% de los pedidos reales",
     score: 2,
   },
   {
@@ -446,7 +446,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
                 , y cuánto depende de la tienda. En la tienda Shopify de
                 Incapto, medida durante 48 días, la brecha fue decisiva:{" "}
                 <Link href="/es/case-studies/incapto" className={linkClass}>
-                  GA4 no registró el 29% de las visitas
+                  Sealmetrics registró un 41% más de visitas que GA4
                 </Link>
                 .
               </p>
@@ -465,8 +465,8 @@ export default function MejorHerramientaAnaliticaWebPage() {
                   tone: "risk",
                 },
                 {
-                  value: "29%",
-                  label: "De las visitas que GA4 no registró en Incapto, medido durante 48 días",
+                  value: "+41%",
+                  label: "Más visitas registradas por Sealmetrics que por GA4 en Incapto, medido durante 48 días",
                   tone: "risk",
                 },
               ]}

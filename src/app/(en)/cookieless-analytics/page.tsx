@@ -80,7 +80,7 @@ const FAQ = [
   {
     question: "Is cookieless analytics accurate?",
     answer:
-      "It is measured, not modelled: Sealmetrics counts the sessions and conversions it receives, without sampling. It is not total coverage: ad blockers, disabled JavaScript and bot filtering all remove traffic, and the result depends on the implementation. The way to judge accuracy is to compare it with your own orders or bookings. On Incapto's Shopify store, measured side by side for 48 days, GA4 missed 29% of the visits.",
+      "It is measured, not modelled: Sealmetrics counts the sessions and conversions it receives, without sampling. It is not total coverage: ad blockers, disabled JavaScript and bot filtering all remove traffic, and the result depends on the implementation. The way to judge accuracy is to compare it with your own orders or bookings. On Incapto's Shopify store, measured side by side for 48 days, Sealmetrics recorded 41% more visits than GA4.",
   },
   {
     question: "Does cookieless analytics need a consent banner?",
@@ -406,8 +406,8 @@ export default function CookielessAnalyticsCategory() {
             and conversions it receives and models nothing, so what you see is
             what was measured. How far the two numbers drift apart has to be
             measured site by site: on Incapto&apos;s Shopify store, run side by
-            side for 48 days, GA4 missed 29% of the visits that Sealmetrics
-            recorded. The full difference
+            side for 48 days, Sealmetrics recorded 41% more visits than GA4.
+            The full difference
             between the two approaches is in{" "}
             <Link href="/blog/consent-mode-measured-vs-modelled" className={link}>
               Consent Mode: measured vs modelled data
@@ -565,8 +565,8 @@ export default function CookielessAnalyticsCategory() {
               <p className="mt-3 text-body leading-[1.7] text-muted-light">
                 Sealmetrics records each purchase with its value and credits it
                 to the source of the session. Incapto ran GA4 and Sealmetrics
-                side by side on its Shopify store for 48 days, and GA4 missed
-                29% of the visits.{" "}
+                side by side on its Shopify store for 48 days, and Sealmetrics
+                recorded 41% more visits than GA4.{" "}
                 <Link href="/case-studies/incapto" className={link}>
                   Read the Incapto case
                 </Link>{" "}

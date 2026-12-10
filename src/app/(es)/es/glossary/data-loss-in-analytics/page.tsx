@@ -11,10 +11,10 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "¿Qué es la pérdida de datos en analítica? — Glosario",
   description:
-    "La pérdida de datos en analítica es la brecha entre tráfico real y medido con cookies. Varía por tienda y canal: en Incapto, GA4 no vio el 29% de las visitas.",
+    "La pérdida de datos en analítica es la brecha entre tráfico real y medido. Varía por tienda: en Incapto, Sealmetrics registró un 41% más de visitas que GA4.",
   openGraph: {
     title: "¿Qué es la pérdida de datos en analítica?",
-    description: "Brecha entre tráfico real y tráfico observable con cookies. Depende de la tienda y del canal: en Incapto, el 29% de las visitas en 48 días.",
+    description: "Brecha entre tráfico real y observable con cookies. Depende de la tienda: en Incapto, Sealmetrics registró un 41% más de visitas que GA4 en 48 días.",
     type: "article",
     url: "https://sealmetrics.com/es/glossary/data-loss-in-analytics/",
     siteName: "Sealmetrics",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "¿Qué es la pérdida de datos en analítica?",
-    description: "Brecha entre tráfico real y tráfico observable con cookies. Depende de la tienda y del canal: en Incapto, el 29% de las visitas en 48 días.",
+    description: "Brecha entre tráfico real y observable con cookies. Depende de la tienda: en Incapto, Sealmetrics registró un 41% más de visitas que GA4 en 48 días.",
     images: [ogImage("/es/glossary/data-loss-in-analytics/")],
   },
   alternates: {
@@ -49,7 +49,7 @@ export default function Page() {
         <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-body text-text-primary font-medium">
-              La diferencia entre el tráfico que realmente recibe un sitio y el tráfico que las herramientas con cookies son capaces de observar. Se debe al rechazo de consentimiento, a los bloqueadores de anuncios y a las restricciones del navegador, y su tamaño depende de la tienda y del canal. En la tienda Shopify de Incapto, medida durante 48 días, fue del 29% de las visitas.
+              La diferencia entre el tráfico que realmente recibe un sitio y el tráfico que las herramientas con cookies son capaces de observar. Se debe al rechazo de consentimiento, a los bloqueadores de anuncios y a las restricciones del navegador, y su tamaño depende de la tienda y del canal. En la tienda Shopify de Incapto, medida durante 48 días, Sealmetrics registró un 41% más de visitas que GA4.
             </p>
           </div>
 
@@ -69,7 +69,7 @@ export default function Page() {
           </ul>
 
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">El impacto en decisiones</h2>
-          <p>Cuando la analítica deja fuera parte del tráfico real &mdash;el 29% de las visitas en la <Link href="/es/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">medición en paralelo de Incapto</Link>&mdash;, los modelos de atribución, ROAS, CPA y customer lifetime value se calculan sobre una muestra estadística — no sobre el dato. Las decisiones de reasignación de presupuesto basadas en esa muestra suelen estar sesgadas hacia los canales con mayor probabilidad de aceptar cookies, no hacia los que más ingresos generan en realidad.</p>
+          <p>Cuando la analítica deja fuera parte del tráfico real &mdash;Sealmetrics registró un 41% más de visitas que GA4 en la <Link href="/es/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">medición en paralelo de Incapto</Link>&mdash;, los modelos de atribución, ROAS, CPA y customer lifetime value se calculan sobre una muestra estadística — no sobre el dato. Las decisiones de reasignación de presupuesto basadas en esa muestra suelen estar sesgadas hacia los canales con mayor probabilidad de aceptar cookies, no hacia los que más ingresos generan en realidad.</p>
 
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Cómo cerrar la brecha</h2>
           <p>La <Link href="/es/glossary/cookieless-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">analítica sin cookies</Link> elimina los tres vectores de pérdida en su origen: sin cookies que requieran consentimiento, sin scripts que los bloqueadores reconozcan, sin dependencia de identificadores que ITP/ETP recorten. El resultado es conteo agregado sin huecos de consentimiento — no una muestra, no una estimación.</p>

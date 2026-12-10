@@ -79,8 +79,8 @@ export default function Page() {
               ITP and exits before a heavy tag fires cut further, but we have no figure for them, so
               they only count if you enter your own. This is{" "}
               <Link href="/glossary/data-loss-in-analytics">data loss in analytics</Link> as an
-              estimate; on Incapto&rsquo;s Shopify store, measured over 48 days, GA4 did not record
-              29% of visits.
+              estimate; on Incapto&rsquo;s Shopify store, measured over 48 days, Sealmetrics
+              recorded 41% more visits than GA4.
             </p>
             <p>
               <Link href="/product">Sealmetrics</Link> measures with a lightweight first-party

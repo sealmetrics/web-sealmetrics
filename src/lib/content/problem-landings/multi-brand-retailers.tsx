@@ -27,7 +27,7 @@ import { START_LABEL, START_PATH } from "@/lib/start";
  *   site's timezone (api/batch, agent guide)
  * - consent: the attributed client-experience range (40–60% of traffic doesn't
  *   accept cookies, founder decision 2026-09-21) — never as a measured GA4
- *   loss; the measured one is Incapto's 29%
+ *   loss; the measured one is Incapto's (41% more visits than GA4)
  * - unlimited websites and users on every plan (PricingSignal.tsx)
  *
  * Not claimed: a dashboard view that sums brands (the documented aggregate
@@ -103,9 +103,8 @@ export const multiBrandRetailersEn: ProblemLandingContent = {
     note: (
       <>
         The loss is uneven even inside one store. At{" "}
-        <Link className={link} href="/case-studies/incapto/">Incapto</Link>, GA4 did
-        not record 29% of visits, and Sealmetrics recorded 11% more direct traffic
-        than GA4 but 37–52% more from paid campaigns and 133% more from organic
+        <Link className={link} href="/case-studies/incapto/">Incapto</Link>, Sealmetrics
+        recorded 41% more visits than GA4 overall: 11% more direct traffic, but 37–52% more from paid campaigns and 133% more from organic
         social. Across brands with different audiences, banners and channel mixes,
         the distortion compounds. How consent-based tools lose that traffic is
         covered under{" "}
@@ -172,7 +171,7 @@ export const multiBrandRetailersEn: ProblemLandingContent = {
     body: "There is no published multi-brand retail case yet. The evidence comes from a hotel group whose brand teams, departments and agencies now work from one reference, and from an eCommerce store measured side by side with GA4 for 48 days.",
     figures: [
       { value: "40%", label: "of inbound traffic had no source or medium before the neutral layer", client: "Palladium Hotel Group", href: "/case-studies/palladium-hotel-group/" },
-      { value: "29%", label: "of visits GA4 did not record in a 48-day parallel run", client: "Incapto", href: "/case-studies/incapto/" },
+      { value: "+41%", label: "more visits recorded than GA4 in a 48-day parallel run", client: "Incapto", href: "/case-studies/incapto/" },
       { value: "14% vs 0.3%", label: "of visits with no usable origin, GA4 against Sealmetrics", client: "Incapto", href: "/case-studies/incapto/" },
     ],
     readCase: "Read the case",
@@ -279,9 +278,9 @@ export const multiBrandRetailersEs: ProblemLandingContent = {
     note: (
       <>
         La pérdida es desigual incluso dentro de una misma tienda. En{" "}
-        <Link className={link} href="/es/case-studies/incapto/">Incapto</Link>, GA4
-        no registró el 29% de las visitas, y Sealmetrics registró un 11% más de
-        tráfico directo que GA4, pero entre un 37% y un 52% más desde campañas de
+        <Link className={link} href="/es/case-studies/incapto/">Incapto</Link>, Sealmetrics
+        registró un 41% más de visitas que GA4 en total: un 11% más de
+        tráfico directo, pero entre un 37% y un 52% más desde campañas de
         pago y un 133% más desde social orgánico. Con marcas de públicos, banners y
         mix de canales distintos, la distorsión se acumula. Cómo pierden ese tráfico
         las herramientas que dependen del consentimiento se explica en{" "}
@@ -348,7 +347,7 @@ export const multiBrandRetailersEs: ProblemLandingContent = {
     body: "Todavía no hay un caso publicado de retail multimarca. La prueba viene de un grupo hotelero cuyos equipos de marca, departamentos y agencias trabajan hoy con una misma referencia, y de una tienda online medida en paralelo con GA4 durante 48 días.",
     figures: [
       { value: "40%", label: "del tráfico entrante no tenía source ni medium antes de la capa neutral", client: "Palladium Hotel Group", href: "/es/case-studies/palladium-hotel-group/" },
-      { value: "29%", label: "de las visitas que GA4 no registró en 48 días de medición en paralelo", client: "Incapto", href: "/es/case-studies/incapto/" },
+      { value: "+41%", label: "más visitas registradas que GA4 en 48 días de medición en paralelo", client: "Incapto", href: "/es/case-studies/incapto/" },
       { value: "14% vs 0,3%", label: "de visitas sin origen utilizable, GA4 frente a Sealmetrics", client: "Incapto", href: "/es/case-studies/incapto/" },
     ],
     readCase: "Leer el caso",

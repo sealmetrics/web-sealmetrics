@@ -14,7 +14,7 @@ const TITLE = "Shopify Analytics Without Cookies — Sealmetrics";
 const DESCRIPTION =
   "Cookieless Shopify analytics: an App Store app with a Web Pixel, purchases confirmed by webhook, and a 48-day test that recorded 96% of real orders.";
 const SOCIAL =
-  "On Incapto's Shopify store, GA4 missed 29% of visits. Install Sealmetrics on any plan and see the channels behind every Shopify order.";
+  "On Incapto's Shopify store, Sealmetrics recorded 41% more visits than GA4. Install Sealmetrics on any plan and see the channels behind every Shopify order.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

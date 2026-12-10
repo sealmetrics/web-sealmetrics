@@ -161,8 +161,8 @@ export const mediaEn: ProblemLandingContent = {
       <>
         No publisher parallel run is published yet. On a different kind of site,{" "}
         <Link className={link} href="/case-studies/incapto/">Incapto</Link>, an
-        eCommerce brand on Shopify, GA4 did not record 29% of visits and 45% of
-        pageviews over 48 days, and the gap was largest in the channels a
+        eCommerce brand on Shopify, Sealmetrics recorded 41% more visits and 83%
+        more pageviews than GA4 over 48 days, and the gap was largest in the channels a
         publisher depends on. How ad blockers add to consent loss is covered under{" "}
         <Link className={link} href="/glossary/ad-blocker-analytics-impact/">ad-blocker impact on analytics</Link>;
         why a subdomain of your own site changes the picture, under{" "}
@@ -176,7 +176,7 @@ export const mediaEn: ProblemLandingContent = {
     title: <>Sections judged<br /><em>on who stayed visible.</em></>,
     body: "Losing readers at the banner and to blockers does not shrink every report by the same amount. It changes which sections, channels and articles look like they work.",
     items: [
-      ["01", "Deep reading under-counted", "At Incapto, GA4 missed 45% of pageviews but 29% of visits, because the visits it did not record browsed 3.3 pages against 1.6. On a publication, the same pattern would make the sections people read in depth look smaller than they are."],
+      ["01", "Deep reading under-counted", "At Incapto, Sealmetrics recorded 83% more pageviews than GA4 but only 41% more visits, because the visits GA4 did not record browsed 3.3 pages against 1.6. On a publication, the same pattern would make the sections people read in depth look smaller than they are."],
       ["02", "Distribution channels under-credited", "In Incapto's parallel run, Sealmetrics recorded 11% more direct traffic than GA4, but 26% more from email, 62% more from organic search and 133% more from organic social. Those are the channels where a publisher finds readers, and effort drifts toward whatever the consent-based report shows."],
       ["03", "Sign-ups with no source", "A newsletter or subscription sign-up from a visit that was never recorded has no landing page and no channel. The articles and campaigns that grow the list cannot be told apart from the ones that do not."],
     ],
@@ -240,7 +240,7 @@ export const mediaEn: ProblemLandingContent = {
     tag: "Evidence so far",
     body: "No media or publisher customer case is published, so this page quotes none. The figures below come from Incapto, a specialty coffee eCommerce brand on Shopify, measured in parallel with GA4. They show how uneven the loss is by channel and by browsing depth on a real site; they are context, not a publisher result.",
     figures: [
-      { value: "45%", label: "of pageviews GA4 did not record over 48 days, against 29% of visits", client: "Incapto · eCommerce", href: "/case-studies/incapto/" },
+      { value: "+83%", label: "more pageviews recorded than GA4 over 48 days, against 41% more visits", client: "Incapto · eCommerce", href: "/case-studies/incapto/" },
       { value: "+26%", label: "more email traffic recorded than GA4 over ten days, and +62% from organic search", client: "Incapto · eCommerce", href: "/case-studies/incapto/" },
       { value: "3.3", label: "pages per visit in the visits GA4 missed, against 1.6 in those it recorded", client: "Incapto · eCommerce", href: "/case-studies/incapto/" },
     ],
@@ -359,8 +359,8 @@ export const mediaEs: ProblemLandingContent = {
         Todavía no hay publicada una medición en paralelo en un medio. En otro tipo
         de web,{" "}
         <Link className={link} href="/es/case-studies/incapto/">Incapto</Link>, una
-        marca de eCommerce en Shopify, GA4 no registró el 29% de las visitas ni el
-        45% de las páginas vistas en 48 días, y la diferencia fue mayor en los
+        marca de eCommerce en Shopify, Sealmetrics registró un 41% más de visitas y
+        un 83% más de páginas vistas que GA4 en 48 días, y la diferencia fue mayor en los
         canales de los que vive un medio. Cómo se suman los bloqueadores a la
         pérdida por consentimiento se explica en{" "}
         <Link className={link} href="/es/glossary/ad-blocker-analytics-impact/">impacto de los ad-blockers en la analítica</Link>;
@@ -375,7 +375,7 @@ export const mediaEs: ProblemLandingContent = {
     title: <>Secciones juzgadas<br /><em>por quien quedó a la vista.</em></>,
     body: "Perder lectores en el banner y en los bloqueadores no encoge todos los informes por igual. Cambia qué secciones, canales y artículos parecen funcionar.",
     items: [
-      ["01", "La lectura en profundidad, infracontada", "En Incapto, GA4 no registró el 45% de las páginas vistas, frente al 29% de las visitas, porque las visitas que perdió veían 3,3 páginas frente a 1,6. En un medio, el mismo patrón haría parecer más pequeñas las secciones que se leen a fondo."],
+      ["01", "La lectura en profundidad, infracontada", "En Incapto, Sealmetrics registró un 83% más de páginas vistas que GA4, frente a solo un 41% más de visitas, porque las visitas que GA4 no registró veían 3,3 páginas frente a 1,6. En un medio, el mismo patrón haría parecer más pequeñas las secciones que se leen a fondo."],
       ["02", "Canales de distribución infravalorados", "En la medición en paralelo de Incapto, Sealmetrics registró un 11% más de tráfico directo que GA4, pero un 26% más desde email, un 62% más desde búsqueda orgánica y un 133% más desde social orgánico. Son los canales donde un medio encuentra lectores, y el esfuerzo se desplaza hacia lo que enseña el informe con consentimiento."],
       ["03", "Altas sin origen", "Un alta en la newsletter o una suscripción desde una visita que nunca se registró no tiene página de llegada ni canal. No se pueden distinguir los artículos y campañas que hacen crecer la lista de los que no."],
     ],
@@ -440,7 +440,7 @@ export const mediaEs: ProblemLandingContent = {
     tag: "Lo que hay medido",
     body: "No hay publicado ningún caso de cliente del sector de medios, así que esta página no cita ninguno. Las cifras de abajo son de Incapto, una marca de café de especialidad que vende en Shopify, medida en paralelo con GA4. Enseñan lo desigual que es la pérdida según el canal y la profundidad de navegación en una web real; son contexto, no un resultado de un medio.",
     figures: [
-      { value: "45%", label: "de las páginas vistas que GA4 no registró en 48 días, frente al 29% de las visitas", client: "Incapto · eCommerce", href: "/es/case-studies/incapto/" },
+      { value: "+83%", label: "más páginas vistas registradas que GA4 en 48 días, frente a un 41% más de visitas", client: "Incapto · eCommerce", href: "/es/case-studies/incapto/" },
       { value: "+26%", label: "más tráfico de email registrado que GA4 en diez días, y un +62% desde búsqueda orgánica", client: "Incapto · eCommerce", href: "/es/case-studies/incapto/" },
       { value: "3,3", label: "páginas por visita en las visitas que GA4 no registró, frente a 1,6 en las que sí", client: "Incapto · eCommerce", href: "/es/case-studies/incapto/" },
     ],

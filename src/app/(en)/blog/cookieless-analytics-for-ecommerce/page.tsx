@@ -112,7 +112,7 @@ export default function Page() {
               How EU eCommerce Measures Revenue Without Cookies
             </h1>
             <p className="text-body leading-[1.8] text-text-body mb-6">
-              Cookie-based tools lose the visitors who reject the cookie banner, and with them the channel picture an eCommerce budget depends on. Cookieless analytics counts visits and orders without storing anything on the device, attributes revenue last-click at channel level, and can be checked against the store's own orders: on Incapto's Shopify store, GA4 missed 29% of visits while Sealmetrics recorded 96% of real orders.
+              Cookie-based tools lose the visitors who reject the cookie banner, and with them the channel picture an eCommerce budget depends on. Cookieless analytics counts visits and orders without storing anything on the device, attributes revenue last-click at channel level, and can be checked against the store's own orders: on Incapto's Shopify store, Sealmetrics recorded 41% more visits than GA4 and 96% of real orders.
             </p>
             <PostByline
               {...dates}
@@ -125,7 +125,7 @@ export default function Page() {
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
             <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
-              <li>Consent rejection, ad blockers and Safari restrictions compound. How much they remove depends on the store and the channel. Measured on Incapto&apos;s Shopify store over 48 days, GA4 did not record 29% of visits or 45% of pageviews.</li>
+              <li>Consent rejection, ad blockers and Safari restrictions compound. How much they remove depends on the store and the channel. Measured on Incapto&apos;s Shopify store over 48 days, Sealmetrics recorded 41% more visits and 83% more pageviews than GA4.</li>
               <li>Cookieless analytics counts events in aggregate — no cookies, no persistent identifiers, no per-user tracking — and attributes each conversion last-click at channel level.</li>
               <li>Nothing is stored on the device and there is no stored persistent identifier (re-keyed daily). Whether consent is required depends on your authority and on what you measure; see <Link href="/gdpr-analytics" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GDPR analytics</Link>.</li>
               <li>The check that matters is against the backend: in Incapto&apos;s parallel run, Sealmetrics recorded 96% of real Shopify orders and 97% of revenue.</li>
@@ -157,7 +157,7 @@ export default function Page() {
               <strong>Layer 3 — Browser restrictions (Safari ITP, Firefox ETP).</strong> Even visitors who accept cookies don&apos;t keep them long. Apple&apos;s <Link href="/glossary/intelligent-tracking-prevention" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Intelligent Tracking Prevention</Link> caps script-set first-party cookies at 7 days, and at 24 hours when the page arrived with tracking query parameters. Cookie-based tools lose the original source and a later email-driven conversion shows up as &ldquo;direct&rdquo;.
             </p>
             <p>
-              There is no universal figure for how much the three layers remove together; <Link href="/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">why GA4 doesn&apos;t see part of your traffic</Link> walks through the mechanism. What a measurement shows is how uneven it is: running both tools on <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto&apos;s Shopify store</Link> for 48 days, GA4 did not record 29% of visits, and paid campaigns lost three to five times more than direct traffic.
+              There is no universal figure for how much the three layers remove together; <Link href="/blog/why-ga4-misses-traffic" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">why GA4 doesn&apos;t see part of your traffic</Link> walks through the mechanism. What a measurement shows is how uneven it is: running both tools on <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto&apos;s Shopify store</Link> for 48 days, Sealmetrics recorded 41% more visits than GA4, and paid campaigns lost three to five times more than direct traffic.
             </p>
 
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
@@ -230,7 +230,7 @@ export default function Page() {
               Who this is not for
             </h2>
             <p>
-              The value of cookieless analytics scales with the size of the channel-allocation decisions being made. If a gap like the one measured at Incapto — 29% of visits unrecorded, and paid campaigns undercounted three to five times more than direct traffic — would not change where your budget goes, switching analytics is marginal.
+              The value of cookieless analytics scales with the size of the channel-allocation decisions being made. If a gap like the one measured at Incapto — 41% more visits recorded by Sealmetrics than by GA4, and paid campaigns undercounted three to five times more than direct traffic — would not change where your budget goes, switching analytics is marginal.
             </p>
             <p>
               If your team relies on per-user journey analysis or multi-touch attribution models, cookieless analytics is not a drop-in replacement. It is a different category of measurement — aggregate, defensible — and the trade-off is by design.

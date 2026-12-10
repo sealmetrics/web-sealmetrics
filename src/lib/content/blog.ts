@@ -387,7 +387,7 @@ export const blogPosts: BlogPost[] = [
     slug: "why-ga4-misses-traffic",
     title: "Why GA4 Doesn't See Part of Your Traffic",
     description:
-      "Consent rejection, ad blockers and browser limits hide part of your traffic from GA4. How much depends on the store. At Incapto it was 29% of visits.",
+      "Consent, ad blockers and browsers hide part of your traffic from GA4; how much varies by store. At Incapto, Sealmetrics recorded 41% more visits than GA4.",
     date: "2026-03-06",
     dateModified: "2026-09-21",
     category: "Data Quality",

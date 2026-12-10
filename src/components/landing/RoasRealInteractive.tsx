@@ -71,14 +71,14 @@ const COPY = {
     illustrative: "Ejemplo ilustrativo",
     readout: "de tus sesiones atribuidas",
     footGa: ["Ejemplo ilustrativo: 1.000 sesiones. ", "450 sin consentimiento", ": sin origen, sin campaña, sin canal."],
-    footSeal: ["Caso medido — ", "Incapto, 48 días", ": Sealmetrics registró el 96 % de los pedidos reales; GA4 no registró el 29 % de las visitas."],
+    footSeal: ["Caso medido — ", "Incapto, 48 días", ": Sealmetrics registró el 96 % de los pedidos reales y un 41 % más de visitas que GA4."],
   },
   en: {
     groupLabel: "Compare measurement tool",
     illustrative: "Illustrative example",
     readout: "of your sessions attributed",
     footGa: ["Illustrative example: 1,000 sessions. ", "450 without consent", ": no source, no campaign, no channel."],
-    footSeal: ["Measured case — ", "Incapto, 48 days", ": Sealmetrics recorded 96% of real orders; GA4 missed 29% of visits."],
+    footSeal: ["Measured case — ", "Incapto, 48 days", ": Sealmetrics recorded 96% of real orders and 41% more visits than GA4."],
   },
 } as const;
 

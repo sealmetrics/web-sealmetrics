@@ -231,7 +231,7 @@ export default function PrivacyFirstAnalytics2025Page() {
               <li><strong>Ad blockers</strong></li>
               <li><strong>Browser privacy features</strong> (Safari ITP, Firefox ETP)</li>
             </ol>
-            <p>How much is not random. It tracks your sector, the strength of your brand and where your traffic comes from — the three things that determine how willing a visitor is to click &quot;Accept&quot; on a domain they may not recognise. At Incapto, a named case, GA4 missed 29% of real visits over 48 days (<Link href="/case-studies/incapto" className={link}>case study</Link>).</p>
+            <p>How much is not random. It tracks your sector, the strength of your brand and where your traffic comes from — the three things that determine how willing a visitor is to click &quot;Accept&quot; on a domain they may not recognise. At Incapto, a named case, Sealmetrics recorded 41% more visits than GA4 over 48 days (<Link href="/case-studies/incapto" className={link}>case study</Link>).</p>
             <p>The deeper problem isn&apos;t the volume, it&apos;s the selection. Privacy-conscious users are systematically excluded, so the picture isn&apos;t a smaller version of your audience — it&apos;s a different one.</p>
             <h3 className={h3}>Legal Work</h3>
             <p>A cookie banner on its own does not settle the legal questions around an analytics setup: what is processed, where, on what basis, and whether data leaves the EU. Each of those needs documentation, and someone to maintain it.</p>

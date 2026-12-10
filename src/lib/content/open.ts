@@ -88,7 +88,7 @@ export const openChapters: OpenChapter[] = [
     part: 2,
     eyebrow: "Definition",
     summary:
-      "The technical difference between what GA4 measures (on one real store, 29% of visits went unrecorded) and what you need to defend a number to your CFO.",
+      "The technical difference between what GA4 measures (at Incapto, Sealmetrics recorded 41% more visits than GA4) and what you need to defend a number to your CFO.",
     readMinutes: 8,
     status: "ready",
     datePublished: "2026-05-28",

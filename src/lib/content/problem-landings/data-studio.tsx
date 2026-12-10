@@ -141,7 +141,7 @@ export const dataStudioEn: ProblemLandingContent = {
           A tag that waits for consent never records the visitor who says no. The
           In our experience with clients, between 40% and 60% of traffic
           doesn&apos;t accept cookies; on Incapto&apos;s
-          Shopify store, GA4 did not record 29% of visits over 48 days. The
+          Shopify store, Sealmetrics recorded 41% more visits than GA4 over 48 days. The
           argument in full is on{" "}
           <Link className={link} href="/complete-data/">what GA4 does not record</Link>.
         </>
@@ -198,8 +198,8 @@ export const dataStudioEn: ProblemLandingContent = {
     tag: "The gap it removes",
     body: "No customer case about the Data Studio report is published, and this page does not claim one. The figures below are what GA4 did not record on Incapto's Shopify store during a 48-day parallel run checked against real orders — the gap a GA4-based report would have carried.",
     figures: [
-      { value: "29%", label: "of real visits that GA4 did not record in Incapto's 48-day parallel run", client: "Incapto · visits", href: "/case-studies/incapto/" },
-      { value: "45%", label: "of real pageviews that GA4 did not record on the same store", client: "Incapto · pageviews", href: "/case-studies/incapto/" },
+      { value: "+41%", label: "more visits recorded than GA4 in Incapto's 48-day parallel run", client: "Incapto · visits", href: "/case-studies/incapto/" },
+      { value: "+83%", label: "more pageviews recorded than GA4 on the same store", client: "Incapto · pageviews", href: "/case-studies/incapto/" },
       { value: "7", label: "report types the connector offers, all of them connected in the template", client: "Connector documentation", href: "/data-studio/#method" },
     ],
     readCase: "Open",
@@ -335,8 +335,8 @@ export const dataStudioEs: ProblemLandingContent = {
         <>
           Una etiqueta que espera al consentimiento nunca registra al visitante que
           dice que no. En nuestra experiencia con clientes, entre el 40% y el 60%
-          del tráfico no acepta cookies; en la tienda Shopify de Incapto, GA4 no registró el 29% de las
-          visitas en 48 días. El argumento completo está en{" "}
+          del tráfico no acepta cookies; en la tienda Shopify de Incapto, Sealmetrics registró un 41% más de
+          visitas que GA4 en 48 días. El argumento completo está en{" "}
           <Link className={link} href="/es/complete-data/">lo que GA4 no registra</Link>.
         </>
       )],
@@ -392,8 +392,8 @@ export const dataStudioEs: ProblemLandingContent = {
     tag: "El hueco que elimina",
     body: "No hay publicado ningún caso de cliente sobre el informe de Data Studio, y esta página no se lo inventa. Las cifras son lo que GA4 no registró en la tienda Shopify de Incapto durante una medición en paralelo de 48 días contrastada con pedidos reales: el hueco que habría arrastrado un informe sobre GA4.",
     figures: [
-      { value: "29%", label: "de las visitas reales que GA4 no registró en la medición en paralelo de Incapto, 48 días", client: "Incapto · visitas", href: "/es/case-studies/incapto/" },
-      { value: "45%", label: "de las páginas vistas reales que GA4 no registró en esa misma tienda", client: "Incapto · páginas vistas", href: "/es/case-studies/incapto/" },
+      { value: "+41%", label: "más visitas registradas que GA4 en la medición en paralelo de Incapto, 48 días", client: "Incapto · visitas", href: "/es/case-studies/incapto/" },
+      { value: "+83%", label: "más páginas vistas registradas que GA4 en esa misma tienda", client: "Incapto · páginas vistas", href: "/es/case-studies/incapto/" },
       { value: "7", label: "tipos de informe que ofrece el conector, todos conectados en la plantilla", client: "Documentación del conector", href: "/es/data-studio/#method" },
     ],
     readCase: "Abrir",

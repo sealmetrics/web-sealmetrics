@@ -19,8 +19,8 @@ const COPY = {
   en: {
     kicker: "Case study",
     brand: "Incapto",
-    lead: " ran GA4 and Sealmetrics side by side → GA4 missed 29% of visits.",
-    leadShort: " — GA4 missed 29% of visits.",
+    lead: " ran GA4 and Sealmetrics side by side → Sealmetrics recorded 41% more visits than GA4.",
+    leadShort: " — Sealmetrics recorded 41% more visits than GA4.",
     cta: "Read the case",
     href: "/case-studies/incapto/",
     dismiss: "Dismiss announcement",
@@ -28,8 +28,8 @@ const COPY = {
   es: {
     kicker: "Caso de estudio",
     brand: "Incapto",
-    lead: " midió GA4 y Sealmetrics en paralelo → GA4 no veía el 29% de las visitas.",
-    leadShort: " — GA4 no veía el 29% de las visitas.",
+    lead: " midió GA4 y Sealmetrics en paralelo → Sealmetrics registró un 41% más de visitas que GA4.",
+    leadShort: " — Sealmetrics registró un 41% más de visitas que GA4.",
     cta: "Ver el caso",
     href: "/es/case-studies/incapto/",
     dismiss: "Cerrar el anuncio",

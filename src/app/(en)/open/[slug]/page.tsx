@@ -423,7 +423,7 @@ function ChapterOneBody() {
         >
           Incapto&rsquo;s Shopify store, measured side by side for 48 days
         </Link>
-        , GA4 did not record 29% of visits or 45% of pageviews.
+        , Sealmetrics recorded 41% more visits and 83% more pageviews than GA4.
       </p>
       <p className="text-body leading-[1.75] text-ink mb-10">
         Whatever the gap on your site, the dashboard does not show it.
@@ -1184,8 +1184,8 @@ function ChapterThreeBody() {
         A mechanism is not a number. To put a size on the gap you have to
         measure it, and here is what one store showed. Incapto, a specialty coffee
         brand on Shopify, ran GA4 with Consent Mode and Sealmetrics side by
-        side for 48 days. GA4 did not record 29% of visits or 45% of
-        pageviews. Sealmetrics, reconciled against Shopify&apos;s own orders,
+        side for 48 days. Sealmetrics recorded 41% more visits and 83% more
+        pageviews than GA4. Reconciled against Shopify&apos;s own orders, it
         recorded 96% of real orders and 97% of revenue. The method and the
         full figures are in{" "}
         <Link
@@ -1738,14 +1738,14 @@ function ChapterSixBody() {
 function ChapterTwoBody() {
   const numbers = [
     {
-      figure: "29%",
-      label: "of visits never reached GA4",
+      figure: "+41%",
+      label: "more visits recorded by Sealmetrics than by GA4",
       detail:
         "Measured, not modelled: 48 days of GA4 and Sealmetrics side by side on Incapto\u2019s Shopify store. The gap left no trace inside GA4 — nothing in the dashboard flagged it.",
     },
     {
-      figure: "45%",
-      label: "of pageviews never reached GA4",
+      figure: "+83%",
+      label: "more pageviews recorded by Sealmetrics than by GA4",
       detail:
         "The missing visits were not ordinary visits: they browsed twice as deep as the ones GA4 recorded. The sales still show up in the order system. They do not show up next to the channel that drove them.",
     },
@@ -1819,7 +1819,8 @@ function ChapterTwoBody() {
       <p className="text-lede leading-[1.6] text-ink mb-8 first-letter:font-semibold first-letter:text-[2.4em] first-letter:float-left first-letter:mr-2 first-letter:leading-[1] first-letter:text-ink">
         Every company running digital marketing already knows the problem.
         A large share of their analytics data is missing — on one store
-        measured side by side for 48 days, 29% of visits never reached GA4.
+        measured side by side for 48 days, Sealmetrics recorded 41% more
+        visits than GA4.
         What does reach the dashboard carries a channel mix that is wrong
         in ways that cannot be untangled after the fact.
       </p>
@@ -2449,7 +2450,7 @@ function ChapterElevenBody() {
       id: "measurement-gap",
       term: "The measurement gap",
       plain:
-        "The share of real traffic GA4 does not see, after consent rejection, ad blockers and browser restrictions. There is no universal figure: it depends on the store and the channel. At Incapto, on Shopify over 48 days, GA4 did not record 29% of visits and 45% of pageviews.",
+        "The share of real traffic GA4 does not see, after consent rejection, ad blockers and browser restrictions. There is no universal figure: it depends on the store and the channel. At Incapto, on Shopify over 48 days, Sealmetrics recorded 41% more visits and 83% more pageviews than GA4.",
       body: (
         <>
           The share of real traffic GA4 does not see, after consent
@@ -2462,7 +2463,7 @@ function ChapterElevenBody() {
           >
             Incapto, on Shopify over 48 days
           </Link>
-          , GA4 did not record 29% of visits and 45% of pageviews.
+          , Sealmetrics recorded 41% more visits and 83% more pageviews than GA4.
         </>
       ),
       chapterHref: "/open/what-complete-data-means",

@@ -112,7 +112,8 @@ export default function VideosPage() {
           <p className="text-body leading-[1.8] text-ink">
             If you are evaluating, watch the platform overview first: it shows
             what the reports look like side by side with a consent-based tool —
-            on one Shopify store we measured, GA4 missed 29% of visits — which
+            on one Shopify store we measured, Sealmetrics recorded 41% more visits
+            than GA4 — which
             is the difference
             most teams want to see before they believe the number. If you have
             already decided and want the tag live, the getting-started walkthrough

@@ -161,8 +161,8 @@ export const bigqueryEn: ProblemLandingContent = {
         <>
           The GA4 export contains what GA4 collected. Modelled users and sessions
           from Consent Mode are not available in data exports, so a warehouse sees
-          the consented share only. On Incapto&apos;s Shopify store, GA4 did not
-          record 29% of visits. Why modelling does not close it is explained in{" "}
+          the consented share only. On Incapto&apos;s Shopify store, Sealmetrics recorded
+          41% more visits than GA4. Why modelling does not close it is explained in{" "}
           <Link className={link} href="/blog/consent-mode-measured-vs-modelled/">Consent Mode: measured vs modelled</Link>.
         </>
       )],
@@ -365,7 +365,7 @@ export const bigqueryEs: ProblemLandingContent = {
           La exportación de GA4 contiene lo que GA4 recogió. Los usuarios y sesiones
           modelados por Consent Mode no están disponibles en las exportaciones, así que
           el data warehouse solo ve la parte con consentimiento. En la tienda Shopify de
-          Incapto, GA4 no registró el 29% de las visitas. Por qué el modelado no lo
+          Incapto, Sealmetrics registró un 41% más de visitas que GA4. Por qué el modelado no lo
           cierra se explica en{" "}
           <Link className={link} href="/es/blog/consent-mode-measured-vs-modelled/">Consent Mode: qué mide GA4 y qué modela</Link>.
         </>

@@ -70,7 +70,7 @@ export default function CookielessAnalyticsExplainedPageEs() {
           <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>La analítica basada en cookies falla a tres niveles estructurales: los navegadores bloquean las cookies de terceros por defecto, con el consentimiento RGPD, en nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y los ad blockers eliminan los scripts en parte de lo que queda.</li>
             <li>La analítica cookieless reemplaza las cookies por recolección de datos first-party a través de tu propia infraestructura — sin servidor de terceros, sin scripts bloqueados, sin guardar nada en el dispositivo.</li>
-            <li>El tracking con cookies no ve parte de tu tráfico, y cuánto depende de la tienda: en Incapto, medido en Shopify durante 48 días, GA4 no registró el 29% de las visitas; el tracking cookieless no depende de cookies, así que no le afectan ni su caducidad ni los límites que les ponen los navegadores.</li>
+            <li>El tracking con cookies no ve parte de tu tráfico, y cuánto depende de la tienda: en Incapto, medido en Shopify durante 48 días, Sealmetrics registró un 41% más de visitas que GA4; el tracking cookieless no depende de cookies, así que no le afectan ni su caducidad ni los límites que les ponen los navegadores.</li>
             <li>Sin cookies no es un atajo para saltarse el consentimiento. La CNIL y la AEPD eximen la medición de audiencia solo con condiciones, y en Alemania la DSK no extiende la exención a la medición de audiencia. Si hace falta consentimiento depende de tu autoridad y de lo que midas.</li>
           </ul>
         </div>
@@ -121,7 +121,7 @@ export default function CookielessAnalyticsExplainedPageEs() {
             El efecto acumulado es considerable, y su tamaño depende de la
             tienda y del canal, así que no hay una cifra universal que citar. En
             la tienda Shopify de Incapto, medida en paralelo durante 48 días,{" "}
-            <Link href="/es/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 no registró el 29% de las visitas</Link>
+            <Link href="/es/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics registró un 41% más de visitas que GA4</Link>
             . La{" "}
             <Link
               href="/es/data-loss-calculator"

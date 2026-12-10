@@ -12,10 +12,10 @@ import { V5Page } from "@/components/v5";
 export const metadata: Metadata = {
   title: "What Is Data Loss in Analytics? — Sealmetrics Glossary",
   description:
-    "Data loss in analytics is the gap between real traffic and what tools report. It varies by store and channel: at Incapto, GA4 missed 29% of visits.",
+    "Data loss in analytics is the gap between real traffic and what tools report. It varies by store: at Incapto, Sealmetrics recorded 41% more visits than GA4.",
   openGraph: {
     title: "What Is Data Loss in Analytics?",
-    description: "The gap between real traffic and what analytics tools report. It varies by store and channel; at Incapto, GA4 missed 29% of visits over 48 days.",
+    description: "The gap between real traffic and what analytics tools report. It varies by store; at Incapto, Sealmetrics recorded 41% more visits than GA4 in 48 days.",
     type: "article",
     url: "https://sealmetrics.com/glossary/data-loss-in-analytics/",
     siteName: "Sealmetrics",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "What Is Data Loss in Analytics?",
-    description: "The gap between real traffic and what analytics tools report. It varies by store and channel; at Incapto, GA4 missed 29% of visits over 48 days.",
+    description: "The gap between real traffic and what analytics tools report. It varies by store; at Incapto, Sealmetrics recorded 41% more visits than GA4 in 48 days.",
     images: [ogImage("/glossary/data-loss-in-analytics/")],
   },
   alternates: { canonical: "https://sealmetrics.com/glossary/data-loss-in-analytics/", languages: getAlternates("/glossary/data-loss-in-analytics") },
@@ -47,7 +47,7 @@ export default function DataLossPage() {
         <div className="space-y-6 text-body leading-[1.8] text-text-body">
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box">
             <p className="text-body text-text-primary font-medium">
-              The gap between actual website traffic and what analytics tools report. Caused by consent rejection, ad blockers, browser restrictions, and data sampling. How much depends on the store and the channel; at Incapto, GA4 missed 29% of visits over 48 days.
+              The gap between actual website traffic and what analytics tools report. Caused by consent rejection, ad blockers, browser restrictions, and data sampling. How much depends on the store and the channel; at Incapto, Sealmetrics recorded 41% more visits than GA4 over 48 days.
             </p>
           </div>
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">Where does data loss come from in cookie-based analytics?</h2>
@@ -61,7 +61,7 @@ export default function DataLossPage() {
             <div className="flex justify-between gap-4 border-t border-warm-100 pt-3"><span className="text-text-primary font-medium">Total gap on your site</span><span className="font-mono text-negative-light font-medium text-right">Measure it</span></div>
             <p className="text-small text-text-tertiary pt-1">* In our experience with clients. Where a site lands depends on sector, brand strength, traffic mix and banner design.</p>
           </div>
-          <p>There is no universal figure for the total: GA4 doesn&rsquo;t see part of your traffic, and how much depends on the store and the channel. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 did not record 29% of visits and 45% of pageviews, and the loss was uneven by channel &mdash; see the <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto case study</Link>.</p>
+          <p>There is no universal figure for the total: GA4 doesn&rsquo;t see part of your traffic, and how much depends on the store and the channel. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, Sealmetrics recorded 41% more visits and 83% more pageviews than GA4, and the gap was uneven by channel &mdash; see the <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto case study</Link>.</p>
           <p>Use the <Link href="/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data loss calculator</Link> to see the specific numbers for your traffic and region.</p>
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">What is the business impact of analytics data loss?</h2>
           <p>Data loss is not just a measurement problem. It directly affects <Link href="/glossary/revenue-attribution" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">revenue attribution</Link>, campaign optimization, and board reporting. When your analytics show 10,000 visitors but 14,000 actually visited, every decision built on that data is compromised.</p>

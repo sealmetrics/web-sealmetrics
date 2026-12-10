@@ -99,7 +99,7 @@ function DataGap({ answers }: { answers: QuizAnswers }) {
       </p>
       <p className="text-label text-text-tertiary mt-2 leading-relaxed">
         <a href="/case-studies/incapto/" className="underline decoration-1 underline-offset-2">
-          At Incapto (Shopify, Consent Mode), measured: GA4 missed 29% of visits — Consent Mode and your setup change the number. Measure your own store.
+          At Incapto (Shopify, Consent Mode), measured: Sealmetrics recorded 41% more visits than GA4 — Consent Mode and your setup change the number. Measure your own store.
         </a>
       </p>
     </div>
