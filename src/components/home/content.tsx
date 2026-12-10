@@ -73,7 +73,7 @@ export function homeCopy(l: Locale) {
       roas: {
         eyebrow: "Ingresos por campaña",
         h2: "Contrasta lo que cada plataforma se atribuye ",
-        h2Soft: "con lo que registra tu tienda.",
+        h2Soft: "con lo que mide Sealmetrics en tu tienda.",
         sub: (
           <>
             Cada plataforma informa de los ingresos que atribuye a cada campaña. Sealmetrics{" "}
@@ -85,7 +85,7 @@ export function homeCopy(l: Locale) {
         note: (
           <>
             Datos de ejemplo. Diferencia = ingresos según Sealmetrics − ingresos según la plataforma. Rojo: la plataforma
-            atribuye más de lo que registra tu tienda. Verde: atribuye menos. Los ingresos de plataforma salen de los
+            atribuye más de lo que mide Sealmetrics. Verde: atribuye menos. Los ingresos de plataforma salen de los
             informes de <A to={h("/integrations/google-ads/")}>Google Ads</A> y{" "}
             <A to={h("/integrations/meta-ads/")}>Meta Ads</A>. Sealmetrics no importa costes: para obtener el ROAS,
             divide los ingresos de Sealmetrics entre el gasto que
@@ -302,7 +302,7 @@ export function homeCopy(l: Locale) {
     roas: {
       eyebrow: "Revenue by campaign",
       h2: "Check what each platform claims ",
-      h2Soft: "against what your store records.",
+      h2Soft: "against what Sealmetrics measures on your store.",
       sub: (
         <>
           Your platforms report the revenue they credit to each campaign. Sealmetrics{" "}
@@ -314,7 +314,7 @@ export function homeCopy(l: Locale) {
       note: (
         <>
           Example data. Difference = revenue per Sealmetrics − revenue per platform. Red: the platform credits more than
-          your store records. Green: it credits less. Platform revenue comes from the{" "}
+          Sealmetrics measures. Green: it credits less. Platform revenue comes from the{" "}
           <A to={h("/integrations/google-ads/")}>Google Ads</A> and <A to={h("/integrations/meta-ads/")}>Meta Ads</A>{" "}
           reports. Sealmetrics does not import ad costs: to get{" "}
           <A to={h("/glossary/return-on-ad-spend/")}>ROAS</A>, divide Sealmetrics revenue by the spend each platform

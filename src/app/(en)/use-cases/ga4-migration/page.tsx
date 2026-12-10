@@ -252,7 +252,7 @@ export default function Ga4MigrationPage() {
             {[
               "Side-by-side comparison is the only honest way to measure your real data gap against your own CRM.",
               "Google Ads conversion import lives in GA4. Removing GA4 day one breaks bidding signals on Google Ads.",
-              "Stakeholders trust dashboards they have used for years. Trust transfers when the new numbers reconcile with the CRM and the old ones do not — visible, weekly, in writing.",
+              "Stakeholders trust dashboards they have used for years. Trust transfers when the new numbers can be checked against the CRM — visibly, weekly, in writing.",
             ].map((s) => (
               <li key={s} className="flex gap-3">
                 <span className="text-brand" aria-hidden>—</span>
@@ -359,8 +359,8 @@ export default function Ga4MigrationPage() {
               <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
                 {[
                   "Revenue and conversion reporting (the number you decide on).",
-                  "Channel mix and revenue by source, which you can reconcile with your backend, for board-level reporting.",
-                  "Reconciliation against CRM / Shopify / PMS — the source of truth.",
+                  "Channel mix and revenue by source, which you can compare with your backend, for board-level reporting.",
+                  "A regular check against your CRM, Shopify or PMS, which stay the source of truth.",
                   "Designed with GDPR in mind; analytics data hosted and processed in the EU.",
                   "AI-agent and MCP integration for the rest of the analytics stack.",
                 ].map((s) => (
