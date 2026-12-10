@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Precios Sealmetrics — Paga por humanos, no por bots",
     description:
-      "Analítica sin cookies desde €499/mes en anual. Todas las features en cada plan. Los bots no se facturan. 1M de eventos gratis.",
+      "Analítica verificada desde €499/mes en anual. Todas las features y el MCP en cada plan. Los bots no se facturan. 1M de eventos gratis.",
     type: "website",
     images: [ogImage("/es/pricing/")],
     locale: "es_ES",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Precios Sealmetrics — Paga por humanos, no por bots",
-    description: "Analítica sin cookies desde €499/mes en anual. Todas las features en cada plan. Los bots no se facturan. 1M de eventos gratis.",
+    description: "Analítica verificada desde €499/mes en anual. Todas las features y el MCP en cada plan. Los bots no se facturan. 1M de eventos gratis.",
     images: [ogImage("/es/pricing/")],
   },
   alternates: {
