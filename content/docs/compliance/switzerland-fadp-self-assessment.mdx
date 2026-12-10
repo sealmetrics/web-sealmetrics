@@ -1,14 +1,14 @@
 ---
 title: "Switzerland FADP Self-Assessment: Sealmetrics Compliance"
 sidebar_label: "Switzerland FADP Auto-Evaluation"
-description: "Self-assessment against the revised Swiss FADP and Art. 45c TCA: no data that identifies anyone, nothing on the device, a rotating session ID, EU-only, EU."
+description: "Self-assessment against the revised Swiss FADP and Art. 45c TCA: no data that identifies anyone, nothing on the device, a session ID re-keyed daily, hosted in the EU."
 last_update:
   date: 2026-10-08
 heading: "Switzerland FADP Self-Assessment: Sealmetrics"
 ---
 
 *Reviewed: 12 August 2026. This is a self-assessment; no supervisory authority certifies analytics tools.*\
-Sealmetrics stores no data that identifies a visitor — its only per-visitor value is a session identifier that rotates daily and, once rotated, cannot be reconstructed even by Sealmetrics — and treats that identifier conservatively as personal data under the revised **Swiss Federal Act on Data Protection** (**nFADP / revDSG**, in force since 1 September 2023). It stores nothing on the device and meets the information-and-refusal duties of **Article 45c(b) of the Swiss Telecommunications Act (TCA/FMG)** for the browser properties its tracker reads, and processes data only in the EU — adequate territory under the Federal Council's country list. This self-assessment reviews each FADP duty and the Swiss terminal-equipment rule against that architecture.
+Sealmetrics stores no data that identifies a visitor — its only per-visitor value is a session identifier that is re-keyed daily and whose daily key is destroyed, so after that day the stored data cannot normally be matched to a person (in Shopify stores the session value is also attached to the cart to attribute the order) — and treats that identifier conservatively as personal data under the revised **Swiss Federal Act on Data Protection** (**nFADP / revDSG**, in force since 1 September 2023). It stores nothing on the device and meets the information-and-refusal duties of **Article 45c(b) of the Swiss Telecommunications Act (TCA/FMG)** for the browser properties its tracker reads, and processes data only in the EU — adequate territory under the Federal Council's country list. This self-assessment reviews each FADP duty and the Swiss terminal-equipment rule against that architecture.
 
 :::info[Important Notice]
 
@@ -25,7 +25,7 @@ This self-assessment follows the published Swiss legal framework and guidance fr
 | **FADP processing principles (Art. 6)** | Meets criterion (self-assessed) |
 | **Privacy by design & default (Art. 7)** | Meets criterion (self-assessed) |
 | **Data security (Art. 8)** | Meets criterion (self-assessed) |
-| **Cross-border disclosure (Art. 16–17)** | EU only — adequate under the Federal Council's country list |
+| **Cross-border disclosure (Art. 16–17)** | EU — adequate under the Federal Council's country list |
 | **Art. 45c(b) TCA — terminal equipment** | Nothing stored on the device; browser properties read for the session identifier are covered by the information/refusal duties |
 | **Consent banner required** | No |
 | **Last Assessment Date** | February 2026 |

@@ -299,8 +299,7 @@ This website uses Sealmetrics for audience measurement. This tool
 is configured to comply with CNIL guidelines for consent exemption.
 It stores nothing on your device and no data that identifies you,
 and does not track you across websites. Its session identifier is
-ephemeral: it rotates daily and, once rotated, not even Sealmetrics
-can reconstruct it. Reports are always aggregated. Legal basis:
+ephemeral: it is re-keyed daily and the daily key is destroyed, so after that day the stored data cannot normally be matched to a person (in Shopify stores the session value is also attached to the cart to attribute the order). Reports are always aggregated. Legal basis:
 legitimate interest (GDPR Art. 6(1)(f)). You can block analytics
 using your browser's privacy settings or an ad blocker.
 ```
@@ -394,7 +393,7 @@ Sealmetrics explicitly does **not** collect:
 | Aspect | Detail |
 |--------|--------|
 | **Analytics data processing location** | EU |
-| **Analytics data storage** | EU only |
+| **Analytics data storage** | EU |
 | **Subprocessors** | Visitor analytics data processed only in the EU (full list: Annex 3 of the [DPA](https://sealmetrics.com/dpa/)) |
 | **International transfers of analytics data** | None required (service emails go through Resend, US, under SCCs) |
 

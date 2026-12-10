@@ -59,9 +59,9 @@ Automated clients frequently send request headers that are inconsistent with the
 
 ## Why this approach is privacy-compliant
 
-- **User agents** are used in flight as device-category signals — the raw string is never written to storage; only the derived browser/OS/device categories persist, in aggregates, for up to 24 months — never linked to any personal or persistent identifier (the only identifier is a session pseudonym that rotates daily), and never used to reconstruct anyone's history.
+- **User agents** are used in flight as device-category signals — the raw string is never written to storage; only the derived browser/OS/device categories persist, in aggregates, for up to 24 months — never linked to any personal or persistent identifier (the only identifier is a session pseudonym that is re-keyed daily), and never used to reconstruct anyone's history.
 - **IPs** are processed transiently on the server for security only, under legitimate interest (Recital 49), and never stored with analytics data.
-- **No persistent or cross-site identifiers** are created or used at any layer — the session identifier is ephemeral, scoped to one site and rotates daily.
+- **No persistent or cross-site identifiers** are created or used at any layer — the session identifier is ephemeral, scoped to one site and re-keyed daily.
 - **No profiling of individuals** — classification targets bot vs. human traffic, at session level, based on software signals.
 
 This is why, on our assessment, bot filtering adds **no consent requirement of its own** and **stores no IP addresses**.
