@@ -55,7 +55,7 @@ export default function PrivacyPageEs() {
               <strong className="text-text-primary">
                 Última actualización:
               </strong>{" "}
-              2 de diciembre de 2026 ·{" "}
+              4 de diciembre de 2026 ·{" "}
               <a href="/privacy/" className="underline">
                 English version
               </a>
@@ -90,7 +90,7 @@ export default function PrivacyPageEs() {
                 <li className="flex items-start gap-3">
                   <span className="text-text-tertiary shrink-0">&mdash;</span>
                   Datos de analítica mediante nuestro propio script de Sealmetrics
-                  (páginas vistas, duración de la sesión, referente), agrupados
+                  (páginas vistas, eventos, referente), agrupados
                   con un identificador de sesión seudonimizado que rota cada día;
                   no se guarda nada en tu dispositivo
                 </li>
@@ -190,12 +190,15 @@ export default function PrivacyPageEs() {
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-text-tertiary shrink-0">&mdash;</span>
-                  Tipo de navegador, sistema operativo, resolución de pantalla
+                  Tipo de navegador y sistema operativo (derivados del user
+                  agent). La resolución de pantalla y otras características del
+                  dispositivo solo se leen como entrada del hash del
+                  identificador de sesión; no se almacenan ni se reportan.
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-text-tertiary shrink-0">&mdash;</span>
-                  Comportamiento de la sesión (páginas vistas, profundidad de
-                  scroll, clics, tiempo en página)
+                  Páginas vistas, eventos y conversiones dentro de una sesión.
+                  No se miden el tiempo en página ni la profundidad de scroll.
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-text-tertiary shrink-0">&mdash;</span>
@@ -225,10 +228,12 @@ export default function PrivacyPageEs() {
                 Sealmetrics usa un identificador de sesión de vida corta
                 calculado en el navegador del visitante a partir de
                 características generales del dispositivo. No es único por
-                persona &mdash; muchos visitantes distintos pueden producir el
-                mismo valor &mdash;, por lo que no puede identificar a un
-                individuo. Nunca se almacena en el dispositivo del visitante, y
-                los datos de cada sitio cliente se procesan de forma aislada.
+                persona: muchos visitantes distintos pueden producir el mismo
+                valor. No guardamos nada en el dispositivo ni datos
+                que identifiquen a nadie. El identificador de sesión es un dato
+                personal seudonimizado: rota cada día y, al rotar, ni nosotros
+                podemos reconstruirlo. Los datos de cada sitio cliente se
+                procesan de forma aislada.
                 Sealmetrics no lo usa para correlacionar visitas a lo largo del
                 tiempo: cada nueva entrada se cuenta como un dato nuevo e
                 independiente, y no se construye ningún historial ni perfil de
@@ -256,9 +261,12 @@ export default function PrivacyPageEs() {
               </p>
               <p className="mt-3">
                 <strong className="text-text-primary">No recogemos:</strong>{" "}
-                identificadores persistentes de dispositivo, nombres, direcciones de email
-                ni ningún dato que pueda identificar a un visitante individual.
-                No se usan cookies, local storage, session storage ni IndexedDB.
+                identificadores persistentes de dispositivo, nombres ni
+                direcciones de email. No guardamos nada en el dispositivo ni
+                datos que identifiquen a nadie: no se usan cookies, local
+                storage, session storage ni IndexedDB. El identificador de
+                sesión es un dato personal seudonimizado: rota cada día y, al
+                rotar, ni nosotros podemos reconstruirlo.
               </p>
             </div>
 
@@ -349,10 +357,11 @@ export default function PrivacyPageEs() {
                 Bajo el RGPD tienes derecho a acceder, rectificar, suprimir,
                 portar y limitar el tratamiento de tus datos personales. Para
                 los datos que hayas facilitado mediante formularios, escríbenos
-                a privacy@sealmetrics.com. Ten en cuenta que los datos de
-                analítica recogidos en los sitios de los Clientes no contienen
-                datos que identifiquen a nadie y, cuando el identificador diario
-                rota, no pueden vincularse a ningún individuo.
+                a privacy@sealmetrics.com. Ten en cuenta que, en la analítica de
+                los sitios de los Clientes, no guardamos nada en el dispositivo
+                ni datos que identifiquen a nadie. El identificador de sesión es
+                un dato personal seudonimizado: rota cada día y, al rotar, ni
+                nosotros podemos reconstruirlo.
               </p>
             </div>
 
