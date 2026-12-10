@@ -9,6 +9,16 @@ import { PostByline } from "@/components/ui/PostByline";
 import { RelatedGlossaryTerms } from "@/components/ui/RelatedGlossaryTerms";
 import { V5Page } from "@/components/v5";
 import {
+  FlowDiagram,
+  IconTile,
+  IsIsNotBlock,
+  Pills,
+  type Flow,
+  type IconName,
+  type IsIsNot,
+  type Pill,
+} from "@/components/ui/CategoryVisuals";
+import {
   breadcrumbSchema,
   faqPageSchema,
   howToSchema,
@@ -25,7 +35,7 @@ import {
  * Inline markup in the copy: `[label](href)` for links, `**text**` for bold.
  */
 
-export type Card = { title: string; text: string; href?: string };
+export type Card = { title: string; text: string; href?: string; icon?: IconName };
 export type Section = {
   h2: string;
   paras?: string[];
@@ -34,6 +44,9 @@ export type Section = {
   steps?: HowToStep[];
   cards?: Card[];
   after?: string[];
+  /** Optional visual blocks, drawn from data (no copy in the component). */
+  flow?: Flow;
+  isNot?: IsIsNot;
 };
 
 const linkCls =
@@ -85,6 +98,8 @@ export type CategoryPageProps = {
   citable: string;
   /** Verbatim "verified means" caveat, visible on every page. */
   caveat: string;
+  /** 3-4 key facts shown as pills in the hero. */
+  pills?: Pill[];
   /** Extra short lead lines under the citable block (disambiguation). */
   lead?: string[];
   sections: Section[];
@@ -155,31 +170,33 @@ export function CategoryArticle(p: CategoryPageProps) {
         />
       ) : null}
 
-      <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[720px] mx-auto px-6 sm:px-10">
-          <header className="mb-10">
-            <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
+      <article className="pb-28 bg-paper-white">
+        <header className="bg-night text-text-dark pt-12 pb-10 sm:pt-16 sm:pb-12">
+          <div className="max-w-[720px] mx-auto px-6 sm:px-10">
+            <span className="inline-block font-mono text-[12px] uppercase tracking-[0.06em] text-acid mb-4">
               {p.kicker}
             </span>
-            <h1 className="font-serif text-[1.75rem] sm:text-[2rem] font-medium text-text-primary leading-[1.25] mb-6">{p.h1}</h1>
-            <PostByline
-              {...p.dates}
-              readTime={p.readTime}
-              authorName="Sealmetrics"
-              authorUrl={es ? "/es/about" : "/about"}
-              locale={p.locale}
-            />
-          </header>
-
-          <p className="citable mb-6 text-[1.05rem] leading-[1.7] text-text-secondary font-serif italic">
-            {renderInline(p.citable)}
-          </p>
+            <h1 className="m-0 text-[clamp(1.9rem,4.6vw,2.9rem)] font-semibold leading-[1.08] tracking-[-0.04em] text-text-dark mb-6">
+              {p.h1}
+            </h1>
+            <p className="citable m-0 text-[1.02rem] leading-[1.65] text-muted-dark">{renderInline(p.citable)}</p>
+            {p.pills?.length ? <Pills items={p.pills} /> : null}
+          </div>
+        </header>
+        <div className="max-w-[720px] mx-auto px-6 sm:px-10 pt-8">
+          <PostByline
+            {...p.dates}
+            readTime={p.readTime}
+            authorName="Sealmetrics"
+            authorUrl={es ? "/es/about" : "/about"}
+            locale={p.locale}
+          />
           {p.lead?.map((l) => (
-            <p key={l} className="mb-6 text-[1rem] leading-[1.7] text-text-body">
+            <p key={l} className="mt-6 text-[1rem] leading-[1.7] text-text-body">
               {renderInline(l)}
             </p>
           ))}
-          <div className="mb-12 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] leading-[1.7] text-text-secondary">
+          <div className="mt-6 mb-12 p-5 bg-paper border border-line-light border-l-[3px] border-l-acid-ink rounded-box text-[0.9rem] leading-[1.7] text-text-secondary">
             {renderInline(p.caveat)}
           </div>
 
@@ -189,23 +206,29 @@ export function CategoryArticle(p: CategoryPageProps) {
                 <h2 className={`${h2Cls} !text-[1.35rem]`}>{s.h2}</h2>
                 <div className="space-y-5">
                   {s.paras?.map((t) => <p key={t}>{renderInline(t)}</p>)}
+                  {s.flow ? <FlowDiagram flow={s.flow} /> : null}
+                  {s.isNot ? <IsIsNotBlock data={s.isNot} render={renderInline} /> : null}
                   {s.table ? (
-                    <div className="overflow-x-auto lg:-mx-20">
-                      <table className="w-full text-[0.9rem] leading-[1.6] border-collapse">
-                        <thead>
-                          <tr>
+                    <div className="lg:-mx-20 overflow-hidden rounded-card border border-line-light bg-paper-white shadow-float">
+                      <table className="block w-full border-collapse text-[0.9rem] leading-[1.6] sm:table">
+                        <thead className="hidden sm:table-header-group">
+                          <tr className="bg-paper">
                             {s.table.head.map((h) => (
-                              <th key={h} className="text-left align-top font-medium text-text-primary border-b border-warm-200 py-2 pr-4">
+                              <th key={h} className="px-4 py-3 text-left align-top font-mono text-[11.5px] font-medium uppercase tracking-[0.05em] text-acid-ink-strong">
                                 {h}
                               </th>
                             ))}
                           </tr>
                         </thead>
-                        <tbody>
+                        <tbody className="block sm:table-row-group">
                           {s.table.rows.map((r) => (
-                            <tr key={r[0]}>
+                            <tr key={r[0]} className="block border-b border-line-light p-4 last:border-b-0 sm:table-row sm:p-0">
                               {r.map((c, i) => (
-                                <td key={i} className={`align-top border-b border-warm-100 py-3 pr-4 ${i === 0 ? "font-medium text-text-primary" : ""}`}>
+                                <td
+                                  key={i}
+                                  data-label={s.table!.head[i]}
+                                  className={`block align-top sm:table-cell sm:border-b sm:border-line-light sm:px-4 sm:py-3.5 ${i > 0 ? "mt-2.5 before:mb-0.5 before:block before:font-mono before:text-[11px] before:uppercase before:tracking-[0.05em] before:text-acid-ink-strong before:content-[attr(data-label)] sm:mt-0 sm:before:hidden" : "font-medium text-text-primary"}`}
+                                >
                                   {renderInline(c)}
                                 </td>
                               ))}
@@ -224,8 +247,9 @@ export function CategoryArticle(p: CategoryPageProps) {
                   {s.cards ? (
                     <ol className="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none p-0 lg:-mx-20">
                       {s.cards.map((c, i) => (
-                        <li key={c.title} className="p-5 border border-warm-100 rounded-box">
-                          <span className="font-mono text-[0.75rem] text-text-tertiary">{String(i + 1).padStart(2, "0")}</span>
+                        <li key={c.title} className="rounded-card border border-line-light bg-paper-white p-5 shadow-float">
+                          {c.icon ? <IconTile name={c.icon} /> : null}
+                          <span className={`font-mono text-[0.75rem] text-text-tertiary ${c.icon ? "block" : ""}`}>{String(i + 1).padStart(2, "0")}</span>
                           <h3 className="font-serif text-[1.15rem] font-medium text-text-primary mt-1 mb-2">
                             {c.href ? <Link href={c.href} className={linkCls}>{c.title}</Link> : c.title}
                           </h3>

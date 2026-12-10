@@ -117,6 +117,75 @@ const CHECK_STEPS: Record<L, Section["steps"]> = {
   ],
 };
 
+
+/* Visual blocks (hero pills, scheme, is / is-not). Every string below reuses a
+ * sentence already published on the page it appears on; new labels are listed
+ * in the PR description for Compliance. */
+const FLOW_CHECK: Record<L, NonNullable<Section["flow"]>> = {
+  en: {
+    caption: "How the check works",
+    steps: [
+      { icon: "visit", label: "A visit is recorded", text: "Events that were recorded" },
+      { icon: "database", label: "Measured data", text: "Not modeled, with published limits" },
+      { icon: "agent", label: "Your agent reads it", text: "Read-only MCP server or API" },
+      { icon: "orders", label: "Compare with your orders", text: "The comparison is yours to run" },
+    ],
+  },
+  es: {
+    caption: "Cómo funciona la comprobación",
+    steps: [
+      { icon: "visit", label: "Se registra una visita", text: "Eventos que se registraron" },
+      { icon: "database", label: "Dato medido", text: "No modelado, con límites publicados" },
+      { icon: "agent", label: "Tu agente lo lee", text: "Servidor MCP de solo lectura o API" },
+      { icon: "orders", label: "Cotejo con tus pedidos", text: "La comparación la haces tú" },
+    ],
+  },
+};
+const IS_NOT_VERIFIED: Record<L, NonNullable<Section["isNot"]>> = {
+  en: {
+    isLabel: "What it is",
+    is: [
+      "Measured, not modeled: figures come from events that were recorded.",
+      "Definitions and limits written down and dated, so an agent and the person who reads its answer can check them.",
+      "Figures you can compare with what your store's or hotel's backend records.",
+    ],
+    notLabel: "What it is not",
+    not: [
+      "A third-party audit or a certification.",
+      "A guarantee that every visit is recorded.",
+      "An open standard or a seal: these are published criteria.",
+    ],
+  },
+  es: {
+    isLabel: "Qué es",
+    is: [
+      "Medido, no modelado: las cifras salen de eventos que se registraron.",
+      "Definiciones y límites escritos y fechados, para que un agente y quien lee su respuesta puedan comprobarlos.",
+      "Cifras que se pueden comparar con lo que registra el backend de tu tienda o de tu hotel.",
+    ],
+    notLabel: "Qué no es",
+    not: [
+      "Una auditoría de un tercero ni una certificación.",
+      "Una garantía de que se registran todas las visitas.",
+      "Un estándar abierto ni un sello: son criterios publicados.",
+    ],
+  },
+};
+const PILLS_VERIFIED: Record<L, NonNullable<Page["pills"]>> = {
+  en: [
+    { value: "6", label: "published criteria an agent can check" },
+    { value: "42", label: "read-only tools on the hosted MCP server" },
+    { value: "~2 min", label: "normally for new hits to appear in reports; typical, not guaranteed" },
+    { value: "95.71%", label: "of one store's orders recorded (Incapto, 48 days): one case, not a benchmark" },
+  ],
+  es: [
+    { value: "6", label: "criterios publicados que un agente puede comprobar" },
+    { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
+    { value: "~2 min", label: "normalmente para que los hits nuevos aparezcan en los informes; típico, no garantizado" },
+    { value: "95,71 %", label: "de los pedidos de una tienda registrados (Incapto, 48 días): un caso, no un benchmark" },
+  ],
+};
+
 /* ------------------------------------------------------------------ */
 /* Brief 13: /verified-analytics                                        */
 /* ------------------------------------------------------------------ */
@@ -132,9 +201,12 @@ export const verifiedAnalytics: Record<L, Page> = {
     lead: [`${DISAMBIGUATION.en} They can compare it with your own orders.`],
     caveat: `**What “verified” means here.** ${CAVEAT.en}`,
     readTime: "6 min read",
+    pills: PILLS_VERIFIED.en,
     sections: [
       {
         h2: "What is verified analytics?",
+        flow: FLOW_CHECK.en,
+        isNot: IS_NOT_VERIFIED.en,
         paras: [
           `**${DEFINITION.en}** In a hotel, “orders” reads “bookings”.`,
           "**Measured, not modeled.** Measured data comes from events that were recorded. Modeled data is estimated from other data. An agent that queries every hour repeats an estimate every hour, so the first question is which of the two it is reading. The page on [measured, not modeled](/ai-agents/measured-data) goes into it.",
@@ -233,9 +305,12 @@ export const verifiedAnalytics: Record<L, Page> = {
     lead: [`${DISAMBIGUATION.es} Pueden cotejarlos con tus propios pedidos.`],
     caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
     readTime: "6 min de lectura",
+    pills: PILLS_VERIFIED.es,
     sections: [
       {
         h2: "¿Qué es la analítica verificada?",
+        flow: FLOW_CHECK.es,
+        isNot: IS_NOT_VERIFIED.es,
         paras: [
           `**${DEFINITION.es}** En un hotel, «pedidos» se lee «reservas».`,
           "**Medidos, no modelados.** Un dato medido sale de eventos que se registraron. Un dato modelado se estima a partir de otros datos. Un agente que consulta cada hora repite una estimación cada hora, así que la primera pregunta es cuál de los dos está leyendo. La página sobre [medido, no modelado](/es/agentes-ia/datos-medidos) lo desarrolla.",
@@ -354,12 +429,12 @@ export const hub: Record<L, Page> = {
         h2: "What are the six pillars?",
         paras: ["Each pillar is a criterion from the definition. The ones already published are linked; the others will be linked as they come out."],
         cards: [
-          { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data" },
-          { title: "Real-time data", text: "Aggregated data the agent can read as hits are processed, and how to check how fresh it is.", href: "/ai-agents/real-time" },
-          { title: "Data that explains itself", text: "Definitions, attribution rule and limits published in the docs, readable by an agent.", href: "/ai-agents/clear-semantics" },
-          { title: "Connects in minutes", text: "Hosted MCP server, REST API and BigQuery export. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics" },
-          { title: "Safe access", text: "Read-only access and one site per query. In preparation." },
-          { title: "EU data, and honest limits", text: "Analytics data hosted in the EU and what we do not claim. In preparation." },
+          { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data", icon: "database" },
+          { title: "Real-time data", text: "Aggregated data the agent can read as hits are processed, and how to check how fresh it is.", href: "/ai-agents/real-time", icon: "clock" },
+          { title: "Data that explains itself", text: "Definitions, attribution rule and limits published in the docs, readable by an agent.", href: "/ai-agents/clear-semantics", icon: "book" },
+          { title: "Connects in minutes", text: "Hosted MCP server, REST API and BigQuery export. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics", icon: "plug" },
+          { title: "Safe access", text: "Read-only access and one site per query. In preparation.", icon: "lock" },
+          { title: "EU data, and honest limits", text: "Analytics data hosted in the EU and what we do not claim. In preparation.", icon: "scale" },
         ],
       },
       {
@@ -455,12 +530,12 @@ export const hub: Record<L, Page> = {
         h2: "¿Cuáles son los seis pilares?",
         paras: ["Cada pilar es un criterio de la definición. Los ya publicados llevan enlace; los demás se enlazarán a medida que salgan."],
         cards: [
-          { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos" },
-          { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer según se procesan los hits, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real" },
-          { title: "Un dato que se explica solo", text: "Definiciones, regla de atribución y límites publicados en las docs, legibles por un agente.", href: "/es/agentes-ia/datos-sin-ambiguedad" },
-          { title: "Se conecta en minutos", text: "Servidor MCP alojado, API REST y exportación a BigQuery. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics" },
-          { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación." },
-          { title: "Datos en la UE y límites honestos", text: "Datos de analítica alojados en la UE y lo que no afirmamos. En preparación." },
+          { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos", icon: "database" },
+          { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer según se procesan los hits, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real", icon: "clock" },
+          { title: "Un dato que se explica solo", text: "Definiciones, regla de atribución y límites publicados en las docs, legibles por un agente.", href: "/es/agentes-ia/datos-sin-ambiguedad", icon: "book" },
+          { title: "Se conecta en minutos", text: "Servidor MCP alojado, API REST y exportación a BigQuery. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics", icon: "plug" },
+          { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación.", icon: "lock" },
+          { title: "Datos en la UE y límites honestos", text: "Datos de analítica alojados en la UE y lo que no afirmamos. En preparación.", icon: "scale" },
         ],
       },
       {
