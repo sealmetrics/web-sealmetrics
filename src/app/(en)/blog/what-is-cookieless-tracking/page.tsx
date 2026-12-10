@@ -67,7 +67,7 @@ export default function WhatIsCookielessTrackingPage() {
           </h2>
           <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>Cookieless tracking collects analytics data without storing cookies or identifiers on the visitor's browser — it removes the entire tracking chain that modern browsers, regulations, and users resist.</li>
-            <li>Cookie-based tracking doesn&apos;t see part of your traffic, and how much depends on the store: at Incapto, measured on Shopify over 48 days, GA4 did not record 29% of visits; cookieless tracking has no cookie to block or expire.</li>
+            <li>Cookie-based tracking doesn&apos;t see part of your traffic, and how much depends on the store: at Incapto, measured on Shopify over 48 days, Sealmetrics recorded 41% more visits than GA4; cookieless tracking has no cookie to block or expire.</li>
             <li>Cookieless tracking is not persistent fingerprinting — it collects aggregate data points (URLs, referrals, timestamps) and, at most, an ephemeral session identifier that cannot be linked across days.</li>
             <li>Privacy is designed into the architecture: no cookies stored, no persistent identifier, no cross-site tracking. The data is pseudonymised, not anonymous, and whether consent is required is assessed per country and per deployment.</li>
             <li>Downstream analytics functions — attribution, A/B testing, campaign optimization and budget allocation — stop depending on a cookie surviving in the browser.</li>
@@ -89,9 +89,9 @@ export default function WhatIsCookielessTrackingPage() {
             The losses compound, and how far depends on the store and the
             channel. On Incapto&apos;s Shopify store, tracked side by side for
             48 days,{" "}
-            <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 did not record 29% of visits and 45% of pageviews</Link>
+            <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics recorded 41% more visits and 83% more pageviews than GA4</Link>
             {" "}&mdash; real visitors and real sessions that never reached a
-            report. That is not a margin of error. That is a measurement system
+            GA4 report. That is not a margin of error. That is a measurement system
             that has stopped working.
           </p>
 
@@ -236,8 +236,8 @@ export default function WhatIsCookielessTrackingPage() {
             The size of the gap depends on the site, because the losses
             compound: consent rejection removes a share, ad blockers remove
             part of the remainder, browser restrictions erode another portion,
-            and data sampling degrades what is left. Measured at Incapto, GA4
-            missed 29% of visits. The{" "}
+            and data sampling degrades what is left. Measured at Incapto, Sealmetrics
+            recorded 41% more visits than GA4. The{" "}
             <Link
               href="/data-loss-calculator"
               className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
@@ -386,7 +386,7 @@ export default function WhatIsCookielessTrackingPage() {
         </div>
 
         <CommercialModule
-          hook="The practical question is not the definition — it is how many conversions the cookie path costs you. On one Shopify store, GA4 did not record 29% of visits. Measure your gap."
+          hook="The practical question is not the definition — it is how many conversions the cookie path costs you. At Incapto, a Shopify store, Sealmetrics recorded 41% more visits than GA4. Measure your gap."
         />
 
         {/* Related */}

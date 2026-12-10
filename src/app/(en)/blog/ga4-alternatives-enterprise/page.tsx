@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "7 GA4 Alternatives for eCommerce Teams in 2026",
     description:
-      "GA4 missed 29% of visits on one measured store. Compare 7 alternatives on data completeness, pricing, and eCommerce features.",
+      "At Incapto, Sealmetrics recorded 41% more visits than GA4. Compare 7 alternatives on data completeness, pricing and eCommerce features.",
     type: "article",
     url: "https://sealmetrics.com/blog/ga4-alternatives-enterprise/",
     siteName: "Sealmetrics",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "7 GA4 Alternatives for eCommerce Teams in 2026",
-    description: "GA4 missed 29% of visits on one measured store. Compare 7 alternatives on data completeness, pricing, and eCommerce features.",
+    description: "At Incapto, Sealmetrics recorded 41% more visits than GA4. Compare 7 alternatives on data completeness, pricing and eCommerce features.",
     images: ["https://sealmetrics.com/og/blog/ga4-alternatives-enterprise.png"],
   },
   alternates: {
@@ -197,7 +197,7 @@ export default function GA4AlternativesEnterprisePage() {
                 traffic: consent rejection, ad blockers and browser restrictions
                 each take a share, and how much depends on the store and the
                 channel. On Incapto&apos;s Shopify store, measured over 48 days,{" "}
-                <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 did not record 29% of visits</Link>
+                <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics recorded 41% more visits than GA4</Link>
                 . Revenue attribution built on this data is structurally
                 incomplete.
               </li>

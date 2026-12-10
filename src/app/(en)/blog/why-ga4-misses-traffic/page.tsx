@@ -16,11 +16,11 @@ const TITLE = "Why GA4 Doesn't See Part of Your Traffic";
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    "Consent rejection, ad blockers and browser limits hide part of your traffic from GA4. How much depends on the store. At Incapto it was 29% of visits.",
+    "Consent, ad blockers and browsers hide part of your traffic from GA4; how much varies by store. At Incapto, Sealmetrics recorded 41% more visits than GA4.",
   openGraph: {
     title: TITLE,
     description:
-      "Consent, ad blockers and browsers each hide part of your traffic from GA4. The size of the gap is per store: at Incapto, 29% of visits over 48 days.",
+      "Consent, ad blockers and browsers hide traffic from GA4, and it varies by store: at Incapto, Sealmetrics recorded 41% more visits than GA4 in 48 days.",
     type: "article",
     url: "https://sealmetrics.com/blog/why-ga4-misses-traffic/",
     siteName: "Sealmetrics",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: TITLE,
-    description: "Consent, ad blockers and browsers each hide part of your traffic from GA4. The size of the gap is per store: at Incapto, 29% of visits over 48 days.",
+    description: "Consent, ad blockers and browsers hide traffic from GA4, and it varies by store: at Incapto, Sealmetrics recorded 41% more visits than GA4 in 48 days.",
     images: ["https://sealmetrics.com/og/blog/why-ga4-misses-traffic.png"],
   },
   alternates: {
@@ -75,7 +75,7 @@ export default function WhyGA4MissesTrafficPage() {
           <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>GA4 doesn&rsquo;t see part of your traffic: consent rejection, ad blockers and browser restrictions each remove a share, and sampling degrades what is left. How much depends on the store and the channel.</li>
             <li>In our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies, and of those who do, 40% don&rsquo;t accept on the first pageview, the page where the traffic source is recorded.</li>
-            <li>At Incapto (Shopify, Consent Mode, 48 days), GA4 missed 29% of visits and 45% of pageviews. The extra traffic Sealmetrics saw ran from +11% in direct to +133% in organic social.</li>
+            <li>At Incapto (Shopify, Consent Mode, 48 days), Sealmetrics recorded 41% more visits and 83% more pageviews than GA4. The extra traffic Sealmetrics saw ran from +11% in direct to +133% in organic social.</li>
             <li>Google Consent Mode v2 models missing data but cannot recover what was never collected: it estimates, it does not measure.</li>
             <li>There is no universal percentage. The only number that matters is your own, measured side by side with GA4.</li>
           </ul>
@@ -243,12 +243,12 @@ export default function WhyGA4MissesTrafficPage() {
             </p>
             <div className="space-y-3 font-mono text-small">
               <div className="flex justify-between gap-4">
-                <span className="text-text-secondary">Visits GA4 did not record</span>
-                <span className="text-negative-light font-medium">29%</span>
+                <span className="text-text-secondary">Extra visits Sealmetrics recorded</span>
+                <span className="text-acid-ink font-medium">+41%</span>
               </div>
               <div className="flex justify-between gap-4">
-                <span className="text-text-secondary">Pageviews GA4 did not record</span>
-                <span className="text-negative-light font-medium">45%</span>
+                <span className="text-text-secondary">Extra pageviews Sealmetrics recorded</span>
+                <span className="text-acid-ink font-medium">+83%</span>
               </div>
               <div className="flex justify-between gap-4">
                 <span className="text-text-secondary">Extra traffic seen in direct</span>
@@ -380,7 +380,7 @@ export default function WhyGA4MissesTrafficPage() {
           </p>
         </div>
 
-        <QuickAnswer>{`GA4 doesn't see part of your traffic: visitors who reject the consent banner, visitors whose ad blocker stops the tag, and visitors whose browser cuts the cookie short. How much depends on the store and the channel, so it has to be measured on each site. In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview, which is the page that carries the traffic source. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, GA4 missed 29% of visits and 45% of pageviews, and the gap was uneven by channel. Sealmetrics measures without cookies and with nothing stored on the device; its session identifier is pseudonymised, not anonymous, and no persistent identifier is stored (it is re-keyed daily on our servers). In Shopify stores, the session value is also attached to the cart to attribute the order. Whether consent is required depends on your authority and on what you measure. It attributes revenue on last click, back to the campaign and keyword that earned it.`}</QuickAnswer>
+        <QuickAnswer>{`GA4 doesn't see part of your traffic: visitors who reject the consent banner, visitors whose ad blocker stops the tag, and visitors whose browser cuts the cookie short. How much depends on the store and the channel, so it has to be measured on each site. In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview, which is the page that carries the traffic source. When Incapto ran GA4 and Sealmetrics side by side on its Shopify store for 48 days, Sealmetrics recorded 41% more visits and 83% more pageviews than GA4, and the gap was uneven by channel. Sealmetrics measures without cookies and with nothing stored on the device; its session identifier is pseudonymised, not anonymous, and no persistent identifier is stored (it is re-keyed daily on our servers). In Shopify stores, the session value is also attached to the cart to attribute the order. Whether consent is required depends on your authority and on what you measure. It attributes revenue on last click, back to the campaign and keyword that earned it.`}</QuickAnswer>
 
         <CommercialModule
           hook="There is no universal percentage, only yours. Measure it side by side with GA4, on your own traffic."

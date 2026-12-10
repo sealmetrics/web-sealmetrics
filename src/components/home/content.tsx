@@ -36,7 +36,7 @@ export function homeCopy(l: Locale) {
         sub: "Sealmetrics mide a tus visitantes acepten o no las cookies, se actualiza en tiempo real y lo compruebas contra tus ventas. Los datos que tus agentes de IA necesitan para decidir, en tiendas online y hoteles.",
         proof: (
           <>
-            Caso medido: en Incapto, GA4 no registró en 48 días el 29 % de las visitas, ni las conversiones que llegaron con ellas.{" "}
+            Caso medido: en Incapto, Sealmetrics registró en 48 días un 41 % más de visitas que GA4, y las conversiones que llegaron con ellas.{" "}
             <A to={h("/for/ecommerce/")}>Para eCommerce</A> · <A to={h("/for/hotels/")}>Para hoteles</A>
           </>
         ),
@@ -114,8 +114,8 @@ export function homeCopy(l: Locale) {
         ] as [string, string][],
         ga: (
           <>
-            En los mismos 48 días, <A to={h("/vs-ga4/")}>GA4</A> no registró el <b>29 %</b> de las visitas que midió
-            Sealmetrics.
+            En los mismos 48 días, Sealmetrics registró un <b>41 % más</b> de visitas y un <b>83 % más</b> de páginas vistas
+            que <A to={h("/vs-ga4/")}>GA4</A>.
           </>
         ),
         nt: "48 días, cara a cara con Shopify. Haz la misma comprobación con tu tienda.",
@@ -150,8 +150,8 @@ export function homeCopy(l: Locale) {
             h: "Todos tus visitantes, con o sin cookies",
             p: (
               <>
-                Acepten o rechacen el banner, los medimos: Sealmetrics no usa cookies. En Incapto, GA4 no vio el 29 % de
-                las visitas que medimos. <A to="/es/cuando-hace-falta-consentimiento/">Cuándo se aplica el consentimiento</A>.
+                Acepten o rechacen el banner, los medimos: Sealmetrics no usa cookies. En Incapto registramos un 41 % más
+                de visitas que GA4. <A to="/es/cuando-hace-falta-consentimiento/">Cuándo se aplica el consentimiento</A>.
               </>
             ),
           },
@@ -271,7 +271,7 @@ export function homeCopy(l: Locale) {
       sub: "Sealmetrics measures your visitors whether or not they accept cookies, updates in real time and checks out against your sales. The data your AI agents need to decide, for online stores and hotels.",
       proof: (
         <>
-          Measured case: at Incapto, GA4 missed 29% of visits over 48 days, and the conversions that came with them.{" "}
+          Measured case: at Incapto, Sealmetrics recorded 41% more visits than GA4 over 48 days, and the conversions that came with them.{" "}
           <A to={h("/for/ecommerce/")}>For eCommerce</A> · <A to={h("/for/hotels/")}>For hotels</A>
         </>
       ),
@@ -349,7 +349,7 @@ export function homeCopy(l: Locale) {
       ] as [string, string][],
       ga: (
         <>
-          In the same 48 days, <A to={h("/vs-ga4/")}>GA4</A> did not record <b>29%</b> of the visits Sealmetrics measured.
+          In the same 48 days, Sealmetrics recorded <b>41% more</b> visits and <b>83% more</b> pageviews than <A to={h("/vs-ga4/")}>GA4</A>.
         </>
       ),
       nt: "48 days, side by side with Shopify. Run the same check on your store.",
@@ -384,8 +384,8 @@ export function homeCopy(l: Locale) {
           h: "Every visitor, cookies or not",
           p: (
             <>
-              Accept or reject the banner, we measure them: Sealmetrics uses no cookies. At Incapto, GA4 missed 29% of
-              the visits we measured. <A to={h("/when-is-consent-required/")}>When consent applies</A>.
+              Accept or reject the banner, we measure them: Sealmetrics uses no cookies. At Incapto we recorded 41% more
+              visits than GA4. <A to={h("/when-is-consent-required/")}>When consent applies</A>.
             </>
           ),
         },

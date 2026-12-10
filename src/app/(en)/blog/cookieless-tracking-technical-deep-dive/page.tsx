@@ -82,7 +82,7 @@ const FAQ = [
   },
   {
     "question": "How accurate is Sealmetrics compared to Google Analytics?",
-    "answer": "Sealmetrics does not rely on cookies, so in EU markets it often reports more traffic than a cookie-based tool — by an amount specific to your site and your implementation. At Incapto, GA4 did not record 29% of real visits over 48 days, while Sealmetrics recorded 95.7% of real online orders (case study). Measure your own gap by running both for 30 days and checking each against a source neither controls."
+    "answer": "Sealmetrics does not rely on cookies, so in EU markets it often reports more traffic than a cookie-based tool — by an amount specific to your site and your implementation. At Incapto, over 48 days, Sealmetrics recorded 41% more visits than GA4 and 95.7% of real online orders (case study). Measure your own gap by running both for 30 days and checking each against a source neither controls."
   },
   {
     "question": "What about subdomains?",
@@ -261,7 +261,7 @@ export default function CookielessTrackingTechnicalDeepDivePage() {
             <p>Analytics data is hosted and processed only in the EU.</p>
             <h2 className={h2}>Data Accuracy</h2>
             <h3 className={h3}>Why the Numbers Differ</h3>
-            <p><strong>Cookie-based analytics</strong>: only the visitors who accept the banner are measured. Those who reject it or ignore it are lost, and browser protections such as Safari&apos;s ITP shorten what is kept for the rest. How large the gap is depends on the site — measure it side by side. In the <Link href="/case-studies/incapto" className={link}>Incapto case</Link> (a Shopify store, same site and same days), GA4 did not record 29% of real visits.</p>
+            <p><strong>Cookie-based analytics</strong>: only the visitors who accept the banner are measured. Those who reject it or ignore it are lost, and browser protections such as Safari&apos;s ITP shorten what is kept for the rest. How large the gap is depends on the site — measure it side by side. In the <Link href="/case-studies/incapto" className={link}>Incapto case</Link> (a Shopify store, same site and same days), Sealmetrics recorded 41% more visits than GA4.</p>
             <p><strong>Sealmetrics (cookieless)</strong>: visits whose browser runs the tracker are measured — most visits with a session identifier, and the few without one as isolated hits (each counted as a new entrance). Visits where the JavaScript never runs (JavaScript disabled, or an ad blocker that stops it) are not measured. How many visits that leaves depends on your implementation, including how your consent setup loads the tracker.</p>
             <div className="overflow-x-auto">
               <table className="w-full text-small border-collapse min-w-[600px]">

@@ -66,7 +66,7 @@ const requirements = [
     id: "req-2",
     title: "Cookieless, unsampled data",
     bar: "No cookies or device storage, no persistent identifier, not blocklisted, no sampling",
-    seal: "Cookieless; nothing stored on the device. In a 48-day parallel run on Shopify, GA4 missed 29% of visits while Sealmetrics recorded 96% of real orders",
+    seal: "Cookieless; nothing stored on the device. In a 48-day parallel run at Incapto (Shopify), Sealmetrics recorded 41% more visits than GA4 and 96% of real orders",
     score: 2,
   },
   {
@@ -450,7 +450,7 @@ export default function BestWebAnalyticsToolPage() {
                 , and how much depends on the store. On Incapto&rsquo;s Shopify
                 store, measured over 48 days, the gap was decisive:{" "}
                 <Link href="/case-studies/incapto" className={linkClass}>
-                  GA4 did not record 29% of visits
+                  Sealmetrics recorded 41% more visits than GA4
                 </Link>
                 .
               </p>
@@ -469,8 +469,8 @@ export default function BestWebAnalyticsToolPage() {
                   tone: "risk",
                 },
                 {
-                  value: "29%",
-                  label: "Of visits GA4 did not record at Incapto, measured over 48 days",
+                  value: "+41%",
+                  label: "More visits recorded by Sealmetrics than by GA4 at Incapto, measured over 48 days",
                   tone: "risk",
                 },
               ]}

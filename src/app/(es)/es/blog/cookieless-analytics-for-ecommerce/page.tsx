@@ -128,14 +128,14 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             presupuesto de un eCommerce. La analítica sin cookies cuenta visitas y pedidos sin
             guardar nada en el dispositivo, atribuye los ingresos a último clic por
             canal y se puede contrastar con los pedidos de la propia tienda: en la
-            tienda Shopify de Incapto, GA4 no registró el 29% de las visitas y
-            Sealmetrics registró el 96% de los pedidos reales.
+            tienda Shopify de Incapto, Sealmetrics registró un 41% más de visitas que
+            GA4 y el 96% de los pedidos reales.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
             <h2 className="font-serif text-body font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
-              <li>El rechazo del consentimiento, los ad-blockers y las restricciones de Safari se suman. Cuánto se llevan depende de la tienda y del canal. Medido en la tienda Shopify de Incapto durante 48 días, GA4 no registró el 29% de las visitas ni el 45% de las páginas vistas.</li>
+              <li>El rechazo del consentimiento, los ad-blockers y las restricciones de Safari se suman. Cuánto se llevan depende de la tienda y del canal. Medido en la tienda Shopify de Incapto durante 48 días, Sealmetrics registró un 41% más de visitas y un 83% más de páginas vistas que GA4.</li>
               <li>La analítica sin cookies cuenta eventos de forma agregada, sin identificadores persistentes ni seguimiento individual, y atribuye cada conversión a último clic por canal.</li>
               <li>No guarda nada en el dispositivo y no hay identificador persistente guardado (se vuelve a cifrar cada día en nuestros servidores). Si hace falta consentimiento depende de tu autoridad y de lo que midas; ver{" "}<Link href="/es/gdpr-analytics" className={link}>analítica y RGPD</Link>.</li>
               <li>La prueba que importa es el backend: en la medición en paralelo de Incapto, Sealmetrics registró el 96% de los pedidos reales de Shopify y el 97% de la facturación.</li>
@@ -204,7 +204,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
               Lo que enseña una medición es lo desigual que es: con las dos
               herramientas funcionando a la vez en la{" "}
               <Link href="/es/case-studies/incapto" className={link}>tienda Shopify de Incapto</Link>{" "}
-              durante 48 días, GA4 no registró el 29% de las visitas, y las campañas
+              durante 48 días, Sealmetrics registró un 41% más de visitas que GA4, y las campañas
               de pago perdieron entre tres y cinco veces más tráfico que el directo.
             </p>
 
@@ -291,7 +291,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
             <p>
               El valor de la analítica sin cookies crece con el tamaño de las
               decisiones de reparto por canal. Si un hueco como el que se midió en
-              Incapto —el 29% de las visitas sin registrar, y las campañas de pago
+              Incapto —Sealmetrics registró un 41% más de visitas que GA4, y las campañas de pago
               infravaloradas entre tres y cinco veces más que el tráfico directo— no
               cambiaría adónde va tu presupuesto, cambiar de analítica aporta poco.
             </p>

@@ -333,7 +333,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
       { when: "Day 30", title: "Compare visits and sales", body: "By channel and campaign. The gap between the two varies from site to site: that is why it has to be measured." },
       { when: "Before you start", title: "Estimate your loss", body: <>The <a className={link} href="/data-loss-calculator/">data loss calculator</a> gives you a first figure from your traffic and your acceptance rate.</> },
     ],
-    proof: { eyebrow: "Measured case · Incapto, Shopify store", value: "GA4 missed 29% of visits", body: "Over 48 days, Sealmetrics recorded 96% of real orders against the store's back office. Your figure will be different: measure it.", href: "/case-studies/incapto/", readCase: "Read the case" },
+    proof: { eyebrow: "Measured case · Incapto, Shopify store", value: "41% more visits than GA4", body: "Over 48 days, Sealmetrics recorded 96% of real orders against the store's back office. Your figure will be different: measure it.", href: "/case-studies/incapto/", readCase: "Read the case" },
   },
 
   faqTag: "FAQ",
@@ -569,7 +569,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
       { when: "Día 30", title: "Compara visitas y ventas", body: "Por canal y campaña. La diferencia entre las dos varía de un sitio a otro: por eso hay que medirla." },
       { when: "Antes de empezar", title: "Estima tu pérdida", body: <>La <a className={link} href="/es/data-loss-calculator/">calculadora de pérdida de datos</a> te da una primera cifra con tu tráfico y tu tasa de aceptación.</> },
     ],
-    proof: { eyebrow: "Caso medido · Incapto, tienda en Shopify", value: "GA4 no vio el 29% de las visitas", body: "En 48 días, Sealmetrics registró el 96% de los pedidos reales contra el back office de la tienda. Tu cifra será otra: mídela.", href: "/es/case-studies/incapto/", readCase: "Leer el caso" },
+    proof: { eyebrow: "Caso medido · Incapto, tienda en Shopify", value: "Un 41% más de visitas que GA4", body: "En 48 días, Sealmetrics registró el 96% de los pedidos reales contra el back office de la tienda. Tu cifra será otra: mídela.", href: "/es/case-studies/incapto/", readCase: "Leer el caso" },
   },
 
   faqTag: "Preguntas",

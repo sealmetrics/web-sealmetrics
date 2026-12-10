@@ -14,7 +14,7 @@ const TITLE = "Measured, Not Modelled — When GA4 Doesn't Reflect Reality";
 const DESCRIPTION =
   "GA4 misses a large, uneven share of EU traffic. What a Shopify store measured over 48 days showed, why it happens and how to measure your own gap.";
 const SOCIAL =
-  "On one Shopify store measured side by side for 48 days, GA4 did not record 29% of visits. Why it happens, what it costs and how to measure yours.";
+  "On one Shopify store measured side by side for 48 days, Sealmetrics recorded 41% more visits than GA4. Why it happens, what it costs and how to measure yours.";
 
 export const metadata: Metadata = {
   // Literal on purpose: generate-og-images.mjs reads the card title from it.

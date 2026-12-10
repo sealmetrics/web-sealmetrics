@@ -14,11 +14,11 @@ const TITLE = "Por qué GA4 no ve parte de tu tráfico";
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    "El rechazo de cookies, los bloqueadores y el navegador esconden a GA4 parte de tu tráfico. Cuánto depende de la tienda: en Incapto, el 29% de las visitas.",
+    "El rechazo de cookies, los bloqueadores y el navegador esconden a GA4 parte de tu tráfico. Según la tienda: en Incapto, Sealmetrics vio un 41% más de visitas.",
   openGraph: {
     title: TITLE,
     description:
-      "Consentimiento, bloqueadores y navegador esconden a GA4 parte de tu tráfico. El tamaño del hueco es de cada tienda: en Incapto, el 29% de las visitas.",
+      "Consentimiento, bloqueadores y navegador esconden a GA4 parte de tu tráfico. El hueco es de cada tienda: en Incapto, Sealmetrics vio un 41% más de visitas.",
     type: "article",
     url: "https://sealmetrics.com/es/blog/why-ga4-misses-traffic/",
     siteName: "Sealmetrics",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: TITLE,
-    description: "Consentimiento, bloqueadores y navegador esconden a GA4 parte de tu tráfico. El tamaño del hueco es de cada tienda: en Incapto, el 29% de las visitas.",
+    description: "Consentimiento, bloqueadores y navegador esconden a GA4 parte de tu tráfico. El hueco es de cada tienda: en Incapto, Sealmetrics vio un 41% más de visitas.",
     images: ["https://sealmetrics.com/og/es/blog/why-ga4-misses-traffic.png"],
   },
   alternates: {
@@ -74,7 +74,7 @@ export default function WhyGA4MissesTrafficPageEs() {
           <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>GA4 no ve parte de tu tráfico: el rechazo de cookies, los bloqueadores y las restricciones del navegador se llevan cada uno una parte, y el muestreo degrada lo que queda. Cuánto, depende de la tienda y del canal.</li>
             <li>En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y de quienes las aceptan, el 40% no lo hace en la primera página vista, que es donde se registra la fuente del tráfico.</li>
-            <li>En Incapto (Shopify, con Consent Mode, 48 días), GA4 no registró el 29% de las visitas ni el 45% de las páginas vistas. El tráfico extra que vio Sealmetrics fue del +11% en directo al +133% en social orgánico.</li>
+            <li>En Incapto (Shopify, con Consent Mode, 48 días), Sealmetrics registró un 41% más de visitas y un 83% más de páginas vistas que GA4. El tráfico extra que vio Sealmetrics fue del +11% en directo al +133% en social orgánico.</li>
             <li>Google Consent Mode v2 modela el dato que falta, pero no puede recuperar lo que nunca se recogió: estima, no mide.</li>
             <li>No hay un porcentaje universal. El único número que importa es el tuyo, medido en paralelo con GA4.</li>
           </ul>
@@ -240,12 +240,12 @@ export default function WhyGA4MissesTrafficPageEs() {
             </p>
             <div className="space-y-3 font-mono text-small">
               <div className="flex justify-between gap-4">
-                <span className="text-text-secondary">Visitas que GA4 no registró</span>
-                <span className="text-negative-light font-medium">29%</span>
+                <span className="text-text-secondary">Visitas: Sealmetrics frente a GA4</span>
+                <span className="text-acid-ink font-medium">+41%</span>
               </div>
               <div className="flex justify-between gap-4">
-                <span className="text-text-secondary">Páginas vistas que GA4 no registró</span>
-                <span className="text-negative-light font-medium">45%</span>
+                <span className="text-text-secondary">Páginas vistas: Sealmetrics frente a GA4</span>
+                <span className="text-acid-ink font-medium">+83%</span>
               </div>
               <div className="flex justify-between gap-4">
                 <span className="text-text-secondary">Tráfico extra visto en directo</span>

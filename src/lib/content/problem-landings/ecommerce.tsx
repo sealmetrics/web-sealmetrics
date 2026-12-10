@@ -72,7 +72,7 @@ export const ecommerceEn: ProblemLandingContent = {
     status: "Reconciled first",
     rows: [
       ["Real online-store orders recorded", "96%"],
-      ["Visits GA4 did not record", "29%"],
+      ["More visits than GA4 recorded", "+41%"],
       ["Paid campaigns, share of traffic", "GA4 50% · measured 62%"],
       ["Visits with no usable origin", "GA4 14% · measured 0.3%"],
     ],
@@ -113,8 +113,8 @@ export const ecommerceEn: ProblemLandingContent = {
       <>
         Measured, not estimated: when{" "}
         <Link className={link} href="/case-studies/incapto/">Incapto</Link> ran GA4
-        and Sealmetrics on its Shopify store for 48 days, GA4 did not record 29% of
-        visits and 45% of pageviews, while Sealmetrics recorded 96% of the real
+        and Sealmetrics on its Shopify store for 48 days, Sealmetrics recorded 41%
+        more visits and 83% more pageviews than GA4, and 96% of the real
         online-store orders. How GA4 fills part of that gap with estimates is
         covered under{" "}
         <Link className={link} href="/glossary/consent-mode-v2/">Consent Mode v2</Link>;
@@ -184,7 +184,7 @@ export const ecommerceEn: ProblemLandingContent = {
     body: "Incapto, a specialty coffee brand selling on Shopify, ran GA4 and Sealmetrics side by side. It reconciled both with its real orders first and only then compared channels. The case does not claim that Sealmetrics measures every visit; it reports what each tool recorded over the same days.",
     figures: [
       { value: "96%", label: "of real online-store orders recorded over 48 days, and 97% of revenue", client: "Incapto", href: "/case-studies/incapto/" },
-      { value: "29%", label: "of visits GA4 did not record over the same 48 days", client: "Incapto", href: "/case-studies/incapto/" },
+      { value: "+41%", label: "more visits recorded than GA4 over the same 48 days", client: "Incapto", href: "/case-studies/incapto/" },
       { value: "12 pts", label: "difference in paid campaigns' share of traffic, 50% in GA4 against 62%", client: "Incapto", href: "/case-studies/incapto/" },
     ],
     readCase: "Read the case",
@@ -258,7 +258,7 @@ export const ecommerceEs: ProblemLandingContent = {
     status: "Conciliado primero",
     rows: [
       ["Pedidos reales de la tienda registrados", "96%"],
-      ["Visitas que GA4 no registró", "29%"],
+      ["Visitas adicionales frente a GA4", "+41%"],
       ["Campañas de pago, cuota del tráfico", "GA4 50% · medido 62%"],
       ["Visitas sin origen utilizable", "GA4 14% · medido 0,3%"],
     ],
@@ -300,9 +300,9 @@ export const ecommerceEs: ProblemLandingContent = {
       <>
         Medido, no estimado: cuando{" "}
         <Link className={link} href="/es/case-studies/incapto/">Incapto</Link> midió
-        con GA4 y Sealmetrics su tienda Shopify durante 48 días, GA4 no registró el
-        29% de las visitas ni el 45% de las páginas vistas, mientras que Sealmetrics
-        registró el 96% de los pedidos reales de la tienda online. Por qué las
+        con GA4 y Sealmetrics su tienda Shopify durante 48 días, Sealmetrics registró
+        un 41% más de visitas y un 83% más de páginas vistas que GA4, y el 96% de
+        los pedidos reales de la tienda online. Por qué las
         herramientas que dependen del consentimiento pierden ese tráfico se explica en{" "}
         <Link className={link} href="/es/glossary/data-loss-in-analytics/">pérdida de datos en analítica</Link>;
         la instalación por plataforma está en{" "}
@@ -371,7 +371,7 @@ export const ecommerceEs: ProblemLandingContent = {
     body: "Incapto, marca de café de especialidad que vende en Shopify, midió con GA4 y Sealmetrics a la vez. Primero concilió las dos herramientas con sus pedidos reales y solo después comparó canales. El caso no afirma que Sealmetrics mida todas las visitas: informa de lo que registró cada herramienta en los mismos días.",
     figures: [
       { value: "96%", label: "de los pedidos reales de la tienda online registrados en 48 días, y el 97% de la facturación", client: "Incapto", href: "/es/case-studies/incapto/" },
-      { value: "29%", label: "de las visitas que GA4 no registró en esos mismos 48 días", client: "Incapto", href: "/es/case-studies/incapto/" },
+      { value: "+41%", label: "más visitas registradas que GA4 en esos mismos 48 días", client: "Incapto", href: "/es/case-studies/incapto/" },
       { value: "12 pts", label: "de diferencia en la cuota de tráfico de las campañas de pago: 50% en GA4 frente a 62%", client: "Incapto", href: "/es/case-studies/incapto/" },
     ],
     readCase: "Leer el caso",

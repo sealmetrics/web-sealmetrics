@@ -23,7 +23,7 @@ import { V5Page } from "@/components/v5";
  *
  * Sources (checked 9 Dec 2026):
  * - Case study /case-studies/incapto (case-studies.tsx): Shopify, 48 days,
- *   96.53% of revenue and 95.71% of orders recorded; GA4 missed 29% of visits.
+ *   96.53% of revenue and 95.71% of orders recorded; Sealmetrics recorded 41% more visits than GA4.
  * - Google Analytics Help 11161109, "Behavioral modeling for consent mode":
  *   machine learning models users who decline analytics cookies from similar
  *   users who accept; applied to users, sessions and new users, not to event
@@ -192,8 +192,8 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             <p>
               <strong>One case, with its limits.</strong> At Incapto, a Shopify store, Sealmetrics and GA4 ran side by
               side for 48 days (14 June to 31 July 2026). Sealmetrics recorded 96.53% of the revenue and 95.71% of the
-              orders in Shopify&apos;s Online Store channel, and over the same 48 days GA4 did not record 29% of the
-              visits Sealmetrics measured. This is one store and one period, not a market average. The full figures are
+              orders in Shopify&apos;s Online Store channel, and over the same 48 days Sealmetrics recorded 41% more
+              visits than GA4. This is one store and one period, not a market average. The full figures are
               in the <Link href="/case-studies/incapto" className={link}>Incapto case</Link>.
             </p>
             <p>

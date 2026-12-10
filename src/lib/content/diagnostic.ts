@@ -454,7 +454,7 @@ export function getAdSpendImpact(answers: QuizAnswers): {
 export function getIndustryContext(business: string): string {
   const contexts: Record<string, string> = {
     ecommerce:
-      "For eCommerce, every invisible session is a potential purchase you cannot attribute. When, as in our experience with clients, between 40% and 60% of traffic doesn't accept cookies, your best-performing channels may appear underperforming — leading you to cut budget from what actually drives revenue. On Incapto's Shopify store, measured in parallel for 48 days, GA4 did not record 29% of visits and 45% of pageviews.",
+      "For eCommerce, every invisible session is a potential purchase you cannot attribute. When, as in our experience with clients, between 40% and 60% of traffic doesn't accept cookies, your best-performing channels may appear underperforming — leading you to cut budget from what actually drives revenue. On Incapto's Shopify store, measured in parallel for 48 days, Sealmetrics recorded 41% more visits and 83% more pageviews than GA4.",
     leadgen:
       "In lead generation, the gap between reported and actual form completions directly affects cost-per-lead calculations. When half your traffic is invisible, you overvalue channels that happen to capture consenting users and undervalue channels that drive privacy-conscious prospects — often your most sophisticated buyers.",
     saas:

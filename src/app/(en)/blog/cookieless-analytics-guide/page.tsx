@@ -78,7 +78,7 @@ const FAQ = [
   },
   {
     "question": "How accurate is cookieless analytics compared to Google Analytics?",
-    "answer": "Different by design. Google Analytics measures only the visitors who accept its cookies; cookieless analytics does not rely on cookies and measures in aggregate. At Incapto, GA4 missed 29% of real visits over 48 days. Cookieless analytics is less detailed for user-level analysis across sessions."
+    "answer": "Different by design. Google Analytics measures only the visitors who accept its cookies; cookieless analytics does not rely on cookies and measures in aggregate. At Incapto, Sealmetrics recorded 41% more visits than GA4 over 48 days. Cookieless analytics is less detailed for user-level analysis across sessions."
   },
   {
     "question": "Can I use cookieless analytics and Google Analytics together?",
@@ -200,7 +200,7 @@ export default function CookielessAnalyticsGuidePage() {
             <p>One caution: a rejection rate is not a data loss rate. Rejection is measured among the people who engaged with the banner, and Consent Mode v2 models some of the unconsented traffic back in as estimates. Net of that, cookie-based tools lose the visitors who reject or ignore the cookie banner.</p>
             <h3 className={h3}>What the Gap Looks Like</h3>
             <p>In our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies. And of those who do, 40% don&apos;t accept on the first pageview. That is a consent figure, not a measure of what any tool loses.</p>
-            <p>The one comparison we can state as a number is a named case: at <strong>Incapto</strong>, a Shopify store running GA4 with Consent Mode, GA4 missed <strong>29% of real visits and 45% of real pageviews</strong> over 48 days, on the same site and the same days (<Link href="/case-studies/incapto" className={link}>case study</Link>).</p>
+            <p>The one comparison we can state as a number is a named case: at <strong>Incapto</strong>, a Shopify store running GA4 with Consent Mode, Sealmetrics recorded <strong>41% more visits and 83% more pageviews than GA4</strong> over 48 days, on the same site and the same days (<Link href="/case-studies/incapto" className={link}>case study</Link>).</p>
             <p>Volume is the lesser half of the problem: the missing visitors are not a random sample, so their absence doesn&apos;t merely shrink the numbers, it bends them. Measure the gap on your own site.</p>
             <h2 className={h2}>How Cookieless Analytics Works: Technical Deep Dive</h2>
             <h3 className={h3}>Session-Based Tracking Methodology</h3>
@@ -380,7 +380,7 @@ export default function CookielessAnalyticsGuidePage() {
             </blockquote>
             <h2 className={h2}>Common Misconceptions About Cookieless Analytics</h2>
             <h3 className={h3}>Misconception 1: &quot;Cookieless means less accurate data&quot;</h3>
-            <p><strong>Reality</strong>: cookie-based tools measure only the visitors who accept the banner, and those visitors are not a random sample of your audience. At Incapto, GA4 missed 29% of real visits over 48 days (<Link href="/case-studies/incapto" className={link}>case study</Link>).</p>
+            <p><strong>Reality</strong>: cookie-based tools measure only the visitors who accept the banner, and those visitors are not a random sample of your audience. At Incapto, Sealmetrics recorded 41% more visits than GA4 over 48 days (<Link href="/case-studies/incapto" className={link}>case study</Link>).</p>
             <h3 className={h3}>Misconception 2: &quot;You can&apos;t track conversions without cookies&quot;</h3>
             <p><strong>Reality</strong>: cookieless analytics records conversions within a session. What you can&apos;t do is attribute a conversion to a visit on another day — which needs a persistent identifier, and therefore consent.</p>
             <p><strong>Example</strong>: a user visits Monday, returns Tuesday and converts. Cookie-based analytics (with consent) can connect the two visits. Cookieless analytics sees two separate sessions and credits the conversion to Tuesday&apos;s source, last click. Attribution is different, not missing.</p>

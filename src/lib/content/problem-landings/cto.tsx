@@ -152,7 +152,7 @@ export const ctoEn: ProblemLandingContent = {
         <>
           When marketing asks why analytics disagrees with the store, the answer
           often is visitors the tag never recorded. On a Shopify store measured
-          side by side for 48 days, GA4 did not record 29% of visits — the case
+          side by side for 48 days, Sealmetrics recorded 41% more visits than GA4 — the case
           set out on{" "}
           <Link className={link} href="/complete-data/">the measured-data pillar</Link>.
         </>
@@ -219,7 +219,7 @@ export const ctoEn: ProblemLandingContent = {
     body: "Two measurements engineering can check: a dated weight comparison of analytics scripts, re-run on 27 August 2026, and a 48-day side-by-side run on a Shopify store reconciled with its real orders.",
     figures: [
       { value: "~202×", label: "larger: GA4's gtag.js against Sealmetrics' t.js, uncompressed, 3 Dec 2026", client: "Tracker measurement", href: "/blog/we-measured-every-analytics-script/" },
-      { value: "29%", label: "of visits GA4 did not record over 48 days on the same store", client: "Incapto", href: "/case-studies/incapto/" },
+      { value: "+41%", label: "more visits recorded than GA4 over 48 days on the same store", client: "Incapto", href: "/case-studies/incapto/" },
       { value: "96%", label: "of the store's real orders recorded over the same 48 days", client: "Incapto", href: "/case-studies/incapto/" },
     ],
     readCase: "Open",
@@ -356,8 +356,8 @@ export const ctoEs: ProblemLandingContent = {
         <>
           Cuando marketing pregunta por qué la analítica no coincide con la tienda,
           muchas veces la respuesta son visitas que la etiqueta nunca registró. En
-          una tienda Shopify medida en paralelo durante 48 días, GA4 no registró el
-          29% de las visitas, el caso que se explica en{" "}
+          una tienda Shopify medida en paralelo durante 48 días, Sealmetrics registró
+          un 41% más de visitas que GA4, el caso que se explica en{" "}
           <Link className={link} href="/es/complete-data/">el pilar de dato medido</Link>.
         </>
       )],
@@ -423,7 +423,7 @@ export const ctoEs: ProblemLandingContent = {
     body: "Dos mediciones que ingeniería puede comprobar: una comparación fechada del peso de los scripts de analítica, repetida el 27 de agosto de 2026, y 48 días de medición en paralelo en una tienda Shopify, conciliada con sus pedidos reales.",
     figures: [
       { value: "~202×", label: "más grande: gtag.js de GA4 frente a t.js de Sealmetrics, sin comprimir, 3 dic 2026", client: "Medición de trackers", href: "/es/blog/best-web-analytics-tool/" },
-      { value: "29%", label: "de las visitas que GA4 no registró en 48 días en la misma tienda", client: "Incapto", href: "/es/case-studies/incapto/" },
+      { value: "+41%", label: "más visitas registradas que GA4 en 48 días en la misma tienda", client: "Incapto", href: "/es/case-studies/incapto/" },
       { value: "96%", label: "de los pedidos reales de la tienda registrados en esos 48 días", client: "Incapto", href: "/es/case-studies/incapto/" },
     ],
     readCase: "Abrir",

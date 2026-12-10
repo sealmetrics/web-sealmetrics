@@ -33,8 +33,8 @@ export const productAnswer: Record<Locale, ReactNode> = {
       applies</a>). No persistent identifier is stored: the device hash computed in
       the browser is re-keyed on our servers with a daily key that is then
       destroyed, so visits cannot be linked across days. On Incapto&apos;s Shopify store,
-      over 48 days, Sealmetrics recorded 96.53% of real revenue, and GA4 did
-      not record 29% of the visits Sealmetrics measured. Reports update in
+      over 48 days, Sealmetrics recorded 96.53% of real revenue and 41%
+      more visits than GA4. Reports update in
       minutes, with no sampling. Revenue is attributed on last
       click, under one declared model your team can name and defend.
       Four layers run on the same defined inputs: collection, attribution, nine
@@ -55,8 +55,8 @@ export const productAnswer: Record<Locale, ReactNode> = {
       nuestros servidores con una clave diaria que después se destruye, así que
       no se pueden enlazar visitas de días distintos. En la tienda
       Shopify de Incapto, en 48 días, Sealmetrics registró el 96,53 % de la
-      facturación real, y GA4 no registró el 29 % de las visitas que midió
-      Sealmetrics. Los informes se actualizan en minutos, sin muestreo. Los
+      facturación real y un 41 % más de visitas que
+      GA4. Los informes se actualizan en minutos, sin muestreo. Los
       ingresos se atribuyen a último clic, bajo un modelo declarado que tu
       equipo puede nombrar y defender. Cuatro capas trabajan sobre las mismas
       entradas definidas: recogida, atribución, nueve superficies de reporting y
@@ -206,7 +206,7 @@ export const homeAnswer: ReactNode = (
     in aggregate, without setting a cookie or storing anything on the device,
     with no stored persistent identifier (the device hash is re-keyed daily
     on our servers). On Incapto&apos;s Shopify store, measured
-    over 48 days, GA4 did not record 29% of visits, and the size of that gap
+    over 48 days, Sealmetrics recorded 41% more visits than GA4, and the size of that gap
     depends on the store and the channel.
     Revenue is attributed on last click, and collection is first-party and server-side, hosted and processed only in the EU. It is built to be checked rather than believed: run it beside
     your current analytics and compare both totals against the revenue your

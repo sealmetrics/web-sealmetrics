@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "7 alternativas a GA4 para equipos de eCommerce en 2026",
     description:
-      "En una tienda medida, GA4 no registró el 29% de las visitas. Compara 7 alternativas por completitud del dato, precio y features.",
+      "En Incapto, Sealmetrics registró un 41% más de visitas que GA4. Compara 7 alternativas por completitud del dato, precio y features.",
     type: "article",
     images: [ogImageEs("/es/blog/ga4-alternatives-enterprise/")],
     url: "https://sealmetrics.com/es/blog/ga4-alternatives-enterprise/",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "7 alternativas a GA4 para equipos de eCommerce en 2026",
-    description: "En una tienda medida, GA4 no registró el 29% de las visitas. Compara 7 alternativas por completitud del dato, precio y features.",
+    description: "En Incapto, Sealmetrics registró un 41% más de visitas que GA4. Compara 7 alternativas por completitud del dato, precio y features.",
     images: [ogImageEs("/es/blog/ga4-alternatives-enterprise/")],
   },
   alternates: {
@@ -175,7 +175,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
                 restricciones del navegador se llevan cada uno una parte, y
                 cuánto depende de la tienda y del canal. En la tienda Shopify de
                 Incapto, medida durante 48 días,{" "}
-                <Link href="/es/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 no registró el 29% de las visitas</Link>
+                <Link href="/es/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics registró un 41% más de visitas que GA4</Link>
                 . La atribución de revenue construida sobre ese dato es
                 estructuralmente incompleta.
               </li>

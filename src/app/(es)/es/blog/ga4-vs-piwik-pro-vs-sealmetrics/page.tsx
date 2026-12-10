@@ -148,7 +148,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
               <li>GA4 es la opción por defecto de los equipos construidos alrededor de Google Ads. Sin consentimiento no mide nada en modo básico y modela usuarios y sesiones en modo avanzado, por encima de los umbrales de Google.</li>
               <li>Piwik PRO es la más amplia de las tres. Su privacidad es configurable, y su propia documentación es clara sobre el coste: con los dos identificadores desactivados, cada evento es una sesión nueva.</li>
               <li>Sealmetrics hace menos, a propósito: sin identificadores de usuario, sin gestor de etiquetas, sin gestor de consentimiento y solo con último clic. A cambio no guarda nada en el dispositivo y se concilia con los pedidos.</li>
-              <li>En la tienda Shopify de Incapto, GA4 con Consent Mode no registró el 29% de las visitas que Sealmetrics registró en los mismos 48 días.</li>
+              <li>En la tienda Shopify de Incapto, Sealmetrics registró en los mismos 48 días un 41% más de visitas que GA4 con Consent Mode.</li>
               <li>Evalúa con la configuración que realmente desplegarías, en paralelo y contra tus pedidos reales.</li>
             </ul>
           </div>
@@ -214,8 +214,8 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
               diarios con consentimiento, y ese dato modelado no llega a la exportación a
               BigQuery. En la{" "}
               <Link href="/es/case-studies/incapto" className={link}>tienda Shopify de Incapto</Link>,
-              GA4 con Consent Mode no registró el 29% de las visitas ni el 45% de las
-              páginas vistas en 48 días, y las campañas de pago pasaban del 62% del tráfico
+              Sealmetrics registró en 48 días un 41% más de visitas y un 83% más de páginas
+              vistas que GA4 con Consent Mode, y las campañas de pago pasaban del 62% del tráfico
               medido por Sealmetrics al 50% en GA4.
             </p>
             <p>

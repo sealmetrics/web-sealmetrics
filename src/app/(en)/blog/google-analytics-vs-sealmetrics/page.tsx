@@ -63,7 +63,7 @@ const FAQ = [
   },
   {
     "question": "How accurate is Sealmetrics compared to GA4?",
-    "answer": "Sealmetrics counts what GA4 cannot: it works without cookies and reads the campaign from the URL on every pageview, so visits GA4 files as Direct keep their source. The measured case: at Incapto, over 48 days on Shopify, GA4 did not record 29% of real visits, while Sealmetrics recorded 96.53% of the revenue and 95.71% of the orders Shopify recorded. Check it on your own site: run both for 30 days and compare each against your orders, Search Console clicks or your ad platform's click counts."
+    "answer": "Sealmetrics counts what GA4 cannot: it works without cookies and reads the campaign from the URL on every pageview, so visits GA4 files as Direct keep their source. The measured case: at Incapto, over 48 days on Shopify, Sealmetrics recorded 41% more visits than GA4, plus 96.53% of the revenue and 95.71% of the orders Shopify recorded. Check it on your own site: run both for 30 days and compare each against your orders, Search Console clicks or your ad platform's click counts."
   },
   {
     "question": "Can I run both at the same time?",
@@ -226,7 +226,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
               <p>&quot;The data Sealmetrics delivers is agnostic, unbiased and neutral. There&apos;s no black box.&quot; — Toni Andújar, Digital &amp; Direct Sales Director, Palladium Hotel Group</p>
             </blockquote>
             <h3 className={h3}>A measured gap, not a multiplier</h3>
-            <p>In the <Link href="/case-studies/incapto" className={link}>Incapto case</Link> — one Shopify store using Consent Mode, same site and same days — GA4 did not record 29% of real visits, and Sealmetrics recorded 96.53% of the revenue Shopify recorded. That is a measured gap, not a multiplier, and the difference matters because inflated claims are easy to find in this category.</p>
+            <p>In the <Link href="/case-studies/incapto" className={link}>Incapto case</Link> — one Shopify store using Consent Mode, same site and same days — Sealmetrics recorded 41% more visits than GA4 and 96.53% of the revenue Shopify recorded. That is a measured gap, not a multiplier, and the difference matters because inflated claims are easy to find in this category.</p>
             <p>Cookie rejection rates don&apos;t translate one-to-one into missing traffic. Consent Mode v2 models part of the gap, some rejected visitors are returning users GA4 has already counted, and rejection varies enormously by market, industry and banner design. A 50% rejection rate does not mean GA4 shows you half your traffic; the real shortfall is usually smaller, and always specific to your site.</p>
             <p>So treat any multiplier you read as a prompt to measure, not as a forecast. Run both tools in parallel for 30 days, compare Sealmetrics entrances against GA4 sessions, and sanity-check both against a source neither vendor controls: Search Console clicks for organic, or your ad platform&apos;s own click counts for paid. <strong>Your own gap is the number worth acting on</strong>, and 30 days is enough to see it.</p>
             <p>The attribution finding often matters more than the volume one anyway. Palladium&apos;s 35% of GA4 booking events without a campaign or channel wasn&apos;t traffic that went unrecorded — it arrived and converted, but couldn&apos;t be credited to anything.</p>

@@ -133,7 +133,7 @@ export default function CookielessAnalyticsForDtcPageEs() {
             <h2 className="font-serif text-body font-medium text-text-primary mb-3">Conclusiones clave</h2>
             <ul className={`text-small leading-[1.7] text-text-secondary ${dashList}`}>
               <li>Analítica sin cookies: sin cookies, sin localStorage, sin guardar nada en el dispositivo, sin identificador persistente y sin seguimiento entre webs. &ldquo;Sin consentimiento&rdquo; es una conclusión jurídica que va aparte y depende de tu autoridad y de lo que midas.</li>
-              <li>Para una marca DTC, la analítica que depende del consentimiento deja fuera parte del reparto por canal: en la tienda Shopify de Incapto, GA4 no registró el 29% de las visitas.</li>
+              <li>Para una marca DTC, la analítica que depende del consentimiento deja fuera parte del reparto por canal: en la tienda Shopify de Incapto, Sealmetrics registró un 41% más de visitas que GA4.</li>
               <li>Convive con los píxeles publicitarios de Meta y Google Ads, que siguen necesitando consentimiento.</li>
               <li>Los totales se contrastan con el backend: en los 48 días de medición en paralelo de Incapto, Sealmetrics registró el 96% de los pedidos reales y el 97% de la facturación.</li>
               <li>La atribución de ingresos es una finalidad distinta de la medición de audiencia; pide a tu DPO que evalúe el despliegue con el DPA.</li>

@@ -175,7 +175,7 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
               <li>GA4 is the default for teams built around Google Ads. Without consent it measures nothing in basic mode and models users and sessions in advanced mode above Google&apos;s thresholds.</li>
               <li>Piwik PRO is the broadest of the three. Its privacy is configurable, and its own documentation is clear about the trade-off: with both identifiers off, each event is a new session.</li>
               <li>Sealmetrics does less, on purpose: no user identifiers, no tag manager, no consent manager, last click only. In exchange it stores nothing on the device and reconciles with orders.</li>
-              <li>On Incapto&apos;s Shopify store, GA4 with Consent Mode did not record 29% of the visits Sealmetrics recorded over the same 48 days.</li>
+              <li>On Incapto&apos;s Shopify store, Sealmetrics recorded 41% more visits than GA4 with Consent Mode over the same 48 days.</li>
               <li>Evaluate with the configuration you would actually deploy, side by side, against your real orders.</li>
             </ul>
           </div>
@@ -237,8 +237,7 @@ export default function Ga4VsPiwikProVsSealmetricsPage() {
               above 1,000 denied events a day and 1,000 consented daily users, and the
               modelled data does not reach the BigQuery export. On{" "}
               <Link href="/case-studies/incapto" className={link}>Incapto&apos;s Shopify store</Link>,
-              GA4 with Consent Mode did not record 29% of visits or 45% of pageviews over
-              48 days, and paid campaigns fell from 62% of traffic measured by Sealmetrics
+              over 48 days, Sealmetrics recorded 41% more visits and 83% more pageviews than GA4 with Consent Mode, and paid campaigns fell from 62% of traffic measured by Sealmetrics
               to 50% in GA4.
             </p>
             <p>

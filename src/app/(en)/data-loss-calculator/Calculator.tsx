@@ -67,7 +67,7 @@ const COPY = {
     rangeLine: (attHi: string, attLo: string) =>
       `Across our client range (40–60% rejection): ${attHi}–${attLo} of visits credited to their real source.`,
     visitsLine: (att: string, real: string, noSource: string, unseen: string) => [`Of your `, real, ` monthly visits, about `, att, ` would reach GA4 with their source, `, noSource, ` without it, and `, unseen, ` not at all.`],
-    incapto: "At Incapto (Shopify, Consent Mode), measured: GA4 missed 29% of visits — Consent Mode and your setup change the number. Measure your own store.",
+    incapto: "At Incapto (Shopify, Consent Mode), measured: Sealmetrics recorded 41% more visits than GA4 — Consent Mode and your setup change the number. Measure your own store.",
     incaptoHref: "/case-studies/incapto/",
     revenueTitle: "Revenue GA4 would not tie to its source",
     month: "This month",
@@ -149,7 +149,7 @@ const COPY = {
     rangeLine: (attHi: string, attLo: string) =>
       `En nuestro rango con clientes (40–60% de rechazo): entre el ${attHi} y el ${attLo} de las visitas, atribuidas a su fuente real.`,
     visitsLine: (att: string, real: string, noSource: string, unseen: string) => [`De tus `, real, ` visitas mensuales, unas `, att, ` llegarían a GA4 con su fuente, `, noSource, ` sin ella y `, unseen, ` no llegarían.`],
-    incapto: "En Incapto (Shopify, con Consent Mode), medido: GA4 no registró el 29% de las visitas — Consent Mode y tu configuración cambian la cifra. Mide tu propia tienda.",
+    incapto: "En Incapto (Shopify, con Consent Mode), medido: Sealmetrics registró un 41% más de visitas que GA4 — Consent Mode y tu configuración cambian la cifra. Mide tu propia tienda.",
     incaptoHref: "/es/case-studies/incapto/",
     revenueTitle: "Ingresos que GA4 no ligaría a su fuente",
     month: "Este mes",

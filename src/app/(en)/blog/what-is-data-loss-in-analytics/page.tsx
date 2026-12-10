@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "What Is Data Loss in Analytics?",
     description:
-      "The 4 causes of analytics data loss, how they compound, and the 29% of visits GA4 missed at Incapto over 48 days.",
+      "The 4 causes of analytics data loss, how they compound, and why Sealmetrics recorded 41% more visits than GA4 at Incapto over 48 days.",
     type: "article",
     url: "https://sealmetrics.com/blog/what-is-data-loss-in-analytics/",
     siteName: "Sealmetrics",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "What Is Data Loss in Analytics?",
-    description: "The 4 causes of analytics data loss, how they compound, and the 29% of visits GA4 missed at Incapto over 48 days.",
+    description: "The 4 causes of analytics data loss, how they compound, and why Sealmetrics recorded 41% more visits than GA4 at Incapto over 48 days.",
     images: ["https://sealmetrics.com/og/blog/what-is-data-loss-in-analytics.png"],
   },
   alternates: {
@@ -66,7 +66,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             Key Takeaways
           </h2>
           <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
-            <li>Analytics data loss compounds through 4 layers: consent rejection, ad blockers, browser restrictions (ITP/ETP) and data sampling. How much each removes depends on the store and the channel. At Incapto, measured over 48 days on Shopify, GA4 did not record 29% of visits.</li>
+            <li>Analytics data loss compounds through 4 layers: consent rejection, ad blockers, browser restrictions (ITP/ETP) and data sampling. How much each removes depends on the store and the channel. At Incapto, measured over 48 days on Shopify, Sealmetrics recorded 41% more visits than GA4.</li>
             <li>Data loss is not inaccuracy — an inaccurate tool misattributes a visit, but a tool with data loss has no record the visit happened at all.</li>
             <li>Revenue attribution built on partial data systematically over-credits channels correlated with cookie acceptance and under-credits channels used by privacy-conscious visitors.</li>
             <li>First-party cookieless collection does not rely on cookies, so it addresses the cookie-related causes of data loss together: nothing stored on the device, far less ad-blocker exposure, no third-party cookie restrictions, no sampling.</li>
@@ -78,7 +78,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
             Open your analytics dashboard. The number it shows for
             yesterday&rsquo;s traffic is almost certainly too low. On
             Incapto&rsquo;s Shopify store, measured side by side for 48 days,{" "}
-            <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 did not record 29% of visits and 45% of pageviews</Link>
+            <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics recorded 41% more visits and 83% more pageviews than GA4</Link>
             . Most analytics tools report a fraction of real traffic, and the
             gap between reported numbers and reality is growing every year.
           </p>
@@ -228,8 +228,8 @@ export default function WhatIsDataLossInAnalyticsPage() {
           <div className="p-6 bg-paper-white border border-warm-100 rounded-box my-6">
             <div className="space-y-4">
               {[
-                { stage: "Visits GA4 did not record", value: "29%", color: "text-negative-light" },
-                { stage: "Pageviews GA4 did not record", value: "45%", color: "text-negative-light" },
+                { stage: "Extra visits Sealmetrics recorded, all channels", value: "+41%", color: "text-acid-ink" },
+                { stage: "Extra pageviews Sealmetrics recorded, all channels", value: "+83%", color: "text-acid-ink" },
                 { stage: "Extra traffic Sealmetrics saw in direct", value: "+11%", color: "text-text-primary" },
                 { stage: "Extra traffic Sealmetrics saw in organic search", value: "+62%", color: "text-text-primary" },
                 { stage: "Extra traffic Sealmetrics saw in organic social", value: "+133%", color: "text-text-primary" },
@@ -287,7 +287,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
               Revenue attribution
             </Link>{" "}
             is only as good as the traffic it is computed on. When a large share of visitors is
-            invisible &mdash; 29% of visits at Incapto &mdash; your attribution model only sees conversions
+            invisible &mdash; at Incapto, Sealmetrics recorded 41% more visits than GA4 &mdash; your attribution model only sees conversions
             from the visitors who accepted cookies, were not blocked, and were
             not sampled. This biased
             sample systematically over-credits channels that correlate with

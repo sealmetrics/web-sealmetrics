@@ -113,7 +113,7 @@ export default function Page() {
             <h2 className="font-serif text-body font-medium text-text-primary mb-3">Key Takeaways</h2>
             <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
               <li>Cookieless analytics = no cookies, no localStorage, nothing stored on the device, no persistent identifier, no cross-site tracking. Whether consent is required is a legal conclusion on top of that, and it depends on your authority and on what you measure.</li>
-              <li>For DTC brands, consent-gated tools miss part of the channel picture in Europe — on Incapto&apos;s Shopify store, GA4 did not record 29% of visits.</li>
+              <li>For DTC brands, consent-gated tools miss part of the channel picture in Europe — on Incapto&apos;s Shopify store, Sealmetrics recorded 41% more visits than GA4.</li>
               <li>It works alongside advertising pixels (Meta, Google Ads), which stay consent-gated.</li>
               <li>Totals can be checked against the backend: in Incapto&apos;s 48-day parallel run on Shopify, Sealmetrics recorded 96% of real orders and 97% of revenue.</li>
               <li>Revenue attribution is a separate purpose from audience measurement; have your DPO assess the deployment with the DPA.</li>

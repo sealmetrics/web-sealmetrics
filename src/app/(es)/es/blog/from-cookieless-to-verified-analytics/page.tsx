@@ -173,8 +173,8 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
             <p>
               <strong>Un caso, con sus límites.</strong> En Incapto, una tienda Shopify, Sealmetrics y GA4 midieron en
               paralelo durante 48 días (del 14 de junio al 31 de julio de 2026). Sealmetrics registró el 96,53 % de los
-              ingresos y el 95,71 % de los pedidos del canal Online Store de Shopify, y en esos mismos 48 días GA4 no
-              registró el 29 % de las visitas que midió Sealmetrics. Es una tienda y un periodo, no una media del
+              ingresos y el 95,71 % de los pedidos del canal Online Store de Shopify, y en esos mismos 48 días registró
+              un 41 % más de visitas que GA4. Es una tienda y un periodo, no una media del
               mercado. Las cifras completas están en el{" "}
               <Link href="/es/case-studies/incapto" className={link}>caso de Incapto</Link>.
             </p>

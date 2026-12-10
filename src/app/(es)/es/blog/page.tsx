@@ -156,7 +156,7 @@ const ES_TRANSLATIONS: Record<string, { title: string; description: string; cate
   },
   "why-ga4-misses-traffic": {
     title: "Por qué GA4 no ve parte de tu tráfico",
-    description: "El rechazo de cookies, los bloqueadores y el navegador esconden a GA4 parte de tu tráfico. Cuánto depende de la tienda: en Incapto, el 29% de las visitas.",
+    description: "El rechazo de cookies, los bloqueadores y el navegador esconden a GA4 parte de tu tráfico. Según la tienda: en Incapto, Sealmetrics vio un 41% más de visitas.",
     category: "Calidad del dato",
     readTime: "7 min",
   },

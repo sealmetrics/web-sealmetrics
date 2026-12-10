@@ -71,7 +71,7 @@ export default function AdBlockerAnalyticsImpactPage() {
             Ad blocker use is uneven: higher on desktop than on mobile, and higher among technical audiences than among general shoppers. It is also not the only loss. For a consent-gated tool it stacks on top of <Link href="/glossary/consent-management-platform" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">consent banner</Link> rejection (in our experience with clients, between 40% and 60% of traffic doesn&rsquo;t accept cookies) and on browser tracking restrictions. How much they remove together depends on the site:
           </p>
           <p>
-            &mdash; Measured on <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto&rsquo;s Shopify store over 48 days</Link>: GA4 did not record 29% of visits
+            &mdash; Measured on <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Incapto&rsquo;s Shopify store over 48 days</Link>: Sealmetrics recorded 41% more visits than GA4
           </p>
           <p>
             This is not a rounding error. It means marketing teams making budget decisions on a fragment of their real data &mdash; a problem that compounds across every report, every attribution model, and every ROI calculation.

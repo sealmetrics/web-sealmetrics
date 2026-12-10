@@ -222,7 +222,7 @@ export const financeEn: ProblemLandingContent = {
     figures: [
       { value: "Annex 2", label: "security measures: encryption, pseudonymisation, per-client isolation, retention by TTL and logged access", client: "Data Processing Agreement", href: "/dpa/" },
       { value: "0", label: "security certifications claimed: no ISO 27001, no SOC 2; the controls are documented instead", client: "Security overview", href: "/security/" },
-      { value: "29%", label: "of visits GA4 did not record over 48 days on a Shopify store; eCommerce context, not a finance result", client: "Incapto · eCommerce", href: "/case-studies/incapto/" },
+      { value: "+41%", label: "more visits recorded than GA4 over 48 days on a Shopify store; eCommerce context, not a finance result", client: "Incapto · eCommerce", href: "/case-studies/incapto/" },
     ],
     readCase: "Open",
   },
@@ -422,7 +422,7 @@ export const financeEs: ProblemLandingContent = {
     figures: [
       { value: "Anexo 2", label: "medidas de seguridad: cifrado, seudonimización, aislamiento por cliente, conservación por TTL y accesos registrados", client: "Contrato de encargo de tratamiento", href: "/es/dpa/" },
       { value: "0", label: "certificaciones de seguridad declaradas: ni ISO 27001 ni SOC 2; en su lugar, los controles están documentados", client: "Visión general de seguridad", href: "/es/security/" },
-      { value: "29%", label: "de las visitas que GA4 no registró en 48 días en una tienda Shopify; contexto de eCommerce, no un resultado financiero", client: "Incapto · eCommerce", href: "/es/case-studies/incapto/" },
+      { value: "+41%", label: "más visitas registradas que GA4 en 48 días en una tienda Shopify; contexto de eCommerce, no un resultado financiero", client: "Incapto · eCommerce", href: "/es/case-studies/incapto/" },
     ],
     readCase: "Abrir",
   },

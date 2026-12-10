@@ -14,7 +14,7 @@ import { START_LABEL, START_PATH } from "@/lib/start";
  * Facts: attribution is last click per session; Sealmetrics sends no
  * conversions to ad platforms and imports no spend (docs, as verified for the
  * integration pages). Figures from case-studies.tsx only: Incapto (96%/97%,
- * 29%, paid share 50% vs 62%, channel deltas), Palladium (40%, +165%),
+ * +41% visits vs GA4, paid share 50% vs 62%, channel deltas), Palladium (40%, +165%),
  * Dreamplace (15–20% more sales attributed, second quote approved).
  *
  * Removed from the old VerticalPageV3 version: "+30–70% traffic recovered"

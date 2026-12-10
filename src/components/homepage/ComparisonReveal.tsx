@@ -84,7 +84,7 @@ export function ComparisonReveal({ answers }: ComparisonRevealProps) {
 
         {/* Social proof */}
         <p className="text-small text-text-secondary text-center mt-6">
-          Measured case: over 48 days at Incapto, GA4 missed 29% of visits.
+          Measured case: over 48 days at Incapto, Sealmetrics recorded 41% more visits than GA4.
           Your figure will be different: measure it.
         </p>
       </div>

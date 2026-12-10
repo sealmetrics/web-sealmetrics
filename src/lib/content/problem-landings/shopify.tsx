@@ -39,7 +39,7 @@ export const shopifyEn: ProblemLandingContent = {
   eyebrow: "Platform · Shopify",
   h1: <>Shopify knows every order.<br />GA4 misses<br /><em>the traffic behind them.</em></>,
   heroBody:
-    "On Incapto's Shopify store, GA4 did not record 29% of visits over 48 days, and the visitors it missed browsed twice as deep. Sealmetrics installs from the Shopify App Store with no theme code, confirms every purchase server-side through Shopify's webhook, and recorded 96% of Incapto's real online-store orders.",
+    "On Incapto's Shopify store, Sealmetrics recorded 41% more visits than GA4 over 48 days, and the visitors GA4 missed browsed twice as deep. Sealmetrics installs from the Shopify App Store with no theme code, confirms every purchase server-side through Shopify's webhook, and recorded 96% of Incapto's real online-store orders.",
   heroPrimary: { label: "See the install", href: "#method" },
   heroSecondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
   heroMicro: "Shopify App Store · no theme code · no cookies · purchases by webhook · EU-hosted",
@@ -57,8 +57,8 @@ export const shopifyEn: ProblemLandingContent = {
     rows: [
       ["Real orders recorded", "96%"],
       ["Real revenue recorded", "97%"],
-      ["Visits GA4 did not record", "29%"],
-      ["Pageviews GA4 did not record", "45%"],
+      ["More visits than GA4 recorded", "+41%"],
+      ["More pageviews than GA4 recorded", "+83%"],
     ],
     foot: "Online Store orders only · GA4 + Consent Mode vs Sealmetrics · 14 Jun–31 Jul 2026",
   },
@@ -74,7 +74,7 @@ export const shopifyEn: ProblemLandingContent = {
       server-side from the webhook, they do not depend on a thank-you page
       loading, and nothing is stored on the shopper&apos;s device. On Incapto&apos;s Shopify store, measured side by
       side with GA4 for 48 days, Sealmetrics recorded 96% of real online-store
-      orders and 97% of revenue, while GA4 did not record 29% of visits. Order
+      orders and 97% of revenue, and 41% more visits than GA4. Order
       IDs are not stored, so reconciliation with Shopify is done on totals and
       channels, not order by order.
     </p>
@@ -163,7 +163,7 @@ export const shopifyEn: ProblemLandingContent = {
     body: "Incapto sells specialty coffee on Shopify. It ran GA4 and Sealmetrics on the same store for the same days, reconciled both against Shopify's orders first, and only then compared traffic and channels.",
     figures: [
       { value: "96%", label: "of real Online Store orders recorded, and 97% of revenue", client: "Incapto", href: "/case-studies/incapto/" },
-      { value: "29%", label: "of real visits that appeared in no GA4 report", client: "Incapto", href: "/case-studies/incapto/" },
+      { value: "+41%", label: "more visits recorded than GA4 over 48 days", client: "Incapto", href: "/case-studies/incapto/" },
       { value: "12 pts", label: "gap in paid campaigns' share of traffic, 50% in GA4 against 62%", client: "Incapto", href: "/case-studies/incapto/" },
     ],
     readCase: "Read the case",
@@ -221,7 +221,7 @@ export const shopifyEs: ProblemLandingContent = {
   eyebrow: "Plataforma · Shopify",
   h1: <>Shopify conoce cada pedido.<br />GA4 pierde<br /><em>el tráfico que hay detrás.</em></>,
   heroBody:
-    "En la tienda Shopify de Incapto, GA4 no registró el 29% de las visitas en 48 días, y quienes se le escaparon navegaban el doble. Sealmetrics se instala desde la Shopify App Store sin tocar el código del tema, confirma cada compra en servidor con el webhook de Shopify y registró el 96% de los pedidos reales de la tienda online de Incapto.",
+    "En la tienda Shopify de Incapto, Sealmetrics registró un 41% más de visitas que GA4 en 48 días, y quienes se le escaparon a GA4 navegaban el doble. Sealmetrics se instala desde la Shopify App Store sin tocar el código del tema, confirma cada compra en servidor con el webhook de Shopify y registró el 96% de los pedidos reales de la tienda online de Incapto.",
   heroPrimary: { label: "Ver la instalación", href: "#method" },
   heroSecondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
   heroMicro: "Shopify App Store · sin código en el tema · sin cookies · compras por webhook · alojado en la UE",
@@ -239,8 +239,8 @@ export const shopifyEs: ProblemLandingContent = {
     rows: [
       ["Pedidos reales registrados", "96%"],
       ["Facturación real registrada", "97%"],
-      ["Visitas que GA4 no registró", "29%"],
-      ["Páginas vistas que GA4 no registró", "45%"],
+      ["Visitas adicionales frente a GA4", "+41%"],
+      ["Páginas vistas adicionales frente a GA4", "+83%"],
     ],
     foot: "Solo pedidos de la tienda online · GA4 + Consent Mode frente a Sealmetrics · 14 jun–31 jul 2026",
   },
@@ -256,8 +256,8 @@ export const shopifyEs: ProblemLandingContent = {
       servidor desde el webhook, no dependen de que cargue la página de gracias,
       y no se guarda nada en el dispositivo del comprador. En la tienda Shopify de Incapto, medida en paralelo con GA4
       durante 48 días, Sealmetrics registró el 96% de los pedidos reales de la
-      tienda online y el 97% de la facturación, mientras GA4 no registraba el 29%
-      de las visitas. No se guardan los ID de pedido, así que la conciliación con
+      tienda online y el 97% de la facturación, y un 41% más de visitas que
+      GA4. No se guardan los ID de pedido, así que la conciliación con
       Shopify se hace sobre totales y canales, no pedido a pedido.
     </p>
   ),
@@ -344,7 +344,7 @@ export const shopifyEs: ProblemLandingContent = {
     body: "Incapto vende café de especialidad en Shopify. Ejecutó GA4 y Sealmetrics en la misma tienda los mismos días, concilió primero ambos con los pedidos de Shopify y solo después comparó tráfico y canales.",
     figures: [
       { value: "96%", label: "de los pedidos reales de la tienda online registrados, y el 97% de la facturación", client: "Incapto", href: "/es/case-studies/incapto/" },
-      { value: "29%", label: "de las visitas reales que no aparecían en ningún informe de GA4", client: "Incapto", href: "/es/case-studies/incapto/" },
+      { value: "+41%", label: "más visitas registradas que GA4 en 48 días", client: "Incapto", href: "/es/case-studies/incapto/" },
       { value: "12 pts", label: "de diferencia en el peso de las campañas de pago: 50% en GA4 frente a 62%", client: "Incapto", href: "/es/case-studies/incapto/" },
     ],
     readCase: "Leer el caso",

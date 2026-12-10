@@ -119,8 +119,8 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
       ["01", "The banner decides what you can measure", (
         <>
           Every visitor who rejects a consent-based tool disappears from its
-          reports. On a Shopify store measured side by side for 48 days, GA4 did
-          not record 29% of visits — a gap explained in the{" "}
+          reports. On a Shopify store measured side by side for 48 days, Sealmetrics
+          recorded 41% more visits than GA4 — a gap explained in the{" "}
           <Link className={link} href="/complete-data/">measurement-gap guide</Link>.
         </>
       )],
@@ -316,7 +316,7 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
         <>
           Cada visitante que rechaza una herramienta con consentimiento desaparece
           de sus informes. En una tienda Shopify medida en paralelo durante 48
-          días, GA4 no registró el 29% de las visitas, un hueco que se explica en la{" "}
+          días, Sealmetrics registró un 41% más de visitas que GA4, un hueco que se explica en la{" "}
           <Link className={link} href="/es/complete-data/">guía sobre el hueco de medición</Link>.
         </>
       )],

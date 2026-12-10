@@ -212,7 +212,7 @@ export default function ConsentModeV2Page() {
               <li><strong>A lawful basis.</strong> Consent Mode transmits a choice; it does not make the processing behind it lawful. That assessment sits with <Link href="/glossary/gdpr-analytics-compliance" className={link}>GDPR analytics compliance</Link> and the <Link href="/glossary/eprivacy-directive" className={link}>ePrivacy Directive</Link>.</li>
             </ul>
             <p>
-              Incapto, a Shopify store running GA4 with Consent Mode, is a measured example of the gap. Rosa Tomàs, its B2C Acquisition Manager, put it this way: &ldquo;Consent Mode left us with a structural blind spot: we knew there was traffic we were not seeing, but we had no way to size it.&rdquo; When the team ran Sealmetrics next to GA4 for 48 days, GA4 did not record 29% of visits. In a later ten-day window, 14% of GA4 visits had no usable origin, against 0.3% in Sealmetrics. The details are in the{" "}
+              Incapto, a Shopify store running GA4 with Consent Mode, is a measured example of the gap. Rosa Tomàs, its B2C Acquisition Manager, put it this way: &ldquo;Consent Mode left us with a structural blind spot: we knew there was traffic we were not seeing, but we had no way to size it.&rdquo; When the team ran Sealmetrics next to GA4 for 48 days, Sealmetrics recorded 41% more visits than GA4. In a later ten-day window, 14% of GA4 visits had no usable origin, against 0.3% in Sealmetrics. The details are in the{" "}
               <Link href="/case-studies/incapto" className={link}>Incapto case study</Link>, and the wider picture in{" "}
               <Link href="/glossary/data-loss-in-analytics" className={link}>data loss in analytics</Link>.
             </p>

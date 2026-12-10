@@ -323,7 +323,7 @@ export default function OmnibusShortPage() {
               data loss problem that already keeps part of your traffic out of GA4
             </Link>
             . On Incapto&apos;s Shopify store, measured side by side over 48 days,{" "}
-            <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 did not record 29% of visits</Link>
+            <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics recorded 41% more visits than GA4</Link>
             .
           </p>
 

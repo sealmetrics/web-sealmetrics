@@ -70,7 +70,7 @@ export default function GA4DataSamplingPage() {
           <ul className="space-y-2 text-small leading-[1.7] text-text-secondary list-none pl-0 [&>li]:relative [&>li]:pl-6 [&>li]:before:content-['—'] [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:text-text-tertiary">
             <li>GA4 applies data sampling in Exploration reports when data exceeds internal thresholds — the free version has lower thresholds than GA360.</li>
             <li>Sampled data can reverse campaign performance rankings: Campaign A with 342 real conversions could be estimated at 310 while Campaign B with 298 shows as 320.</li>
-            <li>Before sampling even begins, GA4 has already lost part of your EU traffic to consent rejection, ad blockers, and browser restrictions — how much depends on the store; at Incapto, measured on Shopify over 48 days, it was 29% of visits. You are making decisions based on an estimate of a fraction.</li>
+            <li>Before sampling even begins, GA4 has already lost part of your EU traffic to consent rejection, ad blockers, and browser restrictions — how much depends on the store; at Incapto, measured on Shopify over 48 days, Sealmetrics recorded 41% more visits than GA4. You are making decisions based on an estimate of a fraction.</li>
             <li>Cookieless analytics counts sessions without cookies or sampling — when you see 72,847 visitors, that is 72,847 counted sessions, not a projection.</li>
           </ul>
         </div>
@@ -163,7 +163,7 @@ export default function GA4DataSamplingPage() {
           <p>
             How much is lost varies by site. On Incapto&apos;s Shopify store,
             where GA4 with Consent Mode and Sealmetrics ran side by side for 48 days,{" "}
-            <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">GA4 did not record 29% of visits and 45% of pageviews</Link>
+            <Link href="/case-studies/incapto" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">Sealmetrics recorded 41% more visits and 83% more pageviews than GA4</Link>
             . Sampling then degrades the accuracy of whatever is
             left. You are making decisions based on an estimate of a fraction.
           </p>

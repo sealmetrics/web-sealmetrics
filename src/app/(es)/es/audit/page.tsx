@@ -91,7 +91,7 @@ export default function Page() {
             <Link href="/es/case-studies/incapto" className="underline">
               tienda Shopify de Incapto, medida durante 48 días
             </Link>
-            , no registró el 29% de las visitas. Y en nuestra experiencia con
+            , Sealmetrics registró un 41% más de visitas que GA4. Y en nuestra experiencia con
             clientes, de quienes aceptan las cookies, el 40% no lo hace en la
             primera página vista, así que llega sin la fuente de tráfico
             asociada.

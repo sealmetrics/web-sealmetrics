@@ -114,7 +114,7 @@ const COPY = {
     ctaBody: [
       "Run Sealmetrics on your own traffic alongside GA4. How far the two diverge depends on your store — at ",
       "Incapto",
-      " (Shopify, Consent Mode), GA4 missed 29% of visits over 48 days.",
+      " (Shopify, Consent Mode), Sealmetrics recorded 41% more visits than GA4 over 48 days.",
     ],
     ctaButton: START_LABEL.en,
     ctaFoot: "No card; the first million human events are free, in total.",
@@ -193,7 +193,7 @@ const COPY = {
     ctaBody: [
       "Pon Sealmetrics sobre tu propio tráfico junto a GA4. Cuánto se separan depende de tu tienda: en ",
       "Incapto",
-      " (Shopify, con Consent Mode), GA4 no registró el 29% de las visitas en 48 días.",
+      " (Shopify, con Consent Mode), Sealmetrics registró un 41% más de visitas que GA4 en 48 días.",
     ],
     ctaButton: START_LABEL.es,
     ctaFoot: "Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
