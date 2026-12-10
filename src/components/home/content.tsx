@@ -33,7 +33,7 @@ export function homeCopy(l: Locale) {
         announce: "Nuevo · Conecta Sealmetrics a Claude o ChatGPT",
         h1: "Analítica verificada ",
         h1Glow: "para agentes de IA.",
-        sub: "Sealmetrics es una plataforma de analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA.",
+        sub: "Sealmetrics mide a tus visitantes acepten o no las cookies, se actualiza en tiempo real y lo compruebas contra tus ventas. Los datos que tus agentes de IA necesitan para decidir, en tiendas online y hoteles.",
         proof: (
           <>
             Caso medido: en Incapto, GA4 no registró el 29 % de las visitas en 48 días.{" "}
@@ -117,7 +117,7 @@ export function homeCopy(l: Locale) {
             Sealmetrics.
           </>
         ),
-        nt: "Una tienda y un periodo. No es una media de mercado ni la cifra de tu tienda: mide la tuya.",
+        nt: "48 días, cara a cara con Shopify. Haz la misma comprobación con tu tienda.",
         caseLink: "Lee el caso de Incapto →",
         ev: "Experiencia analítica en grupos hoteleros",
         palladium: {
@@ -146,23 +146,32 @@ export function homeCopy(l: Locale) {
         sub: "Por qué tus agentes de IA deciden mejor con Sealmetrics.",
         tiles: [
           {
-            icon: "shield",
-            h: "Datos que puedes contrastar",
+            icon: "users",
+            h: "Todos tus visitantes, con o sin cookies",
             p: (
               <>
-                Compara cualquier cifra con <A to={h("/use-cases/single-source-of-truth/")}>tu backend</A>. En Incapto,
-                Sealmetrics registró el 96,5 % de los ingresos de la tienda online en 48 días. Es una tienda, no es una
-                media del mercado.
+                Acepten o rechacen el banner, los medimos: Sealmetrics no usa cookies. En Incapto, GA4 no vio el 29 % de
+                las visitas que medimos. <A to={h("/gdpr-analytics/")}>Cuándo se aplica el consentimiento</A>.
               </>
             ),
           },
           {
-            icon: "house",
-            h: "Todos los datos de tu negocio, organizados",
+            icon: "shield",
+            h: "Comprobado contra tus ventas",
             p: (
               <>
-                <A to={h("/product/")}>Ventas, reservas, campañas y embudo en un solo sitio</A>, con el mismo número para
-                todos.
+                En Incapto, Sealmetrics registró el 96,5 % de los ingresos de la tienda online en 48 días. Compara
+                cualquier cifra con <A to={h("/use-cases/single-source-of-truth/")}>tu backend</A>.
+              </>
+            ),
+          },
+          {
+            icon: "clock",
+            h: "Tiempo real",
+            p: (
+              <>
+                Una visita nueva llega a tus informes y a tu agente en menos de 2 minutos, normalmente. Aguantó{" "}
+                <A to={h("/blog/real-time-data-black-friday/")}>el Black Friday de 2026</A>.
               </>
             ),
           },
@@ -176,25 +185,25 @@ export function homeCopy(l: Locale) {
               </>
             ),
           },
-          { icon: "braces", h: "Consultas optimizadas para proteger tus tokens", p: <>Tu agente recibe la respuesta, no un volcado de datos.</> },
           {
             icon: "server",
-            h: "Servidor MCP",
+            h: "Hecho para agentes",
             p: (
               <>
-                <A to={h("/ai-analytics/")}>Conecta Claude, ChatGPT, Cursor, Codex o VS Code</A>. Solo lectura: tu agente
-                lee, no toca.
+                <A to={h("/ai-analytics/")}>Conecta Claude, ChatGPT, Cursor, Codex o VS Code</A>. 42 herramientas MCP de
+                solo lectura, con consultas que devuelven la respuesta, no un volcado de datos.
               </>
             ),
           },
           {
             icon: "eyeOff",
-            h: "Privacidad",
+            h: "Protegemos a las personas, por eso no pierdes datos",
             p: (
               <>
-                <A to={h("/glossary/gdpr-analytics-compliance/")}>Datos seudonimizados</A>, nada guardado en el
-                dispositivo, sin IPs. <A to={h("/security/")}>Datos de analítica alojados y procesados solo en la UE
-                (UE)</A>. Informes siempre agregados.
+                Sin cookies, sin perfiles, nada guardado en el dispositivo, sin IPs guardadas. El identificador de visita se
+                recifra cada día con una clave que se destruye, así que las visitas no se enlazan de un día a otro.{" "}
+                <A to={h("/glossary/gdpr-analytics-compliance/")}>Datos seudonimizados</A>,{" "}
+                <A to={h("/security/")}>alojados y tratados solo en la UE</A>.
               </>
             ),
           },
@@ -242,7 +251,7 @@ export function homeCopy(l: Locale) {
             <A to={h("/case-studies/incapto/")}>la tienda Shopify de Incapto</A> (canal Online Store, junio y julio de
             2026) registró el 96,5 % de los ingresos y el 95,7 % de los pedidos que registró Shopify. Los datos de analítica
             se alojan y procesan solo en la UE. No es una herramienta para seguir a personas: sin perfiles, sin
-            cohortes, sin grabación de sesiones. Las cifras de Incapto describen una tienda, no un promedio de mercado.
+            cohortes, sin grabación de sesiones.
           </>
         ),
       },
@@ -260,7 +269,7 @@ export function homeCopy(l: Locale) {
       announce: "New · Connect Sealmetrics to Claude or ChatGPT",
       h1: "Verified analytics ",
       h1Glow: "for AI agents.",
-      sub: "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants.",
+      sub: "Sealmetrics measures your visitors whether or not they accept cookies, updates in real time and checks out against your sales. The data your AI agents need to decide, for online stores and hotels.",
       proof: (
         <>
           Measured case: at Incapto, GA4 missed 29% of visits over 48 days.{" "}
@@ -343,7 +352,7 @@ export function homeCopy(l: Locale) {
           In the same 48 days, <A to={h("/vs-ga4/")}>GA4</A> did not record <b>29%</b> of the visits Sealmetrics measured.
         </>
       ),
-      nt: "One store and one period. Not a market average and not a figure for your store: measure yours.",
+      nt: "48 days, side by side with Shopify. Run the same check on your store.",
       caseLink: "Read the Incapto case →",
       ev: "Analytics experience at hotel groups",
       palladium: {
@@ -372,22 +381,32 @@ export function homeCopy(l: Locale) {
       sub: "Why your AI agents decide better with Sealmetrics.",
       tiles: [
         {
-          icon: "shield",
-          h: "Data you can check",
+          icon: "users",
+          h: "Every visitor, cookies or not",
           p: (
             <>
-              Compare any figure with <A to={h("/use-cases/single-source-of-truth/")}>your backend</A>. At Incapto,
-              Sealmetrics recorded 96.5% of the online store&apos;s revenue over 48 days. One store, not a market average.
+              Accept or reject the banner, we measure them: Sealmetrics uses no cookies. At Incapto, GA4 missed 29% of
+              the visits we measured. <A to={h("/gdpr-analytics/")}>When consent applies</A>.
             </>
           ),
         },
         {
-          icon: "house",
-          h: "All your business data, organized",
+          icon: "shield",
+          h: "Checked against your sales",
           p: (
             <>
-              <A to={h("/product/")}>Sales, bookings, campaigns and funnel in one place</A>, with the same number for
-              everyone.
+              At Incapto, Sealmetrics recorded 96.5% of the online store&apos;s revenue over 48 days. Compare any figure
+              with <A to={h("/use-cases/single-source-of-truth/")}>your backend</A>.
+            </>
+          ),
+        },
+        {
+          icon: "clock",
+          h: "Real time",
+          p: (
+            <>
+              A new visit reaches your reports and your agent in under 2 minutes, normally. It held up on{" "}
+              <A to={h("/blog/real-time-data-black-friday/")}>Black Friday 2026</A>.
             </>
           ),
         },
@@ -400,25 +419,25 @@ export function homeCopy(l: Locale) {
             </>
           ),
         },
-        { icon: "braces", h: "Queries optimised to protect your tokens", p: <>Your agent gets the answer, not a data dump.</> },
         {
           icon: "server",
-          h: "MCP server",
+          h: "Built for agents",
           p: (
             <>
-              <A to={h("/docs/mcp/")}>Connect Claude, ChatGPT, Cursor, Codex or VS Code</A>. Read-only: your agent reads,
-              it doesn&apos;t touch.
+              <A to={h("/docs/mcp/")}>Connect Claude, ChatGPT, Cursor, Codex or VS Code</A>. 42 read-only MCP tools,
+              with queries that return the answer, not a data dump.
             </>
           ),
         },
         {
           icon: "eyeOff",
-          h: "Privacy",
+          h: "We protect people, so you keep the data",
           p: (
             <>
-              <A to={h("/glossary/personal-data-in-analytics/")}>Pseudonymized data</A>, nothing stored on the device, no
-              IPs. <A to={h("/security/")}>Analytics data hosted and processed only in the EU</A>. Reports always
-              aggregated.
+              No cookies, no profiles, nothing stored on the device, no stored IPs. The visit identifier is re-keyed every
+              day with a key that is then destroyed, so visits cannot be linked from one day to the next.{" "}
+              <A to={h("/glossary/personal-data-in-analytics/")}>Pseudonymized data</A>,{" "}
+              <A to={h("/security/")}>hosted and processed only in the EU</A>.
             </>
           ),
         },
@@ -465,7 +484,7 @@ export function homeCopy(l: Locale) {
           and BigQuery. On <A to={h("/case-studies/incapto/")}>Incapto&apos;s Shopify store</A> (Online Store channel, June
           to July 2026) it recorded 96.5% of the revenue and 95.7% of the orders Shopify recorded. Analytics data is hosted
           and processed only in the EU. It is not a tool for following people: no profiles, no cohorts,{" "}
-          <A to={h("/use-cases/")}>no session replay</A>. Incapto&apos;s figures describe one store, not a market average.
+          <A to={h("/use-cases/")}>no session replay</A>.
         </>
       ),
     },

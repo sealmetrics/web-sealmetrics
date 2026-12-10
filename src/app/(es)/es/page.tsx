@@ -4,10 +4,10 @@ import { HomeJsonLd } from "@/components/home/HomeJsonLd";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { ogImage } from "@/lib/seo/og";
 
-const TITLE = "Sealmetrics — Analítica sin cookies para eCommerce y hoteles";
+const TITLE = "Sealmetrics — Analítica verificada para agentes de IA";
 const DESCRIPTION =
-  "Analítica web sin cookies para atribuir ingresos en eCommerce y hoteles. Ingresos por canal y consultas a tus datos con asistentes de IA.";
-const SHARE = "Analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA.";
+  "Analítica sin cookies en la que tus agentes de IA pueden confiar: visitantes medidos acepten o no las cookies, en tiempo real y cotejados con tus ventas.";
+const SHARE = "Analítica verificada para agentes de IA: visitantes medidos acepten o no las cookies, en tiempo real y cotejados con tus ventas. Para eCommerce y hoteles.";
 
 export const metadata: Metadata = {
   title: TITLE,

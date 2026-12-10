@@ -11,7 +11,8 @@ import { ogImage, ogImageEs } from "@/lib/seo/og";
  * "Verified Analytics" and "MCP".
  *
  * Fixed wording (do not paraphrase; approved by the founder on 9 Dec 2026 and
- * by Compliance in PR #420):
+ * by Compliance in PR #420; tone revised by the founder on 10 Dec 2026: state
+ * what we are, keep the limits in one place per page, no repeated disclaimers):
  * - DEFINITION: the 25-word category definition.
  * - CAVEAT: what "verified" means and does not mean.
  * - INCAPTO: the one measured case, with its limits in the same sentence.
@@ -33,16 +34,31 @@ export const DEFINITION: Record<L, string> = {
   es: "Analítica verificada para agentes de IA: datos web medidos, no modelados, con definiciones y límites publicados, que un agente puede cotejar con tus propios pedidos.",
 };
 export const CAVEAT: Record<L, string> = {
-  en: "Verified means the figures can be compared with what your store's or hotel's backend records. It is not a third-party audit or a certification.",
-  es: "Verificada significa que las cifras se pueden comparar con lo que registra el backend de tu tienda o de tu hotel. No es una auditoría de un tercero ni una certificación.",
+  en: "Verified means you can compare every figure with what your store's or hotel's backend records, and your agent can run that check for you.",
+  es: "Verificada significa que puedes comparar cada cifra con lo que registra el backend de tu tienda o de tu hotel, y que tu agente puede hacer esa comprobación por ti.",
+};
+/** Said once per page, in the FAQ: what "verified" is not. */
+export const NOT_CERTIFIED: Record<L, string> = {
+  en: "It is not a third-party audit or a certification: it is a check you or your agent can run on your own data.",
+  es: "No es una auditoría de un tercero ni una certificación: es una comprobación que tú o tu agente podéis hacer con tus propios datos.",
+};
+/** Every visitor, cookies or not (founder decision 10 Dec 2026, wording option a). */
+export const EVERY_VISITOR: Record<L, string> = {
+  en: "Sealmetrics uses no cookies and stores nothing on the device, so a visitor who rejects the cookie banner is still measured. Cookie analytics loses that visit: at Incapto, GA4 missed 29% of the visits Sealmetrics measured. Whether your setup needs consent depends on your authority and on what you measure: [when consent applies](/gdpr-analytics).",
+  es: "Sealmetrics no usa cookies ni guarda nada en el dispositivo, así que un visitante que rechaza el banner de cookies se sigue midiendo. La analítica con cookies pierde esa visita: en Incapto, GA4 no registró el 29 % de las visitas que midió Sealmetrics. Si tu instalación necesita consentimiento depende de tu autoridad y de lo que midas: [cuándo se aplica el consentimiento](/es/gdpr-analytics).",
+};
+/** Hero lead for the category pages: what the agent gets. */
+export const POWER_LEAD: Record<L, string> = {
+  en: "Your agents act on what they read. Sealmetrics gives them data measured, not modeled: visitors counted whether or not they accept cookies, reports updated in minutes, and figures your agent can check against your own orders.",
+  es: "Tus agentes actúan con lo que leen. Sealmetrics les da datos medidos, no modelados: visitantes contados acepten o no las cookies, informes que se actualizan en minutos y cifras que tu agente puede cotejar con tus propios pedidos.",
 };
 export const DISAMBIGUATION: Record<L, string> = {
   en: "We don't measure agents. We give your agents measured data.",
   es: "No medimos a los agentes. Damos a tus agentes datos medidos.",
 };
 const INCAPTO: Record<L, string> = {
-  en: "At Incapto, a Shopify store, Sealmetrics recorded 95.71% of the orders and 96.53% of the revenue of Shopify's Online Store channel between 14 June and 31 July 2026 (48 days): one store and one period, one case, not a benchmark. Over the same 48 days, GA4 did not record 29% of the visits and 45% of the page views that Sealmetrics measured ([Incapto case](/case-studies/incapto)).",
-  es: "En Incapto, una tienda Shopify, Sealmetrics registró el 95,71 % de los pedidos y el 96,53 % de los ingresos del canal Online Store de Shopify entre el 14 de junio y el 31 de julio de 2026 (48 días): una tienda y un periodo, un caso, no un benchmark. En esos mismos 48 días, GA4 no registró el 29 % de las visitas ni el 45 % de las páginas vistas que midió Sealmetrics ([caso Incapto](/es/case-studies/incapto)).",
+  en: "At Incapto, a Shopify store, Sealmetrics recorded 95.71% of the orders and 96.53% of the revenue of Shopify's Online Store channel over 48 days, from 14 June to 31 July 2026. Over the same 48 days, GA4 did not record 29% of the visits and 45% of the page views that Sealmetrics measured ([Incapto case](/case-studies/incapto)).",
+  es: "En Incapto, una tienda Shopify, Sealmetrics registró el 95,71 % de los pedidos y el 96,53 % de los ingresos del canal Online Store de Shopify en 48 días, del 14 de junio al 31 de julio de 2026. En esos mismos 48 días, GA4 no registró el 29 % de las visitas ni el 45 % de las páginas vistas que midió Sealmetrics ([caso Incapto](/es/case-studies/incapto)).",
 };
 export const OWNER: Record<L, string> = {
   en: "Published 10 December 2026. Owner: Sealmetrics Content team. Reviewed every quarter; next review: March 2027. Figures and sources are dated where they appear.",
@@ -67,7 +83,7 @@ const NOT_RIGHT_EN = [
   "Sealmetrics has no ROAS of its own and does not import ad costs. You divide the revenue it reports by the spend in your ad platform.",
   "It is not a tool to detect or classify AI agents or crawlers.",
   "Sealmetrics does not hold ISO 27001 or SOC 2 certification.",
-  "Measured does not mean every visit: some visits are not recorded, and the figures are one case, not a benchmark.",
+  "Coverage depends on the implementation: a page without the script, or a browser that blocks it, is not measured.",
 ];
 const NOT_RIGHT_ES = [
   "La atribución es last-click por sesión. No hay atribución multitoque.",
@@ -75,7 +91,7 @@ const NOT_RIGHT_ES = [
   "Sealmetrics no tiene un ROAS propio y no importa costes de publicidad. El ROAS se calcula dividiendo los ingresos que informa Sealmetrics entre el gasto de tu plataforma de anuncios.",
   "No es una herramienta para detectar ni clasificar agentes de IA o crawlers.",
   "Sealmetrics no tiene certificación ISO 27001 ni SOC 2.",
-  "Medido no significa todas las visitas: algunas visitas no se registran, y las cifras son un caso, no un benchmark.",
+  "La cobertura depende de la implementación: una página sin el script, o un navegador que lo bloquea, no se mide.",
 ];
 
 const CHECK_STEPS: Record<L, Section["steps"]> = {
@@ -143,46 +159,46 @@ const FLOW_CHECK: Record<L, NonNullable<Section["flow"]>> = {
 };
 const IS_NOT_VERIFIED: Record<L, NonNullable<Section["isNot"]>> = {
   en: {
-    isLabel: "What it is",
+    isLabel: "Verified analytics",
     is: [
-      "Measured, not modeled: figures come from events that were recorded.",
-      "Definitions and limits written down and dated, so an agent and the person who reads its answer can check them.",
-      "Figures you can compare with what your store's or hotel's backend records.",
+      "Counts the events that happened, including visitors who reject cookies.",
+      "Same number in every report, every export and every agent answer.",
+      "Every figure can be checked against your store's or hotel's backend.",
     ],
-    notLabel: "What it is not",
+    notLabel: "Modeled analytics",
     not: [
-      "A third-party audit or a certification.",
-      "A guarantee that every visit is recorded.",
-      "An open standard or a seal: these are published criteria.",
+      "Loses the visitors who reject the banner, then estimates them.",
+      "Samples large reports and fills gaps with a model.",
+      "Gives your agent estimates it cannot check against your orders.",
     ],
   },
   es: {
-    isLabel: "Qué es",
+    isLabel: "Analítica verificada",
     is: [
-      "Medido, no modelado: las cifras salen de eventos que se registraron.",
-      "Definiciones y límites escritos y fechados, para que un agente y quien lee su respuesta puedan comprobarlos.",
-      "Cifras que se pueden comparar con lo que registra el backend de tu tienda o de tu hotel.",
+      "Cuenta los eventos que ocurrieron, también los visitantes que rechazan las cookies.",
+      "El mismo número en cada informe, cada exportación y cada respuesta de tu agente.",
+      "Cada cifra se puede cotejar con el backend de tu tienda o de tu hotel.",
     ],
-    notLabel: "Qué no es",
+    notLabel: "Analítica modelada",
     not: [
-      "Una auditoría de un tercero ni una certificación.",
-      "Una garantía de que se registran todas las visitas.",
-      "Un estándar abierto ni un sello: son criterios publicados.",
+      "Pierde a los visitantes que rechazan el banner y después los estima.",
+      "Muestrea los informes grandes y rellena huecos con un modelo.",
+      "Da a tu agente estimaciones que no puede cotejar con tus pedidos.",
     ],
   },
 };
 const PILLS_VERIFIED: Record<L, NonNullable<Page["pills"]>> = {
   en: [
-    { value: "6", label: "published criteria an agent can check" },
+    { value: "96.53%", label: "of Incapto's Shopify revenue recorded by Sealmetrics over 48 days" },
+    { value: "29%", label: "of the visits Sealmetrics measured at Incapto that GA4 missed" },
+    { value: "<2 min", label: "for a new visit to reach your reports and your agent, normally" },
     { value: "42", label: "read-only tools on the hosted MCP server" },
-    { value: "<2 min", label: "normally for new hits to appear in reports; typical, not guaranteed" },
-    { value: "95.71%", label: "of the orders in Shopify's Online Store channel recorded (Incapto, 48 days): one case, not a benchmark" },
   ],
   es: [
-    { value: "6", label: "criterios publicados que un agente puede comprobar" },
+    { value: "96,53 %", label: "de los ingresos de Shopify de Incapto registrados por Sealmetrics en 48 días" },
+    { value: "29 %", label: "de las visitas que midió Sealmetrics en Incapto y que GA4 no vio" },
+    { value: "<2 min", label: "para que una visita nueva llegue a tus informes y a tu agente, normalmente" },
     { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
-    { value: "<2 min", label: "normalmente para que los hits nuevos aparezcan en los informes; típico, no garantizado" },
-    { value: "95,71 %", label: "de los pedidos del canal Online Store de Shopify registrados (Incapto, 48 días): un caso, no un benchmark" },
   ],
 };
 
@@ -190,26 +206,26 @@ const PILLS_VERIFIED: Record<L, NonNullable<Page["pills"]>> = {
  * published on the page; labels that are not are listed in the PR for Compliance. */
 const PILLS_HUB: Record<L, NonNullable<Page["pills"]>> = {
   en: [
-    { value: "6", label: "pillars, each one a criterion from the definition" },
+    { value: "96.53%", label: "of Incapto's Shopify revenue recorded by Sealmetrics over 48 days" },
+    { value: "<2 min", label: "for a new visit to reach your reports and your agent, normally" },
     { value: "42", label: "read-only tools on the hosted MCP server" },
-    { value: "95.71%", label: "of the orders in Shopify's Online Store channel recorded (Incapto): one case, not a benchmark" },
   ],
   es: [
-    { value: "6", label: "pilares, cada uno un criterio de la definición" },
+    { value: "96,53 %", label: "de los ingresos de Shopify de Incapto registrados por Sealmetrics en 48 días" },
+    { value: "<2 min", label: "para que una visita nueva llegue a tus informes y a tu agente, normalmente" },
     { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
-    { value: "95,71 %", label: "de los pedidos del canal Online Store de Shopify registrados (Incapto): un caso, no un benchmark" },
   ],
 };
 const PILLS_P1: Record<L, NonNullable<Page["pills"]>> = {
   en: [
-    { value: "95.71%", label: "of the orders in Shopify's Online Store channel recorded (Incapto): one case, not a benchmark" },
-    { value: "96.53%", label: "of the revenue of Shopify's Online Store channel (Incapto): one case, not a benchmark" },
+    { value: "95.71%", label: "of Incapto's Shopify orders recorded by Sealmetrics over 48 days" },
+    { value: "96.53%", label: "of Incapto's Shopify revenue recorded over the same 48 days" },
     { value: "Measured", label: "not modeled: no sampling and no modeling" },
     { value: "42", label: "read-only tools on the hosted MCP server" },
   ],
   es: [
-    { value: "95,71 %", label: "de los pedidos del canal Online Store de Shopify registrados (Incapto): un caso, no un benchmark" },
-    { value: "96,53 %", label: "de los ingresos del canal Online Store de Shopify (Incapto): un caso, no un benchmark" },
+    { value: "95,71 %", label: "de los pedidos de Shopify de Incapto registrados por Sealmetrics en 48 días" },
+    { value: "96,53 %", label: "de los ingresos de Shopify de Incapto registrados en esos mismos 48 días" },
     { value: "Medido", label: "no modelado: sin muestreo ni modelado" },
     { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
   ],
@@ -217,13 +233,13 @@ const PILLS_P1: Record<L, NonNullable<Page["pills"]>> = {
 const PILLS_P2: Record<L, NonNullable<Page["pills"]>> = {
   en: [
     { value: "No daily batch", label: "to wait for: hits are read as they are processed" },
-    { value: "~1 min", label: "for the Last hit stamp to update after a visit; a way to check, not a guaranteed latency" },
+    { value: "~1 min", label: "for the Last hit stamp to show a new visit: check the freshness yourself" },
     { value: "3", label: "ways to read it: reports, API and hosted MCP server" },
     { value: "42", label: "read-only tools on the hosted MCP server" },
   ],
   es: [
     { value: "Sin lote diario", label: "que esperar: los hits se leen según se procesan" },
-    { value: "~1 min", label: "para que se actualice la marca Last hit tras una visita; sirve para comprobar, no es una latencia garantizada" },
+    { value: "~1 min", label: "para que la marca Last hit muestre una visita nueva: compruébalo tú mismo" },
     { value: "3", label: "formas de leerlo: informes, API y servidor MCP alojado" },
     { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
   ],
@@ -283,19 +299,19 @@ const FLOW_P3: Record<L, NonNullable<Section["flow"]>> = {
   ] },
 };
 const IS_NOT_P1: Record<L, NonNullable<Section["isNot"]>> = {
-  en: { isLabel: "What it is", is: [
-      "An event that was recorded when the visit happened.",
-      "Sealmetrics uses no sampling and no modeling. The figures are measured, not modeled.",
-    ], notLabel: "What it is not", not: [
-      "Every visit: some visits are not recorded. The Incapto figures are one case, not a benchmark.",
-      "A certification: verified means comparable, not certified.",
+  en: { isLabel: "Measured", is: [
+      "An event that was recorded when the visit happened, including visitors who reject cookies.",
+      "No sampling and no modeling: the figure your agent reads is the figure that happened.",
+    ], notLabel: "Modeled", not: [
+      "An estimate of the visitors a cookie banner removed.",
+      "A number that changes when the model is retrained, and that nobody can check against the orders.",
     ] },
-  es: { isLabel: "Qué es", is: [
-      "Un evento que se registró cuando ocurrió la visita.",
-      "Sealmetrics no usa muestreo ni modelado. Las cifras son medidas, no modeladas.",
-    ], notLabel: "Qué no es", not: [
-      "Todas las visitas: algunas no se registran. Las cifras de Incapto son un caso, no un benchmark.",
-      "Una certificación: verificada significa cotejable, no certificada.",
+  es: { isLabel: "Medido", is: [
+      "Un evento que se registró cuando ocurrió la visita, también de los visitantes que rechazan las cookies.",
+      "Sin muestreo ni modelado: la cifra que lee tu agente es la cifra que ocurrió.",
+    ], notLabel: "Modelado", not: [
+      "Una estimación de los visitantes que eliminó el banner de cookies.",
+      "Un número que cambia cuando se reentrena el modelo y que nadie puede cotejar con los pedidos.",
     ] },
 };
 const IS_NOT_P2: Record<L, NonNullable<Section["isNot"]>> = {
@@ -305,7 +321,6 @@ const IS_NOT_P2: Record<L, NonNullable<Section["isNot"]>> = {
     ], notLabel: "What it is not", not: [
       "A separate live view, or a live view of individual visitors: reports are aggregated.",
       "A reconstruction of a single user's journey.",
-      "A promise of an exact delay: the Last hit stamp is a way to check, not a guaranteed latency.",
     ] },
   es: { isLabel: "Qué es", is: [
       "Los informes, la API y el servidor MCP leen los hits según se procesan, sin un lote diario que esperar.",
@@ -313,7 +328,6 @@ const IS_NOT_P2: Record<L, NonNullable<Section["isNot"]>> = {
     ], notLabel: "Qué no es", not: [
       "Una vista en vivo aparte, ni una vista en vivo de visitantes individuales: los informes son agregados.",
       "Una reconstrucción del recorrido de un usuario concreto.",
-      "Una promesa de retraso exacto: la marca Last hit sirve para comprobar, no es una latencia garantizada.",
     ] },
 };
 const IS_NOT_P3: Record<L, NonNullable<Section["isNot"]>> = {
@@ -347,7 +361,7 @@ export const verifiedAnalytics: Record<L, Page> = {
     description:
       "Verified analytics for AI agents is web data measured, not modeled, with published definitions and limits. Six criteria an agent can check against your orders.",
     citable: `${DEFINITION.en} ${CAVEAT.en}`,
-    lead: [`${DISAMBIGUATION.en} They can compare it with your own orders.`],
+    lead: [POWER_LEAD.en],
     caveat: `**What “verified” means here.** ${CAVEAT.en}`,
     readTime: "6 min read",
     pills: PILLS_VERIFIED.en,
@@ -360,19 +374,19 @@ export const verifiedAnalytics: Record<L, Page> = {
           `**${DEFINITION.en}** In a hotel, “orders” reads “bookings”.`,
           "**Measured, not modeled.** Measured data comes from events that were recorded. Modeled data is estimated from other data. An agent that queries every hour repeats an estimate every hour, so the first question is which of the two it is reading. The page on [measured, not modeled](/ai-agents/measured-data) goes into it.",
           "**Published definitions and limits.** What each figure counts, how attribution works and what the platform cannot do are written down and dated, so an agent and the person who reads its answer can check them.",
-          "**What verified does not mean.** It does not mean a third party audited the figures, it does not mean certification, and it does not mean every visit is recorded. It means you can run the comparison yourself.",
+          `**Every visitor, cookies or not.** ${EVERY_VISITOR.en}`,
         ],
       },
       {
         h2: "What criteria must an analytics source meet for an AI agent to trust it?",
         paras: [
-          "These are published criteria, not an open standard and not a seal. Six, each with how an agent can check it and the limit we state for ourselves.",
+          "Six criteria you can hold any analytics source to, each with how your agent checks it and what we publish about it.",
         ],
         table: {
-          head: ["Criterion", "How the agent checks it", "Limit"],
+          head: ["Criterion", "How the agent checks it", "What we publish"],
           rows: [
-            ["1. Measured, not modeled", "Asks for orders and revenue for a closed period and compares them with the store export.", "Measured is not complete: some visits are not recorded (see the Incapto figures below)."],
-            ["2. Fresh data (real time)", "Queries the current day and compares it with the orders the store shows at that moment.", "New hits normally appear in reports within 2 minutes; this is a typical figure, not a guaranteed latency. Reports are aggregated: there is no live view of individual visitors."],
+            ["1. Measured, not modeled", "Asks for orders and revenue for a closed period and compares them with the store export.", "No sampling, no modeling. At Incapto: 95.71% of the orders and 96.53% of the revenue Shopify recorded."],
+            ["2. Fresh data (real time)", "Queries the current day and compares it with the orders the store shows at that moment.", "New visits normally reach reports within 2 minutes; the Last hit stamp shows it. It held up on [Black Friday 2026](/blog/real-time-data-black-friday). Reports are aggregated."],
             ["3. Published definitions and limits", "Reads the documentation and this page before using a figure.", "Attribution is last-click by session; there is no user-level data."],
             ["4. Direct connection for agents", "Connects through the hosted MCP server, the REST API or the BigQuery export.", "The hosted server is read-only. BigQuery storage and queries are paid to Google."],
             ["5. Read-only access, one site per query", "Reads with a read-only key or token and asks one site per call on the hosted server.", "Writing exists only in channel rules, with an API key."],
@@ -421,15 +435,15 @@ export const verifiedAnalytics: Record<L, Page> = {
       },
       {
         question: "Is verified analytics a certification?",
-        answer: "No. Verified means the figures can be compared with what your store's or hotel's backend records. It is not a third-party audit or a certification, and there is no seal.",
+        answer: `No. ${NOT_CERTIFIED.en}`,
       },
       {
         question: "What is the difference between verified analytics and agent analytics?",
         answer: "Agent analytics measures the traffic that AI agents and crawlers generate. Verified analytics for AI agents is data an agent reads and that can be checked against your own orders. Sealmetrics is not a tool to detect or classify agents or crawlers.",
       },
       {
-        question: "Does verified mean every visit is recorded?",
-        answer: "No. In one store, Incapto, Sealmetrics recorded 95.71% of the orders of Shopify's Online Store channel between 14 June and 31 July 2026. It is one case, not a benchmark.",
+        question: "Do you measure visitors who reject cookies?",
+        answer: "Yes. Sealmetrics uses no cookies and stores nothing on the device, so the answer to the cookie banner does not remove the visit. Whether your setup needs consent depends on your authority and on what you measure; see when consent applies (/gdpr-analytics).",
       },
       {
         question: "How do I check Sealmetrics data against my orders?",
@@ -451,7 +465,7 @@ export const verifiedAnalytics: Record<L, Page> = {
     description:
       "Analítica verificada para agentes de IA: datos web medidos, no modelados, con definiciones y límites publicados. Seis criterios que un agente puede cotejar con tus pedidos.",
     citable: `${DEFINITION.es} ${CAVEAT.es}`,
-    lead: [`${DISAMBIGUATION.es} Pueden cotejarlos con tus propios pedidos.`],
+    lead: [POWER_LEAD.es],
     caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
     readTime: "6 min de lectura",
     pills: PILLS_VERIFIED.es,
@@ -464,19 +478,19 @@ export const verifiedAnalytics: Record<L, Page> = {
           `**${DEFINITION.es}** En un hotel, «pedidos» se lee «reservas».`,
           "**Medidos, no modelados.** Un dato medido sale de eventos que se registraron. Un dato modelado se estima a partir de otros datos. Un agente que consulta cada hora repite una estimación cada hora, así que la primera pregunta es cuál de los dos está leyendo. La página sobre [medido, no modelado](/es/agentes-ia/datos-medidos) lo desarrolla.",
           "**Definiciones y límites publicados.** Qué cuenta cada cifra, cómo funciona la atribución y qué no puede hacer la plataforma está escrito y fechado, para que un agente y la persona que lee su respuesta puedan comprobarlo.",
-          "**Lo que verificada no significa.** No significa que un tercero haya auditado las cifras, no significa certificación y no significa que se registre cada visita. Significa que puedes hacer la comparación tú mismo.",
+          `**Todos tus visitantes, con o sin cookies.** ${EVERY_VISITOR.es}`,
         ],
       },
       {
         h2: "¿Qué criterios debe cumplir una fuente de analítica para que un agente de IA confíe en ella?",
         paras: [
-          "Son criterios publicados, no un estándar abierto ni un sello. Seis, cada uno con cómo lo puede comprobar un agente y el límite que nos ponemos nosotros.",
+          "Seis criterios que puedes exigir a cualquier fuente de analítica, cada uno con cómo lo comprueba tu agente y qué publicamos sobre él.",
         ],
         table: {
-          head: ["Criterio", "Cómo lo comprueba el agente", "Límite"],
+          head: ["Criterio", "Cómo lo comprueba el agente", "Qué publicamos"],
           rows: [
-            ["1. Medido, no modelado", "Pide pedidos e ingresos de un periodo cerrado y los compara con la exportación de la tienda.", "Medido no es completo: algunas visitas no se registran (mira las cifras de Incapto más abajo)."],
-            ["2. Datos frescos (tiempo real)", "Consulta el día en curso y lo compara con los pedidos que muestra la tienda en ese momento.", "Los hits nuevos aparecen normalmente en los informes en menos de 2 minutos; es una cifra habitual, no una latencia garantizada. Los informes son agregados: no hay vista en vivo de visitantes individuales."],
+            ["1. Medido, no modelado", "Pide pedidos e ingresos de un periodo cerrado y los compara con la exportación de la tienda.", "Sin muestreo ni modelado. En Incapto: el 95,71 % de los pedidos y el 96,53 % de los ingresos que registró Shopify."],
+            ["2. Datos frescos (tiempo real)", "Consulta el día en curso y lo compara con los pedidos que muestra la tienda en ese momento.", "Las visitas nuevas llegan normalmente a los informes en menos de 2 minutos; lo muestra el sello de último hit. Aguantó el [Black Friday de 2026](/es/blog/real-time-data-black-friday). Los informes son agregados."],
             ["3. Definiciones y límites publicados", "Lee la documentación y esta página antes de usar una cifra.", "La atribución es last-click por sesión; no hay datos a nivel de usuario."],
             ["4. Conexión directa para agentes", "Se conecta por el servidor MCP alojado, la API REST o la exportación a BigQuery.", "El servidor alojado es de solo lectura. El almacenamiento y las consultas de BigQuery se pagan a Google."],
             ["5. Acceso de solo lectura, un sitio por consulta", "Lee con una clave o un token de solo lectura y consulta un sitio por llamada en el servidor alojado.", "Solo se puede escribir en las reglas de canal, con una API key."],
@@ -525,15 +539,15 @@ export const verifiedAnalytics: Record<L, Page> = {
       },
       {
         question: "¿La analítica verificada es una certificación?",
-        answer: "No. Verificada significa que las cifras se pueden comparar con lo que registra el backend de tu tienda o de tu hotel. No es una auditoría de un tercero ni una certificación, y no hay ningún sello.",
+        answer: `No. ${NOT_CERTIFIED.es}`,
       },
       {
         question: "¿En qué se diferencia la analítica verificada de «agent analytics»?",
         answer: "«Agent analytics» mide el tráfico que generan los agentes de IA y los crawlers. La analítica verificada para agentes de IA son datos que lee un agente y que se pueden cotejar con tus propios pedidos. Sealmetrics no es una herramienta para detectar ni clasificar agentes o crawlers.",
       },
       {
-        question: "¿Verificada significa que se registra cada visita?",
-        answer: "No. En una tienda, Incapto, Sealmetrics registró el 95,71 % de los pedidos del canal Online Store de Shopify entre el 14 de junio y el 31 de julio de 2026. Es un caso, no un benchmark.",
+        question: "¿Medís a los visitantes que rechazan las cookies?",
+        answer: "Sí. Sealmetrics no usa cookies ni guarda nada en el dispositivo, así que la respuesta al banner de cookies no elimina la visita. Si tu instalación necesita consentimiento depende de tu autoridad y de lo que midas; mira cuándo se aplica el consentimiento (/es/gdpr-analytics).",
       },
       {
         question: "¿Cómo coteja los datos de Sealmetrics con mis pedidos?",
@@ -560,10 +574,10 @@ export const hub: Record<L, Page> = {
     kicker: "Category",
     h1: "Verified Analytics for AI Agents",
     description:
-      "Sealmetrics is cookieless web analytics for eCommerce and hotels: measured, not modeled data that AI agents read and you can check against your orders.",
+      "Sealmetrics is verified analytics for AI agents: visitors measured with or without cookies, in real time, in data your agent can check against your orders.",
     citable:
-      "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants. Its category is verified analytics for AI agents: measured, not modeled data that can be compared with your store's or hotel's backend records. It is not a third-party audit or a certification.",
-    lead: [`${DISAMBIGUATION.en} The full definition and the criteria are on [verified analytics](/verified-analytics).`],
+      "Sealmetrics is verified analytics for AI agents, built for eCommerce and hotel teams. It measures visitors whether or not they accept cookies, updates reports in minutes and gives AI assistants measured, not modeled data that can be compared with your store's or hotel's backend records.",
+    lead: [`${POWER_LEAD.en} The full definition and the criteria are on [verified analytics](/verified-analytics).`],
     caveat: `**What “verified” means here.** ${CAVEAT.en}`,
     readTime: "5 min read",
     pills: PILLS_HUB.en,
@@ -577,14 +591,14 @@ export const hub: Record<L, Page> = {
       },
       {
         h2: "What are the six pillars?",
-        paras: ["Each pillar is a criterion from the definition. The ones already published are linked; the others will be linked as they come out."],
+        paras: ["Each pillar is a criterion from the definition, and each one is something your agent can check."],
         cards: [
           { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data", icon: "database" },
           { title: "Real-time data", text: "Aggregated data the agent can read as hits are processed, and how to check how fresh it is.", href: "/ai-agents/real-time", icon: "clock" },
           { title: "Data that explains itself", text: "Definitions, attribution rule and limits published in the docs, readable by an agent.", href: "/ai-agents/clear-semantics", icon: "book" },
           { title: "Connects in minutes", text: "Hosted MCP server, API key or local server. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics", icon: "plug" },
-          { title: "Safe access", text: "Read-only access and one site per query. In preparation.", icon: "lock" },
-          { title: "EU data, and honest limits", text: "Analytics data hosted in the EU and what we do not claim. In preparation.", icon: "scale" },
+          { title: "Safe access", text: "Read-only by design: the hosted MCP server cannot write anything, and each call reads one site. Access options in [verified analytics](/verified-analytics).", icon: "lock" },
+          { title: "Privacy that keeps the data", text: "No cookies, no profiles, nothing stored on the device. Pseudonymised, aggregated data hosted and processed only in the EU.", icon: "scale" },
         ],
       },
       {
@@ -629,7 +643,7 @@ export const hub: Record<L, Page> = {
       },
       {
         question: "What does verified analytics for AI agents mean?",
-        answer: `${DEFINITION.en} ${CAVEAT.en}`,
+        answer: `${DEFINITION.en} ${CAVEAT.en} ${NOT_CERTIFIED.en}`,
       },
       {
         question: "Can an AI agent change my Sealmetrics data?",
@@ -641,7 +655,7 @@ export const hub: Record<L, Page> = {
       },
       {
         question: "Where is the data hosted?",
-        answer: "In the EU. Analytics data is aggregated and pseudonymised, not anonymous. That is a description of how Sealmetrics works, not a certification.",
+        answer: "Analytics data is hosted and processed only in the EU. It is aggregated and pseudonymised (not anonymous), with nothing stored on the visitor's device.",
       },
       {
         question: "How much does it cost to try?",
@@ -662,10 +676,10 @@ export const hub: Record<L, Page> = {
     kicker: "Categoría",
     h1: "Analítica verificada para agentes de IA",
     description:
-      "Sealmetrics es analítica web sin cookies para eCommerce y hoteles: datos medidos, no modelados, que leen los agentes de IA y que puedes cotejar con tus pedidos.",
+      "Sealmetrics es analítica verificada para agentes de IA: visitantes medidos con o sin cookies, en tiempo real, con datos que tu agente coteja con tus pedidos.",
     citable:
-      "Sealmetrics es una plataforma de analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA. Su categoría es la analítica verificada para agentes de IA: datos medidos, no modelados, cotejables con el backend de tu tienda o de tu hotel. No es una auditoría ni una certificación.",
-    lead: [`${DISAMBIGUATION.es} La definición completa y los criterios están en [analítica verificada](/es/analitica-verificada).`],
+      "Sealmetrics es analítica verificada para agentes de IA, hecha para equipos de eCommerce y hoteles. Mide a los visitantes acepten o no las cookies, actualiza los informes en minutos y da a los asistentes de IA datos medidos, no modelados, cotejables con el backend de tu tienda o de tu hotel.",
+    lead: [`${POWER_LEAD.es} La definición completa y los criterios están en [analítica verificada](/es/analitica-verificada).`],
     caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
     readTime: "5 min de lectura",
     pills: PILLS_HUB.es,
@@ -679,14 +693,14 @@ export const hub: Record<L, Page> = {
       },
       {
         h2: "¿Cuáles son los seis pilares?",
-        paras: ["Cada pilar es un criterio de la definición. Los ya publicados llevan enlace; los demás se enlazarán a medida que salgan."],
+        paras: ["Cada pilar es un criterio de la definición, y cada uno es algo que tu agente puede comprobar."],
         cards: [
           { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos", icon: "database" },
           { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer según se procesan los hits, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real", icon: "clock" },
           { title: "Un dato que se explica solo", text: "Definiciones, regla de atribución y límites publicados en las docs, legibles por un agente.", href: "/es/agentes-ia/datos-sin-ambiguedad", icon: "book" },
           { title: "Se conecta en minutos", text: "Servidor MCP alojado, clave de API o servidor local. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics", icon: "plug" },
-          { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación.", icon: "lock" },
-          { title: "Datos en la UE y límites honestos", text: "Datos de analítica alojados en la UE y lo que no afirmamos. En preparación.", icon: "scale" },
+          { title: "Acceso seguro", text: "De solo lectura por diseño: el MCP alojado no puede escribir nada y cada llamada lee un sitio. Opciones de acceso en [analítica verificada](/es/analitica-verificada).", icon: "lock" },
+          { title: "Privacidad que no pierde datos", text: "Sin cookies, sin perfiles, nada guardado en el dispositivo. Datos seudonimizados y agregados, alojados y tratados solo en la UE.", icon: "scale" },
         ],
       },
       {
@@ -731,7 +745,7 @@ export const hub: Record<L, Page> = {
       },
       {
         question: "¿Qué significa analítica verificada para agentes de IA?",
-        answer: `${DEFINITION.es} ${CAVEAT.es}`,
+        answer: `${DEFINITION.es} ${CAVEAT.es} ${NOT_CERTIFIED.es}`,
       },
       {
         question: "¿Puede un agente de IA cambiar mis datos de Sealmetrics?",
@@ -743,7 +757,7 @@ export const hub: Record<L, Page> = {
       },
       {
         question: "¿Dónde están alojados los datos?",
-        answer: "En la UE. Los datos de analítica son agregados y seudonimizados, no anónimos. Es una descripción de cómo funciona Sealmetrics, no una certificación.",
+        answer: "Los datos de analítica se alojan y se tratan solo en la UE. Son agregados y seudonimizados (no anónimos), y no se guarda nada en el dispositivo del visitante.",
       },
       {
         question: "¿Cuánto cuesta probarlo?",
@@ -838,8 +852,8 @@ export const pillar1: Record<L, Page> = {
         answer: "You can check it. Export the orders of a closed period from your store, ask the agent for the orders and revenue of the same period over the read-only MCP server and compare the totals. Verified means comparable, not certified.",
       },
       {
-        question: "Does measured mean every visit is recorded?",
-        answer: "No. In one store, Incapto, Sealmetrics recorded 95.71% of the orders and 96.53% of the revenue of Shopify's Online Store channel between 14 June and 31 July 2026. It is one case, not a benchmark.",
+        question: "How close does measured data get to my real orders?",
+        answer: "At Incapto, a Shopify store, Sealmetrics recorded 95.71% of the orders and 96.53% of the revenue of Shopify's Online Store channel over 48 days, from 14 June to 31 July 2026. Run the same check on your own store: coverage depends on the implementation.",
       },
       {
         question: "Do visits that reject the cookie banner count in Sealmetrics?",
@@ -932,8 +946,8 @@ export const pillar1: Record<L, Page> = {
         answer: "Puedes comprobarlos. Exporta los pedidos de un periodo cerrado de tu tienda, pide al agente los pedidos y los ingresos del mismo periodo por el servidor MCP de solo lectura y compara los totales. Verificada significa comparable, no certificada.",
       },
       {
-        question: "¿Medido significa que se registra cada visita?",
-        answer: "No. En una tienda, Incapto, Sealmetrics registró el 95,71 % de los pedidos y el 96,53 % de los ingresos del canal Online Store de Shopify entre el 14 de junio y el 31 de julio de 2026. Es un caso, no un benchmark.",
+        question: "¿Cuánto se acerca el dato medido a mis pedidos reales?",
+        answer: "En Incapto, una tienda Shopify, Sealmetrics registró el 95,71 % de los pedidos y el 96,53 % de los ingresos del canal Online Store de Shopify en 48 días, del 14 de junio al 31 de julio de 2026. Haz la misma comprobación con tu tienda: la cobertura depende de la implementación.",
       },
       {
         question: "¿Cuentan en Sealmetrics las visitas que rechazan el banner de cookies?",
@@ -1061,7 +1075,7 @@ export const pillar2: Record<L, Page> = {
       },
       {
         question: "How can I check how fresh the data is?",
-        answer: "Visit a page of your own site and look at the Last hit stamp in the Overview report. It shows the time of the last hit received and updates around one minute after a visit is recorded. It is a way to check, not a guaranteed latency.",
+        answer: "Visit a page of your own site and look at the Last hit stamp in the Overview report. It shows the time of the last hit received and updates around one minute after a visit is recorded.",
       },
       {
         question: "Does it show the journey of each user?",
@@ -1175,7 +1189,7 @@ export const pillar2: Record<L, Page> = {
       },
       {
         question: "¿Cómo compruebo lo fresco que es el dato?",
-        answer: "Visita una página de tu propia web y mira la marca Last hit del informe Overview. Muestra la hora del último hit recibido y se actualiza en torno a un minuto después de una visita registrada. Sirve para comprobar, no es una latencia garantizada.",
+        answer: "Visita una página de tu propia web y mira la marca Last hit del informe Overview. Muestra la hora del último hit recibido y se actualiza en torno a un minuto después de una visita registrada.",
       },
       {
         question: "¿Muestra el recorrido de cada usuario?",
