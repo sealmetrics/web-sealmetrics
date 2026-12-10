@@ -40,7 +40,7 @@ export default function CnilAssessmentPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "CNIL Self-Assessment Published" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "CNIL Self-Assessment Published" }]} />
       <JsonLd data={articleSchema({ headline: "We Published Our CNIL Self-Assessment", description: "Our self-assessment of Sealmetrics against the 14 CNIL criteria for audience measurement.", ...dates, url: "/blog/cnil-self-assessment-published", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "CNIL Self-Assessment Published", url: "/blog/cnil-self-assessment-published" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

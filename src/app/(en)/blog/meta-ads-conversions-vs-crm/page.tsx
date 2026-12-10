@@ -113,7 +113,7 @@ export default function MetaAdsConversionsVsCrmPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Meta Ads conversions vs CRM" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Meta Ads conversions vs CRM" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

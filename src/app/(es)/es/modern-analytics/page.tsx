@@ -165,7 +165,7 @@ const useCases = [
 export default function ModernAnalyticsPageEs() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Analítica Web Moderna" }]} />
+      <Breadcrumbs width={1280} items={[{ label: "Analítica Web Moderna" }]} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Analítica Web Moderna", url: "/es/modern-analytics" },

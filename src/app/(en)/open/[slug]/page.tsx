@@ -97,7 +97,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
           { name: chapter.title, url: `/open/${chapter.slug}` },
         ])}
       />
-      <Breadcrumbs
+      <Breadcrumbs width={1400}
         items={[
           { label: "Open", href: "/open" },
           { label: chapter.title },
@@ -2706,7 +2706,7 @@ function ChapterSevenBody() {
       desc: "The starting point for teams replacing GA4 with cookieless, unsampled data.",
       highlights: [
         "5M human events / month",
-        "LENS AI · bring your own key",
+        "Read-only MCP for your assistant",
         "MCP + BigQuery + Full API",
       ],
       featured: false,
@@ -2716,11 +2716,10 @@ function ChapterSevenBody() {
       annual: "€899",
       monthly: "€1,079",
       events: "15M",
-      desc: "Where most performance-driven teams settle. Adds managed Private AI.",
+      desc: "Where most performance-driven teams settle. Adds webhooks and priority support.",
       highlights: [
         "15M human events / month",
-        "Managed Private AI · 5M tokens",
-        "Webhooks + priority support",
+                "Webhooks + priority support",
       ],
       featured: true,
     },
@@ -2732,8 +2731,7 @@ function ChapterSevenBody() {
       desc: "For portfolio brands and regulated industries where governance is non-negotiable.",
       highlights: [
         "Unlimited human events",
-        "Exclusive Private AI instance",
-        "Isolated processing",
+                "Isolated processing",
         "Dedicated account manager",
       ],
       featured: false,

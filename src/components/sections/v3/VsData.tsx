@@ -688,7 +688,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "What the agent can read", them: "Post-consent subset, or exempt data with UTMs stripped", us: "Unsampled events · campaigns intact" },
             { feature: "BigQuery / warehouse export", them: "Data Warehouse Connector · additional cost per tier", us: "Native · all plans · full resolution" },
             { feature: "Report freshness", them: "Live visitor log is real-time · reports wait on cron archiving", us: "Real-time data · aggregated, no live view of active visitors" },
-            { feature: "Ask-your-data AI assistant", them: "MCP plugin or premium add-on", us: "LENS AI on all plans (BYOK) · managed Private AI from Scale" },
+            { feature: "Ask-your-data AI assistant", them: "MCP plugin or premium add-on", us: "Read-only MCP for your own assistant on every plan" },
           ]},
           { category: "Tracker performance (measured)", block: "technical", rows: [
             { feature: "Script size (uncompressed, measured 3 Dec 2026)", them: "~222 KB · matomo.js", us: "2.2 KB · ~103× lighter" },
@@ -808,7 +808,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
             { feature: "Qué puede leer el agente", them: "Subconjunto post-consentimiento, o dato exento sin UTMs", us: "Eventos sin muestreo · campañas intactas" },
             { feature: "Export BigQuery / warehouse", them: "Data Warehouse Connector · coste adicional por tier", us: "Nativo · todos los planes · resolución completa" },
             { feature: "Frescura de informes", them: "El log de visitas es en tiempo real · los informes esperan al archivado por cron", us: "Datos en tiempo real · agregados, sin vista en vivo de visitantes activos" },
-            { feature: "Asistente IA sobre tus datos", them: "Plugin MCP o add-on premium", us: "LENS AI en todos los planes (BYOK) · Private AI gestionada desde Scale" },
+            { feature: "Asistente IA sobre tus datos", them: "Plugin MCP o add-on premium", us: "MCP de solo lectura para tu asistente en todos los planes" },
           ]},
           { category: "Rendimiento del tracker (medido)", block: "technical", rows: [
             { feature: "Tamaño del script (sin comprimir, medido el 3 dic 2026)", them: "~222 KB · matomo.js", us: "2,2 KB · ~103× más ligero" },

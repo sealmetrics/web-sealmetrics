@@ -74,7 +74,7 @@ const faqs = [
 export default function ConversionTrackingPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Use cases", href: "/use-cases" }, { label: "Conversion tracking" }]} />
+      <Breadcrumbs width={1100} items={[{ label: "Use cases", href: "/use-cases" }, { label: "Conversion tracking" }]} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Use cases", url: "/use-cases" },

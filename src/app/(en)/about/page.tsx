@@ -15,11 +15,11 @@ const faqs = [
   },
   {
     question: "Who are Sealmetrics customers?",
-    answer: "Sealmetrics serves 2,000+ European teams — hotels, DTC eCommerce, media publishers and public institutions. Typical customers are revenue-driven teams with 10M€+ in online revenue who cannot afford to have the visitors who reject consent invisible to GA4 — in our experience with clients, between 40% and 60% of traffic doesn't accept cookies.",
+    answer: "Sealmetrics serves European teams, mainly in eCommerce and hotels. Typical customers are revenue-driven teams with 10M€+ in online revenue who need measured data on the visits that consent banners hide from GA4: in our experience with clients, between 40% and 60% of traffic doesn't accept cookies. Where audience measurement needs no consent, Sealmetrics counts those visits too.",
   },
   {
     question: "Is Sealmetrics funded or bootstrapped?",
-    answer: "Sealmetrics is an independent, founder-led European company. The product is profitable in production and has been since early launch.",
+    answer: "Sealmetrics is an independent, founder-led European company.",
   },
 ];
 import { getAlternates } from "@/lib/i18n/navigation";
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "About" }]} />
+      <Breadcrumbs width={1100} items={[{ label: "About" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "About", url: "/about" }])} />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">
@@ -63,7 +63,7 @@ export default function Page() {
             Built so European teams <em>could trust their own data again.</em>
           </h1>
           <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
-            Sealmetrics is an EU-founded, EU-hosted analytics platform serving 2,000+ customers across hotels, DTC eCommerce, media and public institutions.
+            Sealmetrics is an EU-founded, EU-hosted analytics platform for eCommerce and hotel teams.
           </p>
         </div>
       </section>
@@ -85,7 +85,7 @@ export default function Page() {
               The problem was never the analysts. It was the architecture. Every tool optimised for its own reporting. Consent rejection hid a large share of traffic: in our experience with clients, between 40% and 60% of it doesn&apos;t accept cookies. Sub-processor chains stretched across three continents. Teams spent more time reconciling numbers than acting on them.
             </p>
             <p>
-              Sealmetrics was built for the boardroom. A neutral layer brand, finance and agencies can all sign against. Hosted in the EU. Zero cookies. Nothing that identifies a person directly. Full resolution. Built by a team that had lived through the problem for two decades — and decided to stop patching it.
+              Sealmetrics was built for the boardroom. A neutral layer brand, finance and agencies can all sign against. Hosted in the EU. Zero cookies. Nothing that identifies a person directly. Measured, not modeled. Built by a team that had lived through the problem for two decades — and decided to stop patching it.
             </p>
           </div>
 
@@ -115,15 +115,14 @@ export default function Page() {
               <h2 className="h-section mt-5">What we've <em>proved so far.</em></h2>
             </div>
             <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">
-              Not projections, not aspirations. What 2,000+ European teams use Sealmetrics for today.
+              Not projections, not aspirations.
             </p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
             {[
-              { n: "2,000+", l: "Active accounts" },
-              { n: "5+ yrs", l: "In production" },
+              { n: "2024", l: "Founded" },
               { n: "EU", l: "Analytics hosted only in the EU" },
-              { n: "99.99%", l: "Uptime SLA" },
+              { n: "99.9%", l: "Uptime SLA on paid plans" },
             ].map((s) => (
               <div key={s.l} className="bg-paper-white border border-line-light rounded-card p-6">
                 <div className="font-semibold text-ink tracking-[-0.025em] leading-none tabular-nums" style={{ fontSize: "clamp(36px, 4vw, 52px)" }}>
@@ -140,8 +139,8 @@ export default function Page() {
         locale="en"
         titleEn={<>Talk directly to <em className="italic-accent">the founder.</em></>}
         titleEs={<>Habla directamente con <em className="italic-accent">el founder.</em></>}
-        ledeEn="30-minute walkthrough. Rafa personally runs every sales call. When something breaks, you email him — not a support ticket."
-        ledeEs="30 min de walkthrough. Rafa lleva personalmente cada llamada de ventas. Cuando algo falle, le escribes directamente — no a un ticket."
+        ledeEn="30-minute walkthrough. Rafa personally runs every sales call."
+        ledeEs="30 min de walkthrough. Rafa lleva personalmente cada llamada de ventas."
       />
     </V5Page>
   );

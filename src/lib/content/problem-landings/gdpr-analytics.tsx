@@ -129,7 +129,7 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
           When visitor data leaves the EU, the transfer basis has to be
           reassessed whenever the legal framework moves — the scenario worked
           through in{" "}
-          <Link className={link} href="/blog/analytics-if-data-privacy-framework-falls/">what happens to analytics if the Data Privacy Framework falls</Link>.
+          <Link className={link} href="/ai-analytics/">what happens to analytics if the Data Privacy Framework falls</Link>.
         </>
       )],
     ],
@@ -325,7 +325,7 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
           Cuando el dato de visitante sale de la UE, la base de la transferencia
           hay que revisarla cada vez que se mueve el marco legal, el escenario que
           se analiza en{" "}
-          <Link className={link} href="/es/blog/analytics-if-data-privacy-framework-falls/">qué pasa con la analítica si cae el Data Privacy Framework</Link>.
+          <Link className={link} href="/es/ai-analytics/">qué pasa con la analítica si cae el Data Privacy Framework</Link>.
         </>
       )],
     ],

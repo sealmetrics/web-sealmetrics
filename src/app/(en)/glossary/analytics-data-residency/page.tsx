@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 export default function AnalyticsDataResidencyPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Analytics Data Residency" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Analytics Data Residency" }]} />
       <JsonLd data={definedTermSchema({ name: "Analytics Data Residency", description: "The geographic location where analytics data is processed and stored, determining the applicable legal framework.", url: "/glossary/analytics-data-residency", related: [{ name: "GDPR Analytics Compliance", url: "/glossary/gdpr-analytics-compliance" }, { name: "First-Party Data Collection", url: "/glossary/first-party-data-collection" }, { name: "Consent Management Platform (CMP)", url: "/glossary/consent-management-platform" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Analytics Data Residency", url: "/glossary/analytics-data-residency" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 export default function CustomerLifetimeValuePage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Customer Lifetime Value (LTV)" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Customer Lifetime Value (LTV)" }]} />
       <JsonLd data={definedTermSchema({ name: "Customer Lifetime Value (LTV)", description: "The expected total margin from a customer relationship over its full duration.", url: "/glossary/customer-lifetime-value", related: [{ name: "Return on Ad Spend (ROAS)", url: "/glossary/return-on-ad-spend" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Cohort", url: "/glossary/cohort" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Customer Lifetime Value (LTV)", url: "/glossary/customer-lifetime-value" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

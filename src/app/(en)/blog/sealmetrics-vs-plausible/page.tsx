@@ -106,7 +106,7 @@ export default function SealmetricsVsPlausiblePage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Sealmetrics vs Plausible" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Sealmetrics vs Plausible" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,
@@ -140,13 +140,13 @@ export default function SealmetricsVsPlausiblePage() {
           <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
             <p>Both <strong>Sealmetrics</strong> and <strong>Plausible Analytics</strong> are privacy-first alternatives to Google Analytics, and both are cookieless. But they solve different problems for different buyers.</p>
             <p>The core technical difference is narrow but consequential: <strong>Plausible derives a daily visitor identifier from the visitor&apos;s IP address and User-Agent</strong>, as its <a href="https://plausible.io/data-policy" className={link} target="_blank" rel="noopener noreferrer">data policy</a> explains, while <strong>Sealmetrics never derives any identifier from the IP at all</strong> — not for sessions, not even for geolocation.</p>
-            <p>The product difference is wider. Sealmetrics is built around revenue attribution, funnels and item-level conversion data, with an AI layer (LENS), an MCP server, custom channel grouping, webhooks and EU-hosted AI. Plausible has stayed deliberately minimal, and for many teams that is exactly the point.</p>
+            <p>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</p>
             <p>Every statement about Plausible below links to Plausible&apos;s own public pages and was checked on <strong>3 December 2026</strong>: the pricing table on <a href="https://plausible.io/#pricing" className={link} target="_blank" rel="noopener noreferrer">plausible.io</a>, the <a href="https://plausible.io/docs/subscription-plans" className={link} target="_blank" rel="noopener noreferrer">plans documentation</a>, the <a href="https://plausible.io/data-policy" className={link} target="_blank" rel="noopener noreferrer">data policy</a> and the docs pages linked in each section. Plausible changes its plans; check its site for current figures. Built to be useful even if you don&apos;t choose us.</p>
             <h2 className={h2}>Key Comparison Points</h2>
             <ul className={dashList}>
               <li><strong>IP handling</strong>: Plausible hashes IP + User-Agent into a daily identifier, with a salt rotated and deleted every 24 hours (<a href="https://plausible.io/data-policy" className={link} target="_blank" rel="noopener noreferrer">data policy</a>); Sealmetrics derives no identifier from the IP</li>
               <li><strong>Consent</strong>: Plausible states that no cookie banner is required (<a href="https://plausible.io/privacy-focused-web-analytics" className={link} target="_blank" rel="noopener noreferrer">plausible.io</a>); Sealmetrics makes no such blanket claim: see the consent section below</li>
-              <li><strong>AI</strong>: both offer an MCP integration (<a href="https://plausible.io/docs/subscription-plans" className={link} target="_blank" rel="noopener noreferrer">Plausible plans</a>); Sealmetrics adds in-app natural-language chat and reports (LENS) and EU-hosted LLM inference</li>
+              <li>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</li>
               <li><strong>Scale limits</strong>: Plausible&apos;s self-serve plans include 1, 3 or 10 sites (<a href="https://plausible.io/#pricing" className={link} target="_blank" rel="noopener noreferrer">pricing</a>); Sealmetrics includes unlimited sites and users on every plan</li>
               <li><strong>Pricing</strong>: Plausible starts at $9/month for 10k monthly pageviews (<a href="https://plausible.io/#pricing" className={link} target="_blank" rel="noopener noreferrer">pricing</a>); Sealmetrics Growth is €499/month with annual billing, and every account starts with its first 1M events free</li>
               <li><strong>Retention</strong>: Plausible&apos;s plans show no retention limit (<a href="https://plausible.io/#pricing" className={link} target="_blank" rel="noopener noreferrer">pricing</a>); Sealmetrics keeps aggregated reports for 24 months, below the CNIL&apos;s 25-month ceiling for consent-exempt audience measurement</li>
@@ -190,7 +190,7 @@ export default function SealmetricsVsPlausiblePage() {
               <li>Country from browser timezone, not IP</li>
               <li>Analytics data hosted and processed only in the EU</li>
               <li>Attribution, funnels and revenue as first-class features</li>
-              <li>Built-in AI layer (LENS) and an MCP server for AI assistants</li>
+              <li>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</li>
             </ul>
             <p><strong>Market position</strong>: aimed at EU eCommerce, lead generation and multi-site businesses that need marketing-grade attribution on cookieless, aggregate data.</p>
             <h2 className={h2}>Technical Architecture Comparison</h2>
@@ -309,14 +309,12 @@ export default function SealmetricsVsPlausiblePage() {
                 </thead>
                 <tbody>
                     <tr><td className={td}><strong>MCP integration for AI assistants</strong></td><td className={td}>All plans; 300 calls/hour on Starter and Growth, 600 on Business, shared with the API</td><td className={td}><Link href="/docs/integrations/mcp-server" className={link}>Hosted MCP server</Link>, all plans</td></tr>
-                    <tr><td className={td}><strong>Natural-language chat and reports inside the product</strong></td><td className={td}>—</td><td className={td}><Link href="/docs/lens" className={link}>LENS AI</Link></td></tr>
-                    <tr><td className={td}><strong>EU-hosted LLM inference</strong></td><td className={td}>—</td><td className={td}><Link href="/docs/billing/seal-ai-private" className={link}>Seal AI Private</Link> (Paris, no prompt retention)</td></tr>
                     <tr><td className={td}><strong>Bring your own LLM key</strong></td><td className={td}>—</td><td className={td}>Anthropic, OpenAI, Gemini, DeepSeek</td></tr>
                     <tr><td className={td}><strong>AI-assisted install</strong></td><td className={td}>—</td><td className={td}><Link href="/docs/integrations/agentic-package" className={link}>Agentic package</Link></td></tr>
                 </tbody>
               </table>
             </div>
-            <p><strong>What this looks like in practice</strong>: connect <code className={code}>https://mcp.sealmetrics.com/mcp</code> to Claude, ChatGPT, Cursor or Codex and ask <em>&quot;why did conversions drop last week?&quot;</em> or <em>&quot;which of my top 3 campaigns has the best conversion rate?&quot;</em> and get an answer from your live data. Connections are OAuth-based, scoped to a single site, and revocable from <Link href="/docs/platform/settings/account/connected-apps" className={link}>Connected Apps</Link>. Plausible&apos;s plans also include an MCP integration, so both tools can be queried from an AI assistant; the difference is what sits on top (LENS chat and reports, EU-hosted inference) and the data underneath (revenue, line items, channel rules).</p>
+            <p>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</p>
             <h3 className={h3}>Integrations &amp; Technical</h3>
             <div className="overflow-x-auto">
               <table className="w-full text-[0.95rem] border-collapse min-w-[600px]">
@@ -380,7 +378,7 @@ export default function SealmetricsVsPlausiblePage() {
               <li>Scale: <strong>€1,079/month</strong> (15M events) — <strong>€899/month</strong> annually</li>
               <li>Enterprise: custom (unlimited events)</li>
             </ul>
-            <p><strong>Notes</strong>: 24-month retention on all plans; no per-event overage invoice; LENS AI with your own model key included everywhere; <Link href="/docs/billing/seal-ai-private" className={link}>Seal AI Private</Link> is an add-on on Growth and included on Scale and Enterprise; webhooks and audit logs from Scale; annual billing saves two months. Full breakdown in the <Link href="/docs/billing/features-comparison" className={link}>features comparison</Link>.</p>
+            <p>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</p>
             <h3 className={h3}>Being Honest About the Gap</h3>
             <p>At list price these products are far apart, and no amount of feature comparison makes €499/month the obvious choice over $19/month for a personal site or a small business. The gap narrows when you account for:</p>
             <ul className={dashList}>
@@ -400,7 +398,7 @@ export default function SealmetricsVsPlausiblePage() {
             <p><strong>EU eCommerce with real revenue at stake</strong> — funnels, item-level properties, revenue attribution by channel, custom channel rules and BigQuery export, all in every plan.</p>
             <p><strong>B2B SaaS with long sales cycles</strong> — 24 months of aggregated history, with micro-conversions and custom properties measured without identifying a person.</p>
             <p><strong>Agencies and multi-brand groups</strong> — unlimited sites and users, organizations with per-site scoping and audit logs. Note the trade-off: Plausible offers shared links and embedded dashboards from its Growth plan as a finished feature. Sealmetrics exposes shared-dashboard endpoints in the API but ships no UI for them, so client-facing reporting in practice means Data Studio, the API, or giving the client a login.</p>
-            <p><strong>Teams that want AI over their analytics</strong> — LENS for natural-language questions and reports, the MCP server so your existing AI assistant reads live data, and EU-hosted inference if sending prompts to a US provider is not acceptable.</p>
+            <p>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</p>
             <p><strong>Enterprises with a strict DPO</strong> — a legal basis that never touches an IP-derived identifier, published self-assessments against five regulators, analytics data hosted and processed only in the EU, IP allowlists and audit logs.</p>
             <h2 className={h2}>Migration Guide</h2>
             <h3 className={h3}>From Google Analytics to Either Tool</h3>

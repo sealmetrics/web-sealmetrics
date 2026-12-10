@@ -109,7 +109,7 @@ const faqs = [
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs
+      <Breadcrumbs width={1100}
         items={[
           { label: "Analítica y RGPD", href: "/es/gdpr-analytics" },
           { label: "España" },

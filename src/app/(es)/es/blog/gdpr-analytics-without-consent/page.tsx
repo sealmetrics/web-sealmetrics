@@ -41,7 +41,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Cuándo necesita banner la analítica" }]} locale="es" />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Cuándo necesita banner la analítica" }]} locale="es" />
       <JsonLd data={articleSchema({ headline: "Cuándo necesita banner la analítica: qué dicen el RGPD y la ePrivacy", description: "¿Cuándo puede funcionar la analítica sin banner de consentimiento según el RGPD y ePrivacy? Base jurídica, criterios de la CNIL y condiciones técnicas.", ...dates, url: "/es/blog/gdpr-analytics-without-consent", category: "Regulación", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: "Analítica RGPD sin consentimiento", url: "/es/blog/gdpr-analytics-without-consent" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

@@ -26,9 +26,12 @@ export type HowToStep = {
 export function HowToSteps({
   steps,
   className = "",
+  renderText,
 }: {
   steps: HowToStep[];
   className?: string;
+  /** Optional renderer for inline markup ([label](href), **bold**) in step text. */
+  renderText?: (text: string) => ReactNode;
 }) {
   return (
     <ol className={`list-none p-0 m-0 space-y-8 ${className}`}>
@@ -46,7 +49,7 @@ export function HowToSteps({
           </span>
           <h3 className="text-[19px] font-semibold text-ink leading-[1.3] m-0">{step.name}</h3>
           <div className="col-start-2 space-y-4">
-            <p className="text-[15.5px] leading-[1.65] text-muted-light m-0 max-w-[62ch]">{step.text}</p>
+            <p className="text-[15.5px] leading-[1.65] text-muted-light m-0 max-w-[62ch]">{renderText ? renderText(step.text) : step.text}</p>
             {step.code?.length ? (
               <div className="space-y-3">
                 {step.code.map((block) => (

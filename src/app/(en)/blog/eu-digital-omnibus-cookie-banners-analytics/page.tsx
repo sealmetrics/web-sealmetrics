@@ -40,7 +40,7 @@ export default function OmnibusShortPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "EU Digital Omnibus and Analytics" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "EU Digital Omnibus and Analytics" }]} />
       <JsonLd data={articleSchema({ headline: "The EU Digital Omnibus: What It Means for Cookie Banners and Analytics", description: "The European Commission proposed the biggest change to EU data law since GDPR.", ...dates, url: "/blog/eu-digital-omnibus-cookie-banners-analytics", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "EU Digital Omnibus and Analytics", url: "/blog/eu-digital-omnibus-cookie-banners-analytics" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

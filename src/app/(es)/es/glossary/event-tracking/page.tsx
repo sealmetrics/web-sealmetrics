@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function EventTrackingEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Tracking de eventos" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Tracking de eventos" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Tracking de eventos", description: "Registrar interacciones concretas del visitante más allá de las páginas vistas, como clics, envíos de formulario o reproducciones de vídeo.", url: "/es/glossary/event-tracking", related: [{ name: "Tracking server-side", url: glossaryHref("server-side-tracking", "es") }, { name: "Atribución de ingresos", url: glossaryHref("revenue-attribution", "es") }, { name: "Modelo de atribución", url: glossaryHref("attribution-model", "es") }, { name: "Muestreo de datos", url: glossaryHref("data-sampling", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Tracking de eventos", url: "/es/glossary/event-tracking" }], "es")} />
       <article className="pt-12 pb-28 bg-paper-white">

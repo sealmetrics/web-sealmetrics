@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Autores" }, { label: "Rafa Jiménez" }]} locale="es" />
+      <Breadcrumbs width={1000} items={[{ label: "Autores" }, { label: "Rafa Jiménez" }]} locale="es" />
       <JsonLd
         data={breadcrumbSchema(
           [
@@ -62,11 +62,10 @@ export default function Page() {
             "Analítica Web",
             "Tracking sin cookies",
             "Atribución de ingresos",
-            "Cumplimiento RGPD",
+            "Analítica sin cookies",
             "Analítica eCommerce",
             "Analítica privacy-first",
             "Marketing Digital",
-            "Tracking server-side",
             "Derecho europeo de protección de datos",
             "Protocolo MCP",
           ],

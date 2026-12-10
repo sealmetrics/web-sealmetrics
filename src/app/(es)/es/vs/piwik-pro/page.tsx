@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "vs Piwik PRO" }]} locale="es" />
+      <Breadcrumbs width={1100} items={[{ label: "vs Piwik PRO" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "vs Piwik PRO", url: "/es/vs/piwik-pro" }])} />
       <JsonLd data={comparisonPageSchema({
         name: "Sealmetrics vs Piwik PRO",

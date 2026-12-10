@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "vs Matomo" }]} />
+      <Breadcrumbs width={1100} items={[{ label: "vs Matomo" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "vs Matomo", url: "/vs/matomo" }])} />
       <JsonLd
         data={comparisonPageSchema({
@@ -86,7 +86,7 @@ export default function Page() {
               Sealmetrics vs Matomo: Matomo is an open-source analytics platform that can run without a consent banner in France under the CNIL exemption criteria, with cookies still on and self-hosting carrying real operational cost. Sealmetrics is a fully managed, cookieless analytics platform that measures inbound traffic without cookies or anything stored on the device and attributes each conversion last-click on observed events, EU-hosted, from &euro;499/month billed annually.
             </p>
             <p>
-              The trade-off is what the exemption costs. Matomo runs without a banner only under a consent-exempt configuration — permitted under the CNIL criteria in France, not under Germany&rsquo;s TDDDG &sect;25 — and that configuration strips UTM and campaign parameters, cuts referrers to the domain, disables visit-level reports and APIs and recommends turning eCommerce tracking off. Outside it, the banner loses every visitor who rejects, and you are still running the infrastructure. Sealmetrics is cookieless and keeps UTM and campaign parameters, with a lightweight first-party pixel, nothing to self-host, and a modern AI-native stack — LENS AI and an MCP server.
+              The trade-off is what the exemption costs. Matomo runs without a banner only under a consent-exempt configuration — permitted under the CNIL criteria in France, not under Germany&rsquo;s TDDDG &sect;25 — and that configuration strips UTM and campaign parameters, cuts referrers to the domain, disables visit-level reports and APIs and recommends turning eCommerce tracking off. Outside it, the banner loses every visitor who rejects, and you are still running the infrastructure. Sealmetrics is cookieless and keeps UTM and campaign parameters, with a lightweight first-party pixel, nothing to self-host, and a modern AI-native stack — a read-only MCP server for your assistant.
             </p>
           </QuickAnswer>
         </div>

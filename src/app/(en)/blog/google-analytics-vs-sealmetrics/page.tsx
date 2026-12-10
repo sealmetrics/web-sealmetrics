@@ -125,7 +125,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Sealmetrics vs Google Analytics" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Sealmetrics vs Google Analytics" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,
@@ -165,7 +165,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
               <li><strong>GA4 captures only the EU visitors who consent</strong> — how much it loses depends on sector, brand strength and traffic sources; Sealmetrics does not rely on cookies, and what it counts depends on your implementation</li>
               <li><strong>GA4 requires a consent banner</strong> in the EU; Sealmetrics stores nothing on the device and keeps no persistent identifier, and publishes its self-assessment of the consent question regulator by regulator</li>
               <li><strong>GA4 uses the IP address for geolocation</strong> before discarding it; Sealmetrics doesn&apos;t store IPs and doesn&apos;t use them for geolocation</li>
-              <li><strong>Both can be queried from an AI assistant</strong> through MCP; Sealmetrics adds natural-language chat and reports inside the product (LENS) and EU-hosted inference</li>
+              <li>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</li>
               <li><strong>GA4 keeps Google Ads integration, predictive metrics and user-level analysis</strong> — real advantages Sealmetrics does not match</li>
             </ul>
             <h2 className={h2}>Quick Comparison</h2>
@@ -314,8 +314,6 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
                 </thead>
                 <tbody>
                     <tr><td className={td}><strong>MCP server for AI assistants</strong></td><td className={td}>Google publishes one (<a href="https://developers.google.com/analytics/devguides/MCP" className={link} target="_blank" rel="noopener noreferrer">Google</a>)</td><td className={td}><Link href="/docs/integrations/mcp-server" className={link}>Hosted</Link></td></tr>
-                    <tr><td className={td}>Natural-language chat and reports inside the product</td><td className={td}>—</td><td className={td}><Link href="/docs/lens" className={link}>LENS AI</Link></td></tr>
-                    <tr><td className={td}>EU-hosted LLM inference</td><td className={td}>—</td><td className={td}><Link href="/docs/billing/seal-ai-private" className={link}>Seal AI Private</Link> (Paris, no prompt retention)</td></tr>
                     <tr><td className={td}>Bring your own LLM key</td><td className={td}>—</td><td className={td}>Anthropic, OpenAI, Gemini, DeepSeek</td></tr>
                     <tr><td className={td}>AI-assisted install</td><td className={td}>—</td><td className={td}><Link href="/docs/integrations/agentic-package" className={link}>Agentic package</Link></td></tr>
                 </tbody>
@@ -392,7 +390,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
             <h2 className={h2}>When to Choose Sealmetrics</h2>
             <p><strong>Your traffic is substantially EU.</strong> In our experience with clients, between 40% and 60% of traffic doesn&apos;t accept cookies, and of those who do, 40% don&apos;t accept on the first pageview. Cookie-based reports describe the visitors who accepted, which changes what they mean, not just how big the numbers are — and you can measure the gap on your own site.</p>
             <p><strong>Marketing attribution drives budget decisions.</strong> Conversions, revenue, micro-conversions and custom channel rules are standard on every plan, and campaign attribution is read from the URL, with no cookie to lose.</p>
-            <p><strong>You want AI over your analytics.</strong> LENS for natural-language questions and reports, the MCP server so your existing assistant reads live data, and EU-hosted inference if US LLM providers are unacceptable to your DPO.</p>
+            <p>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</p>
             <p><strong>Your DPO won&apos;t sign off on GA4.</strong> Transfers, IP processing and consent complexity are common objections. Sealmetrics was designed for the legitimate-interest route and documents it regulator by regulator.</p>
             <p><strong>You run many sites or a large team.</strong> Unlimited sites and users on every plan.</p>
             <h2 className={h2}>Migration Guide</h2>

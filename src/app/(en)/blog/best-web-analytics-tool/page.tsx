@@ -112,9 +112,9 @@ const requirements = [
   {
     n: 8,
     id: "req-8",
-    title: "Auditable, private AI",
-    bar: "Anomaly detection and forecasting, always traceable to the query, BYOK or in-jurisdiction inference",
-    seal: "LENS AI on all plans via your own key, or Private AI — an open model hosted in Paris, no key needed",
+    title: "Auditable assistant queries",
+    bar: "Named read-only tools, documented metrics and limits, assistant provider chosen by the customer",
+    seal: "Read-only MCP for your own AI assistant on every plan",
     score: 2,
   },
   {
@@ -190,7 +190,7 @@ export default function BestWebAnalyticsToolPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs
+      <Breadcrumbs width={936}
         items={[
           { label: "Blog", href: "/blog" },
           { label: "The Best Web Analytics Tool" },
@@ -744,7 +744,7 @@ export default function BestWebAnalyticsToolPage() {
                 without a human re-exporting anything. That is the difference
                 between an assistant and{" "}
                 <Link
-                  href="/blog/self-service-analytics-lens-ai"
+                  href="/ai-analytics"
                   className={linkClass}
                 >
                   genuine self-service analytics

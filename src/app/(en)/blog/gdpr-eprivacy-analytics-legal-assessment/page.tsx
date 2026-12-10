@@ -162,7 +162,7 @@ export default function Page() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Is Your Analytics GDPR-Compliant?" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Is Your Analytics GDPR-Compliant?" }]} />
       <JsonLd
         data={articleSchema({
           headline: "Is Your Analytics Actually GDPR-Compliant? A Practical Checklist",

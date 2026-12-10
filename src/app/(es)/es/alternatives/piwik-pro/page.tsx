@@ -155,7 +155,7 @@ function Tool({
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Alternativas a Piwik PRO" }]} locale="es" />
+      <Breadcrumbs width={760} items={[{ label: "Alternativas a Piwik PRO" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Alternativas a Piwik PRO", url: URL }])} />
       <JsonLd
         data={comparisonPageSchema({

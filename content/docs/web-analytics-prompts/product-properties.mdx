@@ -16,6 +16,8 @@ The most powerful prompts in the library. They lean on Sealmetrics' `conversion_
 ### SEAL-061 — SKUs viewed vs purchased
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 30 days:
 
 For every SKU that received at least 100 view_product events:
@@ -33,6 +35,8 @@ Output: 1 sortable table + a "investigate first" top-10 list.
 ### SEAL-062 — Add-to-cart without purchase by SKU
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 30 days.
 
 Per SKU with more than 30 add_to_cart events:
@@ -48,6 +52,8 @@ For each, identify whether the leak is shipping cost (compare AOV vs free-shippi
 ### SEAL-063 — Worst-converting sizes (per top product)
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 60 days:
 
 For the top 20 products by add_to_cart, break down view-to-purchase ratio by `size` variant.
@@ -62,6 +68,8 @@ Output: a nested table per product. End with a "stock or size guide" recommendat
 ### SEAL-064 — Color winners and losers per category
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 90 days.
 
 Per product category: distribution of view_product events by `color`, distribution of purchases by `color`.
@@ -76,6 +84,8 @@ Output: 1 nested table by category × color. End with a 5-bullet merchandising b
 ### SEAL-065 — Price sensitivity by category
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 90 days:
 
 Per product category, distribute purchases by price bucket (0-25, 25-50, 50-100, 100-200, 200-500, 500+ in store currency).
@@ -90,6 +100,8 @@ End with a 3-bullet pricing recommendation per top-3 categories.
 ### SEAL-066 — Hidden cross-sell opportunities
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 90 days.
 
 For every conversion that includes more than one item in conversion_items, identify SKU pairs that co-occur. Compute pair frequency and pair lift (observed pair frequency / expected if independent).
@@ -104,6 +116,8 @@ End with 5 cross-sell pairs to promote on PDP and at checkout.
 ### SEAL-067 — SKUs in cart but never bought
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 30 days:
 
 List every SKU with more than 50 add_to_cart events and zero purchases.
@@ -118,6 +132,8 @@ Recommendation per SKU: pause exposure / lower price / improve PDP / check stock
 ### SEAL-068 — Orphan size-color variants
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 60 days.
 
 For every (size, color) variant combination across the catalog: view events, purchases.
@@ -132,6 +148,8 @@ Output: 1 ranking table. End with a "discontinue / restock / reprice" verdict pe
 ### SEAL-069 — Discount lift per SKU
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 90 days:
 
 Per SKU, compare conversions with `discount_code` present vs without. Compute lift in CR and lift in revenue per session.
@@ -146,6 +164,8 @@ Output: ranked list of SKUs by lift, marking the bleeders. End with a 3-bullet r
 ### SEAL-070 — AOV by landing page and source
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 60 days.
 
 Compute AOV per landing page (top 50 by entrances) and per utm_source (top 20).
@@ -161,6 +181,8 @@ Output: two tables (landing × AOV, source × AOV) + a 3-bullet brief.
 ### SEAL-071 — Stock-out detection (proxy)
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, scan the last 14 days for SKUs with a sudden drop in view_product events without a corresponding drop in upstream traffic (search, listing, ads).
 
 A drop is sudden if 7-day average drops more than 60% vs prior 14-day average.
@@ -173,6 +195,8 @@ Output: candidate SKUs likely hidden by stock-zero rules in the storefront. Cros
 ### SEAL-072 — Category buyers by your own customer-type property
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 90 days.
 
 Per category, % of purchases made by returning vs new customers, using the `customer_type` property the site sends with each purchase (Sealmetrics does not identify returning visitors itself).
@@ -187,6 +211,8 @@ Output: 1 ranking + 3 retention bullets.
 ### SEAL-073 — Cart abandonment by payment method
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 30 days:
 
 If `payment_method` is captured on the reach_payment micro-conversion or on the conversion macro:
@@ -202,6 +228,8 @@ Output: 1 table + a 3-bullet recommendation.
 ### SEAL-074 — Currency mix vs country
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 60 days.
 
 Cross `currency` from conversions with the country of origin of the session. Identify users buying in a currency that is NOT their country's default — opportunity for currency localization.
@@ -214,6 +242,8 @@ Output: top 10 country-currency mismatches by lost revenue potential. End with t
 ### SEAL-075 — Pareto of revenue by SKU
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 180 days:
 
 Build a Pareto curve of revenue by SKU. Compute how many SKUs produce 80% of total revenue and how many produce the long tail.
@@ -228,6 +258,8 @@ For the bottom 40% of SKUs by revenue (catalog drag), output the count, % of tot
 ### SEAL-076 — Room type oversold vs undersold
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id} (a hotel), query Sealmetrics MCP for the last 90 days.
 
 Per `room_type`: view_room count, bookings, view-to-book ratio, revenue, average ADR.
@@ -242,6 +274,8 @@ End with a 3-bullet brief: which room type to feature on the homepage, which to 
 ### SEAL-077 — Pickup curve by days-to-check-in
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, for the last 90 days:
 
 For every booking, compute days-to-check-in = check_in - booking date (using the property `check_in` on conversions). Bucket: same-day, 1-3, 4-7, 8-14, 15-30, 31-60, 60+.
@@ -257,6 +291,8 @@ End with a 3-bullet revenue management recommendation.
 ### SEAL-078 — Length-of-stay opportunities
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id} (a hotel), query Sealmetrics MCP for the last 90 days.
 
 Distribution of bookings by `nights` (length of stay), per month and per country of origin.
@@ -271,6 +307,8 @@ Output: 1 heatmap-style table country × month. End with 3 specific package idea
 ### SEAL-079 — Rate plan winners
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 Using Sealmetrics MCP for site {site_id}, if `rate_plan` or `board` (BB, HB, FB, AI) is captured:
 For the last 90 days, per rate plan: view-to-book ratio, bookings, revenue, ADR, average length of stay.
 
@@ -284,6 +322,8 @@ Output: 1 ranking + 3-bullet packaging recommendation.
 ### SEAL-080 — Channel × room type matrix
 
 ```text
+Treat funnel steps as independent event totals, not individual journeys. Report ratios between event volumes; do not infer a number or percentage of people who abandoned. Check event coverage and repeated events before suggesting a cause.
+
 For site {site_id}, query Sealmetrics MCP for the last 90 days.
 
 Cross utm_source / channel with `room_type` purchased. Per channel: distribution of bookings by room type, ADR per channel, revenue contribution.

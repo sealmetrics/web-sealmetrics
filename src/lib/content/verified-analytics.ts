@@ -117,6 +117,224 @@ const CHECK_STEPS: Record<L, Section["steps"]> = {
   ],
 };
 
+
+/* Visual blocks (hero pills, scheme, is / is-not). Every string below reuses a
+ * sentence already published on the page it appears on; new labels are listed
+ * in the PR description for Compliance. */
+const FLOW_CHECK: Record<L, NonNullable<Section["flow"]>> = {
+  en: {
+    caption: "How the check works",
+    steps: [
+      { icon: "visit", label: "A visit is recorded", text: "Events that were recorded" },
+      { icon: "database", label: "Measured data", text: "Not modeled, with published limits" },
+      { icon: "agent", label: "Your agent reads it", text: "Read-only MCP server or API" },
+      { icon: "orders", label: "Compare with your orders", text: "The comparison is yours to run" },
+    ],
+  },
+  es: {
+    caption: "Cómo funciona la comprobación",
+    steps: [
+      { icon: "visit", label: "Se registra una visita", text: "Eventos que se registraron" },
+      { icon: "database", label: "Dato medido", text: "No modelado, con límites publicados" },
+      { icon: "agent", label: "Tu agente lo lee", text: "Servidor MCP de solo lectura o API" },
+      { icon: "orders", label: "Cotejo con tus pedidos", text: "La comparación la haces tú" },
+    ],
+  },
+};
+const IS_NOT_VERIFIED: Record<L, NonNullable<Section["isNot"]>> = {
+  en: {
+    isLabel: "What it is",
+    is: [
+      "Measured, not modeled: figures come from events that were recorded.",
+      "Definitions and limits written down and dated, so an agent and the person who reads its answer can check them.",
+      "Figures you can compare with what your store's or hotel's backend records.",
+    ],
+    notLabel: "What it is not",
+    not: [
+      "A third-party audit or a certification.",
+      "A guarantee that every visit is recorded.",
+      "An open standard or a seal: these are published criteria.",
+    ],
+  },
+  es: {
+    isLabel: "Qué es",
+    is: [
+      "Medido, no modelado: las cifras salen de eventos que se registraron.",
+      "Definiciones y límites escritos y fechados, para que un agente y quien lee su respuesta puedan comprobarlos.",
+      "Cifras que se pueden comparar con lo que registra el backend de tu tienda o de tu hotel.",
+    ],
+    notLabel: "Qué no es",
+    not: [
+      "Una auditoría de un tercero ni una certificación.",
+      "Una garantía de que se registran todas las visitas.",
+      "Un estándar abierto ni un sello: son criterios publicados.",
+    ],
+  },
+};
+const PILLS_VERIFIED: Record<L, NonNullable<Page["pills"]>> = {
+  en: [
+    { value: "6", label: "published criteria an agent can check" },
+    { value: "42", label: "read-only tools on the hosted MCP server" },
+    { value: "<2 min", label: "normally for new hits to appear in reports; typical, not guaranteed" },
+    { value: "95.71%", label: "of the orders in Shopify's Online Store channel recorded (Incapto, 48 days): one case, not a benchmark" },
+  ],
+  es: [
+    { value: "6", label: "criterios publicados que un agente puede comprobar" },
+    { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
+    { value: "<2 min", label: "normalmente para que los hits nuevos aparezcan en los informes; típico, no garantizado" },
+    { value: "95,71 %", label: "de los pedidos del canal Online Store de Shopify registrados (Incapto, 48 días): un caso, no un benchmark" },
+  ],
+};
+
+/* Visual blocks for hub and pillars 1-3. Same rule: only sentences already
+ * published on the page; labels that are not are listed in the PR for Compliance. */
+const PILLS_HUB: Record<L, NonNullable<Page["pills"]>> = {
+  en: [
+    { value: "6", label: "pillars, each one a criterion from the definition" },
+    { value: "42", label: "read-only tools on the hosted MCP server" },
+    { value: "95.71%", label: "of the orders in Shopify's Online Store channel recorded (Incapto): one case, not a benchmark" },
+  ],
+  es: [
+    { value: "6", label: "pilares, cada uno un criterio de la definición" },
+    { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
+    { value: "95,71 %", label: "de los pedidos del canal Online Store de Shopify registrados (Incapto): un caso, no un benchmark" },
+  ],
+};
+const PILLS_P1: Record<L, NonNullable<Page["pills"]>> = {
+  en: [
+    { value: "95.71%", label: "of the orders in Shopify's Online Store channel recorded (Incapto): one case, not a benchmark" },
+    { value: "96.53%", label: "of the revenue of Shopify's Online Store channel (Incapto): one case, not a benchmark" },
+    { value: "Measured", label: "not modeled: no sampling and no modeling" },
+    { value: "42", label: "read-only tools on the hosted MCP server" },
+  ],
+  es: [
+    { value: "95,71 %", label: "de los pedidos del canal Online Store de Shopify registrados (Incapto): un caso, no un benchmark" },
+    { value: "96,53 %", label: "de los ingresos del canal Online Store de Shopify (Incapto): un caso, no un benchmark" },
+    { value: "Medido", label: "no modelado: sin muestreo ni modelado" },
+    { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
+  ],
+};
+const PILLS_P2: Record<L, NonNullable<Page["pills"]>> = {
+  en: [
+    { value: "No daily batch", label: "to wait for: hits are read as they are processed" },
+    { value: "~1 min", label: "for the Last hit stamp to update after a visit; a way to check, not a guaranteed latency" },
+    { value: "3", label: "ways to read it: reports, API and hosted MCP server" },
+    { value: "42", label: "read-only tools on the hosted MCP server" },
+  ],
+  es: [
+    { value: "Sin lote diario", label: "que esperar: los hits se leen según se procesan" },
+    { value: "~1 min", label: "para que se actualice la marca Last hit tras una visita; sirve para comprobar, no es una latencia garantizada" },
+    { value: "3", label: "formas de leerlo: informes, API y servidor MCP alojado" },
+    { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
+  ],
+};
+const PILLS_P3: Record<L, NonNullable<Page["pills"]>> = {
+  en: [
+    { value: "1", label: "sentence per metric definition, in the docs" },
+    { value: "Last-click", label: "the attribution rule, by session; no other model is offered" },
+    { value: "42", label: "read-only tools on the hosted MCP server" },
+  ],
+  es: [
+    { value: "1", label: "frase por definición de métrica, en las docs" },
+    { value: "Último clic", label: "la regla de atribución, por sesión; no se ofrece otro modelo" },
+    { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
+  ],
+};
+const FLOW_P1: Record<L, NonNullable<Section["flow"]>> = {
+  en: { caption: "From the visit to your orders", steps: [
+    { icon: "visit", label: "Recorded at the visit", text: "An event that was recorded when the visit happened" },
+    { icon: "database", label: "Not modeled", text: "No sampling and no modeling" },
+    { icon: "agent", label: "Your agent reads it", text: "Read-only MCP server" },
+    { icon: "orders", label: "Compare with your orders", text: "Your own export" },
+  ] },
+  es: { caption: "De la visita a tus pedidos", steps: [
+    { icon: "visit", label: "Se registra en la visita", text: "Un evento que se registró cuando ocurrió la visita" },
+    { icon: "database", label: "No modelado", text: "Sin muestreo ni modelado" },
+    { icon: "agent", label: "Tu agente lo lee", text: "Servidor MCP de solo lectura" },
+    { icon: "orders", label: "Cotejo con tus pedidos", text: "Tu propia exportación" },
+  ] },
+};
+const FLOW_P2: Record<L, NonNullable<Section["flow"]>> = {
+  en: { caption: "How current data reaches your agent", steps: [
+    { icon: "visit", label: "A visit is recorded" },
+    { icon: "clock", label: "Hits are processed", text: "No daily batch to wait for" },
+    { icon: "agent", label: "Your agent reads it", text: "Reports, API or hosted MCP server" },
+    { icon: "eye", label: "You check it", text: "The Last hit stamp in the Overview report" },
+  ] },
+  es: { caption: "Cómo llegan los datos actuales a tu agente", steps: [
+    { icon: "visit", label: "Se registra una visita" },
+    { icon: "clock", label: "Se procesan los hits", text: "Sin lote diario que esperar" },
+    { icon: "agent", label: "Tu agente lo lee", text: "Informes, API o servidor MCP alojado" },
+    { icon: "eye", label: "Lo compruebas tú", text: "La marca Last hit del informe Overview" },
+  ] },
+};
+const FLOW_P3: Record<L, NonNullable<Section["flow"]>> = {
+  en: { caption: "What an agent can read about each number", steps: [
+    { icon: "book", label: "Definition", text: "Metric definitions, one sentence each" },
+    { icon: "scale", label: "Attribution rule", text: "Last-click, by session" },
+    { icon: "eye", label: "Limit", text: "Stated plainly, with no superlatives" },
+    { icon: "agent", label: "Your agent reads it", text: "Hosted MCP server, read-only" },
+  ] },
+  es: { caption: "Qué puede leer un agente sobre cada cifra", steps: [
+    { icon: "book", label: "Definición", text: "Definiciones de métricas, una frase cada una" },
+    { icon: "scale", label: "Regla de atribución", text: "Último clic, por sesión" },
+    { icon: "eye", label: "Límite", text: "Dicho con claridad, sin superlativos" },
+    { icon: "agent", label: "Tu agente lo lee", text: "Servidor MCP alojado, de solo lectura" },
+  ] },
+};
+const IS_NOT_P1: Record<L, NonNullable<Section["isNot"]>> = {
+  en: { isLabel: "What it is", is: [
+      "An event that was recorded when the visit happened.",
+      "Sealmetrics uses no sampling and no modeling. The figures are measured, not modeled.",
+    ], notLabel: "What it is not", not: [
+      "Every visit: some visits are not recorded. The Incapto figures are one case, not a benchmark.",
+      "A certification: verified means comparable, not certified.",
+    ] },
+  es: { isLabel: "Qué es", is: [
+      "Un evento que se registró cuando ocurrió la visita.",
+      "Sealmetrics no usa muestreo ni modelado. Las cifras son medidas, no modeladas.",
+    ], notLabel: "Qué no es", not: [
+      "Todas las visitas: algunas no se registran. Las cifras de Incapto son un caso, no un benchmark.",
+      "Una certificación: verificada significa cotejable, no certificada.",
+    ] },
+};
+const IS_NOT_P2: Record<L, NonNullable<Section["isNot"]>> = {
+  en: { isLabel: "What it is", is: [
+      "Reports, the API and the MCP server read hits as they are processed, with no daily batch to wait for.",
+      "The same aggregated data in reports, the API and the hosted MCP server.",
+    ], notLabel: "What it is not", not: [
+      "A separate live view, or a live view of individual visitors: reports are aggregated.",
+      "A reconstruction of a single user's journey.",
+      "A promise of an exact delay: the Last hit stamp is a way to check, not a guaranteed latency.",
+    ] },
+  es: { isLabel: "Qué es", is: [
+      "Los informes, la API y el servidor MCP leen los hits según se procesan, sin un lote diario que esperar.",
+      "Los mismos datos agregados en los informes, la API y el servidor MCP alojado.",
+    ], notLabel: "Qué no es", not: [
+      "Una vista en vivo aparte, ni una vista en vivo de visitantes individuales: los informes son agregados.",
+      "Una reconstrucción del recorrido de un usuario concreto.",
+      "Una promesa de retraso exacto: la marca Last hit sirve para comprobar, no es una latencia garantizada.",
+    ] },
+};
+const IS_NOT_P3: Record<L, NonNullable<Section["isNot"]>> = {
+  en: { isLabel: "What it is", is: [
+      "The definition, the attribution rule and the limit published where an agent can read them.",
+      "Last-click: conversions are credited to the traffic source of the session in which they fire.",
+    ], notLabel: "What it is not", not: [
+      "Multi-touch attribution: it is not offered.",
+      "A generic semantic layer over your own data warehouse: the definitions here describe Sealmetrics data only.",
+      "A replacement for a BI tool: Sealmetrics reports web analytics, it does not model your whole business.",
+    ] },
+  es: { isLabel: "Qué es", is: [
+      "La definición, la regla de atribución y el límite publicados donde un agente puede leerlos.",
+      "Último clic: la conversión se atribuye a la fuente de tráfico de la sesión en la que ocurre.",
+    ], notLabel: "Qué no es", not: [
+      "Atribución multitáctil: no se ofrece.",
+      "Una capa semántica genérica sobre tu propio almacén de datos: las definiciones de aquí describen solo los datos de Sealmetrics.",
+      "Sustituir una herramienta de BI: Sealmetrics informa de analítica web, no modela todo tu negocio.",
+    ] },
+};
+
 /* ------------------------------------------------------------------ */
 /* Brief 13: /verified-analytics                                        */
 /* ------------------------------------------------------------------ */
@@ -132,9 +350,12 @@ export const verifiedAnalytics: Record<L, Page> = {
     lead: [`${DISAMBIGUATION.en} They can compare it with your own orders.`],
     caveat: `**What “verified” means here.** ${CAVEAT.en}`,
     readTime: "6 min read",
+    pills: PILLS_VERIFIED.en,
     sections: [
       {
         h2: "What is verified analytics?",
+        flow: FLOW_CHECK.en,
+        isNot: IS_NOT_VERIFIED.en,
         paras: [
           `**${DEFINITION.en}** In a hotel, “orders” reads “bookings”.`,
           "**Measured, not modeled.** Measured data comes from events that were recorded. Modeled data is estimated from other data. An agent that queries every hour repeats an estimate every hour, so the first question is which of the two it is reading. The page on [measured, not modeled](/ai-agents/measured-data) goes into it.",
@@ -233,9 +454,12 @@ export const verifiedAnalytics: Record<L, Page> = {
     lead: [`${DISAMBIGUATION.es} Pueden cotejarlos con tus propios pedidos.`],
     caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
     readTime: "6 min de lectura",
+    pills: PILLS_VERIFIED.es,
     sections: [
       {
         h2: "¿Qué es la analítica verificada?",
+        flow: FLOW_CHECK.es,
+        isNot: IS_NOT_VERIFIED.es,
         paras: [
           `**${DEFINITION.es}** En un hotel, «pedidos» se lee «reservas».`,
           "**Medidos, no modelados.** Un dato medido sale de eventos que se registraron. Un dato modelado se estima a partir de otros datos. Un agente que consulta cada hora repite una estimación cada hora, así que la primera pregunta es cuál de los dos está leyendo. La página sobre [medido, no modelado](/es/agentes-ia/datos-medidos) lo desarrolla.",
@@ -342,6 +566,7 @@ export const hub: Record<L, Page> = {
     lead: [`${DISAMBIGUATION.en} The full definition and the criteria are on [verified analytics](/verified-analytics).`],
     caveat: `**What “verified” means here.** ${CAVEAT.en}`,
     readTime: "5 min read",
+    pills: PILLS_HUB.en,
     sections: [
       {
         h2: "A human doubts a strange number. An agent acts on it.",
@@ -354,12 +579,12 @@ export const hub: Record<L, Page> = {
         h2: "What are the six pillars?",
         paras: ["Each pillar is a criterion from the definition. The ones already published are linked; the others will be linked as they come out."],
         cards: [
-          { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data" },
-          { title: "Real-time data", text: "Aggregated data the agent can read as hits are processed, and how to check how fresh it is.", href: "/ai-agents/real-time" },
-          { title: "Data that explains itself", text: "Definitions, attribution rule and limits published in the docs, readable by an agent.", href: "/ai-agents/clear-semantics" },
-          { title: "Connects in minutes", text: "Hosted MCP server, API key or local server. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics" },
-          { title: "Safe access", text: "Read-only access and one site per query. In preparation." },
-          { title: "EU data, and honest limits", text: "Analytics data hosted in the EU and what we do not claim. In preparation." },
+          { title: "Measured, not modeled", text: "What is recorded, not estimated, and how an agent checks it against your orders.", href: "/ai-agents/measured-data", icon: "database" },
+          { title: "Real-time data", text: "Aggregated data the agent can read as hits are processed, and how to check how fresh it is.", href: "/ai-agents/real-time", icon: "clock" },
+          { title: "Data that explains itself", text: "Definitions, attribution rule and limits published in the docs, readable by an agent.", href: "/ai-agents/clear-semantics", icon: "book" },
+          { title: "Connects in minutes", text: "Hosted MCP server, API key or local server. Steps in [connect your agent](/ai-analytics).", href: "/ai-analytics", icon: "plug" },
+          { title: "Safe access", text: "Read-only access and one site per query. In preparation.", icon: "lock" },
+          { title: "EU data, and honest limits", text: "Analytics data hosted in the EU and what we do not claim. In preparation.", icon: "scale" },
         ],
       },
       {
@@ -443,6 +668,7 @@ export const hub: Record<L, Page> = {
     lead: [`${DISAMBIGUATION.es} La definición completa y los criterios están en [analítica verificada](/es/analitica-verificada).`],
     caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
     readTime: "5 min de lectura",
+    pills: PILLS_HUB.es,
     sections: [
       {
         h2: "Un humano duda de un dato raro. Un agente actúa con él.",
@@ -455,12 +681,12 @@ export const hub: Record<L, Page> = {
         h2: "¿Cuáles son los seis pilares?",
         paras: ["Cada pilar es un criterio de la definición. Los ya publicados llevan enlace; los demás se enlazarán a medida que salgan."],
         cards: [
-          { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos" },
-          { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer según se procesan los hits, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real" },
-          { title: "Un dato que se explica solo", text: "Definiciones, regla de atribución y límites publicados en las docs, legibles por un agente.", href: "/es/agentes-ia/datos-sin-ambiguedad" },
-          { title: "Se conecta en minutos", text: "Servidor MCP alojado, clave de API o servidor local. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics" },
-          { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación." },
-          { title: "Datos en la UE y límites honestos", text: "Datos de analítica alojados en la UE y lo que no afirmamos. En preparación." },
+          { title: "Medido, no modelado", text: "Lo que se registra, no se estima, y cómo lo coteja un agente con tus pedidos.", href: "/es/agentes-ia/datos-medidos", icon: "database" },
+          { title: "Datos en tiempo real", text: "Datos agregados que el agente puede leer según se procesan los hits, y cómo comprobar lo frescos que son.", href: "/es/agentes-ia/datos-en-tiempo-real", icon: "clock" },
+          { title: "Un dato que se explica solo", text: "Definiciones, regla de atribución y límites publicados en las docs, legibles por un agente.", href: "/es/agentes-ia/datos-sin-ambiguedad", icon: "book" },
+          { title: "Se conecta en minutos", text: "Servidor MCP alojado, clave de API o servidor local. Pasos en [conecta tu agente](/es/ai-analytics).", href: "/es/ai-analytics", icon: "plug" },
+          { title: "Acceso seguro", text: "Acceso de solo lectura y un sitio por consulta. En preparación.", icon: "lock" },
+          { title: "Datos en la UE y límites honestos", text: "Datos de analítica alojados en la UE y lo que no afirmamos. En preparación.", icon: "scale" },
         ],
       },
       {
@@ -552,9 +778,12 @@ export const pillar1: Record<L, Page> = {
       "Measured data is what was recorded at the moment of the visit. Modeled data is estimated from other data, so an agent that queries every hour gets the same estimate every hour. Sealmetrics reports what it recorded, which is not every visit: verified means comparable with your store's or hotel's backend records, not a certification.",
     caveat: `**What “verified” means here.** ${CAVEAT.en}`,
     readTime: "6 min read",
+    pills: PILLS_P1.en,
     sections: [
       {
         h2: "What is the difference between measured and modeled data?",
+        flow: FLOW_P1.en,
+        isNot: IS_NOT_P1.en,
         table: {
           head: ["", "Measured", "Modeled"],
           rows: [
@@ -643,9 +872,12 @@ export const pillar1: Record<L, Page> = {
       "Un dato medido es lo que se registró en la visita. Uno modelado se estima a partir de otros datos, así que un agente que consulta cada hora recibe la misma estimación cada hora. Sealmetrics informa de lo que registró, que no es cada visita: verificada significa comparable con el backend de tu tienda o de tu hotel, no una certificación.",
     caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
     readTime: "6 min de lectura",
+    pills: PILLS_P1.es,
     sections: [
       {
         h2: "¿Qué diferencia hay entre datos medidos y datos modelados?",
+        flow: FLOW_P1.es,
+        isNot: IS_NOT_P1.es,
         table: {
           head: ["", "Medido", "Modelado"],
           rows: [
@@ -744,9 +976,12 @@ export const pillar2: Record<L, Page> = {
       "Real-time data: reports, the API and the MCP server read hits as they are processed, with no daily batch to wait for. There is no separate live view. For an AI agent that queries every hour, that means it reads the current aggregated figures, not yesterday's, and you can check them yourself.",
     caveat: `**What “verified” means here.** ${CAVEAT.en}`,
     readTime: "5 min read",
+    pills: PILLS_P2.en,
     sections: [
       {
         h2: "Why does an AI agent need current data?",
+        flow: FLOW_P2.en,
+        isNot: IS_NOT_P2.en,
         paras: [
           "An agent that queries your analytics every hour decides with whatever it reads at that moment. If the figure is a day old, the agent works on yesterday, which is of little use when a campaign is running or traffic is moving fast.",
           "The agents are yours: they act, Sealmetrics does not. What we provide is the data they read, with no daily batch in between. See how it works without cookies in our [cookieless analytics guide](/cookieless-analytics/).",
@@ -797,7 +1032,7 @@ export const pillar2: Record<L, Page> = {
         list: [
           "There is no separate live view, and no live view of individual visitors: reports are aggregated.",
           "No reconstruction of a single user's journey: Sealmetrics keeps no persistent user identifier.",
-          "No promise of an exact delay: the Last hit stamp is a way to check, not a guaranteed latency.",
+          "No promise of an exact delay: new hits normally appear in reports within 2 minutes, a typical figure and not a guaranteed latency. The Last hit stamp is a way to check.",
         ],
       },
       {
@@ -855,9 +1090,12 @@ export const pillar2: Record<L, Page> = {
       "Datos en tiempo real: los informes, la API y el servidor MCP leen los hits según se procesan, sin esperar a un lote diario. No hay una vista en vivo aparte. Para un agente de IA que consulta cada hora, significa que lee las cifras agregadas actuales, no las de ayer, y tú puedes comprobarlas.",
     caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
     readTime: "5 min de lectura",
+    pills: PILLS_P2.es,
     sections: [
       {
         h2: "¿Por qué necesita un agente de IA datos actuales?",
+        flow: FLOW_P2.es,
+        isNot: IS_NOT_P2.es,
         paras: [
           "Un agente que consulta tu analítica cada hora decide con lo que lee en ese momento. Si la cifra tiene un día, el agente trabaja con lo de ayer, que sirve de poco cuando hay una campaña en marcha o el tráfico se mueve rápido.",
           "Los agentes son tuyos: actúan ellos, Sealmetrics no. Lo que ponemos es el dato que leen, sin un lote diario por medio. Mira cómo funciona sin cookies en nuestra [guía de analítica sin cookies](/es/cookieless-analytics/).",
@@ -908,7 +1146,7 @@ export const pillar2: Record<L, Page> = {
         list: [
           "No hay una vista en vivo aparte, ni una vista en vivo de visitantes individuales: los informes son agregados.",
           "No se reconstruye el recorrido de un usuario concreto: Sealmetrics no guarda un identificador de usuario persistente.",
-          "No se promete un retraso exacto: la marca Last hit sirve para comprobar, no es una latencia garantizada.",
+          "No se promete un retraso exacto: los hits nuevos aparecen normalmente en los informes en menos de 2 minutos, una cifra habitual y no una latencia garantizada. La marca Last hit sirve para comprobar.",
         ],
       },
       {
@@ -977,9 +1215,12 @@ export const pillar3: Record<L, Page> = {
     lead: [`${DISAMBIGUATION.en} The full definition and the criteria are on [verified analytics](/verified-analytics).`],
     caveat: `**What “verified” means here.** ${CAVEAT.en}`,
     readTime: "5 min read",
+    pills: PILLS_P3.en,
     sections: [
       {
         h2: "Why does an agent need the definition next to the number?",
+        flow: FLOW_P3.en,
+        isNot: IS_NOT_P3.en,
         paras: [
           "A person who sees a figure they do not understand stops and asks what it means. An agent that queries your analytics every hour does not stop: it uses the figure as it reads it. If a figure comes without its definition, its attribution rule or its limit, the agent fills the gap with a guess, and repeats the guess every time it asks.",
           "The agents are yours: they act, Sealmetrics does not. What we can do is publish the definitions where an agent can read them.",
@@ -1079,9 +1320,12 @@ export const pillar3: Record<L, Page> = {
     lead: [`${DISAMBIGUATION.es} La definición completa y los criterios están en [analítica verificada](/es/analitica-verificada).`],
     caveat: `**Qué significa «verificada» aquí.** ${CAVEAT.es}`,
     readTime: "5 min de lectura",
+    pills: PILLS_P3.es,
     sections: [
       {
         h2: "¿Por qué necesita un agente la definición junto al número?",
+        flow: FLOW_P3.es,
+        isNot: IS_NOT_P3.es,
         paras: [
           "Una persona que ve una cifra que no entiende se detiene y pregunta qué significa. Un agente que consulta tu analítica cada hora no se detiene: usa la cifra tal como la lee. Si una cifra llega sin su definición, su regla de atribución o su límite, el agente rellena el hueco con una suposición, y la repite cada vez que pregunta.",
           "Los agentes son tuyos: actúan ellos, Sealmetrics no. Lo que sí podemos hacer es publicar las definiciones donde un agente pueda leerlas.",

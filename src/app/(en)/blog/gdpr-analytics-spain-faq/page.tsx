@@ -82,7 +82,7 @@ export default function GdprAnalyticsSpainFaqPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "GDPR Analytics in Spain: FAQ" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "GDPR Analytics in Spain: FAQ" }]} />
       <JsonLd
         data={articleSchema({
           headline: "GDPR Analytics in Spain: 7 Questions Online Stores Ask",

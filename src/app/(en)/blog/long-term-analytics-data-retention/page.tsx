@@ -112,7 +112,7 @@ export default function LongTermAnalyticsDataRetentionPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "24-month data retention" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "24-month data retention" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

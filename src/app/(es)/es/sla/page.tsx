@@ -70,7 +70,7 @@ function Tbl({ rows }: { rows: string[][] }) {
 export default function SlaPageEs() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "SLA" }]} />
+      <Breadcrumbs width={800} items={[{ label: "SLA" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "SLA", url: "/es/sla" }])} />
       <section className="pt-12 pb-28 bg-white">
         <div className="max-w-[800px] mx-auto px-5 sm:px-8">

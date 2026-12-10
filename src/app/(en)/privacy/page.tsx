@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Privacy Policy" }]} />
+      <Breadcrumbs width={800} items={[{ label: "Privacy Policy" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Privacy Policy", url: "/privacy" }])} />
       <section className="pt-12 pb-28 bg-white">
       <div className="max-w-[800px] mx-auto px-5 sm:px-8">
@@ -48,7 +48,7 @@ export default function PrivacyPage() {
         <div className="prose-sm space-y-8 text-[0.95rem] leading-[1.75] text-text-secondary">
           <p>
             <strong className="text-text-primary">Last updated:</strong> December
-            2, 2026 ·{" "}
+            10, 2026 ·{" "}
             <a href="/es/privacy/" className="underline">
               Versión en español
             </a>
@@ -84,7 +84,7 @@ export default function PrivacyPage() {
               <li className="flex items-start gap-3">
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
                 Analytics data via our own Sealmetrics script (page views,
-                session duration, referrer), grouped by a pseudonymised session
+                referrer and instrumented events), grouped by a pseudonymised session
                 identifier that rotates daily; nothing is stored on your device
               </li>
             </ul>
@@ -178,12 +178,15 @@ export default function PrivacyPage() {
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
-                Browser type, operating system, screen resolution
+                Browser type and operating system (derived from the user
+                agent). Screen resolution and other device characteristics are
+                read only as inputs to the session-identifier hash; they are
+                not stored or reported.
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
-                Session behavior (page views, scroll depth, clicks, time on
-                page)
+                Page views, events and conversions within a session. Time on
+                page and scroll depth are not measured.
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-text-tertiary shrink-0">&mdash;</span>
@@ -199,11 +202,7 @@ export default function PrivacyPage() {
               <strong className="text-text-primary">
                 On IP addresses:
               </strong>{" "}
-              We do not persist IP addresses in our analytics database. The IP
-              is used transitorily on the server for: (i) anti-abuse blocklist
-              matching, (ii) the GeoLite2 lookup described above when applicable,
-              and (iii) operational logging with limited retention. The IP is
-              never available to Clients in their reports.
+              The IP is used while handling the request to filter automated traffic and apply exclusions. It is not stored in the analytics database or sent to processing queues. The IP is never available to Clients in their reports.
             </p>
             <p className="mt-3">
               <strong className="text-text-primary">
@@ -212,9 +211,11 @@ export default function PrivacyPage() {
               Sealmetrics uses a short-lived session identifier computed in the
               visitor&rsquo;s browser from general device characteristics. It is
               not unique to a person &mdash; many different visitors can produce
-              the same value &mdash; so it cannot identify an individual. It is
-              never stored on the visitor&rsquo;s device, and each client
-              site&rsquo;s data is processed in isolation. Sealmetrics does not
+              the same value. We store nothing on the device and no data that
+              identifies anyone. The session identifier is pseudonymised
+              personal data: it rotates daily and, once rotated, not even we
+              can reconstruct it. Each client site&rsquo;s data is processed
+              in isolation. Sealmetrics does not
               use it to correlate visits over time:
               each new entrance is counted as new, independent data, and no
               visitor history or profile is built across sessions. Since August
@@ -240,9 +241,11 @@ export default function PrivacyPage() {
               <strong className="text-text-primary">
                 We do not collect:
               </strong>{" "}
-              persistent device identifiers, names, email addresses, or any data that
-              could identify an individual visitor. No cookies, local storage,
-              session storage, or IndexedDB are used.
+              persistent device identifiers, names or email addresses. We store
+              nothing on the device and no data that identifies anyone: no
+              cookies, local storage, session storage, or IndexedDB are used.
+              The session identifier is pseudonymised personal data: it rotates
+              daily and, once rotated, not even we can reconstruct it.
             </p>
           </div>
 
@@ -319,9 +322,10 @@ export default function PrivacyPage() {
               Under GDPR, you have the right to access, rectify, erase, port,
               and restrict processing of your personal data. For data you have
               provided via forms, contact us at privacy@sealmetrics.com. Note
-              that analytics data collected on Client websites contains no data
-              that identifies anyone, and once the daily identifier rotates it
-              cannot be linked to any individual.
+              that for analytics data collected on Client websites we store
+              nothing on the device and no data that identifies anyone. The
+              session identifier is pseudonymised personal data: it rotates
+              daily and, once rotated, not even we can reconstruct it.
             </p>
           </div>
 

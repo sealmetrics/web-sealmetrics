@@ -227,13 +227,13 @@ export const openChapters: OpenChapter[] = [
     part: 4,
     eyebrow: "Roadmap",
     summary:
-      "LENS AI, native MCP, and the direction we're betting on for the next 18 months.",
+      "Read-only MCP, the API, and how assistants query observed analytics.",
     readMinutes: 5,
     status: "draft",
     datePublished: "2026-05-27",
     dateModified: "2026-05-27",
     toc: [
-      { id: "lens-ai", label: "LENS AI" },
+      { id: "ai-assistants", label: "AI assistants" },
       { id: "mcp", label: "Native MCP server" },
       { id: "next-18-months", label: "Next 18 months" },
       { id: "what-wont-ship", label: "What we won't ship" },

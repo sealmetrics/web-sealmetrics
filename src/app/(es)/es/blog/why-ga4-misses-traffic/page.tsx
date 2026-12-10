@@ -45,7 +45,7 @@ export default function WhyGA4MissesTrafficPageEs() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: TITLE }]} locale="es" />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: TITLE }]} locale="es" />
       <JsonLd data={articleSchema({ headline: TITLE, description: "El rechazo de cookies, los bloqueadores y las restricciones del navegador esconden a GA4 parte de tu tráfico. Cuánto depende de la tienda y del canal; un caso medido enseña la forma del hueco.", ...dates, url: "/es/blog/why-ga4-misses-traffic", category: "Calidad del dato", author: { name: "Rafa Jiménez", url: "/es/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/es/blog" }, { name: TITLE, url: "/es/blog/why-ga4-misses-traffic" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

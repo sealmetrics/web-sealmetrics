@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 export default function EPrivacyDirectivePage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "ePrivacy Directive" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "ePrivacy Directive" }]} />
       <JsonLd
         data={definedTermSchema({
           name: "ePrivacy Directive",

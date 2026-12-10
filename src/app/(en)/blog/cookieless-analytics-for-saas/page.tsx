@@ -69,7 +69,7 @@ export default function Page() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Cookieless Analytics for SaaS" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Cookieless Analytics for SaaS" }]} />
       <JsonLd
         data={articleSchema({
           headline: "Cookieless Analytics for SaaS — 2026 Guide",

@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Cumplimiento RGPD analítica" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Cumplimiento RGPD analítica" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Cumplimiento RGPD en analítica", description: "Cumplir los requisitos del RGPD para la recolección y tratamiento de datos en analítica web.", url: "/es/glossary/gdpr-analytics-compliance", related: [{ name: "Plataforma de gestión de consentimiento", url: "/glossary/consent-management-platform" }, { name: "Residencia de datos analítica", url: "/glossary/analytics-data-residency" }, { name: "Analítica sin cookies", url: "/es/glossary/cookieless-analytics" }, { name: "Recolección first-party", url: "/glossary/first-party-data-collection" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Cumplimiento RGPD analítica", url: "/es/glossary/gdpr-analytics-compliance" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

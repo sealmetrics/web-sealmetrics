@@ -88,11 +88,6 @@ const entries = [
     date: "July 2026",
     updates: [
       {
-        title: "Seal AI Private — EU-hosted AI with token packs",
-        type: "New",
-        desc: "Seal AI Private is generally available: the managed AI provider behind LENS, processed entirely in the EU (Paris) with no prompt retention and no API key to manage. A paid add-on on Growth, included on Scale and Enterprise, with 5M tokens per calendar month for the whole organisation and email alerts at 80% and 100%. Extra 5M-token packs cost €358.80 each, never expire, and are consumed only after the monthly quota. When the quota runs out, any user can fall back to their own Anthropic, OpenAI, Gemini or DeepSeek key.",
-      },
-      {
         title: "Sources report — referral traffic grouped by domain, GA4-style",
         type: "Improved",
         desc: "The Sources tab now shows referral traffic as source domains (reddit.com / referrer), unifying historical data under the same convention. The Referrers tab keeps its URL-level detail, one row per referring URL. In the API, referral rows now appear in /stats/sources as domains and are excluded from /stats/terms.",

@@ -124,7 +124,7 @@ export default function CookielessAnalyticsVsCookieBasedPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Cookie-based vs cookieless" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Cookie-based vs cookieless" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

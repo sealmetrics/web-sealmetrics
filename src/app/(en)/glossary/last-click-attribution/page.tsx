@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 export default function LastClickAttributionPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Last-Click Attribution" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Last-Click Attribution" }]} />
       <JsonLd
         data={definedTermSchema({
           name: "Last-Click Attribution",

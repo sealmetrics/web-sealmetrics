@@ -142,7 +142,7 @@ const faqs = [
 export default function RegGapAnalysisPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Regulatory Gap Analysis" }]} />
+      <Breadcrumbs width={1280} items={[{ label: "Regulatory Gap Analysis" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Regulatory Gap Analysis", url: "/reg-gap-analysis" }])} />
       <JsonLd data={faqPageSchema(faqs.map((f) => ({ question: f.q, answer: f.a })), "/reg-gap-analysis")} />
 

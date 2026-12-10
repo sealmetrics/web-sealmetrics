@@ -3,7 +3,7 @@ title: How Sealmetrics Protects User Privacy
 description: The concrete protections behind Sealmetrics — no cookies, no persistent identifiers, no stored IP addresses, EU hosting and short retention.
 ---
 
-Sealmetrics does not collect the data that would put visitors at risk in the first place — **that is how it protects their privacy**. The protection is architectural rather than procedural: nothing is stored on the device, nothing that identifies a person directly is kept, and the session identifier rotates daily and, once rotated, not even Sealmetrics can reconstruct it. Reports are always aggregated.
+Sealmetrics does not collect the data that would put visitors at risk in the first place — **that is how it protects their privacy**. The protection is architectural rather than procedural: nothing is stored on the device, nothing that identifies a person directly is kept, and the session identifier is re-keyed daily and, once the daily key is destroyed, the stored data cannot normally be matched to a person (in Shopify stores the session value is also attached to the cart to attribute the order). Reports are always aggregated.
 
 ## How does that protection work in practice?
 
@@ -16,7 +16,7 @@ In practice that means four things:
 
 ## What happens with data subject requests?
 
-Visitor analytics data holds no persistent identifier: the session identifier is a pseudonym, kept in the per-hit log for 1 day and re-keyed with a daily salt; once rotated, not even Sealmetrics can reconstruct it. A visitor cannot supply that pseudonym and nothing else in the data points to them, so in practice a visitor access or deletion request cannot be matched to a stored record (GDPR Art. 11). Account data (your dashboard users: name, email, billing) is a different category and data subject rights apply to it in full; see [Data Subject Rights (DSAR)](/docs/compliance/data-subject-rights/). A Data Processing Agreement is included and ready to sign at [sealmetrics.com/dpa](https://sealmetrics.com/dpa/).
+Visitor analytics data holds no persistent identifier: the session identifier is a pseudonym, kept in the per-hit log for 1 day and re-keyed with a daily salt; once the daily key is destroyed, the stored data cannot normally be matched to a person (in Shopify stores the session value is also attached to the cart to attribute the order). A visitor cannot supply that pseudonym and nothing else in the data points to them, so in practice a visitor access or deletion request cannot be matched to a stored record (GDPR Art. 11). Account data (your dashboard users: name, email, billing) is a different category and data subject rights apply to it in full; see [Data Subject Rights (DSAR)](/docs/compliance/data-subject-rights/). A Data Processing Agreement is included and ready to sign at [sealmetrics.com/dpa](https://sealmetrics.com/dpa/).
 
 Sealmetrics holds no third-party security certification such as ISO 27001 or SOC 2, and no supervisory authority certifies analytics tools. What exists is our own [compliance self-assessments](/docs/compliance/) against published criteria.
 

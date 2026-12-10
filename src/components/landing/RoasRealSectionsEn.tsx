@@ -574,7 +574,7 @@ const SPECS = [
     items: [
       { v: "Robust API", l: "Everything you see in the interface is available over the API. No exceptions." },
       { v: "BigQuery · Data Studio", l: "Native connector. Pick the account and it syncs." },
-      { v: "MCP + LENS", l: "Connect your data to Claude, ChatGPT or Cursor. Or use LENS, our private AI, and keep the data here." },
+      { v: "MCP", l: "Connect your data to Claude, ChatGPT or Cursor. Tool results are processed under the assistant provider’s terms." },
     ],
   },
 ];
@@ -819,7 +819,7 @@ const USES = [
     d: "Products viewed a lot, added to cart and never bought: that is a price problem or a product-page problem. It only surfaces when every step of the funnel is measured.",
   },
   {
-    t: "You ask LENS",
+    t: "You ask your assistant",
     d: "“Where am I burning budget?” — “DemandGen: 9,230 clicks, 2 sales. Pausing it and moving spend to PMax_Catalog recovers it.” An answer, not the report you have to go find it in.",
   },
 ];

@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 export default function ReturnOnAdSpendPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Return on Ad Spend (ROAS)" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Return on Ad Spend (ROAS)" }]} />
       <JsonLd data={definedTermSchema({ name: "Return on Ad Spend (ROAS)", description: "Attributed revenue divided by ad spend, the standard efficiency ratio for paid media.", url: "/glossary/return-on-ad-spend", related: [{ name: "Revenue Attribution", url: "/glossary/revenue-attribution" }, { name: "Last-Click Attribution", url: "/glossary/last-click-attribution" }, { name: "Customer Lifetime Value (LTV)", url: "/glossary/customer-lifetime-value" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Return on Ad Spend (ROAS)", url: "/glossary/return-on-ad-spend" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

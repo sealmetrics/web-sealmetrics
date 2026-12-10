@@ -142,7 +142,7 @@ const faqs = [
 export default function RegGapAnalysisEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Análisis de brechas regulatorias" }]} locale="es" />
+      <Breadcrumbs width={1280} items={[{ label: "Análisis de brechas regulatorias" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Análisis de brechas regulatorias", url: "/es/reg-gap-analysis" }])} />
       <JsonLd data={faqPageSchema(faqs.map((f) => ({ question: f.q, answer: f.a })), "/es/reg-gap-analysis")} />
 

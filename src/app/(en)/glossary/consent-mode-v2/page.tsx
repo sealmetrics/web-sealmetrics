@@ -112,7 +112,7 @@ const td = "py-2 pr-4 border-b border-warm-100 align-top";
 export default function ConsentModeV2Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Google Consent Mode v2" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Google Consent Mode v2" }]} />
       <JsonLd
         data={definedTermSchema({
           name: "Google Consent Mode v2",

@@ -85,7 +85,7 @@ function DocCard({
 export default function TrustEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Centro de confianza" }]} locale="es" />
+      <Breadcrumbs width={800} items={[{ label: "Centro de confianza" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Centro de confianza", url: "/es/trust" }], "es")} />
     <section className="pt-12 pb-28 bg-white">
       <div className="max-w-[800px] mx-auto px-5 sm:px-8">
@@ -117,7 +117,7 @@ export default function TrustEsPage() {
               href="/es/dpa/"
               altHref="/dpa/"
               altLabel="English version (/dpa)"
-              version="v2.4 · 4 dic 2026"
+              version="v2.6 · 10 dic 2026"
             />
             <DocCard
               title="Términos del Servicio"
@@ -125,7 +125,7 @@ export default function TrustEsPage() {
               href="/es/terms/"
               altHref="/terms/"
               altLabel="English version (/terms)"
-              version="v2.2 · 4 dic 2026"
+              version="v2.4 · 10 dic 2026"
             />
             <DocCard
               title="Seguridad"
@@ -133,13 +133,13 @@ export default function TrustEsPage() {
               href="/es/security/"
               altHref="/security/"
               altLabel="English version (/security)"
-              version="v1.2 · 3 dic 2026"
+              version="v1.3 · 5 dic 2026"
             />
             <DocCard
               title="Política de Privacidad"
               desc="Cómo trata Sealmetrics los datos personales como responsable (web, cuenta, facturación). Disponible en inglés."
               href="/privacy/"
-              version="Actualizada el 2 dic 2026"
+              version="Actualizada el 4 dic 2026"
             />
             <DocCard
               title="Documentación de cumplimiento"

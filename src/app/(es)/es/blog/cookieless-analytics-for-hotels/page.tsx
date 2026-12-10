@@ -88,7 +88,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica sin cookies para hoteles" }]} locale="es" />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica sin cookies para hoteles" }]} locale="es" />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

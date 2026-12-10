@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 export default function CookielessAnalyticsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Cookieless Analytics" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Cookieless Analytics" }]} />
       <JsonLd data={definedTermSchema({ name: "Cookieless Analytics", description: "Web analytics that captures visitor data without using browser cookies.", url: "/glossary/cookieless-analytics", related: [{ name: "First-Party Data Collection", url: "/glossary/first-party-data-collection" }, { name: "Server-Side Tracking", url: "/glossary/server-side-tracking" }, { name: "GDPR Analytics Compliance", url: "/glossary/gdpr-analytics-compliance" }, { name: "Consent Management Platform (CMP)", url: "/glossary/consent-management-platform" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Cookieless Analytics", url: "/glossary/cookieless-analytics" }])} />
       <article className="pt-12 pb-28 bg-paper-white">
