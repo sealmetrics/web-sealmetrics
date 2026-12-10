@@ -66,7 +66,7 @@ export default function MeasureRoasAfterConsentPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "How to measure ROAS after cookie consent" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "How to measure ROAS after cookie consent" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 export default function SearchmetricsVsSealmetricsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Searchmetrics vs Sealmetrics" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Searchmetrics vs Sealmetrics" }]} />
       <JsonLd
         data={speakableWebPageSchema({
           url: "/searchmetrics-vs-sealmetrics",

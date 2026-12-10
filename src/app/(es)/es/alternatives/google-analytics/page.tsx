@@ -155,7 +155,7 @@ function Tool({
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Alternativas a Google Analytics" }]} locale="es" />
+      <Breadcrumbs width={760} items={[{ label: "Alternativas a Google Analytics" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Alternativas a Google Analytics", url: URL }])} />
       <JsonLd
         data={comparisonPageSchema({

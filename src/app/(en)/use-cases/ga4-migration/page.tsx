@@ -75,7 +75,7 @@ const faqs = [
 export default function Ga4MigrationPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Use cases", href: "/use-cases" }, { label: "GA4 migration" }]} />
+      <Breadcrumbs width={1100} items={[{ label: "Use cases", href: "/use-cases" }, { label: "GA4 migration" }]} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Use cases", url: "/use-cases" },

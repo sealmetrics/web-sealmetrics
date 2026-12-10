@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Calculadora de crecimiento" }]} locale="es" />
+      <Breadcrumbs width={900} items={[{ label: "Calculadora de crecimiento" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Calculadora de crecimiento", url: "/es/growth-calculator" }])} />
       <JsonLd data={webApplicationSchema({ name: "Calculadora de crecimiento", description: "Estima el crecimiento potencial al cambiar a una analítica medida, no modelada.", url: "/es/growth-calculator" })} />
 

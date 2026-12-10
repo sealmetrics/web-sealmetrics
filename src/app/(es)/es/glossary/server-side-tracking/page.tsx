@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 export default function ServerSideTrackingEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Tracking server-side" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Tracking server-side" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Tracking server-side", description: "Método de recolección en el que los eventos se procesan en el servidor en lugar de en el navegador.", url: "/es/glossary/server-side-tracking", related: [{ name: "Recolección de datos first-party", url: glossaryHref("first-party-data-collection", "es") }, { name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Impacto del bloqueador en analítica", url: glossaryHref("ad-blocker-analytics-impact", "es") }, { name: "Tracking de eventos", url: glossaryHref("event-tracking", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Tracking server-side", url: "/es/glossary/server-side-tracking" }], "es")} />
       <article className="pt-12 pb-28 bg-paper-white">

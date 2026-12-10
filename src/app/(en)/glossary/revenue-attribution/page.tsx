@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 export default function RevenueAttributionPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Revenue Attribution" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Revenue Attribution" }]} />
       <JsonLd data={definedTermSchema({ name: "Revenue Attribution", description: "Connecting revenue events to the marketing channels that drove them.", url: "/glossary/revenue-attribution", related: [{ name: "Attribution Model", url: "/glossary/attribution-model" }, { name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }, { name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Revenue Attribution", url: "/glossary/revenue-attribution" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 export default function ConsentManagementPlatformEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Plataforma de gestión de consentimiento" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Plataforma de gestión de consentimiento" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Plataforma de gestión de consentimiento", description: "Software que gestiona los banners de consentimiento de cookies y las preferencias de privacidad del visitante.", url: "/es/glossary/consent-management-platform", related: [{ name: "Cumplimiento RGPD en analítica", url: glossaryHref("gdpr-analytics-compliance", "es") }, { name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Residencia del dato en analítica", url: glossaryHref("analytics-data-residency", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Plataforma de gestión de consentimiento", url: "/es/glossary/consent-management-platform" }], "es")} />
       <article className="pt-12 pb-28 bg-paper-white">

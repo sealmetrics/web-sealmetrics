@@ -89,7 +89,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica sin cookies para eCommerce" }]} locale="es" />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica sin cookies para eCommerce" }]} locale="es" />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

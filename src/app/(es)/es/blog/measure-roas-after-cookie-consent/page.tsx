@@ -61,7 +61,7 @@ export default function MeasureRoasAfterConsentPageEs() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Cómo medir el ROAS tras el consentimiento" }]} locale="es" />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Cómo medir el ROAS tras el consentimiento" }]} locale="es" />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

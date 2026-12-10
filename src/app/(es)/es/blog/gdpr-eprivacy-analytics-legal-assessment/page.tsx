@@ -161,7 +161,7 @@ export default function Page() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "¿Tu analítica cumple el RGPD?" }]} locale="es" />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "¿Tu analítica cumple el RGPD?" }]} locale="es" />
       <JsonLd
         data={articleSchema({
           headline: "¿Tu analítica cumple de verdad el RGPD? Un análisis legal",

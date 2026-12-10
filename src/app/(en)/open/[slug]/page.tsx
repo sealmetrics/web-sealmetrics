@@ -97,7 +97,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
           { name: chapter.title, url: `/open/${chapter.slug}` },
         ])}
       />
-      <Breadcrumbs
+      <Breadcrumbs width={1400}
         items={[
           { label: "Open", href: "/open" },
           { label: chapter.title },

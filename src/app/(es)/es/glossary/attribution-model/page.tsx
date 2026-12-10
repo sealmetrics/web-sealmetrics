@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function AttributionModelEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Modelo de atribución" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Modelo de atribución" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Modelo de atribución", description: "Reglas que determinan cómo se reparte el crédito de una conversión entre los puntos de contacto de un recorrido.", url: "/es/glossary/attribution-model", related: [{ name: "Atribución multi-touch", url: glossaryHref("multi-touch-attribution", "es") }, { name: "Atribución de ingresos", url: glossaryHref("revenue-attribution", "es") }, { name: "Tracking de eventos", url: glossaryHref("event-tracking", "es") }, { name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Modelo de atribución", url: "/es/glossary/attribution-model" }], "es")} />
       <article className="pt-12 pb-28 bg-paper-white">

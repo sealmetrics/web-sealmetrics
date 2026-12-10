@@ -57,7 +57,7 @@ function H4({ id, children }: { id?: string; children: React.ReactNode }) {
 export default function TermsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Terms of Service" }]} />
+      <Breadcrumbs width={800} items={[{ label: "Terms of Service" }]} />
       <JsonLd
         data={breadcrumbSchema([{ name: "Terms of Service", url: "/terms" }])}
       />

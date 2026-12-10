@@ -86,7 +86,7 @@ function DocCard({
 export default function TrustPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Trust Center" }]} />
+      <Breadcrumbs width={800} items={[{ label: "Trust Center" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Trust Center", url: "/trust" }])} />
       <section className="pt-12 pb-28 bg-white">
         <div className="max-w-[800px] mx-auto px-5 sm:px-8">

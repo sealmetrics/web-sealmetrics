@@ -115,7 +115,7 @@ export default function ConsentModeMeasuredVsModelledPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Consent Mode: measured vs modelled" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Consent Mode: measured vs modelled" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

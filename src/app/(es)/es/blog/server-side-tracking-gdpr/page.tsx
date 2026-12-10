@@ -97,7 +97,7 @@ export default function ServerSideTrackingGdprPageEs() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Server-side tracking y RGPD" }]} locale="es" />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Server-side tracking y RGPD" }]} locale="es" />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

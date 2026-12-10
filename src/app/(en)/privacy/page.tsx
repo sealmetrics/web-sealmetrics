@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Privacy Policy" }]} />
+      <Breadcrumbs width={800} items={[{ label: "Privacy Policy" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Privacy Policy", url: "/privacy" }])} />
       <section className="pt-12 pb-28 bg-white">
       <div className="max-w-[800px] mx-auto px-5 sm:px-8">

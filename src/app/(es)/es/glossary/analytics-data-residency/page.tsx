@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function AnalyticsDataResidencyEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Residencia del dato en analítica" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Residencia del dato en analítica" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Residencia del dato en analítica", description: "La ubicación geográfica donde se procesa y almacena el dato de analítica, que determina el marco legal aplicable.", url: "/es/glossary/analytics-data-residency", related: [{ name: "Cumplimiento RGPD en analítica", url: glossaryHref("gdpr-analytics-compliance", "es") }, { name: "Recolección de datos first-party", url: glossaryHref("first-party-data-collection", "es") }, { name: "Plataforma de gestión de consentimiento", url: glossaryHref("consent-management-platform", "es") }, { name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Residencia del dato en analítica", url: "/es/glossary/analytics-data-residency" }], "es")} />
       <article className="pt-12 pb-28 bg-paper-white">

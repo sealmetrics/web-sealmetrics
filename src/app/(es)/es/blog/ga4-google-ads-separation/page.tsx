@@ -45,7 +45,7 @@ export default function GA4GoogleAdsSeparationPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs
+      <Breadcrumbs width={936}
         items={[
           { label: "Blog", href: "/es/blog" },
           { label: "GA4 y Google Ads" },

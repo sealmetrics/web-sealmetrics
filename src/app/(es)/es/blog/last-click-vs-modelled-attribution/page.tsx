@@ -92,7 +92,7 @@ export default function LastClickVsModelledAttributionPageEs() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Último clic frente a atribución modelada" }]} locale="es" />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Último clic frente a atribución modelada" }]} locale="es" />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

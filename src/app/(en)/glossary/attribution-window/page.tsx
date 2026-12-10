@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 export default function AttributionWindowPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Attribution Window" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Attribution Window" }]} />
       <JsonLd
         data={definedTermSchema({
           name: "Attribution Window",

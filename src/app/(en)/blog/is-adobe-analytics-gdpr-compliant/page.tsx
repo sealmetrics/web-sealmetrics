@@ -51,7 +51,7 @@ export default function Page() {
 
   return (
     <V5Page>
-      <Breadcrumbs
+      <Breadcrumbs width={936}
         items={[
           { label: "Blog", href: "/blog" },
           { label: "Is Adobe Analytics GDPR Compliant?" },

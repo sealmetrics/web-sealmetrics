@@ -47,7 +47,7 @@ export default function WhyGA4MissesTrafficPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: TITLE }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: TITLE }]} />
       <JsonLd data={articleSchema({ headline: TITLE, description: "Consent rejection, ad blockers and browser restrictions each hide part of your traffic from GA4. How much depends on the store and the channel; one measured case shows the shape of the gap.", ...dates, url: "/blog/why-ga4-misses-traffic", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: TITLE, url: "/blog/why-ga4-misses-traffic" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

@@ -895,7 +895,7 @@ function PrivateAI() {
 export default function WhySealmetricsPageEs() {
   return (
     <V5Page>
-      <Breadcrumbs locale="es" items={[{ label: "Por qué Sealmetrics" }]} />
+      <Breadcrumbs width={1100} locale="es" items={[{ label: "Por qué Sealmetrics" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Por qué Sealmetrics", url: "/es/why-sealmetrics" }])} />
       <JsonLd
         data={speakableWebPageSchema({

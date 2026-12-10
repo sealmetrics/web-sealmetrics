@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 export default function LegitimateInterestAnalyticsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Legitimate Interest (Analytics)" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Legitimate Interest (Analytics)" }]} />
       <JsonLd
         data={definedTermSchema({
           name: "Legitimate Interest (Analytics)",

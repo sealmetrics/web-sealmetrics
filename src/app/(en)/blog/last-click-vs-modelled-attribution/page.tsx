@@ -112,7 +112,7 @@ export default function LastClickVsModelledAttributionPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Last-click vs modelled attribution" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Last-click vs modelled attribution" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

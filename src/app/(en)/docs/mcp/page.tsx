@@ -134,7 +134,7 @@ const faqs = [
 export default function McpDocsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Integrations", href: "/integrations" }, { label: "MCP server" }]} />
+      <Breadcrumbs width={1280} items={[{ label: "Integrations", href: "/integrations" }, { label: "MCP server" }]} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Integrations", url: "/integrations" },

@@ -63,7 +63,7 @@ export default function RealTimeBlackFridayPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Black Friday, real-time data" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Black Friday, real-time data" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,
