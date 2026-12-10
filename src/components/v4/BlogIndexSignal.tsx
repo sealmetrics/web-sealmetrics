@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import type { BlogPost } from "@/lib/content/blog";
 import { EditorialSectionNav } from "./EditorialSectionNav";
 import "./blog-index-signal.css";
@@ -46,8 +47,8 @@ export function BlogIndexSignal({
     lead: "Lecturas de portada", leadTitle: <>Tres argumentos.<br /><em>Una misma exigencia.</em></>,
     archive: "Archivo completo", archiveTitle: <>Todo el análisis.<br /><em>Sin ordenar por hype.</em></>,
     read: "Leer artículo", finalTag: "De la lectura a la evidencia", finalTitle: <>Comprueba el argumento<br /><em>con tus propios datos.</em></>,
-    finalBody: "El blog explica por qué desaparece el dato. Una revisión de 30 minutos muestra dónde ocurre en tu medición.",
-    demo: "Reservar una demo", product: "Ver cómo funciona", languageNote: `${translated.size} artículos disponibles en español · el resto enlaza a la edición inglesa`,
+    finalBody: "El blog explica por qué desaparece el dato. Conecta Sealmetrics a tu asistente y mira dónde ocurre en tu propia medición. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    demo: START_LABEL.es, product: "Ver cómo funciona", languageNote: `${translated.size} artículos disponibles en español · el resto enlaza a la edición inglesa`,
   } : {
     home: "Home", eyebrow: "Editorial notebook · evidence · analysis",
     title: <>Better decisions begin<br />when the evidence<br /><em>survives questions.</em></>,
@@ -56,8 +57,8 @@ export function BlogIndexSignal({
     lead: "Lead stories", leadTitle: <>Three arguments.<br /><em>One standard of evidence.</em></>,
     archive: "Complete archive", archiveTitle: <>Every analysis.<br /><em>Nothing ranked by hype.</em></>,
     read: "Read article", finalTag: "From reading to evidence", finalTitle: <>Test the argument<br /><em>on your own traffic.</em></>,
-    finalBody: "The essays explain where measurement fails. A 30-minute review shows where it happens in your own stack.",
-    demo: "Book a Demo", product: "See how it works", languageNote: "",
+    finalBody: "The essays explain where measurement fails. Connect Sealmetrics to your assistant and see where it happens in your own stack. No card; the first million human events are free, in total.",
+    demo: START_LABEL.en, product: "See how it works", languageNote: "",
   };
 
   return (
@@ -120,7 +121,7 @@ export function BlogIndexSignal({
         <h2>{t.finalTitle}</h2>
         <p>{t.finalBody}</p>
         <div data-md="skip" className="sig-blog-actions">
-          <Link className="sig-blog-button" href={`${prefix}/demo/`}>{t.demo} <Arrow /></Link>
+          <Link className="sig-blog-button" href={START_PATH[locale]}>{t.demo} <Arrow /></Link>
           <Link className="sig-blog-text-link" href={`${prefix}/how-it-works/`}>{t.product} →</Link>
         </div>
       </section>

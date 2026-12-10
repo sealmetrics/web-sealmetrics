@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/dpo — the role page for data protection officers and legal counsel.
@@ -221,10 +222,10 @@ export const dpoEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Compliance walkthrough",
-    title: <>Bring your review template.<br /><em>We bring the documents.</em></>,
-    body: "Thirty minutes with the person responsible for the implementation: the DPA annexes, the retention periods, the sub-processors and the criteria of your national authority.",
-    primary: { label: "Book a compliance walkthrough", href: "/demo/" },
+    tag: "Get started",
+    title: <>Review the documents first.<br /><em>Then start measuring.</em></>,
+    body: "The DPA and its annexes are public, so your review can start before the account does. When it passes, connect Sealmetrics to your assistant and create the account there. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "Run the gap analysis", href: "/reg-gap-analysis/" },
   },
 };
@@ -414,10 +415,10 @@ export const dpoEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de cumplimiento",
-    title: <>Trae tu plantilla de revisión.<br /><em>Nosotros ponemos los documentos.</em></>,
-    body: "Treinta minutos con la persona responsable de la implantación: los anexos del DPA, los plazos de conservación, los subencargados y los criterios de tu autoridad nacional.",
-    primary: { label: "Reservar una revisión de cumplimiento", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Revisa primero los documentos.<br /><em>Después, empieza a medir.</em></>,
+    body: "El DPA y sus anexos son públicos, así que tu revisión puede empezar antes que la cuenta. Cuando la apruebes, conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Hacer el análisis de brechas", href: "/es/reg-gap-analysis/" },
   },
 };

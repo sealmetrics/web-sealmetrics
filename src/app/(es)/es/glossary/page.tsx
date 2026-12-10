@@ -117,8 +117,8 @@ export default function Page() {
         locale="es"
         titleEn={<>Past definitions. See the real thing.</>}
         titleEs={<>Más allá de las <em className="italic font-medium" style={{ color: "#E8B84B", fontStyle: "italic" }}>definiciones.</em> Ve lo real.</>}
-        ledeEn="30 min walkthrough."
-        ledeEs="30 min sobre tu web. Corremos Sealmetrics junto a GA4 y te mostramos el gap — en directo."
+        ledeEn="Connect Sealmetrics to your assistant and create the account there. No card; the first million human events are free, in total."
+        ledeEs="Pon Sealmetrics junto a GA4 en tu propia web y mira la brecha. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/multi-brand-retailers — Phase 6 of CONTENT-PLAN-PROBLEM-POSITIONING.md (new vertical).
@@ -210,10 +211,10 @@ export const multiBrandRetailersEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Group measurement review",
-    title: <>Bring two brands.<br /><em>See where the comparison changes.</em></>,
-    body: "Thirty minutes: we look at how two of your brands are measured today, their banners, properties and channel rules, and set up a comparison on one method against each brand's orders.",
-    primary: { label: "Book a group measurement review", href: "/demo/" },
+    tag: "Get started",
+    title: <>Start with two brands.<br /><em>See where the comparison changes.</em></>,
+    body: "Connect Sealmetrics to your assistant and create the account there, then measure two of your brands with one method and compare each against its own orders. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -387,10 +388,10 @@ export const multiBrandRetailersEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de medición de grupo",
-    title: <>Trae dos marcas.<br /><em>Mira dónde cambia la comparación.</em></>,
-    body: "Treinta minutos: vemos cómo se miden hoy dos de tus marcas, sus banners, propiedades y reglas de canal, y preparamos una comparación con un mismo método frente a los pedidos de cada marca.",
-    primary: { label: "Reservar una revisión de grupo", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Empieza con dos marcas.<br /><em>Mira dónde cambia la comparación.</em></>,
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después mide dos de tus marcas con un mismo método y compara cada una con sus propios pedidos. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

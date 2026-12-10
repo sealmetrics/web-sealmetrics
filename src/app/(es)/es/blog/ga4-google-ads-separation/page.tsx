@@ -289,7 +289,7 @@ export default function GA4GoogleAdsSeparationPage() {
 
             <CommercialModule
               locale="es"
-              hook="¿Aún no sabes qué te rompe exactamente la separación de GA4 y Google Ads? En una demo ves cómo medir tus campañas de Google Ads sin depender del enlace entre ambos."
+              hook="¿Aún no sabes qué te rompe exactamente la separación de GA4 y Google Ads? Mide tus campañas de Google Ads sin depender del enlace entre ambos."
             />
 
             {/* 3. Impacto en datos */}
@@ -531,7 +531,7 @@ export default function GA4GoogleAdsSeparationPage() {
 
           <CommercialModule
             locale="es"
-            hook="¿Reconstruyendo tu medición tras la separación GA4–Google Ads? Ve en una demo cómo funciona Sealmetrics junto al tag de Google Ads: medición agregada y atribución last-click sin cookies."
+            hook="¿Reconstruyendo tu medición tras la separación GA4–Google Ads? Pon Sealmetrics junto al tag de Google Ads: medición agregada y atribución last-click sin cookies."
           />
 
           {/* Related articles */}

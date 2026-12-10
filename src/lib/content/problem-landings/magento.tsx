@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /platforms/magento — Phase 5 of CONTENT-PLAN-PROBLEM-POSITIONING.md (new page).
@@ -206,10 +207,10 @@ export const magentoEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Magento walkthrough",
+    tag: "Get started",
     title: <>Install on your store.<br /><em>See the channels behind the orders.</em></>,
-    body: "Book 30 minutes with the founder. We walk through the module setup on your Magento store, how to test the funnel and a purchase, and how to compare Sealmetrics with your orders per store view.",
-    primary: { label: "Book a Magento walkthrough", href: "/demo/" },
+    body: "Connect Sealmetrics to your assistant and create the account there, then install the module on your Magento store, test the funnel and a purchase, and compare Sealmetrics with your orders per store view. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -391,10 +392,10 @@ export const magentoEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión en Magento",
+    tag: "Para empezar",
     title: <>Instálalo en tu tienda.<br /><em>Ve los canales detrás de los pedidos.</em></>,
-    body: "Reserva 30 minutos con el founder. Repasamos la instalación del módulo en tu tienda Magento, cómo probar el funnel y una compra, y cómo comparar Sealmetrics con tus pedidos por vista de tienda.",
-    primary: { label: "Reservar una revisión en Magento", href: "/es/demo/" },
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después instala el módulo en tu tienda Magento, prueba el funnel y una compra, y compara Sealmetrics con tus pedidos por vista de tienda. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

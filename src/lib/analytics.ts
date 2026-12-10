@@ -296,6 +296,8 @@ export function getContentGroup(pathname: string): string {
   if (path === "/integrations") return "integrations";
   if (path === "/about") return "about";
   if (path === "/demo" || path.startsWith("/demo/")) return "demo";
+  // The "Start now" router, EN and ES (its Spanish slug differs).
+  if (path === "/start" || path === "/empieza") return "start";
   if (path === "/audit" || path.startsWith("/audit/")) return "audit";
   if (path === "/data-loss-calculator") return "calculator";
   if (path === "/growth-calculator") return "calculator";
@@ -322,6 +324,10 @@ export function getContentGroup(pathname: string): string {
 const MICRO_CONVERSIONS: Record<string, string> = {
   "/pricing": "pricing_view",
   "/demo": "contact_view",
+  // Entry step of the "Start now" funnel: view → start_click (with the
+  // assistant chosen, fired by StartPicker) → signup_completed (my.sealmetrics.com).
+  "/start": "start_view",
+  "/empieza": "start_view",
   "/audit": "audit_view",
   "/data-loss-calculator": "calculator_view",
   "/growth-calculator": "calculator_view",
@@ -359,7 +365,7 @@ export function isBookingHref(href: string): boolean {
 // offer and any other page that points there report as `cta_click` with the
 // destination, so the click can be broken down by the page it came from.
 const CTA_DESTINATIONS =
-  /^\/(demo|demo-access|audit|free-audit|pricing|data-loss-calculator|growth-calculator|free-account|cuenta-gratis)\b/;
+  /^\/(start|empieza|demo|demo-access|audit|free-audit|pricing|data-loss-calculator|growth-calculator|free-account|cuenta-gratis)\b/;
 
 export function isCtaHref(href: string): boolean {
   if (!href.startsWith("/")) return false;

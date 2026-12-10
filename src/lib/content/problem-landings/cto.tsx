@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/cto — the role page for engineering and technical leadership.
@@ -257,10 +258,10 @@ export const ctoEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Technical walkthrough",
-    title: <>Bring your stack.<br /><em>We walk through the implementation.</em></>,
-    body: "Thirty minutes on your own architecture: the script, single-page app routing, first-party loading, the API and the BigQuery schema.",
-    primary: { label: "Book a technical walkthrough", href: "/demo/" },
+    tag: "Get started",
+    title: <>Start from your assistant.<br /><em>Install on your own stack.</em></>,
+    body: "Connect Sealmetrics to Claude Code, Codex, Cursor or VS Code and create the account in the connector's sign-in. The script, single-page app routing, first-party loading, the API and the BigQuery schema are documented. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -462,10 +463,10 @@ export const ctoEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión técnica",
-    title: <>Trae tu stack.<br /><em>Repasamos la implementación.</em></>,
-    body: "Treinta minutos sobre tu propia arquitectura: el script, las rutas de la aplicación, la carga first-party, la API y el esquema de BigQuery.",
-    primary: { label: "Reservar una revisión técnica", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Empieza desde tu asistente.<br /><em>Instálalo en tu propio stack.</em></>,
+    body: "Conecta Sealmetrics a Claude Code, Codex, Cursor o VS Code y crea la cuenta en el propio acceso del conector. El script, las rutas de la aplicación, la carga first-party, la API y el esquema de BigQuery están documentados. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

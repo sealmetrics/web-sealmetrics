@@ -246,7 +246,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
             DPAs reference it.
           </p>
 
-          <CommercialModule hook="Want the legal architecture applied to your setup? Walk through it with the person who signs the DPA." />
+          <CommercialModule hook="Want the legal architecture applied to your setup? Read the DPA, then see what Sealmetrics records on your own site." />
 
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Technical requirements for analytics without consent
@@ -401,7 +401,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
           </p>
         </div>
 
-        <CommercialModule hook="Cookieless measurement is an architecture decision, not a checkbox. See it running — and take the DPA questions to the source." />
+        <CommercialModule hook="Cookieless measurement is an architecture decision, not a checkbox. See it running on your own site, with the DPA included." />
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">

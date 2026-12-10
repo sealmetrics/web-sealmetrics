@@ -1,14 +1,14 @@
 import Link from "next/link";
+import { START_LABEL, startHref } from "@/lib/start";
 
 type Locale = "en" | "es";
 
-// Primary is the assisted path (demo): the ICP is a CMO/eCommerce manager at a
-// 10M€+ company who buys assisted, not self-serve. The free account stays as
-// the secondary path for technical evaluators. "Free" is honest: registration
-// takes no card and the first 1M events (in total, not per month) cost nothing.
+// Primary is "Start now" → /start, which routes the visitor to their assistant
+// or to web sign-up (Rafa, 10 Dec 2026). Pricing is the secondary; the demo is
+// offered from /start, /pricing (Enterprise) and the footer only.
 const COPY = {
-  en: { primary: "Book a demo", secondary: "Start free" },
-  es: { primary: "Reserva una demo", secondary: "Empieza gratis" },
+  en: { primary: START_LABEL.en, secondary: "See pricing", pricing: "/pricing/" },
+  es: { primary: START_LABEL.es, secondary: "Ver precios", pricing: "/es/pricing/" },
 } as const;
 
 export function DualCTA({
@@ -23,7 +23,6 @@ export function DualCTA({
   size?: "sm" | "md";
 }) {
   const c = COPY[locale];
-  const demoHref = locale === "es" ? "/es/demo" : "/demo";
 
   // v5: 46px pills (sm keeps the compact height used in sticky bars).
   // Primary is the acid fill everywhere except the "dark" variant, which keeps
@@ -43,17 +42,17 @@ export function DualCTA({
   return (
     <div data-md="skip" className={`flex flex-col sm:flex-row gap-3 ${className}`}>
       <Link
-        href={demoHref}
+        href={startHref(locale)}
         className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-pill font-medium no-underline transition ${sizeClasses} ${primary}`}
       >
         {c.primary} <span>→</span>
       </Link>
-      <a
-        href="https://my.sealmetrics.com/register"
+      <Link
+        href={c.pricing}
         className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-pill font-medium no-underline transition ${sizeClasses} ${secondary}`}
       >
         {c.secondary}
-      </a>
+      </Link>
     </div>
   );
 }

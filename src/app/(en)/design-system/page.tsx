@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { ogImage } from "@/lib/seo/og";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { CommercialModule } from "@/components/ui/CommercialModule";
@@ -100,9 +101,9 @@ export default function DesignSystemPage() {
             building a page.
           </Lede>
           <Actions>
-            <Button href="https://my.sealmetrics.com/register">Open my free account →</Button>
-            <Button href="/demo/" variant="white">
-              Book a demo
+            <Button href={START_PATH.en}>{START_LABEL.en} →</Button>
+            <Button href="/pricing/" variant="white">
+              See pricing
             </Button>
             <Button href="#components" variant="ghost-dark">
               See the components
@@ -149,7 +150,7 @@ export default function DesignSystemPage() {
             <Card>
               <Eyebrow>Buttons on paper</Eyebrow>
               <Actions className="mt-2">
-                <Button href="https://my.sealmetrics.com/register">Open my free account →</Button>
+                <Button href={START_PATH.en}>{START_LABEL.en} →</Button>
                 <Button href="/pricing/" variant="ghost-light">
                   See plans
                 </Button>

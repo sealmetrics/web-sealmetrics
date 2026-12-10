@@ -192,7 +192,7 @@ export default function Page() {
               <li><strong>CFO-defensible numbers.</strong> Because the architecture is provable (no cookies, no persistent identifiers) and aggregate revenue reconciles with the backend, finance can sign off on the channel mix without a three-hour meeting.</li>
             </ul>
 
-            <CommercialModule hook="Pixel says 340, Shopify says 180? The demo reconciles your numbers against your backend, live." />
+            <CommercialModule hook="Pixel says 340, Shopify says 180? Run Sealmetrics on your store and reconcile the numbers against your backend." />
 
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
               What you give up — on purpose

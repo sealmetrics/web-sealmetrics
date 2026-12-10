@@ -177,7 +177,7 @@ export default function CnilAssessmentPage() {
         </div>
 
         <CommercialModule
-          hook="We published the CNIL self-assessment so you do not have to take the badge on faith. Walk through it criterion by criterion in a demo."
+          hook="We published the CNIL self-assessment so you do not have to take the badge on faith. Check it criterion by criterion against Sealmetrics running on your own site."
         />
 
         {/* Related */}

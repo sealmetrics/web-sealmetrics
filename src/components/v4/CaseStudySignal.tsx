@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { V5Page } from "@/components/v5";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { caseStudyOrder, getCaseStudy, nextCaseStudy, type CaseStudyLocale, type CaseStudySlug, type EvidenceBlock } from "@/lib/content/case-studies";
@@ -153,7 +154,7 @@ export function CaseStudySignal({ slug, locale }: { slug: CaseStudySlug; locale:
 
       {c.notes && <section className="sig-case-notes"><p className="sig-case-tag">{c.notes.tag}</p><ul>{c.notes.items.map((item, index) => <li key={index}>{item}</li>)}</ul></section>}
 
-      <section className="sig-case-final"><p className="sig-case-tag">{locale === "es" ? "Compara con tu dato" : "Compare with your data"}</p><h2>{c.ctaTitle}</h2><p>{c.ctaBody}</p><div data-md="skip" className="sig-case-actions"><Link className="sig-case-button" href={`${prefix}/demo/`}>{c.ctaPrimary}<Arrow /></Link><Link className="sig-case-link" href={`${prefix}/case-studies/${otherSlug}/`}>{c.ctaSecondary} <Arrow /></Link></div></section>
+      <section className="sig-case-final"><p className="sig-case-tag">{locale === "es" ? "Compara con tu dato" : "Compare with your data"}</p><h2>{c.ctaTitle}</h2><p>{c.ctaBody}</p><div data-md="skip" className="sig-case-actions"><Link className="sig-case-button" href={START_PATH[locale]}>{START_LABEL[locale]}<Arrow /></Link><Link className="sig-case-link" href={`${prefix}/case-studies/${otherSlug}/`}>{c.ctaSecondary} <Arrow /></Link></div></section>
     </main>
   </V5Page>;
 }
@@ -172,7 +173,7 @@ export function CaseStudyIndexSignal({ locale }: { locale: CaseStudyLocale }) {
     <main className="sig-case-page sig-case-index">
       <section className="sig-case-index-hero"><nav className="sig-case-breadcrumbs" aria-label="Breadcrumb"><Link href={`${prefix}/`}>{locale === "es" ? "Inicio" : "Home"}</Link><span>/</span><span>{label}</span></nav><p className="sig-case-eyebrow"><span>{label}</span></p><h1>{title}</h1><p>{intro}</p></section>
       <section className="sig-case-index-list">{cases.map(({slug,data},index)=><Link key={slug} href={`${prefix}/case-studies/${slug}/`} className="sig-case-index-card"><div className="sig-case-index-card-top"><span>0{index+1} · {data.eyebrow}</span><Arrow /></div><img src={data.logo} alt={data.client} width={logoBox(data.logo).width} height={logoBox(data.logo).height}/><h2>{data.hero}</h2><div className="sig-case-index-stats">{data.metrics.slice(0,2).map(metric=><p key={metric.label}><strong>{metric.value}</strong><span>{metric.label}</span></p>)}</div><blockquote>“{data.quote}”<cite>{data.person} · {data.role}</cite></blockquote></Link>)}</section>
-      <section className="sig-case-final"><p className="sig-case-tag">{locale === "es" ? "Tu comparación" : "Your comparison"}</p><h2>{locale === "es" ? <>Contrasta tu stack<br/><em>contra el total real.</em></> : <>Test your stack<br/><em>against the real total.</em></>}</h2><p>{locale === "es" ? "Mide en paralelo sin retirar la analítica actual y localiza la diferencia sobre tu propio tráfico e ingresos." : "Measure in parallel without removing the current analytics and locate the difference on your own traffic and revenue."}</p><div data-md="skip" className="sig-case-actions"><Link className="sig-case-button" href={`${prefix}/demo/`}>{locale === "es" ? "Reserva una revisión" : "Book a measurement review"}<Arrow /></Link></div></section>
+      <section className="sig-case-final"><p className="sig-case-tag">{locale === "es" ? "Tu comparación" : "Your comparison"}</p><h2>{locale === "es" ? <>Contrasta tu stack<br/><em>contra el total real.</em></> : <>Test your stack<br/><em>against the real total.</em></>}</h2><p>{locale === "es" ? "Mide en paralelo sin retirar la analítica actual y localiza la diferencia sobre tu propio tráfico e ingresos." : "Measure in parallel without removing the current analytics and locate the difference on your own traffic and revenue."}</p><div data-md="skip" className="sig-case-actions"><Link className="sig-case-button" href={START_PATH[locale]}>{START_LABEL[locale]}<Arrow /></Link></div></section>
     </main>
   </V5Page>;
 }

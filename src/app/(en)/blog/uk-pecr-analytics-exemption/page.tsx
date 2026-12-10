@@ -211,7 +211,7 @@ export default function UkPecrPage() {
         </div>
 
         <CommercialModule
-          hook="We published our self-assessment against the UK exemption above. Test it against your own PECR reading — with our team in the room."
+          hook="We published our self-assessment against the UK exemption above. Test it against your own PECR reading, on your own site."
         />
 
         {/* Related */}

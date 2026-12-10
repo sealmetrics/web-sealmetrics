@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /integrations/bigquery — Phase 5 of CONTENT-PLAN-PROBLEM-POSITIONING.md (new page).
@@ -267,10 +268,10 @@ export const bigqueryEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "BigQuery walkthrough",
+    tag: "Get started",
     title: <>Connect your project.<br /><em>Query complete channel data.</em></>,
-    body: "Book 30 minutes with the founder. We connect Sealmetrics to your BigQuery project, run the first sync and write the first query against your own spend or order tables.",
-    primary: { label: "Book a BigQuery walkthrough", href: "/demo/" },
+    body: "Connect Sealmetrics to your assistant and create the account there. Once the tracking code is live, connect your BigQuery project and write the first query against your own spend or order tables. BigQuery is included from the first event. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -470,10 +471,10 @@ export const bigqueryEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de BigQuery",
+    tag: "Para empezar",
     title: <>Conecta tu proyecto.<br /><em>Consulta el dato de canal completo.</em></>,
-    body: "Reserva 30 minutos con el founder. Conectamos Sealmetrics a tu proyecto de BigQuery, lanzamos la primera sincronización y escribimos la primera consulta contra tus propias tablas de inversión o de pedidos.",
-    primary: { label: "Reservar una revisión de BigQuery", href: "/es/demo/" },
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo. Cuando el código de seguimiento esté activo, conecta tu proyecto de BigQuery y escribe la primera consulta contra tus propias tablas de inversión o de pedidos. BigQuery está incluido desde el primer evento. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

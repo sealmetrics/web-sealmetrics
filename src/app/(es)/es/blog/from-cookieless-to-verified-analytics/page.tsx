@@ -249,9 +249,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
 
           <CommercialModule
             locale="es"
-            hook="Antes de que un agente decida nada con tus datos, comprueba los datos. Abre una cuenta gratis, conecta tu asistente y compara sus respuestas con tus propios pedidos. El primer millón de eventos humanos es gratis, en total y sin tarjeta."
-            primaryHref="https://my.sealmetrics.com/register"
-            primaryLabel="Abrir mi cuenta gratis"
+            hook="Antes de que un agente decida nada con tus datos, comprueba los datos. Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y compara sus respuestas con tus propios pedidos. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

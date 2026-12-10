@@ -270,7 +270,7 @@ export default function WhyGA4MissesTrafficPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Cuánto de tu tráfico no está viendo GA4? En una demo pones tus informes de GA4 al lado de una medición que no depende del consentimiento y ves tu hueco, no el de otro."
+            hook="¿Cuánto de tu tráfico no está viendo GA4? Pon tus informes de GA4 al lado de una medición que no depende del consentimiento y mira tu hueco, no el de otro."
           />
 
           <p>
@@ -384,7 +384,7 @@ export default function WhyGA4MissesTrafficPageEs() {
 
         <CommercialModule
           locale="es"
-          hook="No hay un porcentaje universal, solo el tuyo. Compara en una demo tus informes de GA4 con la medición de Sealmetrics sobre tu propio tráfico."
+          hook="No hay un porcentaje universal, solo el tuyo. Compara tus informes de GA4 con la medición de Sealmetrics sobre tu propio tráfico."
         />
 
         <div className="mt-16 pt-10 border-t border-warm-100">

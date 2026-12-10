@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { startHref, startLabel } from "@/lib/start";
 
 type Locale = "en" | "es";
 
@@ -51,14 +52,14 @@ export function FaqAccordionV3({
           <div>
             <p className="text-body text-muted-light leading-[1.55] mb-5">
               {locale === "es"
-                ? "¿Más preguntas? Nuestro equipo — incluido el founder — está a un mensaje."
-                : "Still have questions? Our team — including the founder — is one message away."}
+                ? "¿Más preguntas? Conecta Sealmetrics a tu asistente y pregúntale: puede buscar en la documentación por ti."
+                : "Still have questions? Connect Sealmetrics to your assistant and ask it: it can search the documentation for you."}
             </p>
             <Link
-              href={locale === "es" ? "/es/demo" : "/demo"}
+              href={startHref(locale)}
               className="inline-flex items-center gap-2 bg-night text-white px-7 py-3.5 rounded-pill text-small font-semibold no-underline hover:-translate-y-px transition-colors"
             >
-              {locale === "es" ? "Escríbenos" : "Talk to us"} →
+              {startLabel(locale)} →
             </Link>
           </div>
 

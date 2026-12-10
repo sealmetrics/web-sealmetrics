@@ -265,9 +265,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
           </div>
 
           <CommercialModule
-            hook="Before an agent decides anything on your data, check the data. Open a free account, connect your assistant and check its answers against your own orders. The first million human events are free, in total, with no card."
-            primaryHref="https://my.sealmetrics.com/register"
-            primaryLabel="Open my free account"
+            hook="Before an agent decides anything on your data, check the data. Connect Sealmetrics to your assistant, create the account there and check its answers against your own orders. No card; the first million human events are free, in total."
           />
 
           <RelatedReading currentSlug={SLUG} />

@@ -474,8 +474,8 @@ export default function GdprAnalyticsFrancePage() {
             </em>. Resuelta.
           </>
         }
-        ledeEn="Book a walkthrough with the founder. Bring your DPO. We answer the 14 self-assessment points live and walk you through the DPA and Security Overview on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos los 14 puntos en directo y repasamos contigo el DPA y el Security Overview en la llamada."
+        ledeEn="Your DPO can check the 14 self-assessment points before anything is installed. The DPA is included and analytics data is hosted and processed in the EU. Create the account from your assistant when the review passes."
+        ledeEs="Tu DPO puede revisar los 14 puntos de la autoevaluación antes de instalar nada. El DPA va incluido y los datos de analítica se alojan y tratan en la UE. Cuando la revisión salga bien, crea la cuenta desde tu asistente."
       />
     </V5Page>
   );

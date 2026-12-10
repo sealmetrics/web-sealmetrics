@@ -264,7 +264,7 @@ export default function ConsentBannerImpactPage() {
           </p>
         </div>
 
-        <CommercialModule hook="Every rejected banner is a sale your cookie-based analytics never saw. See how cookieless measurement works on your own site, live, in 30 minutes." />
+        <CommercialModule hook="Every rejected banner is a sale your cookie-based analytics never saw. See how cookieless measurement works on your own site." />
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">

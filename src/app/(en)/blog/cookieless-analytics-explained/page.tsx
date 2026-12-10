@@ -214,7 +214,7 @@ export default function CookielessAnalyticsExplainedPage() {
             </table>
           </div>
 
-          <CommercialModule hook="See cookieless measurement running on a real store — your own, in a 30-minute walkthrough." />
+          <CommercialModule hook="See cookieless measurement running on a real store — your own." />
 
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
             Cookieless is not a consent workaround
@@ -278,7 +278,7 @@ export default function CookielessAnalyticsExplainedPage() {
           </p>
         </div>
 
-        <CommercialModule hook="You know how cookieless analytics works. The demo shows what it captures on your site that your current setup doesn't." />
+        <CommercialModule hook="You know how cookieless analytics works. Run it on your own site and see what it records that your current setup doesn't." />
 
         {/* Related */}
         <div className="mt-16 pt-10 border-t border-warm-100">

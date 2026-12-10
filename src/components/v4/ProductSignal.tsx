@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { V5Page } from "@/components/v5";
 import { SignalAnswer } from "@/components/v4/SignalAnswer";
 import { productAnswer, pillarAnswerLabel } from "@/lib/content/pillar-answers";
@@ -75,7 +76,7 @@ const copy = {
     definitionAfter: ". Designed with GDPR in mind (self-assessed, not certified), with visitor data hosted and processed in the EU.",
     definitionCaveat:
       "Verified means every figure can be checked against what your store records: over 48 days, Sealmetrics recorded 96.53% of Incapto's real Shopify revenue. Your agent can run that check for you.",
-    definitionAction: "Book a measurement walkthrough",
+    definitionAction: START_LABEL.en,
     definitionPricing: "Review pricing",
     definitionEraBefore: "The architectural shift behind that claim — unmodeled data, no cookies, output an AI agent can read — is set out in ",
     definitionEraLink: "modern web analytics",
@@ -132,8 +133,8 @@ const copy = {
     finalTitle: <>Run it next to your current stack.<br /><em>Let your orders decide.</em></>,
     finalBody:
       "Run Sealmetrics beside the current stack, define the same events and compare both reported totals with the revenue your store recorded.",
-    finalPrimary: "Book a measurement walkthrough",
-    finalSecondary: "Start free",
+    finalPrimary: START_LABEL.en,
+    finalSecondary: "See pricing",
     finalProof: "Keep your current stack · compare the same period · decide from backend evidence",
     illustrative: "Illustrative data · not a live account",
   },
@@ -178,7 +179,7 @@ const copy = {
     definitionAfter: ". Diseñada para cumplir el RGPD (autoevaluado, no certificado), con los datos de visitantes alojados y procesados en la UE.",
     definitionCaveat:
       "Verificada significa que cada cifra se puede cotejar con lo que registra tu tienda: en 48 días, Sealmetrics registró el 96,53 % de la facturación real de Shopify de Incapto. Tu agente puede hacer esa comprobación por ti.",
-    definitionAction: "Reserva una revisión de medición",
+    definitionAction: START_LABEL.es,
     definitionPricing: "Consulta precios",
     definitionEraBefore: "El cambio de arquitectura detrás de esa afirmación — dato sin modelar, sin cookies, con una salida que un agente de IA puede leer — está explicado en ",
     definitionEraLink: "analítica web moderna",
@@ -235,8 +236,8 @@ const copy = {
     finalTitle: <>Ponlo junto a tu stack actual.<br /><em>Que decidan tus pedidos.</em></>,
     finalBody:
       "Ejecuta Sealmetrics junto al stack actual, define los mismos eventos y compara ambos totales con los ingresos que registró tu tienda.",
-    finalPrimary: "Reserva una revisión de medición",
-    finalSecondary: "Empieza gratis",
+    finalPrimary: START_LABEL.es,
+    finalSecondary: "Ver precios",
     finalProof: "Conserva tu stack · compara el mismo periodo · decide con evidencia del backend",
     illustrative: "Datos ilustrativos · no es una cuenta real",
   },
@@ -315,7 +316,7 @@ export function ProductSignal({ locale }: { locale: Locale }) {
             {t.definitionEraAfter}
           </p>
           <div data-md="skip" className="sig-product-definition-actions">
-            <Link className="sig-product-button sig-product-button-acid" href={`${prefix}/demo/`}>{t.definitionAction} <Arrow /></Link>
+            <Link className="sig-product-button sig-product-button-acid" href={START_PATH[locale]}>{t.definitionAction} <Arrow /></Link>
             <Link className="sig-product-dark-link" href={`${prefix}/pricing/`}>{t.definitionPricing} <span aria-hidden="true">→</span></Link>
           </div>
         </div>
@@ -404,7 +405,7 @@ export function ProductSignal({ locale }: { locale: Locale }) {
 
       <section className="sig-product-final">
         <p className="sig-product-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p>
-        <div data-md="skip"><Link className="sig-product-button sig-product-button-dark" href={`${prefix}/demo/`}>{t.finalPrimary} <Arrow /></Link><a className="sig-product-text-link" href="https://my.sealmetrics.com/register">{t.finalSecondary} <span aria-hidden="true">→</span></a></div>
+        <div data-md="skip"><Link className="sig-product-button sig-product-button-dark" href={START_PATH[locale]}>{t.finalPrimary} <Arrow /></Link><Link className="sig-product-text-link" href={`${prefix}/pricing/`}>{t.finalSecondary} <span aria-hidden="true">→</span></Link></div>
         <small>{t.finalProof}</small>
       </section>
     </V5Page>

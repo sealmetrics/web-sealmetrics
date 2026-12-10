@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/media — vertical page for media companies and publishers, rebuilt from
@@ -280,10 +281,10 @@ export const mediaEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Audience measurement review",
-    title: <>Bring one section.<br /><em>See what the count misses.</em></>,
-    body: "Thirty minutes: we look at how one section and your newsletter are measured today, and show how content groups, the first-party subdomain and sign-up conversions would be set up.",
-    primary: { label: "Book an audience measurement review", href: "/demo/" },
+    tag: "Get started",
+    title: <>Start with one section.<br /><em>See what the count misses.</em></>,
+    body: "Connect Sealmetrics to your assistant and create the account there, then measure one section with content groups and your newsletter sign-ups as conversions. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -481,10 +482,10 @@ export const mediaEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de medición de audiencia",
-    title: <>Trae una sección.<br /><em>Mira lo que no se cuenta.</em></>,
-    body: "Treinta minutos: miramos cómo se miden hoy una sección y tu newsletter, y te enseñamos cómo se configurarían los grupos de contenido, el subdominio propio y las conversiones de alta.",
-    primary: { label: "Reservar una revisión de audiencia", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Empieza por una sección.<br /><em>Mira lo que no se cuenta.</em></>,
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después mide una sección con grupos de contenido y las altas de tu newsletter como conversiones. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

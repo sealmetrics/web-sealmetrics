@@ -187,8 +187,8 @@ export default function Page() {
             </em>
           </>
         }
-        ledeEn="Book a demo and we'll run the use case that matters to you against your own traffic, alongside your current stack."
-        ledeEs="Pide una demo y ejecutamos el caso de uso que te importa sobre tu propio tráfico, junto a tu stack actual."
+        ledeEn="Connect Sealmetrics to your assistant, create the account there and run the use case that matters to you on your own traffic, alongside your current stack. No card; the first million human events are free, in total."
+        ledeEs="Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y prueba el caso de uso que te importa sobre tu propio tráfico, junto a tu stack actual. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

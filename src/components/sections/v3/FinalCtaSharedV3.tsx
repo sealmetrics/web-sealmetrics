@@ -1,8 +1,7 @@
 import Link from "next/link";
+import { START_LABEL, startHref } from "@/lib/start";
 
 type Locale = "en" | "es";
-
-const REGISTER_URL = "https://my.sealmetrics.com/register";
 
 interface Props {
   locale?: Locale;
@@ -26,16 +25,16 @@ export function FinalCtaSharedV3({
   ledeEs,
   primaryHref,
   secondaryHref,
-  // Demo is the primary path (assisted sale for the 10M€+ ICP); the free
-  // account is the secondary path for technical evaluators. "Free" is honest:
-  // registration takes no card and the first 1M events (in total) cost nothing.
-  primaryTextEn = "Book a demo →",
-  primaryTextEs = "Reserva una demo →",
-  secondaryTextEn = "Start free",
-  secondaryTextEs = "Empieza gratis",
+  // "Start now" is the primary path site-wide (Rafa, 10 Dec 2026): /start
+  // routes the visitor to their assistant or to web sign-up. Pricing is the
+  // secondary; the demo is offered from /start, /pricing and the footer only.
+  primaryTextEn = `${START_LABEL.en} →`,
+  primaryTextEs = `${START_LABEL.es} →`,
+  secondaryTextEn = "See pricing",
+  secondaryTextEs = "Ver precios",
 }: Props) {
-  const resolvedPrimaryHref = primaryHref ?? (locale === "es" ? "/es/demo" : "/demo");
-  const resolvedSecondaryHref = secondaryHref ?? REGISTER_URL;
+  const resolvedPrimaryHref = primaryHref ?? startHref(locale);
+  const resolvedSecondaryHref = secondaryHref ?? (locale === "es" ? "/es/pricing/" : "/pricing/");
   const isExternalPrimary = resolvedPrimaryHref.startsWith("http");
   const isExternalSecondary = resolvedSecondaryHref.startsWith("http");
 
@@ -101,8 +100,8 @@ export function FinalCtaSharedV3({
           </div>
           <p className="font-mono text-label text-white/50 uppercase tracking-[0.1em] font-semibold mt-6 relative">
             {locale === "es"
-              ? "Hecho por un founder · alojado en UE por diseño"
-              : "Built by a founder · EU-hosted by design"}
+              ? "Sin tarjeta · primer millón de eventos humanos gratis, en total"
+              : "No card · first million human events free, in total"}
           </p>
         </div>
       </div>

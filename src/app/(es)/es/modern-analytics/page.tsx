@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { TldrBlock } from "@/components/ui/TldrBlock";
@@ -193,10 +194,10 @@ export default function ModernAnalyticsPageEs() {
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
-                href="/es/demo"
+                href={START_PATH.es}
                 className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
               >
-                Pruébalo gratis →
+                {START_LABEL.es} →
               </Link>
               <Link
                 href="/es/audit"
@@ -356,10 +357,10 @@ export default function ModernAnalyticsPageEs() {
             </ul>
             <div className="mt-9 flex flex-col sm:flex-row gap-3">
               <Link
-                href="/es/demo"
+                href={START_PATH.es}
                 className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
               >
-                Pruébalo gratis →
+                {START_LABEL.es} →
               </Link>
               <Link
                 href="/docs/web-analytics-prompts/"
@@ -452,8 +453,6 @@ export default function ModernAnalyticsPageEs() {
         }
         ledeEn="Install Sealmetrics alongside your current analytics. Run both for 30 days. Compare with your own CRM. If the gap isn't real, you owe us nothing."
         ledeEs="Instala Sealmetrics junto a tu analítica actual. Corre los dos 30 días. Compara con tu propio CRM. Si el gap no es real, no nos debes nada."
-        primaryTextEn="Try free →"
-        primaryTextEs="Pruébalo gratis →"
       />
     </V5Page>
   );

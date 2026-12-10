@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * "Why can Sealmetrics measure without consent and the others cannot?" — the
@@ -134,7 +135,7 @@ export const whyNoConsentEn: WhyNoConsentContent = {
   h1: <>What the consent rules ask of analytics, <em>and how Sealmetrics is built</em></>,
   heroBody:
     "The law does not forbid measuring. It makes storing or reading things on the visitor's device conditional on permission, with an exemption, under conditions, for counting the audience of the site itself. Sealmetrics is cookieless and stores nothing on the device. This page shows how it works, so your DPO can judge it against your authority's rules.",
-  heroPrimary: { label: "Run it next to GA4 for 30 days", href: "/demo/" },
+  heroPrimary: { label: START_LABEL.en, href: START_PATH.en },
   heroSecondary: { label: "The package for your legal team", href: "/dpa/" },
   heroMicro: "Visitor data hosted and processed in the EU · DPA included · not legal advice",
   byline: { byLabel: "By", authorName: "Rafa Jiménez", authorHref: "/authors/rafa-jimenez/", dateLabel: "Published", date: WHY_NO_CONSENT_PUBLISHED, dateDisplay: "13 October 2026" },
@@ -355,8 +356,8 @@ export const whyNoConsentEn: WhyNoConsentContent = {
   final: {
     tag: "Next step",
     title: <>Run it next to GA4 <em>for 30 days.</em></>,
-    body: "Book a 30-minute walkthrough with the founder. Bring your DPO: we go through the DPA and the Security Overview on the call.",
-    primary: { label: "Book a demo", href: "/demo/" },
+    body: "Connect Sealmetrics to your assistant and create the account there, then keep GA4 running beside it. Your DPO can read the DPA and the Security Overview in the meantime. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "Read the DPA", href: "/dpa/" },
   },
 };
@@ -368,7 +369,7 @@ export const whyNoConsentEs: WhyNoConsentContent = {
   h1: <>Qué exige la norma de consentimiento a la analítica <em>y cómo está hecho Sealmetrics</em></>,
   heroBody:
     "La ley no prohíbe medir. Condiciona a la autorización del visitante guardar o leer cosas en su dispositivo, con una excepción, sujeta a condiciones, para contar la audiencia del propio sitio. Sealmetrics no usa cookies ni guarda nada en el dispositivo. Esta página explica cómo funciona para que tu DPO lo valore con las reglas de tu autoridad.",
-  heroPrimary: { label: "Pruébalo 30 días junto a GA4", href: "/es/demo/" },
+  heroPrimary: { label: START_LABEL.es, href: START_PATH.es },
   heroSecondary: { label: "El paquete para tu equipo legal", href: "/es/dpa/" },
   heroMicro: "Datos de visitantes alojados y procesados en la UE · DPA incluido · no es asesoramiento legal",
   byline: { byLabel: "Por", authorName: "Rafa Jiménez", authorHref: "/es/authors/rafa-jimenez/", dateLabel: "Publicado", date: WHY_NO_CONSENT_PUBLISHED, dateDisplay: "13 de octubre de 2026" },
@@ -591,8 +592,8 @@ export const whyNoConsentEs: WhyNoConsentContent = {
   final: {
     tag: "Siguiente paso",
     title: <>Pruébalo junto a GA4 <em>durante 30 días.</em></>,
-    body: "Reserva 30 minutos con el founder. Trae a tu DPO: repasamos el DPA y el Security Overview en la llamada.",
-    primary: { label: "Reservar una demo", href: "/es/demo/" },
+    body: "Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y deja GA4 funcionando al lado. Mientras tanto, tu DPO puede leer el DPA y el Security Overview. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Leer el DPA", href: "/es/dpa/" },
   },
 };

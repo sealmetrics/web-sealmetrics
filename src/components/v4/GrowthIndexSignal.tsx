@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { EditorialSectionNav } from "./EditorialSectionNav";
 import "./growth-index-signal.css";
 
@@ -21,7 +22,7 @@ const paths = [
   { label: "Understand", description: "The measurement problem", href: "/blog/what-is-data-loss-in-analytics/" },
   { label: "Diagnose", description: "Your missing traffic", href: "/data-loss-calculator/" },
   { label: "Apply", description: "A better operating model", href: "/how-it-works/" },
-  { label: "Verify", description: "The numbers with your team", href: "/demo/" },
+  { label: "Verify", description: "The numbers on your own traffic", href: START_PATH.en },
 ];
 
 export function GrowthIndexSignal() {
@@ -61,7 +62,7 @@ export function GrowthIndexSignal() {
         <ol>{paths.map((path, index) => <li key={path.label}><Link href={path.href}><span>{String(index + 1).padStart(2, "0")}</span><div><p>{path.label}</p><h3>{path.description}</h3></div><Arrow /></Link></li>)}</ol>
       </section>
 
-      <section className="sig-growth-final"><p className="sig-growth-tag">From growth theory to evidence</p><h2>Find the gap<br /><em>before it costs you.</em></h2><p>Use the calculator to estimate how much of your traffic your current analytics cannot see, then decide what deserves attention.</p><div data-md="skip" className="sig-growth-actions"><Link className="sig-growth-button" href="/data-loss-calculator/">Calculate your data loss <Arrow /></Link><Link className="sig-growth-text-link" href="/demo/">Book a walkthrough →</Link></div></section>
+      <section className="sig-growth-final"><p className="sig-growth-tag">From growth theory to evidence</p><h2>Find the gap<br /><em>before it costs you.</em></h2><p>Use the calculator to estimate how much of your traffic your current analytics cannot see, then decide what deserves attention.</p><div data-md="skip" className="sig-growth-actions"><Link className="sig-growth-button" href="/data-loss-calculator/">Calculate your data loss <Arrow /></Link><Link className="sig-growth-text-link" href={START_PATH.en}>{START_LABEL.en} →</Link></div></section>
     </div>
   );
 }

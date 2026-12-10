@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { DATA_STUDIO_REPORT_URL } from "@/lib/content/data-studio";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /data-studio — the Sealmetrics report template and connector for Data Studio.
@@ -239,9 +240,9 @@ export const dataStudioEn: ProblemLandingContent = {
   final: {
     tag: "Data Studio report",
     title: <>Open the template.<br /><em>Report on the measured base.</em></>,
-    body: "Copy the Sealmetrics report into your Data Studio account with your API key. Not on Sealmetrics yet? Book 30 minutes with the founder to see the measurement behind the report and what it changes in your channel figures.",
+    body: "Copy the Sealmetrics report into your Data Studio account with your API key. Not on Sealmetrics yet? Start from your assistant: the account is created there. No card; the first million human events are free, in total.",
     primary: { label: "Open the report in Data Studio", href: DATA_STUDIO_REPORT_URL },
-    secondary: { label: "Book a Demo", href: "/demo/" },
+    secondary: { label: START_LABEL.en, href: START_PATH.en },
   },
 };
 
@@ -433,8 +434,8 @@ export const dataStudioEs: ProblemLandingContent = {
   final: {
     tag: "Informe de Data Studio",
     title: <>Abre la plantilla.<br /><em>Informa sobre la base medida.</em></>,
-    body: "Copia el informe de Sealmetrics en tu cuenta de Data Studio con tu API key. ¿Todavía no usas Sealmetrics? Reserva 30 minutos con el founder para ver la medición que hay detrás del informe y qué cambia en tus cifras por canal.",
+    body: "Copia el informe de Sealmetrics en tu cuenta de Data Studio con tu API key. ¿Todavía no usas Sealmetrics? Empieza desde tu asistente: la cuenta se crea ahí mismo. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
     primary: { label: "Abrir el informe en Data Studio", href: DATA_STUDIO_REPORT_URL },
-    secondary: { label: "Reservar una demo", href: "/es/demo/" },
+    secondary: { label: START_LABEL.es, href: START_PATH.es },
   },
 };

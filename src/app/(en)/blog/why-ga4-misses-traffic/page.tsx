@@ -194,7 +194,7 @@ export default function WhyGA4MissesTrafficPage() {
           </p>
 
         <CommercialModule
-          hook="Want to know how much of your traffic GA4 is missing? A 30-minute walkthrough puts your GA4 reports next to a measurement that doesn't depend on consent, live."
+          hook="Want to know how much of your traffic GA4 is missing? Put your GA4 reports next to a measurement that doesn't depend on consent, on your own site."
         />
 
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">

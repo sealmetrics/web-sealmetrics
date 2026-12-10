@@ -281,7 +281,7 @@ export default function Page() {
             </p>
 
             <CommercialModule
-              hook="Sealmetrics is cookieless, uses no persistent identifier and reports aggregate counts. Put the assessment questions to us directly."
+              hook="Sealmetrics is cookieless, uses no persistent identifier and reports aggregate counts. Check it against the assessment questions on your own site."
             />
 
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
@@ -376,7 +376,7 @@ export default function Page() {
           </div>
 
           <CommercialModule
-            hook="A compliance badge is a claim; an architecture is a fact. Walk through the DPA, the EU hosting and the aggregate-only model in a demo."
+            hook="A compliance badge is a claim; an architecture is a fact. Read the DPA, then see the EU hosting and the aggregate-only model on your own site."
           />
 
           <RelatedReading currentSlug="gdpr-eprivacy-analytics-legal-assessment" />

@@ -4,6 +4,7 @@ import { ComparisonMethodology } from "./ComparisonMethodology";
 import { FaqAccordionV3 } from "./FaqAccordionV3";
 import { FinalCtaSharedV3 } from "./FinalCtaSharedV3";
 import { TldrBlock } from "@/components/ui/TldrBlock";
+import { startHref, startLabel } from "@/lib/start";
 import { Actions, Button, Container, Eyebrow, H1, H2, H3, Lede, Section } from "@/components/v5";
 
 type Locale = "en" | "es";
@@ -141,7 +142,6 @@ export function VsComparisonV3({
   beforeFaq?: React.ReactNode;
 }) {
   const { locale, competitor } = data;
-  const demoHref = locale === "es" ? "/es/demo" : "/demo";
 
   return (
     <>
@@ -153,9 +153,9 @@ export function VsComparisonV3({
           <ComparisonByline dateModified={dateModified} locale={locale} />
           <Lede className="mx-auto mt-8 max-w-[62ch]">{data.lede}</Lede>
           <Actions className="justify-center">
-            <Button href={demoHref}>{locale === "es" ? "Reserva una demo" : "Book a demo"} →</Button>
-            <Button href="https://my.sealmetrics.com/register" variant="ghost-light">
-              {locale === "es" ? "Empieza gratis" : "Start free"}
+            <Button href={startHref(locale)}>{startLabel(locale)} →</Button>
+            <Button href={locale === "es" ? "/es/pricing/" : "/pricing/"} variant="ghost-light">
+              {locale === "es" ? "Ver precios" : "See pricing"}
             </Button>
           </Actions>
           <p className="mt-4 font-mono text-label text-muted-light uppercase tracking-[0.06em]">

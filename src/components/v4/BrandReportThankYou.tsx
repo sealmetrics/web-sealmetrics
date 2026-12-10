@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { getCaseStudy } from "@/lib/content/case-studies";
 
 type Locale = "en" | "es";
@@ -82,7 +83,7 @@ const copy = {
     offerBody:
       "No time limit and no card. When the millionth event is used — in a week or in a year — you choose a plan. Until then, nothing is charged.",
     offerPoints: ["No credit card", "Live in 5 to 30 minutes", "Keep GA4 running"],
-    offerCta: "Open my free account",
+    offerCta: START_LABEL.en,
     offerSecondary: "See pricing",
     caseTag: "Measured side by side",
     caseTitle: (
@@ -106,7 +107,7 @@ const copy = {
     ),
     finalBody:
       "One tells you how your company gets described when nobody is looking. The other tells you what happened after somebody clicked. Different questions, and both worth an answer.",
-    finalPrimary: "Book a demo",
+    finalPrimary: START_LABEL.en,
     finalSecondary: "See what Sealmetrics measures",
   },
   es: {
@@ -158,7 +159,7 @@ const copy = {
     offerBody:
       "Sin límite de tiempo y sin tarjeta. Cuando se gaste el millón de eventos — tarde una semana o un año — eliges un plan. Hasta entonces, no se cobra nada.",
     offerPoints: ["Sin tarjeta", "En tu web en 5 a 30 minutos", "Te quedas con GA4"],
-    offerCta: "Abrir mi cuenta gratis",
+    offerCta: START_LABEL.es,
     offerSecondary: "Ver precios",
     caseTag: "Medido en paralelo",
     caseTitle: (
@@ -182,7 +183,7 @@ const copy = {
     ),
     finalBody:
       "Uno te cuenta cómo describen tu empresa cuando nadie mira. El otro, qué pasó después de que alguien hiciera clic. Son preguntas distintas y las dos merecen respuesta.",
-    finalPrimary: "Pide una demo",
+    finalPrimary: START_LABEL.es,
     finalSecondary: "Mira qué mide Sealmetrics",
   },
 } as const;
@@ -256,7 +257,7 @@ export function BrandReportThankYou({ locale }: { locale: Locale }) {
             </ul>
           </div>
           <div data-md="skip" className="sig-brand-offer-actions">
-            <Link className="sig-brand-offer-button" href={locale === "es" ? "/es/cuenta-gratis/" : "/free-account/"}>
+            <Link className="sig-brand-offer-button" href={START_PATH[locale]}>
               {t.offerCta}
               <Arrow />
             </Link>
@@ -304,7 +305,7 @@ export function BrandReportThankYou({ locale }: { locale: Locale }) {
         <h2>{t.finalTitle}</h2>
         <p>{t.finalBody}</p>
         <div data-md="skip" className="sig-brand-actions">
-          <Link className="sig-brand-button" href={`${prefix}/demo/`}>
+          <Link className="sig-brand-button" href={START_PATH[locale]}>
             {t.finalPrimary}
             <Arrow />
           </Link>

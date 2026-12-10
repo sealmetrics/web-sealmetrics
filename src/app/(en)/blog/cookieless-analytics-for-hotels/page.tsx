@@ -228,7 +228,7 @@ export default function Page() {
           </div>
 
           <CommercialModule
-            hook="How much of your direct revenue has no channel today? We compare your bookings with the PMS and show you the gap, channel by channel."
+            hook="How much of your direct revenue has no channel today? Measure your booking path and compare it with the PMS, channel by channel."
           />
 
           <RelatedReading currentSlug="cookieless-analytics-for-hotels" />

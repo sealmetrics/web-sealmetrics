@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema, videoObjectSchema, itemListSchema } from "@/lib/schema";
@@ -149,19 +150,17 @@ export default function VideosPage() {
           </p>
           <div data-md="skip" className="flex flex-wrap justify-center gap-4">
             <Link
-              href="/demo"
+              href={START_PATH.en}
               className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
             >
-              Book a Demo →
+              {START_LABEL.en} →
             </Link>
-            <a
-              href="https://my.sealmetrics.com/register"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/pricing/"
               className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white"
             >
-              Start free
-            </a>
+              See pricing
+            </Link>
           </div>
         </div>
       </section>

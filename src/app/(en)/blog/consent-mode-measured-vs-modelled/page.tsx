@@ -300,7 +300,7 @@ export default function ConsentModeMeasuredVsModelledPage() {
             </p>
           </div>
 
-          <CommercialModule hook="How much of your GA4 is modelled, and how much is missing? We run Sealmetrics next to GA4 with Consent Mode and reconcile both with your orders." />
+          <CommercialModule hook="How much of your GA4 is modelled, and how much is missing? Run Sealmetrics next to GA4 with Consent Mode and reconcile both with your orders." />
 
           <RelatedReading currentSlug={SLUG} />
 

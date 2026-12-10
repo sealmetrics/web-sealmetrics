@@ -227,7 +227,7 @@ export default function ConsentModeV2Page() {
             </p>
           </div>
 
-          <CommercialModule hook="Consent Mode tells Google what a visitor chose. We run Sealmetrics next to GA4 with Consent Mode and show you how much of your traffic is measured, modelled or missing." />
+          <CommercialModule hook="Consent Mode tells Google what a visitor chose. Run Sealmetrics next to GA4 with Consent Mode and see how much of your traffic is measured, modelled or missing." />
 
           <FaqSection items={FAQ} heading="Questions about Consent Mode v2" />
 

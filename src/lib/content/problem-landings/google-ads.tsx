@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /integrations/google-ads — Phase 5 of CONTENT-PLAN-PROBLEM-POSITIONING.md (new page).
@@ -244,10 +245,10 @@ export const googleAdsEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Google Ads review",
+    tag: "Get started",
     title: <>Add the template.<br /><em>See revenue by campaign and keyword.</em></>,
-    body: "Book 30 minutes with the founder. We add the tracking template, confirm the first tagged hits and set Sealmetrics revenue beside your Google Ads spend for last month.",
-    primary: { label: "Book a Google Ads review", href: "/demo/" },
+    body: "Connect Sealmetrics to your assistant and create the account there, add the tracking template to your Google Ads account and set Sealmetrics revenue beside your Google Ads spend. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -449,10 +450,10 @@ export const googleAdsEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de Google Ads",
+    tag: "Para empezar",
     title: <>Añade la plantilla.<br /><em>Ve los ingresos por campaña y palabra clave.</em></>,
-    body: "Reserva 30 minutos con el founder. Añadimos la plantilla de seguimiento, confirmamos los primeros hits etiquetados y ponemos los ingresos de Sealmetrics junto a tu inversión en Google Ads del último mes.",
-    primary: { label: "Reservar una revisión de Google Ads", href: "/es/demo/" },
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; añade la plantilla de seguimiento a tu cuenta de Google Ads y pon los ingresos de Sealmetrics junto a tu inversión en Google Ads. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SignalAnswer } from "@/components/v4/SignalAnswer";
 import "@/components/v4/signal-answer.css";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -136,8 +137,8 @@ REST coverage of every metric, every property, at full resolution. Webhooks for 
                 <Link href="/product" className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px">
                   See product →
                 </Link>
-                <Link href="/demo" className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white">
-                  Book demo
+                <Link href={START_PATH.en} className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white">
+                  {START_LABEL.en}
                 </Link>
               </div>
             </div>
@@ -184,8 +185,8 @@ REST coverage of every metric, every property, at full resolution. Webhooks for 
         locale="en"
         titleEn={<>Install in <em className="italic-accent">5 to 30 minutes</em>, depending on your platform.</>}
         titleEs={<>Instálalo en <em className="italic-accent">5 a 30 minutos</em>, según tu plataforma.</>}
-        ledeEn="Book a technical walkthrough. Script, API, BigQuery schema, MCP server. No marketing fluff — we show the integration."
-        ledeEs="Reserva walkthrough técnico. Script, API, schema BigQuery, MCP server. Sin marketing — te enseñamos la integración."
+        ledeEn="Connect Sealmetrics to your assistant and create the account there. Script, API, BigQuery schema and MCP server are documented. No card; the first million human events are free, in total."
+        ledeEs="Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo. El script, la API, el esquema de BigQuery y el servidor MCP están documentados. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/finance — vertical engine, regulated sector (banks, insurers, lenders).
@@ -260,10 +261,10 @@ export const financeEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Vendor review walkthrough",
-    title: <>Bring procurement.<br /><em>We bring the documents.</em></>,
-    body: "Thirty minutes with the person responsible for the implementation: the data inventory, the DPA and its annexes, access controls by plan, and how lead forms are measured without personal data.",
-    primary: { label: "Book a vendor review walkthrough", href: "/demo/" },
+    tag: "Get started",
+    title: <>Start with the documents.<br /><em>Then measure.</em></>,
+    body: "The DPA, its annexes and the security overview are public, so procurement can review them first. When they pass, connect Sealmetrics to your assistant and create the account there. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "Read the security overview", href: "/security/" },
   },
 };
@@ -461,10 +462,10 @@ export const financeEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de proveedor",
-    title: <>Trae a compras.<br /><em>Nosotros traemos los documentos.</em></>,
-    body: "Treinta minutos con la persona responsable de la implantación: el inventario de datos, el DPA y sus anexos, los controles de acceso por plan y cómo se miden los formularios sin datos personales.",
-    primary: { label: "Reservar una revisión de proveedor", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Primero los documentos.<br /><em>Después, a medir.</em></>,
+    body: "El DPA, sus anexos y la visión general de seguridad son públicos, así que compras puede revisarlos primero. Cuando los apruebe, conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Leer la visión general de seguridad", href: "/es/security/" },
   },
 };

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { ComparisonByline } from "@/components/sections/v3/ComparisonByline";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
@@ -529,14 +530,11 @@ export default function CookielessAnalyticsCategoryEs() {
           </p>
 
           <Actions>
-            <Button href="/es/cuenta-gratis" variant="acid">
-              Abrir mi cuenta gratis
+            <Button href={START_PATH.es} variant="acid">
+              {START_LABEL.es}
             </Button>
-            <Button href="/es/demo" variant="ghost-light">
-              Reserva una demo
-            </Button>
-            <Button href="https://my.sealmetrics.com/register" variant="ghost-light">
-              O regístrate directamente en la web
+            <Button href="/es/pricing/" variant="ghost-light">
+              Ver precios
             </Button>
           </Actions>
         </Container>
@@ -680,14 +678,8 @@ export default function CookielessAnalyticsCategoryEs() {
         locale="es"
         titleEn="Measure revenue without cookies."
         titleEs="Mide tus ingresos sin cookies."
-        ledeEn="Open a free account and install the 2.2 KB tracker in 5 to 30 minutes, or book a demo and we will set it up next to GA4 on your own store or hotel site."
-        ledeEs="Abre una cuenta gratis e instala el tracker de 2,2 KB en 5 a 30 minutos, o reserva una demo y lo montamos junto a GA4 en tu tienda o en la web de tu hotel."
-        primaryHref="/es/cuenta-gratis"
-        primaryTextEn="Open my free account"
-        primaryTextEs="Abrir mi cuenta gratis"
-        secondaryHref="/es/demo"
-        secondaryTextEn="Book a demo"
-        secondaryTextEs="Reserva una demo"
+        ledeEn="Create the account from your assistant and install the 2.2 KB tracker next to GA4 on your own store or hotel site, in 5 to 30 minutes depending on the platform. No card; the first million human events are free, in total."
+        ledeEs="Crea la cuenta desde tu asistente e instala el tracker de 2,2 KB junto a GA4 en tu tienda o en la web de tu hotel, en 5 a 30 minutos según la plataforma. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

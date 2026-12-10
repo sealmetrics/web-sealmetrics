@@ -226,7 +226,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Tu analítica actual guarda algo en el dispositivo de tus visitantes? En una demo repasamos qué recoge Sealmetrics y nuestra autoevaluación frente a los criterios de la CNIL."
+            hook="¿Tu analítica actual guarda algo en el dispositivo de tus visitantes? Mira qué recoge Sealmetrics en tu propia web y lee nuestra autoevaluación frente a los criterios de la CNIL."
           />
 
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
@@ -382,7 +382,7 @@ export default function GDPRAnalyticsWithoutConsentPageEs() {
 
         <CommercialModule
           locale="es"
-          hook="Medir sin cookies es una decisión de arquitectura, no una casilla. Míralo funcionar en una demo y lleva tus preguntas sobre la DPA a quien la firma."
+          hook="Medir sin cookies es una decisión de arquitectura, no una casilla. Míralo funcionar en tu propia web, con el DPA incluido."
         />
 
         <div className="mt-16 pt-10 border-t border-warm-100">

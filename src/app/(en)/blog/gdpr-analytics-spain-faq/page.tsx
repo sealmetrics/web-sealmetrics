@@ -148,7 +148,7 @@ export default function GdprAnalyticsSpainFaqPage() {
           </QuickAnswer>
 
           <CommercialModule
-            hook="Seven answers, one pattern: what a tool stores on the device and what personal data it processes decide the banner question. See how Sealmetrics measures your own traffic in a 30-minute demo."
+            hook="Seven answers, one pattern: what a tool stores on the device and what personal data it processes decide the banner question. See how Sealmetrics measures your own traffic."
           />
 
           <RelatedReading currentSlug="gdpr-analytics-spain-faq" />

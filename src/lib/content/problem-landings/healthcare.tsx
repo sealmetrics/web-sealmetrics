@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/healthcare — vertical engine, regulated sector (clinics, hospital
@@ -238,10 +239,10 @@ export const healthcareEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Deployment review",
+    tag: "Get started",
     title: <>Start with the data.<br /><em>Then the channels.</em></>,
-    body: "Thirty minutes with the person responsible for the implementation: the data inventory, what your site should never send, and how appointment requests are measured by channel.",
-    primary: { label: "Book a deployment review", href: "/demo/" },
+    body: "Decide first what your site must never send; the DPA is public for that review. Then connect Sealmetrics to your assistant, create the account there and measure appointment requests by channel. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "Read the DPA", href: "/dpa/" },
   },
 };
@@ -426,10 +427,10 @@ export const healthcareEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de implantación",
+    tag: "Para empezar",
     title: <>Primero los datos.<br /><em>Después los canales.</em></>,
-    body: "Treinta minutos con la persona responsable de la implantación: el inventario de datos, lo que tu web no debe enviar nunca y cómo se miden por canal las peticiones de cita.",
-    primary: { label: "Reservar una revisión de implantación", href: "/es/demo/" },
+    body: "Decide primero lo que tu web no debe enviar nunca; el DPA es público para esa revisión. Después conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y mide por canal las peticiones de cita. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Leer el DPA", href: "/es/dpa/" },
   },
 };

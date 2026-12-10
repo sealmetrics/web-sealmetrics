@@ -7,6 +7,7 @@
 import { useRef, useState, type ReactNode } from "react";
 import type { Locale } from "./content";
 import { VsCodeMark } from "./icons";
+import { CHATGPT_DIRECTORY_URL, CLAUDE_DIRECTORY_URL } from "@/lib/start";
 
 const MCP_URL = "https://mcp.sealmetrics.com/mcp";
 
@@ -29,9 +30,9 @@ function items(l: Locale): Item[] {
       file: "Claude.ai · Claude Desktop",
       mcp: true,
       human: es ? (
-        <><b>Claude.ai o Claude Desktop:</b> Ajustes → Conectores → Añadir conector personalizado. Llámalo Sealmetrics, pega la URL, pulsa Añadir y, si te lo pide, Conectar.</>
+        <><b>Claude.ai o Claude Desktop:</b> <a className="tlink9" href={CLAUDE_DIRECTORY_URL}>abre Sealmetrics en el directorio de Claude</a> y pulsa Conectar; ahí mismo creas la cuenta o inicias sesión. También puedes añadirlo a mano: Ajustes → Conectores → Añadir conector personalizado, con la URL.</>
       ) : (
-        <><b>Claude.ai or Claude Desktop:</b> Settings → Connectors → Add custom connector. Name it Sealmetrics, paste the URL, click Add, then Connect if prompted.</>
+        <><b>Claude.ai or Claude Desktop:</b> <a className="tlink9" href={CLAUDE_DIRECTORY_URL}>open Sealmetrics in the Claude directory</a> and click Connect; you create the account or sign in right there. You can also add it by hand: Settings → Connectors → Add custom connector, with the URL.</>
       ),
       code: (
         <>
@@ -50,9 +51,9 @@ function items(l: Locale): Item[] {
       file: "ChatGPT",
       mcp: true,
       human: es ? (
-        <><b>ChatGPT:</b> Ajustes → Conectores → Crear. Pega la URL como MCP Server URL. Disponible en los planes con conectores o en modo desarrollador; después actívalo en el menú de herramientas del chat.</>
+        <><b>ChatGPT:</b> <a className="tlink9" href={CHATGPT_DIRECTORY_URL}>abre Sealmetrics en ChatGPT</a> y conecta la app; ahí mismo creas la cuenta o inicias sesión. La disponibilidad depende de tu plan. Después actívalo en el menú de herramientas del chat.</>
       ) : (
-        <><b>ChatGPT:</b> Settings → Connectors → Create. Paste the URL as the MCP Server URL. Available on plans with connectors or in developer mode; then enable it in the chat tools menu.</>
+        <><b>ChatGPT:</b> <a className="tlink9" href={CHATGPT_DIRECTORY_URL}>open Sealmetrics in ChatGPT</a> and connect the app; you create the account or sign in right there. Availability depends on your plan. Then enable it in the chat tools menu.</>
       ),
       code: (
         <>

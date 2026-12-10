@@ -7,6 +7,7 @@ import { ogImage } from "@/lib/seo/og";
 import "@/components/v4/brand-monitoring-signal.css";
 import "@/components/v4/sector-report.css";
 import { V5Page } from "@/components/v5";
+import { START_LABEL } from "@/lib/start";
 
 const path = "/es/ai-brand-monitoring/hoteles-mallorca/";
 const url = `https://sealmetrics.com${path}`;
@@ -154,7 +155,7 @@ const t: SectorCopy = {
   ),
   finalBody:
     "Sealmetrics mide las visitas y las reservas que llegan desde ChatGPT, Perplexity y otros asistentes, sin cookies y sin guardar nada en el dispositivo. Si la IA ya te manda viajeros, conviene saber cuántos y qué reservan.",
-  finalCta: "Pide una demo",
+  finalCta: START_LABEL.es,
   finalSecondary: "Cómo medimos el tráfico que llega desde la IA",
 };
 

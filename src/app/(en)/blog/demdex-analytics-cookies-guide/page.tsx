@@ -300,7 +300,7 @@ export default function DemdexAnalyticsCookiesPage() {
         </QuickAnswer>
 
         <CommercialModule
-          hook="Demdex is one domain of many. If you want to know how much of your traffic is already lost to third-party cookie blocking, we can measure it against your own site."
+          hook="Demdex is one domain of many. If you want to know how much of your traffic is already lost to third-party cookie blocking, measure it on your own site."
         />
 
         <RelatedReading currentSlug="demdex-analytics-cookies-guide" />

@@ -328,7 +328,7 @@ export default function WhyGa4ShowsDirectNonePage() {
             </p>
           </div>
 
-          <CommercialModule hook="How much of your GA4 direct traffic is really direct? We run both tools side by side and show you, channel by channel, where the source was lost." />
+          <CommercialModule hook="How much of your GA4 direct traffic is really direct? Run both tools side by side and see, channel by channel, where the source was lost." />
 
           <RelatedReading currentSlug={SLUG} />
 

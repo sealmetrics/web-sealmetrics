@@ -306,7 +306,7 @@ export default function CookielessAnalyticsForHotelsPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Qué parte de tu venta directa no tiene canal hoy? Contrastamos tus reservas con el PMS y te enseñamos el hueco, canal a canal."
+            hook="¿Qué parte de tu venta directa no tiene canal hoy? Mide tu recorrido de reserva y contrástalo con el PMS, canal a canal."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

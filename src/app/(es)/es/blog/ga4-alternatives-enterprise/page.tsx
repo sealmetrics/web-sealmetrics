@@ -445,7 +445,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
 
             <CommercialModule
               locale="es"
-              hook="¿Comparando alternativas sobre folletos de proveedor? Ve la siguiente de esta lista — Sealmetrics — corriendo sobre tu propio tráfico en una demo."
+              hook="¿Comparando alternativas sobre folletos de proveedor? Pon la siguiente de esta lista — Sealmetrics — a medir tu propio tráfico."
             />
 
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">
@@ -885,7 +885,7 @@ export default function GA4AlternativesEnterpriseEsPage() {
 
           <CommercialModule
             locale="es"
-            hook="¿Migrando de GA4 este trimestre? Compara tus números de GA4 con Sealmetrics sobre tu propio tráfico en una demo — 499 €/mes en anual frente a los seis dígitos de GA360 o Adobe."
+            hook="¿Migrando de GA4 este trimestre? Compara tus números de GA4 con Sealmetrics sobre tu propio tráfico — 499 €/mes en anual frente a los seis dígitos de GA360 o Adobe."
           />
 
           {/* Relacionados */}

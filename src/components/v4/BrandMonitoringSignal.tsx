@@ -272,7 +272,7 @@ const copy = {
     ),
     finalBody:
       "You will get the report as a page you can open, keep and forward. If it says nothing is wrong, that is also an answer worth having in writing.",
-    finalCta: "Book a demo",
+    finalCta: "Request the report",
     finalSecondary: "See what Sealmetrics measures",
   },
   es: {
@@ -432,7 +432,7 @@ const copy = {
     ),
     finalBody:
       "Recibirás el informe como una página que puedes abrir, guardar y reenviar. Si dice que no hay nada mal, ésa también es una respuesta que conviene tener por escrito.",
-    finalCta: "Pide una demo",
+    finalCta: "Pide el informe",
     finalSecondary: "Mira qué mide Sealmetrics",
   },
 } as const;
@@ -663,7 +663,7 @@ export function BrandMonitoringSignal({ locale }: { locale: Locale }) {
         <h2>{t.finalTitle}</h2>
         <p>{t.finalBody}</p>
         <div data-md="skip" className="sig-brand-actions">
-          <Link className="sig-brand-button" href={`${prefix}/demo/`}>
+          <Link className="sig-brand-button" href="#request">
             {t.finalCta}
             <Arrow />
           </Link>

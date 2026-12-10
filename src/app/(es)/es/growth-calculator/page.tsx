@@ -59,8 +59,8 @@ export default function Page() {
         locale="es"
         titleEn={<>See where to scale.</>}
         titleEs={<>Ve dónde <em className="not-italic font-medium text-acid">escalar ahora.</em></>}
-        ledeEn="30 min live review."
-        ledeEs="30 min. Pasamos tu tráfico por la proyección de crecimiento — en directo, contra tu analítica actual."
+        ledeEn="Run Sealmetrics on your own traffic next to your current analytics. No card; the first million human events are free, in total."
+        ledeEs="La proyección es una estimación. Pon Sealmetrics sobre tu propio tráfico, junto a tu analítica actual, para comprobarla. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

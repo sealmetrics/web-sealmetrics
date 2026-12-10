@@ -383,8 +383,8 @@ export default function ConversionTrackingPage() {
         locale="en"
         titleEn={<>Set up <em className="italic-accent">cookieless conversion tracking</em>. Without per-user identifiers.</>}
         titleEs={<>Configura <em className="italic-accent">conversion tracking sin cookies</em>. Sin identificadores por usuario.</>}
-        ledeEn="Book 30 minutes with the founder. We map your existing conversion goals to Sealmetrics live, configure custom events, and confirm the platform pixels stay intact."
-        ledeEs="Reserva 30 min con el founder. Mapeamos tus goals existentes a Sealmetrics en directo, configuramos eventos custom y confirmamos que los pixels de plataforma siguen vivos."
+        ledeEn="Create the account from your assistant, map your existing conversion goals to Sealmetrics events and keep the platform pixels as they are. No card; the first million human events are free, in total."
+        ledeEs="Crea la cuenta desde tu asistente, traslada tus objetivos de conversión a eventos de Sealmetrics y deja los píxeles de las plataformas como están. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

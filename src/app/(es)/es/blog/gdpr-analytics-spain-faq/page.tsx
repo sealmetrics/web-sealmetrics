@@ -144,7 +144,7 @@ export default function GdprAnalyticsSpainFaqEsPage() {
 
           <CommercialModule
             locale="es"
-            hook="¿Tu caso no encaja del todo en estas siete respuestas? Tráelo a una demo y ve cómo mediría tu tienda: sin cookies, informes agregados y datos de visitantes alojados y procesados en la UE."
+            hook="¿Tu caso no encaja del todo en estas siete respuestas? Mira cómo mide Sealmetrics tu tienda: sin cookies, informes agregados y datos de visitantes alojados y tratados en la UE."
           />
 
           <div className="mt-16 pt-10 border-t border-warm-100">
