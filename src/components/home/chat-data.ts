@@ -70,7 +70,7 @@ export const CHAT: Record<Locale, ChatText> = {
         side: "Revenue by campaign",
         prompt: "Which campaigns does my store's revenue back up?",
         lead: "Google Ads credits Shopping with €24,800; Sealmetrics records €19,100 from that campaign, last-click. Meta credits TOFU with less than Sealmetrics records. Before moving budget, I would check the same period against your store's orders. Shall I?",
-        title: "Revenue by campaign, as your store records it.",
+        title: "Revenue by campaign, as Sealmetrics measures it on your store.",
         head: ["Source", "Revenue per platform", "Revenue per Sealmetrics", "Difference"],
         rows: [
           ["Google Ads › Shopping", "€24,800", "€19,100", { v: "−€5,700", cls: "dn" }],
@@ -134,7 +134,7 @@ export const CHAT: Record<Locale, ChatText> = {
         side: "Ingresos por campaña",
         prompt: "¿Qué campañas respaldan los ingresos de mi tienda?",
         lead: "Google Ads atribuye 24.800 € a Shopping; Sealmetrics registra 19.100 € de esa campaña, a último clic. Meta atribuye a TOFU menos de lo que registra Sealmetrics. Antes de mover presupuesto, contrasto el mismo periodo con los pedidos de tu tienda. ¿Lo hago?",
-        title: "Ingresos por campaña, tal como los registra tu tienda.",
+        title: "Ingresos por campaña, tal como los mide Sealmetrics en tu tienda.",
         head: ["Fuente", "Ingresos según plataforma", "Ingresos según Sealmetrics", "Diferencia"],
         rows: [
           ["Google Ads › Shopping", "24.800 €", "19.100 €", { v: "−5.700 €", cls: "dn" }],
