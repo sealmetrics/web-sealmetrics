@@ -33,6 +33,13 @@ export function homeCopy(l: Locale) {
         announce: "Nuevo · Conecta Sealmetrics a Claude o ChatGPT",
         h1: "Analítica verificada ",
         h1Glow: "para agentes de IA.",
+        sub: "Sealmetrics es una plataforma de analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA.",
+        proof: (
+          <>
+            Caso medido: en Incapto, GA4 no registró el 29 % de las visitas en 48 días.{" "}
+            <A to={h("/for/ecommerce/")}>Para eCommerce</A> · <A to={h("/for/hotels/")}>Para hoteles</A>
+          </>
+        ),
         use: "Conecta Claude, ChatGPT o tu propio agente a los datos de tu negocio.",
         cta: "Abrir mi cuenta gratis",
         ghost: "Ver un agente en acción",
@@ -65,13 +72,14 @@ export function homeCopy(l: Locale) {
       },
       roas: {
         eyebrow: "Ingresos por campaña",
-        h2: "Contrasta lo que atribuye cada plataforma ",
-        h2Soft: "con lo que registró tu tienda.",
+        h2: "Contrasta lo que cada plataforma se atribuye ",
+        h2Soft: "con lo que registra tu tienda.",
         sub: (
           <>
             Cada plataforma informa de los ingresos que atribuye a cada campaña. Sealmetrics{" "}
-            <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos que registra tu tienda</A>. Compara las dos cifras,
-            campaña a campaña, a último clic.
+            <A to={h("/use-cases/revenue-attribution/")}>cuenta los ingresos de cada campaña tal como se miden en tu tienda</A>. Compara las dos cifras,
+            campaña a campaña, a último clic. El coste lo pone tu plataforma de anuncios; Sealmetrics pone los ingresos
+            medidos, y la división para obtener el ROAS la haces tú o tu asistente.
           </>
         ),
         note: (
@@ -87,7 +95,7 @@ export function homeCopy(l: Locale) {
       },
       proof: {
         eyebrow: "Caso real · Incapto",
-        h2: "Tus datos, siempre contrastados con tu negocio.",
+        h2: "Tus datos, listos para contrastar con tu negocio.",
         sub: "En Incapto, contrastamos con Shopify los ingresos y pedidos que registró Sealmetrics durante 48 días.",
         revenue: "96,53 %",
         revenueL: "de los ingresos que registró Shopify",
@@ -141,11 +149,12 @@ export function homeCopy(l: Locale) {
         tiles: [
           {
             icon: "shield",
-            h: "Datos verificados",
+            h: "Datos que puedes contrastar",
             p: (
               <>
-                Cada número <A to={h("/use-cases/single-source-of-truth/")}>se comprueba con tu backend</A>. Incapto: el
-                96,5 % de los ingresos reales.
+                Compara cualquier cifra con <A to={h("/use-cases/single-source-of-truth/")}>tu backend</A>. En Incapto,
+                Sealmetrics registró el 96,5 % de los ingresos de la tienda online en 48 días. Es una tienda, no es una
+                media del mercado.
               </>
             ),
           },
@@ -253,6 +262,13 @@ export function homeCopy(l: Locale) {
       announce: "New · Connect Sealmetrics to Claude or ChatGPT",
       h1: "Verified analytics ",
       h1Glow: "for AI agents.",
+      sub: "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants.",
+      proof: (
+        <>
+          Measured case: at Incapto, GA4 missed 29% of visits over 48 days.{" "}
+          <A to={h("/for/ecommerce/")}>For eCommerce</A> · <A to={h("/for/hotels/")}>For hotels</A>
+        </>
+      ),
       use: "Connect Claude, ChatGPT or your own agent to your business data.",
       cta: "Open my free account",
       ghost: "See an agent at work",
@@ -285,13 +301,14 @@ export function homeCopy(l: Locale) {
     },
     roas: {
       eyebrow: "Revenue by campaign",
-      h2: "Check what each platform credits ",
-      h2Soft: "against what your store recorded.",
+      h2: "Check what each platform claims ",
+      h2Soft: "against what your store records.",
       sub: (
         <>
           Your platforms report the revenue they credit to each campaign. Sealmetrics{" "}
-          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue your store records</A>. Compare the two figures,
-          campaign by campaign, last-click.
+          <A to={h("/use-cases/revenue-attribution/")}>counts the revenue of each campaign as measured on your store</A>. Compare the two figures,
+          campaign by campaign, last-click. Your ad platform supplies the cost; Sealmetrics supplies the measured
+          revenue, and you or your assistant do the division to get ROAS.
         </>
       ),
       note: (
@@ -307,7 +324,7 @@ export function homeCopy(l: Locale) {
     },
     proof: {
       eyebrow: "Real case · Incapto",
-      h2: "Your data, always checked against your business.",
+      h2: "Your data, ready to check against your business.",
       sub: "At Incapto, we set the revenue and orders Sealmetrics recorded against Shopify over 48 days.",
       revenue: "96.53%",
       revenueL: "of the revenue Shopify recorded",
@@ -360,11 +377,11 @@ export function homeCopy(l: Locale) {
       tiles: [
         {
           icon: "shield",
-          h: "Verified data",
+          h: "Data you can check",
           p: (
             <>
-              Every number is <A to={h("/use-cases/single-source-of-truth/")}>checked against your backend</A>. Incapto:
-              96.5% of real revenue.
+              Compare any figure with <A to={h("/use-cases/single-source-of-truth/")}>your backend</A>. At Incapto,
+              Sealmetrics recorded 96.5% of the online store&apos;s revenue over 48 days. One store, not a market average.
             </>
           ),
         },

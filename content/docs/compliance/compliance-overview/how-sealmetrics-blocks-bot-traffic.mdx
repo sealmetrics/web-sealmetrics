@@ -1,5 +1,5 @@
 ---
-title: "How Sealmetrics Blocks Bot Traffic (And Stays Cookieless)"
+title: "How Sealmetrics Blocks Bot Traffic (Without Storing IPs)"
 description: "How Sealmetrics filters bots with layered, privacy-safe defenses, and why ephemeral, in-memory IP use fits a platform designed to comply with GDPR and ePrivacy."
 category: "Legal"
 subcategory: "Compliance Overview"
@@ -25,7 +25,7 @@ Transient use of an IP is still "processing" under GDPR — we don't pretend oth
 
 The visitor analytics data rests on the same basis. It holds no IP, no persistent identifier and nothing that identifies anyone; its only per-visitor value is a session identifier that is pseudonymised data while the daily salt exists, processed under legitimate interest (Art. 6(1)(f)) and unrecoverable once the salt rotates. Reports are always aggregated.
 
-What keeps visitor IPs out of the analytics data is not a claim that IPs never exist in our infrastructure — it's that they are **never stored with analytics data, never used for tracking, and never used for analytics**.
+What keeps bot filtering out of the consent question, on our assessment, is not a claim that IPs never exist in our infrastructure — it's that they are **never stored with analytics data, never used for tracking, and never used for analytics**.
 
 ---
 
@@ -76,7 +76,7 @@ This is why, on our assessment, bot filtering adds **no consent requirement of i
 | IP/datacenter blocklists | IP, in memory only | No | No |
 | Header consistency | Request headers | No | No |
 
-The result: clean analytics and an honest architecture, with no consent needed for bot filtering.
+The result: clean analytics and an honest architecture.
 
 ## Related documentation
 

@@ -224,6 +224,7 @@ export const hotelsEn: ProblemLandingContent = {
     body: "Book 30 minutes with the founder. We map your booking path, from the landing page to the booking engine and the payment gateway, and set up the comparison with your booking engine or CRM total.",
     primary: { label: "Book a hotel measurement review", href: "/demo/" },
     secondary: { label: "Read the Dreamplace case", href: "/case-studies/dreamplace-hotels/" },
+    register: { label: "Open my free account", href: "https://my.sealmetrics.com/register" },
   },
 };
 
@@ -414,5 +415,6 @@ export const hotelsEs: ProblemLandingContent = {
     body: "Reserva 30 minutos con el founder. Mapeamos tu recorrido de reserva, de la página de llegada al motor de reservas y la pasarela de pago, y dejamos preparada la comparación con el total de tu motor de reservas o CRM.",
     primary: { label: "Reservar una revisión para hoteles", href: "/es/demo/" },
     secondary: { label: "Leer el caso Dreamplace", href: "/es/case-studies/dreamplace-hotels/" },
+    register: { label: "Abrir mi cuenta gratis", href: "https://my.sealmetrics.com/register" },
   },
 };

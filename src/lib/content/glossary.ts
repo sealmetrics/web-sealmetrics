@@ -444,6 +444,24 @@ export const glossaryTerms: GlossaryTerm[] = [
       "Spend divided by attributed conversions. Inflates whenever conversions go unmeasured, which makes it the metric most likely to trigger a wrong budget cut.",
     category: "eCommerce",
   },
+  {
+    slug: "verified-analytics",
+    hasPage: true,
+    term: "Verified Analytics",
+    shortDefinition:
+      "Verified analytics for AI agents: web analytics data measured, not modeled, with published definitions and limits, that an agent can check against your own orders. Not a third-party audit or a certification.",
+    category: "Data Quality",
+    related: ["cookieless-analytics", "data-loss-in-analytics", "data-sampling", "mcp"],
+  },
+  {
+    slug: "mcp",
+    hasPage: true,
+    term: "MCP (Model Context Protocol)",
+    shortDefinition:
+      "An open protocol that lets an AI assistant connect to external tools and data through one standard interface. Sealmetrics offers a hosted, read-only MCP server with 42 tools.",
+    category: "Technology",
+    related: ["verified-analytics", "server-side-tracking"],
+  },
 ];
 
 export function getRelatedTerms(slug: string): GlossaryTerm[] {

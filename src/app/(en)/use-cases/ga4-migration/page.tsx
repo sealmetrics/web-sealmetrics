@@ -359,7 +359,7 @@ export default function Ga4MigrationPage() {
               <ul className="space-y-3 text-[15px] leading-[1.7] text-ink list-none pl-0">
                 {[
                   "Revenue and conversion reporting (the number you decide on).",
-                  "Channel mix and revenue by source, reconciled with your backend, for board-level reporting.",
+                  "Channel mix and revenue by source, which you can reconcile with your backend, for board-level reporting.",
                   "Reconciliation against CRM / Shopify / PMS — the source of truth.",
                   "Designed with GDPR in mind; analytics data hosted and processed in the EU.",
                   "AI-agent and MCP integration for the rest of the analytics stack.",

@@ -227,6 +227,7 @@ export const ecommerceEn: ProblemLandingContent = {
     body: "Thirty minutes: we compare your store's orders with what your analytics reports for the same period, and show where the channel mix, the funnel and the products sold by channel change.",
     primary: { label: "Book a store measurement review", href: "/demo/" },
     secondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
+    register: { label: "Open my free account", href: "https://my.sealmetrics.com/register" },
   },
 };
 
@@ -415,5 +416,6 @@ export const ecommerceEs: ProblemLandingContent = {
     body: "Treinta minutos: comparamos los pedidos de tu tienda con lo que reporta tu analítica en el mismo periodo, y te enseñamos dónde cambian el mix de canales, el embudo y los productos vendidos por canal.",
     primary: { label: "Reservar una revisión de tienda", href: "/es/demo/" },
     secondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
+    register: { label: "Abrir mi cuenta gratis", href: "https://my.sealmetrics.com/register" },
   },
 };

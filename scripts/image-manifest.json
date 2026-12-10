@@ -541,6 +541,16 @@
       "sourceHash": "c8f2c6f51b256b43a486ce381dcd18c3b92966e437cf98d9f56cbb38835618eb",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/blog/from-cookieless-to-verified-analytics.avif": {
+      "source": "public/og/blog/from-cookieless-to-verified-analytics.png",
+      "sourceHash": "a81697ae4e51e4705cd0c6dc2bd41ae12dd87e893a117c670f5613d6f1fc487c",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/from-cookieless-to-verified-analytics.webp": {
+      "source": "public/og/blog/from-cookieless-to-verified-analytics.png",
+      "sourceHash": "a81697ae4e51e4705cd0c6dc2bd41ae12dd87e893a117c670f5613d6f1fc487c",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/blog/ftc-personalized-pricing-enforcement-compliance-guide.avif": {
       "source": "public/og/blog/ftc-personalized-pricing-enforcement-compliance-guide.png",
       "sourceHash": "c91d453e72ff918615401739b05f61d6396ab3f674141cf82d7d8fb4157a614e",
@@ -1209,6 +1219,16 @@
     "public/og/es/blog/eu-ai-act-for-marketers.webp": {
       "source": "public/og/es/blog/eu-ai-act-for-marketers.png",
       "sourceHash": "22b0c5ff44f131d7e9578f9f8eb1406a8af79623a87b18d6fe3b1a98ca521c16",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/es/blog/from-cookieless-to-verified-analytics.avif": {
+      "source": "public/og/es/blog/from-cookieless-to-verified-analytics.png",
+      "sourceHash": "138d0d720c729e28d50c27eda5894c143304910f8efe464ce6d4145cdb9e7e28",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/es/blog/from-cookieless-to-verified-analytics.webp": {
+      "source": "public/og/es/blog/from-cookieless-to-verified-analytics.png",
+      "sourceHash": "138d0d720c729e28d50c27eda5894c143304910f8efe464ce6d4145cdb9e7e28",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/es/blog/ga4-alternatives-enterprise.avif": {
@@ -1881,6 +1901,16 @@
       "sourceHash": "6403a6b5d7be02d621d28085d807c0b0cffc15cd1f6452be8ce210328c80ca3a",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/glossary/mcp.avif": {
+      "source": "public/og/glossary/mcp.png",
+      "sourceHash": "7f2e239d94d41c5e7c2e4e31ef3668f7356e5163d0b32415ec321ea8dd053cb0",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/glossary/mcp.webp": {
+      "source": "public/og/glossary/mcp.png",
+      "sourceHash": "7f2e239d94d41c5e7c2e4e31ef3668f7356e5163d0b32415ec321ea8dd053cb0",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/glossary/multi-touch-attribution.avif": {
       "source": "public/og/glossary/multi-touch-attribution.png",
       "sourceHash": "31f3d70c61fa3bcaadbf8dd3da24898b4543ed2cb7a113f0b7af66fdc3fc7e18",
@@ -1939,6 +1969,16 @@
     "public/og/glossary/utm-parameters.webp": {
       "source": "public/og/glossary/utm-parameters.png",
       "sourceHash": "c7406e679125d3d9a7d981b544c11642c0c75d735011a5671e81aaa06b35f851",
+      "signature": "webp:{\"quality\":78}"
+    },
+    "public/og/glossary/verified-analytics.avif": {
+      "source": "public/og/glossary/verified-analytics.png",
+      "sourceHash": "efbf8ac12fa2584fb1db469120edef7567e5a3bb522b118c5bbcf22f6c906a94",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/glossary/verified-analytics.webp": {
+      "source": "public/og/glossary/verified-analytics.png",
+      "sourceHash": "efbf8ac12fa2584fb1db469120edef7567e5a3bb522b118c5bbcf22f6c906a94",
       "signature": "webp:{\"quality\":78}"
     },
     "public/og/growth-calculator.avif": {

@@ -159,7 +159,7 @@ export default function GdprAnalyticsSpainPage() {
             data, first-party context with no cross-site tracking,
             and EU residency. Sealmetrics is designed around these
             conditions — the same architectural pattern we assess
-            against the CNIL criteria in France. According to our self-assessment, Sealmetrics&apos; audience measurement meets the CNIL criteria and can be used without consent when correctly configured. Attribution features are assessed separately. Not a certification. In Germany the DSK does not
+            against the CNIL criteria in France. According to our self-assessment, Sealmetrics&apos; audience measurement meets the CNIL criteria and is designed to need no cookie banner when correctly configured; the exemption depends on the configuration and on each authority. Attribution features are assessed separately. Not a certification. In Germany the DSK does not
             extend the exemption to audience measurement.
           </>
         }

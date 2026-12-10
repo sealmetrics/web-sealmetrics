@@ -48,7 +48,7 @@ const faqs = [
   {
     question: "What does the AEPD say about analytics cookies?",
     answer:
-      "Spain's AEPD (cookie guidance, updated 2024) treats analytics cookies as requiring prior consent, with one practical exemption: tools performing anonymous, aggregate audience measurement — no cross-site data, no visitor identification — may operate without consent. Rejecting must be as easy as accepting, and cookie walls are not valid. The legal basis sits in Article 22.2 of the LSSI-CE, Spain's implementation of the ePrivacy Directive.",
+      "Spain's AEPD (cookie guidance, updated 2024) treats analytics cookies as requiring prior consent, with one practical exemption: aggregate audience measurement with no cross-site data and no visitor identification can fall under it. A tool built to need no cookie banner qualifies only if its configuration meets the conditions; the exemption depends on the configuration and on each authority. Rejecting must be as easy as accepting, and cookie walls are not valid. The legal basis sits in Article 22.2 of the LSSI-CE, Spain's implementation of the ePrivacy Directive.",
   },
   {
     question: "Is Google Analytics 4 legal in Spain?",
@@ -58,7 +58,7 @@ const faqs = [
   {
     question: "Which privacy-friendly analytics can a small business use?",
     answer:
-      "It depends on what the data decides. For a small site with no ad spend, a lightweight privacy-first tool (Plausible, Fathom, Umami — from around €9/month) is compliant and sufficient. Once you invest in campaigns and allocate budget on the data — typically from a few thousand euros a month in ads — revenue by channel and campaign matters more than traffic counts: that is where a cookieless platform with revenue attribution like Sealmetrics (from €599/month) fits.",
+      "It depends on what the data decides. For a small site with no ad spend, a lightweight privacy-first tool (Plausible, Fathom, Umami — from around €9/month) is usually enough. Once you invest in campaigns and allocate budget on the data — typically from a few thousand euros a month in ads — revenue by channel and campaign matters more than traffic counts: that is where a cookieless platform with revenue attribution like Sealmetrics (from €599/month) fits.",
   },
   {
     question: "Can I measure conversions and campaigns without cookies?",
@@ -138,7 +138,7 @@ export default function GdprAnalyticsSpainFaqPage() {
               The pattern behind the seven answers
             </h2>
             <p>
-              Every answer reduces to the same two-part test: does the tool store anything on the visitor&apos;s device, and does it process personal data? Fail either and you need a banner — with the data loss it brings: the visitors who reject it are never measured, and how many depends on sector, brand strength and traffic mix. Pass both, as anonymous aggregate measurement does under the AEPD guidance, and no banner is required for analytics. If you want to audit your current stack against every requirement — not just the Spanish ones — run through the <Link href="/reg-gap-analysis" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">regulatory gap analysis</Link>, and quantify what the banner is costing you with the <Link href="/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data-loss calculator</Link>.
+              Every answer reduces to the same two-part test: does the tool store anything on the visitor&apos;s device, and does it process personal data? Fail either and you need a banner — with the data loss it brings: the visitors who reject it are never measured, and how many depends on sector, brand strength and traffic mix. Pass both and the tool is built to need no cookie banner; the exemption depends on the configuration and on each authority. If you want to audit your current stack against every requirement — not just the Spanish ones — run through the <Link href="/reg-gap-analysis" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">regulatory gap analysis</Link>, and quantify what the banner is costing you with the <Link href="/data-loss-calculator" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">data-loss calculator</Link>.
             </p>
 
             <p className="text-[0.85rem] text-text-tertiary mt-10 italic">

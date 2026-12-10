@@ -175,7 +175,7 @@ export default function GdprAnalyticsFrancePage() {
             aggregate-only reporting. Sealmetrics is designed around
             these criteria — no persistent identifier is kept, no cookie is set,
             no IP is stored, no cross-site data path exists — and our
-            self-assessment against them is public. According to our self-assessment, Sealmetrics&apos; audience measurement meets the CNIL criteria and can be used without consent when correctly configured. Attribution features are assessed separately. Not a certification.
+            self-assessment against them is public. According to our self-assessment, Sealmetrics&apos; audience measurement meets the CNIL criteria and is designed to need no cookie banner when correctly configured; the exemption depends on the configuration and on each authority. Attribution features are assessed separately. Not a certification.
           </>
         }
         bullets={[

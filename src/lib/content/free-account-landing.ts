@@ -87,7 +87,7 @@ export interface FreeAccountCopy {
   onboarding: { tag: string; start: string; end: string; intro: string; optionalLabel: string; assistants: AssistantGuide[]; chatgptLive: AssistantGuide; verifyLabel: string; verify: string; verifyQuestion: string; copy: string; copied: string };
   letter: { tag: string; paragraphs: string[]; sign: string; role: string };
   faqTitle: string; faqs: { question: string; answer: string }[];
-  final: { tag: string; start: string; end: string; body: string; line: string; demo: string };
+  final: { tag: string; start: string; end: string; body: string; line: string; demo: string; register: string };
   footer: string; privacy: string; terms: string; company: string;
 }
 
@@ -146,7 +146,7 @@ const en: FreeAccountCopy = {
     items: [
       ["Revenue by channel, campaign and landing page", "The report that decides your media budget, calculated on the traffic that actually arrived."],
       ["The whole funnel, in aggregate counts", "Visit, product, cart, checkout, purchase: step counts by channel, so you see where each channel's buyers drop."],
-      ["Fresh data, Black Friday included", "Hits usually reach your reports in under two minutes, with no sampling, and each day is complete before 6 AM. You adjust during the campaign, not the week after."],
+      ["Fresh data, with no sampling", "Hits usually reach your reports in under two minutes, with no sampling. You adjust during the campaign, not the week after."],
     ],
     boundary: "Measurement is aggregate: no persistent visitor identifiers, no cross-device journeys, no multi-touch model. Last click on unsampled data, and a number you can reconcile against your orders.",
   },
@@ -159,7 +159,6 @@ const en: FreeAccountCopy = {
       "99.9% availability commitment with service credits",
       "Priority support during the campaign",
       "Hits in your reports usually within two minutes, no sampling",
-      "Day complete before 6 AM, every day of the campaign",
     ],
     priceLine: "Growth from €499/month · Scale from €899/month · billed annually · The first million events are on us with the Agentic account",
     cta: "See plans and sign", secondary: "Talk to us before signing",
@@ -282,7 +281,7 @@ const en: FreeAccountCopy = {
   final: {
     tag: "THE NEXT COMPARISON IS YOURS", start: "Measure in parallel.", end: "One number to reconcile.",
     body: "Incapto, Dreamplace and Palladium ran the test. Open the free account today and you will have the comparison before Black Friday, and the Enterprise SLA through Christmas if you sign.",
-    line: "Investing on the visitors who clicked Accept has a cost too.", demo: "Prefer to talk first? Book a demo",
+    line: "Investing on the visitors who clicked Accept has a cost too.", demo: "Prefer to talk first? Book a demo", register: "Or sign up directly on the web",
   },
   footer: "Cookieless analytics. Unsampled data. Decisions you can reconcile.", privacy: "Privacy", terms: "Terms", company: "Sealmetrics · Esfera Marketing SL · Barcelona",
 };
@@ -342,7 +341,7 @@ const es: FreeAccountCopy = {
     items: [
       ["Ingresos por canal, campaña y landing", "El informe que decide tu presupuesto de medios, calculado sobre el tráfico que de verdad llegó."],
       ["Todo el embudo, en recuentos agregados", "Visita, producto, carrito, checkout, compra: recuentos por paso y por canal, para ver dónde se caen los compradores de cada canal."],
-      ["Dato fresco, Black Friday incluido", "Los hits suelen llegar a tus informes en menos de dos minutos, sin muestreo, y cada día está completo antes de las 6 de la mañana. Ajustas durante la campaña, no a la semana siguiente."],
+      ["Dato fresco, sin muestreo", "Los hits suelen llegar a tus informes en menos de dos minutos, sin muestreo. Ajustas durante la campaña, no a la semana siguiente."],
     ],
     boundary: "La medición es agregada: sin identificadores persistentes de visitante, sin recorridos entre dispositivos, sin modelo multi-touch. Último clic sobre datos sin muestreo, y un número que puedes conciliar contra tus pedidos.",
   },
@@ -355,7 +354,6 @@ const es: FreeAccountCopy = {
       "Compromiso de disponibilidad del 99,9% con créditos de servicio",
       "Soporte prioritario durante la campaña",
       "Hits en tus informes normalmente en menos de dos minutos, sin muestreo",
-      "Día completo antes de las 6 de la mañana, cada día de campaña",
     ],
     priceLine: "Growth desde 499 €/mes · Scale desde 899 €/mes · facturación anual · El primer millón de eventos, regalado con la cuenta Agentic",
     cta: "Ver planes y contratar", secondary: "Hablarlo antes de firmar",
@@ -478,7 +476,7 @@ const es: FreeAccountCopy = {
   final: {
     tag: "LA SIGUIENTE COMPARACIÓN ES LA TUYA", start: "Mide en paralelo.", end: "Un número que conciliar.",
     body: "Incapto, Dreamplace y Palladium ya hicieron la prueba. Abre la cuenta gratis hoy y tendrás la comparación antes del Black Friday, y el SLA de Enterprise durante la Navidad si contratas.",
-    line: "Invertir sobre los visitantes que pulsaron Aceptar también tiene un coste.", demo: "¿Prefieres hablarlo antes? Reserva una demo",
+    line: "Invertir sobre los visitantes que pulsaron Aceptar también tiene un coste.", demo: "¿Prefieres hablarlo antes? Reserva una demo", register: "O regístrate directamente en la web",
   },
   footer: "Analítica sin cookies. Datos sin muestreo. Decisiones que puedes conciliar.", privacy: "Privacidad", terms: "Términos", company: "Sealmetrics · Esfera Marketing SL · Barcelona",
 };

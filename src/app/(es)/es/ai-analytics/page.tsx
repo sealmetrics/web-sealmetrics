@@ -349,7 +349,7 @@ export default function AiAnalyticsEsPage() {
                 "40+ herramientas de solo lectura: overview, canales, conversiones, funnels, landing pages, propiedades",
                 "IA privada sobre gpt-oss-120b / Scaleway (París) o trae tu propia clave de modelo — eliges el algoritmo",
                 "Enterprise puede tener una instancia de IA privada dedicada y no compartida (por comercial)",
-                "Los hits llegan al informe normalmente en menos de 2 minutos, y el SLA garantiza el día completo antes de las 6 AM",
+                "Sealmetrics da datos en tiempo real: los hits llegan al informe normalmente en menos de 2 minutos",
               ].map((line) => (
                 <li key={line} className="flex gap-3 text-[15px] leading-[1.55] text-ink-soft">
                   <span className="text-brand font-bold mt-0.5" aria-hidden>

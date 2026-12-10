@@ -120,8 +120,8 @@ const MEASURE_ROWS: [string, string, string][] = [
   ],
   [
     "Frescura",
-    "El día anterior está completo antes de las 6:00; el indicador «Last hit» se actualiza cada minuto",
-    "Informes en tiempo real o recuento de visitantes activos",
+    "Los datos son en tiempo real, en minutos desde el hit. La marca Last hit del Overview muestra la hora del último hit recibido y se actualiza en torno a un minuto después de una visita registrada",
+    "Recuento de visitantes activos",
   ],
   [
     "Inversión publicitaria",
@@ -229,8 +229,7 @@ export default function CookielessAnalyticsCategoryEs() {
               </>,
               <>
                 <strong>No sirve para</strong> visitantes recurrentes,
-                atribución multitoque, recorridos entre dispositivos ni paneles
-                en tiempo real.
+                atribución multitoque ni recorridos entre dispositivos.
               </>,
             ]}
           />
@@ -536,6 +535,9 @@ export default function CookielessAnalyticsCategoryEs() {
             <Button href="/es/demo" variant="ghost-light">
               Reserva una demo
             </Button>
+            <Button href="https://my.sealmetrics.com/register" variant="ghost-light">
+              O regístrate directamente en la web
+            </Button>
           </Actions>
         </Container>
       </Section>
@@ -630,7 +632,7 @@ export default function CookielessAnalyticsCategoryEs() {
                 >
                   criterios de la CNIL
                 </a>{" "}
-                y puede usarse sin consentimiento si está bien configurada. Las
+                y está pensada para no necesitar banner de cookies si está bien configurada; la exención depende de la configuración y de cada autoridad. Las
                 funciones de atribución se evalúan aparte. No es una
                 certificación.
                 En el resto de países, si hace falta consentimiento depende de tu

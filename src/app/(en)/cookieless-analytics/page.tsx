@@ -121,8 +121,8 @@ const MEASURE_ROWS: [string, string, string][] = [
   ],
   [
     "Freshness",
-    "The previous day is complete before 06:00; a “Last hit” indicator refreshes every minute",
-    "Real-time reports or counts of active visitors",
+    "Data is real-time, within minutes of the hit. The Overview's Last hit stamp shows the time of the last hit received and updates around one minute after a visit is recorded",
+    "Counts of active visitors",
   ],
   [
     "Ad spend",
@@ -230,7 +230,7 @@ export default function CookielessAnalyticsCategory() {
               </>,
               <>
                 <strong>Not built for</strong> returning visitors, multi-touch,
-                cross-device journeys or real-time dashboards.
+                cross-device journeys.
               </>,
             ]}
           />
@@ -541,6 +541,9 @@ export default function CookielessAnalyticsCategory() {
             <Button href="/demo" variant="ghost-light">
               Book a demo
             </Button>
+            <Button href="https://my.sealmetrics.com/register" variant="ghost-light">
+              Or sign up directly on the web
+            </Button>
           </Actions>
         </Container>
       </Section>
@@ -635,7 +638,7 @@ export default function CookielessAnalyticsCategory() {
                 >
                   CNIL criteria
                 </a>{" "}
-                and can be used without consent when correctly configured.
+                and is designed to need no cookie banner when correctly configured; the exemption depends on the configuration and on each authority.
                 Attribution features are assessed separately. Not a
                 certification.
                 Elsewhere, whether consent is required depends on your authority

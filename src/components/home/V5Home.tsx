@@ -75,6 +75,8 @@ export function V5Home({ locale }: { locale: Locale }) {
               {c.hero.h1}
               <span className="glow">{c.hero.h1Glow}</span>
             </H1>
+            <p className="sub10">{c.hero.sub}</p>
+            <p className="proof10">{c.hero.proof}</p>
             <p className="use10">
               <span className="ics" aria-hidden="true">
                 <img src="/logos/tools/claude.svg" alt="" className="inv" width={20} height={20} />

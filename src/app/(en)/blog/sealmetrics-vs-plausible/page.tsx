@@ -255,7 +255,7 @@ export default function SealmetricsVsPlausiblePage() {
                   <tr><th className={th}>Metric</th><th className={th}>Plausible</th><th className={th}>Sealmetrics</th></tr>
                 </thead>
                 <tbody>
-                    <tr><td className={td}><strong>Real-time data</strong></td><td className={td}>Yes (<a href="https://plausible.io/docs/realtime-dashboard" className={link} target="_blank" rel="noopener noreferrer">realtime dashboard</a>)</td><td className={td}>Yes (typically under 2 minutes)</td></tr>
+                    <tr><td className={td}><strong>Data freshness</strong></td><td className={td}>Available (<a href="https://plausible.io/docs/realtime-dashboard" className={link} target="_blank" rel="noopener noreferrer">realtime dashboard</a>)</td><td className={td}>Real-time data, aggregated; no live view of active visitors</td></tr>
                     <tr><td className={td}><strong>Pageviews</strong></td><td className={td}>Yes</td><td className={td}>Yes</td></tr>
                     <tr><td className={td}><strong>Unique visitors</strong></td><td className={td}>Yes (daily identifier)</td><td className={td}>Not tracked, by design</td></tr>
                     <tr><td className={td}><strong>Visit duration</strong></td><td className={td}>Yes</td><td className={td}>No</td></tr>

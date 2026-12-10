@@ -25,8 +25,8 @@ const faqs = [
     answer: "Sealmetrics ships a native Model Context Protocol server. AI agents (Claude, ChatGPT, custom LLMs) can query your analytics data in natural language, enabling AI-native reporting and forecasting workflows.",
   },
   {
-    question: "Are there webhooks for real-time events?",
-    answer: "Yes, from the Scale plan up. Webhooks fire on conversions, micro-conversions and LENS alerts so you can pipe signals into ops tools, Slack or your own automations.",
+    question: "Are there webhooks for conversion events?",
+    answer: "Yes, from the Scale plan up. Webhooks fire on conversions and micro-conversions so you can pipe signals into ops tools, Slack or your own automations.",
   },
 ];
 import { getAlternates } from "@/lib/i18n/navigation";

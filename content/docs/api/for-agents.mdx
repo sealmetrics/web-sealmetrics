@@ -182,7 +182,7 @@ These live at the host root, not under `/api/v1` — for example `https://my.sea
 
 Stated plainly so you do not build around something that does not exist:
 
-- **No SSE or WebSocket streaming.** There is no real-time feed; [webhooks](/docs/api/webhooks/) notify you when an export completes. Export downloads are chunked HTTP, which is not the same thing.
+- **No SSE or WebSocket streaming.** There is no push or streaming feed; the data itself is real-time, available through the API within minutes of the hit, and [webhooks](/docs/api/webhooks/) notify you when an export completes. Export downloads are chunked HTTP, which is not the same thing.
 - **No idempotency keys** on writes (see the caution above).
 - **No cursor pagination** — offset only.
 - **No sandbox or demo dataset.** The closest thing is [`POST /provision`](/docs/api/provision/), which creates a real free-tier account headlessly.
