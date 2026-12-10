@@ -574,7 +574,7 @@ const SPECS = [
     items: [
       { v: "API robusta", l: "Todo lo que ves en la interfaz está disponible por API. Sin excepciones." },
       { v: "BigQuery · Data Studio", l: "Conector nativo. Seleccionas la cuenta y sincroniza." },
-      { v: "MCP + LENS", l: "Conecta tus datos a Claude, ChatGPT o Cursor. O usa LENS, nuestra IA privada, y que el dato no salga de aquí." },
+      { v: "MCP", l: "Conecta tus datos a Claude, ChatGPT o Cursor. El proveedor del asistente trata los resultados bajo sus propias condiciones." },
     ],
   },
 ];
@@ -820,7 +820,7 @@ const USES = [
     d: "Productos que se ven mucho, se añaden al carrito y no se compran: eso es un problema de precio o de ficha. Solo aflora cuando mides cada paso del embudo.",
   },
   {
-    t: "Se lo preguntas a LENS",
+    t: "Se lo preguntas a tu asistente",
     d: "«¿Dónde estoy quemando presupuesto?» — «DemandGen: 9.230 clics, 2 ventas. Pausarla y mover el gasto a PMax_Catalog lo recupera.» Respuesta, no el informe donde buscarla.",
   },
 ];

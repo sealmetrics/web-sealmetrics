@@ -1,9 +1,9 @@
 ---
 title: Legal & Compliance
-description: "Nothing stored on the device, no data that identifies anyone, a daily-rotating session ID. Self-assessments for CNIL, UK PECR, TDDDG, Garante, FADP; the DPA."
+description: "Nothing stored on the device, no data that identifies anyone, a session ID re-keyed daily. Self-assessments for CNIL, UK PECR, TDDDG, Garante, FADP; the DPA."
 ---
 
-We store nothing on the device and no data that identifies anyone. The session identifier is ephemeral: it rotates daily and, once rotated, not even we can reconstruct it. Reports are always aggregated. On that basis Sealmetrics self-assesses against the ePrivacy audience-measurement exemption, and processes the pseudonymised session data under legitimate interest (GDPR Art. 6(1)(f)). This section collects the self-assessments against CNIL, UK PECR, German TDDDG, Italian Garante and Swiss FADP criteria, plus the DPA, subprocessor and data subject rights documentation used in vendor reviews.
+We store nothing on the device and no data that identifies anyone. The session identifier is ephemeral: it is re-keyed daily and the daily key is destroyed, so after that day the stored data cannot normally be matched to a person (in Shopify stores the session value is also attached to the cart to attribute the order). Reports are always aggregated. On that basis Sealmetrics self-assesses against the ePrivacy audience-measurement exemption, and processes the pseudonymised session data under legitimate interest (GDPR Art. 6(1)(f)). This section collects the self-assessments against CNIL, UK PECR, German TDDDG, Italian Garante and Swiss FADP criteria, plus the DPA, subprocessor and data subject rights documentation used in vendor reviews.
 
 Understanding the legal framework behind analytics designed to need no cookie banner is essential for making informed decisions about your analytics stack. We explain the regulatory foundations, why a pseudonymous identifier that becomes unrecoverable every day keeps the GDPR footprint minimal ([Recital 26](https://eur-lex.europa.eu/eli/reg/2016/679/oj)), and how the architecture maps onto the audience-measurement criteria published by authorities such as the [CNIL](https://www.cnil.fr/en/sheet-ndeg16-use-analytics-your-websites-and-applications) — so you can assess whether your own analytics can run without a cookie banner or a consent management platform (our self-assessment says yes for Sealmetrics; in Germany it is an open question).
 
@@ -36,7 +36,7 @@ Understanding the legal framework behind analytics designed to need no cookie ba
 
 :::note[In short]
 
-- Nothing is stored on the device and no data that identifies anyone; the session identifier rotates daily and, once rotated, not even Sealmetrics can reconstruct it. Reports are always aggregated, and measurement runs without a cookie banner on Sealmetrics' self-assessment (in Germany, an open question).
+- Nothing is stored on the device and no data that identifies anyone; the session identifier is re-keyed daily and, once the daily key is destroyed, the stored data cannot normally be matched to a person (in Shopify stores the session value is also attached to the cart to attribute the order). Reports are always aggregated, and measurement runs without a cookie banner on Sealmetrics' self-assessment (in Germany, an open question).
 - Five self-assessments are published: CNIL (14 criteria), UK PECR under DUAA 2025, Germany §25 TDDDG, Italy Garante, and Switzerland nFADP — none is a supervisory-authority certification.
 - Vendor-review material includes the subprocessor list, data subject rights (DSAR) handling and the EU Digital Omnibus (COM(2025) 837) analysis.
 

@@ -127,7 +127,7 @@ const faqs = [
   {
     question: "Which model or vendor processes my data?",
     answer:
-      "Whichever assistant you connect. The server answers the tools that assistant calls; it does not choose or host a model. If the model itself must run in the EU, use LENS with Private AI, Sealmetrics' managed model served in Paris, France, with no prompt retention.",
+      "Whichever assistant you connect. The server answers the tools that assistant calls; it does not choose or host a model. Review your assistant provider’s processing location and data-use terms before connecting it.",
   },
 ];
 

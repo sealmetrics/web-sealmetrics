@@ -1,13 +1,13 @@
 ---
 title: Billing API
-description: Manage plans, subscriptions, invoices, usage, coupons, and the Seal AI Private add-on through the cookie-authenticated billing proxy
+description: Manage plans, subscriptions, invoices, usage, coupons through the cookie-authenticated billing proxy
 ---
 
-Billing operations — plans, checkout, subscription lifecycle, invoices, usage, and the Seal AI Private add-on — exposed through the main API as a **proxy** to the internal billing service. The dashboard (and any cookie-authenticated client) calls these endpoints; the API validates the session and forwards the request to the billing service with internal trust headers.
+Billing operations — plans, checkout, subscription lifecycle, invoices, usage — exposed through the main API as a **proxy** to the internal billing service. The dashboard (and any cookie-authenticated client) calls these endpoints; the API validates the session and forwards the request to the billing service with internal trust headers.
 
 <QuickAnswer>
 
-The `/billing` endpoints proxy the internal billing service for plans, checkout, subscriptions, invoices, usage, coupons and the Seal AI Private add-on. `GET /billing/plans` is public; most other calls need the `billing:manage` scope, which organization owners get automatically.
+The `/billing` endpoints proxy the internal billing service for plans, checkout, subscriptions, invoices, usage, and coupons. `GET /billing/plans` is public; most other calls need the `billing:manage` scope, which organization owners get automatically.
 
 </QuickAnswer>
 
@@ -460,72 +460,6 @@ Returns `409` if the org is billed through Shopify (`shopify_subscription_active
 
 ---
 
-## Seal AI Private Add-on
-
-Billing actions for the [Seal AI Private](/docs/billing/seal-ai-private/) add-on — the platform-hosted, EU-private LLM for chat and LENS. All three require `billing:manage` (org owner or superadmin); the billing service re-validates org membership and plan eligibility.
-
-### POST /billing/seal-ai/subscribe
-
-Activate the add-on on the org's existing Stripe subscription (billing starts on the next invoice, no proration).
-
-**Body:**
-
-| Field | Type | Required | Description |
-|-------|------|----------|-------------|
-| `org_id` | string | Yes | Organization ID |
-
-**Response:**
-
-```json
-{
-  "status": "active",
-  "billing_interval": "yearly",
-  "ends_at": null
-}
-```
-
-Errors: `403` for Free/no-subscription orgs (`seal_ai_not_available_free`), `409` if the plan already includes it (`seal_ai_included_in_plan`, Scale/Enterprise), if it is already active, or if the org is Shopify-billed.
-
-### POST /billing/seal-ai/unsubscribe
-
-Remove the add-on. No refund — access continues until the already-paid period ends.
-
-**Body:** same as subscribe (`org_id`).
-
-**Response:**
-
-```json
-{
-  "status": "cancelled",
-  "billing_interval": "yearly",
-  "ends_at": "2026-01-08"
-}
-```
-
-### POST /billing/seal-ai/token-pack/checkout
-
-One-time Stripe Checkout for extra 5M-token packs (non-expiring). Only orgs entitled to Seal AI Private can buy packs.
-
-**Body:**
-
-| Field | Type | Required | Description |
-|-------|------|----------|-------------|
-| `org_id` | string | Yes | Organization ID to credit the tokens to |
-| `quantity` | int | No | Number of 5M packs, 1-10 (default 1) |
-
-**Response:**
-
-```json
-{
-  "checkout_url": "https://checkout.stripe.com/c/pay/cs_live_...",
-  "session_id": "cs_live_x9Y8z7..."
-}
-```
-
-See [Seal AI Private](/docs/billing/seal-ai-private/) for pricing, quotas, and how token packs interact with the monthly 5M allowance.
-
----
-
 ## Errors
 
 | HTTP Code | Cause |
@@ -538,4 +472,3 @@ See [Seal AI Private](/docs/billing/seal-ai-private/) for pricing, quotas, and h
 ## See Also
 
 - [Subscription Status](/docs/api/subscription/) — lightweight read-only subscription state for paywall checks
-- [Seal AI Private](/docs/billing/seal-ai-private/) — product context for the add-on

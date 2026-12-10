@@ -38,7 +38,7 @@ Output format: a markdown table sorted by lost entrances desc, followed by the t
 Using Sealmetrics MCP for site {site_id}, find every page that received more than 200 visits in the last 14 days and has zero conversions AND zero micro-conversions.
 
 For each page return:
-- URL, page type (landing or internal), entrances, pageviews, bounce rate, average time on page, top 3 traffic sources.
+- URL, page type (landing or internal), entrances, pageviews, bounce rate, top 3 traffic sources.
 
 After the table, propose 2 optimization hypotheses per page (CTA clarity, content depth, intent mismatch, technical issue).
 
@@ -70,7 +70,7 @@ For site {site_id}, query Sealmetrics MCP for the last 30 days and return every 
 - Bounce rate above 85%
 - Zero micro-conversions
 
-Columns: URL, entrances, bounce rate, average time on page, top traffic source, content group (if available).
+Columns: URL, entrances, bounce rate, top traffic source, content group (if available).
 
 Sort by entrances desc. Mark with "KILL" any page with zero conversions across the last 90 days, "FIX" the rest.
 

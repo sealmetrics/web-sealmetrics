@@ -3,9 +3,7 @@
     "account",
     "tracking",
     "integrations",
-    "advanced",
-    "llm",
-    "seal-ai-usage"
+    "advanced"
   ],
   "title": "Settings"
 }

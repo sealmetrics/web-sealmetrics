@@ -117,7 +117,7 @@ export default function Page() {
               What is the FTC's latest stance on personalized pricing enforcement?
             </h2>
             <p>
-              The proposal and the docket are published by the Commission: <a href="https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-seeks-comment-enforcement-policy-statement-regarding-personalized-pricing" target="_blank" rel="noopener noreferrer" className="text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors">FTC Seeks Comment on Enforcement Policy Statement Regarding Personalized Pricing</a>. If personalized pricing is part of how you operate, the comment window is the cheapest moment to influence the final text.
+              The proposal and the docket are published by the Commission: FTC Seeks Comment on Enforcement Policy Statement Regarding Personalized Pricing. If personalized pricing is part of how you operate, the comment window is the cheapest moment to influence the final text.
             </p>
             <p>
               The FTC is signaling a crackdown on algorithmic discrimination. Through its latest request for comment, the Commission is exploring how to enforce policies against personalized pricing models that exploit consumer profiling. This isn't about standard dynamic pricing driven by supply and demand; it is about the use of granular, often sensitive, data to manipulate prices at the individual level.
@@ -296,11 +296,10 @@ export default function Page() {
                   href="/pricing"
                   className="text-[0.95rem] text-text-primary no-underline border-b border-warm-200 pb-0.5 hover:border-text-primary transition-colors"
                 >
-                  Plans and Private AI tiers
+                  Plans and assistant connections
                 </Link>
                 <p className="text-[0.8rem] text-text-tertiary mt-1">
-                  Free Agentic Package, BYOK from Growth, managed Private AI on Scale, exclusive on
-                  Enterprise.
+                  First million human events free, followed by paid plans with API, BigQuery and read-only MCP.
                 </p>
               </li>
               <li>

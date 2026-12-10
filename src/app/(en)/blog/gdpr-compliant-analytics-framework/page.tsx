@@ -228,7 +228,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
               <li>What is retained is aggregate data containing no personal identifiers</li>
             </ul>
             <h3 className={h3}>EU Infrastructure</h3>
-            <p>Analytics data is hosted and processed only in the EU. The sub-processor list is short — infrastructure and database hosting in the EU (Noraina Limited), managed LLM inference in Paris for the optional Seal AI Private add-on, and a transactional email provider (Resend, US, under SCCs). The authoritative, always-current list is Annex 3 of the <Link href="/dpa" className={link}>DPA</Link>, which also sets out the notification procedure if sub-processors change. If you use LENS with your own LLM key instead, that provider is your contract, not our sub-processor.</p>
+            <p>Connect your own assistant to the read-only MCP server to query traffic, campaigns, conversions and revenue. Results are processed under the assistant provider’s terms.</p>
             <h2 className={h2}>Country-Specific Considerations</h2>
             <h3 className={h3}>Germany (TDDDG)</h3>
             <p>Germany&apos;s TDDDG (renamed from TTDSG in May 2024) regulates storing and reading information on devices in §25, with exemptions in §25(2).</p>

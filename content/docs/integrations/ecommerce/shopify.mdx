@@ -82,6 +82,12 @@ Sealmetrics tracks the following events automatically once the app is installed.
 | `initiate_checkout` | Microconversion | Shopify `checkout_started` | Loader, checkout submit/click and `/checkout` requests | cart_url (legacy loader only) |
 | `purchase` | Conversion | Shopify `orders/create` webhook (server-side) | Same | revenue, currency, items array |
 
+:::caution[Checkout in the fixed Funnel chart]
+
+`initiate_checkout` is recorded, but the fixed dashboard Funnel chart only recognises `begin_checkout` and `start_checkout` as its Begin Checkout step. The Shopify checkout event therefore appears in the Funnel by UTM table and the [Conversions report](/docs/reports/conversions/), but may not appear as that chart step. See the [Funnel limitations](/docs/reports/funnel/) for how to compare its aggregate count with purchases. Do not add a duplicate checkout event to work around the chart.
+
+:::
+
 ### `view_product`
 
 - **Legacy loader:** fired on product pages (`/products/{handle}`). The loader reads product data from JSON-LD (`@type: "Product"`) and falls back to `ShopifyAnalytics.meta` for the product ID. It also re-fires on SPA navigation between products.

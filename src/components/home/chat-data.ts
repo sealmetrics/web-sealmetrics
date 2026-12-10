@@ -83,7 +83,7 @@ export const CHAT: Record<Locale, ChatText> = {
       funnel: {
         side: "Purchase funnel",
         prompt: "Find my leaks in the purchase funnel.",
-        lead: "This is your funnel by source across the whole catalogue. You can filter it by category.",
+        lead: "These are independent event totals by source across the catalogue, not the paths of individual shoppers. Compare the ratios between event volumes.",
         title: "Purchase funnel by source",
       },
       products: {
@@ -147,7 +147,7 @@ export const CHAT: Record<Locale, ChatText> = {
       funnel: {
         side: "Embudo de compra",
         prompt: "Detecta mis puntos de fuga en el proceso de compra.",
-        lead: "Este es tu embudo por fuente en todo el catálogo. Puedes filtrarlo por categoría.",
+        lead: "Son totales independientes de eventos por fuente en el catálogo, no recorridos de compradores individuales. Compara los ratios entre volúmenes de eventos.",
         title: "Embudo de compra por fuente",
       },
       products: {

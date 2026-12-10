@@ -17,7 +17,7 @@ Fathom facts checked 2026-12-08 on usefathom.com; each row links to the page it 
 | Licence | Proprietary | Proprietary hosted product ([source](https://usefathom.com/about)) |
 | Identifier between pageviews | Hash of standard device characteristics computed in the browser, not derived from IP, never written to the device; re-keyed server-side with a daily salt destroyed on rotation; live session ~2 h ([details](/docs/security-privacy/what-we-track/)) | User signature hash of a per-site daily salt, IP address, user agent and hostname, deleted at midnight ([source](https://usefathom.com/data)) |
 | Visitor IP address | Never stored; country from browser timezone ([details](/docs/security-privacy/country-detection/)) | Input to the hash; raw IPs kept only for security, up to 24 h ([source](https://usefathom.com/data)) |
-| Data residency | EU only ([details](/docs/security-privacy/data-location/)) | EU visitors' IPs stripped on EU infrastructure; anonymised data "stored on our main US servers" ([source](https://usefathom.com/features/eu-isolation)) |
+| Data residency | EU ([details](/docs/security-privacy/data-location/)) | EU visitors' IPs stripped on EU infrastructure; anonymised data "stored on our main US servers" ([source](https://usefathom.com/features/eu-isolation)) |
 | Vendor's position on consent | No blanket claim; see the FAQ below | "You don't need to clutter your site with a cookie banner for analytics" ([source](https://usefathom.com/features)) |
 | Cookies | None | "We don't use cookies or similar technology" ([source](https://usefathom.com/privacy)) |
 | Script size (uncompressed) | 2.2 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)) | 6.8 KB ([measured 3 Dec 2026](/docs/guides/tracker-performance-report/)); the vendor cites typical load times of about 30 ms ([source](https://usefathom.com/data)) |
@@ -40,7 +40,7 @@ Sealmetrics never builds a hash from the IP. The tracker sends URL, referrer, ti
 
 ## When Sealmetrics is the better choice
 
-- Your data residency requirement is "EU only, one region", not "EU-processed then stored elsewhere".
+- Your data residency requirement is "EU, one region", not "EU-processed then stored elsewhere".
 - You do not want any visitor hash derived from the IP, even one that expires at midnight.
 - You need conversion and revenue attribution with item-level properties, an API on every plan, and a read-only [MCP server](/docs/integrations/mcp-server/) for AI assistants, with BigQuery export included on every plan. Fathom's assistant, Luna, answers questions from inside its dashboard ([source](https://usefathom.com/features)); we found no MCP server on its pages as of 2026-12-08.
 

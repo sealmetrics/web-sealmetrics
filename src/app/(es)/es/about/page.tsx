@@ -11,10 +11,10 @@ import { V5Page } from "@/components/v5";
 
 export const metadata: Metadata = {
   title: "Sobre Sealmetrics — Analítica founder-led para Europa",
-  description: "Fundada tras 20+ años viendo a equipos eCommerce europeos decidir con datos que no se creían. UE-founded, UE-hosted, founder-led.",
+  description: "Fundada tras 20+ años viendo a equipos eCommerce europeos decidir con datos que no se creían. Fundada y alojada en la UE, dirigida por su fundador.",
   openGraph: {
     title: "Sobre Sealmetrics — Analítica founder-led para Europa",
-    description: "Fundada tras 20+ años viendo a equipos eCommerce europeos decidir con datos que no se creían. UE-founded, UE-hosted, founder-led.",
+    description: "Fundada tras 20+ años viendo a equipos eCommerce europeos decidir con datos que no se creían. Fundada y alojada en la UE, dirigida por su fundador.",
     type: "website",
     images: [ogImage("/es/about/")],
     url: "https://sealmetrics.com/es/about/",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@sealmetrics",
     title: "Sobre Sealmetrics — Analítica founder-led para Europa",
-    description: "Fundada tras 20+ años viendo a equipos eCommerce europeos decidir con datos que no se creían. UE-founded, UE-hosted, founder-led.",
+    description: "Fundada tras 20+ años viendo a equipos eCommerce europeos decidir con datos que no se creían. Fundada y alojada en la UE, dirigida por su fundador.",
     images: [ogImage("/es/about/")],
   },
   alternates: { canonical: "https://sealmetrics.com/es/about/", languages: getAlternatesEs("/about") },
@@ -44,7 +44,7 @@ export default function Page() {
             Construido para que equipos europeos <em>volvieran a fiarse de sus datos.</em>
           </h1>
           <p className="text-muted-light mt-8 mx-auto max-w-[62ch] leading-[1.55]" style={{ fontSize: "clamp(17px, 1.4vw, 20px)" }}>
-            Sealmetrics es una plataforma de analítica UE-founded y UE-hosted que sirve a 2.000+ clientes entre hoteles, eCommerce DTC, medios e instituciones públicas.
+            Sealmetrics es una plataforma de analítica fundada y alojada en la UE, para equipos de eCommerce y hoteles.
           </p>
         </div>
       </section>
@@ -66,7 +66,7 @@ export default function Page() {
               El problema nunca fueron los analistas. Era la arquitectura. Cada herramienta optimizando para su propio reporte. El rechazo de consentimiento dejaba invisible una parte grande del tráfico: en nuestra experiencia con clientes, entre el 40% y el 60% no acepta cookies. Las cadenas de sub-procesadores se extendían por tres continentes. Los equipos pasaban más tiempo cuadrando números que actuando sobre ellos.
             </p>
             <p>
-              Sealmetrics se construyó para el comité. Una capa neutral que marca, finanzas y agencias firman. Alojada en la UE. Cero cookies. Nada que identifique directamente a una persona. Resolución completa. Construida por un equipo que vivió el problema durante dos décadas — y decidió dejar de parchearlo.
+              Sealmetrics se construyó para el comité. Una capa neutral que marca, finanzas y agencias firman. Alojada en la UE. Cero cookies. Nada que identifique directamente a una persona. Medido, no modelado. Construida por un equipo que vivió el problema durante dos décadas — y decidió dejar de parchearlo.
             </p>
           </div>
 
@@ -93,15 +93,14 @@ export default function Page() {
               <h2 className="h-section mt-5">Lo que <em>hemos probado hasta ahora.</em></h2>
             </div>
             <p className="text-[18px] leading-[1.55] text-muted-light max-w-[54ch]">
-              No proyecciones, no aspiraciones. Lo que 2.000+ equipos europeos usan con Sealmetrics hoy.
+              No proyecciones, no aspiraciones.
             </p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
             {[
-              { n: "2.000+", l: "Cuentas activas" },
-              { n: "+5 años", l: "En producción" },
+              { n: "2024", l: "Fundada" },
               { n: "UE", l: "Analítica alojada solo en la UE" },
-              { n: "99,99%", l: "SLA de uptime" },
+              { n: "99,9 %", l: "SLA de uptime en planes de pago" },
             ].map((s) => (
               <div key={s.l} className="bg-paper-white border border-line-light rounded-card p-6">
                 <div className="font-semibold text-ink tracking-[-0.025em] leading-none tabular-nums" style={{ fontSize: "clamp(36px, 4vw, 52px)" }}>
@@ -118,8 +117,8 @@ export default function Page() {
         locale="es"
         titleEn={<>Talk to the founder.</>}
         titleEs={<>Habla directamente con <em className="italic-accent">el founder.</em></>}
-        ledeEn="Book 30 minutes."
-        ledeEs="30 min de walkthrough. Rafa lleva personalmente cada llamada. Cuando algo falle, le escribes directamente — no a un ticket."
+        ledeEn="30-minute walkthrough. Rafa personally runs every sales call."
+        ledeEs="30 min de walkthrough. Rafa lleva personalmente cada llamada de ventas."
       />
     </V5Page>
   );

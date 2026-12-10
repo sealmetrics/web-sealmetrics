@@ -86,6 +86,27 @@ function patternResult(p) {
   return new URL(fillDestination(hit.destination, hit.keys, hit.re.exec(p)), "https://sealmetrics.com").pathname;
 }
 
+const RETIRED_DOCS = [
+  "/docs/api/llm-settings/",
+  "/docs/billing/seal-ai-private/",
+  "/docs/lens/",
+  "/docs/lens/ai-assistant/",
+  "/docs/lens/ai-assistant/best-practices/",
+  "/docs/lens/anomaly-detection/",
+  "/docs/lens/anomaly-detection/rule-types/",
+  "/docs/lens/anomaly-detection/thresholds/",
+  "/docs/lens/api/lens-endpoints/",
+  "/docs/lens/getting-started/",
+  "/docs/lens/reports/",
+  "/docs/lens/reports/email-alerts/",
+  "/docs/lens/reports/executive-summary/",
+  "/docs/lens/seal-ai/internal-benchmark/",
+  "/docs/lens/seal-ai/model-selection/",
+  "/docs/lens/seal-ai/private-ai-architecture/",
+  "/docs/platform/settings/llm/",
+  "/docs/platform/settings/seal-ai-usage/"
+];
+
 export function buildWebDocsRules(rows = readMap()) {
   const exists = existingPaths();
   const exact = new Map();
@@ -98,6 +119,13 @@ export function buildWebDocsRules(rows = readMap()) {
     if (exact.has(from) && exact.get(from) !== to) throw new Error(`conflict: ${from} → ${exact.get(from)} / ${to}`);
     exact.set(from, to);
   };
+  for (const route of RETIRED_DOCS) {
+    const stem = route.replace(/\/$/, "");
+    add(route, "/docs/integrations/mcp-server/");
+    add(`${stem}.md`, "/docs/integrations/mcp-server.md");
+    add(`/docs-raw/${stem.slice(6)}.txt`, "/docs-raw/integrations/mcp-server.txt");
+    add(`/docs-raw/${stem.slice(6)}/index.txt`, "/docs-raw/integrations/mcp-server.txt");
+  }
   for (const { oldUrl, newUrl } of rows) {
     const to = new URL(newUrl).pathname;
     if (!owned(to)) continue;

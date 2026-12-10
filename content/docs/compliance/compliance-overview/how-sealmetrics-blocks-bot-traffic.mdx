@@ -18,7 +18,7 @@ Yes — transiently, and never stored in the analytics database. Here is the com
 
 - **No analytics metric is ever calculated from an IP.** Visitor country comes from the [browser timezone](/docs/security-privacy/country-detection/), not from IP lookup.
 - **The visitor's IP is never written to the analytics database.** Our event storage has no IP column at all — storing one is architecturally impossible, not just policy.
-- During request handling, the IP is used **transiently on the server** for security purposes: checking the request against curated blocklists of known bots and datacenters. If it matches, the request is dropped. Either way, the IP is not carried forward into analytics processing. (As with any web service, IPs may appear transiently in operational logs with limited retention, separate from analytics data.)
+- During request handling, the IP is used **transiently on the server** for security purposes: checking the request against curated blocklists of known bots and datacenters. If it matches, the request is dropped. Either way, the IP is not carried forward into analytics processing. Visitor IPs are not included in the published processing event; the production proxy configuration also excludes its client-address fields.
 - **The IP is never linked to any hit, session, or metric**, and never used to identify, profile, or track anyone.
 
 Transient use of an IP is still "processing" under GDPR — we don't pretend otherwise. It is processed under **legitimate interest (Art. 6(1)(f))**, which Recital 49 explicitly recognizes for network and information security purposes, including "preventing unauthorised access... and stopping denial-of-service attacks". Transient, security-focused IP handling with nothing persisted in the analytics database is the textbook case.
@@ -59,9 +59,9 @@ Automated clients frequently send request headers that are inconsistent with the
 
 ## Why this approach is privacy-compliant
 
-- **User agents** are used in flight as device-category signals — the raw string is never written to storage; only the derived browser/OS/device categories persist, in aggregates, for up to 24 months — never linked to any personal or persistent identifier (the only identifier is a session pseudonym that rotates daily), and never used to reconstruct anyone's history.
+- **User agents** are used in flight as device-category signals — the raw string is never written to storage; only the derived browser/OS/device categories persist, in aggregates, for up to 24 months — never linked to any personal or persistent identifier (the only identifier is a session pseudonym that is re-keyed daily), and never used to reconstruct anyone's history.
 - **IPs** are processed transiently on the server for security only, under legitimate interest (Recital 49), and never stored with analytics data.
-- **No persistent or cross-site identifiers** are created or used at any layer — the session identifier is ephemeral, scoped to one site and rotates daily.
+- **No persistent or cross-site identifiers** are created or used at any layer — the session identifier is ephemeral, scoped to one site and re-keyed daily.
 - **No profiling of individuals** — classification targets bot vs. human traffic, at session level, based on software signals.
 
 This is why, on our assessment, bot filtering adds **no consent requirement of its own** and **stores no IP addresses**.

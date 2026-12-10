@@ -44,6 +44,11 @@ const h2Cls = "font-serif text-[1.5rem] font-medium text-text-primary mt-10 mb-4
 
 const INLINE = /\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*/g;
 
+/** Strips [label](href) and **bold** markup so JSON-LD carries plain text. */
+function plainInline(text: string): string {
+  return text.replace(INLINE, (_m, label, _href, bold) => label ?? bold);
+}
+
 export function renderInline(text: string): ReactNode[] {
   const out: ReactNode[] = [];
   let last = 0;
@@ -140,7 +145,7 @@ export function CategoryArticle(p: CategoryPageProps) {
             name: p.sections.find((s) => s.steps)!.h2,
             description: p.description,
             url: p.url,
-            steps,
+            steps: steps.map((st) => ({ ...st, text: plainInline(st.text) })),
           })}
         />
       ) : null}
@@ -156,12 +161,12 @@ export function CategoryArticle(p: CategoryPageProps) {
       ) : null}
 
       <article className="pt-12 pb-28 bg-paper-white">
-        <div className="max-w-[936px] mx-auto px-5 sm:px-8">
+        <div className="max-w-[720px] mx-auto px-6 sm:px-10">
           <header className="mb-10">
             <span className="inline-block text-[0.75rem] font-medium tracking-[0.08em] uppercase text-text-tertiary mb-4">
               {p.kicker}
             </span>
-            <h1 className="font-serif text-[2.5rem] font-medium text-text-primary leading-[1.2] mb-6">{p.h1}</h1>
+            <h1 className="font-serif text-[1.75rem] sm:text-[2rem] font-medium text-text-primary leading-[1.25] mb-6">{p.h1}</h1>
             <PostByline
               {...p.dates}
               readTime={p.readTime}
@@ -171,27 +176,27 @@ export function CategoryArticle(p: CategoryPageProps) {
             />
           </header>
 
-          <p className="citable mb-6 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
+          <p className="citable mb-6 text-[1.05rem] leading-[1.7] text-text-secondary font-serif italic">
             {renderInline(p.citable)}
           </p>
           {p.lead?.map((l) => (
-            <p key={l} className="mb-6 text-[1.05rem] leading-[1.7] text-text-body">
+            <p key={l} className="mb-6 text-[1rem] leading-[1.7] text-text-body">
               {renderInline(l)}
             </p>
           ))}
-          <div className="mb-12 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.95rem] leading-[1.7] text-text-secondary">
+          <div className="mb-12 p-5 bg-paper-white border border-warm-100 rounded-box text-[0.9rem] leading-[1.7] text-text-secondary">
             {renderInline(p.caveat)}
           </div>
 
-          <div className="space-y-6 text-[1.05rem] leading-[1.8] text-text-body">
+          <div className="space-y-6 text-[1rem] leading-[1.7] text-text-body">
             {p.sections.map((s) => (
               <section key={s.h2}>
-                <h2 className={h2Cls}>{s.h2}</h2>
+                <h2 className={`${h2Cls} !text-[1.35rem]`}>{s.h2}</h2>
                 <div className="space-y-5">
                   {s.paras?.map((t) => <p key={t}>{renderInline(t)}</p>)}
                   {s.table ? (
-                    <div className="overflow-x-auto">
-                      <table className="w-full text-[0.92rem] leading-[1.6] border-collapse">
+                    <div className="overflow-x-auto lg:-mx-20">
+                      <table className="w-full text-[0.9rem] leading-[1.6] border-collapse">
                         <thead>
                           <tr>
                             {s.table.head.map((h) => (
@@ -220,16 +225,16 @@ export function CategoryArticle(p: CategoryPageProps) {
                       {s.list.map((t) => <li key={t}>{renderInline(t)}</li>)}
                     </ul>
                   ) : null}
-                  {s.steps ? <HowToSteps steps={s.steps} /> : null}
+                  {s.steps ? <HowToSteps steps={s.steps} renderText={renderInline} /> : null}
                   {s.cards ? (
-                    <ol className="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none p-0">
+                    <ol className="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none p-0 lg:-mx-20">
                       {s.cards.map((c, i) => (
                         <li key={c.title} className="p-5 border border-warm-100 rounded-box">
                           <span className="font-mono text-[0.75rem] text-text-tertiary">{String(i + 1).padStart(2, "0")}</span>
                           <h3 className="font-serif text-[1.15rem] font-medium text-text-primary mt-1 mb-2">
                             {c.href ? <Link href={c.href} className={linkCls}>{c.title}</Link> : c.title}
                           </h3>
-                          <p className="text-[0.92rem] leading-[1.6] text-text-secondary">{renderInline(c.text)}</p>
+                          <p className="text-[0.9rem] leading-[1.6] text-text-secondary">{renderInline(c.text)}</p>
                         </li>
                       ))}
                     </ol>
