@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 const ES_TRANSLATIONS: Record<string, { title: string; description: string; category: string; readTime: string }> = {
   "real-time-data-black-friday": {
     title: "Datos en tiempo real: aguantaron el Black Friday 2026",
-    description: "Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026: informes y API siguieron leyendo hits según llegaban. Qué significa para tus agentes de IA.",
+    description: "Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026: informes y API siguieron leyendo hits según se procesaban. Qué significa para tus agentes de IA.",
     category: "Producto",
     readTime: "4 min",
   },

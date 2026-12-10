@@ -16,7 +16,7 @@ import { V5Page } from "@/components/v5";
 const SLUG = "real-time-data-black-friday";
 const URL = `/es/blog/${SLUG}`;
 const HEADLINE = "El día que más vendes es el día en que más puede fallarte la analítica";
-const DESCRIPTION = "Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026: informes y API siguieron leyendo hits según llegaban. Qué significa para tus agentes de IA.";
+const DESCRIPTION = "Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026: informes y API siguieron leyendo hits según se procesaban. Qué significa para tus agentes de IA.";
 const SOCIAL = "El Black Friday es la semana en que más se prueba tu analítica. Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026, y por qué pesa más cuando los lee un agente de IA.";
 
 export const metadata: Metadata = {
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 };
 
 const FAQ = [
-  { question: "¿Aguantaron los datos en tiempo real de Sealmetrics el Black Friday?", answer: "Sí. Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026: los informes y la API siguieron leyendo los hits según se procesaban mientras el tráfico se disparaba. No publicamos cifras sobre ello." },
+  { question: "¿Aguantaron los datos en tiempo real de Sealmetrics el Black Friday?", answer: "Sí. Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026: los informes y la API siguieron leyendo los hits según se procesaban durante los días de más actividad del año para el comercio online. No publicamos cifras sobre ello." },
   { question: "¿Con qué rapidez aparecen los hits nuevos en los informes?", answer: "Normalmente en menos de 2 minutos. Es una cifra habitual, no una latencia garantizada. La marca Last hit del Overview muestra la hora del último hit recibido y se actualiza en torno a un minuto después de una visita registrada." },
   { question: "¿Hay una vista en vivo de visitantes?", answer: "No. No hay una vista en vivo aparte. Sealmetrics informa de datos agregados, en los mismos informes, sin esperar a un lote diario." },
   { question: "¿Por qué importan los datos en tiempo real para los agentes de IA?", answer: "Un agente decide con el dato que lee cada vez que pregunta. Si el dato tiene un día, decide tarde. Sealmetrics no mide a los agentes: da a tus agentes datos medidos." },
@@ -88,7 +88,7 @@ export default function RealTimeBlackFridayEsPage() {
           </header>
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
-            Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026: los informes y la API siguieron leyendo los hits según se procesaban mientras el tráfico se disparaba. Pesa más con agentes de IA, que deciden con el dato que leen cada vez que preguntan. No hay una vista en vivo aparte: es el mismo informe agregado, sin esperar a un lote diario.
+            Los datos en tiempo real aguantaron el Black Friday y el Cyber Monday de 2026: informes y API siguieron leyendo hits según se procesaban en el pico. Importa más con agentes de IA, que deciden con lo que leen cada vez. No hay una vista en vivo aparte: es el mismo informe agregado, sin lote diario.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
@@ -105,22 +105,22 @@ export default function RealTimeBlackFridayEsPage() {
             <p>
               La semana con más tráfico del año es la semana en que más necesitas saber qué pasa en tu web. También es la semana en que más puede flaquear una herramienta. Este año, durante el Black Friday y el Cyber Monday de 2026, nuestros datos en tiempo real aguantaron.
             </p>
-            <h2 className={h2}>Qué aguantó</h2>
+            <h2 className={h2}>¿Qué aguantó en el Black Friday y el Cyber Monday?</h2>
             <p>
-              Los informes y la API siguieron leyendo los hits según se procesaban mientras el tráfico se disparaba. No doy cifras aquí: solo publicaré una cifra cuando pueda enseñar de dónde sale. Lo que sí puedo contar es lo que pasó: los datos siguieron llegando y los informes siguieron al ritmo.
+              Los informes y la API siguieron leyendo los hits según se procesaban durante los días de más actividad del año para el comercio online. No doy cifras aquí: solo publicaré una cifra cuando pueda enseñar de dónde sale. Lo que sí puedo contar es lo que pasó: los datos siguieron llegando y los informes siguieron al ritmo.
             </p>
-            <h2 className={h2}>Por qué pesa más con un agente de IA</h2>
+            <h2 className={h2}>¿Por qué pesa más con un agente de IA?</h2>
             <p>
               Una persona que ve la cifra de ayer espera, comprueba y decide el lunes. Un agente que consulta tu analítica cada hora no espera: actúa con lo que lee. Si la cifra es vieja, decide tarde. Por eso tratamos los datos en tiempo real como parte de lo que hace que un dato sea algo con lo que un agente puede actuar. La explicación completa está en <Link href="/es/agentes-ia/datos-en-tiempo-real" className={link}>datos en tiempo real que tu agente puede usar</Link>.
             </p>
             <p>
-              Los agentes son tuyos. No medimos a los agentes. Damos a tus agentes datos medidos, agregados y seudonimizados, recogidos <Link href="/es/cookieless-analytics/" className={link}>sin cookies y sin guardar nada en el navegador</Link>.
+              Los agentes son tuyos. No medimos a los agentes. Damos a tus agentes datos medidos (<Link href="/es/analitica-verificada" className={link}>analítica verificada</Link>), agregados y seudonimizados, recogidos <Link href="/es/cookieless-analytics/" className={link}>sin cookies y sin guardar nada en el navegador</Link>.
             </p>
-            <h2 className={h2}>Qué significa aquí tiempo real y qué no</h2>
+            <h2 className={h2}>¿Qué significa aquí tiempo real y qué no?</h2>
             <ul className={`space-y-2 ${dashList}`}>
               <li>Los hits nuevos aparecen normalmente en los informes en menos de 2 minutos. Es una cifra habitual, no una latencia garantizada.</li>
               <li>Puedes comprobarlo tú: la marca Last hit del Overview muestra la hora del último hit recibido y se actualiza en torno a un minuto después de una visita registrada.</li>
-              <li>No hay una vista en vivo aparte. Es el mismo informe agregado, que ya no espera a un lote diario.</li>
+              <li>No hay una vista en vivo aparte. Es el mismo informe agregado, sin esperar a un lote diario.</li>
               <li>No es el recorrido de un visitante concreto: Sealmetrics informa de datos agregados.</li>
             </ul>
             <p>

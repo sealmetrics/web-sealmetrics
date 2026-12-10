@@ -54,7 +54,7 @@ export const blogPosts: BlogPost[] = [
     slug: "real-time-data-black-friday",
     title: "Real-time data held up on Black Friday 2026",
     description:
-      "Real-time data held up through Black Friday and Cyber Monday 2026: reports and the API kept reading hits as they arrived. What that means for AI agents.",
+      "Real-time data held up through Black Friday and Cyber Monday 2026: reports and the API kept reading hits as they were processed. What that means for AI agents.",
     date: "2026-12-10",
     category: "Product",
     readTime: "4 min",

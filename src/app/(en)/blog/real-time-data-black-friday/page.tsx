@@ -17,7 +17,7 @@ import { V5Page } from "@/components/v5";
 const SLUG = "real-time-data-black-friday";
 const URL = `/blog/${SLUG}`;
 const HEADLINE = "The day you sell the most is the day your analytics can fail you the most";
-const DESCRIPTION = "Real-time data held up through Black Friday and Cyber Monday 2026: reports and the API kept reading hits as they arrived. What that means for AI agents.";
+const DESCRIPTION = "Real-time data held up through Black Friday and Cyber Monday 2026: reports and the API kept reading hits as they were processed. What that means for AI agents.";
 const SOCIAL = "Black Friday is the week your analytics gets tested hardest. Real-time data held up through Black Friday and Cyber Monday 2026, and why that weighs more when an AI agent reads it.";
 
 export const metadata: Metadata = {
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 };
 
 const FAQ = [
-  { question: "Did Sealmetrics real-time data hold up on Black Friday?", answer: "Yes. Real-time data held up through Black Friday and Cyber Monday 2026: reports and the API kept reading hits as they were processed while traffic peaked. We do not publish figures about it." },
+  { question: "Did Sealmetrics real-time data hold up on Black Friday?", answer: "Yes. Real-time data held up through Black Friday and Cyber Monday 2026: reports and the API kept reading hits as they were processed during the busiest days of the year for online retail. We do not publish figures about it." },
   { question: "How fast do new hits appear in the reports?", answer: "Normally within 2 minutes. That is a typical figure, not a guaranteed latency. The Last hit stamp in the Overview shows the time of the last hit received and updates around one minute after a visit is recorded." },
   { question: "Is there a live view of visitors?", answer: "No. There is no separate live view. Sealmetrics reports aggregated data, in the same reports, without waiting for a daily batch." },
   { question: "Why does real-time data matter for AI agents?", answer: "An agent decides with the data it reads each time it asks. If the data is a day old, it decides late. Sealmetrics does not measure agents: it gives your agents measured data." },
@@ -89,7 +89,7 @@ export default function RealTimeBlackFridayPage() {
           </header>
 
           <p className="tldr mb-12 text-[1.15rem] leading-[1.7] text-text-secondary font-serif italic">
-            Real-time data held up through Black Friday and Cyber Monday 2026: reports and the API kept reading hits as they were processed while traffic peaked. It matters more with AI agents, which decide on the data they read each time they ask. There is no separate live view: it is the same aggregated report, without waiting for a daily batch.
+            Real-time data held up through Black Friday and Cyber Monday 2026: reports and the API kept reading hits as they were processed during the busiest days of the year for online retail. It matters more with AI agents, which decide on the data they read each time they ask. There is no separate live view: it is the same aggregated report, without waiting for a daily batch.
           </p>
 
           <div className="key-takeaways mb-12 p-6 bg-paper-white border border-warm-100 rounded-box">
@@ -106,22 +106,22 @@ export default function RealTimeBlackFridayPage() {
             <p>
               The week with the most traffic of the year is the week you most need to know what is happening on your site. It is also the week when a tool is most likely to struggle. This year, through Black Friday and Cyber Monday 2026, our real-time data held up.
             </p>
-            <h2 className={h2}>What held up</h2>
+            <h2 className={h2}>What held up on Black Friday and Cyber Monday?</h2>
             <p>
-              Reports and the API kept reading hits as they were processed while traffic peaked. I am not giving numbers here: I will only publish a figure when I can show where it comes from. What I can say is what happened: the data kept arriving, and the reports kept up.
+              Reports and the API kept reading hits as they were processed during the busiest days of the year for online retail. I am not giving numbers here: I will only publish a figure when I can show where it comes from. What I can say is what happened: the data kept arriving, and the reports kept up.
             </p>
-            <h2 className={h2}>Why it matters more with an AI agent</h2>
+            <h2 className={h2}>Why does it matter more with an AI agent?</h2>
             <p>
               A person who sees a figure from yesterday waits, checks and decides on Monday. An agent that queries your analytics every hour does not wait: it acts on what it reads. If the figure is old, it decides late. That is why we treat real-time data as part of what makes data something an agent can act on. The full explanation is in <Link href="/ai-agents/real-time" className={link}>real-time data your agent can act on</Link>.
             </p>
             <p>
-              The agents are yours. We don&apos;t measure agents. We give your agents measured data, aggregated and pseudonymised, collected with <Link href="/cookieless-analytics/" className={link}>no cookies and nothing stored in the browser</Link>.
+              The agents are yours. We don&apos;t measure agents. We give your agents measured data (<Link href="/verified-analytics" className={link}>verified analytics</Link>), aggregated and pseudonymised, collected with <Link href="/cookieless-analytics/" className={link}>no cookies and nothing stored in the browser</Link>.
             </p>
-            <h2 className={h2}>What real time means here, and what it does not</h2>
+            <h2 className={h2}>What does real time mean here, and what does it not?</h2>
             <ul className={`space-y-2 ${dashList}`}>
               <li>New hits normally appear in reports within 2 minutes. It is a typical figure, not a guaranteed latency.</li>
               <li>You can check it yourself: the Last hit stamp in the Overview shows the time of the last hit received and updates around one minute after a visit is recorded.</li>
-              <li>There is no separate live view. It is the same aggregated report, which no longer waits for a daily batch.</li>
+              <li>There is no separate live view. It is the same aggregated report, without waiting for a daily batch.</li>
               <li>It is not a journey of an individual visitor: Sealmetrics reports aggregated data.</li>
             </ul>
             <p>

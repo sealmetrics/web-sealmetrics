@@ -104,7 +104,7 @@
     "date": "2026-12-09"
   },
   "/blog/": {
-    "hash": "8df7e17e0a2cca7b",
+    "hash": "44772e4a91ed3a2f",
     "date": "2026-12-10"
   },
   "/growth/": {
@@ -288,7 +288,7 @@
     "date": "2026-12-09"
   },
   "/es/blog/": {
-    "hash": "5b5ad2ba9e264f81",
+    "hash": "7e109ca3cde92fbe",
     "date": "2026-12-10"
   },
   "/es/case-studies/": {
@@ -2796,11 +2796,11 @@
     "date": "2026-12-09"
   },
   "/blog/real-time-data-black-friday/": {
-    "hash": "151fbd4a4c709f48",
+    "hash": "34b7ef67c00c071f",
     "date": "2026-12-10"
   },
   "/es/blog/real-time-data-black-friday/": {
-    "hash": "6ce863ff55239ca4",
+    "hash": "459d83125c2d1453",
     "date": "2026-12-10"
   }
 }
