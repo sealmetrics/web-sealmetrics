@@ -902,7 +902,7 @@ export default function GA4AlternativesEnterprisePage() {
           </QuickAnswer>
 
           <CommercialModule
-            hook="You've read the comparison on market data. The 30-minute version runs on yours — your channels, your revenue, your gap vs GA4."
+            hook="You've read the comparison on market data. Now run it on yours — your channels, your revenue, your gap vs GA4."
           />
 
           {/* Related */}

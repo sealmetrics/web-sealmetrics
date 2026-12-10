@@ -41,7 +41,7 @@ export function homeCopy(l: Locale) {
           </>
         ),
         use: "Conecta Claude, ChatGPT o tu propio agente a los datos de tu negocio.",
-        cta: "Abrir mi cuenta gratis",
+        cta: "Empieza ahora",
         ghost: "Ver un agente en acción",
         offer: "Primer millón de eventos gratis, en total y sin caducidad. Sin tarjeta de crédito.",
         have: "Ya tengo cuenta: conectar mi agente →",
@@ -137,7 +137,6 @@ export function homeCopy(l: Locale) {
         quote: "«Los datos que da Sealmetrics son agnósticos, no están sesgados y son neutrales. No hay caja negra.»",
         ctaB: "Dale a tu agente la misma base.",
         ctaP: "Primer millón de eventos gratis, en total y sin caducidad. Sin tarjeta de crédito.",
-        demo: "Reserva una demo →",
       },
       why: {
         bigcat: "Analítica verificada",
@@ -260,7 +259,6 @@ export function homeCopy(l: Locale) {
         h2: "Que tu agente decida con ",
         h2Glow: "cifras contrastadas.",
         have: "Ya tengo cuenta: conectar mi agente →",
-        demo: "Reserva una demo →",
       },
     };
   }
@@ -277,7 +275,7 @@ export function homeCopy(l: Locale) {
         </>
       ),
       use: "Connect Claude, ChatGPT or your own agent to your business data.",
-      cta: "Open my free account",
+      cta: "Start now",
       ghost: "See an agent at work",
       offer: "First million events free, in total and with no expiry. No credit card.",
       have: "I already have an account: connect my agent →",
@@ -372,7 +370,6 @@ export function homeCopy(l: Locale) {
       quote: "“The data Sealmetrics delivers is agnostic, unbiased and neutral. There’s no black box.”",
       ctaB: "Give your agent the same base.",
       ctaP: "First million events free, in total and with no expiry. No credit card.",
-      demo: "Book a demo →",
     },
     why: {
       bigcat: "Verified Analytics",
@@ -493,7 +490,6 @@ export function homeCopy(l: Locale) {
       h2: "Let your agent decide on ",
       h2Glow: "checked numbers.",
       have: "I already have an account: connect my agent →",
-      demo: "Book a demo →",
     },
   };
 }

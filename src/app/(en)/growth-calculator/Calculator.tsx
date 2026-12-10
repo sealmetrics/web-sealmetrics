@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { pushEvent } from "@/lib/analytics";
 
 /* ===========================================
@@ -45,7 +46,7 @@ function consentShares(rejection: number) {
 const COPY = {
   en: {
     shareBase: "https://sealmetrics.com/growth-calculator/",
-    demoHref: "/demo/",
+    demoHref: START_PATH.en,
     incaptoHref: "/case-studies/incapto/",
     yourNumbers: "Your numbers",
     threeFields: "Three fields. Instant estimate.",
@@ -63,8 +64,8 @@ const COPY = {
     sourceNote:
       "In our experience with clients, between 40% and 60% of traffic doesn't accept cookies, and of those who do, 40% don't accept on the first pageview. No email required.",
     estimateNote: "This is an estimate from our client range. How much depends on the store and the channel — measure it on yours.",
-    sideCta: "See the gap with your own data",
-    sideCtaSub: "30 minutes. We use your actual traffic, not estimates.",
+    sideCta: START_LABEL.en,
+    sideCtaSub: "Measure your actual traffic, not an estimate. No card; the first million human events are free, in total.",
     emptyTitle: "What could you scale with the traffic GA4 can't credit?",
     emptyBody:
       "Enter your monthly visitors, how many reject cookies and your revenue. We estimate how much of it GA4 can tie to the source that brought it.",
@@ -111,19 +112,19 @@ const COPY = {
       `With these inputs, only ${a} of your ${t} monthly sales would be credited to their source. Every scale-or-cut decision rests on that part.`,
     ctaTitle: "See what your own data measures",
     ctaBody: [
-      "In a 30-minute demo, we show your real traffic alongside GA4. How far the two diverge depends on your store — at ",
+      "Run Sealmetrics on your own traffic alongside GA4. How far the two diverge depends on your store — at ",
       "Incapto",
       " (Shopify, Consent Mode), GA4 missed 29% of visits over 48 days.",
     ],
-    ctaButton: "See the Traffic GA4 Misses",
-    ctaFoot: "No commitment. Just your actual data.",
+    ctaButton: START_LABEL.en,
+    ctaFoot: "No card; the first million human events are free, in total.",
     share: "Share this estimate with your team",
     copied: "Link copied",
     copy: "Copy link",
   },
   es: {
     shareBase: "https://sealmetrics.com/es/growth-calculator/",
-    demoHref: "/es/demo/",
+    demoHref: START_PATH.es,
     incaptoHref: "/es/case-studies/incapto/",
     yourNumbers: "Tus números",
     threeFields: "Tres campos. Estimación al momento.",
@@ -141,8 +142,8 @@ const COPY = {
     sourceNote:
       "En nuestra experiencia con clientes, entre el 40% y el 60% del tráfico no acepta cookies, y de quienes las aceptan, el 40% no lo hace en la primera página vista. Sin email.",
     estimateNote: "Es una estimación a partir de nuestro rango con clientes. Cuánto depende de la tienda y del canal: mídelo en la tuya.",
-    sideCta: "Ver el hueco con tus propios datos",
-    sideCtaSub: "30 minutos. Usamos tu tráfico real, no estimaciones.",
+    sideCta: START_LABEL.es,
+    sideCtaSub: "Mide tu tráfico real, no una estimación. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
     emptyTitle: "¿Qué podrías escalar con el tráfico que GA4 no sabe atribuir?",
     emptyBody:
       "Introduce tus visitas mensuales, cuántas rechazan cookies y tus ingresos. Estimamos qué parte puede ligar GA4 a la fuente que la trajo.",
@@ -190,12 +191,12 @@ const COPY = {
       `Con estos datos, solo ${a} de tus ${t} ventas mensuales se acreditarían a su fuente. Cada decisión de escalar o recortar se apoya en esa parte.`,
     ctaTitle: "Mira lo que miden tus propios datos",
     ctaBody: [
-      "En una demo de 30 minutos te enseñamos tu tráfico real junto a GA4. Cuánto se separan depende de tu tienda: en ",
+      "Pon Sealmetrics sobre tu propio tráfico junto a GA4. Cuánto se separan depende de tu tienda: en ",
       "Incapto",
       " (Shopify, con Consent Mode), GA4 no registró el 29% de las visitas en 48 días.",
     ],
-    ctaButton: "Ver el tráfico que GA4 no ve",
-    ctaFoot: "Sin compromiso. Solo tus datos reales.",
+    ctaButton: START_LABEL.es,
+    ctaFoot: "Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
     share: "Comparte esta estimación con tu equipo",
     copied: "Enlace copiado",
     copy: "Copiar enlace",

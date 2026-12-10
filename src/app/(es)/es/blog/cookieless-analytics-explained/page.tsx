@@ -278,7 +278,7 @@ export default function CookielessAnalyticsExplainedPageEs() {
 
         <CommercialModule
           locale="es"
-          hook="¿Quieres ver la analítica cookieless sobre tu propio sitio en lugar de en un diagrama? En una demo la ves midiendo tus visitas sin cookies y sin guardar nada en el dispositivo."
+          hook="¿Quieres ver la analítica cookieless sobre tu propio sitio en lugar de en un diagrama? Ponla a medir tus visitas, sin cookies y sin guardar nada en el dispositivo."
         />
 
         {/* Related */}

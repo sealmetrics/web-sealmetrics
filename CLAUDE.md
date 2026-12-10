@@ -61,7 +61,7 @@ The rules on claims (Schrems II, "100%", universal figures), competitors, ICP, t
   - **Named case figures:** Incapto (29% of visits and 45% of pageviews missing from GA4 over 48 days), Palladium (35% of GA4 bookings with no channel, +165% Display Cost-per-Search), always with the case named
 - **NEVER claim total coverage** (founder decision 2026-09-14) — no "captures/measures 100%", "every visit counted", "zero data loss", "all your traffic". Say what is demonstrable: no cookies and nothing stored on the device; where consent is not required for audience measurement, visitors who decline a banner are still counted. Never state that consent is not required: whether it is depends on the authority and on what is measured (`/gdpr-analytics`). Coverage depends on the implementation
 - **Sub-processors**: visitor data never leaves the EU, but Resend (US, account emails, SCCs + DPF) is a non-EU sub-processor. Never write "0 sub-processors outside the EU" without "on visitor data"
-- **NEVER include `rafa@sealmetrics.com` or any personal email** — use Cal.com link or `/demo` CTA for contact
+- **NEVER include `rafa@sealmetrics.com` or any personal email** — use `/start` (or `/demo` for groups with many sites) for contact
 - Data location: always **"hosted and processed in the EU"** (ES "alojados y tratados en la UE"); never name a city or country for Sealmetrics data, never "stored"/"almacenados". Legal documents (DPA, terms, privacy, SLA) are not edited without Rafa
 - Agency partners to mention when relevant: Product Hackers, 3dids, Ayesa
 
@@ -95,8 +95,8 @@ The rules on claims (Schrems II, "100%", universal figures), competitors, ICP, t
 - **A blog post's dates live in `src/lib/content/blog.ts`, never in the page.** `postDates(slug, locale)` returns them and is spread into both `articleSchema()` and `<PostByline>`, so the sitemap `<lastmod>`, the Article schema and the date a reader sees are one value. `dateModifiedEs` overrides it for the six posts whose Spanish page was revised on a different day. `lastmod-disagrees-with-date-modified` fails the build if a page goes back to hard-coding either date
 - `dateModified` must only be bumped for a real content revision — never for a lint pass, a canonical/metadata rewrite or a formatting sweep. It is a freshness claim to Google and AI engines, so it is author-set and never derived: there is no git-based fallback, and a post that omits it falls back to its own `datePublished`
 - Internal links must be contextual (within text), not generic lists ("Related: X, Y, Z")
-- **Body-text links in blog posts go to pillar pages, never directly to /demo.** The `<CommercialModule>` conversion box (`src/components/ui/CommercialModule.tsx`) is the one sanctioned exception: it links directly to /demo and /pricing because it is a visually distinct conversion component, not an in-text link — it lives outside the SEO equity flow (spoke → pillar → demo), which stays intact. See `PRD-CONVERSION-REDESIGN.md` §7
-- Pillar pages (/product, /how-it-works, /security) link to /demo
+- **Body-text links in blog posts go to pillar pages, never directly to /start or /demo.** The `<CommercialModule>` conversion box (`src/components/ui/CommercialModule.tsx`) is the one sanctioned exception: it links directly to /start and /pricing because it is a visually distinct conversion component, not an in-text link — it lives outside the SEO equity flow (spoke → pillar → /start), which stays intact
+- Pillar pages (/product, /how-it-works, /security) link to /start
 - Every page includes breadcrumbs (when not homepage)
 - First mention of a key concept links to its glossary page
 - Comparisons (/vs/*) link to each other in a "Other comparisons" footer section
@@ -152,7 +152,7 @@ Sealmetrics competes in the **enterprise analytics** tier, NOT in the privacy-li
 - Never use superlatives without data ("the best" → a named, sourced figure such as "29% of visits at Incapto")
 - Pain before solution — state the problem before presenting the answer
 - Use specific numbers: "29% of visits at Incapto", "40–60% in our experience with clients", "60+ rules" — not "most", "many", "several"
-- CTA text should be action-specific. Primary: "Abrir mi cuenta gratis" / "Open my free account" (`/es/cuenta-gratis/`, `/free-account/`); secondary, enterprise: "Book a demo"; also "Calculate Your Data Loss", "See Full Comparison" — not "Learn More" or "Click Here". Never call the 1M-events offer a "free plan" or "free trial" (brain ruling 8). Where CTAs point (the /demo and /pricing rules below) is pending Rafa's decision
+- **The primary CTA is "Start now" / "Empieza ahora" → `/start/` (ES `/es/empieza/`)** (Rafa, 10 Dec 2026). Visitors try Sealmetrics directly instead of asking for a demo: `/start` routes them to the Sealmetrics listing in their assistant's directory (Claude, ChatGPT), a one-click MCP install (Cursor, VS Code), a one-line command (Claude Code, Codex) or web sign-up, and the account is created in the connector's own sign-in. Take the path and label from `src/lib/start.ts` (`startHref()`, `startLabel()`), never hard-code them. The secondary CTA is "See pricing" / "Ver precios". **"Book a demo" is not a CTA anywhere** except three quiet places for groups with many sites or a procurement process: the bottom of `/start`, the Enterprise tier on `/pricing` and the footer link. The paid-campaign landings `/free-account` and `/es/cuenta-gratis` keep their own CTA. Other action-specific labels stay ("Calculate Your Data Loss", "See Full Comparison"); never "Learn More" or "Click Here". Never call the 1M-events offer a "free plan" or "free trial" (brain ruling 8). Pending the same change in the brain's `REGLAS-UNIFICADAS.md`, which still names the old CTA
 - Avoid jargon without explanation on educational pages
 - Be honest about competitors — "GA4 works well when..." not "GA4 is terrible"
 - Frame Sealmetrics vs enterprise tools (GA360, Adobe), never vs lightweight privacy tools
@@ -177,15 +177,15 @@ When asked to create a new page, ALWAYS apply these rules automatically:
 ### Copy (automatic)
 10. Pain before solution — state the problem first
 11. Use specific numbers, never vague qualifiers
-12. CTA text must be action-specific ("Abrir mi cuenta gratis" / "Book a demo", not "Learn More")
+12. The primary CTA is "Start now" / "Empieza ahora" → `/start` via `startHref()` (see Copywriting Rules); never "Book a demo" as a CTA, never "Learn More"
 13. Honest about competitors — acknowledge strengths, differentiate on data
 14. Tone: authoritative, editorial — not startup-casual
 
 ### Conversion (automatic)
-15. Every page below Tier 1 must include at least 1 CTA linking to /demo or /pricing
+15. Every page below Tier 1 must include at least 1 CTA linking to /start or /pricing
 16. CTA placement: after demonstrating value, never at the top before context
 17. Comparison pages include "Other comparisons" footer section linking to sibling /vs/* pages
-18. Blog post body text does NOT link directly to /demo (flow: blog → pillar → demo). Every blog post DOES include a `<CommercialModule>` conversion box (direct to /demo — the sanctioned exception, see SEO Rules) with a hook line specific to the post's topic, placed before the related-articles block
+18. Blog post body text does NOT link directly to /start or /demo (flow: blog → pillar → /start). Every blog post DOES include a `<CommercialModule>` conversion box (direct to /start — the sanctioned exception, see SEO Rules) with a hook line specific to the post's topic, placed before the related-articles block
 
 ### Technical
 19. Static export compatible — no server components with dynamic data

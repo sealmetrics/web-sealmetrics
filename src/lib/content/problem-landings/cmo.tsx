@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/cmo — Phase 6 follow-up: the role page for the marketing leader.
@@ -200,10 +201,10 @@ export const cmoEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Budget review",
-    title: <>Bring last quarter&apos;s totals.<br /><em>See which channels move.</em></>,
-    body: "Thirty minutes: we compare what your ad platforms, analytics and finance reported for the same period and show where the channel split changes on a measured base.",
-    primary: { label: "Book a budget review", href: "/demo/" },
+    tag: "Get started",
+    title: <>Measure this quarter on your own traffic.<br /><em>See which channels move.</em></>,
+    body: "Connect Sealmetrics to your assistant and create the account there, then compare what it measures with what your ad platforms, analytics and finance report for the same period. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -384,10 +385,10 @@ export const cmoEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de presupuesto",
-    title: <>Trae los totales del último trimestre.<br /><em>Mira qué canales se mueven.</em></>,
-    body: "Treinta minutos: comparamos lo que reportaron tus plataformas, tu analítica y finanzas en el mismo periodo y te enseñamos dónde cambia el reparto por canal sobre una base medida.",
-    primary: { label: "Reservar una revisión de presupuesto", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Mide este trimestre sobre tu propio tráfico.<br /><em>Mira qué canales se mueven.</em></>,
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después compara lo que mide con lo que reportan tus plataformas, tu analítica y finanzas en el mismo periodo. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { TldrBlock } from "@/components/ui/TldrBlock";
@@ -174,10 +175,10 @@ export default function RegGapAnalysisEsPage() {
                 Consigue una auditoría gratis →
               </Link>
               <Link
-                href="/es/demo"
+                href={START_PATH.es}
                 className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white"
               >
-                Reserva una demo
+                {START_LABEL.es}
               </Link>
             </div>
             <p className="font-mono text-label text-muted-light uppercase tracking-[0.12em] mt-8">
@@ -371,8 +372,6 @@ export default function RegGapAnalysisEsPage() {
         }
         ledeEn="Run Sealmetrics alongside your current analytics for 30 days. Compare the two side by side and see what each one records."
         ledeEs="Corre Sealmetrics junto a tu analítica actual durante 30 días. Compáralas en paralelo y mira qué registra cada una. Si la brecha no es real, no nos debes nada."
-        primaryTextEn="Get a free audit →"
-        primaryTextEs="Consigue una auditoría gratis →"
       />
     </V5Page>
   );

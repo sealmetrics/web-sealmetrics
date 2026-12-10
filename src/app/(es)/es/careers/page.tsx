@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema, faqPageSchema } from "@/lib/schema";
@@ -330,8 +331,8 @@ export default function CareersPageEs() {
               cuenta demo
             </Link>{" "}
             o{" "}
-            <Link href="/es/demo" className="text-brand">
-              reserva una demo
+            <Link href={START_PATH.es} className="text-brand">
+              empieza con tu propia web
             </Link>{" "}
             y mira lo que construye tu futuro equipo.
           </p>

@@ -116,6 +116,7 @@ const translatedPaths = new Set([
 const localizedSlugs: Record<string, string> = {
   "/what-ai-says": "/que-dicen-las-ia",
   "/verified-analytics": "/analitica-verificada",
+  "/start": "/empieza",
   "/ai-agents": "/agentes-ia",
   "/ai-agents/measured-data": "/agentes-ia/datos-medidos",
   "/ai-agents/real-time": "/agentes-ia/datos-en-tiempo-real",

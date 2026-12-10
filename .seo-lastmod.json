@@ -1,11 +1,11 @@
 {
   "/": {
-    "hash": "236c4ea2eb60cb49",
+    "hash": "496924897a6fa5f3",
     "date": "2026-12-10"
   },
   "/404/": {
-    "hash": "eff349124bb67735",
-    "date": "2026-09-29"
+    "hash": "f799989401822c9b",
+    "date": "2026-12-10"
   },
   "/customers/": {
     "hash": "cee7abe8537753b7",
@@ -16,11 +16,11 @@
     "date": "2026-12-10"
   },
   "/vs/": {
-    "hash": "280e686f6605c9f2",
+    "hash": "7dcd07d526425f50",
     "date": "2026-12-10"
   },
   "/searchmetrics-vs-sealmetrics/": {
-    "hash": "69593d5dcab97543",
+    "hash": "2392f4bf3948edfb",
     "date": "2026-12-10"
   },
   "/privacy-end-to-end/": {
@@ -28,7 +28,7 @@
     "date": "2026-12-10"
   },
   "/why-sealmetrics/": {
-    "hash": "0c5f1121b1c2742e",
+    "hash": "fcb02bafb8f7b0c6",
     "date": "2026-12-10"
   },
   "/contact/": {
@@ -36,7 +36,7 @@
     "date": "2026-04-25"
   },
   "/platforms/": {
-    "hash": "58e55bbbdc6decec",
+    "hash": "c81f03996820a212",
     "date": "2026-12-10"
   },
   "/free-audit/": {
@@ -52,23 +52,23 @@
     "date": "2026-12-10"
   },
   "/changelog/": {
-    "hash": "c026d5039c4b7e9f",
+    "hash": "54e54f96ebe75ebe",
     "date": "2026-12-10"
   },
   "/security/": {
-    "hash": "859461ddde613d10",
+    "hash": "207d1fe1eda6fea5",
     "date": "2026-12-10"
   },
   "/ai-analytics/": {
-    "hash": "ce3fd27f5ae6e69b",
+    "hash": "fe3ffcd252e5c3ce",
     "date": "2026-12-10"
   },
   "/data-loss-calculator/": {
-    "hash": "13b56faccb78a96b",
+    "hash": "aca4bb26f556d02e",
     "date": "2026-12-10"
   },
   "/reg-gap-analysis/": {
-    "hash": "ef8cda09ac48898f",
+    "hash": "6e7f1d2408a8c7ec",
     "date": "2026-12-10"
   },
   "/features/": {
@@ -80,15 +80,15 @@
     "date": "2026-12-10"
   },
   "/gdpr-analytics/": {
-    "hash": "96922209d24df173",
+    "hash": "0e492f5d23aff270",
     "date": "2026-12-10"
   },
   "/growth-calculator/": {
-    "hash": "58f71cdcaae98170",
+    "hash": "dd390f7d8c71d6bf",
     "date": "2026-12-10"
   },
   "/about/": {
-    "hash": "f1a88e2dceed8e80",
+    "hash": "b87f4f0e9999b427",
     "date": "2026-12-10"
   },
   "/dpa/": {
@@ -96,39 +96,39 @@
     "date": "2026-12-10"
   },
   "/product/": {
-    "hash": "511262260052b561",
+    "hash": "d182a2979e29695a",
     "date": "2026-12-10"
   },
   "/how-it-works/": {
-    "hash": "87849454271ca337",
+    "hash": "0810a1f53a0614e2",
     "date": "2026-12-10"
   },
   "/blog/": {
-    "hash": "432f73ea5ee3d315",
+    "hash": "73a809524d982f10",
     "date": "2026-12-10"
   },
   "/growth/": {
-    "hash": "bb8c17252ae2672c",
-    "date": "2026-12-05"
+    "hash": "13cb210f441f0be8",
+    "date": "2026-12-10"
   },
   "/case-studies/": {
-    "hash": "6df254013581a641",
+    "hash": "ef6c56f0686d4849",
     "date": "2026-12-10"
   },
   "/careers/": {
-    "hash": "70eb985287c8d2e6",
+    "hash": "5a5fe36731e16fb9",
     "date": "2026-12-10"
   },
   "/integrations/": {
-    "hash": "e5db29921a68315b",
+    "hash": "c0d0b3f748d0fbee",
     "date": "2026-12-10"
   },
   "/use-cases/": {
-    "hash": "2160ad833e81c84d",
+    "hash": "5f6ce3a08c2e0e6b",
     "date": "2026-12-10"
   },
   "/videos/": {
-    "hash": "4c0e1de738d03cc1",
+    "hash": "a298c25ee2140958",
     "date": "2026-12-10"
   },
   "/audit/": {
@@ -140,11 +140,11 @@
     "date": "2026-04-25"
   },
   "/for/": {
-    "hash": "207cdd70082c3c65",
+    "hash": "f9ad535399977479",
     "date": "2026-12-10"
   },
   "/glossary/": {
-    "hash": "bde6dee7df294991",
+    "hash": "bff8f98c1ddb082a",
     "date": "2026-12-10"
   },
   "/trust/": {
@@ -152,19 +152,19 @@
     "date": "2026-12-10"
   },
   "/complete-data/": {
-    "hash": "0698dc46f4d39de7",
+    "hash": "b358c601f0bd9754",
     "date": "2026-12-10"
   },
   "/vs-ga4/": {
-    "hash": "2585866327846a62",
+    "hash": "1f93af47f5e90c00",
     "date": "2026-12-10"
   },
   "/modern-analytics/": {
-    "hash": "b992aca81066c585",
+    "hash": "1f7ecf4e92048681",
     "date": "2026-12-10"
   },
   "/es/": {
-    "hash": "a4610de6e8d545ae",
+    "hash": "3175603b32f04379",
     "date": "2026-12-10"
   },
   "/pricing-plans/": {
@@ -172,7 +172,7 @@
     "date": "2026-04-25"
   },
   "/pricing/": {
-    "hash": "f96864d22b7f910a",
+    "hash": "21ec7d447458b09f",
     "date": "2026-12-10"
   },
   "/open/": {
@@ -188,15 +188,15 @@
     "date": "2026-12-10"
   },
   "/cookieless-analytics/": {
-    "hash": "039661d0b91ef7e7",
+    "hash": "192ad1c9c2a8aa16",
     "date": "2026-12-10"
   },
   "/open/what-we-wont-do/": {
-    "hash": "a8c4705ccb45e98c",
+    "hash": "342bc16065e59dd3",
     "date": "2026-12-10"
   },
   "/open/architecture-and-performance/": {
-    "hash": "03cc32c155b640bc",
+    "hash": "ce4241d5c60f669b",
     "date": "2026-12-10"
   },
   "/open/glossary/": {
@@ -208,15 +208,15 @@
     "date": "2026-12-10"
   },
   "/open/gdpr-by-architecture/": {
-    "hash": "511ebdddc6971f37",
+    "hash": "978ff9f613b710c7",
     "date": "2026-12-10"
   },
   "/open/what-complete-data-means/": {
-    "hash": "2ed87453037225d5",
+    "hash": "313652d0d49a3cf4",
     "date": "2026-12-10"
   },
   "/open/how-we-price/": {
-    "hash": "c002fa1ab5ac14d8",
+    "hash": "113606c507d06b1b",
     "date": "2026-12-10"
   },
   "/open/why-we-exist/": {
@@ -224,11 +224,11 @@
     "date": "2026-12-10"
   },
   "/alternatives/google-analytics/": {
-    "hash": "4e2b561733a80feb",
+    "hash": "e08b233074af0368",
     "date": "2026-12-10"
   },
   "/alternatives/adobe-analytics/": {
-    "hash": "92803b4c434fe34d",
+    "hash": "8408072567b0d3eb",
     "date": "2026-12-10"
   },
   "/es/demo/": {
@@ -236,31 +236,31 @@
     "date": "2026-12-10"
   },
   "/es/vs/": {
-    "hash": "4a841a0e72d54fbc",
+    "hash": "a418b6d4128ce565",
     "date": "2026-12-10"
   },
   "/es/why-sealmetrics/": {
-    "hash": "0039c9d94bf704d9",
+    "hash": "0c49af150561eaed",
     "date": "2026-12-10"
   },
   "/es/platforms/": {
-    "hash": "85c5309056c88230",
+    "hash": "2e4994e6026de1fe",
     "date": "2026-12-10"
   },
   "/es/security/": {
-    "hash": "ab5d38092727253f",
+    "hash": "4574c6e675f5de42",
     "date": "2026-12-10"
   },
   "/es/ai-analytics/": {
-    "hash": "f7861da29b38b232",
+    "hash": "81782930489152e8",
     "date": "2026-12-10"
   },
   "/es/data-loss-calculator/": {
-    "hash": "866004dcdbe1ff1a",
+    "hash": "1dbdef99e3071b4c",
     "date": "2026-12-10"
   },
   "/es/reg-gap-analysis/": {
-    "hash": "3a3c2fd485a8a68c",
+    "hash": "ac2c5821f3fdd77a",
     "date": "2026-12-10"
   },
   "/es/terms/": {
@@ -268,11 +268,11 @@
     "date": "2026-12-10"
   },
   "/es/growth-calculator/": {
-    "hash": "c26b4d0c145c0d18",
+    "hash": "fb63b74aa23b11df",
     "date": "2026-12-10"
   },
   "/es/about/": {
-    "hash": "fcf405056f4e5f00",
+    "hash": "cbcb9a1b819e3fc7",
     "date": "2026-12-10"
   },
   "/es/dpa/": {
@@ -280,27 +280,27 @@
     "date": "2026-12-10"
   },
   "/es/product/": {
-    "hash": "d337acc6d9ec2b9b",
+    "hash": "c837bb8fea529f93",
     "date": "2026-12-10"
   },
   "/es/how-it-works/": {
-    "hash": "25af31885db9c94f",
+    "hash": "cf3246cc1bd888ab",
     "date": "2026-12-10"
   },
   "/es/blog/": {
-    "hash": "cb7ea2ba47194cb4",
+    "hash": "ceaced7488104f59",
     "date": "2026-12-10"
   },
   "/es/case-studies/": {
-    "hash": "41afc4c55f0a896b",
+    "hash": "03ecea6c04971927",
     "date": "2026-12-10"
   },
   "/es/careers/": {
-    "hash": "58a5a0ff04a95a89",
+    "hash": "18665781b8f65bfa",
     "date": "2026-12-10"
   },
   "/es/integrations/": {
-    "hash": "08c1b08da75eecb4",
+    "hash": "9d622dd44bcfd7fa",
     "date": "2026-12-10"
   },
   "/es/audit/": {
@@ -312,11 +312,11 @@
     "date": "2026-12-10"
   },
   "/es/for/": {
-    "hash": "74f0490afde20c37",
+    "hash": "1288cb4795e830e9",
     "date": "2026-12-10"
   },
   "/es/glossary/": {
-    "hash": "b517ea0d94a0c92b",
+    "hash": "05a99903cfe3fa22",
     "date": "2026-12-10"
   },
   "/es/trust/": {
@@ -324,19 +324,19 @@
     "date": "2026-12-10"
   },
   "/es/complete-data/": {
-    "hash": "6dde9052d68f80c8",
+    "hash": "638405f8ad276d5a",
     "date": "2026-12-10"
   },
   "/es/vs-ga4/": {
-    "hash": "ef4174ab27fc957b",
+    "hash": "818bc8719ee2153b",
     "date": "2026-12-10"
   },
   "/es/modern-analytics/": {
-    "hash": "a9fd0699f9daf109",
+    "hash": "d0fb28844f3a356a",
     "date": "2026-12-10"
   },
   "/es/pricing/": {
-    "hash": "0340de85de9cefb1",
+    "hash": "3ce5c23f849201c4",
     "date": "2026-12-10"
   },
   "/es/diagnostic-result/": {
@@ -348,111 +348,111 @@
     "date": "2026-12-10"
   },
   "/es/cookieless-analytics/": {
-    "hash": "2b274fc7503c4d51",
+    "hash": "33fb11dabd4abe36",
     "date": "2026-12-10"
   },
   "/es/alternatives/google-analytics/": {
-    "hash": "7cfa9d9df0c03d0b",
+    "hash": "aaaeac2e71d5ecdd",
     "date": "2026-12-10"
   },
   "/es/glossary/server-side-tracking/": {
-    "hash": "169fea54d5a753c2",
+    "hash": "27e81de81431f67d",
     "date": "2026-12-10"
   },
   "/es/glossary/consent-management-platform/": {
-    "hash": "862de14f100920fe",
+    "hash": "6e92491620184d84",
     "date": "2026-12-10"
   },
   "/es/glossary/data-loss-in-analytics/": {
-    "hash": "348b829b3adaa105",
+    "hash": "66e709745569b1ce",
     "date": "2026-12-10"
   },
   "/es/glossary/gdpr-analytics-compliance/": {
-    "hash": "083377454de541ba",
+    "hash": "a502672d8cd3152f",
     "date": "2026-12-10"
   },
   "/es/glossary/intelligent-tracking-prevention/": {
-    "hash": "356d170a14f9dfb5",
+    "hash": "db44be24c1f90a59",
     "date": "2026-12-10"
   },
   "/es/glossary/event-tracking/": {
-    "hash": "b3b55259956c3869",
+    "hash": "00ee380420d78f5e",
     "date": "2026-12-10"
   },
   "/es/glossary/attribution-model/": {
-    "hash": "7107f7d2d176c6ea",
+    "hash": "f3eed1145fdb52d4",
     "date": "2026-12-10"
   },
   "/es/glossary/multi-touch-attribution/": {
-    "hash": "c57755282d993de3",
+    "hash": "f0a1fdc38cafff11",
     "date": "2026-12-10"
   },
   "/es/glossary/revenue-attribution/": {
-    "hash": "e35c7c8c4e70c9f1",
+    "hash": "eb92af84df6b2e54",
     "date": "2026-12-10"
   },
   "/es/glossary/first-party-data-collection/": {
-    "hash": "172a719463ea7d01",
+    "hash": "cf6d67d3def3d7ce",
     "date": "2026-12-10"
   },
   "/es/glossary/analytics-data-residency/": {
-    "hash": "ff0b06d060c3afe2",
+    "hash": "43d6f6be9cf6e808",
     "date": "2026-12-10"
   },
   "/es/glossary/ad-blocker-analytics-impact/": {
-    "hash": "45610f333cec2f62",
+    "hash": "a17c293e5efe4758",
     "date": "2026-12-10"
   },
   "/es/glossary/cookieless-analytics/": {
-    "hash": "edb4e5d59bf80496",
+    "hash": "2c365e10fc22c37f",
     "date": "2026-12-10"
   },
   "/es/glossary/data-sampling/": {
-    "hash": "f1a26fd4a3c1b204",
+    "hash": "afc22b0f498b3fac",
     "date": "2026-12-10"
   },
   "/es/for/ecommerce/": {
-    "hash": "8bccbdf6bfe3a936",
+    "hash": "5fd725581d88d45e",
     "date": "2026-12-10"
   },
   "/es/for/hotels/": {
-    "hash": "37d0dd46fe7e767f",
+    "hash": "197e5a0df83c779d",
     "date": "2026-12-10"
   },
   "/es/for/healthcare/": {
-    "hash": "0e18ea775d66e3e2",
+    "hash": "e0d147dd208abc78",
     "date": "2026-12-10"
   },
   "/es/for/cto/": {
-    "hash": "3ab68833ef5235ea",
+    "hash": "b485d67eba707447",
     "date": "2026-12-10"
   },
   "/es/for/education/": {
-    "hash": "39a1a619f6bdef5b",
+    "hash": "9f14f84cbcf4016f",
     "date": "2026-12-10"
   },
   "/es/for/dpo/": {
-    "hash": "28efd682ee1a7b1d",
+    "hash": "6039dee31feae5e9",
     "date": "2026-12-10"
   },
   "/es/for/cmo/": {
-    "hash": "0201c62e1c7b2f81",
+    "hash": "25438ec020915722",
     "date": "2026-12-10"
   },
   "/es/for/finance/": {
-    "hash": "c296a50faf8cc793",
+    "hash": "d2a52d51d18c9e9f",
     "date": "2026-12-10"
   },
   "/es/for/agencies/": {
-    "hash": "8e0aec807800c5b9",
+    "hash": "981f541214ca3888",
     "date": "2026-12-10"
   },
   "/es/for/saas/": {
-    "hash": "89cec457a80ec338",
+    "hash": "7fff01f5183a6f27",
     "date": "2026-12-10"
   },
   "/es/for/media/": {
-    "hash": "1189e8ecf9f04c65",
+    "hash": "39930f2af55c0c31",
     "date": "2026-12-10"
   },
   "/es/case-studies/european-hotel-group/": {
@@ -460,12 +460,12 @@
     "date": "2026-05-04"
   },
   "/es/case-studies/palladium-hotel-group/": {
-    "hash": "768e0b72c68e895e",
-    "date": "2026-09-02"
+    "hash": "f1b98261a1307088",
+    "date": "2026-12-10"
   },
   "/es/case-studies/dreamplace-hotels/": {
-    "hash": "6c87d976fbb2630d",
-    "date": "2026-09-02"
+    "hash": "88de78062b745195",
+    "date": "2026-12-10"
   },
   "/es/blog/the-prompt-is-born-clean/": {
     "hash": "271fd3ed2f9a1c73",
@@ -488,7 +488,7 @@
     "date": "2026-12-10"
   },
   "/es/blog/consent-banner-impact-on-analytics/": {
-    "hash": "5f757f84197f2f11",
+    "hash": "f85f51a23f3e9fdd",
     "date": "2026-12-10"
   },
   "/es/blog/audit-your-analytics-ai-privacy/": {
@@ -496,7 +496,7 @@
     "date": "2026-12-10"
   },
   "/es/blog/cookieless-analytics-explained/": {
-    "hash": "de5a819d70a1691a",
+    "hash": "33909cf3c8c14664",
     "date": "2026-12-10"
   },
   "/es/blog/seal-ai-vs-bring-your-own-key/": {
@@ -508,7 +508,7 @@
     "date": "2026-12-10"
   },
   "/es/blog/ga4-alternatives-enterprise/": {
-    "hash": "e14906b0bc9af16c",
+    "hash": "b0383cf7bdbbffc5",
     "date": "2026-12-10"
   },
   "/es/blog/our-ai-got-it-wrong-in-production/": {
@@ -516,11 +516,11 @@
     "date": "2026-12-10"
   },
   "/es/blog/ga4-google-ads-separation/": {
-    "hash": "ccbfc83cb5c6540b",
+    "hash": "a18282f7f1b20344",
     "date": "2026-12-10"
   },
   "/es/blog/best-web-analytics-tool/": {
-    "hash": "bafcab939933e463",
+    "hash": "d39bf1d4d485dc06",
     "date": "2026-12-10"
   },
   "/es/blog/meet-seal-ai/": {
@@ -528,7 +528,7 @@
     "date": "2026-12-10"
   },
   "/es/blog/ga4-data-sampling-problem/": {
-    "hash": "42e497d2ba24e1a9",
+    "hash": "040be3169322ce58",
     "date": "2026-12-10"
   },
   "/es/blog/grounding-analytics-ai/": {
@@ -540,7 +540,7 @@
     "date": "2026-12-10"
   },
   "/es/blog/gdpr-eprivacy-analytics-legal-assessment/": {
-    "hash": "06e43258d4bc45b2",
+    "hash": "0fa283a7255bcabb",
     "date": "2026-12-10"
   },
   "/es/blog/how-we-benchmark-our-own-ai/": {
@@ -556,7 +556,7 @@
     "date": "2026-12-10"
   },
   "/es/blog/gdpr-analytics-spain-faq/": {
-    "hash": "0943c7160dbe77a4",
+    "hash": "4ae06c8e4a09ca55",
     "date": "2026-12-10"
   },
   "/es/blog/three-questions-to-ask-seal-ai/": {
@@ -564,7 +564,7 @@
     "date": "2026-12-10"
   },
   "/es/blog/gdpr-analytics-without-consent/": {
-    "hash": "03e8b61aecbe0af7",
+    "hash": "83ac3b8df31009b5",
     "date": "2026-12-10"
   },
   "/es/blog/we-changed-our-ai-model-twice/": {
@@ -580,19 +580,19 @@
     "date": "2026-12-10"
   },
   "/es/authors/rafa-jimenez/": {
-    "hash": "a74910c556342e6c",
+    "hash": "491810ce9ed6d4a4",
     "date": "2026-12-10"
   },
   "/es/vs/ga360/": {
-    "hash": "f2ad33359ed4578e",
+    "hash": "a0cb7e20e654ca98",
     "date": "2026-12-10"
   },
   "/es/vs/adobe-analytics/": {
-    "hash": "70efef70f7840ef0",
+    "hash": "59f6e30880b0198d",
     "date": "2026-12-10"
   },
   "/es/vs/piwik-pro/": {
-    "hash": "69cd3fb03cbd549d",
+    "hash": "b6c919630c6e7bc5",
     "date": "2026-12-10"
   },
   "/es/vs/ga4/": {
@@ -600,7 +600,7 @@
     "date": "2026-08-07"
   },
   "/es/vs/matomo/": {
-    "hash": "5b6fe935fd0a69fb",
+    "hash": "06309063161094e5",
     "date": "2026-12-10"
   },
   "/es/demo/thank-you/": {
@@ -608,163 +608,163 @@
     "date": "2026-12-10"
   },
   "/glossary/consent-mode-v2/": {
-    "hash": "8ded8605177bbc7a",
+    "hash": "e1f399d84f31edea",
     "date": "2026-12-10"
   },
   "/glossary/server-side-tracking/": {
-    "hash": "8f49780a5489d3ff",
+    "hash": "d7782b216bd5a265",
     "date": "2026-12-10"
   },
   "/glossary/consent-management-platform/": {
-    "hash": "a166d8a2a0d79416",
+    "hash": "82373f05749b0bc1",
     "date": "2026-12-10"
   },
   "/glossary/personal-data-in-analytics/": {
-    "hash": "70452d5b48c9cf11",
+    "hash": "52e2a9d986d2e784",
     "date": "2026-12-10"
   },
   "/glossary/customer-lifetime-value/": {
-    "hash": "0e9b8c08d24e5a71",
+    "hash": "fea35a2ac12a6e62",
     "date": "2026-12-10"
   },
   "/glossary/bounce-rate/": {
-    "hash": "568cb75e5289c7bc",
+    "hash": "c54234d7287547f9",
     "date": "2026-12-10"
   },
   "/glossary/data-loss-in-analytics/": {
-    "hash": "8d09342f3a1d658d",
+    "hash": "093f824833882d19",
     "date": "2026-12-10"
   },
   "/glossary/last-click-attribution/": {
-    "hash": "88f1a925540e2a39",
+    "hash": "2aeeb9ad9b736fc8",
     "date": "2026-12-10"
   },
   "/glossary/cohort/": {
-    "hash": "cb1698c78e3f8a79",
+    "hash": "5f12d825013c6f95",
     "date": "2026-12-10"
   },
   "/glossary/gdpr-analytics-compliance/": {
-    "hash": "97b44b8bfeaaef5f",
+    "hash": "18204522faa87a21",
     "date": "2026-12-10"
   },
   "/glossary/return-on-ad-spend/": {
-    "hash": "4728a5f911056ffd",
+    "hash": "6f16c2b3b2b09b74",
     "date": "2026-12-10"
   },
   "/glossary/intelligent-tracking-prevention/": {
-    "hash": "29fabe9e2639bc96",
+    "hash": "73ee693cdd346c1b",
     "date": "2026-12-10"
   },
   "/glossary/event-tracking/": {
-    "hash": "f180f0e7c343e708",
+    "hash": "82e5ded3fed6429b",
     "date": "2026-12-10"
   },
   "/glossary/attribution-model/": {
-    "hash": "3372d7daacfa3da3",
+    "hash": "0b56c2768e3b9af3",
     "date": "2026-12-10"
   },
   "/glossary/multi-touch-attribution/": {
-    "hash": "92c5602ccb564113",
+    "hash": "9dff30c849d2d0bd",
     "date": "2026-12-10"
   },
   "/glossary/revenue-attribution/": {
-    "hash": "438764ee0079a8ca",
+    "hash": "83495754a68c2f83",
     "date": "2026-12-10"
   },
   "/glossary/first-party-data-collection/": {
-    "hash": "b106382f967306bc",
+    "hash": "cffafce34d266a7d",
     "date": "2026-12-10"
   },
   "/glossary/analytics-data-residency/": {
-    "hash": "971d800827b9c8d9",
+    "hash": "979e04d09efd3126",
     "date": "2026-12-10"
   },
   "/glossary/ad-blocker-analytics-impact/": {
-    "hash": "b993704abc4ca654",
+    "hash": "a4e66244f4f101ce",
     "date": "2026-12-10"
   },
   "/glossary/funnel/": {
-    "hash": "578b4f70e86487dd",
+    "hash": "2cabda87f49d60a7",
     "date": "2026-12-10"
   },
   "/glossary/utm-parameters/": {
-    "hash": "fc1a74b24fae0626",
+    "hash": "d615b8c1fa2b6e47",
     "date": "2026-12-10"
   },
   "/glossary/legitimate-interest-analytics/": {
-    "hash": "00a23163daf23e45",
+    "hash": "ad28b5f2eb2c3b59",
     "date": "2026-12-10"
   },
   "/glossary/attribution-window/": {
-    "hash": "748e2f3a76d9abc1",
+    "hash": "985216aec43a6e87",
     "date": "2026-12-10"
   },
   "/glossary/eprivacy-directive/": {
-    "hash": "b67b74159ac8ea4c",
+    "hash": "5a77fac9f48e3e85",
     "date": "2026-12-10"
   },
   "/glossary/cookieless-analytics/": {
-    "hash": "922a8208add3594c",
+    "hash": "0192114abeea5ab1",
     "date": "2026-12-10"
   },
   "/glossary/data-sampling/": {
-    "hash": "adc952340a7e2eda",
+    "hash": "7e221d7c0325f278",
     "date": "2026-12-10"
   },
   "/for/ecommerce/": {
-    "hash": "ae05035fa4ee4de3",
+    "hash": "76b6ffcb9006e552",
     "date": "2026-12-10"
   },
   "/for/hotels/": {
-    "hash": "ea0b43e7c32e0853",
+    "hash": "9388432b41cb199c",
     "date": "2026-12-10"
   },
   "/for/healthcare/": {
-    "hash": "b182bcaf48f48232",
+    "hash": "97d42f1c999a5a73",
     "date": "2026-12-10"
   },
   "/for/cto/": {
-    "hash": "1bdef78b1b19923b",
+    "hash": "2d3b51d1d54d35ae",
     "date": "2026-12-10"
   },
   "/for/education/": {
-    "hash": "c782621ba4cf7acf",
+    "hash": "8afe5320fba7664d",
     "date": "2026-12-10"
   },
   "/for/dpo/": {
-    "hash": "b3d3d1a0433dd71b",
+    "hash": "c1ddcb29928a8359",
     "date": "2026-12-10"
   },
   "/for/cmo/": {
-    "hash": "7275a12245623dcd",
+    "hash": "0069ca6f45b86c9a",
     "date": "2026-12-10"
   },
   "/for/finance/": {
-    "hash": "045691f95b99aca8",
+    "hash": "38efc7a3a564e35c",
     "date": "2026-12-10"
   },
   "/for/agencies/": {
-    "hash": "e30508102d9dd2d0",
+    "hash": "8586712c0e61c14e",
     "date": "2026-12-10"
   },
   "/for/saas/": {
-    "hash": "79d1850ecefd0478",
+    "hash": "0c31e8d9e4cb2f89",
     "date": "2026-12-10"
   },
   "/for/media/": {
-    "hash": "a3673e1c8f84e214",
+    "hash": "073dce0eefc20a09",
     "date": "2026-12-10"
   },
   "/use-cases/ga4-migration/": {
-    "hash": "c0cc4ecad6529f1f",
+    "hash": "384d1d1bf8a505a7",
     "date": "2026-12-10"
   },
   "/use-cases/revenue-attribution/": {
-    "hash": "a51f337e33cca52f",
+    "hash": "3f1d762d65e4ceb8",
     "date": "2026-12-10"
   },
   "/use-cases/conversion-tracking/": {
-    "hash": "c42aa650f8c93ab4",
+    "hash": "1dba87b62f10cc78",
     "date": "2026-12-10"
   },
   "/case-studies/european-hotel-group/": {
@@ -772,15 +772,15 @@
     "date": "2026-05-04"
   },
   "/case-studies/palladium-hotel-group/": {
-    "hash": "337b6381e3e3994e",
-    "date": "2026-09-02"
+    "hash": "216ee755e4de9343",
+    "date": "2026-12-10"
   },
   "/case-studies/dreamplace-hotels/": {
-    "hash": "57f5e9578adc14f3",
-    "date": "2026-09-02"
+    "hash": "ee95f68ed07877a4",
+    "date": "2026-12-10"
   },
   "/blog/best-enterprise-analytics-platforms/": {
-    "hash": "08d1fe76517a3f98",
+    "hash": "3fb34162673befcd",
     "date": "2026-12-10"
   },
   "/blog/self-service-analytics-for-marketing-teams/": {
@@ -788,7 +788,7 @@
     "date": "2026-12-10"
   },
   "/blog/what-is-data-loss-in-analytics/": {
-    "hash": "4f41843966915926",
+    "hash": "505f94f175eff977",
     "date": "2026-12-10"
   },
   "/blog/the-prompt-is-born-clean/": {
@@ -796,15 +796,15 @@
     "date": "2026-12-10"
   },
   "/blog/what-is-cookieless-tracking/": {
-    "hash": "4fc6efbfc93531fa",
+    "hash": "2337546191abe14f",
     "date": "2026-12-10"
   },
   "/blog/is-adobe-analytics-gdpr-compliant/": {
-    "hash": "b576de9aef9c5211",
+    "hash": "775482eb998b4305",
     "date": "2026-12-10"
   },
   "/blog/we-measured-every-analytics-script/": {
-    "hash": "a2d97d2959cb75f8",
+    "hash": "addfda241c4d8a62",
     "date": "2026-12-10"
   },
   "/blog/best-llm-for-data-analytics/": {
@@ -820,7 +820,7 @@
     "date": "2026-12-10"
   },
   "/blog/analytics-tools-cookies-cataloged/": {
-    "hash": "f54883eee2d6ad06",
+    "hash": "8738d6e3f50a5f27",
     "date": "2026-12-10"
   },
   "/blog/residency-is-not-sovereignty/": {
@@ -828,7 +828,7 @@
     "date": "2026-12-10"
   },
   "/blog/consent-banner-impact-on-analytics/": {
-    "hash": "a743c344aab47321",
+    "hash": "fd0df28713ba7050",
     "date": "2026-12-10"
   },
   "/blog/audit-your-analytics-ai-privacy/": {
@@ -836,7 +836,7 @@
     "date": "2026-12-10"
   },
   "/blog/cookieless-analytics-explained/": {
-    "hash": "c52d0af255957fc7",
+    "hash": "32f02b54811bf9a9",
     "date": "2026-12-10"
   },
   "/blog/seal-ai-vs-bring-your-own-key/": {
@@ -848,11 +848,11 @@
     "date": "2026-12-10"
   },
   "/blog/cnil-self-assessment-published/": {
-    "hash": "de7166d539441a20",
+    "hash": "7d88133a0ed66cdf",
     "date": "2026-12-10"
   },
   "/blog/ga4-alternatives-enterprise/": {
-    "hash": "7a6881bceb4a57b7",
+    "hash": "20282e609a0e427e",
     "date": "2026-12-10"
   },
   "/blog/our-ai-got-it-wrong-in-production/": {
@@ -860,11 +860,11 @@
     "date": "2026-12-10"
   },
   "/blog/best-web-analytics-tool/": {
-    "hash": "e94479e5e9308f00",
+    "hash": "b72d6fe03265b6ca",
     "date": "2026-12-10"
   },
   "/blog/analytics-tools-http-requests/": {
-    "hash": "3247b5da73cc2fb9",
+    "hash": "c428c5bd87f7ca3c",
     "date": "2026-12-10"
   },
   "/blog/meet-seal-ai/": {
@@ -872,15 +872,15 @@
     "date": "2026-12-10"
   },
   "/blog/analytics-tools-data-sampling/": {
-    "hash": "b1897fce7186774b",
+    "hash": "558136ed1fe32bca",
     "date": "2026-12-10"
   },
   "/blog/cookieless-analytics-for-hotels/": {
-    "hash": "f7df1ecaf11f55ed",
+    "hash": "5169f4588142ec58",
     "date": "2026-12-10"
   },
   "/blog/ga4-data-sampling-problem/": {
-    "hash": "00127d4ee90b9475",
+    "hash": "dea4440ea9277a72",
     "date": "2026-12-10"
   },
   "/blog/grounding-analytics-ai/": {
@@ -888,11 +888,11 @@
     "date": "2026-12-10"
   },
   "/blog/multi-touch-attribution-complete-data/": {
-    "hash": "e7710212d7916594",
+    "hash": "65577798e5549426",
     "date": "2026-12-10"
   },
   "/blog/analytics-tools-lighthouse-scores/": {
-    "hash": "4135dac1254837d6",
+    "hash": "69a97eaf385926d5",
     "date": "2026-12-10"
   },
   "/blog/self-service-analytics-lens-ai/": {
@@ -900,11 +900,11 @@
     "date": "2026-12-10"
   },
   "/blog/gdpr-eprivacy-analytics-legal-assessment/": {
-    "hash": "8a958aaf3a93e098",
+    "hash": "064d84a1658c2e95",
     "date": "2026-12-10"
   },
   "/blog/analytics-tools-ad-blocker-test/": {
-    "hash": "49d7962d8ad2a296",
+    "hash": "50fec37ec2583a84",
     "date": "2026-12-10"
   },
   "/blog/how-we-benchmark-our-own-ai/": {
@@ -912,7 +912,7 @@
     "date": "2026-12-10"
   },
   "/blog/ai-agent-traffic-analytics/": {
-    "hash": "1c0a0bcb78b53ca3",
+    "hash": "b46d1fdecbc84a88",
     "date": "2026-12-10"
   },
   "/blog/open-weights-exit-strategy/": {
@@ -924,15 +924,15 @@
     "date": "2026-12-10"
   },
   "/blog/cookieless-analytics-for-saas/": {
-    "hash": "c19fa8ec0a4636c7",
+    "hash": "6d1ecc38c63d5e92",
     "date": "2026-12-10"
   },
   "/blog/eu-digital-omnibus-cookie-banners-analytics/": {
-    "hash": "e6f3d912ccaeaffc",
+    "hash": "d16274fb3c7ee56b",
     "date": "2026-12-10"
   },
   "/blog/gdpr-analytics-spain-faq/": {
-    "hash": "9151ca8cc2609fd7",
+    "hash": "c2c9f665d9bb4ddf",
     "date": "2026-12-10"
   },
   "/blog/three-questions-to-ask-seal-ai/": {
@@ -940,15 +940,15 @@
     "date": "2026-12-10"
   },
   "/blog/uk-pecr-analytics-exemption/": {
-    "hash": "856ece5ed9e8cadc",
+    "hash": "7917c832fb9f60c6",
     "date": "2026-12-10"
   },
   "/blog/gdpr-analytics-without-consent/": {
-    "hash": "1ea3d51cabd474f2",
+    "hash": "ffc2f8f446883b77",
     "date": "2026-12-10"
   },
   "/blog/eu-digital-omnibus-marketer-guide-2026/": {
-    "hash": "37ced1209c0cde00",
+    "hash": "bf3e7f6085aa41e4",
     "date": "2026-12-10"
   },
   "/blog/we-changed-our-ai-model-twice/": {
@@ -964,51 +964,51 @@
     "date": "2026-12-10"
   },
   "/blog/cookieless-analytics-for-ecommerce/": {
-    "hash": "5fc1fffa74f54fa9",
+    "hash": "c2bf16094b6796d4",
     "date": "2026-12-10"
   },
   "/blog/analytics-tools-external-domains/": {
-    "hash": "f06cd1a427cc3c50",
+    "hash": "0e18b3c2dcdb17d3",
     "date": "2026-12-10"
   },
   "/blog/analytics-scripts-costing-you-sales/": {
-    "hash": "b6166b688b6b871e",
+    "hash": "800be1b7e7409722",
     "date": "2026-12-10"
   },
   "/gdpr-analytics/france/": {
-    "hash": "fd478c703ac5c481",
+    "hash": "10e64921d3454bd4",
     "date": "2026-12-10"
   },
   "/gdpr-analytics/spain/": {
-    "hash": "1ca02d11e9a453bf",
+    "hash": "adfa6e22648320e3",
     "date": "2026-12-10"
   },
   "/gdpr-analytics/germany/": {
-    "hash": "5e307e0cfbcc1fbc",
+    "hash": "ac68930f8e394693",
     "date": "2026-12-10"
   },
   "/authors/rafa-jimenez/": {
-    "hash": "7803fff5e05137c7",
+    "hash": "3d01dce74af69876",
     "date": "2026-12-10"
   },
   "/platforms/woocommerce/": {
-    "hash": "48c603d5b630a8f2",
+    "hash": "75b2218859da7729",
     "date": "2026-12-10"
   },
   "/platforms/shopify/": {
-    "hash": "2a2f9a547109a148",
+    "hash": "ab76e951707c9c27",
     "date": "2026-12-10"
   },
   "/vs/ga360/": {
-    "hash": "00cc96aa9130526b",
+    "hash": "f2238039fe404daa",
     "date": "2026-12-10"
   },
   "/vs/adobe-analytics/": {
-    "hash": "41baf089ff51d37d",
+    "hash": "7d7f86c6e055ed38",
     "date": "2026-12-10"
   },
   "/vs/piwik-pro/": {
-    "hash": "b8839fbe4ee43bd4",
+    "hash": "6efd40d07db0342d",
     "date": "2026-12-10"
   },
   "/vs/ga4/": {
@@ -1016,7 +1016,7 @@
     "date": "2026-08-07"
   },
   "/vs/matomo/": {
-    "hash": "b514f6bc5f6bed3d",
+    "hash": "387a8a20b21c43e8",
     "date": "2026-12-10"
   },
   "/demo/thank-you/": {
@@ -1024,15 +1024,15 @@
     "date": "2026-12-10"
   },
   "/blog/is-matomo-gdpr-compliant/": {
-    "hash": "e909104649b5436b",
+    "hash": "1fdf6664a6c65e83",
     "date": "2026-12-10"
   },
   "/es/blog/is-matomo-gdpr-compliant/": {
-    "hash": "96966469b79ab892",
+    "hash": "717b34ce3b36853c",
     "date": "2026-12-10"
   },
   "/es/changelog/": {
-    "hash": "5a7fb71218def466",
+    "hash": "55686c2a62efee4c",
     "date": "2026-12-10"
   },
   "/es/privacy/": {
@@ -1048,27 +1048,27 @@
     "date": "2026-12-10"
   },
   "/es/gdpr-analytics/": {
-    "hash": "d683f304a5a85e22",
+    "hash": "d74b2d9d701769fb",
     "date": "2026-12-10"
   },
   "/es/gdpr-analytics/spain/": {
-    "hash": "32f453c50251d0b7",
+    "hash": "eddfc8b8b39472da",
     "date": "2026-12-10"
   },
   "/blog/data-breach-france-travail-fined-5-million/": {
-    "hash": "021cdb098c26577f",
+    "hash": "d9de32f3ede9b991",
     "date": "2026-12-10"
   },
   "/blog/ftc-personalized-pricing-enforcement-compliance-guide/": {
-    "hash": "737ffa389e79cfa7",
+    "hash": "b97e3b266add9c35",
     "date": "2026-12-10"
   },
   "/case-studies/incapto/": {
-    "hash": "fa00b5696cb476ec",
+    "hash": "e33b75f6c8b1cf6d",
     "date": "2026-12-10"
   },
   "/es/case-studies/incapto/": {
-    "hash": "63b6e8afb3de146c",
+    "hash": "56fdcef4209b1d75",
     "date": "2026-12-10"
   },
   "/blog/dpo-rejected-google-analytics-eu-alternatives/": {
@@ -1076,27 +1076,27 @@
     "date": "2026-12-10"
   },
   "/blog/demdex-analytics-cookies-guide/": {
-    "hash": "fd8b8c94bc3dc0ec",
+    "hash": "55f61fbeb5f08f52",
     "date": "2026-12-10"
   },
   "/ai-brand-monitoring/": {
-    "hash": "7848786ff7b011c2",
-    "date": "2026-10-07"
+    "hash": "f0658dd56c21c156",
+    "date": "2026-12-10"
   },
   "/es/ai-brand-monitoring/": {
-    "hash": "f0ebbd9fa80ba8f6",
-    "date": "2026-10-07"
+    "hash": "62868a76b0fc38c4",
+    "date": "2026-12-10"
   },
   "/ai-brand-monitoring/thank-you/": {
-    "hash": "87e81771c0c83e8a",
-    "date": "2026-12-08"
+    "hash": "3e929f8a3646f2cf",
+    "date": "2026-12-10"
   },
   "/es/ai-brand-monitoring/thank-you/": {
-    "hash": "b6edc4785a56e8fc",
-    "date": "2026-12-08"
+    "hash": "58631441c3472caf",
+    "date": "2026-12-10"
   },
   "/docs/mcp/": {
-    "hash": "0a82b2eb03297765",
+    "hash": "ea579e2f16ff30fa",
     "date": "2026-12-10"
   },
   "/es/mide-la-realidad/": {
@@ -1108,131 +1108,131 @@
     "date": "2026-09-13"
   },
   "/data-studio/": {
-    "hash": "adf956ec80f9090b",
+    "hash": "b7ab9761742422b9",
     "date": "2026-12-10"
   },
   "/blog/consent-mode-measured-vs-modelled/": {
-    "hash": "a0aae01f320b4ec0",
+    "hash": "37080a4d0efbb4fc",
     "date": "2026-12-10"
   },
   "/blog/ga4-vs-piwik-pro-vs-sealmetrics/": {
-    "hash": "b6bd1c629fb57034",
+    "hash": "c47a1c893dc25a85",
     "date": "2026-12-10"
   },
   "/blog/last-click-vs-modelled-attribution/": {
-    "hash": "d7c122821e41931f",
+    "hash": "cb6a1a1519e017a5",
     "date": "2026-12-10"
   },
   "/blog/measure-roas-after-cookie-consent/": {
-    "hash": "f9e70025cd20dbe9",
+    "hash": "dbf6a2ff5c930e5b",
     "date": "2026-12-10"
   },
   "/blog/meta-ads-conversions-vs-crm/": {
-    "hash": "4207b6a81ef3b7b4",
+    "hash": "3eaa975ca025710a",
     "date": "2026-12-10"
   },
   "/blog/server-side-tracking-gdpr/": {
-    "hash": "dfa0c0932ac33903",
+    "hash": "5f4f5cac398e297e",
     "date": "2026-12-10"
   },
   "/blog/why-ga4-shows-direct-none/": {
-    "hash": "1a92a593a152d571",
+    "hash": "ec7dad2bed4e32d6",
     "date": "2026-12-10"
   },
   "/es/blog/consent-mode-measured-vs-modelled/": {
-    "hash": "5bd730e51c8fa37f",
+    "hash": "d012238040473900",
     "date": "2026-12-10"
   },
   "/es/blog/cookieless-analytics-for-ecommerce/": {
-    "hash": "4343860bc25e8e5d",
+    "hash": "ed9c62efc8744b0e",
     "date": "2026-12-10"
   },
   "/es/blog/cookieless-analytics-for-hotels/": {
-    "hash": "5ec012f58784c83e",
+    "hash": "125d45cf61fac76e",
     "date": "2026-12-10"
   },
   "/es/blog/ga4-vs-piwik-pro-vs-sealmetrics/": {
-    "hash": "5405a584958098a5",
+    "hash": "ffdbe3982b1976b3",
     "date": "2026-12-10"
   },
   "/es/blog/last-click-vs-modelled-attribution/": {
-    "hash": "e82873db0f3a305a",
+    "hash": "b37f3295d0d44aca",
     "date": "2026-12-10"
   },
   "/es/blog/measure-roas-after-cookie-consent/": {
-    "hash": "6ce1fe84adef97f6",
+    "hash": "4b882b4df6760e0d",
     "date": "2026-12-10"
   },
   "/es/blog/meta-ads-conversions-vs-crm/": {
-    "hash": "6a4e5a993e889886",
+    "hash": "2a333a6c0be0f949",
     "date": "2026-12-10"
   },
   "/es/blog/server-side-tracking-gdpr/": {
-    "hash": "6cdb7d771940e64e",
+    "hash": "0cb5722e7c616010",
     "date": "2026-12-10"
   },
   "/es/blog/why-ga4-shows-direct-none/": {
-    "hash": "4069607dcccdc701",
+    "hash": "c20a0e3745774b75",
     "date": "2026-12-10"
   },
   "/es/integrations/bigquery/": {
-    "hash": "182fd253effec380",
+    "hash": "83a577b750b4c2d7",
     "date": "2026-12-10"
   },
   "/es/integrations/google-ads/": {
-    "hash": "5b238be75138afd1",
+    "hash": "ee02081343c90ed6",
     "date": "2026-12-10"
   },
   "/es/integrations/meta-ads/": {
-    "hash": "54c8b52ee085e4e0",
+    "hash": "8afd185c74cdfcbb",
     "date": "2026-12-10"
   },
   "/es/platforms/magento/": {
-    "hash": "18b307507f647026",
+    "hash": "8a3a1e4235595822",
     "date": "2026-12-10"
   },
   "/es/platforms/shopify/": {
-    "hash": "2ea4ef59b421059b",
+    "hash": "472790dbea1367cc",
     "date": "2026-12-10"
   },
   "/es/platforms/woocommerce/": {
-    "hash": "ecc364d97c2b3427",
+    "hash": "8bcff22471d9f0ee",
     "date": "2026-12-10"
   },
   "/es/use-cases/revenue-attribution/": {
-    "hash": "11361815c7c418d4",
+    "hash": "1cf6868138b871d7",
     "date": "2026-12-10"
   },
   "/es/use-cases/single-source-of-truth/": {
-    "hash": "c841964188f31c7e",
+    "hash": "6b98d1aea411675f",
     "date": "2026-12-10"
   },
   "/integrations/bigquery/": {
-    "hash": "3c66d4997f782300",
+    "hash": "3763fbea5d52c3f7",
     "date": "2026-12-10"
   },
   "/integrations/google-ads/": {
-    "hash": "99e00f3260681a04",
+    "hash": "78d7ede8c625b123",
     "date": "2026-12-10"
   },
   "/integrations/meta-ads/": {
-    "hash": "112ee011ce2847c9",
+    "hash": "ae804065fe740884",
     "date": "2026-12-10"
   },
   "/platforms/magento/": {
-    "hash": "b074b807c13347ad",
+    "hash": "795e9eccde1b0c14",
     "date": "2026-12-10"
   },
   "/use-cases/single-source-of-truth/": {
-    "hash": "e6e67c253e1c9876",
+    "hash": "b89c919cad291d4a",
     "date": "2026-12-10"
   },
   "/es/for/multi-brand-retailers/": {
-    "hash": "e179b700dfa1edfc",
+    "hash": "503e73308e81ac95",
     "date": "2026-12-10"
   },
   "/for/multi-brand-retailers/": {
-    "hash": "d59d433973b246d3",
+    "hash": "1d420bc95c9e044e",
     "date": "2026-12-10"
   },
   "/ai-analytics/prompts/": {
@@ -1244,27 +1244,27 @@
     "date": "2026-12-10"
   },
   "/es/glossary/consent-mode-v2/": {
-    "hash": "43d9e2e9b84b8767",
+    "hash": "754b095fdcb563fa",
     "date": "2026-12-10"
   },
   "/es/platforms/opencart/": {
-    "hash": "2c3bd2d9be66dc1e",
+    "hash": "cfe016c193fac036",
     "date": "2026-12-10"
   },
   "/es/platforms/prestashop/": {
-    "hash": "bc356e2079c42558",
+    "hash": "aec6b6a1396cc22d",
     "date": "2026-12-10"
   },
   "/platforms/opencart/": {
-    "hash": "9d25d2370f1360de",
+    "hash": "f90b62308c0a187c",
     "date": "2026-12-10"
   },
   "/platforms/prestashop/": {
-    "hash": "0a072af1e25a4020",
+    "hash": "f29971a7ed122e51",
     "date": "2026-12-10"
   },
   "/es/data-studio/": {
-    "hash": "80ec3223eb7221e7",
+    "hash": "9cafbec7a4ce6916",
     "date": "2026-12-10"
   },
   "/es/cuenta-gratis/": {
@@ -1276,11 +1276,11 @@
     "date": "2026-12-09"
   },
   "/blog/why-ga4-misses-traffic/": {
-    "hash": "d300147752401d6c",
+    "hash": "8130ea8ec228b52c",
     "date": "2026-12-10"
   },
   "/es/blog/why-ga4-misses-traffic/": {
-    "hash": "27a5a481e6714a33",
+    "hash": "f4a310eef0e01df1",
     "date": "2026-12-10"
   },
   "/about-us/": {
@@ -1400,8 +1400,8 @@
     "date": "2026-09-23"
   },
   "/es/ai-brand-monitoring/hoteles-mallorca/": {
-    "hash": "c171399f829ec8a2",
-    "date": "2026-12-05"
+    "hash": "22fdb212da94ffbd",
+    "date": "2026-12-10"
   },
   "/es/que-dicen-las-ia/": {
     "hash": "5e0a8937741a9036",
@@ -1460,7 +1460,7 @@
     "date": "2026-12-10"
   },
   "/design-system/": {
-    "hash": "55b76b5c64cebece",
+    "hash": "d2119e80db30e69d",
     "date": "2026-12-10"
   },
   "/docs/api/quick-start/": {
@@ -2564,39 +2564,39 @@
     "date": "2026-12-10"
   },
   "/blog/cookie-banner-ghosting-data-loss/": {
-    "hash": "b645f3c7fe91c62c",
+    "hash": "0aa2861f8d3712be",
     "date": "2026-12-10"
   },
   "/blog/cookieless-analytics-guide/": {
-    "hash": "da2850e627b3a816",
+    "hash": "3381c209dc4ddf07",
     "date": "2026-12-10"
   },
   "/blog/cookieless-analytics-vs-cookie-based/": {
-    "hash": "f6092788bc392328",
+    "hash": "b011bd900938e91c",
     "date": "2026-12-10"
   },
   "/blog/cookieless-tracking-technical-deep-dive/": {
-    "hash": "d760741e60bebd24",
+    "hash": "9a73ae8fa24847f0",
     "date": "2026-12-10"
   },
   "/blog/eu-digital-omnibus-regulation-cookie-consent-changes/": {
-    "hash": "b9090e79770d171f",
+    "hash": "92e1bc7276aa7d64",
     "date": "2026-12-10"
   },
   "/blog/gdpr-compliant-analytics-framework/": {
-    "hash": "d39e9eca5aa9483e",
+    "hash": "841ea702d2da219e",
     "date": "2026-12-10"
   },
   "/blog/google-analytics-vs-sealmetrics/": {
-    "hash": "5d31c16f7dfdad24",
+    "hash": "eb46e54428d039f5",
     "date": "2026-12-10"
   },
   "/blog/long-term-analytics-data-retention/": {
-    "hash": "64e869651ce38d76",
+    "hash": "3ed1cffa37c6a44a",
     "date": "2026-12-10"
   },
   "/blog/privacy-first-analytics-2025/": {
-    "hash": "1df3a8be681bb349",
+    "hash": "9a0594f7dbc6192c",
     "date": "2026-12-10"
   },
   "/blog/seal-ai-private-launch/": {
@@ -2604,7 +2604,7 @@
     "date": "2026-12-10"
   },
   "/blog/sealmetrics-vs-plausible/": {
-    "hash": "25f7ee6ff851e9c9",
+    "hash": "59e3828ddd13bd3b",
     "date": "2026-12-10"
   },
   "/es/privacy-template/": {
@@ -2616,7 +2616,7 @@
     "date": "2026-12-10"
   },
   "/blog/cookieless-analytics-for-dtc/": {
-    "hash": "7dda294da5b9b32d",
+    "hash": "203d98d6561d09aa",
     "date": "2026-12-10"
   },
   "/docs/faq/cookieless-analytics/": {
@@ -2636,15 +2636,15 @@
     "date": "2026-12-10"
   },
   "/es/blog/cookieless-analytics-for-dtc/": {
-    "hash": "91c7af53987ef2fa",
+    "hash": "d7f51b3fdf340c40",
     "date": "2026-12-10"
   },
   "/alternatives/piwik-pro/": {
-    "hash": "4dde1ba62bcc1aa3",
+    "hash": "367fc45128e17bc9",
     "date": "2026-12-10"
   },
   "/es/alternatives/piwik-pro/": {
-    "hash": "b6a303e967619450",
+    "hash": "e6add97a7f22e8ca",
     "date": "2026-12-10"
   },
   "/docs/security-privacy/when-consent-is-required/": {
@@ -2652,83 +2652,91 @@
     "date": "2026-12-10"
   },
   "/es/cuando-hace-falta-consentimiento/": {
-    "hash": "9e394effde2d4f87",
+    "hash": "5aef0cf4869a8dc2",
     "date": "2026-12-10"
   },
   "/when-is-consent-required/": {
-    "hash": "93a2aa3b84d66371",
+    "hash": "68c80cc371823d8a",
     "date": "2026-12-10"
   },
   "/blog/from-cookieless-to-verified-analytics/": {
-    "hash": "f73a768274393aba",
+    "hash": "fbe481bbafe7cd6a",
     "date": "2026-12-10"
   },
   "/es/blog/from-cookieless-to-verified-analytics/": {
-    "hash": "993b92bf2de2928f",
+    "hash": "a2d6e23522848393",
     "date": "2026-12-10"
   },
   "/ai-agents/": {
-    "hash": "a7558f60572b511a",
+    "hash": "d0407e8833297ee5",
     "date": "2026-12-10"
   },
   "/ai-agents/measured-data/": {
-    "hash": "e87d9866dce05fa8",
+    "hash": "cbe9f2e975eb7931",
     "date": "2026-12-10"
   },
   "/es/agentes-ia/datos-medidos/": {
-    "hash": "697f0075900c63b2",
+    "hash": "6f84dcf133065245",
     "date": "2026-12-10"
   },
   "/es/agentes-ia/": {
-    "hash": "4c3dcd029f48543e",
+    "hash": "54752c0f246cd592",
     "date": "2026-12-10"
   },
   "/es/analitica-verificada/": {
-    "hash": "fa4d5a3c2c636bb7",
+    "hash": "6777c86e2bebbcb4",
     "date": "2026-12-10"
   },
   "/es/glossary/mcp/": {
-    "hash": "78e42ba9f5eb928a",
+    "hash": "9e8adbc9643e0c75",
     "date": "2026-12-10"
   },
   "/es/glossary/verified-analytics/": {
-    "hash": "2a415ced1d8923cf",
+    "hash": "64acb6620c00d117",
     "date": "2026-12-10"
   },
   "/glossary/mcp/": {
-    "hash": "295b796f345ad0e7",
+    "hash": "217af5b5d930320a",
     "date": "2026-12-10"
   },
   "/glossary/verified-analytics/": {
-    "hash": "780898c057a9778d",
+    "hash": "6c7cf8143ea255ca",
     "date": "2026-12-10"
   },
   "/verified-analytics/": {
-    "hash": "ffa14bc90e245cb9",
+    "hash": "ea22458817627d66",
     "date": "2026-12-10"
   },
   "/ai-agents/real-time/": {
-    "hash": "0774b5e6cd83e230",
+    "hash": "7776399dec270bc4",
     "date": "2026-12-10"
   },
   "/es/agentes-ia/datos-en-tiempo-real/": {
-    "hash": "e49d9c909eb3bd04",
+    "hash": "1fb47750251bb933",
     "date": "2026-12-10"
   },
   "/ai-agents/clear-semantics/": {
-    "hash": "d018760643f7f631",
+    "hash": "3de4b4fe09524ef6",
     "date": "2026-12-10"
   },
   "/es/agentes-ia/datos-sin-ambiguedad/": {
-    "hash": "ab8b281788d67734",
+    "hash": "6377c023bed59c6a",
     "date": "2026-12-10"
   },
   "/blog/real-time-data-black-friday/": {
-    "hash": "20eeb4c4b374300d",
+    "hash": "f7da9f4e5a3463bf",
     "date": "2026-12-10"
   },
   "/es/blog/real-time-data-black-friday/": {
-    "hash": "95871a26f43ff2c8",
+    "hash": "be63e85dfa750c79",
+    "date": "2026-12-10"
+  },
+  "/es/empieza/": {
+    "hash": "6b071624119d9c6a",
+    "date": "2026-12-10"
+  },
+  "/start/": {
+    "hash": "b1e37c2fa3600020",
     "date": "2026-12-10"
   }
 }

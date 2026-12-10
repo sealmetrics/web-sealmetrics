@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Fragment } from "react";
 import { Container, Eyebrow, H1, Section } from "@/components/v5";
+import { startHref, startLabel } from "@/lib/start";
 
 type Locale = "en" | "es";
 
@@ -13,8 +14,8 @@ export function VsGA4HeroV3({ locale = "en" as Locale }) {
         h1Em: "40%",
         h1Post: " de tu tráfico. Sealmetrics no usa cookies.",
         lede: "GA4 funciona bien para lo que Google necesita. No para el CMO que defiende un presupuesto de 2M€. Esta es la comparación honesta — y por qué la mayoría de equipos eCommerce corren los dos en paralelo.",
-        ctaA: "Empieza gratis",
-        ctaB: "Reserva una demo",
+        ctaA: "Ver precios",
+        ctaB: startLabel("es"),
         micro: "1M de eventos gratis · Sin tarjeta · Setup en 5–30 min según plataforma",
       }
     : {
@@ -23,8 +24,8 @@ export function VsGA4HeroV3({ locale = "en" as Locale }) {
         h1Em: "40%",
         h1Post: " of your traffic. Sealmetrics is cookieless.",
         lede: "GA4 works fine for what Google needs. Not for the CMO defending a €2M budget. This is the honest comparison — and why most eCommerce teams end up running both in parallel.",
-        ctaA: "Start free",
-        ctaB: "Book a demo",
+        ctaA: "See pricing",
+        ctaB: startLabel("en"),
         micro: "First 1M events free · No card · 5–30 min setup by platform",
       };
 
@@ -43,13 +44,13 @@ export function VsGA4HeroV3({ locale = "en" as Locale }) {
         </p>
         <div data-md="skip" className="flex flex-wrap justify-center gap-3 mt-9">
           <Link
-            href={locale === "es" ? "/es/demo" : "/demo"}
+            href={startHref(locale)}
             className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
           >
             {t.ctaB} →
           </Link>
           <a
-            href="https://my.sealmetrics.com/register"
+            href={locale === "es" ? "/es/pricing/" : "/pricing/"}
             className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill border border-line-light-2 px-6 text-small font-medium text-ink no-underline transition hover:bg-paper-white"
           >
             {t.ctaA}

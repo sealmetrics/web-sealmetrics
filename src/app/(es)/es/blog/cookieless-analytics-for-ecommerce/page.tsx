@@ -305,7 +305,7 @@ export default function CookielessAnalyticsForEcommercePageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Meta dice 340, Shopify 180 y GA4 120? En la demo contrastamos tus cifras con los pedidos reales de tu tienda, en directo."
+            hook="¿Meta dice 340, Shopify 180 y GA4 120? Pon Sealmetrics en tu tienda y contrasta las cifras con tus pedidos reales."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

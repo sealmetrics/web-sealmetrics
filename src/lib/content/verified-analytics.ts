@@ -455,7 +455,7 @@ export const verifiedAnalytics: Record<L, Page> = {
     crumbSchema: [{ name: "Verified analytics for AI agents", url: "/verified-analytics" }],
     ownerLine: OWNER.en,
     cta: {
-      hook: "Before an agent works on your data, check the data. Open a free account (1 million human events in total, no card), connect your assistant and compare its answer with your orders.",
+      hook: "Before an agent works on your data, check the data. Connect Sealmetrics to your assistant, create the account there and compare its answer with your orders. No card; the first million human events are free, in total.",
     },
   },
   es: {
@@ -559,7 +559,7 @@ export const verifiedAnalytics: Record<L, Page> = {
     crumbSchema: [{ name: "Analítica verificada para agentes de IA", url: "/es/analitica-verificada" }],
     ownerLine: OWNER.es,
     cta: {
-      hook: "Antes de que un agente trabaje con tus datos, comprueba los datos. Abre una cuenta gratis (1 millón de eventos humanos en total, sin tarjeta), conecta tu asistente y compara su respuesta con tus pedidos.",
+      hook: "Antes de que un agente trabaje con tus datos, comprueba los datos. Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y compara su respuesta con tus pedidos. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
     },
   },
 };
@@ -667,8 +667,8 @@ export const hub: Record<L, Page> = {
     crumbSchema: [{ name: "Verified analytics for AI agents", url: "/ai-agents" }],
     ownerLine: OWNER.en,
     cta: {
-      hook: "Open a free account, connect your assistant and check its answers against your own orders. The free account has 1 million human events in total and needs no card.",
-      secondary: { href: "/demo", label: "Book a demo" },
+      hook: "Connect Sealmetrics to your assistant, create the account there and check its answers against your own orders. No card; the first million human events are free, in total.",
+      secondary: { href: "/pricing/", label: "See pricing" },
     },
   },
   es: {
@@ -769,8 +769,8 @@ export const hub: Record<L, Page> = {
     crumbSchema: [{ name: "Analítica verificada para agentes de IA", url: "/es/agentes-ia" }],
     ownerLine: OWNER.es,
     cta: {
-      hook: "Abre una cuenta gratis, conecta tu asistente y comprueba sus respuestas con tus propios pedidos. La cuenta gratuita tiene 1 millón de eventos humanos en total y no pide tarjeta.",
-      secondary: { href: "/es/demo", label: "Reserva una demo" },
+      hook: "Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y comprueba sus respuestas con tus propios pedidos. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+      secondary: { href: "/es/pricing/", label: "Ver precios" },
     },
   },
 };
@@ -872,8 +872,8 @@ export const pillar1: Record<L, Page> = {
     ],
     ownerLine: OWNER.en,
     cta: {
-      hook: "Do not take the difference on trust. Open a free account, connect your assistant and compare its totals with your store export. The free account has 1 million human events in total and needs no card.",
-      secondary: { href: "/demo", label: "Book a demo" },
+      hook: "Do not take the difference on trust. Connect Sealmetrics to your assistant, create the account there and compare its totals with your store export. No card; the first million human events are free, in total.",
+      secondary: { href: "/pricing/", label: "See pricing" },
     },
   },
   es: {
@@ -966,8 +966,8 @@ export const pillar1: Record<L, Page> = {
     ],
     ownerLine: OWNER.es,
     cta: {
-      hook: "No des la diferencia por buena sin más. Abre una cuenta gratis, conecta tu asistente y compara sus totales con la exportación de tu tienda. La cuenta gratuita tiene 1 millón de eventos humanos en total y no pide tarjeta.",
-      secondary: { href: "/es/demo", label: "Reserva una demo" },
+      hook: "No des la diferencia por buena sin más. Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y compara sus totales con la exportación de tu tienda. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+      secondary: { href: "/es/pricing/", label: "Ver precios" },
     },
   },
 };
@@ -1090,8 +1090,8 @@ export const pillar2: Record<L, Page> = {
     ],
     ownerLine: OWNER.en,
     cta: {
-      hook: "Check the freshness on your own site. Open a free account, visit a page and watch it arrive in the report. The free account has 1 million human events in total and needs no card.",
-      secondary: { href: "/demo", label: "Book a demo" },
+      hook: "Check the freshness on your own site. Create the account from your assistant, install the tracking code, visit a page and watch it arrive in the report. No card; the first million human events are free, in total.",
+      secondary: { href: "/pricing/", label: "See pricing" },
     },
   },
   es: {
@@ -1204,8 +1204,8 @@ export const pillar2: Record<L, Page> = {
     ],
     ownerLine: OWNER.es,
     cta: {
-      hook: "Comprueba la frescura en tu propia web. Abre una cuenta gratis, visita una página y mírala llegar al informe. La cuenta gratuita tiene 1 millón de eventos humanos en total y no pide tarjeta.",
-      secondary: { href: "/es/demo", label: "Reserva una demo" },
+      hook: "Comprueba la frescura en tu propia web. Crea la cuenta desde tu asistente, instala el código de seguimiento, visita una página y mírala llegar al informe. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+      secondary: { href: "/es/pricing/", label: "Ver precios" },
     },
   },
 };
@@ -1319,8 +1319,8 @@ export const pillar3: Record<L, Page> = {
     ],
     ownerLine: OWNER.en,
     cta: {
-      hook: "Read the definitions with your own agent. Open a free account, connect your assistant and ask it what a figure means. The free account has 1 million human events in total and needs no card.",
-      secondary: { href: "/demo", label: "Book a demo" },
+      hook: "Read the definitions with your own agent. Connect Sealmetrics to your assistant, create the account there and ask it what a figure means. No card; the first million human events are free, in total.",
+      secondary: { href: "/pricing/", label: "See pricing" },
     },
   },
   es: {
@@ -1424,8 +1424,8 @@ export const pillar3: Record<L, Page> = {
     ],
     ownerLine: OWNER.es,
     cta: {
-      hook: "Lee las definiciones con tu propio agente. Abre una cuenta gratis, conecta tu asistente y pregúntale qué significa una cifra. La cuenta gratuita tiene 1 millón de eventos humanos en total y no pide tarjeta.",
-      secondary: { href: "/es/demo", label: "Reserva una demo" },
+      hook: "Lee las definiciones con tu propio agente. Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y pregúntale qué significa una cifra. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+      secondary: { href: "/es/pricing/", label: "Ver precios" },
     },
   },
 };
@@ -1452,7 +1452,7 @@ export const glossary = {
       learn: { prefix: "Full definition and criteria:", label: "Verified analytics for AI agents", href: "/verified-analytics" },
       updated: "Updated 10 December 2026. Owner: Sealmetrics Content team.",
       quick: [`${DEFINITION.en} ${CAVEAT.en}`],
-      cta: "Check the data before an agent works on it. Open a free account and compare the answers with your own orders.",
+      cta: "Check the data before an agent works on it. Connect Sealmetrics to your assistant, create the account there and compare the answers with your own orders.",
     },
     es: {
       h1: "Analítica verificada",
@@ -1470,7 +1470,7 @@ export const glossary = {
       learn: { prefix: "Definición completa y criterios:", label: "Analítica verificada para agentes de IA", href: "/es/analitica-verificada" },
       updated: "Actualizado el 10 de diciembre de 2026. Responsable: equipo de Content de Sealmetrics.",
       quick: [`${DEFINITION.es} ${CAVEAT.es}`],
-      cta: "Comprueba los datos antes de que un agente trabaje con ellos. Abre una cuenta gratis y compara las respuestas con tus propios pedidos.",
+      cta: "Comprueba los datos antes de que un agente trabaje con ellos. Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y compara las respuestas con tus propios pedidos.",
     },
   },
   mcp: {

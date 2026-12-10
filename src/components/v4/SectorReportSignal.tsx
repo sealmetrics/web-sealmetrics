@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { START_PATH } from "@/lib/start";
 import { BrandReportForm } from "@/components/forms/BrandReportForm";
 import { StudyDownloadForm } from "@/components/forms/StudyDownloadForm";
 import type { SectorReport } from "@/lib/content/sector-reports";
@@ -273,7 +274,7 @@ export function SectorReportSignal({ report, t }: { report: SectorReport; t: Sec
         <h2>{t.finalTitle}</h2>
         <p>{t.finalBody}</p>
         <div data-md="skip" className="sig-brand-actions">
-          <Link className="sig-brand-button" href="/es/demo/">
+          <Link className="sig-brand-button" href={START_PATH.es}>
             {t.finalCta}
             <Arrow />
           </Link>

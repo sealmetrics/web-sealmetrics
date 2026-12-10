@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/education — vertical engine, regulated audience (universities, business
@@ -248,10 +249,10 @@ export const educationEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Recruitment measurement review",
-    title: <>Bring admissions.<br /><em>Bring counsel too.</em></>,
-    body: "Thirty minutes with the person responsible for the implementation: the data inventory, what your site should never send, and how enquiries and applications are measured by channel.",
-    primary: { label: "Book a recruitment measurement review", href: "/demo/" },
+    tag: "Get started",
+    title: <>Start with admissions.<br /><em>And with counsel.</em></>,
+    body: "Agree with counsel what your site must never send. Then connect Sealmetrics to your assistant, create the account there and measure enquiries and applications by channel. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "Read the security overview", href: "/security/" },
   },
 };
@@ -443,10 +444,10 @@ export const educationEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de medición de captación",
-    title: <>Trae a admisiones.<br /><em>Y a tu asesoría.</em></>,
-    body: "Treinta minutos con la persona responsable de la implantación: el inventario de datos, lo que tu web no debe enviar nunca y cómo se miden por canal las peticiones y las solicitudes.",
-    primary: { label: "Reservar una revisión de captación", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Empieza con admisiones.<br /><em>Y con tu asesoría.</em></>,
+    body: "Acuerda con tu asesoría lo que tu web no debe enviar nunca. Después conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y mide por canal las peticiones y las solicitudes. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Leer la visión general de seguridad", href: "/es/security/" },
   },
 };

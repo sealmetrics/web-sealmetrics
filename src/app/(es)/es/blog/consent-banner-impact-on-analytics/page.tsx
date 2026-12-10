@@ -245,7 +245,7 @@ export default function ConsentBannerImpactPageEs() {
 
         <CommercialModule
           locale="es"
-          hook="¿Cuánto tráfico te está borrando el banner — el 40%, el 60%? Ve en una demo cómo es una medición agregada, sin cookies y sin guardar nada en el dispositivo."
+          hook="¿Cuánto tráfico te está borrando el banner — el 40%, el 60%? Mira en tu propia web cómo es una medición agregada, sin cookies y sin guardar nada en el dispositivo."
         />
 
         <div className="mt-16 pt-10 border-t border-warm-100">

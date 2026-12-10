@@ -115,10 +115,10 @@ export default function Page() {
 
       <FinalCtaSharedV3
         locale="es"
-        titleEn={<>Talk to the founder.</>}
-        titleEs={<>Habla directamente con <em className="italic-accent">el founder.</em></>}
-        ledeEn="30-minute walkthrough. Rafa personally runs every sales call."
-        ledeEs="30 min de walkthrough. Rafa lleva personalmente cada llamada de ventas."
+        titleEn={<>Start on your own site.</>}
+        titleEs={<>Empieza en <em className="italic-accent">tu propia web.</em></>}
+        ledeEn="Connect Sealmetrics to your assistant and create the account there. No card; the first million human events are free, in total."
+        ledeEs="Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

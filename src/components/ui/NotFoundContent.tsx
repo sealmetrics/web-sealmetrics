@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { pushEvent } from "@/lib/analytics";
 
 /**
@@ -42,12 +43,12 @@ export function NotFoundContent() {
           >
             Go to homepage →
           </Link>
-          <a
-            href="https://my.sealmetrics.com/register"
+          <Link
+            href={START_PATH.en}
             className="inline-flex items-center gap-2 px-7 py-4 border border-line-light-2 text-ink rounded-box text-small font-semibold no-underline hover:bg-paper-white transition-colors"
           >
-            Start free
-          </a>
+            {START_LABEL.en}
+          </Link>
         </div>
         <div className="mt-10 flex flex-wrap justify-center gap-x-5 gap-y-2 text-small">
           {[

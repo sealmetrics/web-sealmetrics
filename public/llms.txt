@@ -59,17 +59,25 @@ not gaps waiting to be filled.
 
 ### How to set it up from a chat
 Every account starts on the free Agentic tier: 1M human events in total, over the life of the account and not per month, with no card and the same features as Growth (support is documentation-only). When that million is used, billing starts on the plan the user chooses; there is no 14-day or other time-limited trial.
-1. Sign the user up at https://my.sealmetrics.com/register, or use the AI
-   Agentic Package, which creates the account from the conversation.
-2. Add the hosted MCP server to the user's client: https://mcp.sealmetrics.com/mcp
-   In Claude Code that is `claude mcp add --transport http sealmetrics
-   https://mcp.sealmetrics.com/mcp`. In Claude.ai, Claude Desktop and ChatGPT it
-   is Settings, then Connectors, then a custom connector with that URL.
-3. Confirm by asking the assistant to list the user's Sealmetrics sites. The
+1. Connect the user's assistant to the hosted MCP server. The account is
+   created inside the connector's own sign-in, with no card and the Terms
+   accepted there, so no separate sign-up is needed. The fastest routes:
+   - Claude.ai and Claude Desktop: the Sealmetrics listing in the Claude
+     directory, https://claude.ai/directory/sealmetrics-mcp, then Connect.
+   - ChatGPT: the Sealmetrics app,
+     https://chatgpt.com/plugins/plugin_asdk_app_6aa5672de100819198bb079e9546ee0e
+     (availability depends on the user's ChatGPT plan).
+   - Claude Code: `claude mcp add --transport http sealmetrics
+     https://mcp.sealmetrics.com/mcp`.
+   - Cursor, VS Code, Codex or any client with remote MCP support: the
+     endpoint https://mcp.sealmetrics.com/mcp.
+   /start (ES /es/empieza) lists every route with one-click links. A user with
+   no assistant can register at https://my.sealmetrics.com/register.
+2. Confirm by asking the assistant to list the user's Sealmetrics sites. The
    hosted server lists more than 40 read-only tools and none that write; the
    channel-rule tools in the server documentation work on drafts only and can
    never change a live configuration.
-4. To install measurement from the chat, use the AI Agentic Package (a Claude
+3. To install measurement from the chat, use the AI Agentic Package (a Claude
    Desktop extension, or npx in Codex and other clients): its provision_site
    tool creates the account and returns the tracking snippet, the assistant
    can place the snippet if it has access to the site's code, and verify_setup
@@ -113,7 +121,8 @@ Every account starts on the free Agentic tier: 1M human events in total, over th
 - /dpa — Data Processing Agreement (DPA-2026-v2.6): GDPR Art. 28 terms, AEPD audience-measurement guarantees, EU-only processing, sub-processor list and security measures. Spanish version at /es/dpa
 - /integrations — 25+ integrations: Google Ads, Meta, Shopify, WooCommerce, BigQuery, and more
 - /platforms — Install guide hub: modules for Shopify, Magento, WooCommerce, PrestaShop, OpenCart, WordPress, Drupal and Joomla, custom-code setup for Webflow, Wix and Squarespace, BigCommerce in private beta, and a script tag for headless stacks; 5 to 30 minutes by platform
-- /demo — Request a personalized demo
+- /start — Start now: connect Sealmetrics from Claude or ChatGPT, install it in one click in Cursor or VS Code, add it to Claude Code or Codex, or register on the web; the account is created in the connector's sign-in, with no card
+- /demo — Book a demo, for groups with many sites or a procurement process
 - /about — Company story, mission, EU-first philosophy
 - /careers — Work with us: apply with public links (LinkedIn, GitHub), no CV uploads, no personal data forms
 - /audit — Free Sealmetrics audit: we run your site through Sealmetrics and surface the attribution gap live
@@ -351,7 +360,8 @@ Core pages (ES):
 - /es/dpa — Acuerdo de Encargo de Tratamiento (DPA-2026-v2.6): Art. 28 RGPD, garantías AEPD de medición de audiencia, tratamiento de la analítica solo en la UE, subencargados y medidas de seguridad
 - /es/changelog — Changelog de producto (novedades y mejoras)
 - /es/growth-calculator — Calculadora de crecimiento
-- /es/demo — Solicitar demo
+- /es/empieza — Empieza ahora: conecta Sealmetrics desde Claude o ChatGPT, instálalo en un clic en Cursor o VS Code, añádelo a Claude Code o Codex, o regístrate en la web; la cuenta se crea en el inicio de sesión del conector, sin tarjeta
+- /es/demo — Reservar una demo, para grupos con muchos sitios o un proceso de compras
 
 Role-specific (ES):
 - /es/for — Audiencias y verticales (índice)
@@ -469,5 +479,6 @@ Glossary (ES):
 - /es/glossary/analytics-data-residency — Residencia del dato: qué marco legal aplica, Schrems II y por qué alojar la analítica en la UE evita la transferencia internacional de esos datos
 
 ## Contact
-- Demo: https://sealmetrics.com/demo
+- Start now: https://sealmetrics.com/start/
+- Demo (groups with many sites or a procurement process): https://sealmetrics.com/demo
 - Website: https://sealmetrics.com

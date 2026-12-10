@@ -129,9 +129,7 @@ export default function RealTimeBlackFridayEsPage() {
           </div>
 
           <CommercialModule locale="es"
-            hook="Compruébalo con tu propio agente. Abre una cuenta gratis (1 millón de eventos humanos en total, sin tarjeta), conecta tu asistente y mira la marca Last hit tras tu próxima visita."
-            primaryHref="https://my.sealmetrics.com/register"
-            primaryLabel="Abrir mi cuenta gratis"
+            hook="Compruébalo con tu propio agente. Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y mira la marca Last hit tras tu próxima visita. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

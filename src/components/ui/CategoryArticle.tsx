@@ -271,8 +271,6 @@ export function CategoryArticle(p: CategoryPageProps) {
           <CommercialModule
             locale={p.locale}
             hook={p.cta.hook}
-            primaryHref="https://my.sealmetrics.com/register"
-            primaryLabel={es ? "Abrir mi cuenta gratis" : "Open my free account"}
             secondaryHref={p.cta.secondary?.href}
             secondaryLabel={p.cta.secondary?.label}
           />
@@ -339,8 +337,6 @@ export function GlossaryArticle(p: {
           <CommercialModule
             locale={p.locale}
             hook={p.cta}
-            primaryHref="https://my.sealmetrics.com/register"
-            primaryLabel={es ? "Abrir mi cuenta gratis" : "Open my free account"}
           />
           <RelatedGlossaryTerms slug={p.slug} locale={p.locale} />
           <div className="mt-10 pt-6 border-t border-warm-100">

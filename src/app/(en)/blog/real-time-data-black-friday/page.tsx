@@ -130,9 +130,7 @@ export default function RealTimeBlackFridayPage() {
           </div>
 
           <CommercialModule
-            hook="Check it with your own agent. Open a free account (1 million human events in total, no card), connect your assistant and look at the Last hit stamp after your next visit."
-            primaryHref="https://my.sealmetrics.com/register"
-            primaryLabel="Open my free account"
+            hook="Check it with your own agent. Connect Sealmetrics to your assistant, create the account there and look at the Last hit stamp after your next visit. No card; the first million human events are free, in total."
           />
 
           <RelatedReading currentSlug={SLUG} />

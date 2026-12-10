@@ -1075,7 +1075,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
 
             <CommercialModule
               locale="es"
-              hook="¿Cuántos de estos criterios supera tu herramienta actual? Trae la lista a una demo y puntúa a Sealmetrics en directo sobre tu propio caso."
+              hook="¿Cuántos de estos criterios supera tu herramienta actual? Pon Sealmetrics sobre tu propio tráfico y puntúalo con tu lista."
             />
 
             <h2 className={h2Class}>
@@ -1234,7 +1234,7 @@ export default function MejorHerramientaAnaliticaWebPage() {
 
           <CommercialModule
             locale="es"
-            hook="¿Tu herramienta actual falla en captura, en cumplimiento o en profundidad de eCommerce? Ve en una demo cómo puntúa Sealmetrics sobre tu propio dominio: sin cookies, nada en el dispositivo y con last-click sobre lo observado."
+            hook="¿Tu herramienta actual falla en captura, en cumplimiento o en profundidad de eCommerce? Mira cómo puntúa Sealmetrics sobre tu propio dominio: sin cookies, nada en el dispositivo y con last-click sobre lo observado."
           />
 
           <ComparisonLinks locale="es" />

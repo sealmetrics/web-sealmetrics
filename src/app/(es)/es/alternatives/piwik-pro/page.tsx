@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { competitor } from "@/lib/content/competitors";
 import { ALTERNATIVES, CHECKED_ON, type AlternativeKey } from "@/lib/content/analytics-alternatives";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -500,8 +501,8 @@ export default function Page() {
             <Link href="/es/pricing" className={link}>precios</Link>.
           </p>
           <Actions>
-            <Button href="https://my.sealmetrics.com/register">Abrir mi cuenta gratis</Button>
-            <Button href="/es/demo" variant="ghost-light">Reserva una demo</Button>
+            <Button href={START_PATH.es}>{START_LABEL.es}</Button>
+            <Button href="/es/pricing/" variant="ghost-light">Ver precios</Button>
           </Actions>
         </div>
       </section>

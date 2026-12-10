@@ -6,6 +6,7 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import type { Locale } from "@/lib/i18n/types";
 import { getDictionary } from "@/lib/i18n/getDictionary";
 import { localizedHref } from "@/lib/i18n/navigation";
+import { startHref, startLabel } from "@/lib/start";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
 /* ===========================================
@@ -397,20 +398,14 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
             onClose={handleClose}
           />
 
-          {/* Secondary CTA only from xl: between lg and xl there is room for
-              the primary ask but not both. The free account stays reachable from every
-              page hero and from the mobile menu. */}
-          <a
-            href="https://my.sealmetrics.com/register"
-            className="hidden xl:inline-flex items-center whitespace-nowrap min-h-[40px] px-4 rounded-pill text-small font-medium text-text-dark border border-line-dark-2 no-underline hover:border-white/40 transition-colors"
-          >
-            {t.startTrial}
-          </a>
+          {/* One CTA: "Start now" → /start, which routes to the visitor's
+              assistant or to web sign-up (Rafa, 10 Dec 2026). Booking a demo is
+              reached from /start, /pricing (Enterprise) and the footer. */}
           <Link
-            href={localizedHref("/demo", locale)}
+            href={startHref(locale)}
             className="inline-flex items-center whitespace-nowrap min-h-[40px] px-5 rounded-pill text-small font-medium text-black bg-acid shadow-acid no-underline hover:-translate-y-px transition-transform"
           >
-            {t.bookDemo}
+            {startLabel(locale)}
           </Link>
           <LanguageSwitcher locale={locale} />
         </nav>
@@ -555,19 +550,12 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
             </div>
 
             <Link
-              href={localizedHref("/demo", locale)}
+              href={startHref(locale)}
               className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-pill text-small font-medium text-black bg-acid shadow-acid no-underline mt-3"
               onClick={() => setMobileOpen(false)}
             >
-              {t.bookDemo}
+              {startLabel(locale)}
             </Link>
-            <a
-              href="https://my.sealmetrics.com/register"
-              className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-pill text-small font-medium text-text-dark border border-line-dark-2 no-underline mt-2"
-              onClick={() => setMobileOpen(false)}
-            >
-              {t.startTrial}
-            </a>
 
             <div className="mt-3 flex justify-center">
               <LanguageSwitcher locale={locale} />

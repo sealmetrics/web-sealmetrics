@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { SignalAnswer } from "@/components/v4/SignalAnswer";
 import { pricingAnswer, pillarAnswerLabel } from "@/lib/content/pillar-answers";
 import { Fragment, useState } from "react";
@@ -46,16 +47,16 @@ const copy = {
     home: "Home", breadcrumb: "Pricing", eyebrow: "Pricing · verified data on every plan · fixed prices",
     hero1: "The same data", hero2: "on every plan.", heroOutline: "You pay for humans, not bots.",
     heroBody: "Start free with 1M human events and connect your agent from day one. Every plan measures the same way: no cookies, no sampling, no modeling, updated in minutes. The price changes with volume, governance and support, never with the quality of the data.",
-    heroPrimary: "Compare the plans", heroSecondary: "Book a pricing review", heroMicro: "First 1M events free, in total, no card · then a fixed plan · no per-event overage invoice",
+    heroPrimary: "Compare the plans", heroSecondary: START_LABEL.en, heroMicro: "First 1M events free, in total, no card · then a fixed plan · no per-event overage invoice",
     boardTitle: "Annual plan map", boardRows: [["Agentic", "€0", "1M human events in total"], ["Growth", "€499/mo", "5M human events"], ["Scale", "€899/mo", "15M human events"], ["Enterprise", "Custom", "Unlimited"]],
     boardFoot: "Annual prices · paid upfront · two months equivalent saved",
     plansTag: "Choose your plan", plansTitle: <>The same data on every plan.<br /><em>More volume and support as you grow.</em></>,
     plansBody: "Pick by monthly human events, then by the support and governance your team needs.",
     annual: "Annual", monthly: "Monthly", saving: "2 months equivalent saved", perMonth: "/mo", billedAnnually: "billed annually", custom: "Custom", free: "Free",
     plans: [
-      { name:"Agentic", desc:"Where every account starts, from the web or from an MCP-capable AI assistant. No card; when the millionth event is used, you choose a plan.", events:"1M human events in total", features:["Every Growth feature", "MCP + API + BigQuery", "Unlimited sites and users", "Documentation-only support"], cta:"Start free", href:"https://my.sealmetrics.com/register", featured:false },
-      { name:"Growth", desc:"For a team establishing a complete commercial baseline.", events:"5M human events / month", features:["Email support", "Full API and exports", "First 1M events free"], cta:"Start free", href:"https://my.sealmetrics.com/register", featured:false },
-      { name:"Scale", desc:"For growing eCommerce teams with higher volume and governance needs.", events:"15M human events / month", features:["Webhooks and audit logs", "Priority support", "Guided onboarding"], cta:"Start free", href:"https://my.sealmetrics.com/register", featured:true },
+      { name:"Agentic", desc:"Where every account starts, from the web or from an MCP-capable AI assistant. No card; when the millionth event is used, you choose a plan.", events:"1M human events in total", features:["Every Growth feature", "MCP + API + BigQuery", "Unlimited sites and users", "Documentation-only support"], cta:START_LABEL.en, href:START_PATH.en, featured:false },
+      { name:"Growth", desc:"For a team establishing a complete commercial baseline.", events:"5M human events / month", features:["Email support", "Full API and exports", "First 1M events free"], cta:START_LABEL.en, href:START_PATH.en, featured:false },
+      { name:"Scale", desc:"For growing eCommerce teams with higher volume and governance needs.", events:"15M human events / month", features:["Webhooks and audit logs", "Priority support", "Guided onboarding"], cta:START_LABEL.en, href:START_PATH.en, featured:true },
       { name:"Enterprise", desc:"For portfolio brands and regulated operating environments.", events:"Unlimited human events", features:["Isolated processing", "Dedicated account manager"], cta:"Book an enterprise review", href:"/demo/", featured:false },
     ],
     chosen: "Most chosen by eCommerce", includedTag:"Included from the free start", includedTitle:<>Everything your agent needs,<br /><em>from the first event.</em></>,
@@ -68,22 +69,22 @@ const copy = {
     policyTag:"How the plan adapts", policyTitle:<>No surprise line item<br /><em>after a traffic spike.</em></>, policyBody:"Collection continues during an overage. The plan changes only when the higher volume is sustained under the published policy.",
     policy:[["80%","Usage notice","An informational email before the allowance is reached."],["100%","Dashboard signal","The account shows that the monthly allowance has been reached."],["2 months","Sustained overage","Growth moves to Scale after notice, with no proration: the Scale price applies from the next invoice."],["Annual","No mid-year invoice","On an annual plan, the Scale price is charged from the renewal, never as a variable event charge."]],
     faqTag:"Pricing questions", faqTitle:<>Direct answers.<br /><em>No fine print.</em></>, faqBody:"The commercial conditions buyers usually need before approving a plan.",
-    finalTag:"Choose from evidence", finalTitle:<>See your own data first.<br /><em>Then choose the plan.</em></>, finalBody:"Open a free account, connect your agent and check the numbers against your own orders. Then choose the plan from the traffic you actually measured.", finalPrimary:"Book a pricing review", finalSecondary:"Review the product",
+    finalTag:"Choose from evidence", finalTitle:<>See your own data first.<br /><em>Then choose the plan.</em></>, finalBody:"Connect Sealmetrics to your assistant, create the account there and check the numbers against your own orders. Then choose the plan from the traffic you actually measured.", finalPrimary:START_LABEL.en, finalSecondary:"Review the product",
   },
   es: {
     home: "Inicio", breadcrumb: "Precios", eyebrow: "Precios · dato verificado en todos los planes · precio fijo",
     hero1: "El mismo dato", hero2: "en todos los planes.", heroOutline: "Pagas por humanos, no por bots.",
     heroBody: "Empieza gratis con 1M de eventos humanos y conecta tu agente desde el primer día. Todos los planes miden igual: sin cookies, sin muestreo, sin modelado y actualizado en minutos. El precio cambia con el volumen, el governance y el soporte, nunca con la calidad del dato.",
-    heroPrimary: "Compara los planes", heroSecondary: "Reserva una revisión de precio", heroMicro: "1M de eventos gratis, en total, sin tarjeta · después un plan fijo · sin factura variable por evento",
+    heroPrimary: "Compara los planes", heroSecondary: START_LABEL.es, heroMicro: "1M de eventos gratis, en total, sin tarjeta · después un plan fijo · sin factura variable por evento",
     boardTitle: "Mapa de planes anuales", boardRows: [["Agentic", "0€", "1M eventos humanos en total"], ["Growth", "499€/mes", "5M eventos humanos"], ["Scale", "899€/mes", "15M eventos humanos"], ["Enterprise", "A medida", "Ilimitados"]],
     boardFoot: "Precios anuales · pago adelantado · ahorro equivalente a dos meses",
     plansTag: "Elige tu plan", plansTitle: <>El mismo dato en todos los planes.<br /><em>Más volumen y soporte cuando creces.</em></>,
     plansBody: "Elige por eventos humanos al mes y, después, por el soporte y el governance que necesita tu equipo.",
     annual: "Anual", monthly: "Mensual", saving: "Ahorro equivalente a 2 meses", perMonth: "/mes", billedAnnually: "facturado anualmente", custom: "A medida", free: "Gratis",
     plans: [
-      { name:"Agentic", desc:"Donde empieza cada cuenta, desde la web o desde un asistente de IA compatible con MCP. Sin tarjeta; al consumir el millón de eventos, eliges plan.", events:"1M eventos humanos en total", features:["Todas las funciones de Growth", "MCP + API + BigQuery", "Webs y usuarios ilimitados", "Soporte sólo por documentación"], cta:"Empieza gratis", href:"https://my.sealmetrics.com/register", featured:false },
-      { name:"Growth", desc:"Para un equipo que establece una base comercial completa.", events:"5M eventos humanos / mes", features:["Soporte email", "API completa y exports", "1M de eventos gratis"], cta:"Empieza gratis", href:"https://my.sealmetrics.com/register", featured:false },
-      { name:"Scale", desc:"Para equipos eCommerce en crecimiento con más volumen y governance.", events:"15M eventos humanos / mes", features:["Webhooks y logs de auditoría", "Soporte prioritario", "Onboarding guiado"], cta:"Empieza gratis", href:"https://my.sealmetrics.com/register", featured:true },
+      { name:"Agentic", desc:"Donde empieza cada cuenta, desde la web o desde un asistente de IA compatible con MCP. Sin tarjeta; al consumir el millón de eventos, eliges plan.", events:"1M eventos humanos en total", features:["Todas las funciones de Growth", "MCP + API + BigQuery", "Webs y usuarios ilimitados", "Soporte sólo por documentación"], cta:START_LABEL.es, href:START_PATH.es, featured:false },
+      { name:"Growth", desc:"Para un equipo que establece una base comercial completa.", events:"5M eventos humanos / mes", features:["Soporte email", "API completa y exports", "1M de eventos gratis"], cta:START_LABEL.es, href:START_PATH.es, featured:false },
+      { name:"Scale", desc:"Para equipos eCommerce en crecimiento con más volumen y governance.", events:"15M eventos humanos / mes", features:["Webhooks y logs de auditoría", "Soporte prioritario", "Onboarding guiado"], cta:START_LABEL.es, href:START_PATH.es, featured:true },
       { name:"Enterprise", desc:"Para portfolios de marcas y entornos operativos regulados.", events:"Eventos humanos ilimitados", features:["Procesamiento aislado", "Account manager dedicado"], cta:"Reserva una revisión enterprise", href:"/es/demo/", featured:false },
     ],
     chosen: "El más elegido por eCommerce", includedTag:"Incluido desde el inicio gratis", includedTitle:<>Todo lo que necesita tu agente,<br /><em>desde el primer evento.</em></>,
@@ -96,7 +97,7 @@ const copy = {
     policyTag:"Cómo se adapta el plan", policyTitle:<>Sin una línea sorpresa<br /><em>tras un pico de tráfico.</em></>, policyBody:"La captura continúa durante un exceso. El plan sólo cambia cuando el volumen superior se mantiene bajo la política publicada.",
     policy:[["80%","Aviso de uso","Un email informativo antes de alcanzar el límite."],["100%","Señal en dashboard","La cuenta indica que se ha alcanzado el límite mensual."],["2 meses","Exceso sostenido","Growth pasa a Scale tras aviso y sin prorrateo: el precio de Scale se aplica desde la siguiente factura."],["Anual","Sin factura a mitad de año","En un plan anual, el precio de Scale se cobra a partir de la renovación, nunca como cargo variable por evento."]],
     faqTag:"Preguntas de precio", faqTitle:<>Respuestas directas.<br /><em>Sin letra pequeña.</em></>, faqBody:"Las condiciones comerciales que suelen necesitarse antes de aprobar un plan.",
-    finalTag:"Elige desde la evidencia", finalTitle:<>Primero ve tus datos.<br /><em>Después elige plan.</em></>, finalBody:"Abre una cuenta gratis, conecta tu agente y coteja las cifras con tus propios pedidos. Después elige el plan con el tráfico que de verdad has medido.", finalPrimary:"Reserva una revisión de precio", finalSecondary:"Revisa el producto",
+    finalTag:"Elige desde la evidencia", finalTitle:<>Primero ve tus datos.<br /><em>Después elige plan.</em></>, finalBody:"Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y coteja las cifras con tus propios pedidos. Después elige el plan con el tráfico que de verdad has medido.", finalPrimary:START_LABEL.es, finalSecondary:"Revisa el producto",
   },
 } as const;
 
@@ -130,7 +131,7 @@ export function PricingSignal({ locale }: { locale: Locale }) {
           <p className="sig-pricing-eyebrow"><span>{t.eyebrow}</span></p>
           <h1>{t.hero1}<br />{t.hero2}<br /><em>{t.heroOutline}</em></h1>
           <p className="sig-pricing-hero-body">{t.heroBody}</p>
-          <div data-md="skip" className="sig-pricing-actions"><a className="sig-pricing-button sig-pricing-button-acid" href="#plans">{t.heroPrimary} <Arrow /></a><Link className="sig-pricing-text-link" href={`${prefix}/demo/`}>{t.heroSecondary} →</Link></div>
+          <div data-md="skip" className="sig-pricing-actions"><a className="sig-pricing-button sig-pricing-button-acid" href="#plans">{t.heroPrimary} <Arrow /></a><Link className="sig-pricing-text-link" href={START_PATH[locale]}>{t.heroSecondary} →</Link></div>
           <p className="sig-pricing-micro">{t.heroMicro}</p>
         </div>
         <div className="sig-pricing-board"><div className="sig-pricing-module-top"><span>{t.boardTitle}</span><span>EUR · VAT EXCL.</span></div>{t.boardRows.map(([name,price,events])=><div key={name}><strong>{name}</strong><b>{price}</b><span>{events}</span></div>)}<p>{t.boardFoot}</p></div>
@@ -154,7 +155,7 @@ export function PricingSignal({ locale }: { locale: Locale }) {
 
       <section className="sig-pricing-faq"><div className="sig-pricing-section-head"><div><p className="sig-pricing-tag">{t.faqTag}</p><h2>{t.faqTitle}</h2></div><p>{t.faqBody}</p></div><div className="sig-pricing-faq-list">{pricingSignalFaqs[locale].map(([q,a],i)=><details key={q}><summary><span>{String(i+1).padStart(2,"0")}</span>{q}<b>+</b></summary><p>{a}{q===pricingConsentFaqLink[locale].question && <> <Link href={pricingConsentFaqLink[locale].href}>{pricingConsentFaqLink[locale].label}</Link>.</>}</p></details>)}</div></section>
 
-      <section className="sig-pricing-final"><p className="sig-pricing-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p><div data-md="skip" className="sig-pricing-actions"><Link className="sig-pricing-button sig-pricing-button-dark" href={`${prefix}/demo/`}>{t.finalPrimary} <Arrow /></Link><Link className="sig-pricing-text-link" href={`${prefix}/product/`}>{t.finalSecondary} →</Link></div></section>
+      <section className="sig-pricing-final"><p className="sig-pricing-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p><div data-md="skip" className="sig-pricing-actions"><Link className="sig-pricing-button sig-pricing-button-dark" href={START_PATH[locale]}>{t.finalPrimary} <Arrow /></Link><Link className="sig-pricing-text-link" href={`${prefix}/product/`}>{t.finalSecondary} →</Link></div></section>
     </V5Page>
   );
 }

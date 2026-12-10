@@ -64,8 +64,8 @@ export default function Page() {
         locale="es"
         titleEn={<>See the gap on your actual traffic.</>}
         titleEs={<>Ve el gap sobre <em className="not-italic font-medium text-acid">tu tráfico real.</em></>}
-        ledeEn="30 min live review."
-        ledeEs="30 min. Pasamos tu web por Sealmetrics y comparamos con tu analítica actual — en directo."
+        ledeEn="Run Sealmetrics on your own traffic next to your current analytics. No card; the first million human events are free, in total."
+        ledeEs="La calculadora da una estimación. Para medir la brecha real, pon Sealmetrics sobre tu propio tráfico junto a tu analítica actual. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

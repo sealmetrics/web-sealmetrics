@@ -278,7 +278,7 @@ export default function ConsentModeMeasuredVsModelledPageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Cuánto de tu GA4 es modelado y cuánto falta? Ponemos Sealmetrics junto a GA4 con Consent Mode y conciliamos los dos con tus pedidos."
+            hook="¿Cuánto de tu GA4 es modelado y cuánto falta? Pon Sealmetrics junto a GA4 con Consent Mode y concilia los dos con tus pedidos."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

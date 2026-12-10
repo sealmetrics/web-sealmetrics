@@ -105,7 +105,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { q: "Is there a way to compare costs directly?", a: "Yes, and it depends where your event volume lands, because GA360 is quote-based. A typical large eCommerce at 15M events/month sits at GA360's entry tier — around $50K/yr against Sealmetrics Scale at €10,788/yr, roughly 75–80% cheaper. Mid-market GA360 contracts commonly land between $100K and $175K, where the gap widens past 90%. Google does not publish a self-serve price, so get your own quote and compare it against our published tiers rather than against our estimate." },
         ],
         ctaTitle: <>Get enterprise data. <em className="italic-accent">Skip the six-figure invoice.</em></>,
-        ctaLede: "30-minute walkthrough with the founder. We'll show your GA360 numbers next to Sealmetrics on your own traffic — you see the gap and the savings.",
+        ctaLede: "Run Sealmetrics next to GA360 on your own traffic and see the gap and the savings. No card; the first million human events are free, in total.",
       },
       es: {
         competitor: "GA360",
@@ -206,7 +206,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { q: "¿Hay forma de comparar costes directamente?", a: "Sí, y depende de dónde caiga tu volumen de eventos, porque GA360 va por presupuesto. Un eCommerce grande típico con 15M eventos/mes está en el tier de entrada de GA360 — unos 50K$/año frente a los 10.788€/año de Sealmetrics Scale, un 75–80% más barato. Los contratos GA360 mid-market suelen quedar entre 100K$ y 175K$, donde la diferencia pasa del 90%. Google no publica precio self-serve, así que pide tu presupuesto y compáralo con nuestros tiers publicados en vez de con nuestra estimación." },
         ],
         ctaTitle: <>Consigue dato enterprise. <em className="italic-accent">Sáltate la factura de seis cifras.</em></>,
-        ctaLede: "Walkthrough de 30 min con el founder. Te enseñamos tus números de GA360 junto a Sealmetrics sobre tu propio tráfico — ves el gap y el ahorro.",
+        ctaLede: "Pon Sealmetrics junto a GA360 sobre tu propio tráfico y mira la brecha y el ahorro. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
       },
     },
     "adobe-analytics": {
@@ -308,7 +308,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { q: "How hard is migration?", a: "No migration. Both tools run in parallel. Decide per use case where each serves best. Most teams move acquisition + attribution reporting to Sealmetrics and keep Adobe for enterprise segmentation and email orchestration." },
         ],
         ctaTitle: <>Skip the <em className="italic-accent">6-month implementation.</em></>,
-        ctaLede: "30 minutes with the founder. Install in 5–30 minutes depending on your platform. Decision-ready in week one. No consultants, no specialists, no six-figure invoice.",
+        ctaLede: "Install in 5–30 minutes depending on your platform. Decision-ready in week one. No consultants, no specialists, no six-figure invoice. No card; the first million human events are free, in total.",
       },
       es: {
         competitor: "Adobe Analytics",
@@ -408,7 +408,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { q: "¿Qué tan difícil es migrar?", a: "Sin migración. Ambas corren en paralelo. Decides caso a caso dónde encaja cada una. La mayoría mueve reporting de adquisición + atribución a Sealmetrics y mantienen Adobe para segmentación enterprise y orquestación email." },
         ],
         ctaTitle: <>Sáltate la <em className="italic-accent">implementación de 6 meses.</em></>,
-        ctaLede: "30 min con el founder. Instalación en 5–30 min según tu plataforma. Listo para decidir en semana uno. Sin consultores, sin especialistas, sin factura de seis cifras.",
+        ctaLede: "Instalación en 5–30 min según tu plataforma. Listo para decidir en la primera semana. Sin consultores, sin especialistas, sin factura de seis cifras. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
       },
     },
     "piwik-pro": {
@@ -718,7 +718,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { q: "Can I migrate gradually from Matomo?", a: "Yes. Run both in parallel 30 days. If your Matomo runs a consent banner, compare both tools' traffic counts against a source neither controls, such as your backend orders. If it runs the consent-exempt configuration, compare campaign and channel attribution instead, because that is where the exempt configuration is blank. Then compare revenue alignment against your backend. Most teams decide within the first 14 days." },
         ],
         ctaTitle: <>Cookieless by design. <em className="italic-accent">No devops required.</em></>,
-        ctaLede: "30 minutes with the founder. We run your site through Sealmetrics and Matomo simultaneously — you see what the exempt configuration costs you in campaign attribution and how both tools' numbers compare on your own traffic.",
+        ctaLede: "Run Sealmetrics next to Matomo on your own site and see what the exempt configuration costs you in campaign attribution, and how both tools' numbers compare on your own traffic.",
       },
       es: {
         competitor: "Matomo",
@@ -838,7 +838,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { q: "¿Puedo migrar gradualmente desde Matomo?", a: "Sí. Corre ambos en paralelo 30 días. Si tu Matomo lleva banner de consentimiento, compara los conteos de tráfico de ambas herramientas con una fuente que no controle ninguna, como los pedidos de tu backend. Si va en la configuración de exención, compara atribución de campaña y canal, porque ahí es donde la configuración exenta está en blanco. Después compara la alineación de ingresos con tu backend. La mayoría de equipos decide en los primeros 14 días." },
         ],
         ctaTitle: <>Cookieless por diseño. <em className="italic-accent">Sin devops.</em></>,
-        ctaLede: "30 min con el founder. Pasamos tu sitio por Sealmetrics y Matomo a la vez — ves lo que te cuesta en atribución de campaña la configuración de exención y cómo se comparan los números de las dos herramientas sobre tu propio tráfico.",
+        ctaLede: "Pon Sealmetrics junto a Matomo en tu propio sitio y mira lo que te cuesta en atribución de campaña la configuración de exención, y cómo se comparan los números de las dos herramientas sobre tu propio tráfico.",
       },
     },
     "google-analytics": {
@@ -929,7 +929,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { q: "Can I use Data Studio with Sealmetrics?", a: "Yes. Full BigQuery export means Data Studio, Power BI, Tableau — any BI tool connects natively. No ETL, no sampling limits." },
         ],
         ctaTitle: <>Stop deciding on <em className="italic-accent">a consenting sample.</em></>,
-        ctaLede: "30-minute walkthrough. We'll put your current GA numbers next to Sealmetrics, live on your own traffic. No slides, no abstract numbers — your real data.",
+        ctaLede: "Put your current GA numbers next to Sealmetrics on your own traffic. No slides, no abstract numbers — your real data.",
       },
       es: {
         competitor: "Google Analytics",
@@ -1020,7 +1020,7 @@ export function getVsData(key: VsKey, locale: Locale): VsData {
           { q: "¿Puedo usar Data Studio con Sealmetrics?", a: "Sí. Export completo a BigQuery = Data Studio, Power BI, Tableau — cualquier BI conecta nativamente. Sin ETL, sin límites de muestreo." },
         ],
         ctaTitle: <>Deja de decidir sobre <em className="italic-accent">una muestra de quien consiente.</em></>,
-        ctaLede: "Walkthrough de 30 min. Ponemos los números de tu GA actual junto a los de Sealmetrics, en directo, sobre tu propio tráfico. Sin slides, sin números abstractos — tu dato real.",
+        ctaLede: "Pon los números de tu GA actual junto a los de Sealmetrics sobre tu propio tráfico. Sin slides, sin números abstractos — tu dato real.",
       },
     },
   };

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { TldrBlock } from "@/components/ui/TldrBlock";
@@ -205,16 +206,16 @@ export default function AiAnalyticsEsPage() {
             </p>
             <div data-md="skip" className="mt-10 flex flex-col sm:flex-row gap-3 flex-wrap">
               <Link
-                href="https://my.sealmetrics.com/register"
+                href={START_PATH.es}
                 className="inline-flex items-center justify-center bg-acid text-black px-8 py-4 rounded-pill shadow-acid text-small font-semibold no-underline hover:brightness-110"
               >
-                Abrir mi cuenta gratis →
+                {START_LABEL.es} →
               </Link>
               <Link
-                href="/es/demo"
+                href="/es/pricing/"
                 className="inline-flex items-center justify-center border border-warm-200 text-ink px-8 py-4 rounded-md text-small font-semibold no-underline hover:bg-paper"
               >
-                Reserva una demo
+                Ver precios
               </Link>
             </div>
           </div>
@@ -445,14 +446,8 @@ export default function AiAnalyticsEsPage() {
             <em className="not-italic font-medium text-acid">Y comprueba lo que te diga.</em>
           </>
         }
-        ledeEn="Open a free account (1 million human events in total, no card) and connect your assistant, or book a demo and ask a question about your own traffic."
-        ledeEs="Abre una cuenta gratis (1 millón de eventos humanos en total, sin tarjeta) y conecta tu asistente, o reserva una demo y pregunta sobre tu propio tráfico."
-        primaryHref="https://my.sealmetrics.com/register"
-        primaryTextEn="Open my free account →"
-        primaryTextEs="Abrir mi cuenta gratis →"
-        secondaryHref="/es/demo"
-        secondaryTextEn="Book a demo"
-        secondaryTextEs="Reserva una demo"
+        ledeEn="Connect Sealmetrics to your assistant, create the account there and ask a question about your own traffic. No card; the first million human events are free, in total."
+        ledeEs="Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y pregúntale por tu propio tráfico. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

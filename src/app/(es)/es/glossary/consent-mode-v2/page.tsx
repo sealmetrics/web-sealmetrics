@@ -204,7 +204,7 @@ export default function ConsentModeV2PageEs() {
 
           <CommercialModule
             locale="es"
-            hook="Consent Mode le dice a Google lo que eligió el visitante. Ponemos Sealmetrics junto a GA4 con Consent Mode y te enseñamos cuánto de tu tráfico está medido, modelado o ausente."
+            hook="Consent Mode le dice a Google lo que eligió el visitante. Pon Sealmetrics junto a GA4 con Consent Mode y mira cuánto de tu tráfico está medido, modelado o ausente."
           />
 
           <FaqSection items={FAQ} locale="es" heading="Preguntas sobre Consent Mode v2" />

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/hotels — Phase 3 of CONTENT-PLAN-PROBLEM-POSITIONING.md (vertical engine).
@@ -219,12 +220,11 @@ export const hotelsEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Hotel measurement review",
+    tag: "Get started",
     title: <>Compare with your booking total.<br /><em>See the channels you cannot credit today.</em></>,
-    body: "Book 30 minutes with the founder. We map your booking path, from the landing page to the booking engine and the payment gateway, and set up the comparison with your booking engine or CRM total.",
-    primary: { label: "Book a hotel measurement review", href: "/demo/" },
+    body: "Connect Sealmetrics to your assistant and create the account there, then measure the booking path from the landing page to the booking engine and compare it with your booking engine or CRM total. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "Read the Dreamplace case", href: "/case-studies/dreamplace-hotels/" },
-    register: { label: "Open my free account", href: "https://my.sealmetrics.com/register" },
   },
 };
 
@@ -410,11 +410,10 @@ export const hotelsEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de medición para hoteles",
+    tag: "Para empezar",
     title: <>Compara con tu total de reservas.<br /><em>Ve los canales que hoy no puedes acreditar.</em></>,
-    body: "Reserva 30 minutos con el founder. Mapeamos tu recorrido de reserva, de la página de llegada al motor de reservas y la pasarela de pago, y dejamos preparada la comparación con el total de tu motor de reservas o CRM.",
-    primary: { label: "Reservar una revisión para hoteles", href: "/es/demo/" },
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después mide el recorrido de reserva, de la página de llegada al motor de reservas, y compáralo con el total de tu motor de reservas o CRM. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Leer el caso Dreamplace", href: "/es/case-studies/dreamplace-hotels/" },
-    register: { label: "Abrir mi cuenta gratis", href: "https://my.sealmetrics.com/register" },
   },
 };

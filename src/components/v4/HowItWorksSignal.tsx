@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { V5Page } from "@/components/v5";
 import { SignalAnswer } from "@/components/v4/SignalAnswer";
 import { howItWorksAnswer, pillarAnswerLabel } from "@/lib/content/pillar-answers";
@@ -92,7 +93,7 @@ const copy = {
     proofTag: "A controlled comparison",
     proofTitle: <>Do not replace GA4<br /><em>on a promise.</em></>,
     proofBody: "Run the two pipelines together. Sealmetrics should earn its place by explaining the gap and reconciling more closely with the store, CRM or booking engine.",
-    proofPrimary: "Book a technical walkthrough",
+    proofPrimary: START_LABEL.en,
     proofSecondary: "Review security architecture",
     faqTag: "Technical questions",
     faqTitle: <>The objections belong<br /><em>inside the architecture.</em></>,
@@ -100,7 +101,7 @@ const copy = {
     finalTag: "Validate with your own traffic",
     finalTitle: <>The next step is not migration.<br /><em>It is measurement.</em></>,
     finalBody: "Install beside the current stack, define one commercial period and compare both totals with the backend.",
-    finalPrimary: "Book a technical walkthrough",
+    finalPrimary: START_LABEL.en,
     finalSecondary: "See complete product",
   },
   es: {
@@ -165,7 +166,7 @@ const copy = {
     proofTag: "Una comparación controlada",
     proofTitle: <>No sustituyas GA4<br /><em>por una promesa.</em></>,
     proofBody: "Ejecuta los dos pipelines juntos. Sealmetrics debe ganarse su lugar explicando el gap y conciliando mejor con la tienda, el CRM o el motor de reservas.",
-    proofPrimary: "Reserva una revisión técnica",
+    proofPrimary: START_LABEL.es,
     proofSecondary: "Revisa la arquitectura de seguridad",
     faqTag: "Preguntas técnicas",
     faqTitle: <>Las objeciones pertenecen<br /><em>dentro de la arquitectura.</em></>,
@@ -173,7 +174,7 @@ const copy = {
     finalTag: "Valida con tu propio tráfico",
     finalTitle: <>El siguiente paso no es migrar.<br /><em>Es medir.</em></>,
     finalBody: "Instala junto al stack actual, define un periodo comercial y compara ambos totales con el backend.",
-    finalPrimary: "Reserva una revisión técnica",
+    finalPrimary: START_LABEL.es,
     finalSecondary: "Ver el producto completo",
   },
 } as const;
@@ -231,7 +232,7 @@ export function HowItWorksSignal({ locale }: { locale: Locale }) {
         <ol className="sig-how-steps">{t.steps.map(([n, time, title, body]) => <li key={n}><span>{n}</span><b>{time}</b><h3>{title}</h3><p>{body}</p></li>)}</ol>
       </section>
 
-      <section className="sig-how-proof"><div><p className="sig-how-tag sig-how-tag-light">{t.proofTag}</p><h2>{t.proofTitle}</h2></div><div><p>{t.proofBody}</p><div data-md="skip" className="sig-how-actions"><Link className="sig-how-button sig-how-button-acid" href={`${prefix}/demo/`}>{t.proofPrimary} <Arrow /></Link><Link className="sig-how-dark-link" href={`${prefix}/security/`}>{t.proofSecondary} →</Link></div></div></section>
+      <section className="sig-how-proof"><div><p className="sig-how-tag sig-how-tag-light">{t.proofTag}</p><h2>{t.proofTitle}</h2></div><div><p>{t.proofBody}</p><div data-md="skip" className="sig-how-actions"><Link className="sig-how-button sig-how-button-acid" href={START_PATH[locale]}>{t.proofPrimary} <Arrow /></Link><Link className="sig-how-dark-link" href={`${prefix}/security/`}>{t.proofSecondary} →</Link></div></div></section>
 
       <SignalAnswer label={pillarAnswerLabel[locale]}>{howItWorksAnswer[locale]}</SignalAnswer>
 
@@ -240,7 +241,7 @@ export function HowItWorksSignal({ locale }: { locale: Locale }) {
         <div className="sig-how-faq-list">{faqs[locale].map(([question, answer], index) => <details key={question}><summary><span>0{index + 1}</span>{question}<b aria-hidden="true">+</b></summary><p>{answer}</p></details>)}</div>
       </section>
 
-      <section className="sig-how-final"><p className="sig-how-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p><div data-md="skip" className="sig-how-actions"><Link className="sig-how-button sig-how-button-dark" href={`${prefix}/demo/`}>{t.finalPrimary} <Arrow /></Link><Link className="sig-how-text-link" href={`${prefix}/product/`}>{t.finalSecondary} →</Link></div></section>
+      <section className="sig-how-final"><p className="sig-how-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p><div data-md="skip" className="sig-how-actions"><Link className="sig-how-button sig-how-button-dark" href={START_PATH[locale]}>{t.finalPrimary} <Arrow /></Link><Link className="sig-how-text-link" href={`${prefix}/product/`}>{t.finalSecondary} →</Link></div></section>
     </V5Page>
   );
 }

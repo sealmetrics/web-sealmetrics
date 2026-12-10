@@ -109,8 +109,8 @@ export default function Page() {
         locale="en"
         titleEn={<>Not sure which fits? <em className="italic-accent">Let&apos;s talk.</em></>}
         titleEs={<>¿No sabes cuál encaja? <em className="italic-accent">Hablemos.</em></>}
-        ledeEn="30-minute walkthrough with the founder. We'll run your site through Sealmetrics and show you the gap — tailored to your role and industry."
-        ledeEs="30 min con el founder. Pasamos tu web por Sealmetrics y te enseñamos el gap — ajustado a tu rol e industria."
+        ledeEn="Connect Sealmetrics to your assistant, create the account there and see the gap on your own site. No card; the first million human events are free, in total."
+        ledeEs="Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo y mira la brecha en tu propia web. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

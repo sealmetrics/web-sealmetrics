@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -249,12 +250,12 @@ export default function ChangelogPage() {
           <p className="text-small text-text-secondary mb-4">
             ¿Quieres ver estas funcionalidades en acción?
           </p>
-          <a
-            href="https://my.sealmetrics.com/register"
+          <Link
+            href={START_PATH.es}
             className="inline-flex items-center px-7 py-3 text-small font-medium text-black bg-acid shadow-acid rounded-pill no-underline hover:-translate-y-px transition"
           >
-            Empieza gratis
-          </a>
+            {START_LABEL.es}
+          </Link>
           <p className="mt-4 text-small text-text-tertiary">
             O explora el{" "}
             <Link href="/es/product" className="text-text-secondary no-underline border-b border-warm-200 pb-0.5 hover:text-text-primary transition-colors">producto completo</Link>

@@ -322,7 +322,7 @@ export default function Ga4MigrationPage() {
       <section className="pb-4 bg-paper-white">
         <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))]">
           <CommercialModule
-            hook="Ready for Day 0? We help you install the pixel alongside GA4 today — the parallel month starts the moment it fires."
+            hook="Ready for Day 0? Install the pixel alongside GA4 today — the parallel month starts the moment it fires."
           />
         </div>
       </section>
@@ -468,8 +468,8 @@ export default function Ga4MigrationPage() {
             </em>. Decide al día 30.
           </>
         }
-        ledeEn="Book a 30-minute walkthrough with the founder. We map your GA4 events to Sealmetrics live and ship the parallel-run plan tailored to your stack."
-        ledeEs="Reserva 30 min con el founder. Mapeamos tus eventos GA4 a Sealmetrics en directo y enviamos el plan de paralelo a tu medida."
+        ledeEn="Create the account from your assistant, install Sealmetrics next to GA4 and map your GA4 events while both run in parallel. No card; the first million human events are free, in total."
+        ledeEs="Crea la cuenta desde tu asistente, instala Sealmetrics junto a GA4 y traslada tus eventos de GA4 mientras los dos funcionan en paralelo. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

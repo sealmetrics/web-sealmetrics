@@ -319,8 +319,8 @@ export default function GdprAnalyticsSpainPage() {
         locale="en"
         titleEn={<>One <em className="italic-accent">AEPD review</em>. Resuelta.</>}
         titleEs={<>Una <em className="italic-accent">revisión AEPD</em>. Resuelta.</>}
-        ledeEn="Book with the founder. Bring your DPO. We walk through the AEPD conditions live and go through the DPA and Security Overview on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Resolvemos las condiciones AEPD en directo y repasamos contigo el DPA y el Security Overview en la llamada."
+        ledeEn="Your DPO can check the AEPD conditions before anything is installed. The DPA is included and analytics data is hosted and processed in the EU. Create the account from your assistant when the review passes."
+        ledeEs="Tu DPO puede revisar las condiciones de la AEPD antes de instalar nada. El DPA va incluido y los datos de analítica se alojan y tratan en la UE. Cuando la revisión salga bien, crea la cuenta desde tu asistente."
       />
     </V5Page>
   );

@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Locale } from "@/lib/i18n/types";
 import { getDictionary } from "@/lib/i18n/getDictionary";
 import { localizedHref } from "@/lib/i18n/navigation";
+import { startHref, startLabel } from "@/lib/start";
 
 function getFooterColumns(t: ReturnType<typeof getDictionary>["footer"], locale: Locale) {
   return [
@@ -85,10 +86,10 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
   const t = getDictionary(locale).footer;
   const footerColumns = getFooterColumns(t, locale);
 
-  // Footer strip follows the site-wide conversion ladder: demo first (the
-  // assisted path for the ICP), self-serve sandbox as the explicit alternative.
+  // Footer strip: "Start now" is the one primary CTA site-wide (Rafa, 10 Dec
+  // 2026). The demo stays reachable here as a quiet link for groups with many
+  // sites or a procurement process — one of the three places it is offered.
   const demoHref = localizedHref("/demo", locale);
-  const demoAccessHref = locale === "es" ? "/es/demo-access" : "/demo-access";
 
   return (
     <footer className="bg-night border-t border-line-dark pt-16 pb-10" data-shell="v5">
@@ -102,24 +103,24 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
             </p>
             <p className="text-small text-muted-dark mt-1">
               {locale === "es"
-                ? "30 minutos con el founder, sobre tu propia web · sin compromiso"
-                : "30 minutes with the founder, on your own site · no commitment"}
+                ? "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo · sin tarjeta"
+                : "Connect Sealmetrics to your assistant and create the account there · no card"}
             </p>
           </div>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 md:gap-5 self-start md:self-auto">
             <Link
-              href={demoHref}
+              href={startHref(locale)}
               className="inline-flex items-center justify-center gap-2 h-[46px] px-5 rounded-pill text-small font-medium text-black bg-acid shadow-acid no-underline hover:-translate-y-px transition-transform"
             >
-              {locale === "es" ? "Reserva una demo" : "Book a demo"} <span aria-hidden>→</span>
+              {startLabel(locale)} <span aria-hidden>→</span>
             </Link>
             <Link
-              href={demoAccessHref}
+              href={demoHref}
               className="text-small text-muted-dark no-underline border-b border-line-dark-2 pb-0.5 hover:text-white transition-colors"
             >
               {locale === "es"
-                ? "o explora la cuenta demo por tu cuenta"
-                : "or explore the demo account on your own"}
+                ? "¿Muchos sitios? Reserva una demo"
+                : "Many sites? Book a demo"}
             </Link>
           </div>
         </div>

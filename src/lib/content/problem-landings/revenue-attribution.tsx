@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * Problem B — "I don't know which campaigns work". Lives on
@@ -210,10 +211,10 @@ export const revenueAttributionEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Attribution review",
+    tag: "Get started",
     title: <>See which campaigns sold<br /><em>on your own traffic.</em></>,
-    body: "Book 30 minutes with the founder. We look at your campaign tagging, run last-click attribution on your sessions and compare it with what the platforms and GA4 report.",
-    primary: { label: "Book an attribution review", href: "/demo/" },
+    body: "Connect Sealmetrics to your assistant and create the account there, then compare last-click revenue by campaign with what the platforms and GA4 report. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -397,10 +398,10 @@ export const revenueAttributionEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de atribución",
+    tag: "Para empezar",
     title: <>Mira qué campañas vendieron<br /><em>con tu propio tráfico.</em></>,
-    body: "Reserva 30 minutos con el founder. Revisamos el etiquetado de tus campañas, aplicamos la atribución al último clic sobre tus sesiones y la comparamos con lo que informan las plataformas y GA4.",
-    primary: { label: "Reservar una revisión de atribución", href: "/es/demo/" },
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después compara los ingresos al último clic por campaña con lo que informan las plataformas y GA4. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

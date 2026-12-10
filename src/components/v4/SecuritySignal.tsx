@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { V5Page } from "@/components/v5";
 import { SignalAnswer } from "@/components/v4/SignalAnswer";
 import { securityAnswer, pillarAnswerLabel } from "@/lib/content/pillar-answers";
@@ -70,9 +71,9 @@ const copy = {
     documentsBody: "Use the DPA for contractual controls, the privacy policy for processing disclosures and the Trust Center for the wider assurance surface.",
     docs: [["DPA", "Technical measures and subprocessors", "/dpa/"], ["Privacy policy", "Processing and rights", "/privacy/"], ["Trust Center", "Operational assurance overview", "/trust/"]],
     finalTag: "Security review",
-    finalTitle: <>Bring the questions<br /><em>your approval depends on.</em></>,
-    finalBody: "Walk through retention, isolation, the EU data boundary and the DPA with the person responsible for the implementation.",
-    finalPrimary: "Book a security walkthrough",
+    finalTitle: <>Answer the questions<br /><em>your approval depends on.</em></>,
+    finalBody: "Retention, isolation, the EU data boundary and the DPA are documented, so the review can start today. When it passes, connect Sealmetrics to your assistant and create the account there. No card; the first million human events are free, in total.",
+    finalPrimary: START_LABEL.en,
     finalSecondary: "Read the DPO briefing",
   },
   es: {
@@ -124,9 +125,9 @@ const copy = {
     documentsBody: "Usa el DPA para los controles contractuales, la política de privacidad para los tratamientos y el Trust Center para el perímetro general de garantía.",
     docs: [["DPA", "Medidas técnicas y subencargados", "/es/dpa/"], ["Política de privacidad", "Tratamientos y derechos", "/privacy/"], ["Trust Center", "Postura operativa general", "/es/trust/"]],
     finalTag: "Revisión de seguridad",
-    finalTitle: <>Trae las preguntas<br /><em>de las que depende la aprobación.</em></>,
-    finalBody: "Revisa la retención, el aislamiento, el perímetro de la UE y el DPA con la persona responsable de la implementación.",
-    finalPrimary: "Reserva una revisión de seguridad",
+    finalTitle: <>Responde las preguntas<br /><em>de las que depende la aprobación.</em></>,
+    finalBody: "La retención, el aislamiento, el perímetro de la UE y el DPA están documentados, así que la revisión puede empezar hoy. Cuando la apruebes, conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    finalPrimary: START_LABEL.es,
     finalSecondary: "Lee el briefing para DPO",
   },
 } as const;
@@ -188,7 +189,7 @@ export function SecuritySignal({ locale }: { locale: Locale }) {
 
       <section className="sig-security-final">
         <p className="sig-security-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p>
-        <div data-md="skip" className="sig-security-actions"><Link className="sig-security-button sig-security-button-dark" href={`${prefix}/demo/`}>{t.finalPrimary}<Arrow /></Link><Link className="sig-security-text-link" href={`${prefix}/for/dpo/`}>{t.finalSecondary} <Arrow /></Link></div>
+        <div data-md="skip" className="sig-security-actions"><Link className="sig-security-button sig-security-button-dark" href={START_PATH[locale]}>{t.finalPrimary}<Arrow /></Link><Link className="sig-security-text-link" href={`${prefix}/for/dpo/`}>{t.finalSecondary} <Arrow /></Link></div>
       </section>
     </V5Page>
   );

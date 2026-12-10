@@ -4,6 +4,7 @@
    ways in. A native <dialog> gives focus trapping and Escape for free. */
 import { useRef, useState } from "react";
 import { REGISTER_URL, type Locale } from "./content";
+import { startHref } from "@/lib/start";
 import { CopyBtn, useCopy } from "./AssistantPicker";
 
 const TXT = {
@@ -22,8 +23,8 @@ const TXT = {
     mcpH: "Add the remote MCP server",
     copyUrl: "Copy the MCP server URL",
     mcpSub: "Claude, ChatGPT, Cursor, Codex and VS Code. In ChatGPT it depends on your plan. Read-only.",
-    other: "Your assistant can read your data, but it can't open the account. Open it on the web and come back.",
-    cta: "Open my free account →",
+    other: "Connect Sealmetrics from your assistant's directory, or with a one-click install in Cursor and VS Code. You create the account in the connector's own sign-in window.",
+    cta: "Start now →",
     web: "I'd rather open the account on the web →",
   },
   es: {
@@ -41,8 +42,8 @@ const TXT = {
     mcpH: "Añade el servidor MCP remoto",
     copyUrl: "Copiar la URL del servidor MCP",
     mcpSub: "Claude, ChatGPT, Cursor, Codex y VS Code. En ChatGPT depende de tu plan. Solo lectura.",
-    other: "Tu asistente puede leer tus datos, pero no abrir la cuenta. Ábrela en la web y vuelve.",
-    cta: "Abrir mi cuenta gratis →",
+    other: "Conecta Sealmetrics desde el directorio de tu asistente, o con la instalación en un clic de Cursor y VS Code. La cuenta se crea en la propia ventana de inicio de sesión del conector.",
+    cta: "Empieza ahora →",
     web: "Prefiero abrir la cuenta en la web →",
   },
 };
@@ -118,7 +119,7 @@ export function ConnectDrawer({ locale }: { locale: Locale }) {
           {tab === 2 ? (
             <div className="pane" role="tabpanel">
               <div className="note">{T.other}</div>
-              <a className="v5h-btn acid" href={REGISTER_URL}>
+              <a className="v5h-btn acid" href={startHref(locale)}>
                 {T.cta}
               </a>
             </div>

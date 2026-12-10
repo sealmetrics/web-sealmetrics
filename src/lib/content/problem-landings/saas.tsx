@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/saas — vertical page for self-serve SaaS, rebuilt from VerticalPageV3
@@ -274,10 +275,10 @@ export const saasEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Sign-up measurement review",
-    title: <>Bring your sign-up flow.<br /><em>See which channels change.</em></>,
-    body: "Thirty minutes: we look at how your sign-up flow is tagged today and what your analytics reports by channel, and show how steps, sign-ups and plan properties would be set up.",
-    primary: { label: "Book a sign-up measurement review", href: "/demo/" },
+    tag: "Get started",
+    title: <>Measure your sign-up flow.<br /><em>See which channels change.</em></>,
+    body: "Connect Sealmetrics to your assistant and create the account there, then tag the steps of your sign-up flow and compare sign-ups by channel with what your analytics reports. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -474,10 +475,10 @@ export const saasEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de medición de altas",
-    title: <>Trae tu flujo de alta.<br /><em>Mira qué canales cambian.</em></>,
-    body: "Treinta minutos: miramos cómo está etiquetado hoy tu flujo de alta y qué reporta tu analítica por canal, y te enseñamos cómo se configurarían los pasos, las altas y las propiedades de plan.",
-    primary: { label: "Reservar una revisión de altas", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Mide tu flujo de alta.<br /><em>Mira qué canales cambian.</em></>,
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después etiqueta los pasos de tu flujo de alta y compara las altas por canal con lo que reporta tu analítica. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

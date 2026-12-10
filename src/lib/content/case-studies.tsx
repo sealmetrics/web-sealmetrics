@@ -89,7 +89,7 @@ const palladium = {
     methodTitle: <>Turn attribution into<br /><em>an operating model.</em></>, methodBody: "On Display & Video 360, the team connected every observed visit to partner, placement and audience, then evaluated the mix against availability searches in the booking engine.",
     steps: [["01", "Attribute the inbound visit", "Resolve partner, placement and audience without depending on the advertising-platform report."], ["02", "Define Cost-per-Search", "Use an availability search as the qualified-intent signal closest to a booking decision."], ["03", "Compare the inventory", "Identify which combinations generate intent and which add only apparent volume."], ["04", "Rebalance the budget", "Move investment toward the mix that performs on the agreed commercial metric."]],
     resultTitle: <>Same budget.<br /><em>A decision everyone can inspect.</em></>, resultBody: ["The model improved Display Cost-per-Search by 165% after the team rebalanced partners, placements, audiences and strategies.", "More importantly, Sealmetrics became the shared reference. Agencies could still optimise their platforms, but the final discussion moved to one neutral measurement layer."], resultSignal:"+165%", resultLabel:"Display Cost-per-Search", datePublished:"2026-04-15", sourceLabel:"Published evidence", sourceText:"Palladium Hotel Group internal attribution and DV360 review · April 2026",
-    ctaTitle: <>Run the same comparison<br /><em>on your own channels.</em></>, ctaBody:"Keep the current stack, measure the same traffic in parallel and compare both systems against the booking or CRM total.", ctaPrimary:"Book a measurement review", ctaSecondary:"Read the Dreamplace case",
+    ctaTitle: <>Run the same comparison<br /><em>on your own channels.</em></>, ctaBody:"Keep the current stack, measure the same traffic in parallel and compare both systems against the booking or CRM total.", ctaPrimary: START_LABEL.en, ctaSecondary:"Read the Dreamplace case",
   },
   es: {
     client: "Palladium Hotel Group", logo: "/logos/clients/palladium-dark.svg", person: "Toni Andújar", role: "Director Digital y Venta Directa", companyUrl: "https://www.palladiumhotelgroup.com/",
@@ -102,7 +102,7 @@ const palladium = {
     methodTitle: <>Convertir la atribución en<br /><em>un modelo operativo.</em></>, methodBody: "En Display & Video 360, el equipo conectó cada visita observada con partner, soporte y audiencia y evaluó el mix contra búsquedas de disponibilidad del motor de reservas.",
     steps: [["01", "Atribuir la visita", "Resolver partner, soporte y audiencia sin depender del informe de la plataforma publicitaria."], ["02", "Definir Coste por Búsqueda", "Usar la búsqueda de disponibilidad como señal de intención cualificada próxima a la reserva."], ["03", "Comparar el inventario", "Separar combinaciones que generan intención de las que sólo añaden volumen aparente."], ["04", "Reequilibrar presupuesto", "Mover inversión hacia el mix que rinde en la métrica comercial acordada."]],
     resultTitle: <>Mismo presupuesto.<br /><em>Una decisión inspeccionable.</em></>, resultBody: ["El modelo mejoró un 165% el Coste por Búsqueda de Display tras reequilibrar partners, soportes, audiencias y estrategias.", "Sealmetrics pasó a ser la referencia compartida. Las agencias mantienen la optimización en sus plataformas, pero la decisión final se contrasta en una capa neutral."], resultSignal:"+165%", resultLabel:"Coste por Búsqueda en Display", datePublished:"2026-04-15", sourceLabel:"Evidencia publicada", sourceText:"Revisión interna de atribución y DV360 de Palladium Hotel Group · abril de 2026",
-    ctaTitle: <>Ejecuta la misma comparación<br /><em>en tus propios canales.</em></>, ctaBody:"Mantén el stack actual, mide el mismo tráfico en paralelo y compara ambos sistemas contra el total del motor de reservas o CRM.", ctaPrimary:"Reserva una revisión de medición", ctaSecondary:"Lee el caso Dreamplace",
+    ctaTitle: <>Ejecuta la misma comparación<br /><em>en tus propios canales.</em></>, ctaBody:"Mantén el stack actual, mide el mismo tráfico en paralelo y compara ambos sistemas contra el total del motor de reservas o CRM.", ctaPrimary: START_LABEL.es, ctaSecondary:"Lee el caso Dreamplace",
   },
 } as const satisfies Record<CaseStudyLocale, CaseStudyContent>;
 
@@ -117,7 +117,7 @@ const dreamplace = {
     methodTitle:<>Use the CRM total<br/><em>as the reconciliation point.</em></>,methodBody:"The team runs Sealmetrics as an independent measurement layer, compares attributed sales with the native CRM total and uses the remaining gap as a quality signal.",
     steps:[["01","Keep the source of truth","Use the hotel group’s recorded sales total as the baseline."],["02","Measure in parallel","Compare Sealmetrics with the existing tools over the same commercial period."],["03","Inspect by channel","Find where consent loss changes Meta and Google attribution most."],["04","Move the investment","Use the reconciled view to shift budget toward the channel or strategy the previous stack undercounted."]],
     resultTitle:<>Less debate about the total.<br/><em>More control over the mix.</em></>,resultBody:["Sealmetrics attributes 15–20% more sales than the previous tool and measures roughly 30% more traffic than Google Analytics.","That difference is used operationally: it changes channel analysis and budget allocation instead of remaining an abstract data-quality metric."],resultSignal:"15–20%",resultLabel:"additional sales attribution",datePublished:"2026-04-15", sourceLabel:"Published evidence",sourceText:"Dreamplace Hotels internal CRM and analytics comparison · April 2026",
-    ctaTitle:<>Reconcile analytics<br/><em>against the revenue already recorded.</em></>,ctaBody:"Run both measurement layers together and locate the channel decisions that change when the missing traffic becomes visible.",ctaPrimary:"Book an attribution review",ctaSecondary:"Read the Incapto case",
+    ctaTitle:<>Reconcile analytics<br/><em>against the revenue already recorded.</em></>,ctaBody:"Run both measurement layers together and locate the channel decisions that change when the missing traffic becomes visible.",ctaPrimary: START_LABEL.en,ctaSecondary:"Read the Incapto case",
   },
   es: {
     client:"Dreamplace Hotels", logo:"/logos/clients/dreamplace.svg", person:"Eduardo Martin", role:"Analítica y Campañas", companyUrl:"https://www.dreamplacehotels.com/", title:"Dreamplace Hotels · Paid media con dato real", description:"Dreamplace Hotels asigna paid media con Sealmetrics: 15–20% más ventas atribuidas y un 30% más tráfico medido que GA.", socialTitle:"Dreamplace Hotels — Paid media con dato real", eyebrow:"Caso de éxito · Dreamplace Hotels",
@@ -129,7 +129,7 @@ const dreamplace = {
     methodTitle:<>Usar el total del CRM<br/><em>como punto de conciliación.</em></>,methodBody:"El equipo ejecuta Sealmetrics como capa independiente, compara la venta atribuida con el total nativo del CRM y utiliza el gap restante como señal de calidad.",
     steps:[["01","Mantener la fuente de verdad","Usar el total de ventas registrado por el grupo como línea base."],["02","Medir en paralelo","Comparar Sealmetrics y las herramientas existentes durante el mismo periodo comercial."],["03","Inspeccionar por canal","Localizar dónde la pérdida por consentimiento altera más la atribución de Meta y Google."],["04","Mover la inversión","Usar la vista conciliada para asignar presupuesto al canal o estrategia inframedido por el stack anterior."]],
     resultTitle:<>Menos debate sobre el total.<br/><em>Más control sobre el mix.</em></>,resultBody:["Sealmetrics atribuye un 15–20% más de ventas que la herramienta anterior y mide aproximadamente un 30% más de tráfico que Google Analytics.","La diferencia se usa operativamente: cambia el análisis por canal y el reparto presupuestario en lugar de quedarse como métrica abstracta de calidad."],resultSignal:"15–20%",resultLabel:"atribución adicional de ventas",datePublished:"2026-04-15", sourceLabel:"Evidencia publicada",sourceText:"Comparación interna de CRM y analítica de Dreamplace Hotels · abril de 2026",
-    ctaTitle:<>Concilia la analítica<br/><em>contra los ingresos ya registrados.</em></>,ctaBody:"Ejecuta ambas capas de medición juntas y localiza qué decisiones de canal cambian cuando aparece el tráfico ausente.",ctaPrimary:"Reserva una revisión de atribución",ctaSecondary:"Lee el caso Incapto",
+    ctaTitle:<>Concilia la analítica<br/><em>contra los ingresos ya registrados.</em></>,ctaBody:"Ejecuta ambas capas de medición juntas y localiza qué decisiones de canal cambian cuando aparece el tráfico ausente.",ctaPrimary: START_LABEL.es,ctaSecondary:"Lee el caso Incapto",
   },
 } as const satisfies Record<CaseStudyLocale, CaseStudyContent>;
 
@@ -189,7 +189,7 @@ const incapto = {
     datePublished:"2026-09-02", sourceLabel:"Evidence", sourceText:"Incapto · Shopify, GA4 and Sealmetrics parallel measurement · June–August 2026",
     ctaTitle:<>You already have<br/><em>the two numbers this needs.</em></>,
     ctaBody:"Take the real orders from your eCommerce platform and the ones your analytics reports for the same period. If they do not match, the next question is no longer how much traffic you are missing — it is which channels you are missing it from.",
-    ctaPrimary:"Book a measurement review", ctaSecondary:"Read the Palladium case",
+    ctaPrimary: START_LABEL.en, ctaSecondary:"Read the Palladium case",
   },
   es: {
     client:"Incapto", logo:"/logos/clients/incapto.svg", person:"Rosa Tomàs", role:"Acquisition Manager B2C", companyUrl:"https://incapto.com/", title:"Incapto · Lo que GA4 no estaba enseñando", description:"Incapto midió GA4 y Sealmetrics en paralelo sobre Shopify durante 48 días: GA4 no veía el 29% de las visitas, el 45% de las páginas ni el origen del 14%.", socialTitle:"Incapto — Lo que GA4 no estaba enseñando", eyebrow:"Caso de éxito · Incapto",
@@ -245,7 +245,7 @@ const incapto = {
     datePublished:"2026-09-02", sourceLabel:"Evidencia", sourceText:"Incapto · medición en paralelo de Shopify, GA4 y Sealmetrics · junio–agosto de 2026",
     ctaTitle:<>Ya tienes<br/><em>los dos números que hacen falta.</em></>,
     ctaBody:"Coge los pedidos reales de tu plataforma de eCommerce y los que te cuenta tu analítica en el mismo periodo. Si no cuadran, la siguiente pregunta ya no es cuánto tráfico te falta, sino de qué canales te falta.",
-    ctaPrimary:"Reserva una revisión de medición", ctaSecondary:"Lee el caso Palladium",
+    ctaPrimary: START_LABEL.es, ctaSecondary:"Lee el caso Palladium",
   },
 } as const satisfies Record<CaseStudyLocale, CaseStudyContent>;
 
@@ -261,3 +261,4 @@ export function nextCaseStudy(slug: CaseStudySlug): CaseStudySlug {
 }
 export function getCaseStudy(slug: CaseStudySlug, locale: CaseStudyLocale): CaseStudyContent { return caseStudies[slug][locale]; }
 import type { ReactNode } from "react";
+import { START_LABEL } from "@/lib/start";

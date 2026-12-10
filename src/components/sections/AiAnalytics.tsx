@@ -4,6 +4,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { FaqSection } from "@/components/ui/FaqSection";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
+import { startHref, startLabel } from "@/lib/start";
 
 export function AiAnalytics({ locale }: { locale: "en" | "es" }) {
   const es = locale === "es";
@@ -43,7 +44,7 @@ export function AiAnalytics({ locale }: { locale: "en" | "es" }) {
         </Container>
       </Section>
       <Section ground="paper-white" className="py-16 sm:py-20"><Container narrow><FaqSection items={faq} locale={locale} /></Container></Section>
-      <Section ground="night" className="py-16 sm:py-20"><Container narrow><H2>{es ? "Comprueba las respuestas con tus datos" : "Check the answers against your data"}</H2><Actions><Button href="https://my.sealmetrics.com/register" variant="acid">{es ? "Abrir mi cuenta gratis" : "Open my free account"}</Button><Button href={`${base}/demo/`} variant="ghost-dark">{es ? "Reserva una demo" : "Book a demo"}</Button></Actions></Container></Section>
+      <Section ground="night" className="py-16 sm:py-20"><Container narrow><H2>{es ? "Comprueba las respuestas con tus datos" : "Check the answers against your data"}</H2><Actions><Button href={startHref(locale)} variant="acid">{startLabel(locale)}</Button><Button href={`${base}/pricing/`} variant="ghost-dark">{es ? "Ver precios" : "See pricing"}</Button></Actions></Container></Section>
     </V5Page>
   );
 }

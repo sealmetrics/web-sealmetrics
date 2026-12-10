@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/agencies — Phase 5 of CONTENT-PLAN-PROBLEM-POSITIONING.md (vertical engine).
@@ -223,10 +224,10 @@ export const agenciesEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Agency walkthrough",
-    title: <>Bring one client.<br /><em>We bring the neutral layer.</em></>,
-    body: "Thirty minutes: we look at one client's platform reports, analytics and order total together, and show how the organization, channel rules and reconciliation would be set up.",
-    primary: { label: "Book an agency walkthrough", href: "/demo/" },
+    tag: "Get started",
+    title: <>Start with one client.<br /><em>Add the neutral layer.</em></>,
+    body: "Connect Sealmetrics to your assistant and create the account there, then add one client's site and set its platform reports, analytics and orders side by side. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -412,10 +413,10 @@ export const agenciesEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Sesión para agencias",
-    title: <>Trae un cliente.<br /><em>Nosotros ponemos la capa neutral.</em></>,
-    body: "Treinta minutos: miramos juntos los informes de plataforma, la analítica y el total de pedidos de un cliente, y te enseñamos cómo se configurarían la organización, las reglas de canal y la conciliación.",
-    primary: { label: "Reservar una sesión para agencias", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Empieza con un cliente.<br /><em>Añade la capa neutral.</em></>,
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después da de alta la web de un cliente y pon lado a lado sus informes de plataforma, su analítica y sus pedidos. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

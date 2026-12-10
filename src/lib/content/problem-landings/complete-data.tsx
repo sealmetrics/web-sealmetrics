@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * Problem A — "GA4 does not reflect reality". Lives on the /complete-data pillar
@@ -200,10 +201,10 @@ export const completeDataEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Measure the gap",
+    tag: "Get started",
     title: <>See your gap<br /><em>on your own traffic.</em></>,
-    body: "Book a 30-minute walkthrough with the founder. We run the data loss calculator on your site and reconcile the result against your CRM or your store's orders.",
-    primary: { label: "Book a demo", href: "/demo/" },
+    body: "Connect Sealmetrics to your assistant and create the account there, then compare what it measures on your site with your CRM or your store's orders. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "Estimate it with the calculator", href: "/data-loss-calculator/" },
   },
 };
@@ -388,10 +389,10 @@ export const completeDataEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Mide la brecha",
+    tag: "Para empezar",
     title: <>Ve tu brecha<br /><em>sobre tu propio tráfico.</em></>,
-    body: "Reserva 30 minutos con el founder. Pasamos la calculadora de pérdida de datos por tu web y contrastamos el resultado con tu CRM o con los pedidos de tu tienda.",
-    primary: { label: "Reservar una demo", href: "/es/demo/" },
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después contrasta lo que mide en tu web con tu CRM o con los pedidos de tu tienda. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Estimarla con la calculadora", href: "/es/data-loss-calculator/" },
   },
 };

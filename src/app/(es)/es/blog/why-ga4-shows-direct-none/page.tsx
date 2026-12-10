@@ -312,7 +312,7 @@ export default function WhyGa4ShowsDirectNonePageEs() {
 
           <CommercialModule
             locale="es"
-            hook="¿Cuánto de tu tráfico directo en GA4 es realmente directo? Medimos con las dos herramientas en paralelo y te enseñamos, canal a canal, dónde se perdió el origen."
+            hook="¿Cuánto de tu tráfico directo en GA4 es realmente directo? Mide con las dos herramientas en paralelo y mira, canal a canal, dónde se perdió el origen."
           />
 
           <section className="mt-16 pt-10 border-t border-warm-100">

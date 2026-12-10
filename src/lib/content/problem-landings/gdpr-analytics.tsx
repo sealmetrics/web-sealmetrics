@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * Problem D — "I have to demonstrate compliance". Lives on the /gdpr-analytics
@@ -217,10 +218,10 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Compliance walkthrough",
-    title: <>Bring your DPO.<br /><em>We bring the documents.</em></>,
-    body: "Thirty minutes with the person responsible for the implementation: the data inventory, the DPA, the retention periods and the criteria of your national authority.",
-    primary: { label: "Book a compliance walkthrough", href: "/demo/" },
+    tag: "Get started",
+    title: <>Start with your DPO.<br /><em>The documents are public.</em></>,
+    body: "Your DPO can read the DPA and run the gap analysis before anything is installed. Then connect Sealmetrics to your assistant and create the account there. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "Run the gap analysis", href: "/reg-gap-analysis/" },
   },
 };
@@ -413,10 +414,10 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de cumplimiento",
-    title: <>Trae a tu DPO.<br /><em>Nosotros traemos los documentos.</em></>,
-    body: "Treinta minutos con la persona responsable de la implantación: el inventario de datos, el DPA, los plazos de conservación y los criterios de tu autoridad nacional.",
-    primary: { label: "Reservar una revisión de cumplimiento", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Empieza por tu DPO.<br /><em>Los documentos son públicos.</em></>,
+    body: "Tu DPO puede leer el DPA y hacer el análisis de brechas antes de instalar nada. Después conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Hacer el análisis de brechas", href: "/es/reg-gap-analysis/" },
   },
 };

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/ecommerce — Phase 6 of CONTENT-PLAN-PROBLEM-POSITIONING.md (DTC refocus).
@@ -222,12 +223,11 @@ export const ecommerceEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Store measurement review",
-    title: <>Bring your order total.<br /><em>See which channels change.</em></>,
-    body: "Thirty minutes: we compare your store's orders with what your analytics reports for the same period, and show where the channel mix, the funnel and the products sold by channel change.",
-    primary: { label: "Book a store measurement review", href: "/demo/" },
+    tag: "Get started",
+    title: <>Measure your store.<br /><em>See which channels change.</em></>,
+    body: "Connect Sealmetrics to your assistant and create the account there, then compare your store's orders with what it measures for the same period: the channel mix, the funnel and the products sold by channel. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "Read the Incapto case", href: "/case-studies/incapto/" },
-    register: { label: "Open my free account", href: "https://my.sealmetrics.com/register" },
   },
 };
 
@@ -411,11 +411,10 @@ export const ecommerceEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de medición de tienda",
-    title: <>Trae tu total de pedidos.<br /><em>Mira qué canales cambian.</em></>,
-    body: "Treinta minutos: comparamos los pedidos de tu tienda con lo que reporta tu analítica en el mismo periodo, y te enseñamos dónde cambian el mix de canales, el embudo y los productos vendidos por canal.",
-    primary: { label: "Reservar una revisión de tienda", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Mide tu tienda.<br /><em>Mira qué canales cambian.</em></>,
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después compara los pedidos de tu tienda con lo que mide en el mismo periodo: el mix de canales, el embudo y los productos vendidos por canal. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Leer el caso Incapto", href: "/es/case-studies/incapto/" },
-    register: { label: "Abrir mi cuenta gratis", href: "https://my.sealmetrics.com/register" },
   },
 };

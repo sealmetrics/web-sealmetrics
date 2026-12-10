@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { QuickAnswer } from "@/components/ui/QuickAnswer";
@@ -358,10 +359,10 @@ export default function Page() {
           </p>
           <Link
             data-md="skip"
-            href="/demo"
+            href={START_PATH.en}
             className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
           >
-            Book a Demo
+            {START_LABEL.en}
           </Link>
         </div>
       </section>

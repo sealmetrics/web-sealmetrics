@@ -347,8 +347,8 @@ export default function GdprAnalyticsGermanyPage() {
         locale="en"
         titleEn={<>One <em className="italic-accent">DSK review</em>. With your DPO.</>}
         titleEs={<>Una <em className="italic-accent">revisión DSK</em>. Con tu DPO.</>}
-        ledeEn="Book with the founder. Bring your DPO. We walk through the §25 TDDDG criteria live and go through the DPA and Security Overview on the call."
-        ledeEs="Reserva con el founder. Trae a tu DPO. Repasamos §25 TDDDG en directo, y también el DPA y el Security Overview."
+        ledeEn="Your DPO can check the §25 TDDDG criteria before anything is installed. The DPA is included and analytics data is hosted and processed in the EU. Create the account from your assistant when the review passes."
+        ledeEs="Tu DPO puede revisar los criterios del §25 TDDDG antes de instalar nada. El DPA va incluido y los datos de analítica se alojan y tratan en la UE. Cuando la revisión salga bien, crea la cuenta desde tu asistente."
       />
     </V5Page>
   );

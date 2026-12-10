@@ -1057,7 +1057,7 @@ export default function BestWebAnalyticsToolPage() {
             </p>
 
           <CommercialModule
-            hook="Want to score Sealmetrics against your own requirements list? The demo walks the 24 requirements on your traffic, including the two we do not fully meet."
+            hook="Want to score Sealmetrics against your own requirements list? Run it on your own traffic and check the 24 requirements, including the two we do not fully meet."
           />
 
             <h2 className={h2Class}>How Sealmetrics scores against this list</h2>

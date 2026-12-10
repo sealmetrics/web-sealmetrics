@@ -209,7 +209,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
           </p>
 
           <CommercialModule
-            hook="Four causes, one compounding gap, and its size is different on every site. Quantify the loss on your own site, live."
+            hook="Four causes, one compounding gap, and its size is different on every site. Quantify the loss on your own site."
           />
 
           <h2 className="font-serif text-h3 font-medium text-text-primary mt-10 mb-4">

@@ -1,17 +1,18 @@
 import Link from "next/link";
+import { START_LABEL, startHref } from "@/lib/start";
 
 type Locale = "en" | "es";
 
 /**
  * Contextual conversion box for content pages (blog, glossary, /open, country
  * and platform pages). This is the one sanctioned exception to the
- * "spokes never link directly to /demo" interlinking law: it is a visually
- * distinct component, not an in-text link, so it lives outside the SEO equity
- * flow (spoke → pillar → demo), which stays intact. See CLAUDE.md → SEO Rules
- * and PRD-CONVERSION-REDESIGN.md §4.2/§7.
+ * "spokes never link directly to a conversion page" interlinking law: it is a
+ * visually distinct component, not an in-text link, so it lives outside the
+ * SEO equity flow (spoke → pillar → /start), which stays intact. See CLAUDE.md
+ * → SEO Rules.
  *
  * The hook line must be specific to the page's content — never a generic
- * "Book a demo". Write it as the question the reader is already asking after
+ * "Start now". Write it as the question the reader is already asking after
  * the section above the module.
  */
 export function CommercialModule({
@@ -33,11 +34,11 @@ export function CommercialModule({
 }) {
   const t =
     locale === "es"
-      ? { primary: "Reserva una demo", secondary: "Ver precios" }
-      : { primary: "Book a demo", secondary: "See pricing" };
+      ? { primary: START_LABEL.es, secondary: "Ver precios" }
+      : { primary: START_LABEL.en, secondary: "See pricing" };
 
-  const resolvedPrimaryHref =
-    primaryHref ?? (locale === "es" ? "/es/demo" : "/demo");
+  // "Start now" → /start since 10 Dec 2026 (Rafa), not /demo.
+  const resolvedPrimaryHref = primaryHref ?? startHref(locale);
   const resolvedSecondaryHref =
     secondaryHref ?? (locale === "es" ? "/es/pricing" : "/pricing");
 

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /integrations/meta-ads — Phase 5 of CONTENT-PLAN-PROBLEM-POSITIONING.md (new page).
@@ -237,10 +238,10 @@ export const metaAdsEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Meta Ads review",
+    tag: "Get started",
     title: <>Tag your ads.<br /><em>See revenue by ad set and creative.</em></>,
-    body: "Book 30 minutes with the founder. We agree the naming convention, confirm the first tagged hits and set Sealmetrics revenue beside your Meta spend for last month.",
-    primary: { label: "Book a Meta Ads review", href: "/demo/" },
+    body: "Connect Sealmetrics to your assistant and create the account there, tag your ads with one naming convention and set Sealmetrics revenue beside your Meta spend. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -442,10 +443,10 @@ export const metaAdsEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de Meta Ads",
+    tag: "Para empezar",
     title: <>Etiqueta tus anuncios.<br /><em>Ve los ingresos por conjunto y creatividad.</em></>,
-    body: "Reserva 30 minutos con el founder. Acordamos la convención de nombres, confirmamos los primeros hits etiquetados y ponemos los ingresos de Sealmetrics junto a tu inversión en Meta del último mes.",
-    primary: { label: "Reservar una revisión de Meta Ads", href: "/es/demo/" },
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; etiqueta tus anuncios con una sola convención de nombres y pon los ingresos de Sealmetrics junto a tu inversión en Meta. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

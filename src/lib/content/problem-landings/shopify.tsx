@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /platforms/shopify — Phase 3 of CONTENT-PLAN-PROBLEM-POSITIONING.md.
@@ -202,10 +203,10 @@ export const shopifyEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Shopify walkthrough",
+    tag: "Get started",
     title: <>Install on your store.<br /><em>See the channels behind the orders.</em></>,
-    body: "Book 30 minutes with the founder. We walk through connecting Sealmetrics to your Shopify store, how to check a test order and how to compare Sealmetrics with your Shopify orders.",
-    primary: { label: "Book a Shopify walkthrough", href: "/demo/" },
+    body: "Connect Sealmetrics to your assistant and create the account there, then connect it to your Shopify store, check a test order and compare Sealmetrics with your Shopify orders. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -383,10 +384,10 @@ export const shopifyEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión en Shopify",
+    tag: "Para empezar",
     title: <>Instálalo en tu tienda.<br /><em>Ve los canales detrás de los pedidos.</em></>,
-    body: "Reserva 30 minutos con el founder. Repasamos cómo conectar Sealmetrics a tu tienda Shopify, cómo comprobar un pedido de prueba y cómo comparar Sealmetrics con tus pedidos de Shopify.",
-    primary: { label: "Reservar una revisión en Shopify", href: "/es/demo/" },
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después conéctalo a tu tienda Shopify, comprueba un pedido de prueba y compara Sealmetrics con tus pedidos de Shopify. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };

@@ -7,7 +7,8 @@
 import Link from "next/link";
 import { Actions, Button, Container, Eyebrow, H1, H2, H3, Section, V5Page } from "@/components/v5";
 import { Picture } from "@/components/ui/Picture";
-import { HOME_FAQ, REGISTER_URL, ROAS_TABLE, homeCopy, href, type Locale } from "./content";
+import { HOME_FAQ, ROAS_TABLE, homeCopy, href, type Locale } from "./content";
+import { startHref } from "@/lib/start";
 import { OrcaMark, TileIcons } from "./icons";
 import { HeroChat } from "./HeroChat";
 import { SourceStage } from "./SourceStage";
@@ -86,7 +87,7 @@ export function V5Home({ locale }: { locale: Locale }) {
               <span>{c.hero.use}</span>
             </p>
             <Actions className="actions9">
-              <Button href={REGISTER_URL} variant="acid" className="btn-lg">
+              <Button href={startHref(locale)} variant="acid" className="btn-lg">
                 {c.hero.cta} <Arrow />
               </Button>
               <Button href="#roas" variant="ghost-dark">
@@ -177,7 +178,7 @@ export function V5Home({ locale }: { locale: Locale }) {
           </div>
           <p className="roas11-n">{c.roas.note}</p>
           <Actions className="center">
-            <Button href={REGISTER_URL} variant="acid">
+            <Button href={startHref(locale)} variant="acid">
               {c.hero.cta} <Arrow />
             </Button>
           </Actions>
@@ -300,12 +301,9 @@ export function V5Home({ locale }: { locale: Locale }) {
               <b>{c.proof.ctaB}</b>
               {c.proof.ctaP}
             </p>
-            <Button href={REGISTER_URL} variant="acid">
+            <Button href={startHref(locale)} variant="acid">
               {c.hero.cta} <Arrow />
             </Button>
-            <Link className="tlink9" href={h("/demo/")}>
-              {c.proof.demo}
-            </Link>
           </div>
         </Container>
       </Section>
@@ -357,7 +355,7 @@ export function V5Home({ locale }: { locale: Locale }) {
                 <p>{s.text}</p>
                 {i === 0 ? (
                   <div data-md="skip">
-                    <Button href={REGISTER_URL} variant="acid" className="btn-sm">
+                    <Button href={startHref(locale)} variant="acid" className="btn-sm">
                       {c.hero.cta} <Arrow />
                     </Button>
                   </div>
@@ -386,7 +384,7 @@ export function V5Home({ locale }: { locale: Locale }) {
             <div className="offer8" data-md="skip">
               <span className="k">{c.faq.offerK}</span>
               <p className="o">{c.faq.offer}</p>
-              <Button href={REGISTER_URL} variant="acid">
+              <Button href={startHref(locale)} variant="acid">
                 {c.hero.cta} <Arrow />
               </Button>
               <Link className="tlink9" href={h("/pricing/")}>
@@ -418,7 +416,7 @@ export function V5Home({ locale }: { locale: Locale }) {
             <span className="glow">{c.close.h2Glow}</span>
           </H2>
           <Actions className="center">
-            <Button href={REGISTER_URL} variant="acid" className="btn-lg">
+            <Button href={startHref(locale)} variant="acid" className="btn-lg">
               {c.hero.cta} <Arrow />
             </Button>
           </Actions>
@@ -426,11 +424,7 @@ export function V5Home({ locale }: { locale: Locale }) {
           <p className="alt9" data-md="skip">
             <a className="tlink9" href="#activate">
               {c.close.have}
-            </a>{" "}
-            ·{" "}
-            <Link className="tlink9" href={h("/demo/")}>
-              {c.close.demo}
-            </Link>
+            </a>
           </p>
         </Container>
       </Section>

@@ -282,7 +282,7 @@ export default function Page() {
 
             <CommercialModule
               locale="es"
-              hook="¿Sabes ya si tu herramienta supera el test de la exención? En una demo aplicamos las dos preguntas — ¿almacena en el dispositivo?, ¿trata datos personales? — a tu configuración actual."
+              hook="¿Sabes ya si tu herramienta supera el test de la exención? Aplica las dos preguntas — ¿almacena en el dispositivo?, ¿trata datos personales? — a tu configuración actual y a Sealmetrics."
             />
 
             <h2 className="font-serif text-h3 font-medium text-text-primary mt-12 mb-4">
@@ -378,7 +378,7 @@ export default function Page() {
 
           <CommercialModule
             locale="es"
-            hook="¿Qué significa de verdad el «conforme con el RGPD» de tu herramienta? Ve en una demo, sobre tu propio sitio, cómo es una medición agregada, sin cookies y sin guardar nada en el dispositivo."
+            hook="¿Qué significa de verdad el «conforme con el RGPD» de tu herramienta? Mira sobre tu propio sitio cómo es una medición agregada, sin cookies y sin guardar nada en el dispositivo."
           />
 
           <div className="mt-16 pt-10 border-t border-warm-100">

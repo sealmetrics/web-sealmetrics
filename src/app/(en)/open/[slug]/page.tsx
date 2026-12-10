@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -238,7 +239,7 @@ export default async function OpenChapterPage({ params }: PageProps) {
       {/* Manifesto-tone chapters (01, 02, 11) skip the demo slab on purpose,
           but must not dead-end: they hand off laterally to the pillar that
           continues their argument. Rule: manifesto content links to pillars,
-          proof/mechanism content links to /demo. */}
+          proof/mechanism content links to /start. */}
       {[1, 2, 11].includes(chapter.number) && (
         <section className="bg-paper-white border-t border-warm-100">
           <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] py-14">
@@ -313,10 +314,10 @@ export default async function OpenChapterPage({ params }: PageProps) {
               </p>
               <div className="mt-8">
                 <Link
-                  href="/demo"
+                  href={START_PATH.en}
                   className="inline-flex items-center min-h-[44px] px-6 py-3 text-small font-medium text-black bg-acid rounded-pill shadow-acid no-underline hover:-translate-y-px transition-colors"
                 >
-                  Book a demo →
+                  {START_LABEL.en} →
                 </Link>
               </div>
             </div>

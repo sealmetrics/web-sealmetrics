@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
+import { START_LABEL, START_PATH } from "@/lib/start";
 import Link from "next/link";
 import { pushEvent } from "@/lib/analytics";
 import { submitFirstPartyForm } from "@/lib/forms/submit";
@@ -51,9 +52,9 @@ const COPY = {
     calculate: "Estimate your data loss",
     noEmail: "No email required.",
     estimateNote: "Estimate based on what we see across our clients (40–60% don't accept cookies; 40% of those who do, not on the first pageview). Measure your own store to know.",
-    freeCta: "Open my free account — measure your own gap",
-    freeHref: "/free-account/",
-    freeSub: "First 1M events free · run it next to GA4 on your own traffic.",
+    freeCta: `${START_LABEL.en} — measure your own gap`,
+    freeHref: START_PATH.en,
+    freeSub: "First 1M events free, in total · run it next to GA4 on your own traffic.",
     reportPrompt: "Want this estimate by email?",
     reportSent: "Report sent. Check your inbox.",
     sendReport: "Send report",
@@ -102,9 +103,9 @@ const COPY = {
     m3Title: (p: string) => `Budget decisions on ${p} of your sales`,
     m3Body: (a: string, t: string) => `Only ${a} of your ${t} monthly sales would be attributed to their source. This is an estimate; your own store will land somewhere else.`,
     ctaTitle: "Stop estimating. Measure your own gap.",
-    ctaBody: "Open a free account, run Sealmetrics next to GA4 for a few weeks and compare both against the orders your store recorded.",
-    ctaButton: "Open my free account",
-    ctaFoot: "First 1M events free. No card to start.",
+    ctaBody: "Connect Sealmetrics to your assistant, create the account there, run it next to GA4 for a few weeks and compare both against the orders your store recorded.",
+    ctaButton: START_LABEL.en,
+    ctaFoot: "No card; the first million human events are free, in total.",
     share: "Share this estimate with your team",
     copied: "Link copied",
     copy: "Copy link",
@@ -133,9 +134,9 @@ const COPY = {
     calculate: "Estima tu pérdida de datos",
     noEmail: "Sin email.",
     estimateNote: "Estimación basada en lo que vemos en nuestros clientes (entre el 40% y el 60% no acepta cookies; de quienes las aceptan, el 40% no lo hace en la primera página vista). Mide tu propia tienda para saberlo.",
-    freeCta: "Abrir mi cuenta gratis — mide tu propio hueco",
-    freeHref: "/es/cuenta-gratis/",
-    freeSub: "El primer millón de eventos gratis · ponlo junto a GA4 sobre tu propio tráfico.",
+    freeCta: `${START_LABEL.es} — mide tu propio hueco`,
+    freeHref: START_PATH.es,
+    freeSub: "El primer millón de eventos gratis, en total · ponlo junto a GA4 sobre tu propio tráfico.",
     reportPrompt: "¿Quieres esta estimación por email?",
     reportSent: "Informe enviado. Revisa tu bandeja.",
     sendReport: "Enviar informe",
@@ -184,9 +185,9 @@ const COPY = {
     m3Title: (p: string) => `Decisiones de inversión sobre el ${p} de tus ventas`,
     m3Body: (a: string, t: string) => `Solo ${a} de tus ${t} ventas mensuales se atribuirían a su fuente. Es una estimación; tu tienda caerá en otro punto.`,
     ctaTitle: "Deja de estimar. Mide tu propio hueco.",
-    ctaBody: "Abre una cuenta gratis, pon Sealmetrics junto a GA4 unas semanas y compara ambos con los pedidos que registró tu tienda.",
-    ctaButton: "Abrir mi cuenta gratis",
-    ctaFoot: "El primer millón de eventos, gratis. Sin tarjeta para empezar.",
+    ctaBody: "Conecta Sealmetrics a tu asistente, crea la cuenta ahí mismo, ponlo junto a GA4 unas semanas y compara ambos con los pedidos que registró tu tienda.",
+    ctaButton: START_LABEL.es,
+    ctaFoot: "Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
     share: "Comparte esta estimación con tu equipo",
     copied: "Enlace copiado",
     copy: "Copiar enlace",

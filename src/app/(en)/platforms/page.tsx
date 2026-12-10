@@ -150,8 +150,8 @@ export default function Page() {
         locale="en"
         titleEn={<>Install in <em className="italic-accent">5 to 30 minutes</em>, depending on your platform.</>}
         titleEs={<>Instálalo en <em className="italic-accent">5 a 30 minutos</em>, según tu plataforma.</>}
-        ledeEn="Book 30 minutes. We walk you through the exact integration for your stack — live, on your own site."
-        ledeEs="Reserva 30 min. Te llevamos por la integración exacta para tu stack — en directo, sobre tu propia web."
+        ledeEn="Create the account from your assistant and install the integration for your platform, in 5 to 30 minutes depending on the platform. No card; the first million human events are free, in total."
+        ledeEs="Crea la cuenta desde tu asistente e instala la integración de tu plataforma, en 5 a 30 minutos según la plataforma. Sin tarjeta; el primer millón de eventos humanos es gratis, en total."
       />
     </V5Page>
   );

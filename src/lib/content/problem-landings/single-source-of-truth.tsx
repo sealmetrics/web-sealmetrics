@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
+import { START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * Problem C — "Marketing and finance have different numbers".
@@ -202,10 +203,10 @@ export const singleSourceOfTruthEn: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Reconciliation review",
-    title: <>Bring your order total.<br /><em>We bring the other side.</em></>,
-    body: "Thirty minutes: we compare what your analytics and ad platforms report with the orders your business recorded, and show where the channel picture changes.",
-    primary: { label: "Book a reconciliation review", href: "/demo/" },
+    tag: "Get started",
+    title: <>Keep your order total.<br /><em>Add the measured side.</em></>,
+    body: "Connect Sealmetrics to your assistant and create the account there, then set what it measures beside what your ad platforms report and the orders your business recorded. No card; the first million human events are free, in total.",
+    primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
   },
 };
@@ -389,10 +390,10 @@ export const singleSourceOfTruthEs: ProblemLandingContent = {
   ],
 
   final: {
-    tag: "Revisión de conciliación",
-    title: <>Trae tu total de pedidos.<br /><em>Nosotros traemos el otro lado.</em></>,
-    body: "Treinta minutos: comparamos lo que dicen tu analítica y tus plataformas de anuncios con los pedidos que registró tu negocio, y te enseñamos dónde cambia la foto por canal.",
-    primary: { label: "Reservar una revisión de conciliación", href: "/es/demo/" },
+    tag: "Para empezar",
+    title: <>Quédate con tu total de pedidos.<br /><em>Añade el lado medido.</em></>,
+    body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después pon lo que mide junto a lo que dicen tus plataformas de anuncios y los pedidos que registró tu negocio. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
+    primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
   },
 };
