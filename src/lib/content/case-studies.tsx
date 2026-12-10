@@ -147,7 +147,7 @@ const incapto = {
     evidence:[
       { kind:"reconcile", number:"00", title:<>Before believing anything: <em>the numbers match the till.</em></>, caption:"Real orders and revenue from the Shopify online store · 14 Jun → 31 Jul 2026",
         panels:[{value:"96%",percent:95.71,label:"of real orders were recorded"},{value:"97%",percent:96.53,label:"of real revenue was recorded"}],
-        body:<>Shopify orders happened. They are not estimated and not modelled. <strong>For every 100 real orders, Sealmetrics recorded 96.</strong> That is what makes it usable as the reference for everything that follows.</> },
+        body:<>Shopify orders happened. They are not estimated and not modelled. <strong>For every 100 real orders, Sealmetrics recorded 96.</strong> That is what makes it usable as the reference for everything that follows, and what <a href="/verified-analytics/">verified analytics</a> means.</> },
       { kind:"bars", number:"01", title:<>GA4 was not seeing <em>29 of every 100 visits.</em></>, caption:"Visits · 14 Jun → 31 Jul 2026 (48 days)",
         rows:[{name:"GA4",display:"157,844",percent:71,tone:"ga4"},{name:"Sealmetrics",display:"222,345",percent:100,tone:"seal"}],
         body:<>More than 64,000 visits that appeared in no report. That is the equivalent of having analytics switched off for 14 of those 48 days.</> },
@@ -203,7 +203,7 @@ const incapto = {
     evidence:[
       { kind:"reconcile", number:"00", title:<>Antes de creerte nada: <em>los números cuadran con la caja.</em></>, caption:"Pedidos y facturación reales de la tienda online de Shopify · 14 jun → 31 jul 2026",
         panels:[{value:"96%",percent:95.71,label:"de los pedidos reales quedaron registrados"},{value:"97%",percent:96.53,label:"de la facturación real quedó registrada"}],
-        body:<>Los pedidos de Shopify ocurrieron de verdad: no se estiman ni se modelan. <strong>De cada 100 pedidos reales, Sealmetrics registró 96.</strong> Eso es lo que permite usar sus números como referencia en todo lo que viene después.</> },
+        body:<>Los pedidos de Shopify ocurrieron de verdad: no se estiman ni se modelan. <strong>De cada 100 pedidos reales, Sealmetrics registró 96.</strong> Eso es lo que permite usar sus números como referencia en todo lo que viene después, y lo que significa la <a href="/es/analitica-verificada/">analítica verificada</a>.</> },
       { kind:"bars", number:"01", title:<>GA4 no veía <em>29 de cada 100 visitas.</em></>, caption:"Visitas · 14 jun → 31 jul 2026 (48 días)",
         rows:[{name:"GA4",display:"157.844",percent:71,tone:"ga4"},{name:"Sealmetrics",display:"222.345",percent:100,tone:"seal"}],
         body:<>Más de 64.000 visitas que no aparecían en ningún informe. Equivale a tener la analítica apagada 14 de esos 48 días.</> },

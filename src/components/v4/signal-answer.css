@@ -133,3 +133,6 @@
     padding: 40px 16px 4px;
   }
 }
+
+/* Two classes, to outrank the page-level `a { text-decoration: none }`: a link inside the answer must read as one. */
+.sig-answer .sig-answer-body a { text-decoration: underline; text-underline-offset: 3px; }

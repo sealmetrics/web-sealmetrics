@@ -53,8 +53,8 @@ export const POWER_LEAD: Record<L, string> = {
   es: "Tus agentes actúan con lo que leen. Sealmetrics les da datos medidos, no modelados: visitantes contados acepten o no las cookies, informes que se actualizan en minutos y cifras que tu agente puede cotejar con tus propios pedidos.",
 };
 export const DISAMBIGUATION: Record<L, string> = {
-  en: "We don't measure agents. We give your agents measured data.",
-  es: "No medimos a los agentes. Damos a tus agentes datos medidos.",
+  en: "Built for the agents that work for you: Sealmetrics gives them data measured, not modeled.",
+  es: "Hecha para los agentes que trabajan para ti: Sealmetrics les da datos medidos, no modelados.",
 };
 const INCAPTO: Record<L, string> = {
   en: "At Incapto, a Shopify store, Sealmetrics recorded 95.71% of the orders and 96.53% of the revenue of Shopify's Online Store channel over 48 days, from 14 June to 31 July 2026. Over the same 48 days, GA4 did not record 29% of the visits and 45% of the page views that Sealmetrics measured ([Incapto case](/case-studies/incapto)).",
@@ -1308,7 +1308,7 @@ export const pillar3: Record<L, Page> = {
       },
       {
         question: "Does Sealmetrics measure AI agents?",
-        answer: "No. We don't measure agents. We give your agents measured data.",
+        answer: "Sealmetrics is built for the agents that work for you. It gives them the data: visits measured, not modeled, and revenue they can check against your orders. Traditional bots are filtered out before they reach your reports.",
       },
     ],
     faqHeading: "Questions about data that explains itself",
@@ -1413,7 +1413,7 @@ export const pillar3: Record<L, Page> = {
       },
       {
         question: "¿Mide Sealmetrics a los agentes de IA?",
-        answer: "No. No medimos a los agentes. Damos a tus agentes datos medidos.",
+        answer: "Sealmetrics está hecha para los agentes que trabajan para ti. Les da el dato: visitas medidas, no modeladas, e ingresos que pueden cotejar con tus pedidos. Los bots tradicionales se filtran antes de llegar a tus informes.",
       },
     ],
     faqHeading: "Preguntas sobre un dato que se explica solo",
@@ -1446,7 +1446,7 @@ export const glossary = {
         },
         {
           h2: "What it is not",
-          paras: ["It is not agent analytics, which measures the traffic AI agents and crawlers generate. Here the agent reads the data. We don't measure agents. We give your agents measured data."],
+          paras: ["It is not agent analytics, which counts the traffic AI agents and crawlers generate. Here your agent is the reader: Sealmetrics gives it measured data to act on."],
         },
       ] as Section[],
       learn: { prefix: "Full definition and criteria:", label: "Verified analytics for AI agents", href: "/verified-analytics" },
@@ -1464,7 +1464,7 @@ export const glossary = {
         },
         {
           h2: "Qué no es",
-          paras: ["No es «agent analytics», que mide el tráfico que generan los agentes de IA y los crawlers. Aquí el agente lee los datos. No medimos a los agentes. Damos a tus agentes datos medidos."],
+          paras: ["No es «agent analytics», que cuenta el tráfico que generan los agentes de IA y los crawlers. Aquí tu agente es quien lee: Sealmetrics le da datos medidos con los que actuar."],
         },
       ] as Section[],
       learn: { prefix: "Definición completa y criterios:", label: "Analítica verificada para agentes de IA", href: "/es/analitica-verificada" },

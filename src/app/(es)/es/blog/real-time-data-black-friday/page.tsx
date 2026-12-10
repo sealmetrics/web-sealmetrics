@@ -114,7 +114,7 @@ export default function RealTimeBlackFridayEsPage() {
               Una persona que ve la cifra de ayer espera, comprueba y decide el lunes. Un agente que consulta tu analítica cada hora no espera: actúa con lo que lee. Si la cifra es vieja, decide tarde. Por eso tratamos los datos en tiempo real como parte de lo que hace que un dato sea algo con lo que un agente puede actuar. La explicación completa está en <Link href="/es/agentes-ia/datos-en-tiempo-real" className={link}>datos en tiempo real que tu agente puede usar</Link>.
             </p>
             <p>
-              Los agentes son tuyos. No medimos a los agentes. Damos a tus agentes datos medidos (<Link href="/es/analitica-verificada" className={link}>analítica verificada</Link>), agregados y seudonimizados, recogidos <Link href="/es/cookieless-analytics/" className={link}>sin cookies y sin guardar nada en el navegador</Link>.
+              Los agentes son tuyos, y Sealmetrics les da datos medidos (<Link href="/es/analitica-verificada" className={link}>analítica verificada</Link>), agregados y seudonimizados, recogidos <Link href="/es/cookieless-analytics/" className={link}>sin cookies y sin guardar nada en el navegador</Link>.
             </p>
             <h2 className={h2}>¿Qué significa aquí tiempo real y qué no?</h2>
             <ul className={`space-y-2 ${dashList}`}>
