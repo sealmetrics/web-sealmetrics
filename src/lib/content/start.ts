@@ -32,6 +32,9 @@ const CURSOR_INSTALL_URL =
 const VSCODE_INSTALL_URL =
   "https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522sealmetrics%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.sealmetrics.com%252Fmcp%2522%257D";
 
+/** Official VS Code download page, for visitors who don't have it yet. */
+const VSCODE_DOWNLOAD_URL = "https://code.visualstudio.com/download";
+
 export type StartOption = {
   /** Analytics key, sent as `assistant` on the `start_click` microconversion. */
   id: "claude" | "chatgpt" | "cursor" | "vscode" | "claude-code" | "codex" | "web";
@@ -40,6 +43,8 @@ export type StartOption = {
   where: string;
   /** What happens after the click, in one or two sentences. */
   note: string;
+  /** Optional help link under the note, e.g. where to get the app. */
+  help?: { text: string; href: string };
 } & (
   | { kind: "link"; href: string; action: string }
   | { kind: "copy"; code: string; action: string }
@@ -120,6 +125,7 @@ const en: StartContent = {
       href: VSCODE_INSTALL_URL,
       action: "Add to VS Code",
       note: "VS Code opens and asks to install the Sealmetrics server. The first time you use it, sign in or create the account.",
+      help: { text: "Don't have VS Code? Download it", href: VSCODE_DOWNLOAD_URL },
     },
     {
       id: "claude-code",
@@ -257,6 +263,7 @@ const es: StartContent = {
       href: VSCODE_INSTALL_URL,
       action: "Añadir a VS Code",
       note: "VS Code se abre y te pide instalar el servidor de Sealmetrics. La primera vez que lo uses, inicia sesión o crea la cuenta.",
+      help: { text: "¿No tienes VS Code? Descárgalo", href: VSCODE_DOWNLOAD_URL },
     },
     {
       id: "claude-code",

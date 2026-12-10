@@ -65,6 +65,19 @@ function OptionCard({
       <h3 className="text-h3 font-semibold tracking-[-0.03em] text-text-dark">{option.name}</h3>
       <p className="mt-1 font-mono text-label uppercase tracking-[0.06em] text-muted-dark">{option.where}</p>
       <p className="mt-4 text-small leading-[1.55] text-muted-dark">{option.note}</p>
+      {option.help && (
+        <p className="mt-2 text-small">
+          <a
+            href={option.help.href}
+            target="_blank"
+            rel="noopener"
+            className="text-text-dark underline underline-offset-[3px] hover:text-white"
+            onClick={() => micro("start_click", { assistant: option.id, action: "download" })}
+          >
+            {option.help.text} <span aria-hidden>→</span>
+          </a>
+        </p>
+      )}
 
       {option.kind === "copy" && (
         <pre className="mt-4 overflow-x-auto rounded-box border border-line-dark bg-night p-3 font-mono text-small leading-[1.5] text-text-dark">
