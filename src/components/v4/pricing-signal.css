@@ -178,3 +178,7 @@
   .sig-pricing-page .sig-answer { padding-top: 40px; }
 }
 @media (prefers-reduced-motion: reduce) { .sig-pricing-button, .sig-pricing-plan-cta { transition: none; } }
+
+/* An answer that links out (the consent explainer): the page resets links to
+   inherit, so this one needs its own underline to be seen. */
+.sig-pricing-page .sig-pricing-faq-list details > p a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 3px; }

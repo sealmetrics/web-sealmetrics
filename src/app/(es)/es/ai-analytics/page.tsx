@@ -190,7 +190,7 @@ export default function AiAnalyticsEsPage() {
               Con una URL conectas Claude, ChatGPT o tu propio agente, y empieza a responder tus preguntas de ingresos
               en lenguaje natural. Lee datos medidos, no modelados: visitantes contados acepten o no las cookies,
               informes que se actualizan en minutos y cifras que puede cotejar con tus propios pedidos.{" "}
-              <Link href="/es/gdpr-analytics/" className={linkClass}>
+              <Link href="/es/cuando-hace-falta-consentimiento/" className={linkClass}>
                 Cuándo se aplica el consentimiento
               </Link>
               . Qué significa &laquo;verificada&raquo;, y los seis pilares que hay detrás, están en{" "}

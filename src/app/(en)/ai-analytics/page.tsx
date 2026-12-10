@@ -200,7 +200,7 @@ export default function AiAnalyticsPage() {
               One URL connects Claude, ChatGPT or your own agent, and it starts answering your revenue questions in
               plain language. It reads data measured, not modeled: visitors counted whether or not they accept cookies,
               reports updated in minutes and figures it can check against your own orders.{" "}
-              <Link href="/gdpr-analytics/" className={linkClass}>
+              <Link href="/when-is-consent-required/" className={linkClass}>
                 When consent applies
               </Link>
               . What &ldquo;verified&rdquo; means, and the six pillars behind it, are in{" "}

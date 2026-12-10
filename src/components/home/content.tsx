@@ -151,7 +151,7 @@ export function homeCopy(l: Locale) {
             p: (
               <>
                 Acepten o rechacen el banner, los medimos: Sealmetrics no usa cookies. En Incapto, GA4 no vio el 29 % de
-                las visitas que medimos. <A to={h("/gdpr-analytics/")}>Cuándo se aplica el consentimiento</A>.
+                las visitas que medimos. <A to="/es/cuando-hace-falta-consentimiento/">Cuándo se aplica el consentimiento</A>.
               </>
             ),
           },
@@ -386,7 +386,7 @@ export function homeCopy(l: Locale) {
           p: (
             <>
               Accept or reject the banner, we measure them: Sealmetrics uses no cookies. At Incapto, GA4 missed 29% of
-              the visits we measured. <A to={h("/gdpr-analytics/")}>When consent applies</A>.
+              the visits we measured. <A to={h("/when-is-consent-required/")}>When consent applies</A>.
             </>
           ),
         },

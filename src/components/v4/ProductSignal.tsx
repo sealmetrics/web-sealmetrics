@@ -263,7 +263,7 @@ export function ProductSignal({ locale }: { locale: Locale }) {
           </nav>
           <p className="sig-product-eyebrow"><span>{t.eyebrow}</span></p>
           <h1>{t.heroLine1}<br />{t.heroLine2}<br /><em>{t.heroOutline}</em></h1>
-          <p className="sig-product-hero-body">{t.heroBody} <Link href={`${prefix}/gdpr-analytics/`}>{t.heroConsent}</Link>.</p>
+          <p className="sig-product-hero-body">{t.heroBody} <Link href={locale === "es" ? "/es/cuando-hace-falta-consentimiento/" : "/when-is-consent-required/"}>{t.heroConsent}</Link>.</p>
           <div data-md="skip" className="sig-product-hero-actions">
             <a className="sig-product-button sig-product-button-acid" href="#architecture">{t.heroLink} <Arrow /></a>
             <Link className="sig-product-text-link" href={`${prefix}/how-it-works/`}>{t.howLink} <span aria-hidden="true">→</span></Link>

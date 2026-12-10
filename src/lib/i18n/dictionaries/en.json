@@ -83,7 +83,9 @@
     "pillarSemantics": "Data that explains itself",
     "pillarSemanticsDesc": "Definitions and limits an agent can read",
     "pillarConnect": "Connect your agent",
-    "pillarConnectDesc": "Hosted MCP server, API key or local server"
+    "pillarConnectDesc": "Hosted MCP server, API key or local server",
+    "consentRequired": "When consent applies",
+    "consentRequiredDesc": "What the consent rules ask of analytics, and how Sealmetrics is built"
   },
   "footer": {
     "tagline": "Decision intelligence for eCommerce teams. No cookies, nothing stored on the device, designed with GDPR in mind.",
