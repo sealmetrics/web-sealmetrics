@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs
+      <Breadcrumbs width={760}
         items={[{ label: "Auditoría gratuita" }]}
         locale="es"
       />

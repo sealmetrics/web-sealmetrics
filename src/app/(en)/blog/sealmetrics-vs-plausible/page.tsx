@@ -106,7 +106,7 @@ export default function SealmetricsVsPlausiblePage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Sealmetrics vs Plausible" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Sealmetrics vs Plausible" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

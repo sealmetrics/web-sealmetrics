@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "About" }]} />
+      <Breadcrumbs width={1100} items={[{ label: "About" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "About", url: "/about" }])} />
 
       <section className="relative overflow-hidden bg-paper pt-28 md:pt-32 pb-16">

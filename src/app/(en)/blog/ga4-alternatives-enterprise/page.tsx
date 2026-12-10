@@ -130,7 +130,7 @@ export default function GA4AlternativesEnterprisePage() {
 
   return (
     <V5Page>
-      <Breadcrumbs
+      <Breadcrumbs width={936}
         items={[
           { label: "Blog", href: "/blog" },
           { label: "GA4 Alternatives for eCommerce" },

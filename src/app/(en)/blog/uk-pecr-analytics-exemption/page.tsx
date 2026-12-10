@@ -40,7 +40,7 @@ export default function UkPecrPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "UK PECR Analytics Exemption" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "UK PECR Analytics Exemption" }]} />
       <JsonLd data={articleSchema({ headline: "UK Analytics Exemption — PECR Self-Assessment", description: "The DUAA 2025 exempts certain analytics from UK consent requirements.", ...dates, url: "/blog/uk-pecr-analytics-exemption", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "UK PECR Analytics Exemption", url: "/blog/uk-pecr-analytics-exemption" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

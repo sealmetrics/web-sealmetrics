@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Data Loss Calculator" }]} />
+      <Breadcrumbs width={900} items={[{ label: "Data Loss Calculator" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "Data Loss Calculator", url: "/data-loss-calculator" }])} />
       <JsonLd data={webApplicationSchema({ name: "Data Loss Calculator", description: "Estimate how much traffic and revenue GA4 would miss, based on the consent rejection we see across our clients.", url: "/data-loss-calculator" })} />
 

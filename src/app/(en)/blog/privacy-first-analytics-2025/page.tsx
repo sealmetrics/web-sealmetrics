@@ -129,7 +129,7 @@ export default function PrivacyFirstAnalytics2025Page() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Privacy-first analytics" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Privacy-first analytics" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

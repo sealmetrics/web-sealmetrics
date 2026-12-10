@@ -113,7 +113,7 @@ export default function GdprCompliantAnalyticsFrameworkPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "GDPR and web analytics" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "GDPR and web analytics" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

@@ -41,7 +41,7 @@ const linkCls =
 export default function PersonalDataInAnalyticsPage() {
   return (
     <V5Page>
-      <Breadcrumbs
+      <Breadcrumbs width={720}
         items={[
           { label: "Glossary", href: "/glossary" },
           { label: "Personal Data in Analytics" },

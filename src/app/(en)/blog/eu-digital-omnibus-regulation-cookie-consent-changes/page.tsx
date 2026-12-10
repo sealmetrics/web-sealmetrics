@@ -69,7 +69,7 @@ export default function EuDigitalOmnibusRegulationCookieConsentChangesPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "EU Digital Omnibus proposal" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "EU Digital Omnibus proposal" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

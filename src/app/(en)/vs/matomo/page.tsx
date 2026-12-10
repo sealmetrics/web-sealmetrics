@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "vs Matomo" }]} />
+      <Breadcrumbs width={1100} items={[{ label: "vs Matomo" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "vs Matomo", url: "/vs/matomo" }])} />
       <JsonLd
         data={comparisonPageSchema({

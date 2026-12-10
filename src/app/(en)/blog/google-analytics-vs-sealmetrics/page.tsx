@@ -125,7 +125,7 @@ export default function GoogleAnalyticsVsSealmetricsPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Sealmetrics vs Google Analytics" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Sealmetrics vs Google Analytics" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

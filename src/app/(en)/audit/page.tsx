@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Free audit" }]} />
+      <Breadcrumbs width={760} items={[{ label: "Free audit" }]} />
       <JsonLd
         data={breadcrumbSchema([{ name: "Free audit", url: "/audit" }])}
       />

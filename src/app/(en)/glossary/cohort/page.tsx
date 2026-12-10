@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 export default function CohortPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Cohort" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Cohort" }]} />
       <JsonLd data={definedTermSchema({ name: "Cohort", description: "A group sharing a starting characteristic, tracked over time to compare behaviour between groups.", url: "/glossary/cohort", related: [{ name: "Funnel", url: "/glossary/funnel" }, { name: "Customer Lifetime Value (LTV)", url: "/glossary/customer-lifetime-value" }, { name: "Multi-Touch Attribution", url: "/glossary/multi-touch-attribution" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Cohort", url: "/glossary/cohort" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

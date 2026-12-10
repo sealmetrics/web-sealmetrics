@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "vs Adobe Analytics" }]} />
+      <Breadcrumbs width={1100} items={[{ label: "vs Adobe Analytics" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "vs Adobe Analytics", url: "/vs/adobe-analytics" }])} />
       <JsonLd data={comparisonPageSchema({
         name: "Sealmetrics vs Adobe Analytics",

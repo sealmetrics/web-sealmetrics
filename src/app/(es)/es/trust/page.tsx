@@ -85,7 +85,7 @@ function DocCard({
 export default function TrustEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Centro de confianza" }]} locale="es" />
+      <Breadcrumbs width={800} items={[{ label: "Centro de confianza" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Centro de confianza", url: "/es/trust" }], "es")} />
     <section className="pt-12 pb-28 bg-white">
       <div className="max-w-[800px] mx-auto px-5 sm:px-8">

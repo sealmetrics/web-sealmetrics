@@ -47,7 +47,7 @@ export default function Page() {
 
   return (
     <V5Page>
-      <Breadcrumbs
+      <Breadcrumbs width={936}
         items={[
           { label: "Blog", href: "/es/blog" },
           { label: "¿Matomo cumple el RGPD?" },

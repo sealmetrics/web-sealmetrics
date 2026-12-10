@@ -53,7 +53,7 @@ export default function DpoRejectedGoogleAnalyticsPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Our DPO rejected Google Analytics. What analytics can we use in the EU?" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Our DPO rejected Google Analytics. What analytics can we use in the EU?" }]} />
       <JsonLd data={
         {
           "@context": "https://schema.org",

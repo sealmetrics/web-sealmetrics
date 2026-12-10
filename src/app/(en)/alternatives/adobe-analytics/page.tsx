@@ -41,7 +41,7 @@ const linkCls =
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Adobe Analytics alternatives" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Adobe Analytics alternatives" }]} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Adobe Analytics alternatives", url: "/alternatives/adobe-analytics" },

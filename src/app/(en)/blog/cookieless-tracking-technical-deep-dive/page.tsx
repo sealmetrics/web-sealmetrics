@@ -112,7 +112,7 @@ export default function CookielessTrackingTechnicalDeepDivePage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Session-based tracking explained" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Session-based tracking explained" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

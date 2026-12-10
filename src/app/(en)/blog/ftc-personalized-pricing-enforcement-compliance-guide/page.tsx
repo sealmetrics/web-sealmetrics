@@ -65,7 +65,7 @@ export default function Page() {
 
   return (
     <V5Page>
-      <Breadcrumbs
+      <Breadcrumbs width={936}
         items={[{ label: "Blog", href: "/blog" }, { label: "FTC Seeks Comment on Enforcement Policy Statement Regarding Personalized Pricing" }]}
       />
       <JsonLd

@@ -95,7 +95,7 @@ export type CategoryPageProps = {
   locale: "en" | "es";
   /** Path as served, e.g. "/es/analitica-verificada". */
   url: string;
-  kicker: string;
+  kicker?: string;
   h1: string;
   /** Metadata description, reused as the WebPage description. */
   description: string;
@@ -149,7 +149,6 @@ export function CategoryArticle(p: CategoryPageProps) {
 
   return (
     <V5Page>
-      <Breadcrumbs items={p.crumbs} locale={p.locale} />
       <JsonLd data={webPage} />
       <JsonLd data={breadcrumbSchema(p.crumbSchema, p.locale)} />
       <JsonLd data={faqPageSchema(p.faq, p.url)} />
@@ -176,11 +175,11 @@ export function CategoryArticle(p: CategoryPageProps) {
       ) : null}
 
       <article className="pb-28 bg-paper-white">
-        <header className="bg-night text-text-dark pt-12 pb-10 sm:pt-16 sm:pb-12">
+        <header className="bg-night text-text-dark pt-28 pb-10 sm:pb-12">
           <div className="max-w-[720px] mx-auto px-6 sm:px-10">
-            <span className="inline-block font-mono text-[12px] uppercase tracking-[0.06em] text-acid mb-4">
-              {p.kicker}
-            </span>
+            <div className="mb-8">
+              <Breadcrumbs items={p.crumbs} locale={p.locale} tone="dark" flush />
+            </div>
             <h1 className="m-0 text-[clamp(1.9rem,4.6vw,2.9rem)] font-semibold leading-[1.08] tracking-[-0.04em] text-text-dark mb-6">
               {p.h1}
             </h1>
@@ -308,7 +307,7 @@ export function GlossaryArticle(p: {
   const es = p.locale === "es";
   return (
     <V5Page>
-      <Breadcrumbs items={p.crumbs} locale={p.locale} />
+      <Breadcrumbs items={p.crumbs} locale={p.locale} width={720} />
       <JsonLd data={p.definedTermSchema} />
       <JsonLd data={breadcrumbSchema(p.crumbSchema, p.locale)} />
       <article className="pt-12 pb-28 bg-paper-white">

@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 export default function FunnelPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "Funnel" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "Funnel" }]} />
       <JsonLd data={definedTermSchema({ name: "Funnel", description: "An ordered sequence of steps toward a conversion, measured by drop-off between the steps.", url: "/glossary/funnel", related: [{ name: "Event Tracking", url: "/glossary/event-tracking" }, { name: "Data Loss in Analytics", url: "/glossary/data-loss-in-analytics" }, { name: "Bounce Rate", url: "/glossary/bounce-rate" }, { name: "Cohort", url: "/glossary/cohort" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "Funnel", url: "/glossary/funnel" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Pérdida de datos en analítica" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Pérdida de datos en analítica" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Pérdida de datos en analítica", description: "La brecha entre tráfico real y tráfico observable por las herramientas con cookies.", url: "/es/glossary/data-loss-in-analytics", related: [{ name: "Plataforma de gestión de consentimiento", url: "/glossary/consent-management-platform" }, { name: "Impacto del bloqueador en analítica", url: "/glossary/ad-blocker-analytics-impact" }, { name: "Intelligent Tracking Prevention", url: "/glossary/intelligent-tracking-prevention" }, { name: "Analítica sin cookies", url: "/es/glossary/cookieless-analytics" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Pérdida de datos en analítica", url: "/es/glossary/data-loss-in-analytics" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Autores" }, { label: "Rafa Jiménez" }]} locale="es" />
+      <Breadcrumbs width={1000} items={[{ label: "Autores" }, { label: "Rafa Jiménez" }]} locale="es" />
       <JsonLd
         data={breadcrumbSchema(
           [

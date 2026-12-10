@@ -105,7 +105,7 @@ export default function Ga4VsPiwikProVsSealmetricsPageEs() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "GA4 vs Piwik PRO vs Sealmetrics" }]} locale="es" />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "GA4 vs Piwik PRO vs Sealmetrics" }]} locale="es" />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

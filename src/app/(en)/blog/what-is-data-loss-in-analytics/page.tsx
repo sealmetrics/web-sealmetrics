@@ -40,7 +40,7 @@ export default function WhatIsDataLossInAnalyticsPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "What Is Data Loss in Analytics?" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "What Is Data Loss in Analytics?" }]} />
       <JsonLd data={articleSchema({ headline: "What Is Data Loss in Analytics? Causes, Impact, and Solutions", description: "The 4 causes of analytics data loss and how to eliminate them.", ...dates, url: "/blog/what-is-data-loss-in-analytics", category: "Data Quality", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "What Is Data Loss in Analytics?", url: "/blog/what-is-data-loss-in-analytics" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

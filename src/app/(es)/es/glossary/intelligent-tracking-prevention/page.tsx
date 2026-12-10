@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 export default function ItpEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Intelligent Tracking Prevention" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Intelligent Tracking Prevention" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Intelligent Tracking Prevention", description: "La función de privacidad de Safari que limita la vida de las cookies y el seguimiento entre sitios.", url: "/es/glossary/intelligent-tracking-prevention", related: [{ name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Recolección de datos first-party", url: glossaryHref("first-party-data-collection", "es") }, { name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Impacto del bloqueador en analítica", url: glossaryHref("ad-blocker-analytics-impact", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Intelligent Tracking Prevention", url: "/es/glossary/intelligent-tracking-prevention" }], "es")} />
       <article className="pt-12 pb-28 bg-paper-white">

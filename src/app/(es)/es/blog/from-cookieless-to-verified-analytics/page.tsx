@@ -90,7 +90,7 @@ export default function FromCookielessToVerifiedAnalyticsPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica verificada" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica verificada" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

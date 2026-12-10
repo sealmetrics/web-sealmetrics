@@ -80,7 +80,7 @@ export default function GdprAnalyticsSpainFaqEsPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica RGPD en España: FAQ" }]} locale="es" />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/es/blog" }, { label: "Analítica RGPD en España: FAQ" }]} locale="es" />
       <JsonLd
         data={articleSchema({
           headline: "Analítica RGPD en España: las 7 preguntas que hacen las tiendas online",

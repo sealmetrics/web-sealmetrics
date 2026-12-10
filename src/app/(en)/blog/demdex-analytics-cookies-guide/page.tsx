@@ -52,7 +52,7 @@ export default function DemdexAnalyticsCookiesPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Demdex Analytics Cookies: Why They Are Being Blocked and How to Fix Data Loss" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Demdex Analytics Cookies: Why They Are Being Blocked and How to Fix Data Loss" }]} />
       <JsonLd data={
         {
           "@context": "https://schema.org",

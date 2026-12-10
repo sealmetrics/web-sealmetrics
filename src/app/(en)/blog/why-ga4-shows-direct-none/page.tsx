@@ -109,7 +109,7 @@ export default function WhyGa4ShowsDirectNonePage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Why GA4 shows (direct) / (none)" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Why GA4 shows (direct) / (none)" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

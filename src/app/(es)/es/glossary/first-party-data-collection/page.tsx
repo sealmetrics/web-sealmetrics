@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 export default function FirstPartyDataCollectionEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Recolección de datos first-party" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Recolección de datos first-party" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Recolección de datos first-party", description: "Recoger datos de analítica a través de la infraestructura de tu propio dominio en lugar de servidores de terceros.", url: "/es/glossary/first-party-data-collection", related: [{ name: "Analítica sin cookies", url: glossaryHref("cookieless-analytics", "es") }, { name: "Tracking server-side", url: glossaryHref("server-side-tracking", "es") }, { name: "Impacto del bloqueador en analítica", url: glossaryHref("ad-blocker-analytics-impact", "es") }, { name: "Residencia del dato en analítica", url: glossaryHref("analytics-data-residency", "es") }, { name: "Intelligent Tracking Prevention", url: glossaryHref("intelligent-tracking-prevention", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Recolección de datos first-party", url: "/es/glossary/first-party-data-collection" }], "es")} />
       <article className="pt-12 pb-28 bg-paper-white">

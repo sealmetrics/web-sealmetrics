@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 export default function FirstPartyDataCollectionPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }, { label: "First-Party Data Collection" }]} />
+      <Breadcrumbs width={720} items={[{ label: "Glossary", href: "/glossary" }, { label: "First-Party Data Collection" }]} />
       <JsonLd data={definedTermSchema({ name: "First-Party Data Collection", description: "Collecting analytics data through your own domain infrastructure.", url: "/glossary/first-party-data-collection", related: [{ name: "Cookieless Analytics", url: "/glossary/cookieless-analytics" }, { name: "Server-Side Tracking", url: "/glossary/server-side-tracking" }, { name: "Ad Blocker Impact on Analytics", url: "/glossary/ad-blocker-analytics-impact" }, { name: "Analytics Data Residency", url: "/glossary/analytics-data-residency" }, { name: "Intelligent Tracking Prevention (ITP)", url: "/glossary/intelligent-tracking-prevention" }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glossary", url: "/glossary" }, { name: "First-Party Data Collection", url: "/glossary/first-party-data-collection" }])} />
       <article className="pt-12 pb-28 bg-paper-white">

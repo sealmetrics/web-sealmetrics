@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function DataSamplingEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Muestreo de datos" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Muestreo de datos" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Muestreo de datos", description: "Técnica por la que una herramienta de analítica analiza un subconjunto de datos y extrapola el resultado.", url: "/es/glossary/data-sampling", related: [{ name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Tracking de eventos", url: glossaryHref("event-tracking", "es") }, { name: "Atribución de ingresos", url: glossaryHref("revenue-attribution", "es") }, { name: "Modelo de atribución", url: glossaryHref("attribution-model", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Muestreo de datos", url: "/es/glossary/data-sampling" }], "es")} />
       <article className="pt-12 pb-28 bg-paper-white">

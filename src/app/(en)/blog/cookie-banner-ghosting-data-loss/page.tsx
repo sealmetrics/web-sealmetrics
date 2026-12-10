@@ -132,7 +132,7 @@ export default function CookieBannerGhostingDataLossPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "Cookie banner ghosting" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "Cookie banner ghosting" }]} />
       <JsonLd
         data={articleSchema({
           headline: HEADLINE,

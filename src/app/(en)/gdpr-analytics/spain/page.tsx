@@ -100,7 +100,7 @@ const faqs = [
 export default function GdprAnalyticsSpainPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "GDPR analytics", href: "/gdpr-analytics" }, { label: "Spain" }]} />
+      <Breadcrumbs width={1100} items={[{ label: "GDPR analytics", href: "/gdpr-analytics" }, { label: "Spain" }]} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "GDPR analytics", url: "/gdpr-analytics" },

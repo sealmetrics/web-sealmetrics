@@ -55,7 +55,7 @@ function H4({ id, children }: { id?: string; children: React.ReactNode }) {
 export default function TermsEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Términos del Servicio" }]} locale="es" />
+      <Breadcrumbs width={800} items={[{ label: "Términos del Servicio" }]} locale="es" />
       <JsonLd data={breadcrumbSchema([{ name: "Términos del Servicio", url: "/es/terms" }], "es")} />
     <section className="pt-12 pb-28 bg-white">
       <div className="max-w-[800px] mx-auto px-5 sm:px-8">

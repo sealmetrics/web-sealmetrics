@@ -42,7 +42,7 @@ export default function GDPRAnalyticsWithoutConsentPage() {
 
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: "When Analytics Needs a Consent Banner" }]} />
+      <Breadcrumbs width={936} items={[{ label: "Blog", href: "/blog" }, { label: "When Analytics Needs a Consent Banner" }]} />
       <JsonLd data={articleSchema({ headline: "When Analytics Needs a Consent Banner: What GDPR and ePrivacy Say", description: "When can analytics run without a consent banner under GDPR and ePrivacy? The legal basis, the CNIL criteria and the technical conditions.", ...dates, url: "/blog/gdpr-analytics-without-consent", category: "Regulation", author: { name: "Rafa Jiménez", url: "/authors/rafa-jimenez", jobTitle: "Founder, Sealmetrics" } })} />
       <JsonLd data={breadcrumbSchema([{ name: "Blog", url: "/blog" }, { name: "GDPR Analytics Without Consent", url: "/blog/gdpr-analytics-without-consent" }])} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Sealmetrics", applicationCategory: "Web analytics", operatingSystem: "Web", url: "https://sealmetrics.com", description: "Sealmetrics is a cookieless analytics platform for EU eCommerce and hotel teams, with visitor data hosted and processed in the EU." }} />

@@ -60,7 +60,7 @@ function H4({ children }: { children: React.ReactNode }) {
 export default function DpaPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "DPA" }]} />
+      <Breadcrumbs width={800} items={[{ label: "DPA" }]} />
       <JsonLd data={breadcrumbSchema([{ name: "DPA", url: "/dpa" }])} />
       <section className="pt-12 pb-28 bg-white">
         <div className="max-w-[800px] mx-auto px-5 sm:px-8">

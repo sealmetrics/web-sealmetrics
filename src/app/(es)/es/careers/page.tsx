@@ -106,7 +106,7 @@ const FAQ = [
 export default function CareersPageEs() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Trabaja con nosotros" }]} locale="es" />
+      <Breadcrumbs width={1100} items={[{ label: "Trabaja con nosotros" }]} locale="es" />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Trabaja con nosotros", url: "/es/careers" },

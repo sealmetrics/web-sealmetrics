@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function AdBlockerAnalyticsImpactEsPage() {
   return (
     <V5Page>
-      <Breadcrumbs items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Impacto del bloqueador en la analítica" }]} locale="es" />
+      <Breadcrumbs width={720} items={[{ label: "Glosario", href: "/es/glossary" }, { label: "Impacto del bloqueador en la analítica" }]} locale="es" />
       <JsonLd data={definedTermSchema({ name: "Impacto del bloqueador en la analítica", description: "Pérdida de datos causada por extensiones del navegador que bloquean los scripts de analítica de terceros antes de que se ejecuten.", url: "/es/glossary/ad-blocker-analytics-impact", related: [{ name: "Pérdida de datos en analítica", url: glossaryHref("data-loss-in-analytics", "es") }, { name: "Recolección de datos first-party", url: glossaryHref("first-party-data-collection", "es") }, { name: "Tracking server-side", url: glossaryHref("server-side-tracking", "es") }, { name: "Intelligent Tracking Prevention", url: glossaryHref("intelligent-tracking-prevention", "es") }] })} />
       <JsonLd data={breadcrumbSchema([{ name: "Glosario", url: "/es/glossary" }, { name: "Impacto del bloqueador en la analítica", url: "/es/glossary/ad-blocker-analytics-impact" }], "es")} />
       <article className="pt-12 pb-28 bg-paper-white">
