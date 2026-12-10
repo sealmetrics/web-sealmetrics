@@ -6,7 +6,7 @@ import { pricingAnswer, pillarAnswerLabel } from "@/lib/content/pillar-answers";
 import { Fragment, useState } from "react";
 import { V5Page } from "@/components/v5";
 import { PRICING, annualTotal, fmtPrice } from "@/lib/content/pricing";
-import { pricingSignalFaqs } from "@/lib/content/pricing-signal";
+import { pricingSignalFaqs, pricingConsentFaqLink } from "@/lib/content/pricing-signal";
 
 type Locale = "en" | "es";
 type Billing = "annual" | "monthly";
@@ -152,7 +152,7 @@ export function PricingSignal({ locale }: { locale: Locale }) {
 
       <SignalAnswer label={pillarAnswerLabel[locale]}>{pricingAnswer[locale]}</SignalAnswer>
 
-      <section className="sig-pricing-faq"><div className="sig-pricing-section-head"><div><p className="sig-pricing-tag">{t.faqTag}</p><h2>{t.faqTitle}</h2></div><p>{t.faqBody}</p></div><div className="sig-pricing-faq-list">{pricingSignalFaqs[locale].map(([q,a],i)=><details key={q}><summary><span>0{i+1}</span>{q}<b>+</b></summary><p>{a}</p></details>)}</div></section>
+      <section className="sig-pricing-faq"><div className="sig-pricing-section-head"><div><p className="sig-pricing-tag">{t.faqTag}</p><h2>{t.faqTitle}</h2></div><p>{t.faqBody}</p></div><div className="sig-pricing-faq-list">{pricingSignalFaqs[locale].map(([q,a],i)=><details key={q}><summary><span>{String(i+1).padStart(2,"0")}</span>{q}<b>+</b></summary><p>{a}{q===pricingConsentFaqLink[locale].question && <> <Link href={pricingConsentFaqLink[locale].href}>{pricingConsentFaqLink[locale].label}</Link>.</>}</p></details>)}</div></section>
 
       <section className="sig-pricing-final"><p className="sig-pricing-tag">{t.finalTag}</p><h2>{t.finalTitle}</h2><p>{t.finalBody}</p><div data-md="skip" className="sig-pricing-actions"><Link className="sig-pricing-button sig-pricing-button-dark" href={`${prefix}/demo/`}>{t.finalPrimary} <Arrow /></Link><Link className="sig-pricing-text-link" href={`${prefix}/product/`}>{t.finalSecondary} →</Link></div></section>
     </V5Page>

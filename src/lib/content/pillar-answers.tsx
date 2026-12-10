@@ -29,7 +29,7 @@ export const productAnswer: Record<Locale, ReactNode> = {
       Sealmetrics is verified analytics for AI agents and the teams that run
       them: web analytics for eCommerce, measured and not modeled, with no
       cookies and nothing stored on the device, so a visitor who rejects the
-      cookie banner is still measured (<a href="/gdpr-analytics/">when consent
+      cookie banner is still measured (<a href="/when-is-consent-required/">when consent
       applies</a>). No persistent identifier is stored: the device hash computed in
       the browser is re-keyed on our servers with a daily key that is then
       destroyed, so visits cannot be linked across days. On Incapto&apos;s Shopify store,
@@ -50,7 +50,7 @@ export const productAnswer: Record<Locale, ReactNode> = {
       equipos que los dirigen: analítica web para eCommerce, medida y no
       modelada, sin cookies y sin guardar nada en el dispositivo, así que un
       visitante que rechaza el banner de cookies se sigue midiendo (<a
-      href="/es/gdpr-analytics/">cuándo se aplica el consentimiento</a>). No se guarda ningún identificador persistente: el
+      href="/es/cuando-hace-falta-consentimiento/">cuándo se aplica el consentimiento</a>). No se guarda ningún identificador persistente: el
       hash del dispositivo que calcula el navegador se vuelve a cifrar en
       nuestros servidores con una clave diaria que después se destruye, así que
       no se pueden enlazar visitas de días distintos. En la tienda
