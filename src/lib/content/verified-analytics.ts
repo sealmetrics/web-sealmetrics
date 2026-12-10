@@ -175,14 +175,14 @@ const PILLS_VERIFIED: Record<L, NonNullable<Page["pills"]>> = {
   en: [
     { value: "6", label: "published criteria an agent can check" },
     { value: "42", label: "read-only tools on the hosted MCP server" },
-    { value: "~2 min", label: "normally for new hits to appear in reports; typical, not guaranteed" },
-    { value: "95.71%", label: "of one store's orders recorded (Incapto, 48 days): one case, not a benchmark" },
+    { value: "<2 min", label: "normally for new hits to appear in reports; typical, not guaranteed" },
+    { value: "95.71%", label: "of the orders in Shopify's Online Store channel recorded (Incapto, 48 days): one case, not a benchmark" },
   ],
   es: [
     { value: "6", label: "criterios publicados que un agente puede comprobar" },
     { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
-    { value: "~2 min", label: "normalmente para que los hits nuevos aparezcan en los informes; típico, no garantizado" },
-    { value: "95,71 %", label: "de los pedidos de una tienda registrados (Incapto, 48 días): un caso, no un benchmark" },
+    { value: "<2 min", label: "normalmente para que los hits nuevos aparezcan en los informes; típico, no garantizado" },
+    { value: "95,71 %", label: "de los pedidos del canal Online Store de Shopify registrados (Incapto, 48 días): un caso, no un benchmark" },
   ],
 };
 
@@ -192,23 +192,23 @@ const PILLS_HUB: Record<L, NonNullable<Page["pills"]>> = {
   en: [
     { value: "6", label: "pillars, each one a criterion from the definition" },
     { value: "42", label: "read-only tools on the hosted MCP server" },
-    { value: "95.71%", label: "of one store's orders recorded (Incapto): one case, not a benchmark" },
+    { value: "95.71%", label: "of the orders in Shopify's Online Store channel recorded (Incapto): one case, not a benchmark" },
   ],
   es: [
     { value: "6", label: "pilares, cada uno un criterio de la definición" },
     { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
-    { value: "95,71 %", label: "de los pedidos de una tienda registrados (Incapto): un caso, no un benchmark" },
+    { value: "95,71 %", label: "de los pedidos del canal Online Store de Shopify registrados (Incapto): un caso, no un benchmark" },
   ],
 };
 const PILLS_P1: Record<L, NonNullable<Page["pills"]>> = {
   en: [
-    { value: "95.71%", label: "of one store's orders recorded (Incapto): one case, not a benchmark" },
+    { value: "95.71%", label: "of the orders in Shopify's Online Store channel recorded (Incapto): one case, not a benchmark" },
     { value: "96.53%", label: "of the revenue of Shopify's Online Store channel (Incapto): one case, not a benchmark" },
     { value: "Measured", label: "not modeled: no sampling and no modeling" },
     { value: "42", label: "read-only tools on the hosted MCP server" },
   ],
   es: [
-    { value: "95,71 %", label: "de los pedidos de una tienda registrados (Incapto): un caso, no un benchmark" },
+    { value: "95,71 %", label: "de los pedidos del canal Online Store de Shopify registrados (Incapto): un caso, no un benchmark" },
     { value: "96,53 %", label: "de los ingresos del canal Online Store de Shopify (Incapto): un caso, no un benchmark" },
     { value: "Medido", label: "no modelado: sin muestreo ni modelado" },
     { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
@@ -216,13 +216,13 @@ const PILLS_P1: Record<L, NonNullable<Page["pills"]>> = {
 };
 const PILLS_P2: Record<L, NonNullable<Page["pills"]>> = {
   en: [
-    { value: "0", label: "daily batches to wait for: hits are read as they are processed" },
+    { value: "No daily batch", label: "to wait for: hits are read as they are processed" },
     { value: "~1 min", label: "for the Last hit stamp to update after a visit; a way to check, not a guaranteed latency" },
     { value: "3", label: "ways to read it: reports, API and hosted MCP server" },
     { value: "42", label: "read-only tools on the hosted MCP server" },
   ],
   es: [
-    { value: "0", label: "lotes diarios que esperar: los hits se leen según se procesan" },
+    { value: "Sin lote diario", label: "que esperar: los hits se leen según se procesan" },
     { value: "~1 min", label: "para que se actualice la marca Last hit tras una visita; sirve para comprobar, no es una latencia garantizada" },
     { value: "3", label: "formas de leerlo: informes, API y servidor MCP alojado" },
     { value: "42", label: "herramientas de solo lectura en el MCP alojado" },
@@ -269,16 +269,16 @@ const FLOW_P2: Record<L, NonNullable<Section["flow"]>> = {
   ] },
 };
 const FLOW_P3: Record<L, NonNullable<Section["flow"]>> = {
-  en: { caption: "What an agent reads next to each number", steps: [
+  en: { caption: "What an agent can read about each number", steps: [
     { icon: "book", label: "Definition", text: "Metric definitions, one sentence each" },
     { icon: "scale", label: "Attribution rule", text: "Last-click, by session" },
     { icon: "eye", label: "Limit", text: "Stated plainly, with no superlatives" },
     { icon: "agent", label: "Your agent reads it", text: "Hosted MCP server, read-only" },
   ] },
-  es: { caption: "Qué lee un agente junto a cada cifra", steps: [
+  es: { caption: "Qué puede leer un agente sobre cada cifra", steps: [
     { icon: "book", label: "Definición", text: "Definiciones de métricas, una frase cada una" },
     { icon: "scale", label: "Regla de atribución", text: "Último clic, por sesión" },
-    { icon: "eye", label: "Límite", text: "Dichos con claridad, sin superlativos" },
+    { icon: "eye", label: "Límite", text: "Dicho con claridad, sin superlativos" },
     { icon: "agent", label: "Tu agente lo lee", text: "Servidor MCP alojado, de solo lectura" },
   ] },
 };
@@ -287,14 +287,14 @@ const IS_NOT_P1: Record<L, NonNullable<Section["isNot"]>> = {
       "An event that was recorded when the visit happened.",
       "Sealmetrics uses no sampling and no modeling. The figures are measured, not modeled.",
     ], notLabel: "What it is not", not: [
-      "Every visit: some visits are not recorded, and the figures are one case, not a benchmark.",
+      "Every visit: some visits are not recorded. The Incapto figures are one case, not a benchmark.",
       "A certification: verified means comparable, not certified.",
     ] },
   es: { isLabel: "Qué es", is: [
       "Un evento que se registró cuando ocurrió la visita.",
       "Sealmetrics no usa muestreo ni modelado. Las cifras son medidas, no modeladas.",
     ], notLabel: "Qué no es", not: [
-      "Todas las visitas: algunas visitas no se registran, y las cifras son un caso, no un benchmark.",
+      "Todas las visitas: algunas no se registran. Las cifras de Incapto son un caso, no un benchmark.",
       "Una certificación: verificada significa cotejable, no certificada.",
     ] },
 };
