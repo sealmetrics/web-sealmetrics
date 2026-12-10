@@ -70,7 +70,20 @@
     "productOverview": "Visión de producto",
     "productOverviewDesc": "Qué mide Sealmetrics y cómo lo cuenta",
     "aiBrandMonitoring": "Monitorización de marca en IA",
-    "aiBrandMonitoringDesc": "Informe gratuito: qué dicen diecinueve modelos de ti"
+    "aiBrandMonitoringDesc": "Informe gratuito: qué dicen diecinueve modelos de ti",
+    "verifiedAnalytics": "Analítica verificada",
+    "verifiedAnalyticsDesc": "Datos medidos, no modelados, cotejados con tus ventas",
+    "aiAgents": "Para agentes de IA",
+    "aiAgentsDesc": "Qué recibe tu agente cuando lee Sealmetrics",
+    "pillars": "Lo que lee tu agente",
+    "pillarMeasured": "Medido, no modelado",
+    "pillarMeasuredDesc": "Registrado, no estimado, y cotejable con tus pedidos",
+    "pillarRealTime": "Datos en tiempo real",
+    "pillarRealTimeDesc": "Informes actualizados en minutos, con frescura comprobable",
+    "pillarSemantics": "Un dato que se explica solo",
+    "pillarSemanticsDesc": "Definiciones y límites que un agente puede leer",
+    "pillarConnect": "Conecta tu agente",
+    "pillarConnectDesc": "Servidor MCP alojado, clave de API o servidor local"
   },
   "footer": {
     "tagline": "Inteligencia de decisión para equipos eCommerce. Sin cookies, sin identificador persistente, datos de visitantes alojados en la UE.",

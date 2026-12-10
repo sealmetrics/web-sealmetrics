@@ -39,17 +39,32 @@ interface NavDropdown {
 // It earns a dropdown now for the same reason /why-sealmetrics has one — the trigger still
 // goes to /product, and the free report needs a way in that is not the URL bar.
 function getProductDropdown(t: ReturnType<typeof getDictionary>["header"], locale: Locale): NavDropdown {
+  // The verified-analytics pillar pages live here (Rafa, 10 Dec 2026): they
+  // describe the product, so they belong under Product, not in a separate menu.
   return {
     label: t.product,
     groups: [
       {
+        column: 0,
         items: [
           { href: localizedHref("/product", locale), label: t.productOverview, desc: t.productOverviewDesc },
+          { href: localizedHref("/verified-analytics", locale), label: t.verifiedAnalytics, desc: t.verifiedAnalyticsDesc },
+          { href: localizedHref("/ai-agents", locale), label: t.aiAgents, desc: t.aiAgentsDesc },
           {
             href: localizedHref("/ai-brand-monitoring", locale),
             label: t.aiBrandMonitoring,
             desc: t.aiBrandMonitoringDesc,
           },
+        ],
+      },
+      {
+        title: t.pillars,
+        column: 1,
+        items: [
+          { href: localizedHref("/ai-agents/measured-data", locale), label: t.pillarMeasured, desc: t.pillarMeasuredDesc },
+          { href: localizedHref("/ai-agents/real-time", locale), label: t.pillarRealTime, desc: t.pillarRealTimeDesc },
+          { href: localizedHref("/ai-agents/clear-semantics", locale), label: t.pillarSemantics, desc: t.pillarSemanticsDesc },
+          { href: localizedHref("/ai-analytics", locale), label: t.pillarConnect, desc: t.pillarConnectDesc },
         ],
       },
     ],
@@ -328,7 +343,7 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
       <div className="mx-auto w-[min(var(--container-page),calc(100%_-_32px))] flex items-center justify-between gap-6 h-[76px]">
         <Link href={localizedHref("/", locale)} className="flex items-center no-underline">
           <Picture
-            src="/logos/logo-sealmetrics-white.svg"
+            src="/logos/logo-sealmetrics-lime.svg"
             alt="Sealmetrics"
             width={157}
             height={28}
