@@ -791,6 +791,16 @@
       "sourceHash": "79be3a385b8e66d081d6ba83d243c14993f43765a5bd997e2c109f5719329a19",
       "signature": "webp:{\"quality\":78}"
     },
+    "public/og/blog/real-time-data-black-friday.avif": {
+      "source": "public/og/blog/real-time-data-black-friday.png",
+      "sourceHash": "2f2914bbdbdcd977b85ba7b9f50fadbd1a2a4849f1aa040c145c7c1431df5595",
+      "signature": "avif:{\"quality\":60,\"effort\":4}"
+    },
+    "public/og/blog/real-time-data-black-friday.webp": {
+      "source": "public/og/blog/real-time-data-black-friday.png",
+      "sourceHash": "2f2914bbdbdcd977b85ba7b9f50fadbd1a2a4849f1aa040c145c7c1431df5595",
+      "signature": "webp:{\"quality\":78}"
+    },
     "public/og/blog/residency-is-not-sovereignty.avif": {
       "source": "public/og/blog/residency-is-not-sovereignty.png",
       "sourceHash": "194f84209ec1a5cd5212bc8b95f3b7959b4ec498f238e8cf021c394fc1665a8f",

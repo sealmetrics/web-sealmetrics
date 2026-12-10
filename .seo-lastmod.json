@@ -104,8 +104,8 @@
     "date": "2026-12-09"
   },
   "/blog/": {
-    "hash": "2dd49e1a70be2e9f",
-    "date": "2026-12-09"
+    "hash": "8df7e17e0a2cca7b",
+    "date": "2026-12-10"
   },
   "/growth/": {
     "hash": "bb8c17252ae2672c",
@@ -288,8 +288,8 @@
     "date": "2026-12-09"
   },
   "/es/blog/": {
-    "hash": "db92b608b16c38ee",
-    "date": "2026-12-09"
+    "hash": "5b5ad2ba9e264f81",
+    "date": "2026-12-10"
   },
   "/es/case-studies/": {
     "hash": "88ddedafd810a690",
@@ -2780,12 +2780,12 @@
     "date": "2026-12-09"
   },
   "/ai-agents/real-time/": {
-    "hash": "c0ebae5b2c883f91",
-    "date": "2026-12-09"
+    "hash": "55717f02e8421c65",
+    "date": "2026-12-10"
   },
   "/es/agentes-ia/datos-en-tiempo-real/": {
-    "hash": "843426b3f0e695c4",
-    "date": "2026-12-09"
+    "hash": "5cb7c4dbb0b735e4",
+    "date": "2026-12-10"
   },
   "/ai-agents/clear-semantics/": {
     "hash": "5ea14484fd697a11",
@@ -2794,5 +2794,13 @@
   "/es/agentes-ia/datos-sin-ambiguedad/": {
     "hash": "1ed5e1a107c1f156",
     "date": "2026-12-09"
+  },
+  "/blog/real-time-data-black-friday/": {
+    "hash": "151fbd4a4c709f48",
+    "date": "2026-12-10"
+  },
+  "/es/blog/real-time-data-black-friday/": {
+    "hash": "6ce863ff55239ca4",
+    "date": "2026-12-10"
   }
 }

@@ -797,7 +797,7 @@ export const pillar2: Record<L, Page> = {
         list: [
           "There is no separate live view, and no live view of individual visitors: reports are aggregated.",
           "No reconstruction of a single user's journey: Sealmetrics keeps no persistent user identifier.",
-          "No promise of an exact delay: the Last hit stamp is a way to check, not a guaranteed latency.",
+          "No promise of an exact delay: new hits normally appear in reports within 2 minutes, a typical figure and not a guaranteed latency. The Last hit stamp is a way to check.",
         ],
       },
       {
@@ -908,7 +908,7 @@ export const pillar2: Record<L, Page> = {
         list: [
           "No hay una vista en vivo aparte, ni una vista en vivo de visitantes individuales: los informes son agregados.",
           "No se reconstruye el recorrido de un usuario concreto: Sealmetrics no guarda un identificador de usuario persistente.",
-          "No se promete un retraso exacto: la marca Last hit sirve para comprobar, no es una latencia garantizada.",
+          "No se promete un retraso exacto: los hits nuevos aparecen normalmente en los informes en menos de 2 minutos, una cifra habitual y no una latencia garantizada. La marca Last hit sirve para comprobar.",
         ],
       },
       {
