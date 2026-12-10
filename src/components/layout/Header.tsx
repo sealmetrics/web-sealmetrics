@@ -407,7 +407,8 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
           >
             {startLabel(locale)}
           </Link>
-          <LanguageSwitcher locale={locale} />
+          {/* No language switcher here: the announcement bar above carries EN/ES
+              from sm up, and the mobile header keeps its own (Rafa, 10 Dec 2026). */}
         </nav>
 
         {/* Mobile: language switcher + hamburger */}

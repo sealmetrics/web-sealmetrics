@@ -171,6 +171,7 @@
 /* ---------- LOGOS ---------- */
 .v5h .logos6 { padding: 36px 0 56px; text-align: center; }
 .v5h .logos6 > p { font-size: var(--text-small); color: var(--h-muted); margin: 0 0 22px; }
+.v5h .logos6-cases { margin-top: 28px; }
 .v5h .marq {
   width: min(var(--container-page), calc(100% - 32px)); margin-inline: auto; overflow: hidden;
   mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
