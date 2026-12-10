@@ -114,6 +114,12 @@ export function V5Home({ locale }: { locale: Locale }) {
             <LogoSet hidden />
           </div>
         </div>
+        {/* Case studies get their own way in from the logos (Rafa, 10 Dec 2026). */}
+        <Actions className="center logos6-cases">
+          <Button href={h("/case-studies/")} variant="ghost-dark">
+            {c.logosCases} <Arrow />
+          </Button>
+        </Actions>
       </Section>
 
       {/* ---------- WHY THE SOURCE MATTERS ---------- */}

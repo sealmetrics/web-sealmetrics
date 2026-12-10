@@ -47,6 +47,7 @@ export function homeCopy(l: Locale) {
         have: "Ya tengo cuenta: conectar mi agente →",
       },
       logos: "Marcas que miden con Sealmetrics",
+      logosCases: "Lee sus casos: Incapto, Palladium y Dreamplace",
       source: {
         eyebrow: "Por qué importa la fuente",
         h2: "Alimenta a tus agentes con ",
@@ -281,6 +282,7 @@ export function homeCopy(l: Locale) {
       have: "I already have an account: connect my agent →",
     },
     logos: "Brands measuring with Sealmetrics",
+    logosCases: "Read their cases: Incapto, Palladium and Dreamplace",
     source: {
       eyebrow: "Why the source matters",
       h2: "Feed your agents ",
