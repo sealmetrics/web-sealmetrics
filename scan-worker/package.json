@@ -2,7 +2,7 @@
   "name": "scan-worker",
   "version": "0.1.0",
   "private": true,
-  "description": "Sealmetrics Ad Leakage Scanner — Cloudflare Worker backend",
+  "description": "Sealmetrics Ad Leakage Scanner \u2014 Cloudflare Worker backend",
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",
@@ -14,7 +14,9 @@
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250101.0",
     "typescript": "^5.9.3",
-    "vitest": "^2.1.8",
-    "wrangler": "^3.99.0"
+    "vitest": "^4.1.12",
+    "wrangler": "^4.173.1",
+    "vite": "^7.3.0",
+    "@types/node": "^22.0.0"
   }
 }
