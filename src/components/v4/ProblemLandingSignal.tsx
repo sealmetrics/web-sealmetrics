@@ -175,6 +175,7 @@ export function ProblemLandingSignal({ content: t }: { content: ProblemLandingCo
         <p className="sig-problem-tag">{t.final.tag}</p>
         <h2>{t.final.title}</h2>
         <p>{t.final.body}</p>
+        {t.final.register && t.final.registerNote ? <p>{t.final.registerNote}</p> : null}
         <div data-md="skip" className="sig-problem-actions">
           <CtaLink className="sig-problem-button sig-problem-button-dark" href={t.final.primary.href}>{t.final.primary.label}<Arrow /></CtaLink>
           <CtaLink className="sig-problem-text-link" href={t.final.secondary.href}>{t.final.secondary.label} <Arrow /></CtaLink>

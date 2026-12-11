@@ -109,5 +109,7 @@ export type ProblemLandingContent = {
     primary: { label: string; href: string };
     secondary: { label: string; href: string };
     register?: { label: string; href: string };
+    /** Short line shown before the buttons when `register` is set. */
+    registerNote?: string;
   };
 };

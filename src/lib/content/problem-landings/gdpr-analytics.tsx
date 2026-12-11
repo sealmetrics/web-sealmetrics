@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
-import { START_LABEL, START_PATH } from "@/lib/start";
+import { REGISTER_URL, START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * Problem D — "I have to demonstrate compliance". Lives on the /gdpr-analytics
@@ -223,6 +223,8 @@ export const gdprAnalyticsEn: ProblemLandingContent = {
     body: "Your DPO can read the DPA and run the gap analysis before anything is installed. Then connect Sealmetrics to your assistant and create the account there. No card; the first million human events are free, in total.",
     primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "Run the gap analysis", href: "/reg-gap-analysis/" },
+    register: { label: "Open my free account", href: REGISTER_URL },
+    registerNote: "The free account has 1 million human events in total and needs no card.",
   },
 };
 
@@ -419,5 +421,7 @@ export const gdprAnalyticsEs: ProblemLandingContent = {
     body: "Tu DPO puede leer el DPA y hacer el análisis de brechas antes de instalar nada. Después conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
     primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Hacer el análisis de brechas", href: "/es/reg-gap-analysis/" },
+    register: { label: "Abrir mi cuenta gratis", href: REGISTER_URL },
+    registerNote: "La cuenta gratis incluye 1 millón de eventos humanos en total y no necesita tarjeta.",
   },
 };
