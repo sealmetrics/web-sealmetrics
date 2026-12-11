@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { START_LABEL, START_PATH } from "@/lib/start";
+import { REGISTER_URL, START_LABEL, START_PATH } from "@/lib/start";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { QuickAnswer } from "@/components/ui/QuickAnswer";
@@ -357,13 +357,20 @@ export default function Page() {
             numbers side by side, no migration. If the datasets agree, you have
             your answer and you have lost nothing.
           </p>
-          <Link
-            data-md="skip"
-            href={START_PATH.en}
-            className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
-          >
-            {START_LABEL.en}
-          </Link>
+          <p className="text-body leading-[1.8] text-ink mb-8">
+            The free account has 1 million human events in total and needs no card.
+          </p>
+          <div data-md="skip" className="flex flex-wrap items-center gap-x-6 gap-y-4">
+            <Link
+              href={START_PATH.en}
+              className="inline-flex h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-pill bg-acid px-6 text-small font-medium text-black no-underline shadow-acid transition hover:-translate-y-px"
+            >
+              {START_LABEL.en}
+            </Link>
+            <a href={REGISTER_URL} className={linkCls}>
+              Open my free account
+            </a>
+          </div>
         </div>
       </section>
     </V5Page>

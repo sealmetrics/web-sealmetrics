@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ProblemLandingContent } from "./types";
-import { START_LABEL, START_PATH } from "@/lib/start";
+import { REGISTER_URL, START_LABEL, START_PATH } from "@/lib/start";
 
 /**
  * /for/cmo — Phase 6 follow-up: the role page for the marketing leader.
@@ -206,6 +206,8 @@ export const cmoEn: ProblemLandingContent = {
     body: "Connect Sealmetrics to your assistant and create the account there, then compare what it measures with what your ad platforms, analytics and finance report for the same period. No card; the first million human events are free, in total.",
     primary: { label: START_LABEL.en, href: START_PATH.en },
     secondary: { label: "See pricing", href: "/pricing/" },
+    register: { label: "Open my free account", href: REGISTER_URL },
+    registerNote: "The free account has 1 million human events in total and needs no card.",
   },
 };
 
@@ -390,5 +392,7 @@ export const cmoEs: ProblemLandingContent = {
     body: "Conecta Sealmetrics a tu asistente y crea la cuenta ahí mismo; después compara lo que mide con lo que reportan tus plataformas, tu analítica y finanzas en el mismo periodo. Sin tarjeta; el primer millón de eventos humanos es gratis, en total.",
     primary: { label: START_LABEL.es, href: START_PATH.es },
     secondary: { label: "Ver precios", href: "/es/pricing/" },
+    register: { label: "Abrir mi cuenta gratis", href: REGISTER_URL },
+    registerNote: "La cuenta gratis incluye 1 millón de eventos humanos en total y no necesita tarjeta.",
   },
 };
