@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { pricingSchema, breadcrumbSchema, faqPageSchema, softwareApplicationSchema } from "@/lib/schema";
+import { pricingSchema, breadcrumbSchema, faqPageSchema, speakableWebPageSchema, softwareApplicationSchema } from "@/lib/schema";
 import { getAlternatesEs } from "@/lib/i18n/navigation";
 import { PricingSignal } from "@/components/v4/PricingSignal";
-import { pricingSignalFaqItems } from "@/lib/content/pricing-signal";
+import { pricingSignalFaqItems, PRICING_DATE_MODIFIED } from "@/lib/content/pricing-signal";
 import "@/components/v4/pricing-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description:
     "El primer millón de eventos gratis, en total y sin tarjeta. Planes de pago desde €499/mes en anual. BigQuery, API y MCP en todos los planes.",
   openGraph: {
-    title: "Precios Sealmetrics — Paga por humanos, no por bots",
+    title: "Precios Sealmetrics — analítica web sin cookies desde 0 €",
     description:
       "Analítica verificada desde €499/mes en anual. Todas las features y el MCP en cada plan. Los bots no se facturan. 1M de eventos gratis.",
     type: "website",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Precios Sealmetrics — Paga por humanos, no por bots",
+    title: "Precios Sealmetrics — analítica web sin cookies desde 0 €",
     description: "Analítica verificada desde €499/mes en anual. Todas las features y el MCP en cada plan. Los bots no se facturan. 1M de eventos gratis.",
     images: [ogImage("/es/pricing/")],
   },
@@ -46,6 +46,7 @@ export default function PricingPageEs() {
       <JsonLd data={softwareApplicationSchema({ locale: "es" })} />
       <JsonLd data={breadcrumbSchema([{ name: "Precios", url: "/es/pricing" }])} />
       <JsonLd data={faqPageSchema(pricingSignalFaqItems.es, "/es/pricing")} />
+      <JsonLd data={speakableWebPageSchema({ url: "/es/pricing", name: "Precios Sealmetrics", selectors: [".sig-pricing-hero-body", "h1"], dateModified: PRICING_DATE_MODIFIED })} />
       <PricingSignal locale="es" />
     </>
   );

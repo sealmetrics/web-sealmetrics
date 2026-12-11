@@ -1,3 +1,6 @@
+/** Visible "updated" date and WebPage dateModified on /pricing and /es/pricing. Keep them equal; bump on every content change. */
+export const PRICING_DATE_MODIFIED = "2026-12-11";
+
 export const pricingSignalFaqs = {
   en: [
     ["What counts as a human event?", "A real visitor interaction such as a pageview, click, conversion, form submission or add-to-cart. Traditional bots are filtered out and do not count toward the human-event allowance."],

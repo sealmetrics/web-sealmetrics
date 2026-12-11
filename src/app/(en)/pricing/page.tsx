@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { pricingSchema, breadcrumbSchema, softwareApplicationSchema, faqPageSchema } from "@/lib/schema";
+import { pricingSchema, breadcrumbSchema, softwareApplicationSchema, faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import { getAlternates } from "@/lib/i18n/navigation";
 import { PricingSignal } from "@/components/v4/PricingSignal";
-import { pricingSignalFaqItems } from "@/lib/content/pricing-signal";
+import { pricingSignalFaqItems, PRICING_DATE_MODIFIED } from "@/lib/content/pricing-signal";
 import "@/components/v4/pricing-signal.css";
 import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description:
     "First 1M events free, in total and with no card. Paid plans from €499/mo billed annually. BigQuery, API and MCP on every plan.",
   openGraph: {
-    title: "Sealmetrics Pricing — Pay for humans, not bots",
+    title: "Sealmetrics pricing — cookieless web analytics from €0",
     description:
       "Verified analytics from €499/mo billed annually. Every feature and the MCP server on every plan. Bots not billed. First 1M events free.",
     type: "website",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@sealmetrics",
-    title: "Sealmetrics Pricing — Pay for humans, not bots",
+    title: "Sealmetrics pricing — cookieless web analytics from €0",
     description: "Verified analytics from €499/mo billed annually. Every feature and the MCP server on every plan. Bots not billed. First 1M events free.",
     images: [ogImage("/pricing/")],
   },
@@ -46,6 +46,7 @@ export default function PricingPage() {
       <JsonLd data={softwareApplicationSchema()} />
       <JsonLd data={breadcrumbSchema([{ name: "Pricing", url: "/pricing" }])} />
       <JsonLd data={faqPageSchema(pricingSignalFaqItems.en, "/pricing")} />
+      <JsonLd data={speakableWebPageSchema({ url: "/pricing", name: "Sealmetrics pricing", selectors: [".sig-pricing-hero-body", "h1"], dateModified: PRICING_DATE_MODIFIED })} />
       <PricingSignal locale="en" />
     </>
   );
