@@ -9,9 +9,9 @@ import "@/components/v4/signal-answer.css";
 import { ogImage } from "@/lib/seo/og";
 
 export const metadata: Metadata = {
-  title: "Sealmetrics Pricing — Pay for humans, not bots",
+  title: "Sealmetrics pricing — cookieless web analytics from €0",
   description:
-    "First 1M events free, in total and with no card. Then paid plans from €499/mo annual, every feature on every plan.",
+    "First 1M events free, in total and with no card. Paid plans from €499/mo billed annually. BigQuery, API and MCP on every plan.",
   openGraph: {
     title: "Sealmetrics Pricing — Pay for humans, not bots",
     description:

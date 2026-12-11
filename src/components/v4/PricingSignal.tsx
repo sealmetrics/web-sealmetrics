@@ -46,8 +46,9 @@ const copy = {
   en: {
     home: "Home", breadcrumb: "Pricing", eyebrow: "Pricing · verified data on every plan · fixed prices",
     hero1: "The same data", hero2: "on every plan.", heroOutline: "You pay for humans, not bots.",
-    heroBody: "Start free with 1M human events and connect your agent from day one. Every plan measures the same way: no cookies, no sampling, no modeling, updated in minutes. The price changes with volume, governance and support, never with the quality of the data.",
+    heroBody: "Sealmetrics is a cookieless web analytics platform for eCommerce and hotel teams that need to attribute revenue and query their data with AI assistants. Start free with 1M human events and connect your agent from day one. Every plan measures the same way: no cookies, no sampling, no modeling, updated in minutes. The price changes with volume, governance and support, never with the quality of the data.",
     heroPrimary: "Compare the plans", heroSecondary: START_LABEL.en, heroMicro: "First 1M events free, in total, no card · then a fixed plan · no per-event overage invoice",
+    includedLine: ["Included on every plan, free start included:", "REST API, read-only MCP server, BigQuery export, unlimited users and sites, 24-month retention and DPA."],
     boardTitle: "Annual plan map", boardRows: [["Agentic", "€0", "1M human events in total"], ["Growth", "€499/mo", "5M human events"], ["Scale", "€899/mo", "15M human events"], ["Enterprise", "Custom", "Unlimited"]],
     boardFoot: "Annual prices · paid upfront · two months equivalent saved",
     plansTag: "Choose your plan", plansTitle: <>The same data on every plan.<br /><em>More volume and support as you grow.</em></>,
@@ -74,8 +75,9 @@ const copy = {
   es: {
     home: "Inicio", breadcrumb: "Precios", eyebrow: "Precios · dato verificado en todos los planes · precio fijo",
     hero1: "El mismo dato", hero2: "en todos los planes.", heroOutline: "Pagas por humanos, no por bots.",
-    heroBody: "Empieza gratis con 1M de eventos humanos y conecta tu agente desde el primer día. Todos los planes miden igual: sin cookies, sin muestreo, sin modelado y actualizado en minutos. El precio cambia con el volumen, el governance y el soporte, nunca con la calidad del dato.",
+    heroBody: "Sealmetrics es una plataforma de analítica web sin cookies para equipos de eCommerce y hoteles que necesitan atribuir ingresos y consultar sus datos con asistentes de IA. Empieza gratis con 1M de eventos humanos y conecta tu agente desde el primer día. Todos los planes miden igual: sin cookies, sin muestreo, sin modelado y actualizado en minutos. El precio cambia con el volumen, el governance y el soporte, nunca con la calidad del dato.",
     heroPrimary: "Compara los planes", heroSecondary: START_LABEL.es, heroMicro: "1M de eventos gratis, en total, sin tarjeta · después un plan fijo · sin factura variable por evento",
+    includedLine: ["Incluido en todos los planes, también en el inicio gratis:", "API REST, servidor MCP de solo lectura, exportación a BigQuery, usuarios y webs ilimitados, retención de 24 meses y DPA."],
     boardTitle: "Mapa de planes anuales", boardRows: [["Agentic", "0€", "1M eventos humanos en total"], ["Growth", "499€/mes", "5M eventos humanos"], ["Scale", "899€/mes", "15M eventos humanos"], ["Enterprise", "A medida", "Ilimitados"]],
     boardFoot: "Precios anuales · pago adelantado · ahorro equivalente a dos meses",
     plansTag: "Elige tu plan", plansTitle: <>El mismo dato en todos los planes.<br /><em>Más volumen y soporte cuando creces.</em></>,
@@ -133,6 +135,7 @@ export function PricingSignal({ locale }: { locale: Locale }) {
           <p className="sig-pricing-hero-body">{t.heroBody}</p>
           <div data-md="skip" className="sig-pricing-actions"><a className="sig-pricing-button sig-pricing-button-acid" href="#plans">{t.heroPrimary} <Arrow /></a><Link className="sig-pricing-text-link" href={START_PATH[locale]}>{t.heroSecondary} →</Link></div>
           <p className="sig-pricing-micro">{t.heroMicro}</p>
+          <p className="sig-pricing-included"><strong>{t.includedLine[0]}</strong> {t.includedLine[1]}</p>
         </div>
         <div className="sig-pricing-board"><div className="sig-pricing-module-top"><span>{t.boardTitle}</span><span>EUR · VAT EXCL.</span></div>{t.boardRows.map(([name,price,events])=><div key={name}><strong>{name}</strong><b>{price}</b><span>{events}</span></div>)}<p>{t.boardFoot}</p></div>
       </section>
