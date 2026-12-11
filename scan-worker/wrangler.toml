@@ -10,7 +10,7 @@ compatibility_flags = ["nodejs_compat"]
 # Route público — apuntar DNS de scan.sealmetrics.com a este worker
 # (ver README.md para los pasos manuales en Cloudflare)
 routes = [
-  { pattern = "scan.sealmetrics.com/*", custom_domain = true }
+  { pattern = "scan.sealmetrics.com", custom_domain = true }
 ]
 
 # KV para rate-limit por hostname target
